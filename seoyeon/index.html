@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>정서연의 이유 있는 소비 · TOLOG</title>
+  <meta property="og:title" content="정서연의 이유 있는 소비" />
+  <meta property="og:description" content="하린·하윤 쌍둥이 맘 · 감각 있는 엄마의 살림·레시피·뷰티 기록 🤍" />
+  <style>
+    :root {
+      --accent: #b87358;
+      --accent-soft: #fdf6f3;
+      --accent-dark: #6b3d2b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 18px 14px 64px;
+      background: #f5f6fa; color: #181a20;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    }
+    .wrap { max-width: 500px; margin: 0 auto; }
+    .disc { text-align: center; font-size: 11px; color: #9ca3af; margin-bottom: 16px; }
+    .prof { text-align: center; margin-bottom: 16px; }
+    .av {
+      width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 10px;
+      background: linear-gradient(135deg, #c98a72, #8f543e); color: #fff; font-size: 30px; font-weight: 900;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 22px rgba(17,24,39,.14);
+    }
+    .prof h1 { margin: 0 0 4px; font-size: 20px; font-weight: 900; letter-spacing: -0.4px; }
+    .prof .hdl { font-size: 12px; color: #6b7280; font-weight: 700; margin-bottom: 6px; }
+    .prof .bio { margin: 0; font-size: 13.2px; color: #4b5563; }
+
+    .store-btn {
+      display: block; text-align: center; margin: 14px 0 12px; padding: 14px 16px;
+      border-radius: 15px; background: #14161a; color: #fff; font-weight: 800; font-size: 14.5px;
+      text-decoration: none; box-shadow: 0 6px 18px rgba(17,24,39,.14);
+    }
+    .search-wrap { position: relative; margin-bottom: 10px; }
+    .search {
+      width: 100%; padding: 13px 16px 13px 40px; border-radius: 14px; border: 1.5px solid #e5e7eb;
+      background: #fff; font-size: 14.5px; outline: none; color: #111827;
+      box-shadow: 0 2px 8px rgba(17,24,39,.03);
+    }
+    .search:focus { border-color: var(--accent); }
+    .search-ico { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 15px; opacity: .55; }
+
+    .tabs { display: flex; gap: 6px; margin-bottom: 10px; overflow-x: auto; padding-bottom: 2px; }
+    .tab {
+      flex: 0 0 auto; padding: 8px 12px; border-radius: 999px; border: 1px solid #e5e7eb;
+      background: #fff; color: #4b5563; font-size: 12.2px; font-weight: 800; cursor: pointer; white-space: nowrap;
+    }
+    .tab.active { background: #14161a; color: #fff; border-color: #14161a; }
+    .count-bar { font-size: 11.8px; color: #6b7280; margin: 2px 2px 10px; }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
+    .pcard {
+      display: flex; flex-direction: column; background: #fff; border-radius: 16px; overflow: hidden;
+      text-decoration: none; color: inherit; border: 1px solid #eceef4;
+      box-shadow: 0 3px 12px rgba(17,24,39,.04); transition: transform .13s ease;
+    }
+    .pcard:active { transform: scale(0.98); }
+    .pthumb { position: relative; aspect-ratio: 1 / 1; background: #f3f4f6; overflow: hidden; }
+    .pthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ph {
+      width: 100%; height: 100%; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 4px; padding: 12px; text-align: center;
+    }
+    .ph-ico { font-size: 30px; }
+    .ph-code { font-size: 17px; font-weight: 900; letter-spacing: -0.3px; }
+    .pcode {
+      position: absolute; top: 8px; left: 8px; padding: 3px 8px; border-radius: 999px;
+      background: rgba(17,24,39,.84); color: #fff; font-size: 11px; font-weight: 800;
+      backdrop-filter: blur(4px);
+    }
+    .pkind {
+      position: absolute; bottom: 8px; right: 8px; padding: 2px 7px; border-radius: 7px;
+      background: rgba(255,255,255,.92); color: #374151; font-size: 10px; font-weight: 800;
+      box-shadow: 0 1px 4px rgba(0,0,0,.1);
+    }
+    .pkind.is-haus { background: #ecfdf5; color: #047857; }
+    .pkind.is-recipe { background: #fff3e0; color: #c2410c; }
+    .pbody { padding: 10px 11px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; justify-content: space-between; }
+    .ptitle {
+      font-size: 13.5px; font-weight: 800; color: #111827; line-height: 1.35;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .psub {
+      font-size: 11.5px; color: #6b7280; line-height: 1.35;
+      display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .pcta { font-size: 11.5px; font-weight: 800; color: var(--accent-dark); margin-top: 4px; }
+    .empty {
+      text-align: center; padding: 42px 16px; color: #8c92a0; font-size: 13.5px; line-height: 1.65;
+      background: #fff; border-radius: 16px; border: 1px dashed #e5e7eb;
+    }
+    .no-res { display: none; text-align: center; padding: 28px 16px; color: #6b7280; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="disc">쿠팡 파트너스 활동의 일환으로 일정 수수료를 제공받습니다</div>
+    <div class="prof">
+      <div class="av">S</div>
+      <h1>정서연의 이유 있는 소비</h1>
+      <div class="hdl">@seoyeon.dear</div>
+      <p class="bio">하린·하윤 쌍둥이 맘 · 감각 있는 엄마의 살림·레시피·뷰티 기록 🤍</p>
+    </div>
+    <a class="store-btn" href="https://influencers.coupang.com/s/Loden_studio" target="_blank" rel="noopener noreferrer">🛍️ 정서연 쿠팡 전체 스토어 바로가기 ›</a>
+    <div class="search-wrap">
+      <span class="search-ico">🔍</span>
+      <input class="search" id="q" type="search" placeholder="번호 또는 상품명 검색 (예: 97, 로덴4, 카시오, 리얼4)" oninput="applyFilter()" />
+    </div>
+    
+    <div class="count-bar">표시 중 <b id="shownCnt">1</b>개 · 번호나 상품명으로 바로 찾아보세요</div>
+    
+    <div class="grid" id="grid">
+      <a class="pcard" href="./1/" target="_blank" rel="noopener noreferrer" data-q="서연1 소풍 김밥 킥재료  로덴스튜디오 1 studio" data-kind="short" data-group="studio">
+              <div class="pthumb">
+                <img src="./assets/s_1.jpg" loading="lazy" decoding="async" alt="소풍 김밥 킥재료" />
+                <span class="pcode">서연1</span>
+                <span class="pkind ">로덴스튜디오</span>
+              </div>
+              <div class="pbody">
+                <div class="ptitle">소풍 김밥 킥재료</div>
+                
+                <div class="pcta">바로 이 상품 →</div>
+              </div>
+            </a>
+    </div>
+    <div class="no-res" id="noRes">검색 결과가 없습니다. 다른 번호나 키워드로 찾아보세요!</div>
+  </div>
+  <script>
+    let curTab = 'all';
+    function setTab(t, btn) {
+      curTab = t;
+      document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b === btn || b.getAttribute('data-tab') === t));
+      applyFilter();
+    }
+    function applyFilter() {
+      const v = (document.getElementById('q').value || '').trim().toLowerCase();
+      let shown = 0;
+      document.querySelectorAll('#grid .pcard').forEach(el => {
+        const hay = el.getAttribute('data-q') || '';
+        const grp = el.getAttribute('data-group') || 'haus';
+        const ok = (!v || hay.includes(v)) && (curTab === 'all' || grp === curTab);
+        el.style.display = ok ? 'flex' : 'none';
+        if (ok) shown++;
+      });
+      const sc = document.getElementById('shownCnt');
+      if (sc) sc.textContent = String(shown);
+      const nr = document.getElementById('noRes');
+      if (nr) nr.style.display = (shown === 0 && document.querySelectorAll('#grid .pcard').length > 0) ? 'block' : 'none';
+    }
+    (function initFromUrl() {
+      try {
+        const sp = new URLSearchParams(window.location.search);
+        const tab = (sp.get('tab') || '').trim().toLowerCase();
+        const q = (sp.get('q') || '').trim();
+        if (q && document.getElementById('q')) document.getElementById('q').value = q;
+        if (tab && document.querySelector('.tab[data-tab="' + tab + '"]')) {
+          setTab(tab, document.querySelector('.tab[data-tab="' + tab + '"]'));
+        } else if (q) {
+          applyFilter();
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
