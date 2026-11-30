@@ -1190,6 +1190,18 @@
   {
     "kind": "short",
     "group": "haus",
+    "slug": "h9",
+    "code": "로덴9",
+    "title": "건조기 틈새 먼지 청소템",
+    "subtitle": "",
+    "badge": "로덴하우스",
+    "href": "./h9/",
+    "thumb": "./assets/s_h9.jpg",
+    "updated_at": "2026-11-30 15:29"
+  },
+  {
+    "kind": "short",
+    "group": "haus",
     "slug": "h8",
     "code": "로덴8",
     "title": "87세 건강 식단 비법템",
