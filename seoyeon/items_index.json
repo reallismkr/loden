@@ -10,5 +10,17 @@
     "href": "./1/",
     "thumb": "./assets/s_1.jpg",
     "updated_at": "2026-11-30 16:07"
+  },
+  {
+    "kind": "recipe",
+    "group": "recipe",
+    "slug": "r1",
+    "code": "레시피1",
+    "title": "소풍 김밥 식어도 촉촉한 비법 레시피",
+    "subtitle": "참기름·소금만 넣지 마세요! 밥알 코팅 핵심재료 + 3단계 집밥 레시피 🍙",
+    "badge": "🍙 레시피 1",
+    "href": "./r1/",
+    "thumb": "./assets/p_r1.jpg",
+    "updated_at": "2026-11-30 16:07"
   }
 ]
