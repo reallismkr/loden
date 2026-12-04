@@ -379,7 +379,27 @@
 
       html += '<div class="meta-box">';
       if (ep.schedule_note) html += '<div class="meta-note">📌 ' + esc(formatKoreanTime(ep.schedule_note)) + '</div>';
-      if (ep.thumbnail_guide) html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임: ' + esc(ep.thumbnail_guide) + '</div>';
+      if (ep.thumbnail_guide) {
+        let tgHtml = '';
+        if (typeof ep.thumbnail_guide === 'string') {
+          tgHtml = esc(ep.thumbnail_guide);
+        } else if (Array.isArray(ep.thumbnail_guide)) {
+          tgHtml = ep.thumbnail_guide.map(item => {
+            if (typeof item === 'string') return '• ' + esc(item);
+            if (item && typeof item === 'object') {
+              const rank = item.rank || item.label || '';
+              const tm = item.time || item.sec || item.timestamp || '';
+              const rsn = item.reason || item.desc || item.description || item.note || '';
+              const head = [rank, tm].filter(Boolean).join(' · ');
+              return '• ' + (head ? '<strong>' + esc(head) + '</strong>' : '') + (rsn ? (head ? ' — ' : '') + esc(rsn) : '');
+            }
+            return '';
+          }).filter(Boolean).join('<br>');
+        } else if (typeof ep.thumbnail_guide === 'object') {
+          tgHtml = Object.entries(ep.thumbnail_guide).map(([k, v]) => '• <strong>' + esc(k) + '</strong>: ' + esc(typeof v === 'object' ? JSON.stringify(v) : v)).join('<br>');
+        }
+        if (tgHtml) html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임:<br>' + tgHtml + '</div>';
+      }
       html += '<div class="video-row">';
       (ep.videos || []).forEach(v => {
         if (v.directUrl) {
