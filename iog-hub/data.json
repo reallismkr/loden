@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-04 20:52 KST",
+  "updated_at": "2026-12-05 03:03 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1909,6 +1909,112 @@
                 {
                   "label": "유튜브 태그",
                   "text": "생카라멜,생카라멜만들기,생카라멜레시피,초간단디저트,노오븐디저트,홈카페간식,코코넛슈거,다이어트간식,일본생카라멜,임수아"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08_armor_cutaway",
+      "name": "Armor Cutaway",
+      "handle": "@ArmorCutaway",
+      "avatar": "./avatars/armor_cutaway.webp",
+      "mono": "AC",
+      "color": "#b45309",
+      "dm_tools": [],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
+      "episodes": [
+        {
+          "episode_id": "EP01_Submarine_Propeller",
+          "episode_title": "EP01 — Why the U.S. Navy Hides Submarine Propellers Under Black Tarps",
+          "updated_at": "2026-12-05",
+          "folder_url": "https://drive.google.com/drive/folders/18bVl0vMhbzcJc5RYhP4egHkAyuSveqNj",
+          "schedule_note": "[2026-12-05(토)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:04.5 (밤 드라이독 핵잠수함 + 검은 천막 프로펠러 + 상단 골드 '$3 BILLION' HUD + 스케일 마네킹) · 2순위: 00:25.0 (네온 레드 기포 내파 + 금속 침식 + '180 dB' 타깃 HUD) · 3순위: 00:56.0 (시안·골드 'PUMP-JET' HUD + 강철 링 속 7엽 프로펠러 무자막 클린 샷)",
+          "videos": [
+            {
+              "name": "ArmorCutaway_EP01_Submarine_FINAL_720p.mp4",
+              "sizeMB": 78.34,
+              "viewUrl": "https://drive.google.com/file/d/1J4Xc_rG8nbLlGaiGff7QNnBuH3fansX5/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1J4Xc_rG8nbLlGaiGff7QNnBuH3fansX5"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "미 해군이 30억 달러 핵잠수함 프로펠러를 검은 천막으로 가리는 이유",
+                  "text": "Why the U.S. Navy Hides Submarine Propellers Under Black Tarps"
+                },
+                {
+                  "label": "제목 2안 (180dB 수치 충격형)",
+                  "note": "30억 달러 핵잠수함 뒤에 숨겨진 180데시벨의 물리 비밀",
+                  "text": "The 180dB Physics Secret Hidden Behind Every Nuclear Submarine"
+                },
+                {
+                  "label": "제목 3안 (호기심 직격형)",
+                  "note": "그들이 숨기는 건 원자로가 아니다...",
+                  "text": "It's Not the Nuclear Reactor the Navy Is Hiding..."
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Whenever a $3 billion nuclear submarine enters dry dock, the U.S. Navy immediately wraps its propeller in a heavy black tarp. It isn't the nuclear reactor they're hiding—it's the geometry that defeats cavitation.\n\nHow naval engineers solved the 180-decibel bubble trap:\n• Cavitation: when fast-spinning blades drop water pressure so low that freezing seawater boils into microscopic vapor bubbles\n• 180 dB Implosion: those bubbles collapse in milliseconds, screaming louder than a jet engine on passive sonar and chewing pits into solid bronze\n• 7 Skewed Blades: razor-thin, swept-back scythes slice water gradually without sudden pressure drops\n• Pump-Jet Propulsor: modern nuclear subs lock the rotor inside a massive steel shroud, trapping stray tip-vortex bubbles so a 10,000-ton hull runs quieter than the ocean itself\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme defense, naval, and aerospace physics.\n\n#engineering #submarine #navalengineering #cavitation #physics #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "바다보다 조용한 잠수함을 현대 대잠전은 어떻게 추적할까? 토론 유도",
+                  "text": "Real question for naval engineers: if a 10,000-ton nuclear sub is quieter than the ocean itself, how do modern anti-submarine hunters even track it anymore? Drop your theory below 👇\n\nWhich classified machine should we dissect in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "submarine propeller,why navy hides submarine propeller,cavitation physics,pump jet propulsor,Virginia class submarine,nuclear submarine engineering,stealth submarine,180 decibels,naval engineering,fluid dynamics,3D cutaway animation,Armor Cutaway,military engineering,sonar physics,aerospace engineering"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why does the U.S. Navy wrap a $3 billion nuclear submarine's propeller under a giant black tarp the second it hits dry dock?\n\nIt's not the nuclear reactor they're guarding—it's a violent physics trap called cavitation. When an ordinary propeller spins fast underwater, pressure drops behind the blades until ice-cold seawater literally boils into millions of microscopic bubbles.\n\nA millisecond later, those bubbles implode at 180 decibels—louder than a jet engine at takeoff—broadcasting a stealth sub's position to enemy sonar hundreds of miles away while chewing straight through solid metal.\n\nThat's why modern submarines evolved from 7 razor-thin skewed scythes to a massive shrouded steel ring called a pump-jet, making a 10,000-ton warship quieter than the ocean itself.\n\nIf a submarine is quieter than background ocean noise, how do you think modern navies still track it? 👇\n\n#engineering #submarine #navalengineering #physics #3danimation #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: a single submarine propeller's exact blade curve and acoustic signature are treated as top-secret national security data—even photographers at shipyards aren't allowed near the stern without that tarp on. What machine should we dissect next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why the U.S. Navy hides a $3 billion submarine's propeller under a black tarp.\n\nIt isn't the nuclear reactor—it's cavitation.\n\n• Fast-spinning blades drop water pressure until ice-cold seawater boils\n• Microscopic vapor bubbles implode at 180 dB—louder than a jet engine on enemy sonar\n• 7 razor-thin skewed blades cut pressure drops, but tips still bleed vortex bubbles\n• Modern pump-jets lock the rotor inside a massive steel ring, making a 10,000-ton sub quieter than the ocean itself\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "If a stealth submarine is literally quieter than the ocean itself, how do modern anti-submarine hunters still track it? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why the U.S. Navy hides a $3B submarine's propeller under a black tarp 🫧\n\n#engineering #submarine #navy #physics #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "If a nuclear sub is quieter than the ocean itself, how do hunters still track it? 👇"
                 }
               ]
             }
