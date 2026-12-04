@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-04 12:16 KST",
+  "updated_at": "2026-12-04 12:23 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -445,9 +445,11 @@
           "videos": [
             {
               "name": "로덴스튜디오_114_30만원대_세이코_스퀘어시계.mp4",
-              "sizeMB": 129.4,
+              "sizeMB": 18.04,
               "viewUrl": "https://drive.google.com/file/d/1ougULkdpnLcWljlDSYSwQPMVZmlxsqPZ/view",
-              "downloadUrl": "https://drive.google.com/uc?export=download&id=1ougULkdpnLcWljlDSYSwQPMVZmlxsqPZ"
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1ougULkdpnLcWljlDSYSwQPMVZmlxsqPZ",
+              "directUrl": "./media/05_loden_114_seiko_square_watch.mp4",
+              "filename": "114_hub_mobile.mp4"
             }
           ],
           "music_picks": [
