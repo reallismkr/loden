@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 05:22 KST",
+  "updated_at": "2026-12-05 08:54 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2970,6 +2970,100 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
+        {
+          "episode_id": "EP02_Ejection_Seat_Shrink",
+          "episode_title": "EP02 — Why Fighter Pilots Shrink 2 Inches When They Eject",
+          "updated_at": "2026-12-05",
+          "folder_url": "https://drive.google.com/drive/folders/1SaoUXdi9n1ulr72cL9W_jGFzEfUWHVyA",
+          "schedule_note": "[2026-12-06(일)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:22.5 (반투명 시안 X-Ray 마네킹 + 발광 파란 척추 디스크 압축 + 상단 '2 TONS LOAD' HUD) · 2순위: 00:14.0 (수직 꼬리날개 위로 불꽃 뿜으며 치솟는 사출좌석 + '20 G FORCE' HUD) · 3순위: 00:02.5 (전투기 조종석 Half-Cutaway + 노랑/검정 사출 핸들 + '-2 INCHES' HUD)",
+          "videos": [
+            {
+              "name": "EP02_ArmorCutaway_EjectionSeat_720p.mp4",
+              "sizeMB": 72.88,
+              "viewUrl": "https://drive.google.com/file/d/10UELVQsGuowTB_r8y02pUNqQPZv6TvU7/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=10UELVQsGuowTB_r8y02pUNqQPZv6TvU7"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "전투기 파일럿이 비상 탈출하는 순간 키가 2인치 줄어드는 이유",
+                  "text": "Why Fighter Pilots Shrink 2 Inches When They Eject"
+                },
+                {
+                  "label": "제목 2안 (20G 수치 충격형)",
+                  "note": "0.2초 만에 20G가 파일럿 척추에 가하는 극한 물리",
+                  "text": "What 20 Gs Does to a Fighter Pilot's Spine in 0.2 Seconds"
+                },
+                {
+                  "label": "제목 3안 (공학 역설형)",
+                  "note": "사출좌석이 로켓을 한 번이 아니라 두 번 쏘는 이유",
+                  "text": "Why Fighter Jet Ejection Seats Fire TWO Rockets Instead of One"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "At 600 miles per hour, a fighter jet ejection seat has just one-fifth of a second to clear the towering vertical tail fin behind the cockpit—and the physics of that launch can literally compress a pilot's spine by up to two full inches.\n\nHow aerospace engineers engineered survival at 20 Gs:\n• 20G Vertical Launch: an explosive catapult makes a 200-pound body suddenly weigh two tons, squeezing fluid from the spinal discs\n• Two-Stage Propulsion: a controlled telescoping catapult clears the rails first, then an under-seat rocket ignites mid-air to smooth the climb without exceeding structural limits\n• 50ms Windblast Lock: steel leg-restraint cables yank the pilot's legs tight against the frame while a drogue chute snaps open to stop aerodynamic tumbling\n• Zero-Zero Sequencer: an onboard computer reads altitude and speed in real time, firing the main parachute automatically—even from zero feet on the runway\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme aerospace, naval, and defense physics.\n\n#engineering #fighterjet #ejectionseat #aerospace #physics #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "20G 척추 압축 vs 600 MPH 초강풍 충돌 양자택일 토론 유도",
+                  "text": "Honest question: if you had to eject at 600 MPH, what scares you more—the 20G vertical punch compressing your spine 2 inches, or slamming straight into a 600 MPH wall of air? 👇\n\nWhich extreme machine should we dissect in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "ejection seat,why fighter pilots shrink when they eject,20G ejection seat,fighter jet engineering,aerospace engineering,Martin Baker,ACES II,zero zero ejection seat,2 stage rocket,drogue parachute,600 mph windblast,3D cutaway animation,Armor Cutaway,military aviation,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why do fighter pilots literally shrink up to two inches shorter the moment they pull the ejection handle?\n\nAt 600 MPH, the seat has just one-fifth of a second to clear the massive tail fin behind the cockpit. An explosive catapult blasts the pilot upward at 20 Gs—making a 200-pound body suddenly weigh two tons and squeezing fluid straight out of every spinal disc.\n\nTo keep the spine from hitting its structural limit, engineers split the launch into two precision stages: a controlled catapult clears the rails, then an under-seat rocket ignites mid-air.\n\nWithin 50 milliseconds, steel cables yank the pilot's legs tight, a drogue chute locks the seat upright against 600 MPH windblast, and an onboard computer fires the main parachute—even from zero feet on the runway.\n\nWhat scares you more at 600 MPH: the 20G punch or hitting a wall of air? 👇\n\n#engineering #fighterjet #ejectionseat #aerospace #physics #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: most pilots regain their normal height within a few days as their spinal discs rehydrate—and Martin-Baker actually gifts every pilot who survives an ejection in their seat an exclusive 'Ejection Tie Club' necktie and Bremont watch. What jet system should we dissect next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why fighter pilots shrink two inches shorter the moment they eject.\n\nAt 600 MPH, the seat has 0.2 seconds to clear the tail fin.\n\n• 20G catapult makes a 200-lb body suddenly weigh 2 tons, compressing every spinal disc\n• Two-stage launch: controlled catapult clears the rails, then an under-seat rocket fires mid-air\n• Within 50 milliseconds, steel cables pull the pilot's legs tight and a drogue chute locks the seat upright\n• Onboard computer fires the main parachute automatically—even from zero feet on the runway\n\nSave this for your next aerospace engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "If you had to pull the handle at 600 MPH, what scares you more—the 20G vertical punch or slamming into a 600 MPH wall of air? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why fighter pilots literally shrink 2 inches the moment they eject ✈️\n\n#engineering #fighterjet #ejectionseat #physics #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "20G spine punch or 600 MPH wall of air—which one scares you more? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP01_Submarine_Propeller",
           "episode_title": "EP01 — Why the U.S. Navy Hides Submarine Propellers Under Black Tarps",
