@@ -378,7 +378,7 @@
       html += '</div>';
 
       html += '<div class="meta-box">';
-      if (ep.schedule_note) html += '<div class="meta-note">📌 ' + esc(formatKoreanTime(ep.schedule_note)) + '</div>';
+      if (ep.schedule_note) html += '<div class="meta-note">📌 ' + formatScheduleHtml(ep.schedule_note) + '</div>';
       if (ep.thumbnail_guide) {
         let tgHtml = '';
         if (typeof ep.thumbnail_guide === 'string') {
@@ -706,7 +706,18 @@
       return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
     function formatKoreanTime(str) {
-      return String(str || '').replace(/(?<!오전\s|오후\s)(\b\d{1,2}):(\d{2})\b/g, (m, hh, mm) => {
+      const dows = ['일', '월', '화', '수', '목', '금', '토'];
+      const now = new Date();
+      const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+      let out = String(str || '').replace(/(?:어제\s+|오늘\s+|내일\s+|모레\s+)?(20\d{2})-(\d{1,2})-(\d{1,2})(?:\s*\([월화수목금토일]\))?/g, (m, y, mo, da) => {
+        const yy = parseInt(y, 10), mm = parseInt(mo, 10), dd = parseInt(da, 10);
+        const dt = new Date(yy, mm - 1, dd);
+        const dow = dows[dt.getDay()];
+        const diff = Math.round((dt.getTime() - todayMid) / 86400000);
+        const rel = diff === 0 ? '오늘 ' : diff === 1 ? '내일 ' : diff === 2 ? '모레 ' : diff === -1 ? '어제 ' : '';
+        return rel + mm + '/' + dd + '(' + dow + ')';
+      });
+      return out.replace(/(?<!오전\s|오후\s)(\b\d{1,2}):(\d{2})\b/g, (m, hh, mm) => {
         const h = parseInt(hh, 10);
         const min = parseInt(mm, 10);
         if (isNaN(h) || h > 24 || isNaN(min) || min > 59) return m;
@@ -716,6 +727,14 @@
         else if (h === 12) { period = '오후'; h12 = 12; }
         else { period = '오후'; h12 = h - 12; }
         return period + ' ' + h12 + '시' + (min > 0 ? ' ' + min + '분' : '');
+      });
+    }
+
+    function formatScheduleHtml(str) {
+      const formatted = esc(formatKoreanTime(str));
+      return formatted.replace(/(오늘|내일|모레|어제)\s+(\d{1,2}\/\d{1,2}\([월화수목금토일]\))/g, (m, rel, d) => {
+        const bg = rel === '오늘' ? '#dc2626' : rel === '내일' ? '#2563eb' : '#475569';
+        return '<span style="display:inline-block;background:' + bg + ';color:#fff;padding:1px 6px;border-radius:5px;font-weight:800;margin-right:4px;">' + rel + '</span><strong>' + d + '</strong>';
       });
     }
 
