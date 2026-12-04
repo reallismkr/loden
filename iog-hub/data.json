@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-04 19:32 KST",
+  "updated_at": "2026-12-04 20:49 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -728,6 +728,121 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "115_5in1_edc_clip_light",
+          "episode_title": "115번 — 5in1 초소형 EDC 클립 라이트",
+          "updated_at": "2026-12-04",
+          "folder_url": "https://drive.google.com/drive/folders/1KqDgfk1qcHTlSdA8juKekVm8EXoiObwi",
+          "schedule_note": "권장 업로드: 평일 점심 12:00~13:00 / 밤 20:30~22:00 · 연결 링크: https://tolog.kr/loden/115/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "videos": [
+            {
+              "name": "로덴스튜디오_115_5in1_초소형_EDC_클립라이트.mp4",
+              "sizeMB": 34.37,
+              "viewUrl": "https://drive.google.com/file/d/1Rnx8KHul1acZuf-AHzVItPMk7VTUtUZb/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1Rnx8KHul1acZuf-AHzVItPMk7VTUtUZb",
+              "directUrl": "./media/05_loden_115_5in1_edc_clip_light.mp4",
+              "filename": "로덴스튜디오_115_5in1_초소형_EDC_클립라이트.mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "Kaytranada - 10% (Instrumental)",
+              "note": "EDC·테크 기어 빠른 언박싱 4연타 컷 전환에 찰떡인 그루비 힙합 비트 (Mix 12~15%)"
+            },
+            {
+              "title": "Flume - Never Be Like You (Instrumental)",
+              "note": "600루멘 야간 빔샷·UV·RGB 5in1 전환 구간에 임팩트를 더하는 일렉트로닉 신스"
+            },
+            {
+              "title": "Nujabes - Feather (Instrumental)",
+              "note": "캠핑·야간 산책·백팩 착용 컷에 세련된 감성을 채워주는 3040 남성 선호 재즈힙합"
+            },
+            {
+              "title": "Fred again.. - Delilah (pull me out of this) [Instrumental]",
+              "note": "글로벌 숏폼 가젯·기어 리뷰에서 완주율이 높은 업템포 하우스 리듬"
+            },
+            {
+              "title": "ODESZA - A Moment Apart (Instrumental)",
+              "note": "물속 IPX6 방수·USB-C 충전 등 디테일 샷을 영화처럼 끌어올리는 시네마틱 비트"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n밤에 차 트렁크 뒤지거나 캠핑 가서 손전등 입에 물고 작업해 보신 적 있죠? 양손이 묶여서 진짜 불편하더라고요.\n\n손가락만한데 600루멘에 UV·RGB까지 5가지 불빛이 되고, 모자 챙이나 철판에 착 붙으니까 양손이 완전히 자유로워지는 거 있죠? ✨\n\n차나 가방에 하나 챙겨두면 든든한 미니 라이트 찾으시면 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "와이프가 또 이상한 장난감 샀냐고 구박하다가 밤에 산책 나갈 때 제일 먼저 뺏어갔네요 😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "손가락만한데 기능이 무려 5가지인 EDC 클립 라이트 👀\n600루멘 밤길 빔샷에 UV 자외선, RGB, 자석+클립, IPX6 방수까지 한 번에 끝 ✨\n\n#EDC #미니랜턴 #캠핑용품 #남자템 #신박한템"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "정보 궁금하신 분들은 프로필 링크에서 '115번' 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "손가락만한데 기능이 무려 5가지인 초소형 EDC 클립 라이트 👀\n\n600루멘 초강력 밝기에 옆면 다이얼만 딸깍 돌리면 UV 자외선·RGB 컬러까지 전환되고, 강력 클립+자석으로 모자·가방·차 보닛 어디든 붙여서 양손이 자유로워져요 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 바로 확인하세요!"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 5in1 초소형 EDC 클립 라이트 (115번)\n🔗 https://tolog.kr/loden/115/"
+                }
+              ]
+            },
+            {
+              "id": "naver",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 제목 · 본문",
+                  "text": "손가락만한데 기능이 5가지? 초소형 EDC 클립 라이트 👀\n\n600루멘 밝기 + UV 자외선 + RGB + 강력 클립·자석 + IPX6 방수 + USB-C 최대 144시간!\n차량 비상용·캠핑·야간 산책할 때 양손이 자유로워지는 필수 미니 랜턴입니다.\n\n#EDC #미니랜턴 #캠핑랜턴 #클립라이트 #차량용품"
+                },
+                {
+                  "label": "네이버 클립 고정 댓글",
+                  "text": "✨ 115번 제품 정보 👉 https://tolog.kr/loden/115/"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목",
+                  "text": "손가락만한데 기능이 5가지인 초소형 클립 라이트 👀"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명",
+                  "text": "600루멘 초강력 밝기에 UV 자외선, RGB 컬러, 강력 클립+자석, IPX6 방수, USB-C 최대 144시간까지 담은 5in1 초소형 EDC 클립 라이트입니다.\n\n✨ 115번 최저가 정보: https://tolog.kr/loden/115/\n\n#EDC #미니랜턴 #캠핑용품 #클립라이트 #남자템 #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글",
+                  "text": "✨ 115번 제품 최저가 바로가기 👉 https://tolog.kr/loden/115/"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "114_seiko_square_watch",
           "episode_title": "114번 — 30만 원대 명품감성 스퀘어 시계",
