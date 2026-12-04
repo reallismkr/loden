@@ -1,0 +1,1197 @@
+{
+  "schema_version": "2.0",
+  "updated_at": "2026-12-04 11:33 KST",
+  "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
+  "channels": [
+    {
+      "id": "01_realism",
+      "name": "리얼리즘",
+      "handle": "@realism_kr",
+      "avatar": "./avatars/realism.webp",
+      "mono": "리",
+      "color": "#1e3a8a",
+      "dm_tools": [
+        {
+          "name": "Zorcha",
+          "url": "https://zorcha.com/"
+        }
+      ],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1eMLOGUwMSIUH0MTAZc6LZUeLm3AY5ewk",
+      "episodes": [
+        {
+          "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
+          "episode_title": "2M_05 — 외신 ‘마하 15, TNT 2.4톤’ 한국 극초음속 미사일 × 현무-5 결합 (세라믹 미니 온풍기)",
+          "updated_at": "2026-12-03",
+          "folder_url": "https://drive.google.com/drive/folders/1IuJI_IKs-AQ9_28SMYN5nTZFB4CJYCJ8",
+          "schedule_note": "권장 예약: 오늘 20:00 KST (트랙 C 2분 다큐 정규 슬롯) · 유튜브 제품태그 ID: 2354418566 · Tolog 순번: 리얼6 (https://tolog.kr/realism/6/)",
+          "videos": [
+            {
+              "name": "리얼리즘 2분쇼츠 1203.mp4",
+              "sizeMB": 142.16,
+              "viewUrl": "https://drive.google.com/file/d/1-WCW5mK9jnpqi2WMFfPAmM__qOcmygwL/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1-WCW5mK9jnpqi2WMFfPAmM__qOcmygwL"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 최종 배너 100% 싱크)",
+                  "note": "외신 마하 15 + 현무-5 결합 훅",
+                  "text": "외신 '마하 15, TNT 2.4톤' 경악…한국 극초음속 미사일 현무-5 결합하면 벌어지는 일ㄷㄷ"
+                },
+                {
+                  "label": "제목 2안 (도발·호기심 오픈루프)",
+                  "note": "엔진 없는 활공체 반전 훅",
+                  "text": "엔진도 없는데 마하 15? 괴물 현무-5에 한국이 얹어버린 극비 무기ㄷㄷ"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 외부 URL 금지)",
+                  "text": "지난 10월 8일, 충남 태안 안흥시험장 해상 바지선에서 처음 공개된 국산 극초음속 활공비행체(HGV)!\n첫 실전 시험부터 로켓 분리, 마하 5 이상 초고속 활공, 공중 S자 변칙 기동, 정밀 탄착까지 단 한 번에 통과하자 미국 군사매체 '더 워존' 등 외신들이 일제히 경악했습니다.\n\n8톤 벙커버스터 탄두를 싣는 괴물 로켓 '현무-5'에 1톤짜리 국산 활공체를 얹어 2단 분리하면 물리적으로 초속 4.5km, 최대 마하 15까지 치솟고 순수 충돌만으로 K9 자주포 155mm 포탄 약 350발과 맞먹는 TNT 2.4톤급 파괴력이 터지는데요.\n\n엔진 없는 글라이더가 어떻게 3,000도 플라즈마 불벽을 버티며 방향까지 꺾는지, 그리고 12월 책상 밑 시린 발까지 3초 만에 잡아주는 세라믹 미니 온풍기까지 영상에서 바로 확인해 보세요!\n\n※ 본 영상에는 유튜브 쇼핑 제휴 상품이 포함되어 있으며, 구매 시 일정액의 수수료를 제공받을 수 있습니다.\n\n#극초음속미사일 #현무5 #K방산 #국방과학연구소 #밀리터리 #방산 #리얼리즘 #Shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 절대 금지!)",
+                  "note": "토론 유도 + 공식 제품 스티커 안내",
+                  "text": "폭약 0g 순수 충돌만으로 K9 155mm 포탄 350발 위력이라니, 현무-5 × 국산 극초음속 활공체 조합 여러분은 어떻게 보시나요? 👇\n\n영상 후반부에 소개된 3초 순간발열 세라믹 미니 온풍기는 화면 왼쪽 아래 [제품 보기] 버튼에서 바로 확인하실 수 있습니다!"
+                },
+                {
+                  "label": "유튜브 스튜디오 제품 태그용 상품 ID (복붙용)",
+                  "note": "판매자: 쿠팡 선택 후 상품 ID 붙여넣기",
+                  "text": "2354418566"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "극초음속미사일,현무5,국산극초음속활공체,HGV,마하15,K방산,국방과학연구소,안흥시험장,K9자주포,더워존,밀리터리,한국군사력,세라믹온풍기,미니온풍기,리얼리즘"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (대가성 문구 포함)",
+                  "text": "외신 ‘마하 15, TNT 2.4톤’ 경악… 한국 극초음속 미사일의 진짜 비밀ㄷㄷ\n\n지난 10월 8일 안흥시험장에서 첫 공개 시험을 원샷 통과한 국산 극초음속 활공비행체(HGV)!\n이미 실전 배치된 괴물 로켓 ‘현무-5’에서 8톤 탄두를 빼고 1톤 활공체로 머리만 갈아 끼우면?\n\n✔️ 2단 분리 시 초속 4.5km, 물리적 최대 마하 15 도달\n✔️ 폭약 0g 순수 충돌만으로 TNT 2.4톤급 (K9 155mm 포탄 약 350발 동시 폭발 위력)\n✔️ 자체 엔진 없는 글라이더 방식 + 3,000도 플라즈마 내열·S자 변칙 기동 원샷 입증\n\n여러분은 현무-5 × 국산 극초음속 활공체 조합, 동북아 판도를 바꿀 게임체인저라고 보시나요? 댓글로 의견 남겨주세요!\n\n#극초음속미사일 #현무5 #K방산 #밀리터리 #한국군사력 #리얼리즘\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                },
+                {
+                  "label": "페이스북 고정 댓글 (초간결 2줄 · 리얼6)",
+                  "text": "예열 없이 3초 만에 열풍 + 좌우 회전·전도 자동 차단까지 챙긴 세라믹 미니 온풍기🔥\n👇 🔗 https://tolog.kr/realism/6/"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (배너 싱크 + '나도' DM 유도)",
+                  "text": "외신 ‘마하 15, TNT 2.4톤’ 경악… 한국 극초음속 미사일이 현무-5와 만나면 벌어지는 일ㄷㄷ\n\n첫 실전 시험부터 로켓 분리·마하 5+ 활공·공중 S자 변칙기동·정밀 탄착까지 단 한 번에 원샷 통과!\n8톤 탄두 대신 1톤 활공체를 현무-5에 얹으면 물리적 최대 마하 15, 폭약 없이도 K9 포탄 350발이 한 점에 터지는 파괴력이 나옵니다.\n\n3,000도 불벽은 한국이 잡았는데 12월 책상 밑 시린 발은 아직 못 잡으셨다면?\n영상 속 3초 순간발열 세라믹 미니 온풍기 정보는 댓글에 '나도' 남겨주시면 바로 DM으로 보내드릴게요⚡"
+                },
+                {
+                  "label": "인스타그램 고정 댓글 (확정 템플릿 · 키워드 '나도')",
+                  "text": "제품 정보 궁금하시면 댓글에 나도 남겨주세요!\n바로 DM으로 보내드릴게요⚡\n(DM이 안 보이시면 '메시지 요청함' 한 번 확인해 주세요!)"
+                },
+                {
+                  "label": "Zorcha 자동 DM 문구 (확정 4줄 · 무스포 별칭)",
+                  "note": "Zorcha 키워드 '나도' 설정용",
+                  "text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 3초 순간발열 세라믹 미니 온풍기\n🔗 https://tolog.kr/realism/6/"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (초단문 + 검색 SEO · 외부 URL 금지)",
+                  "text": "외신 ‘마하 15, TNT 2.4톤’ 경악ㄷㄷ 한국 극초음속 활공체 + 현무-5 결합하면 벌어지는 일! 3,000도 불벽 버티는 K방산 클래스🔥\n\n#극초음속미사일 #현무5 #K방산 #밀리터리 #국방 #리얼리즘"
+                },
+                {
+                  "label": "틱톡 · 네이버 클립 고정 댓글 (외부 URL 금지)",
+                  "text": "폭약 없이 순수 충돌만으로 K9 155mm 포탄 350발 위력ㄷㄷ 현무-5 × 극초음속 활공체 조합, 여러분 생각은 어떠신가요?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02_kimdaehan",
+      "name": "건축천재 김대한",
+      "handle": "@archgenius_kr",
+      "avatar": "./avatars/kimdaehan.webp",
+      "mono": "김",
+      "color": "#0369a1",
+      "dm_tools": [],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1sH5YGVntLqW7Z4LdKwAhbKrNCvxQf5bi",
+      "episodes": [
+        {
+          "episode_id": "20261203_06_UAE_바라카_원전",
+          "episode_title": "6호 — UAE 바라카 원전 (프랑스 1기 17년 vs 한국 50도 사막 12년 4기)",
+          "updated_at": "2026-12-03",
+          "folder_url": "https://drive.google.com/drive/folders/13ndTheySzi3wQGD7i12z7djbPiJJF9Ta",
+          "schedule_note": "권장 예약: 내일 2026-12-04 (금) 18:00 ~ 18:30 KST (직전 5호 업로드 후 48시간 쿨다운 충족 + 금요일 저녁 40~60대 골든타임)",
+          "thumbnail_guide": "1순위: 00:00.5 (🇫🇷 '17년 1기' 미완성 공사판 vs 🇰🇷 '12년 4기' 황금 사막 바라카 4기 + 4괘 태극기 정면 대결 · 최강 CTR) · 2순위: 00:17.5 (끓어오르는 붉은 바다 + 3D 온도계 + '바닷물 35°C') · 3순위: 00:58.2 ('1.2m 방호 돔' X-Ray 철근 + 800km/h 여객기 충돌 시뮬레이션) · 4순위: 01:32.8 (황금 노을 바라카 4기 + 만세 마네킹 3구 + 태극기 '바라카 원전 X 대한민국' · 인스타/페북 커버 최강)",
+          "videos": [
+            {
+              "name": "김대한_6호_UAE_바라카_원전.mp4",
+              "sizeMB": 110.78,
+              "viewUrl": "https://drive.google.com/file/d/10CFgtRZi85m--Xv3a3Q5EPBeCl0XQovQ/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=10CFgtRZi85m--Xv3a3Q5EPBeCl0XQovQ"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 한·불 기간 대결 + 썸네일 0.2초 직관 싱크)",
+                  "note": "00:00.5 분할 대결 썸네일과 완벽 싱크",
+                  "text": "프랑스는 17년 걸려 1기 지은 원전, 한국이 50도 사막에 12년 만에 4기 세운 미친 비결"
+                },
+                {
+                  "label": "제목 2안 (수출 0건 → 3개국 올킬 + 최고액권 지폐 등재 반전형)",
+                  "note": "국뽕·호기심 극대화형",
+                  "text": "수출 0건이던 한국이 프랑스·미국·일본을 올킬하고 현지 최고액권 지폐에 새긴 괴물 원전"
+                },
+                {
+                  "label": "제목 3안 (35도 끓는 바다 + 50도 모래폭풍 공학 직격형)",
+                  "note": "극한 공학 클릭률 특화형",
+                  "text": "바닷물 35도·50도 모래폭풍 사막에 원전 4기를 꽂아 넣은 한국 기술력"
+                },
+                {
+                  "label": "유튜브 설명란 본문",
+                  "text": "원전 종주국 프랑스가 자국에서 원전 딱 1기 짓는 데 17년이나 질질 끌며 예산이 4배 폭증할 때,\n대한민국 팀 코리아는 50도 사막 한복판에 단 12년 만에 초대형 원전 4기를 통째로 완성했습니다.\n\n2009년, 해외 원전 수출 경험이 단 한 번도 없던 한국이 프랑스와 미국, 일본 3개국 연합군을 단번에 꺾고 20조 원짜리 UAE 바라카 원전을 따내자 전 세계가 경악했습니다.\n\n하지만 현장은 말 그대로 극한이었습니다.\n원전은 차가운 바닷물로 열을 식혀야 하는데 페르시아만 여름 바닷물 온도만 35도를 넘겼고, 기존 설계를 쓰자니 과열될 판, 출력을 낮추자니 효율이 무너질 환장할 딜레마였죠.\n\n이에 한국 기술진은 상식을 완전히 뒤엎었습니다.\n초대형 해수 취수관과 냉각 펌프 용량을 대폭 키우고, 열교환기까지 사막 전용으로 전면 개조해 버린 겁니다.\n여기에 50도 사막을 휩쓰는 미세 모래폭풍은 공조 설비 특수 다중 밀폐 필터로 모래 한 톨도 못 들어오게 차단했고, 원자로 외벽은 대형 여객기가 시속 800km로 충돌해도 끄떡없는 1.2m 초고강도 콘크리트 돔으로 감쌌습니다.\n\n사막 맞춤 설계 변경만 1,000건이 넘었지만 한국 특유의 표준 공정 관리로 전 세계 어느 나라보다 빠르게 공사를 끝냈고,\n결국 2024년 4기 전원을 가동해 UAE 전체 전력의 25%를 책임지며 현지 최고액권 1,000디르함 지폐 뒷면에까지 새겨졌습니다.\n\n※ 본 영상은 실제 토목·원자력 공학 원리와 시공 기록을 바탕으로 제작된 3D 시각화 영상입니다.\n\n#바라카원전 #한국원전 #팀코리아 #프랑스원전 #APR1400 #대한민국기술력 #원자력발전소 #현대건설 #삼성물산 #건축천재김대한 #쇼츠"
+                },
+                {
+                  "label": "유튜브 고정 댓글",
+                  "note": "40~60대 공감·댓글 폭발 유도용",
+                  "text": "원전 종주국 프랑스는 자국에서 1기 짓는 데 17년 걸리고 예산이 4배나 폭증했지만,\n대한민국 팀 코리아는 50도 사막과 35도 끓는 바다를 뚫고 12년 만에 4기 전원을 가동시켜 UAE 최고액권 지폐에까지 이름을 올렸습니다 🇰🇷⚡\n\n역시 국가번호 82의 나라, 빠른 한국 바른 한국!\n사막 한복판에서 기적을 써 내려간 우리 대한민국 기술자분들께 따뜻한 응원의 한마디 남겨주세요!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "바라카원전,UAE원전,한국원전,팀코리아,프랑스원전,플라망빌,APR1400,대한민국기술력,원자력발전소,현대건설,삼성물산,두산에너빌리티,1000디르함,건축천재김대한,토목공학,건축공학,쇼츠"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (50~60대 공감·공유 최적화)",
+                  "text": "원전 종주국 프랑스는 자국에서 원전 딱 1기 짓는 데 17년이나 끌고 예산도 4배나 폭증했는데,\n우리 한국 기술자들은 50도 사막 한복판에 어떻게 12년 만에 원전 4기를 통째로 완성했을까요? 🇰🇷⚡\n\n바닷물 온도만 35도가 넘는 페르시아만에서는 해수 취수관과 냉각 펌프, 열교환기까지 사막 전용으로 싹 다 개조했고,\n50도 사막을 덮치는 모래폭풍은 특수 다중 밀폐 필터로 모래 한 톨도 못 들어오게 막아냈습니다.\n여기에 대형 여객기가 시속 800km로 부딪혀도 끄떡없는 1.2m 초고강도 콘크리트 돔까지 씌웠죠.\n\n1,000건 넘는 설계 변경을 뚫고 전 세계 어느 나라보다 빠르게 완공된 바라카 원전은\n지금 아랍에미리트 전체 전력의 25%를 책임지며 현지 최고액권 1,000디르함 지폐에까지 영원히 새겨졌습니다.\n\n역시 국가번호 82의 나라, 빠른 한국 바른 한국!\n50도 사막에서 대한민국의 자부심을 세워낸 자랑스러운 기술자분들께 댓글로 뜨거운 박수 한마디 남겨주세요!\n\n#바라카원전 #대한민국 #한국기술력 #팀코리아 #자랑스러운한국 #원자력 #현대건설 #삼성물산 #건축천재김대한"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문",
+                  "text": "프랑스는 1기 짓는 데 17년 걸린 원전을, 한국은 50도 사막에 12년 만에 4기나 꽂아 넣었습니다 🇰🇷⚡\n\n2009년 해외 원전 수출 경험 0건이던 한국이 프랑스·미국·일본 3개국을 올킬하고 따낸 20조 원 UAE 바라카 원전.\n\n하지만 35도 끓는 바닷물과 50도 모래폭풍 앞에서는 기존 설계가 통하지 않았죠.\n팀 코리아는 상식을 완전히 뒤엎었습니다.\n1️⃣ 초대형 해수 취수관·냉각 펌프 증설 + 열교환기 사막 전용 전면 개조\n2️⃣ 공조 설비 특수 다중 밀폐 필터로 미세 모래 한 톨까지 원천 차단\n3️⃣ 시속 800km 대형 여객기 충돌도 버티는 1.2m 초고강도 콘크리트 방호 돔\n4️⃣ 1,000건이 넘는 사막 맞춤 설계 변경을 뚫고 전 세계 최고 속도 완공\n\n결국 2024년 4기 전원 가동으로 UAE 전체 전력의 25%를 책임지며, 현지 최고액권 1,000디르함 지폐에까지 새겨졌습니다.\n\n국가번호 82의 나라, 빠른 한국 바른 한국 진짜 소름 돋지 않나요? 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 / 네이버 클립 본문 (짧은 2줄 훅 + SEO 해시태그)",
+                  "text": "프랑스는 17년 걸려 1기 지은 원전, 한국은 50도 사막에 12년 만에 4기 꽂아 넣은 이유 🇰🇷⚡\n35도 끓는 바다+50도 모래폭풍 다 뚫고 UAE 최고액권 지폐에까지 새겨진 팀 코리아 저력 ㄷㄷ\n\n#바라카원전 #한국원전 #팀코리아 #대한민국기술력 #프랑스원전 #건축 #공학 #지식 #쇼츠 #건축천재김대한"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03_danmen_jp",
+      "name": "断面と理 (일본)",
+      "handle": "@danmen_kotowari",
+      "avatar": "./avatars/danmen_jp.webp",
+      "mono": "断",
+      "color": "#475569",
+      "dm_tools": [],
+      "drive_folder_url": "https://drive.google.com/drive/folders/10WB9EvcPF_f2oHK9RxQqLWfzu5RwpH7f",
+      "episodes": [
+        {
+          "episode_id": "EP01_Horyuji_Shinbashira",
+          "episode_title": "EP01 — 호류지 오중탑 심주(心柱)",
+          "updated_at": "2026-12-03",
+          "folder_url": "https://drive.google.com/drive/folders/1JDVv2KhouL3E90AusCsnEopN50F_H5Cx",
+          "schedule_note": "권장 예약: 19:00 (한국/일본 동일) · 썸네일 추천: 2번(1,300年×634m) 또는 5번(심주 단면)",
+          "videos": [
+            {
+              "name": "EP01_JP_Horyuji_Shinbashira_720p.mp4",
+              "sizeMB": 54.3,
+              "viewUrl": "https://drive.google.com/file/d/1BUm463kmkrG3bEdm_8oD2kBN6o3BnnLF/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1BUm463kmkrG3bEdm_8oD2kBN6o3BnnLF"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 숫자/호기심 훅)",
+                  "note": "1,300년간 대지진에 한 번도 무너지지 않은 목조 탑의 비밀",
+                  "text": "1,300年間、大地震で一度も倒れていない木造の塔の秘密"
+                },
+                {
+                  "label": "제목 2안 (도쿄 스카이트리 대중성 훅)",
+                  "note": "도쿄 스카이트리가 모방한, 1,300년 전의 목조 구조",
+                  "text": "東京スカイツリーが真似た、1,300年前の木造構造"
+                },
+                {
+                  "label": "유튜브 본문 (説明欄 · 해시태그 포함)",
+                  "text": "1,300年間、大地震で一度も倒壊した記録がない木造建築――奈良・法隆寺の五重塔。\n鉄骨を一切使わず、高さ約32mの塔がなぜ崩れないのか。その内部構造を3D断面で紐解きます。\n\n【この構造の仕組み】\n・5つの層を固定せず重ね、各層が独立して揺れる「柔構造」\n・中心を貫き、外側とつながっていない独立柱「心柱（しんばしら）」\n・塔と心柱が逆方向に揺れることで、地震エネルギーを相殺する制振原理\n\nこの1,300年前の原理は、高さ634mの東京スカイツリーにも「心柱制振」として応用され、地震の揺れを最大50%抑えています。\n\n――\n断面と理｜建築と工学の仕組みを、3D断面で静かに解き明かすチャンネルです。\n次回も日常や歴史に隠れた構造の理をお届けします。\n\n#建築 #五重塔 #心柱 #東京スカイツリー #耐震構造 #断面と理 #Shorts"
+                },
+                {
+                  "label": "고정 댓글 1안 (추천 · 공학 보충 팩트 + 질문)",
+                  "note": "스카이트리 RC 심주·오일댐퍼 보충 + 선택 질문",
+                  "text": "補足ですが、東京スカイツリーの心柱は鉄筋コンクリート製で、外側の鉄骨とオイルダンパーで緩やかにつながれています。\nもし大地震が起きたとき、最新技術と1,300年前の知恵、あなたはどちらを信じますか？\n\nまた「この建物や構造も断面で見てみたい」というリクエストがあれば、ぜひコメントで教えてください。"
+                },
+                {
+                  "label": "고정 댓글 2안 (심플 질문형)",
+                  "text": "最新技術と1,300年前の知恵――もし大地震が来たら、あなたはどちらを信じますか？\n次に断面で解剖してほしい日本の建築や構造があれば、コメントで教えてください。"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "法隆寺,五重塔,心柱,心柱制振,東京スカイツリー,耐震構造,柔構造,日本建築,木造建築,建築工学,3D断面,雑学,科学と技術,断面と理"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "릴스 본문 (저장 유도 + 해시태그 10개)",
+                  "text": "1,300年間、大地震で一度も倒れていない木造の塔の秘密。\n\n鉄骨も釘も使わず、高さ32mの法隆寺五重塔がなぜ崩れないのか。\n答えは「固めない」ことと、中心を貫く独立柱「心柱（しんばしら）」にありました。\n\n・5層を積み木のように重ね、各層が独立して揺れる柔構造\n・外側の塔とつながっていない心柱が、逆方向に揺れて衝撃を相殺\n・この原理は634mの東京スカイツリーにも応用され、揺れを最大50%抑制\n\nあとで見返したい方は、保存しておいてください。\n\n#建築 #日本建築 #五重塔 #法隆寺 #心柱 #東京スカイツリー #耐震構造 #建築デザイン #工学 #断面と理"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "もし大地震が来たとき、最新技術と1,300年前の知恵、どちらを信じますか？\n次に断面で見てみたい建築があればコメントで教えてください。"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "1,300年間、大地震で一度も倒れていない木造の塔をご存じですか？\n\n鉄骨を一切使わず、高さ約32mの法隆寺五重塔が崩れない理由は「固めない柔構造」と、中心を貫く独立柱「心柱（しんばしら）」にありました。\nこの1,300年前の知恵は、高さ634mの東京スカイツリーにも応用され、地震の揺れを最大50%抑えています。\n\nもし大地震が起きたとき、最新技術と1,300年前の知恵、あなたはどちらを信じますか？\n\n#建築 #五重塔 #心柱 #東京スカイツリー #断面と理"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "補足ですが、東京スカイツリーの心柱は鉄筋コンクリート製で、外側の鉄骨とオイルダンパーで緩やかにつながれています。\n次に断面で見てみたい建築や構造があれば、ぜひコメントで教えてください。"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (짧은 2줄 + 해시태그 6개)",
+                  "text": "1,300年間、大地震で一度も倒れていない木造の塔。\n東京スカイツリーにも受け継がれた「心柱」の仕組みを3D断面で解説。\n\n#建築 #五重塔 #東京スカイツリー #雑学 #耐震構造 #断面と理"
+                },
+                {
+                  "label": "틱톡 · 네이버 클립 고정 댓글",
+                  "text": "最新技術 vs 1,300年前の知恵。大地震のとき、あなたはどちらを信じますか？\n次に断面で解剖してほしい建物も募集中です。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_why_engineers",
+      "name": "Why Engineers",
+      "handle": "@WhyEngineers",
+      "avatar": "./avatars/why_engineers.webp",
+      "mono": "WE",
+      "color": "#0f172a",
+      "dm_tools": [],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
+      "episodes": [
+        {
+          "episode_id": "EP01_Taipei101_Damper",
+          "episode_title": "EP01 — Taipei 101: 660-Ton Golden Wrecking Ball (TMD)",
+          "updated_at": "2026-12-03",
+          "folder_url": "https://drive.google.com/drive/folders/1HX6pYkPVxjmrJ-lSEk4H7xPLp-_qzA8N",
+          "schedule_note": "미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:04 (맑은 낮 외벽 해부 + 거대 황금 구슬 + 상단 '660 TONS' 3D 타이틀) · 2순위: 01:01 (폭풍+지진 동시 강타 + 'CAT 5 + MAG 9.0') · 3순위: 00:34.5 (파랑 바람 vs 황금 구슬 반대 스윙 X-Ray)",
+          "videos": [
+            {
+              "name": "EP01_Taipei101_Damper_v2_720p_v2.mp4",
+              "sizeMB": 76.98,
+              "viewUrl": "https://drive.google.com/file/d/1vDUXeIIFeFDYQ7lilvUDLosa7Sj1vllw/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1vDUXeIIFeFDYQ7lilvUDLosa7Sj1vllw"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "왜 이 초고층 빌딩 안에 660톤짜리 황금 구슬이 매달려 있을까?",
+                  "text": "Why Is There a 660-Ton Golden Ball Inside This Skyscraper?"
+                },
+                {
+                  "label": "제목 2안 (극한 공학·타이베이 101 명시형)",
+                  "note": "태풍으로부터 타이베이 101을 지키는 660톤 강철 구슬",
+                  "text": "The 660-Ton Steel Ball That Saves Taipei 101 From Typhoons"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Rising 1,667 feet in the heart of typhoon territory, Taipei 101 hides a massive secret between its 87th and 92nd floors: a 660-ton golden steel pendulum.\n\nHow this Tuned Mass Damper (TMD) works:\n• Built from 41 thick welded steel plates suspended by 8 massive steel cables\n• Swings opposite to the wind to cancel out up to 40% of the tower's sway\n• Caught by 8 giant hydraulic pistons that absorb the kinetic shock and bleed it off as heat\n• During Typhoon Soudelor in 2015, it swung over 3.3 feet wide — setting a world record\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #architecture #taipei101 #skyscraper #structuralengineering #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "카테고리 5 태풍 + 규모 9.0 대지진 동시 강타 시나리오 토론 + 다음 해부 요청",
+                  "text": "Be honest: if a Category 5 typhoon AND a Magnitude 9.0 earthquake hit at the exact same second, would you trust this 660-ton golden ball — or are you taking the stairs? 👇\n\nDrop the next mega-structure you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "Taipei 101,tuned mass damper,660 ton golden ball,skyscraper engineering,structural engineering,civil engineering,architecture,how skyscrapers survive typhoons,earthquake proof building,3D engineering animation,mega structures,Why Engineers,hydraulic damper,typhoon Soudelor,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why did engineers hang a 660-ton golden wrecking ball inside one of the tallest skyscrapers on Earth?\n\nHidden between the 87th and 92nd floors of Taipei 101, this giant steel pendulum swings in the exact opposite direction of violent typhoon winds — cutting the building's sway by up to 40%.\n\nAnd to keep the 660-ton monster from smashing through the concrete walls, 8 massive hydraulic pistons catch the shock and turn all that energy into heat.\n\nIf a Category 5 typhoon and a Magnitude 9.0 earthquake hit at the same time, would you stay on the 90th floor? 👇\n\n#engineering #architecture #taipei101 #skyscraper #civilengineering #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: during Typhoon Soudelor in 2015, this 660-ton sphere actually swung over 3.3 feet (1 meter) wide while tourists watched from the observation deck. What building should we dissect next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (저장 유도 · 깔끔한 공학 요약)",
+                  "text": "Why is there a 660-ton golden ball hanging inside Taipei 101?\n\nRising 1,667 feet in a typhoon zone, the top floors would whip like a fishing rod without it.\n\n• 41 welded steel plates hung by 8 massive cables (87F–92F)\n• Inertia pulls the sphere opposite the wind, cutting sway by 40%\n• 8 giant hydraulic pistons absorb the shock and release it as heat\n\nSave this for your next engineering rabbit hole."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Category 5 typhoon + Magnitude 9.0 earthquake at the same time — does the 660-ton golden ball still hold? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 바이럴 해시태그)",
+                  "text": "Why engineers hung a 660-ton golden wrecking ball inside a 1,667-foot skyscraper 🤯\n\n#engineering #architecture #taipei101 #skyscraper #3danimation #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Cat 5 typhoon + Mag 9.0 earthquake at the exact same time — would you trust this 660-ton ball? 👇"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05_loden",
+      "name": "로덴스튜디오",
+      "handle": "@loden.studios",
+      "avatar": "./avatars/loden.webp",
+      "mono": "로",
+      "color": "#334155",
+      "dm_tools": [
+        {
+          "name": "InstantDM",
+          "url": "https://app.instantdm.com/ig"
+        },
+        {
+          "name": "Zorcha",
+          "url": "https://zorcha.com/"
+        }
+      ],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
+      "episodes": [
+        {
+          "episode_id": "112_tnf_sherpa_padding",
+          "episode_title": "112번 — 노스페이스 뽀글이 구스패딩",
+          "updated_at": "2026-12-03",
+          "folder_url": "https://drive.google.com/drive/folders/1_RzVX4z_XDJzCuR0BEx3Me-3wJZ4NIIP",
+          "schedule_note": "권장 업로드: 평일 점심 12:00~13:00 / 밤 20:30~22:00 · 연결 링크: https://tolog.kr/loden/112/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "videos": [
+            {
+              "name": "로덴스튜디오_112_노스페이스_뽀글이_구스패딩.mp4",
+              "sizeMB": 23.8,
+              "viewUrl": "https://drive.google.com/file/d/1SGYGWGvlNjjfQAZTYD-2LkUIF18dqtiT/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1SGYGWGvlNjjfQAZTYD-2LkUIF18dqtiT",
+              "directUrl": "./media/05_loden_112_tnf_sherpa_padding.mp4",
+              "filename": "로덴스튜디오_112_노스페이스_뽀글이_구스패딩(1).mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "Nujabes - Feather (Instrumental)",
+              "note": "겨울 스트릿·룩북 릴스에 찰떡인 감성 재즈힙합 비트 (내레이션 간섭 0%, Mix 12~15%)"
+            },
+            {
+              "title": "beabadoobee - Glue Song (Sped Up / Instrumental)",
+              "note": "겨울 커플·와이프 선물 스토리텔링 무드를 부드럽게 살리는 릴스 인기곡"
+            },
+            {
+              "title": "Fred again.. - Delilah (pull me out of this) Instrumental",
+              "note": "트렌디한 패션 아우터 착샷 전환 템포에 잘 붙는 세련된 UK 개러지 그루브"
+            },
+            {
+              "title": "Peder B. Helland - Winter Morning",
+              "note": "포근한 양털 플리스·겨울 감성을 강조하는 깔끔한 어쿠스틱 배경음"
+            },
+            {
+              "title": "Joakim Karud - Classic",
+              "note": "패션·라이프스타일 추천템 릴스에서 이탈률을 낮추는 경쾌한 시티 칠합 비트"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 태그 생략)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n매장 갈 때마다 사이즈 품절이라 눈앞에서 놓치던 노스페이스 뽀글이 패딩 드디어 찾았어요 😅\n\n흔한 기본 패딩은 남들 너무 많이 입고 다녀서 작년 내내 구경만 하다 못 샀는데, 우연히 재고 있는 곳 찾아서 바로 주문해 줬더니 와이프가 엄청 좋아하더라고요 ✨\n\n심지어 매장보다 저렴하고 무게도 가벼워서 요즘 이것만 입고 다니는 거 있죠?\n\n찾느라 좀 걸렸는데 정보 필요하신 분은 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "올겨울엔 다 똑같은 검은 기본 패딩 말고 남들 시선 뺏는 뽀글이 가시죠... 🙋‍♂️\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문",
+                  "text": "매장 갈 때마다 품절이던 노스페이스 뽀글이 패딩, 드디어 재고 찾았습니다 👀\n매장보다 저렴하고 가벼워서 올겨울 교복 확정 ✨\n\n#겨울패딩 #노스페이스 #뽀글이패딩 #겨울코디 #남자패딩 #여자패딩"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "정보 궁금하신 분들은 프로필 링크에서 '112번' 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "매장 갈 때마다 품절이라 작년 내내 구경만 하던 노스페이스 뽀글이 패딩 😅\n\n흔한 기본 패딩 대신 가볍고 포근하게 입기 딱 좋아서 와이프 선물해 줬더니 요즘 이것만 입고 다닙니다 ✨\n\n최저가 정보는 첫 번째 댓글에 남겨뒀어요 👇"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (직행 링크)",
+                  "text": "✨ 노스페이스 뽀글이 패딩 최저가 확인하기\n🔗 https://tolog.kr/loden/112/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 제목 · 본문",
+                  "text": "매장 갈 때마다 품절이던 노스페이스 뽀글이 패딩 드디어 찾았어요! 가볍고 포근해서 한겨울 데일리 아우터로 딱입니다.\n\n#노스페이스 #뽀글이패딩 #겨울아우터 #겨울패딩추천 #데일리룩"
+                },
+                {
+                  "label": "네이버 클립 고정 댓글",
+                  "text": "✨ 제품 정보 바로 보기 👉 https://tolog.kr/loden/112/"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목",
+                  "text": "매장 갈 때마다 품절이던 노스페이스 뽀글이 패딩, 드디어 찾았습니다"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명",
+                  "text": "흔한 기본 패딩 대신 남들 다 쳐다보는 노스페이스 뽀글이 패딩!\n매장보다 저렴하고 가벼워서 한겨울 데일리 아우터로 추천합니다.\n\n✨ 제품 정보 바로 보기\n🔗 https://tolog.kr/loden/112/\n\n#노스페이스 #뽀글이패딩 #겨울패딩 #겨울코디 #Shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글",
+                  "text": "✨ 영상 속 노스페이스 뽀글이 패딩 최저가 확인하기\n🔗 https://tolog.kr/loden/112/"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "노스페이스,뽀글이패딩,쉐르파패딩,겨울패딩추천,남자겨울코디,여자겨울코디,겨울아우터,로덴스튜디오"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "113_Car_Wash_Detailer",
+          "episode_title": "113번 — 찌든떼·유리막 세차 디테일러",
+          "updated_at": "2026-12-03",
+          "schedule_note": "연결 링크: https://tolog.kr/loden/113/ · 자동 DM: InstantDM All comments (스토리 All DMs)",
+          "videos": [
+            {
+              "name": "로덴스튜디오_113_찌든떼_유리막_세차디테일러.mp4",
+              "directUrl": "./media/05_loden_113_Car_Wash_Detailer.mp4",
+              "filename": "로덴스튜디오_113_찌든떼_유리막_세차디테일러.mp4",
+              "sizeMB": 18.56
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "grgr_playlist - Run Run Run",
+              "note": "세차·차량 쾌감템 경쾌한 루프 · Mix 볼륨 12~15%"
+            },
+            {
+              "title": "Anna Graceman, TLN - Lemonade",
+              "note": "깔끔·시원한 전후 비교 톤 · Mix 볼륨 12~15%"
+            },
+            {
+              "title": "Mimi Chill Music - A Good Day Humming",
+              "note": "내레이션 방해 없는 부드러운 배경음 · Mix 볼륨 12~15%"
+            },
+            {
+              "title": "Lofi Fruits Music - Chill Drive",
+              "note": "자동차·남성 라이프스타일 릴스 최근 바이럴 비트 · Mix 12%"
+            },
+            {
+              "title": "Aesthetic Vibes - Clean Morning Groove",
+              "note": "청소·디테일링 쾌감 쇼츠 상위 노출 트렌드 · Mix 12%"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram",
+              "items": [
+                {
+                  "label": "인스타 릴스 본문 (제품명 스포 0% · 태그 생략)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n날 추워지니까 세차장 가서 물 뿌리고 닦는 게 제일 귀찮고 손 시리잖아요 😅\n\n이건 물 없이 그냥 뿌리고 수건으로 쓱 닦아주기만 하면 오래된 물때·찌든떼 제거부터 유리막 코팅 광택까지 한 방에 끝나더라고요 ✨\n\n닦고 나면 물방울이 또르르 흘러내릴 정도로 신차급 거울 광택이 살아나서 세차비 아끼는 아빠들 필수템인 거 있죠?\n\n찾느라 좀 걸렸는데 정보 필요하신 분은 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타 고정 댓글",
+                  "text": "겨울에 손 시리게 셀프 세차장 갔다가 감기 걸려보신 분 여기 모여요... 🙋‍♂️\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                },
+                {
+                  "label": "연결 링크 (tolog / InstantDM)",
+                  "text": "https://tolog.kr/loden/113/"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 + 검색 SEO 해시태그)",
+                  "text": "겨울에 손 시리게 물세차 안 해도 뿌리고 쓱 닦으면 유리막 광택 끝 ✨ 세차비 아끼는 아빠들 필수템! 프로필 링크 113번에서 확인하세요 👆\n\n#셀프세차 #세차용품 #물없는세차 #유리막코팅 #차량관리 #자동차꿀템 #세차꿀팁 #아빠선물"
+                },
+                {
+                  "label": "틱톡 고정 댓글 (외부 URL 금지)",
+                  "text": "겨울에 세차장 가기 귀찮을 때 진짜 이거 하나면 끝나요 🙌 제품 정보는 프로필 상단 링크 113번에 정리해 뒀습니다!"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (대가성 문구 하단 포함)",
+                  "text": "겨울에 손 시리게 셀프 세차장 가서 물 뿌릴 필요 없이, 그냥 뿌리고 수건으로 쓱 닦아만 주면 오래된 물때·찌든떼 제거부터 유리막 코팅 광택까지 한 방에 끝납니다 ✨\n\n닦고 나면 물방울이 또르르 흘러내릴 정도로 신차급 거울 광택이 살아나서 세차비 아끼는 분들 사이에서 입소문 난 꿀템이에요.\n\n👇 자세한 최저가 정보는 첫 번째 댓글 링크에서 확인하세요!\n\n#셀프세차 #유리막코팅 #물없는세차 #차량관리 #자동차꿀템\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "물 없이 뿌리고 닦기만 하면 찌든떼 제거 + 유리막 광택 한 방에 끝 ✨\n👇 🔗 https://tolog.kr/loden/113/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 제목 / 본문",
+                  "text": "겨울에 물 없이 5분 컷! 뿌리고 닦기만 하면 찌든떼 제거부터 유리막 거울 광택까지 한 번에 끝나는 차량 세차 꿀템 ✨\n\n#셀프세차 #세차용품 #유리막코팅 #물없는세차 #차량관리 #자동차용품 #세차꿀팁"
+                },
+                {
+                  "label": "네이버 클립 고정 댓글",
+                  "text": "겨울에 손 시리게 물세차하기 귀찮을 때 진짜 편해요 🙌 제품 정보 궁금하신 분들은 댓글 남겨주세요!"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목 (호기심·무스포)",
+                  "text": "겨울에 손 시리게 물세차 안 해도 신차급 광택 내는 법 ✨"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명란",
+                  "text": "날 추워지면 셀프 세차장 가서 물 뿌리고 닦는 게 제일 귀찮잖아요 😅\n물 없이 뿌리고 극세사 타월로 쓱 닦아주기만 하면 찌든떼·물때 제거부터 유리막 발수 코팅 광택까지 한 번에 끝납니다.\n\n#셀프세차 #유리막코팅 #물없는세차 #세차용품 #차량관리 #Shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 금지)",
+                  "text": "겨울에 셀프 세차장 갔다가 손 얼어보신 분? 🙋‍♂️ 이 제품은 화면 속 쇼핑 태그 또는 채널 프로필 링크(113번)에서 확인하실 수 있어요!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "113_car_detailer",
+          "episode_title": "113번 — 찌든떼·유리막 세차 디테일러",
+          "updated_at": "2026-12-03",
+          "folder_url": "https://drive.google.com/drive/folders/1AFVnahkiNaA2SKbjAtJF9vyZpY4_UhGn",
+          "schedule_note": "권장 업로드: 평일 점심 12:00~13:00 / 밤 20:30~22:00 · 연결 링크: https://tolog.kr/loden/113/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "videos": [
+            {
+              "name": "로덴스튜디오_113_찌든떼_유리막_세차디테일러.mp4",
+              "sizeMB": 18.58,
+              "viewUrl": "https://drive.google.com/file/d/1PSHk6pjKX3ZzdDLp-uEYZ4gS9hEkJMiP/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1PSHk6pjKX3ZzdDLp-uEYZ4gS9hEkJMiP",
+              "directUrl": "./media/05_loden_113_car_detailer.mp4",
+              "filename": "로덴스튜디오_113_찌든떼_유리막_세차디테일러(1).mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "JVKE - golden hour (Instrumental)",
+              "note": "본넷 반반 광택 리빌 순간의 고급감을 확 끌어올리는 글로벌 릴스 트렌딩 인스트루멘탈 (Mix 12~15%)"
+            },
+            {
+              "title": "Klangkarussell - Sonnentanz (Instrumental)",
+              "note": "자동차·디테일링 릴스에서 시청 유지율이 높은 세련된 업템포 그루브"
+            },
+            {
+              "title": "Lakey Inspired - Chill Day",
+              "note": "30대 남성 내레이션 음성과 대역이 겹치지 않는 깔끔한 로파이 힙합 비트"
+            },
+            {
+              "title": "Tokyo Music Walker - Way Home",
+              "note": "세차 전후 비교 컷의 쾌감을 살려주는 부드러운 시티팝·칠합 무드"
+            },
+            {
+              "title": "Ikson - Do It",
+              "note": "짧은 16초 쇼핑릴스 템포에 딱 맞는 경쾌한 모던 일렉트로닉 팝"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 태그 생략)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n날 추워지니까 세차장 가서 물 뿌리고 닦는 게 제일 귀찮고 손 시리잖아요 😅\n\n이건 그냥 뿌리고 수건으로 쓱 닦아주기만 하면 오래된 물때·찌든떼 제거부터 유리막 코팅 광택까지 한 방에 끝나더라고요 ✨\n\n닦고 나면 물방울이 또르르 흘러내릴 정도로 신차급 거울 광택이 살아나서 세차비 아끼는 아빠들 필수템인 거 있죠?\n\n찾느라 좀 걸렸는데 정보 필요하신 분은 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "겨울에 손 시리게 셀프 세차장 갔다가 감기 걸려보신 분 여기 모여요... 🙋‍♂️\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "겨울에 손 시리게 셀프 세차장 갈 필요 없더라고요 😅\n\n오래된 차 물때·찌든떼에 그냥 뿌리고 수건으로 쓱 닦아주기만 하면 유리막 코팅 광택까지 한 방에 끝납니다 ✨\n\n최저가 정보는 첫 번째 댓글에 남겨뒀어요 👇"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (직행 링크)",
+                  "text": "✨ 찌든떼 유리막 세차 디테일러 최저가 확인하기\n🔗 https://tolog.kr/loden/113/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06_beastmode",
+      "name": "비스트모드",
+      "handle": "@beastmode18sk",
+      "avatar": "./avatars/beastmode.webp",
+      "mono": "BM",
+      "color": "#991b1b",
+      "dm_tools": [],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1rkV6c5J9FGKISChgnm6nn9uqohJ9ZoHy",
+      "episodes": [
+        {
+          "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
+          "episode_title": "BM_04 — 1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물 (팰렁스 CIWS / C-RAM)",
+          "updated_at": "2026-12-04",
+          "folder_url": "https://drive.google.com/drive/folders/16oHfqUsPqOeKQIn0w7-Xh3GH4cEDuFjf",
+          "schedule_note": "권장 업로드: 2026-12-05 (토) 20:00~21:00 KST (직전 BM_03 시간당 100회 미만 식은 후 발사) · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
+          "videos": [
+            {
+              "name": "BM_04_팰렁스_CIWS_V2_FINAL.mp4",
+              "sizeMB": 60.97,
+              "viewUrl": "https://drive.google.com/file/d/1GtqQVsIlS3c7gZAEhFpjZODaETOUgQEY/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1GtqQVsIlS3c7gZAEhFpjZODaETOUgQEY"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 야간 예광탄 훅 100% 싱크)",
+                  "note": "압도적 연사속도 + 기종 해시태그",
+                  "text": "1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물 #CIWS #CRAM"
+                },
+                {
+                  "label": "제목 2안 (300만 원 펀치라인 호기심 훅)",
+                  "note": "1초당 탄약비 도발",
+                  "text": "1초 쏠 때마다 300만 원씩 하늘에 녹아내리는 미친 방공기관포 #팰렁스 #CRAM"
+                },
+                {
+                  "label": "제목 3안 (뒤처리·자폭탄 호기심 훅)",
+                  "note": "R2-D2 반전 + 공중 자폭탄",
+                  "text": "하얀 돔 때문에 R2-D2라 불리지만 밤하늘을 붉게 찢어버리는 괴물 #CIWS #밀리터리"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 외부 URL 금지)",
+                  "text": "밤하늘에 붉은 빗줄기를 뿜으며 날아오는 미사일을 공중에서 갈아버리는 미군의 자동방공포, 팰렁스 CIWS / C-RAM!\n사람 손도 필요 없이 레이더가 적 로켓을 포착하는 순간 6개 총열이 돌며 20mm 탄환을 분당 4,500발(초당 75발) 쏟아붓습니다.\n\n심지어 빗나간 탄이 민가에 떨어지지 않도록 2.3km 날아가면 공중에서 알아서 터지는 특수 자폭탄(M940)까지 사용해 뒤탈은 1도 안 남기는 완벽한 뒤처리!\n1초 쏠 때마다 300만 원씩 하늘에 녹아내리는 이 괴물, 형님들 우리 집 옥상에도 한 대쯤 있으면 딱 좋겠네요🔥\n\n#CIWS #CRAM #팰렁스 #씨램 #자동방공포 #방공기관포 #밀리터리 #화기 #비스트모드 #Shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 금지 · 댓글 유도)",
+                  "text": "마지막 빌라 옥상 파란 비닐포 걷었을 때 소름 돋으신 형님들 계신가요ㅋㅋ🔥 1초에 300만 원씩 녹아내리는 괴물! 다음 편으로 보고 싶은 무기 댓글로 남겨주세요!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "CIWS,CRAM,팰렁스,씨램,팰렁스CIWS,자동방공포,방공기관포,20mm발칸,개틀링,미군무기,밀리터리,화기,자폭탄,예광탄,비스트모드"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "밤하늘에 붉은 빗줄기를 뿜으며 미사일을 공중에서 갈아버리는 미군의 자동방공 괴물, 팰렁스 CIWS / C-RAM🔥\n\n✔️ 사람 손도 필요 없이 레이더 자동 포착 → 6개 총열이 20mm 탄환을 분당 4,500발(초당 75발) 연사\n✔️ 빗나간 탄은 2.3km 비행 후 공중에서 알아서 자폭하는 특수 자폭탄으로 뒤처리까지 완벽\n✔️ 이라크전 바그다드 그린존 야간 방어전에서 쏟아지던 로켓들을 공중에서 줄줄이 산산조각 낸 전설의 무기\n✔️ 1초 쏠 때마다 약 300만 원씩 하늘에 녹아내리는 압도적 화력!\n\n형님들, 1초 75발에 뒤처리까지 완벽한 이 녀석 우리 집 옥상에도 한 대쯤 있으면 딱 좋겠네요.\n\n#CIWS #CRAM #팰렁스 #씨램 #밀리터리 #화기 #비스트모드"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "마지막 옥상 파란 비닐포 걷어낼 때 진짜 우리 집 옥상에 있으면 어떨지 상상되네요ㅋㅋ 다음 편으로 보고 싶은 괴물 화기 댓글로 추천해 주세요!"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문",
+                  "text": "밤하늘에 붉은 빗줄기를 뿜으며 미사일을 공중에서 갈아버리는 괴물🔥\n\n레이더가 적 로켓을 포착하는 순간 6개 총열이 20mm 탄환을 분당 4,500발(초당 75발) 쏟아붓고, 빗나간 탄은 2.3km 날아가다 공중에서 알아서 자폭하는 완벽한 뒤처리까지.\n\n1초 쏠 때마다 300만 원씩 하늘에 녹아내리는 팰렁스 C-RAM, 형님들 우리 집 옥상에도 한 대쯤 있으면 딱 좋겠네요."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "마지막 옥상 파란 비닐포 반전 어땠나요 형님들🔥 다음 편으로 보고 싶은 괴물 화기 댓글로 남겨주세요!"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (외부 URL 금지)",
+                  "text": "1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물ㄷㄷ 1초 쏠 때마다 300만 원씩 녹아내리는 팰렁스 C-RAM🔥\n\n#CIWS #CRAM #팰렁스 #밀리터리 #비스트모드"
+                },
+                {
+                  "label": "틱톡 · 네이버 클립 고정 댓글 (외부 URL 금지)",
+                  "text": "마지막 옥상 파란 비닐포 걷어낼 때 진짜 빵 터지네요ㅋㅋ 다음 편으로 보고 싶은 무기 댓글로 남겨주세요!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
+          "episode_title": "BM_03 — 웬만한 여성은 반동 때문에 제대로 쏘지도 못하는 50구경 괴물 권총 (데저트 이글 .50 AE)",
+          "updated_at": "2026-12-03",
+          "folder_url": "https://drive.google.com/drive/folders/1XcfalJYQPplaS2wmwgxf4RxRxfshhlBX",
+          "schedule_note": "권장 업로드: 직전 BM_02 시간당 100회 미만 식은 후 20:00~21:00 KST · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
+          "videos": [
+            {
+              "name": "BM_03_데저트_이글_50구경_괴물권총_6336.mp4",
+              "sizeMB": 68.65,
+              "viewUrl": "https://drive.google.com/file/d/1VYRD4en3F3HAPhTOBCLXgX-rlI36-uYU/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1VYRD4en3F3HAPhTOBCLXgX-rlI36-uYU"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 여성 반동 훅 100% 싱크)",
+                  "note": "클린 도발 + 기종 해시태그",
+                  "text": "웬만한 여성은 반동 때문에 제대로 쏘지도 못하는 50구경 괴물 권총 #데저트이글 #50구경"
+                },
+                {
+                  "label": "제목 2안 (공학 반전 훅)",
+                  "note": "돌격소총 가스 작동 심장 포인트",
+                  "text": "권총 주제에 돌격소총 심장을 통째로 구겨 넣은 미친 대물 화기 #데저트이글 #50AE"
+                },
+                {
+                  "label": "제목 3안 (이마 브레이커 호기심 훅)",
+                  "note": "반동 체감 도발",
+                  "text": "손목 힘 빼고 쏘면 총이 그대로 이마를 찍는다는 최강 대물 권총 #데저트이글 #밀리터리"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 외부 URL 금지)",
+                  "text": "권총 주제에 50구경 대물 탄환을 쑤셔 박는 괴물, 데저트 이글 .50 AE!\n빈 총 무게만 2kg(일반 권총 3자루 무게), 파괴력은 9mm의 4배가 넘는 2,200J로 수박은 물론 두꺼운 철판까지 단번에 뚫어 버립니다.\n\n일반 권총 구조론 이 초고압을 못 버텨서 아예 돌격소총의 가스 작동식 회전 노리쇠 심장을 권총 안에 통째로 구겨 넣은 전설의 화기!\n형님들, 이 정도 대물이면 한 번쯤 잡아보고 싶지 않으십니까?\n\n#데저트이글 #50구경 #50AE #권총 #밀리터리 #화기 #비스트모드 #Shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 금지 · 댓글 유도)",
+                  "text": "권총 주제에 빈 총 2kg + 돌격소총 가스 작동 심장이라니 손목 괜찮으신가요 형님들🔥 다음 편으로 보고 싶은 괴물 화기 댓글로 남겨주세요!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "데저트이글,50구경,50AE,데저트이글50구경,대물권총,권총,가스작동식,회전노리쇠,화기,밀리터리,특수부대,총기,실사격,반동,비스트모드"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "웬만한 여성은 반동 때문에 제대로 쏘지도 못하는 50구경 괴물 권총, 데저트 이글 .50 AE🔥\n\n✔️ 빈 총 무게만 2kg (일반 권총 3자루를 한 손에 쥔 무게)\n✔️ 파괴력 2,200J (9mm 권총탄의 4배 이상 — 수박·두꺼운 철판 단번에 관통)\n✔️ 일반 권총 구조론 압력을 못 버텨 아예 돌격소총 가스 작동식 회전 노리쇠 심장을 권총 안에 통째로 이식!\n\n물론 무겁고 7발밖에 안 들어가서 실전 군대에선 외면받았지만, 압도적 굵기와 화력 하나로 40년째 최강 대물 권총 왕좌를 지키는 전설의 화기입니다.\n\n형님들, 크기가 전부는 아니라지만 이 정도 대물이면 한 번쯤 쏴보고 싶지 않으십니까?\n\n#데저트이글 #50구경 #50AE #권총 #밀리터리 #화기 #비스트모드"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "손목 힘 빼고 쏘면 진짜로 슬라이드가 이마 찍는 걸로 악명 높은 괴물 권총ㄷㄷ 다음 편으로 보고 싶은 무기 댓글로 추천해 주세요!"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문",
+                  "text": "웬만한 여성은 반동 때문에 제대로 쏘지도 못하는 50구경 괴물 권총🔥\n\n빈 총 무게만 2kg, 파괴력은 9mm의 4배가 넘는 2,200J.\n일반 권총 구조론 이 압력을 못 버텨서 아예 돌격소총의 가스 작동 심장을 권총 안에 통째로 구겨 넣은 전설의 화기, 데저트 이글 .50 AE.\n\n형님들 크기가 전부는 아니라지만, 이 정도 대물이면 한 번쯤 잡아보고 싶지 않으십니까?"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "권총 안에 돌격소총 가스 작동 심장을 구겨 넣은 미친 발상🔥 다음 편으로 보고 싶은 괴물 화기 댓글로 남겨주세요!"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (외부 URL 금지)",
+                  "text": "웬만한 여성은 반동 때문에 제대로 쏘지도 못하는 50구경 괴물 권총ㄷㄷ 권총 안에 돌격소총 심장을 구겨 넣은 데저트 이글 .50 AE🔥\n\n#데저트이글 #50구경 #50AE #권총 #밀리터리 #비스트모드"
+                },
+                {
+                  "label": "틱톡 · 네이버 클립 고정 댓글 (외부 URL 금지)",
+                  "text": "빈 총 2kg에 파괴력 9mm의 4배ㄷㄷ 형님들 이 정도 대물이면 한 번쯤 잡아보고 싶지 않으십니까?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07_imsua",
+      "name": "임수아 · 쇼핑릴스",
+      "handle": "@im.suaa_",
+      "avatar": "",
+      "mono": "수",
+      "color": "#be185d",
+      "dm_tools": [
+        {
+          "name": "Zorcha",
+          "url": "https://zorcha.com/"
+        }
+      ],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
+      "episodes": [
+        {
+          "episode_id": "imsua_02_footcare",
+          "episode_title": "수아2 — 가글+식초+소금 겨울 발 각질 10분 홈케어 (워밍업 2/10)",
+          "updated_at": "2026-12-04",
+          "folder_url": "https://drive.google.com/drive/folders/1dKXFZhj-lFnIJXnEG0AC7uSHCIPHbqmJ",
+          "schedule_note": "임수아 초반 워밍업 2/10편 (순수 정보성 100% · 광고/외부링크/자동DM 미연동 · 저장 유도 집중) · 권장 업로드: 평일 오전 8:30~9:30 / 저녁 19:00~20:30",
+          "videos": [
+            {
+              "name": "임수아_02_겨울_발각질_홈케어.mp4",
+              "sizeMB": 6.54,
+              "viewUrl": "https://drive.google.com/file/d/1KfyVaUnUtB22YtPuyJkHh6AY2swPoity/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1KfyVaUnUtB22YtPuyJkHh6AY2swPoity",
+              "directUrl": "./media/07_imsua_imsua_02_footcare.mp4",
+              "filename": "hosted_mobile.mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "NewJeans - Bubble Gum (Instrumental / Lo-fi)",
+              "note": "깨끗하고 상쾌한 뷰티·홈케어 무드에 찰떡인 청량 시티팝 릴스 인기곡"
+            },
+            {
+              "title": "Billie Eilish - BIRDS OF A FEATHER (Sped Up / Acoustic)",
+              "note": "2030 여성 스킨케어·생활꿀팁 릴스에서 저장률과 완시청률이 높은 글로벌 바이럴곡"
+            },
+            {
+              "title": "keshi - LIMBO (Instrumental)",
+              "note": "차분하고 고급스러운 밤 홈케어·족욕 감성을 살려주는 감각적인 알앤비 비트"
+            },
+            {
+              "title": "JVKE - golden hour (Piano / Lo-fi Edit)",
+              "note": "겨울철 따뜻한 족욕·힐링 루틴 영상에 부드럽게 스며드는 감성 피아노 트렌딩곡"
+            },
+            {
+              "title": "PinkPantheress - Boy's a liar (Instrumental)",
+              "note": "15초 빠른 호흡 뷰티·살림 숏폼에서 경쾌하게 리듬을 살려주는 UK 팝 비트"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (순수 정보성 · 광고/태그 생략)",
+                  "text": "겨울만 되면 발뒤꿈치 하얗게 뜨고 갈라져서 스트레스였는데,\n에스테틱 운영하는 친구가 알려준 집에서 10분 컷 홈케어 공유해요 🤍\n\n📌 준비물 (집에 있는 재료 딱 3가지!)\n• 따뜻한 물 (발목 잠길 정도)\n• 구강청결제(가글) 반 컵\n• 식초 반 컵 + 굵은 소금 1큰술\n\n📌 10분 홈케어 순서\n1. 따뜻한 물에 가글·식초·소금을 잘 풀어주세요.\n2. 딱 10~15분만 발을 담가 각질을 부드럽게 불려요.\n3. 미지근한 물로 헹군 뒤 수건으로 물기를 닦고, 집에 있는 보습 크림이나 바세린을 듬뿍 발라 양말을 신어주면 끝!\n\n거칠었던 뒤꿈치가 확 보들보들해져서 진짜 놀랐어요 ✨\n피부가 민감하거나 상처가 있을 땐 자극될 수 있으니 주 1회만 가볍게 해보세요! 꼭 저장해 두세요 🫧"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "족욕 끝나고 수건으로 닦자마자 바로 보습 크림 + 수면양말 신어주는 게 핵심이에요! 겨울철 발 관리 다들 어떻게 하시나요? 🤍"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문",
+                  "text": "가글을 발에 부었더니 겨울 각질이 싹?! 🫧✨ 따뜻한 물에 가글 반 컵 + 식초 반 컵 + 소금 1큰술 넣고 10분 족욕 후 보습 크림 바르면 뒤꿈치 완전 보들보들해져요! 민감 피부면 주 1회만 추천 🤍 #발각질제거 #겨울홈케어 #생활꿀팁 #발뒤꿈치관리 #뷰티꿀팁"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "꿀팁! 족욕 후 바로 보습 크림 바르고 수면양말 30분만 신어주면 다음 날 아침에 진짜 아기 발 느낌 나요 🤍"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "겨울철 갈라지고 거친 발뒤꿈치 각질, 집에 있는 재료 3가지로 10분 만에 관리하는 법 🫧\n\n따뜻한 물에 가글 반 컵 · 식초 반 컵 · 굵은 소금 1큰술을 넣고 10분만 불린 뒤, 물기를 닦고 보습 크림만 듬뿍 발라주면 끝!\n민감한 피부는 주 1회만 가볍게 시도해 보시고, 이번 주말에 해볼 수 있게 저장해 두세요 🤍"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글",
+                  "text": "발에 상처가 있거나 피부가 많이 예민할 때는 식초·가글 양을 반으로 줄이거나 순한 미온수 족욕 후 보습 크림만 듬뿍 발라주시는 게 좋습니다 🤍"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 제목 · 본문",
+                  "text": "가글+식초+소금으로 겨울 발 각질 10분 홈케어 🫧\n\n따뜻한 물에 가글 반 컵, 식초 반 컵, 굵은 소금 1큰술을 풀고 10분 족욕 후 보습 크림을 듬뿍 발라주면 거친 발뒤꿈치가 한결 부드러워져요! 민감 피부는 주 1회만 추천해요 🤍 #발각질관리 #발뒤꿈치각질 #겨울피부관리 #홈케어꿀팁 #생활꿀팁"
+                },
+                {
+                  "label": "네이버 클립 고정 댓글",
+                  "text": "마무리로 보습 크림 바르고 수면양말까지 신어주면 보습력이 훨씬 오래가요 🤍"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목",
+                  "text": "가글을 발에 부었더니?! 겨울 발뒤꿈치 각질 10분 홈케어 🫧 #shorts"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명",
+                  "text": "겨울철 하얗게 뜨고 거친 발뒤꿈치 각질, 집에 있는 재료 3가지로 관리하는 10분 홈케어 방법입니다 🤍\n\n[준비물]\n• 따뜻한 물\n• 가글 반 컵\n• 식초 반 컵\n• 굵은 소금 1큰술\n\n[방법]\n1. 따뜻한 물에 재료 3가지를 잘 섞어주세요.\n2. 10~15분 정도 발을 담가 각질을 부드럽게 불립니다.\n3. 미지근한 물로 헹군 뒤 수건으로 닦고, 보습 크림을 듬뿍 발라 양말을 신어 마무리!\n\n※ 상처가 있거나 민감한 피부라면 자극이 될 수 있으니 주 1회 이내로 가볍게 진행해 주세요."
+                },
+                {
+                  "label": "유튜브 고정 댓글",
+                  "text": "족욕 후 바로 보습 크림 듬뿍 + 수면양말 조합이 진짜 핵심이에요! 저장해 두고 주말에 꼭 해보세요 🤍"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "발각질제거,발뒤꿈치각질,겨울발관리,가글족욕,홈케어,생활꿀팁,뷰티꿀팁,발관리법,임수아"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "imsua_01_caramel",
+          "episode_title": "수아1 — 설탕·버터 ZERO 10분 수제 생카라멜 레시피 (워밍업 1/10)",
+          "updated_at": "2026-12-04",
+          "folder_url": "https://drive.google.com/drive/folders/1vUS7TSyMUUfq8uuy2SGvJtFcSFkuKD5s",
+          "schedule_note": "임수아 초반 워밍업 1/10편 (순수 정보성 100% · 광고/외부링크/자동DM 미연동 · 저장 유도 집중) · 권장 업로드: 평일 오전 8:30~9:30 / 저녁 19:00~20:30",
+          "videos": [
+            {
+              "name": "임수아_01_생카라멜_레시피_2349.mp4",
+              "sizeMB": 17.61,
+              "viewUrl": "https://drive.google.com/file/d/1BHwWRIoq2CYTtzyC6tJdtGGj2_WVEVhk/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1BHwWRIoq2CYTtzyC6tJdtGGj2_WVEVhk",
+              "directUrl": "./media/07_imsua_imsua_01_caramel.mp4",
+              "filename": "임수아_01_생카라멜_레시피_2349.mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "Laufey - From The Start (Sped Up / Instrumental)",
+              "note": "겨울 홈카페·디저트 레시피 릴스에서 저장률이 가장 높게 나오는 포근한 보사노바 재즈 팝 트렌딩곡"
+            },
+            {
+              "title": "Sabrina Carpenter - Espresso (Soft Acoustic / Lo-fi)",
+              "note": "2030 여성 라이프스타일·레시피 숏폼에서 이탈률을 낮추는 산뜻하고 중독성 있는 훅 비트"
+            },
+            {
+              "title": "Bruno Major - Easily (Instrumental)",
+              "note": "따뜻한 카라멜 색감·겨울 감성과 찰떡궁합인 몽글몽글한 알앤비 어쿠스틱 무드"
+            },
+            {
+              "title": "Tatsuro Yamashita - Sparkle (City Pop Lo-fi Edit)",
+              "note": "일본 파티쉐 레시피 콘셉트와 자연스럽게 이어지는 청량한 시티팝 리듬 (댓글 체류시간 상승)"
+            },
+            {
+              "title": "SZA - Snooze (Acoustic Guitar Version)",
+              "note": "무음 쾌감형 요리 릴스에 부드럽게 얹기 좋은 최근 릴스·틱톡 바이럴 감성곡"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (순수 정보성 · 광고/태그 생략)",
+                  "text": "설탕이랑 버터 없이 재료 딱 2가지로 만드는 생카라멜 🍮\n주말에 홈카페 간식으로 만들어 보려고 저장해 둔 황금비율 공유해요 🤍\n\n📌 준비물 (딱 2가지!)\n• 동물성 생크림 200ml\n• 코코넛슈거 90g (기호에 따라 80~100g 조절)\n\n📌 10분 완성 레시피\n1. 냄비에 생크림과 코코넛슈거를 넣고 중약불에서 계속 저어주세요.\n2. 보글보글 끓기 시작하면 약불로 줄여 8~10분간 주걱에 진득하게 묻어날 때까지 졸여요.\n3. 종이호일 깐 틀에 붓고 냉장고에서 2시간 굳힌 뒤 먹기 좋게 깍둑 썰면 끝!\n\n입에 넣자마자 사르르 녹는데 진한 캐러멜 풍미가 진짜 미쳤어요 ✨\n달콤한 거 당길 때 만들어 먹기 딱 좋으니까 꼭 저장해 두세요 🤎"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "식물성 휘핑크림 말고 꼭 ‘동물성 생크림’으로 해야 입에서 사르르 녹아요! 혹시 직접 만들어 보신 분 계실까요? 🤍"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문",
+                  "text": "설탕·버터 없이 재료 딱 2가지로 10분 만에 만드는 수제 생카라멜 🍮✨ 생크림 200ml + 코코넛슈거 90g 중약불 10분 졸이고 냉장 2시간이면 끝! 주말 홈카페 간식으로 저장해 두세요 🤍 #생카라멜 #초간단레시피 #홈카페 #노오븐디저트 #겨울간식"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "꿀팁! 꼭 식물성 말고 ‘동물성 생크림’ 쓰셔야 입안에서 사르르 녹는 진짜 생카라멜 식감이 나와요 🍮🤍"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "설탕이랑 버터도 안 들어가는데 입에서 사르르 녹는 일본 파티쉐 생카라멜 레시피 🍮\n\n재료는 딱 2가지 (동물성 생크림 200ml + 코코넛슈거 90g)!\n중약불에서 10분만 저어 끓이고 냉장 2시간 굳히면 지인들 선물로도 난리 나는 수제 생카라멜 완성돼요 🤍\n주말에 꼭 만들어 보려고 저장해 뒀어요 ✨"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글",
+                  "text": "생크림은 꼭 동물성 생크림으로 준비하시고, 다 굳힌 뒤 칼을 따뜻한 물에 살짝 데워 썰면 깔끔하게 잘려요! 🍮"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 제목 · 본문",
+                  "text": "설탕 버터 없이 재료 2가지로 10분 수제 생카라멜 만들기 🍮\n\n동물성 생크림 200ml + 코코넛슈거 90g만 넣고 중약불에서 10분 졸인 뒤 냉장 2시간 굳히면 입에서 사르르 녹는 수제 생카라멜 완성! 주말 홈카페 간식으로 꼭 저장해 두세요 🤍 #생카라멜 #생카라멜만들기 #초간단디저트 #홈카페레시피 #노오븐베이킹"
+                },
+                {
+                  "label": "네이버 클립 고정 댓글",
+                  "text": "식물성 휘핑크림 대신 동물성 생크림을 쓰셔야 훨씬 진하고 부드럽게 녹아요 🤍"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목",
+                  "text": "설탕 버터 없이 재료 딱 2가지로 10분 수제 생카라멜 만들기 🍮 #shorts"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명",
+                  "text": "설탕과 버터 없이 재료 딱 2가지로 만드는 초간단 수제 생카라멜 황금비율입니다 🤍\n\n[재료]\n• 동물성 생크림 200ml\n• 코코넛슈거 90g (80~100g 취향껏)\n\n[만드는 법]\n1. 냄비에 생크림과 코코넛슈거를 넣고 중약불에서 저어가며 녹여주세요.\n2. 끓기 시작하면 약불로 줄여 8~10분간 주걱에 진득하게 묻어날 때까지 졸여주세요.\n3. 종이호일을 깐 틀에 붓고 냉장고에서 2시간 굳힌 뒤 깍둑 썰면 완성!"
+                },
+                {
+                  "label": "유튜브 고정 댓글",
+                  "text": "식물성 휘핑크림 말고 꼭 ‘동물성 생크림’으로 만드셔야 입안에서 사르르 녹아요! 주말 홈카페 간식으로 저장해 두세요 🍮🤍"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "생카라멜,생카라멜만들기,생카라멜레시피,초간단디저트,노오븐디저트,홈카페간식,코코넛슈거,다이어트간식,일본생카라멜,임수아"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

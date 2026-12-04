@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#f5f6f8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="IOG Hub" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <title>IOG Upload Hub</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --card: #ffffff;
+      --sub-bg: #f9fafb;
+      --border: #e2e6ee;
+      --text: #111827;
+      --sub: #4b5563;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --green: #16a34a;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      padding: 16px 14px 64px;
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      letter-spacing: -0.015em;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+
+    /* Header */
+    .header {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 12px; border-bottom: 1.5px solid var(--border); margin-bottom: 14px;
+    }
+    .brand-row { display: flex; align-items: center; gap: 10px; }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 9px; background: #1d4ed8; color: #fff;
+      display: grid; place-items: center; font-weight: 800; font-size: 13px;
+    }
+    .brand { font-size: 18px; font-weight: 800; color: var(--text); }
+    .sub { font-size: 12px; color: var(--muted); margin-top: 1px; }
+    .btn-ghost {
+      background: var(--card); color: var(--text); border: 1px solid #d1d5db;
+      border-radius: 9px; padding: 8px 12px; font-size: 13px; font-weight: 700;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .btn-ghost:hover { background: #eff6ff; border-color: #93c5fd; color: #1d4ed8; }
+    .btn-ghost:active { transform: scale(0.97); }
+
+    /* Top Studio Switcher Tabs */
+    .studio-tabs {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;
+    }
+    .studio-tab {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--card); color: var(--text); border: 1.5px solid var(--border);
+      border-radius: 999px; padding: 6px 13px 6px 7px;
+      font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer;
+      transition: border-color .12s, background .12s;
+    }
+    .studio-tab:hover { border-color: #93c5fd; background: #f8fbff; }
+    .studio-tab.active {
+      background: #eff6ff; border-color: var(--accent); color: #1d4ed8;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.14);
+    }
+    .studio-tab .av {
+      width: 26px; height: 26px; border-radius: 50%; overflow: hidden; flex-shrink: 0;
+      border: 1px solid #e2e8f0; background: #fff;
+      display: grid; place-items: center; font-size: 11px; font-weight: 800; color: #fff;
+    }
+    .studio-tab .av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .studio-tab .cnt {
+      font-size: 11.5px; font-weight: 800; padding: 1px 7px; border-radius: 999px;
+      background: #e5e7eb; color: #4b5563;
+    }
+    .studio-tab.has-ep .cnt { background: #dbeafe; color: #1d4ed8; }
+    .studio-tab.active .cnt { background: var(--accent); color: #fff; }
+
+    /* Episode Selector */
+    .ep-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+    select {
+      flex: 1; min-width: 220px; background: var(--card); color: var(--text);
+      border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 10px 12px;
+      font-family: inherit; font-size: 14.5px; font-weight: 700;
+    }
+
+    /* Meta & Video Download Box */
+    .meta-box {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 14px;
+    }
+    .meta-note {
+      font-size: 13.5px; color: #1e3a8a; background: #eff6ff; border: 1px solid #dbeafe;
+      border-radius: 9px; padding: 9px 12px; margin-bottom: 12px; font-weight: 600;
+    }
+    .video-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn-video {
+      background: var(--accent); color: #fff; border: none; border-radius: 9px;
+      padding: 10px 14px; font-size: 13.5px; font-weight: 700;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-dl {
+      background: #f3f4f6; color: #1f2937; border: 1px solid #d1d5db; border-radius: 9px;
+      padding: 10px 14px; font-size: 13.5px; font-weight: 700;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-dl:hover { background: #e5e7eb; }
+
+    /* Checkboxes (Feed / Story / YT / DM) */
+    .check-bar {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 12px;
+      border-top: 1px dashed #dde3ec;
+    }
+    .chk-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #f9fafb; border: 1.5px solid #d1d5db; border-radius: 999px;
+      padding: 6px 12px; font-size: 13px; font-weight: 700; color: var(--sub);
+      cursor: pointer; user-select: none;
+    }
+    .chk-pill input { width: 15px; height: 15px; accent-color: #16a34a; margin: 0; cursor: pointer; }
+    .chk-pill.checked { background: #ecfdf5; border-color: #16a34a; color: #166534; }
+
+    /* Thumbnail Frame & Music Picks & Auto DM Boxes */
+    .thumb-note {
+      font-size: 13.5px; color: #92400e; background: #fffbeb; border: 1px solid #fde68a;
+      border-radius: 9px; padding: 9px 12px; margin-bottom: 10px; font-weight: 600;
+    }
+    .music-box {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 14px;
+    }
+    .music-box h3 { margin: 0 0 10px; font-size: 14.5px; font-weight: 800; color: var(--text); }
+    .music-list { display: flex; flex-direction: column; gap: 7px; }
+    .music-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 9px; padding: 8px 11px;
+    }
+    .music-info { font-size: 13.5px; font-weight: 700; color: var(--text); }
+    .music-info small { display: block; font-size: 12px; color: var(--muted); font-weight: 500; }
+    .btn-mini-copy {
+      flex-shrink: 0; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
+      border-radius: 7px; padding: 6px 11px; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .btn-mini-copy:hover { background: #dbeafe; }
+
+    .dm-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      margin-top: 12px; padding-top: 12px; border-top: 1px dashed #dde3ec;
+    }
+    .btn-dm {
+      background: #7c3aed; color: #fff; border: none; border-radius: 9px;
+      padding: 9px 14px; font-family: inherit; font-size: 13px; font-weight: 700;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+    }
+    .btn-dm:hover { background: #6d28d9; }
+    .btn-dm-ai {
+      background: #111827; color: #fff; border: none; border-radius: 9px;
+      padding: 9px 14px; font-family: inherit; font-size: 13px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+    }
+    .btn-dm-ai:hover { background: #1f2937; }
+    .btn-dm-run {
+      background: #16a34a; color: #fff; border: none; border-radius: 9px;
+      padding: 10px 15px; font-family: inherit; font-size: 13.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      box-shadow: 0 2px 6px rgba(22, 163, 74, 0.28);
+    }
+    .btn-dm-run:hover { background: #15803d; }
+    .btn-dm-run:disabled { opacity: 0.65; cursor: wait; }
+    .dm-status-line {
+      width: 100%; font-size: 12.5px; font-weight: 600; color: var(--sub);
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
+      padding: 7px 10px; margin-top: 4px;
+    }
+    .dm-status-line.ok { background: #ecfdf5; border-color: #86efac; color: #166534; }
+    .dm-status-line.err { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+    .btn-save-photo {
+      background: #0284c7; color: #fff; border: none; border-radius: 10px;
+      padding: 11px 16px; font-family: inherit; font-size: 14px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.25);
+    }
+    .btn-save-photo:hover { background: #0369a1; }
+    .btn-save-photo.ready { background: #16a34a; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.35); }
+    .btn-save-photo:disabled { opacity: 0.72; cursor: wait; }
+
+    /* Platform Tabs */
+    .ptabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .ptab {
+      flex: 1; min-width: 100px; text-align: center;
+      background: var(--card); color: var(--sub); border: 1.5px solid var(--border);
+      border-radius: 10px; padding: 10px 8px; font-family: inherit;
+      font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .ptab.active { background: #111827; color: #ffffff; border-color: #111827; }
+
+    /* Copy Cards */
+    .card {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 15px 16px; margin-bottom: 12px;
+    }
+    .card-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-title { font-size: 15px; font-weight: 800; color: var(--text); }
+    .card-note { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .btn-copy {
+      flex-shrink: 0; background: #16a34a; color: #ffffff; border: none;
+      border-radius: 9px; padding: 10px 20px; font-family: inherit;
+      font-size: 14px; font-weight: 800; cursor: pointer; min-width: 82px;
+    }
+    .btn-copy:hover { background: #15803d; }
+    .btn-copy.copied { background: #059669; }
+    .btn-copy:active { transform: scale(0.96); }
+    pre {
+      margin: 0; padding: 13px 14px; border-radius: 10px;
+      background: var(--sub-bg); border: 1px solid #e5e7eb;
+      color: var(--text); font-family: inherit; font-size: 14.5px; line-height: 1.6;
+      white-space: pre-wrap; word-break: break-word;
+    }
+
+    .empty-box {
+      background: var(--card); border: 1.5px dashed #cbd5e1; border-radius: 14px;
+      padding: 36px 20px; text-align: center; color: var(--sub);
+    }
+    .empty-box strong { display: block; font-size: 16px; color: var(--text); margin-bottom: 6px; }
+    .empty-box p { font-size: 13.5px; margin: 0 0 14px; color: var(--muted); }
+
+    .loading { text-align: center; padding: 48px 16px; color: var(--muted); font-size: 14.5px; }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: #111827; color: #ffffff; font-weight: 800; font-size: 14px;
+      padding: 11px 22px; border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+      opacity: 0; pointer-events: none; transition: opacity 0.18s ease;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="brand-row">
+        <div class="brand-badge">IOG</div>
+        <div>
+          <div class="brand">IOG Upload Hub</div>
+          <div id="status" class="sub">불러오는 중...</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:6px;">
+        <button class="btn-ghost" onclick="loadData()">새로고침</button>
+      </div>
+    </div>
+    <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
+  </div>
+  <div id="toast" class="toast">복사되었습니다 ✓</div>
+
+  <script>
+    let HUB = null, selCh = 0, selEp = 0, selPt = 0;
+
+    const SHOPPING_CH_IDS = ['05_loden', '07_imsua'];
+    const PLATFORM_ORDER_MAIN = [
+      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt', 'shorts'] },
+      { id: 'facebook', name: 'Facebook', aliases: ['facebook', 'fb'] },
+      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig', 'reels'] },
+      { id: 'tiktok_clip', name: 'TikTok / 네이버', aliases: ['tiktok_clip', 'tiktok', 'naver_clip', 'naver'] }
+    ];
+    const PLATFORM_ORDER_SHOPPING = [
+      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig', 'reels'] },
+      { id: 'tiktok', name: 'TikTok', aliases: ['tiktok', 'tiktok_clip'] },
+      { id: 'facebook', name: 'Facebook', aliases: ['facebook', 'fb'] },
+      { id: 'naver_clip', name: '네이버 클립', aliases: ['naver_clip', 'naver', 'clip'] },
+      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt', 'shorts'] }
+    ];
+
+    function normalizePlatforms(chId, rawPlatforms) {
+      const schema = SHOPPING_CH_IDS.includes(chId) ? PLATFORM_ORDER_SHOPPING : PLATFORM_ORDER_MAIN;
+      const list = rawPlatforms || [];
+      return schema.map(slot => {
+        const matched = list.find(p => {
+          const pid = String(p.id || '').toLowerCase();
+          const pname = String(p.name || '').toLowerCase();
+          return slot.aliases.some(a => pid === a || pid.includes(a) || pname.includes(a));
+        });
+        return {
+          id: slot.id,
+          name: slot.name,
+          items: matched ? (matched.items || []) : []
+        };
+      });
+    }
+
+    async function loadData() {
+      document.getElementById('status').innerText = '동기화 중...';
+      try {
+        const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        HUB = await res.json();
+        document.getElementById('status').innerText = '업데이트 · ' + (HUB.updated_at || '');
+
+        const params = new URLSearchParams(window.location.search);
+        const qCh = params.get('ch');
+        const qEp = params.get('ep');
+        selCh = 0; selEp = 0; selPt = 0;
+
+        if (qCh && HUB.channels) {
+          const ci = HUB.channels.findIndex(c => c.id === qCh);
+          if (ci >= 0) {
+            selCh = ci;
+            if (qEp && HUB.channels[ci].episodes) {
+              const ei = HUB.channels[ci].episodes.findIndex(e => e.episode_id === qEp);
+              if (ei >= 0) selEp = ei;
+            }
+          }
+        } else if (HUB.channels) {
+          // Default to first channel that has episodes
+          const firstWithEp = HUB.channels.findIndex(c => c.episodes && c.episodes.length > 0);
+          if (firstWithEp >= 0) selCh = firstWithEp;
+        }
+        render();
+      } catch (e) {
+        document.getElementById('app').innerHTML = '<div class="loading">불러오기 실패: ' + esc(e.message) + '</div>';
+      }
+    }
+
+    function render() {
+      const app = document.getElementById('app');
+      if (!HUB || !HUB.channels || !HUB.channels.length) {
+        app.innerHTML = '<div class="loading">등록된 스튜디오가 없습니다.</div>';
+        return;
+      }
+
+      // Top Studio Switcher with Avatars
+      let html = '<div class="studio-tabs">';
+      HUB.channels.forEach((c, i) => {
+        const epCount = (c.episodes || []).length;
+        const avHtml = c.avatar
+          ? '<span class="av"><img src="' + esc(c.avatar) + '" alt=""></span>'
+          : '<span class="av" style="background:' + esc(c.color || '#2563eb') + '">' + esc(c.mono || 'IO') + '</span>';
+        html += '<button class="studio-tab' + (i === selCh ? ' active' : '') + (epCount > 0 ? ' has-ep' : '') + '" onclick="pickCh(' + i + ')">'
+          + avHtml
+          + '<span>' + esc(c.name) + '</span>'
+          + '<span class="cnt">' + epCount + '</span>'
+          + '</button>';
+      });
+      html += '</div>';
+
+      const ch = HUB.channels[selCh] || HUB.channels[0];
+      const eps = ch.episodes || [];
+      const ep = eps[selEp] || null;
+
+      if (!ep) {
+        html += '<div class="empty-box">'
+          + '<strong>' + esc(ch.name) + ' (' + esc(ch.handle || '') + ')</strong>'
+          + '<p>아직 업로드 대기 중인 영상이 없습니다.<br>작업방에서 "영상 내보내기했어"라고 말씀하시면 여기에 자동 등록됩니다.</p>'
+          + '</div>';
+        app.innerHTML = html;
+        return;
+      }
+
+      const platforms = normalizePlatforms(ch.id, ep.platforms || []);
+      if (selPt >= platforms.length) selPt = 0;
+
+      html += '<div class="ep-bar"><select onchange="pickEp(this.value)">';
+      eps.forEach((e, i) => {
+        html += '<option value="' + i + '"' + (i === selEp ? ' selected' : '') + '>' + esc(e.episode_title) + ' (' + esc(e.updated_at || '') + ')</option>';
+      });
+      html += '</select>';
+      html += '</div>';
+
+      html += '<div class="meta-box">';
+      if (ep.schedule_note) html += '<div class="meta-note">📌 ' + esc(formatKoreanTime(ep.schedule_note)) + '</div>';
+      if (ep.thumbnail_guide) html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임: ' + esc(ep.thumbnail_guide) + '</div>';
+      html += '<div class="video-row">';
+      (ep.videos || []).forEach(v => {
+        if (v.directUrl) {
+          const fname = (v.filename || v.name || 'video.mp4').replace(/\.mp4.*$/i, '') + '.mp4';
+          const sz = v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '';
+          html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(fname) + '\')">📱 사진첩 저장' + esc(sz) + '</button>';
+        } else if (v.downloadUrl) {
+          html += '<a class="btn-dl" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener">⬇ 영상 다운로드' + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+        }
+      });
+      html += '</div>';
+
+      // Upload Checklist (3 targets: 인스타 피드 · 인스타 스토리 · 틱톡)
+      const chkState = getChecks(ch.id, ep.episode_id);
+      const chkItems = [
+        ['ig_feed', '인스타 피드'],
+        ['ig_story', '인스타 스토리'],
+        ['tiktok', '틱톡']
+      ];
+      html += '<div class="check-bar">';
+      chkItems.forEach(([k, lbl]) => {
+        const on = !!chkState[k];
+        html += '<label class="chk-pill' + (on ? ' checked' : '') + '"><input type="checkbox"' + (on ? ' checked' : '')
+          + ' onchange="toggleCheck(\'' + esc(ch.id) + '\',\'' + esc(ep.episode_id) + '\',\'' + k + '\', this.checked)">'
+          + esc(lbl) + '</label>';
+      });
+      html += '</div>';
+
+      // Auto DM Action Bar (Single Clean 1-Click Trigger)
+      const dmTools = ch.dm_tools || [];
+      if (dmTools.length) {
+        const engineName = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
+        html += '<div class="dm-bar">';
+        html += '<button class="btn-dm-run" id="btnDmRun" onclick="triggerAutoDm(\'' + esc(ch.id) + '\',\'' + esc(ep.episode_id) + '\', this)">🚀 ' + engineName + ' 자동 DM 발행</button>';
+        html += '<div id="dmStatusBox" class="dm-status-line">' + engineName + ' 연결 상태 확인 중...</div>';
+        html += '</div>';
+      }
+      html += '</div>';
+
+      // Shopping Reels Music Picks (5 Songs)
+      const musics = ep.music_picks || [];
+      if (musics.length) {
+        html += '<div class="music-box"><h3>🎵 추천 배경음악 TOP ' + musics.length + ' (바이럴 트렌드 반영)</h3><div class="music-list">';
+        musics.forEach((m, mi) => {
+          const mTitle = typeof m === 'string' ? m : (m.title || '');
+          const mNote = typeof m === 'string' ? '' : (m.note || '');
+          const mid = 'music-item-' + mi;
+          html += '<div class="music-row"><div class="music-info"><span id="' + mid + '">' + esc(mTitle) + '</span>'
+            + (mNote ? '<small>' + esc(mNote) + '</small>' : '')
+            + '</div><button class="btn-mini-copy" onclick="copyById(\'' + mid + '\', this)">곡명 복사</button></div>';
+        });
+        html += '</div></div>';
+      }
+
+      if (platforms.length) {
+        html += '<div class="ptabs">';
+        platforms.forEach((p, i) => {
+          html += '<button class="ptab ' + (i === selPt ? 'active' : '') + '" onclick="pickPt(' + i + ')">' + esc(p.name) + '</button>';
+        });
+        html += '</div>';
+
+        const pItems = platforms[selPt].items || [];
+        if (!pItems.length) {
+          html += '<div class="empty-box" style="padding:20px 14px;"><p style="margin:0;">이 플랫폼(' + esc(platforms[selPt].name) + ')용 카피는 아직 등록되지 않았습니다.</p></div>';
+        } else {
+          pItems.forEach((item, idx) => {
+            const id = 'copy-item-' + idx;
+            html += '<div class="card"><div class="card-head"><div><div class="card-title">' + esc(item.label) + '</div>';
+            if (item.note) html += '<div class="card-note">' + esc(item.note) + '</div>';
+            html += '</div><button class="btn-copy" onclick="copyById(\'' + id + '\', this)">복사</button></div>';
+            html += '<pre id="' + id + '">' + esc(item.text) + '</pre></div>';
+          });
+        }
+      }
+      app.innerHTML = html;
+      refreshDmStatus(ch.id, ep.episode_id);
+    }
+
+    const DM_API_URL = 'https://iog-upload-hub.netlify.app/.netlify/functions/dm-queue';
+    const DM_API_KEY = 'iog-hub-dm-2026-secret-v1';
+    let DM_POLL_TIMER = null;
+
+    async function refreshDmStatus(chId, epId) {
+      const box = document.getElementById('dmStatusBox');
+      if (!box) return;
+      try {
+        const res = await fetch(DM_API_URL + '?t=' + Date.now(), {
+          headers: { 'X-IOG-Key': DM_API_KEY },
+          cache: 'no-store'
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const pcBadge = data.worker_online ? '🟢 PC 자동워커 연결됨' : '⚪ PC 워커 오프라인 (PC 켜면 자동 처리)';
+        const latest = (data.jobs || []).find(j => j.channel_id === chId && j.episode_id === epId);
+        box.classList.remove('ok', 'err');
+        if (latest) {
+          if (latest.status === 'done') {
+            box.classList.add('ok');
+            box.innerText = pcBadge + ' · ✅ ' + latest.message;
+          } else if (latest.status === 'failed') {
+            box.classList.add('err');
+            box.innerText = pcBadge + ' · ⚠️ ' + latest.message;
+          } else {
+            box.innerText = pcBadge + ' · ⏳ ' + latest.message;
+            if (!DM_POLL_TIMER) {
+              DM_POLL_TIMER = setTimeout(() => { DM_POLL_TIMER = null; refreshDmStatus(chId, epId); }, 4000);
+            }
+          }
+        } else {
+          box.innerText = pcBadge + ' · 인스타 업로드 후 [🚀 자동 DM 지금 발행]을 누르세요.';
+        }
+      } catch (e) {
+        box.innerText = '⚪ 자동 DM 서버 대기 중 (' + e.message + ')';
+      }
+    }
+
+    async function triggerAutoDm(chId, epId, btn) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const st = getChecks(chId, epId);
+      const engineName = chId === '05_loden' ? 'InstantDM' : 'Zorcha';
+      const numMatch = String(ep.episode_id || ep.episode_title || '').match(/(\d+)/);
+      const prodNum = numMatch ? numMatch[1] : '';
+      const prodName = String(ep.episode_title || epId).replace(/^\d+번?\s*[—\-:]\s*/, '').trim();
+
+      const hasAny = !!(st.ig_feed || st.ig_story || st.tiktok);
+      const incFeed = hasAny ? !!st.ig_feed : true;
+      const incStory = !!st.ig_story;
+      const incTiktok = !!st.tiktok;
+
+      btn.disabled = true;
+      btn.innerText = '⏳ ' + engineName + ' 요청 전송 중...';
+      try {
+        const res = await fetch(DM_API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-IOG-Key': DM_API_KEY },
+          body: JSON.stringify({
+            action: 'enqueue',
+            channel_id: chId,
+            channel_name: ch.name || chId,
+            episode_id: epId,
+            episode_title: ep.episode_title || epId,
+            product_number: prodNum,
+            product_name: prodName,
+            include_feed: incFeed,
+            include_story: incStory,
+            include_tiktok: incTiktok
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
+        showToast(engineName + ' 자동 DM 발행 요청 완료!');
+        btn.innerText = '✅ 요청 전송됨';
+        setTimeout(() => { btn.disabled = false; btn.innerText = '🚀 ' + engineName + ' 자동 DM 발행'; }, 2200);
+        refreshDmStatus(chId, epId);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = '🚀 ' + engineName + ' 자동 DM 발행';
+        alert('요청 실패: ' + e.message);
+      }
+    }
+
+    function pickCh(i) {
+      selCh = i; selEp = 0; selPt = 0;
+      const ch = HUB && HUB.channels && HUB.channels[i];
+      if (ch && history.replaceState) {
+        history.replaceState(null, '', '?ch=' + encodeURIComponent(ch.id));
+      }
+      render();
+    }
+    function pickEp(i) { selEp = parseInt(i, 10); selPt = 0; render(); }
+    function pickPt(i) { selPt = i; render(); }
+
+    function chkKey(chId, epId) { return 'iog_hub_chk_' + chId + '_' + epId; }
+    function getChecks(chId, epId) {
+      try { return JSON.parse(localStorage.getItem(chkKey(chId, epId)) || '{}'); } catch (e) { return {}; }
+    }
+    function toggleCheck(chId, epId, field, val) {
+      const st = getChecks(chId, epId);
+      st[field] = !!val;
+      try { localStorage.setItem(chkKey(chId, epId), JSON.stringify(st)); } catch (e) {}
+      render();
+    }
+    function copyDmOrder(chId, epId, btn) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const st = getChecks(chId, epId);
+      const posted = [];
+      if (st.ig_feed) posted.push('피드');
+      if (st.ig_story) posted.push('스토리');
+      const where = posted.length ? posted.join('+') : '피드(미체크)';
+      const tools = (ch.dm_tools || []).map(t => t.name).join(' / ') || 'Zorcha';
+      const prompt = ch.name + ' (' + (ch.handle || '') + ') ' + (ep.episode_title || epId)
+        + ' — 인스타 [' + where + '] 업로드 완료했어. ' + tools + ' 자동 DM 바로 발행해줘!';
+      const ok = () => {
+        btn.innerText = '지시 복사됨 ✓'; showToast();
+        setTimeout(() => { btn.innerText = '🤖 AI 자동 DM 발행 지시 복사'; }, 1400);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(prompt).then(ok).catch(() => fb(prompt, ok));
+      } else { fb(prompt, ok); }
+    }
+
+    function copyById(id, btn) {
+      const txt = document.getElementById(id).innerText;
+      const ok = () => {
+        btn.innerText = '복사됨 ✓'; btn.classList.add('copied'); showToast();
+        setTimeout(() => { btn.innerText = '복사'; btn.classList.remove('copied'); }, 1200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(ok).catch(() => fb(txt, ok));
+      } else { fb(txt, ok); }
+    }
+    function fb(txt, ok) {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); ok(); } finally { document.body.removeChild(ta); }
+    }
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      if (msg) t.innerText = msg; else t.innerText = '복사 완료';
+      t.classList.add('show');
+      setTimeout(() => { t.classList.remove('show'); }, 1500);
+    }
+
+    const VIDEO_CACHE = {};
+    async function saveVideoToPhotos(btn, url, filename) {
+      const origLabel = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = origLabel;
+
+      async function triggerShareOrDownload(file) {
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          try {
+            await navigator.share({ files: [file], title: filename });
+            btn.classList.remove('ready');
+            btn.innerText = '✅ 공유창 열림! (비디오 저장)';
+            setTimeout(() => { btn.innerText = origLabel; }, 2200);
+            return true;
+          } catch (err) {
+            if (err && err.name === 'AbortError') {
+              btn.innerText = origLabel;
+              return true;
+            }
+            // iOS Safari user gesture expired after async fetch -> 1 more tap opens share sheet immediately
+            btn.classList.add('ready');
+            btn.innerText = '✅ 준비 완료! 눌러서 [비디오 저장]';
+            showToast('준비 완료! 버튼을 한 번 더 눌러주세요');
+            return false;
+          }
+        }
+        // Desktop or browser without file share -> direct download
+        const blobUrl = URL.createObjectURL(file);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+        btn.innerText = '✅ 다운로드 시작됨';
+        setTimeout(() => { btn.innerText = origLabel; }, 2000);
+        return true;
+      }
+
+      if (VIDEO_CACHE[url]) {
+        await triggerShareOrDownload(VIDEO_CACHE[url]);
+        return;
+      }
+
+      btn.disabled = true;
+      btn.innerText = '⏳ 영상 불러오는 중...';
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const total = parseInt(res.headers.get('content-length') || '0', 10);
+        let blob;
+        if (total && res.body && res.body.getReader) {
+          const reader = res.body.getReader();
+          const chunks = [];
+          let loaded = 0;
+          while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            chunks.push(value);
+            loaded += value.length;
+            const pct = Math.min(99, Math.round((loaded / total) * 100));
+            btn.innerText = '⏳ 불러오는 중 ' + pct + '%';
+          }
+          blob = new Blob(chunks, { type: 'video/mp4' });
+        } else {
+          blob = await res.blob();
+        }
+        const file = new File([blob], filename, { type: 'video/mp4' });
+        VIDEO_CACHE[url] = file;
+        btn.disabled = false;
+        await triggerShareOrDownload(file);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = origLabel;
+        alert('영상 불러오기 실패: ' + e.message);
+      }
+    }
+    function esc(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    function formatKoreanTime(str) {
+      return String(str || '').replace(/(?<!오전\s|오후\s)(\b\d{1,2}):(\d{2})\b/g, (m, hh, mm) => {
+        const h = parseInt(hh, 10);
+        const min = parseInt(mm, 10);
+        if (isNaN(h) || h > 24 || isNaN(min) || min > 59) return m;
+        let period, h12;
+        if (h === 0 || h === 24) { period = '오전'; h12 = 12; }
+        else if (h < 12) { period = '오전'; h12 = h; }
+        else if (h === 12) { period = '오후'; h12 = 12; }
+        else { period = '오후'; h12 = h - 12; }
+        return period + ' ' + h12 + '시' + (min > 0 ? ' ' + min + '분' : '');
+      });
+    }
+
+    loadData();
+  </script>
+</body>
+</html>

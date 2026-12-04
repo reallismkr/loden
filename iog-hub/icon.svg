@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f1115"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="#161a23" stroke="#3b82f6" stroke-width="16"/>
+  <text x="256" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="148" fill="#f9fafb" letter-spacing="-4">IOG</text>
+  <text x="256" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="64" fill="#10b981" letter-spacing="4">HUB</text>
+</svg>
