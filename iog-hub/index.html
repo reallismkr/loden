@@ -466,8 +466,7 @@
       const box = document.getElementById('dmStatusBox');
       if (!box) return;
       try {
-        const res = await fetch(DM_API_URL + '?t=' + Date.now(), {
-          headers: { 'X-IOG-Key': DM_API_KEY },
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY) + '&t=' + Date.now(), {
           cache: 'no-store'
         });
         if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -513,9 +512,9 @@
       btn.disabled = true;
       btn.innerText = '⏳ ' + engineName + ' 요청 전송 중...';
       try {
-        const res = await fetch(DM_API_URL, {
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY), {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'X-IOG-Key': DM_API_KEY },
+          headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
           body: JSON.stringify({
             action: 'enqueue',
             channel_id: chId,
