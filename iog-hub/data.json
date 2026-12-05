@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 19:41 KST",
+  "updated_at": "2026-12-05 20:15 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1397,6 +1397,121 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "117_wireless_tire_pump",
+          "episode_title": "117번 — 원터치 무선 타이어 에어펌프",
+          "updated_at": "2026-12-05",
+          "folder_url": "https://drive.google.com/drive/folders/1oTfkC3xVa--ejJaAF-t2TJG4fDUzAqjh",
+          "schedule_note": "권장 업로드: 평일 점심 12:00~13:00 / 밤 20:30~22:00 (주말 오전 10:30~12:30 / 저녁 19:30~21:30) · 연결 링크: https://tolog.kr/loden/117/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "videos": [
+            {
+              "name": "로덴스튜디오_117_원터치_무선_타이어_에어펌프.mp4",
+              "sizeMB": 18.54,
+              "viewUrl": "https://drive.google.com/file/d/1eh6-go29lFY92M_JEoAfENa97w_Sogp-/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1eh6-go29lFY92M_JEoAfENa97w_Sogp-",
+              "directUrl": "./media/05_loden_117_wireless_tire_pump.mp4",
+              "filename": "로덴스튜디오_117_hub_web.mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "Kavinsky - Nightcall (Instrumental)",
+              "note": "겨울밤 드라이빙·야간 LED 라이트 타이어 주입 컷에 압도적 몰입감을 주는 신스웨이브 (Mix 12~15%)"
+            },
+            {
+              "title": "The Weeknd - Blinding Lights (Instrumental)",
+              "note": "타이어 공기압 경고등→150 PSI 자동 주입 전개에 속도감을 붙이는 글로벌 드라이브 릴스 인기 비트"
+            },
+            {
+              "title": "Kaytranada - 10% (Instrumental)",
+              "note": "490g 초소형 언박싱·C타입 파우치 수납 컷을 세련된 남성 테크 감성으로 살리는 힙합 그루브"
+            },
+            {
+              "title": "M83 - Midnight City (Instrumental)",
+              "note": "자동차·자전거·공 6가지 프리셋 모드 전환 컷에서 깔끔한 테크 임팩트를 주는 일렉트로닉"
+            },
+            {
+              "title": "Justice - D.A.N.C.E. (Instrumental)",
+              "note": "원터치 공기압 세팅·자동 정지 데모 구간에 경쾌한 리듬감을 더하는 프렌치 일렉트로"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n날만 추워지면 계기판에 꼭 뜨는 타이어 공기압 경고등, 그때마다 정비소 찾아가기도 은근 귀찮잖아요.\n\n무게 490g 한 손 크기인데 최대 150 PSI까지 들어가서 승용차 타이어도 거뜬하고, 호스만 뽑으면 자동 전원 ON에 목표 공기압 맞춰 버튼만 누르면 알아서 딱 멈추더라고요 ✨\n\nLED 라이트에 C타입 충전·전용 파우치까지 3만 원대 트렁크 필수템, 궁금하시면 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "겨울 아침 출근길에 경고등 떠서 정비소 못 갈 때 트렁크에서 딱 꺼내 쓰면 진짜 본전 뽑아요 🚗\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "날 추워질 때마다 뜨는 타이어 경고등, 정비소 갈 필요 없이 버튼 하나로 끝 🚗✨\n490g 초소형 · 최대 150 PSI · 호스 뽑으면 자동 ON · 6가지 프리셋 · 목표 공기압 자동 정지 + LED 라이트까지 3만 원대 트렁크 필수템!\n\n#차량용품 #타이어공기압 #무선에어펌프 #차량필수템 #남자템"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "정보 궁금하신 분들은 프로필 링크에서 '117번' 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "겨울철마다 뜨는 타이어 공기압 경고등, 매번 정비소 가기 귀찮을 때 트렁크에 하나 두면 끝나는 3만 원대 원터치 무선 에어펌프 🚗\n\n무게 490g 한 손 사이즈에 최대 150 PSI 고출력! 호스만 뽑으면 자동으로 켜지고, 자동차·자전거·공 6가지 모드에 원하는 수치 맞춰 버튼만 누르면 자동 정지됩니다. 야간 비상용 LED 라이트와 C타입 충전·파우치까지 완벽 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 바로 확인하세요!"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 원터치 무선 타이어 에어펌프 (117번)\n🔗 https://tolog.kr/loden/117/"
+                }
+              ]
+            },
+            {
+              "id": "naver",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 제목 · 본문",
+                  "text": "정비소 갈 필요 없이 버튼 하나로 끝? 3만 원대 원터치 무선 타이어 에어펌프 🚗\n\n490g 한 손 크기 + 최대 150 PSI + 호스 뽑으면 자동 ON + 자동차·자전거·공 6가지 프리셋 + 목표 공기압 자동 정지 + 비상 LED 라이트까지!\n트렁크에 하나 넣어두면 겨울철 공기압 경고등 걱정 끝나는 차량 필수템입니다.\n\n#차량용품 #타이어공기압 #무선에어펌프 #차량필수템 #겨울철차량관리"
+                },
+                {
+                  "label": "네이버 클립 고정 댓글",
+                  "text": "✨ 117번 제품 정보 👉 https://tolog.kr/loden/117/"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목",
+                  "text": "정비소 갈 필요 없이 버튼 하나로 끝? 3만 원대 원터치 무선 타이어 에어펌프 🚗"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명",
+                  "text": "날 추워질 때마다 뜨는 타이어 공기압 경고등, 트렁크에서 꺼내 버튼 한 번이면 해결되는 490g 초소형 무선 에어펌프입니다. 최대 150 PSI, 6가지 프리셋 모드, 목표 공기압 자동 정지, 야간 비상 LED 라이트, C타입 충전까지 모두 갖췄습니다.\n\n✨ 117번 최저가 정보: https://tolog.kr/loden/117/\n\n#차량용품 #타이어공기압 #무선에어펌프 #차량필수템 #남자템 #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글",
+                  "text": "✨ 117번 제품 최저가 바로가기 👉 https://tolog.kr/loden/117/"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "116_robot_65w_charger",
           "episode_title": "116번 — 표정 바뀌는 65W 로봇 고속충전기",
