@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 23:44 KST",
+  "updated_at": "2026-12-05 23:56 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -114,7 +114,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-04 19:39",
+          "yt_video_id": "",
+          "yt_views": 16321
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -212,7 +216,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-03 22:00",
+          "yt_video_id": "",
+          "yt_views": 11580
         }
       ]
     },
@@ -231,7 +239,7 @@
           "episode_title": "8호 — 남극 장보고 과학기지 (1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국)",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/1pj2dt3Cum8nCHuFI7KcLkvGU9lPGAOac",
-          "schedule_note": "권장 예약: 2026-12-12(토) 오후 6시 (12/10 7호 주롱 해저 유류비축기지 발행 후 48시간 격일 황금 슬롯)",
+          "schedule_note": "[2026-12-12(토)] 권장 예약: 2026-12-12(토) 오후 6시 (12/10 7호 주롱 해저 유류비축기지 발행 후 48시간 격일 황금 슬롯)",
           "thumbnail_guide": "1순위 (최강 CTR): 1:40.4 (100.4초 · 남극 대륙 3D 지도 위 세종·장보고 정확한 4괘 태극기 2개 + 황금빛 연결 아치 · 무글자) · 2순위 (반전 유머·인스타 커버): 1:48.9 (108.9초 · 창밖 남극 눈폭풍 vs 실내 반팔 커피 마네킹 + 4괘 태극기 + '장보고 과학기지 X 대한민국') · 3순위 (극한 스케일): 0:03.8 (3.8초 · '영하 40도' + 삼태극 기지 + 청백색 풍동 기류 리본) · 4순위 (공학 호기심): 1:15.9 (75.9초 · '유체역학' + 항공기 외피 층류 리본)",
           "videos": [
             {
@@ -314,14 +322,25 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-12",
+            "date_label": "2026-12-12(토)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #3",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "episode_id": "20261204_07_주롱_해저_유류비축기지",
           "episode_title": "7호 — 싱가포르 주롱 해저 유류비축기지 (철벽 없이 '물'로 기름 900만 배럴 가둔 한국 공법)",
           "updated_at": "2026-12-04",
           "folder_url": "https://drive.google.com/drive/folders/1388dkpNinJQ_CnHjhHu3MWidwEFVMwjE",
-          "schedule_note": "권장 예약: 2026-12-10(목) 오후 6시 (12/8 6호 바라카 원전 발행 후 48시간 격일 황금 슬롯)",
+          "schedule_note": "[2026-12-10(목)] 권장 예약: 2026-12-10(목) 오후 6시 (12/8 6호 바라카 원전 발행 후 48시간 격일 황금 슬롯)",
           "thumbnail_guide": "1순위 (최강 CTR): 1:40.5 (100.5초 · 하늘 마리나 베이 샌즈 × 해저 130m 주롱 동굴 5개·파란 수벽 + 4괘 태극기 + '주롱 해저기지 X 대한민국') · 2순위 (공학 호기심): 0:47.5 (47.5초 · '지하수 압력' 파란 수압 화살표 수벽 단면) · 3순위 (0.5초 스케일): 0:03.3 (3.3초 · '해저 130m' X-Ray 암반 5개 동굴)",
           "videos": [
             {
@@ -404,7 +423,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-10",
+            "date_label": "2026-12-10(목)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "episode_id": "20261206_05_인천공항_재발사",
@@ -485,14 +515,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "scheduled",
+          "published_at": "2026-12-06 18:00",
+          "yt_video_id": "",
+          "yt_views": 71
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
           "episode_title": "6호 — UAE 바라카 원전 (프랑스 1기 17년 vs 한국 50도 사막 12년 4기)",
           "updated_at": "2026-12-03",
           "folder_url": "https://drive.google.com/drive/folders/13ndTheySzi3wQGD7i12z7djbPiJJF9Ta",
-          "schedule_note": "권장 예약: 2026-12-08(화) 오후 6시 (12/6 인천공항 재발사 후 48시간 격일 황금 슬롯)",
+          "schedule_note": "[2026-12-08(화)] 권장 예약: 2026-12-08(화) 오후 6시 (12/6 인천공항 재발사 후 48시간 격일 황금 슬롯)",
           "thumbnail_guide": "1순위: 00:00.5 (🇫🇷 '17년 1기' 미완성 공사판 vs 🇰🇷 '12년 4기' 황금 사막 바라카 4기 + 4괘 태극기 정면 대결 · 최강 CTR) · 2순위: 00:17.5 (끓어오르는 붉은 바다 + 3D 온도계 + '바닷물 35°C') · 3순위: 00:58.2 ('1.2m 방호 돔' X-Ray 철근 + 800km/h 여객기 충돌 시뮬레이션) · 4순위: 01:32.8 (황금 노을 바라카 4기 + 만세 마네킹 3구 + 태극기 '바라카 원전 X 대한민국' · 인스타/페북 커버 최강)",
           "videos": [
             {
@@ -567,7 +601,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-08",
+            "date_label": "2026-12-08(화)",
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "간격 조정 중 — 약 18시간 뒤 정시 발사 추천",
+            "recommended_at": "내일(6일·일) 18:00~18:30 한국시간",
+            "reason": "직전 영상 업로드 후 29.9시간 경과 (최소 권장 간격 48시간까지 18.1시간 남음)."
+          }
         }
       ]
     },
@@ -690,7 +735,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-09",
+            "date_label": "2026-12-09(수)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "schema_version": "1.0",
@@ -801,7 +857,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-07",
+            "date_label": "2026-12-07(월)",
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "간격 조정 중 — 약 43시간 뒤 정시 발사 추천",
+            "recommended_at": "모레(7일·월) 18:00~20:00 JST",
+            "reason": "직전 영상 업로드 후 4.9시간 경과 (최소 권장 간격 48시간까지 43.1시간 남음)."
+          }
         },
         {
           "schema_version": "1.0",
@@ -914,7 +981,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-05 19:00",
+          "yt_video_id": "",
+          "yt_views": 585
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -1006,7 +1077,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-03 21:00",
+          "yt_video_id": "",
+          "yt_views": 1359
         }
       ]
     },
@@ -1025,7 +1100,7 @@
           "episode_title": "EP03 — How This London Skyscraper Melted a Parked Jaguar (Walkie-Talkie)",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/1EDQlu5qLDxk99BLOdmhibGNG7iV1sgPH",
-          "schedule_note": "[2026-12-08(화)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-07(월)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:03.0 (눈부신 태양 광선이 런던 주차된 재규어 사이드미러를 녹이며 연기 피어오르는 컷 + 상단 'MELTED CAR') · 2순위: 00:21.0 (37층 오목 유리 외벽이 거대 돋보기처럼 붉은 살인 광선 집중 + 'DEATH RAY') · 3순위: 00:25.5 (열화상 190°F 오버레이 + 인도 위 달걀 프라이)",
           "videos": [
             {
@@ -1107,7 +1182,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-07",
+            "date_label": "2026-12-07(월)",
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "간격 조정 중 — 약 48시간 뒤 정시 발사 추천",
+            "recommended_at": "모레(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 영상 업로드 후 0.3시간 경과 (최소 권장 간격 48시간까지 47.7시간 남음)."
+          }
         },
         {
           "episode_id": "EP02_Underwater_Cofferdam",
@@ -1196,14 +1282,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-05 23:37",
+          "yt_video_id": "",
+          "yt_views": 12
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
           "episode_title": "EP04 — Why Engineers Sit Skyscrapers on Giant Rubber Pads (Base Isolation)",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/1CT6OTDVUXGF6QrLP10wYMbVlw2-l11Ex",
-          "schedule_note": "[2026-12-10(목)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-09(수)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:03.2 (맑은 낮 초고층 빌딩 기초 수평 절단 + 거대 검은 고무 패드 삽입 + 상단 'RUBBER PADS' 3D 타이틀) · 2순위: 00:39.0 (면진 패드 3D X-Ray 반단면 절개 + 중앙 고체 납심 유압 관통 + 'LEAD CORE') · 3순위: 00:46.5 (납심 S자 변형 열기 변환 + '-80% FORCE')",
           "videos": [
             {
@@ -1285,7 +1375,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-09",
+            "date_label": "2026-12-09(수)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -1374,7 +1475,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-04 22:00",
+          "yt_video_id": "",
+          "yt_views": 229
         }
       ]
     },
@@ -1527,7 +1632,8 @@
             "product_label": "아식스 초코브라운 젤 트레일화",
             "tolog_url": "https://tolog.kr/loden/118/",
             "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 아식스 초코브라운 젤 트레일화\n🔗 https://tolog.kr/loden/118/"
-          }
+          },
+          "publish_status": "published"
         },
         {
           "episode_id": "117_wireless_tire_pump",
@@ -1642,7 +1748,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "116_robot_65w_charger",
@@ -1757,7 +1864,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "115_5in1_edc_clip_light",
@@ -1872,7 +1980,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "114_seiko_square_watch",
@@ -1987,7 +2096,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "112_tnf_sherpa_padding",
@@ -2105,7 +2215,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "113_Car_Wash_Detailer",
@@ -2220,7 +2331,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "113_car_detailer",
@@ -2288,7 +2400,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         }
       ]
     },
@@ -2307,7 +2420,7 @@
           "episode_title": "BM_06 — 총소리만 들어도 적군이 얼어붙었다는 1초 20발 괴물 기관총 (MG42 히틀러의 전기톱)",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/1CO_Z5z6QhS27d_XB_jjRaLyAXcFC0yef",
-          "schedule_note": "권장 업로드: 2026-12-09 (수) 20:30 KST (직전 BM_05 시간당 100회 미만 식은 후 발사) · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
+          "schedule_note": "[2026-12-10(목)] 권장 업로드: 2026-12-09 (수) 20:30 KST (직전 BM_05 시간당 100회 미만 식은 후 발사) · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
           "videos": [
             {
               "name": "EP06_BM_06_MG42_히틀러의_전기톱_7_92mm.mp4",
@@ -2392,14 +2505,25 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-10",
+            "date_label": "2026-12-10(목)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
           "episode_title": "BM_05 — 여자들이 보면 좋아 죽는다는 1초 7발 괴물 샷건 (베넬리 M4 / M1014)",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/1G6nnvxJD6DUr3j9OsuYXevCK9QkqJX8S",
-          "schedule_note": "권장 업로드: 2026-12-07 (월) 20:30 KST (직전 BM_04 시간당 100회 미만 식은 후 발사) · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
+          "schedule_note": "[2026-12-08(화)] 권장 업로드: 2026-12-07 (월) 20:30 KST (직전 BM_04 시간당 100회 미만 식은 후 발사) · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
           "videos": [
             {
               "name": "BM_05_베넬리_M4_12게이지_전술샷건_US_94.mp4",
@@ -2484,7 +2608,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-08",
+            "date_label": "2026-12-08(화)",
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "간격 조정 중 — 약 20시간 뒤 정시 발사 추천",
+            "recommended_at": "내일(6일·일) 18:00~20:00 한국시간",
+            "reason": "직전 영상 업로드 후 27.9시간 경과 (최소 권장 간격 48시간까지 20.1시간 남음)."
+          }
         },
         {
           "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
@@ -2576,7 +2711,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "scheduled",
+          "published_at": "2026-12-06 20:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
@@ -2668,7 +2807,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-04 20:00",
+          "yt_video_id": "",
+          "yt_views": 1615
         }
       ]
     },
@@ -2804,7 +2947,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_09_blueberry_wash",
@@ -2923,7 +3067,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_08_coffee_cake",
@@ -3042,7 +3187,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_07_sink_drain",
@@ -3161,7 +3307,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_06_winter_skin",
@@ -3280,7 +3427,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_05_kimchi_secret",
@@ -3399,7 +3547,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_04_hotel_scent",
@@ -3518,7 +3667,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_03_padding_stain",
@@ -3637,7 +3787,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "imsua_02_footcare",
@@ -3756,7 +3907,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "imsua_01_caramel",
@@ -3875,7 +4027,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         }
       ]
     },
@@ -3981,7 +4134,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-07",
+            "date_label": "2026-12-07(월)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -4075,9 +4239,21 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-05",
+            "date_label": "2026-12-05(토)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #1",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-05 23:56:36 KST"
 }

@@ -257,6 +257,26 @@
       opacity: 0; pointer-events: none; transition: opacity 0.18s ease;
     }
     .toast.show { opacity: 1; }
+    .status-banner {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      padding: 10px 13px; border-radius: 10px; margin-bottom: 10px;
+      font-size: 13.5px; font-weight: 800;
+    }
+    .status-banner.published {
+      background: #dcfce7; color: #166534; border: 1.5px solid #86efac;
+    }
+    .status-banner.scheduled {
+      background: #dbeafe; color: #1e40af; border: 1.5px solid #93c5fd;
+    }
+    .status-banner small { font-weight: 600; opacity: 0.85; }
+    .zack-line {
+      margin-top: 6px; padding-top: 6px; border-top: 1px dashed #bfdbfe;
+      font-size: 13px; color: #1e3a8a; line-height: 1.5;
+    }
+    .zack-line .z-tag {
+      display: inline-block; background: #1e3a8a; color: #fff;
+      font-size: 11px; font-weight: 800; padding: 1px 6px; border-radius: 5px; margin-right: 5px;
+    }
   </style>
 </head>
 <body>
@@ -270,7 +290,7 @@
         </div>
       </div>
       <div style="display:flex; gap:6px;">
-        <button class="btn-ghost" onclick="loadData()">새로고침</button>
+        <button id="btn-refresh" class="btn-ghost" onclick="loadData(true)">🔄 새로고침</button>
       </div>
     </div>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
@@ -312,20 +332,51 @@
       });
     }
 
-    async function loadData() {
-      document.getElementById('status').innerText = '동기화 중...';
+    async function loadData(forceLive) {
+      const statusEl = document.getElementById('status');
+      const refreshBtn = document.getElementById('btn-refresh');
+      if (refreshBtn) refreshBtn.disabled = true;
       try {
-        const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        HUB = await res.json();
-        document.getElementById('status').innerText = '업데이트 · ' + (HUB.updated_at || '');
+        let liveHub = null;
+        if (forceLive) {
+          statusEl.innerText = '유튜브 API 추적 & 잭방식 동기화 중...';
+          try {
+            const ctrl = new AbortController();
+            const timer = setTimeout(() => ctrl.abort(), 35000);
+            const r = await fetch('http://127.0.0.1:8790/api/sync-hub', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: '{}',
+              signal: ctrl.signal
+            });
+            clearTimeout(timer);
+            if (r.ok) {
+              const j = await r.json();
+              if (j && j.ok && j.hub) {
+                liveHub = j.hub;
+                showToast('유튜브 API 발행완료 & 잭방식 동기화 완료 ✓');
+              }
+            }
+          } catch (e) {
+            // PC 외부(아이폰 등)에서는 조용히 정적 data.json 새로고침으로 폴백
+          }
+        }
+        if (liveHub) {
+          HUB = liveHub;
+        } else {
+          statusEl.innerText = '동기화 중...';
+          const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          HUB = await res.json();
+        }
+        statusEl.innerText = '업데이트 · ' + (HUB.updated_at || '');
 
         const params = new URLSearchParams(window.location.search);
         const qCh = params.get('ch');
         const qEp = params.get('ep');
-        selCh = 0; selEp = 0; selPt = 0;
+        if (!forceLive) { selCh = 0; selEp = 0; selPt = 0; }
 
-        if (qCh && HUB.channels) {
+        if (!forceLive && qCh && HUB.channels) {
           const ci = HUB.channels.findIndex(c => c.id === qCh);
           if (ci >= 0) {
             selCh = ci;
@@ -334,14 +385,15 @@
               if (ei >= 0) selEp = ei;
             }
           }
-        } else if (HUB.channels) {
-          // Default to first channel that has episodes
+        } else if (!forceLive && HUB.channels) {
           const firstWithEp = HUB.channels.findIndex(c => c.episodes && c.episodes.length > 0);
           if (firstWithEp >= 0) selCh = firstWithEp;
         }
         render();
       } catch (e) {
         document.getElementById('app').innerHTML = '<div class="loading">불러오기 실패: ' + esc(e.message) + '</div>';
+      } finally {
+        if (refreshBtn) refreshBtn.disabled = false;
       }
     }
 
@@ -385,19 +437,30 @@
 
       html += '<div class="ep-bar"><select onchange="pickEp(this.value)">';
       eps.forEach((e, i) => {
+        const stPrefix = e.publish_status === 'published' ? '✅ [발행완료] ' : (e.publish_status === 'scheduled' ? '⏰ [예약완료] ' : '');
         const label = epDisplayName(e);
         const dt = e.updated_at ? ' (' + e.updated_at + ')' : '';
-        html += '<option value="' + i + '"' + (i === selEp ? ' selected' : '') + '>' + esc(label + dt) + '</option>';
+        html += '<option value="' + i + '"' + (i === selEp ? ' selected' : '') + '>' + esc(stPrefix + label + dt) + '</option>';
       });
       html += '</select>';
       html += '</div>';
 
       html += '<div class="meta-box">';
+      if (ep.publish_status === 'published') {
+        const pubTime = ep.published_at ? formatKoreanTime(ep.published_at) : '';
+        const viewsTxt = (typeof ep.yt_views === 'number' && ep.yt_views > 0) ? ' · 조회수 ' + ep.yt_views.toLocaleString() + '회' : '';
+        html += '<div class="status-banner published">✅ 발행 완료' + (pubTime ? ' <small>(' + esc(pubTime) + esc(viewsTxt) + ')</small>' : '') + '</div>';
+      } else if (ep.publish_status === 'scheduled') {
+        const schTime = ep.published_at ? formatKoreanTime(ep.published_at) : '';
+        html += '<div class="status-banner scheduled">⏰ 예약 완료' + (schTime ? ' <small>(' + esc(schTime) + ')</small>' : '') + '</div>';
+      }
       const hubNextHtml = buildHubNextHtml(eps, selEp);
-      if (ep.schedule_note || hubNextHtml) {
+      const zackHtml = buildZackHtml(ep);
+      if (ep.schedule_note || zackHtml || hubNextHtml) {
         html += '<div class="meta-note">';
         if (ep.schedule_note) html += '<div>📌 ' + formatScheduleHtml(ep.schedule_note) + '</div>';
-        if (hubNextHtml) html += '<div class="hub-next-line' + (ep.schedule_note ? '' : ' solo') + '">' + hubNextHtml + '</div>';
+        if (zackHtml) html += zackHtml;
+        if (hubNextHtml) html += '<div class="hub-next-line' + ((ep.schedule_note || zackHtml) ? '' : ' solo') + '">' + hubNextHtml + '</div>';
         html += '</div>';
       }
       if (ep.thumbnail_guide) {
@@ -765,10 +828,19 @@
       return fname || String((e && (e.episode_title || e.episode_id)) || '');
     }
 
+    function buildZackHtml(ep) {
+      if (!ep || ep.publish_status === 'published' || ep.publish_status === 'scheduled' || !ep.zack_rec) return '';
+      const z = ep.zack_rec;
+      const dtHtml = z.date_label ? formatScheduleHtml(z.date_label) : '';
+      const head = z.headline ? ' · ' + esc(z.headline) : '';
+      const rsn = z.reason ? '<div style="font-size:12px;color:#475569;margin-top:2px;">└ ' + esc(z.reason) + '</div>' : '';
+      return '<div class="zack-line"><span class="z-tag">ZACK #' + esc(z.rank || 1) + '</span>' + esc(z.emoji || '📅') + ' 추천일: ' + dtHtml + head + rsn + '</div>';
+    }
+
     function buildHubNextHtml(eps, curIdx) {
       if (!eps || !eps.length) return '';
       const others = eps.map((e, idx) => ({ e, idx })).filter(x => x.idx !== curIdx);
-      const isDone = (e) => /(발행\s*완료|예약\s*완료)/.test(String(e.schedule_note || ''));
+      const isDone = (e) => e.publish_status === 'published' || e.publish_status === 'scheduled' || /(발행\s*완료|예약\s*완료)/.test(String(e.schedule_note || ''));
       const pending = others.filter(x => !isDone(x.e)).reverse();
       if (pending.length > 0) {
         const pills = pending.map(x => {
