@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 19:30 KST",
+  "updated_at": "2026-12-05 19:41 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1397,6 +1397,121 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "116_robot_65w_charger",
+          "episode_title": "116번 — 표정 바뀌는 65W 로봇 고속충전기",
+          "updated_at": "2026-12-05",
+          "folder_url": "https://drive.google.com/drive/folders/1lsmC1m3oWzSubHE3FM5T0uTHC3V8N-z3",
+          "schedule_note": "권장 업로드: 평일 점심 12:00~13:00 / 밤 20:30~22:00 (주말 오전 10:30~12:30 / 저녁 19:30~21:30) · 연결 링크: https://tolog.kr/loden/116/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "videos": [
+            {
+              "name": "로덴스튜디오_116_표정바뀌는_65W_로봇충전기.mp4",
+              "sizeMB": 21.24,
+              "viewUrl": "https://drive.google.com/file/d/17j7rwMCOWhoaCqqARyAQuXp72xFUCoWg/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=17j7rwMCOWhoaCqqARyAQuXp72xFUCoWg",
+              "directUrl": "./media/05_loden_116_robot_65w_charger.mp4",
+              "filename": "로덴스튜디오_116_hub_web.mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "Daft Punk - Instant Crush (Instrumental)",
+              "note": "로봇 피규어 감성과 65W 테크 언박싱 컷 전환에 찰떡인 레트로 신스팝 비트 (Mix 12~15%)"
+            },
+            {
+              "title": "Tom Misch - South of the River (Instrumental)",
+              "note": "데스크테리어·멀티탭 거치 컷에서 세련된 책상 무드를 끌어올리는 펑키 그루브"
+            },
+            {
+              "title": "Disclosure - Latch (Instrumental)",
+              "note": "LED 표정 변화·3포트 동시 고속충전 하이라이트 구간에 리듬감을 살리는 업템포 일렉트로닉"
+            },
+            {
+              "title": "L'Impératrice - Vanille Fraise",
+              "note": "글로벌 데스크셋업·가젯 릴스에서 완주율이 높은 경쾌한 프렌치 누디스코"
+            },
+            {
+              "title": "FKJ - Skyline",
+              "note": "자석 신발 거치·클린 스튜디오 클로즈업 컷에 깔끔하게 어우러지는 칠 시티팝"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n책상 멀티탭마다 뭉쳐 있는 투박한 충전기들, 볼 때마다 은근 신경 쓰이더라고요.\n\n신발 톡 벗겨서 꽂으면 충전 상태에 따라 로봇 표정이 바뀌고, 한 손 크기인데 65W 3포트로 노트북이랑 폰까지 한 번에 끝나는 거 있죠? ✨\n\n3만 원대로 책상 분위기까지 살려주는 로봇 충전기 찾으시면 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "와이프가 또 귀여운 피규어 샀냐고 한소리 하다가 본인 폰 고속충전 꽂아보고 바로 하나 더 주문해 달래요 😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "충전될 때마다 표정이 바뀌는 65W 로봇 고속충전기 🤖\n신발 벗기면 220V 플러그 등장 + C타입 2개·A타입 1개 3포트 동시 충전 + 자석 신발 거치까지 끝 ✨\n\n#데스크테리어 #고속충전기 #책상꾸미기 #남자템 #신박한템"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "정보 궁금하신 분들은 프로필 링크에서 '116번' 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "충전될 때마다 LED 표정이 바뀌는 3만 원대 65W 로봇 고속충전기 🤖\n\n평소엔 귀여운 피규어처럼 자석 신발에 세워두거나 철제 책상에 붙여두고, 신발만 톡 벗기면 바로 220V 플러그 등장! 65W 고출력 3포트로 노트북과 스마트폰을 동시에 고속 충전할 수 있어요 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 바로 확인하세요!"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 표정 바뀌는 65W 로봇 고속충전기 (116번)\n🔗 https://tolog.kr/loden/116/"
+                }
+              ]
+            },
+            {
+              "id": "naver",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 제목 · 본문",
+                  "text": "충전될 때마다 표정이 바뀐다고? 65W 로봇 고속충전기 🤖\n\n신발 톡 벗기면 220V 플러그 + 65W GaN 고출력 + C타입 2개·A타입 1개 3포트 동시 충전 + 자석 신발 거치까지!\n3만 원대로 데스크 감성과 실용성을 한 번에 챙기는 필수 데스크테리어 아이템입니다.\n\n#데스크테리어 #고속충전기 #65W충전기 #로봇충전기 #책상꾸미기"
+                },
+                {
+                  "label": "네이버 클립 고정 댓글",
+                  "text": "✨ 116번 제품 정보 👉 https://tolog.kr/loden/116/"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목",
+                  "text": "충전될 때마다 표정이 바뀌는 65W 로봇 고속충전기 🤖"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명",
+                  "text": "신발을 톡 벗기면 220V 플러그가 나오고, 콘센트에 꽂으면 충전 상태에 따라 귀여운 LED 표정이 바뀌는 65W 3포트 고속충전기입니다.\n\n✨ 116번 최저가 정보: https://tolog.kr/loden/116/\n\n#데스크테리어 #고속충전기 #65W충전기 #책상꾸미기 #남자템 #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글",
+                  "text": "✨ 116번 제품 최저가 바로가기 👉 https://tolog.kr/loden/116/"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "115_5in1_edc_clip_light",
           "episode_title": "115번 — 5in1 초소형 EDC 클립 라이트",
