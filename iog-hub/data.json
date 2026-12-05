@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 03:02 KST",
+  "updated_at": "2026-12-06 03:06 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -118,7 +118,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 16567
+          "yt_views": 16955
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -715,10 +715,20 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "ready",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 0,
+          "zack_rec": {
+            "date": "2026-12-09",
+            "date_label": "2026-12-09(수)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "schema_version": "1.0",
@@ -830,10 +840,20 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "ready",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 0,
+          "zack_rec": {
+            "date": "2026-12-07",
+            "date_label": "2026-12-07(월)",
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "간격 조정 중 — 약 38시간 뒤 정시 발사 추천",
+            "recommended_at": "내일(7일·월) 18:00~20:00 JST",
+            "reason": "직전 영상 업로드 후 10.1시간 경과 (최소 권장 간격 48시간까지 37.9시간 남음)."
+          }
         },
         {
           "schema_version": "1.0",
@@ -950,7 +970,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "",
-          "yt_views": 987
+          "yt_views": 1230
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -1244,7 +1264,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 100
+          "yt_views": 120
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2567,9 +2587,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 17시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 15시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 31.0시간 경과 (최소 권장 간격 48시간까지 17.0시간 남음)."
+            "reason": "직전 영상 업로드 후 33.1시간 경과 (최소 권장 간격 48시간까지 14.9시간 남음)."
           }
         },
         {
@@ -2762,7 +2782,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 1740
+          "yt_views": 1715
         }
       ]
     },
@@ -4206,5 +4226,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-06 03:02:52 KST"
+  "ct_synced_at": "2026-12-06 05:06:31 KST"
 }
