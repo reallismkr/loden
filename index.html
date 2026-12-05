@@ -124,6 +124,7 @@
     }
 
     .poster-card {
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 16px;
@@ -131,12 +132,68 @@
       display: flex;
       flex-direction: column;
       box-shadow: var(--shadow-card);
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.22s ease;
+      transform-style: preserve-3d;
+      will-change: transform, box-shadow;
+      --mx: 50%;
+      --my: 50%;
+      --sx: 0;
+      --sy: 0;
+      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.24s ease;
+    }
+    .poster-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 4;
+      opacity: 0;
+      background: radial-gradient(
+        420px circle at var(--mx) var(--my),
+        rgba(255, 255, 255, 0.46) 0%,
+        rgba(255, 255, 255, 0.14) 32%,
+        transparent 64%
+      );
+      transition: opacity 0.28s ease;
+    }
+    .poster-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      pointer-events: none;
+      z-index: 5;
+      opacity: 0;
+      box-shadow: inset 0 0 0 1.5px rgba(20, 21, 23, 0.14);
+      transition: opacity 0.28s ease;
+    }
+    .poster-card.mag-card::after {
+      box-shadow: inset 0 0 0 1.5px rgba(31, 66, 48, 0.28);
+    }
+    .poster-card.is-tilting {
+      transition: transform 0.08s linear, box-shadow 0.12s linear, border-color 0.2s ease;
+      border-color: var(--line-strong);
+      box-shadow:
+        calc(var(--sx) * 1px) calc(24px + var(--sy) * 1px) 48px -12px rgba(20, 21, 23, 0.24),
+        0 8px 18px -6px rgba(20, 21, 23, 0.12);
+    }
+    .poster-card.is-tilting::before,
+    .poster-card.is-tilting::after,
+    .poster-card:hover::before,
+    .poster-card:hover::after {
+      opacity: 1;
     }
     .poster-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-hover);
       border-color: var(--line-strong);
+      box-shadow:
+        calc(var(--sx) * 1px) calc(24px + var(--sy) * 1px) 48px -12px rgba(20, 21, 23, 0.24),
+        0 8px 18px -6px rgba(20, 21, 23, 0.12);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .poster-card:hover:not(.is-tilting) {
+        transform: perspective(1000px) translateY(-10px) scale(1.022);
+      }
     }
 
     /* Top Visual Header */
@@ -442,6 +499,47 @@
       쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
     </div>
   </footer>
+
+  <script>
+    (() => {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const cards = document.querySelectorAll('.poster-card');
+      const MAX_TILT = 6.5;
+
+      cards.forEach((card) => {
+        card.addEventListener('pointerenter', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          card.classList.add('is-tilting');
+        });
+
+        card.addEventListener('pointermove', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const px = (x / rect.width) - 0.5;   // -0.5 .. +0.5
+          const py = (y / rect.height) - 0.5;  // -0.5 .. +0.5
+
+          const rotY = px * MAX_TILT * 2;
+          const rotX = -py * MAX_TILT * 2;
+
+          card.style.setProperty('--mx', `${x.toFixed(1)}px`);
+          card.style.setProperty('--my', `${y.toFixed(1)}px`);
+          card.style.setProperty('--sx', `${(-px * 22).toFixed(1)}`);
+          card.style.setProperty('--sy', `${(-py * 14).toFixed(1)}`);
+          card.style.transform =
+            `perspective(1000px) translateY(-10px) scale(1.024) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+        });
+
+        card.addEventListener('pointerleave', () => {
+          card.classList.remove('is-tilting');
+          card.style.transform = '';
+          card.style.setProperty('--sx', '0');
+          card.style.setProperty('--sy', '0');
+        });
+      });
+    })();
+  </script>
 
 </body>
 </html>
