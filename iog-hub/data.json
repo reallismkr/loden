@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 00:05 KST",
+  "updated_at": "2026-12-06 00:07 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -736,7 +736,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "unlisted",
           "zack_rec": {
             "date": "2026-12-09",
             "date_label": "2026-12-09(수)",
@@ -746,7 +746,10 @@
             "headline": "잭 방식 48시간 격일 순번 #2",
             "recommended_at": "",
             "reason": "앞선 대기편 발행 후 +2일 쿨타임"
-          }
+          },
+          "published_at": "2026-12-05 23:46",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "schema_version": "1.0",
@@ -858,7 +861,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "unlisted",
           "zack_rec": {
             "date": "2026-12-07",
             "date_label": "2026-12-07(월)",
@@ -868,7 +871,10 @@
             "headline": "간격 조정 중 — 약 43시간 뒤 정시 발사 추천",
             "recommended_at": "내일(7일·월) 18:00~20:00 JST",
             "reason": "직전 영상 업로드 후 5.1시간 경과 (최소 권장 간격 48시간까지 42.9시간 남음)."
-          }
+          },
+          "published_at": "2026-12-05 23:38",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "schema_version": "1.0",

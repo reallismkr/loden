@@ -268,6 +268,9 @@
     .status-banner.scheduled {
       background: #dbeafe; color: #1e40af; border: 1.5px solid #93c5fd;
     }
+    .status-banner.unlisted {
+      background: #fef3c7; color: #92400e; border: 1.5px solid #fcd34d;
+    }
     .status-banner small { font-weight: 600; opacity: 0.85; }
     .zack-line {
       margin-top: 6px; padding-top: 6px; border-top: 1px dashed #bfdbfe;
@@ -437,7 +440,9 @@
 
       html += '<div class="ep-bar"><select onchange="pickEp(this.value)">';
       eps.forEach((e, i) => {
-        const stPrefix = e.publish_status === 'published' ? '✅ [발행완료] ' : (e.publish_status === 'scheduled' ? '⏰ [예약완료] ' : '');
+        const stPrefix = e.publish_status === 'published' ? '✅ [발행완료] '
+          : (e.publish_status === 'scheduled' ? '⏰ [예약완료] '
+          : (e.publish_status === 'unlisted' ? '📤 [일부공개] ' : ''));
         const label = epDisplayName(e);
         const dt = e.updated_at ? ' (' + e.updated_at + ')' : '';
         html += '<option value="' + i + '"' + (i === selEp ? ' selected' : '') + '>' + esc(stPrefix + label + dt) + '</option>';
@@ -453,6 +458,9 @@
       } else if (ep.publish_status === 'scheduled') {
         const schTime = ep.published_at ? formatKoreanTime(ep.published_at) : '';
         html += '<div class="status-banner scheduled">⏰ 예약 완료' + (schTime ? ' <small>(' + esc(schTime) + ')</small>' : '') + '</div>';
+      } else if (ep.publish_status === 'unlisted') {
+        const upTime = ep.published_at ? formatKoreanTime(ep.published_at) : '';
+        html += '<div class="status-banner unlisted">📤 유튜브 업로드됨 (일부공개 · 예약 대기)' + (upTime ? ' <small>(' + esc(upTime) + ')</small>' : '') + '</div>';
       }
       const hubNextHtml = buildHubNextHtml(eps, selEp);
       const zackHtml = buildZackHtml(ep);
