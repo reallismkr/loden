@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 09:09 KST",
+  "updated_at": "2026-12-05 09:59 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -819,6 +819,95 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
       "episodes": [
+        {
+          "episode_id": "EP02_Underwater_Cofferdam",
+          "episode_title": "EP02 — How Engineers Pour Concrete Underwater (Cofferdam)",
+          "updated_at": "2026-12-05",
+          "folder_url": "https://drive.google.com/drive/folders/1qrxSesfwA_BwPQA4K4Q6n60TWO8JY_ZP",
+          "schedule_note": "[2026-12-05(토)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:19.5 (초대형 펌프 배수 후 수면 아래 50피트 마른 강바닥 노출 3D 단면 + '50 FEET DEEP') · 2순위: 00:27.5 (사방 강물 수압이 강철 벽을 찌그러뜨리려 하는 붉은 경고 X-Ray) · 3순위: 00:03.5 (강물 속 거대 원형 강철 시트파일 박기 단면)",
+          "videos": [
+            {
+              "name": "EP02_Underwater_Cofferdam_720p.mp4",
+              "sizeMB": 56.79,
+              "viewUrl": "https://drive.google.com/file/d/17dgfl9NwOsBQPaL1Zol5xptTjkkIfVca/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=17dgfl9NwOsBQPaL1Zol5xptTjkkIfVca"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "엔지니어들은 강물 속에 콘크리트를 어떻게 씻겨 내려가지 않게 부을까?",
+                  "text": "How Engineers Pour Concrete Underwater Without It Washing Away"
+                },
+                {
+                  "label": "제목 2안 (거대 수중 교각·코퍼댐 해부형)",
+                  "note": "강물을 통째로 밀어내고 수심 15m 아래 교각을 세우는 법",
+                  "text": "How They Build Giant Bridge Piers 50 Feet Underwater"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Dump wet concrete into a rushing river and the current rips it apart before it ever hardens. So how do engineers build massive bridge foundations right in the middle of deep water?\n\nHow a Cofferdam works:\n• Giant vibratory hammers drive interlocking steel sheet piles deep into the riverbed to create a watertight steel pit\n• Massive pumps drain millions of gallons straight out, exposing dry earth 50 feet below the river surface\n• To stop crushing river pressure from imploding the walls or blowing out the floor, crews lock giant steel bracing rings inside and pour a thick concrete seal across the bottom\n• Once the bridge pier is built in dry air, the steel walls are pulled right back out\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #civilengineering #bridge #cofferdam #construction #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "강물 50피트 아래 마른 강철 구덩이 신뢰 여부 토론 + 다음 해부 요청",
+                  "text": "Be honest: imagine standing on dry dirt 50 feet BELOW a raging river with only steel walls holding millions of gallons back—would you trust them to hold? 👇\n\nDrop the next mega-construction process you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "cofferdam,underwater concrete,how bridges are built underwater,bridge pier construction,civil engineering,structural engineering,sheet piles,underwater construction,3D engineering animation,how engineers build bridges,Why Engineers,mega structures,water pressure"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "How do engineers pour concrete underwater without the river washing it away?\n\nThey literally push the river out of the way. Giant hammers drive interlocking steel walls into the riverbed, then massive pumps drain millions of gallons out—exposing dry earth 50 feet below the surface.\n\nTo keep crushing river pressure from imploding the steel pit, crews lock giant bracing rings inside and seal the bottom with concrete before building the bridge pier in dry air.\n\nWould you stand 50 feet under a raging river inside those steel walls? 👇\n\n#engineering #civilengineering #bridge #construction #architecture #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: the ancient Romans actually built wooden cofferdams over 2,000 years ago to construct stone bridges across rivers. What engineering feat should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 깔끔한 공학 요약)",
+                  "text": "How do engineers build giant bridge piers in the middle of a rushing river?\n\n• Interlocking steel sheet piles are hammered deep into the riverbed to form a watertight pit\n• Massive pumps drain millions of gallons out, exposing dry earth 50 feet below the water\n• Heavy steel bracing rings and a bottom concrete seal fight crushing river pressure while crews build the pier in dry air\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Standing 50 feet under a raging river with only steel walls holding the water back—would you trust them to hold? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "How engineers push an entire river out of the way to build bridge piers 🤯\n\n#engineering #civilengineering #bridge #construction #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Would you stand 50 feet below a raging river inside a steel cofferdam? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
           "episode_title": "EP04 — Why Engineers Sit Skyscrapers on Giant Rubber Pads (Base Isolation)",
