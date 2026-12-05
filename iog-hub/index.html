@@ -385,7 +385,9 @@
 
       html += '<div class="ep-bar"><select onchange="pickEp(this.value)">';
       eps.forEach((e, i) => {
-        html += '<option value="' + i + '"' + (i === selEp ? ' selected' : '') + '>' + esc(e.episode_title) + ' (' + esc(e.updated_at || '') + ')</option>';
+        const label = epDisplayName(e);
+        const dt = e.updated_at ? ' (' + e.updated_at + ')' : '';
+        html += '<option value="' + i + '"' + (i === selEp ? ' selected' : '') + '>' + esc(label + dt) + '</option>';
       });
       html += '</select>';
       html += '</div>';
@@ -757,6 +759,12 @@
       });
     }
 
+    function epDisplayName(e) {
+      const v0 = (e && e.videos && e.videos[0]) ? e.videos[0] : null;
+      const fname = v0 ? String(v0.name || v0.filename || '').trim() : '';
+      return fname || String((e && (e.episode_title || e.episode_id)) || '');
+    }
+
     function buildHubNextHtml(eps, curIdx) {
       if (!eps || !eps.length) return '';
       const others = eps.map((e, idx) => ({ e, idx })).filter(x => x.idx !== curIdx);
@@ -764,8 +772,8 @@
       const pending = others.filter(x => !isDone(x.e)).reverse();
       if (pending.length > 0) {
         const pills = pending.map(x => {
-          const raw = String(x.e.episode_title || x.e.episode_id || '');
-          const shortTitle = raw.length > 28 ? raw.slice(0, 28) + '…' : raw;
+          const raw = epDisplayName(x.e);
+          const shortTitle = raw.length > 34 ? raw.slice(0, 34) + '…' : raw;
           return '<button type="button" class="hub-next-pill" onclick="pickEp(' + x.idx + ')">' + esc(shortTitle) + '</button>';
         }).join('');
         return '<span>📦 <strong>허브 다음편 ' + pending.length + '편 대기 중</strong> (전체 ' + eps.length + '편):</span>' + pills;
