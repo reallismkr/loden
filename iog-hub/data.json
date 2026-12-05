@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 08:54 KST",
+  "updated_at": "2026-12-05 09:09 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -819,6 +819,95 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
       "episodes": [
+        {
+          "episode_id": "EP04_Earthquake_Base_Isolation",
+          "episode_title": "EP04 — Why Engineers Sit Skyscrapers on Giant Rubber Pads (Base Isolation)",
+          "updated_at": "2026-12-05",
+          "folder_url": "https://drive.google.com/drive/folders/1CT6OTDVUXGF6QrLP10wYMbVlw2-l11Ex",
+          "schedule_note": "[2026-12-05(토)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:03.2 (맑은 낮 초고층 빌딩 기초 수평 절단 + 거대 검은 고무 패드 삽입 + 상단 'RUBBER PADS' 3D 타이틀) · 2순위: 00:39.0 (면진 패드 3D X-Ray 반단면 절개 + 중앙 고체 납심 유압 관통 + 'LEAD CORE') · 3순위: 00:46.5 (납심 S자 변형 열기 변환 + '-80% FORCE')",
+          "videos": [
+            {
+              "name": "EP04_Earthquake_Base_Isolation_720p.mp4",
+              "sizeMB": 64.87,
+              "viewUrl": "https://drive.google.com/file/d/16muKbdWUF1IGLA5xH8dPhHNetls-zkO0/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=16muKbdWUF1IGLA5xH8dPhHNetls-zkO0"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "엔지니어들은 왜 초고층 빌딩을 거대한 고무 패드 위에 올려놓을까?",
+                  "text": "Why Engineers Sit Entire Skyscrapers on Giant Rubber Pads"
+                },
+                {
+                  "label": "제목 2안 (지진 생존·반전 공학형)",
+                  "note": "땅이 60cm 흔들려도 빌딩을 살려내는 거대 고무·납 패드의 비밀",
+                  "text": "How Giant Rubber Pads Save Skyscrapers From Earthquakes"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Normally, buildings are bolted straight into solid bedrock—which means when a major earthquake hits, the ground snaps sideways and whips the concrete until it shatters.\n\nHow Lead-Rubber Base Isolation works:\n• Engineers completely disconnect the skyscraper from the earth and rest it on stacked steel plates and thick rubber pads\n• When the ground lurches sideways, the rubber stretches to absorb the shock while the tower above barely moves\n• To stop the building from bouncing like a giant spring after the quake, a solid lead core is driven straight through the center of each pad\n• As the soft lead bends, it converts violent shaking into harmless heat—cutting earthquake forces by up to 80%\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #architecture #earthquake #skyscraper #structuralengineering #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "고무 패드 위에 세워진 초고층 빌딩 신뢰 여부 토론 + 다음 해부 소재 유도",
+                  "text": "Be honest: if the ground ripped 2 feet sideways during a massive earthquake, would you trust giant rubber pads to hold up your entire skyscraper? 👇\n\nDrop the next engineering mystery you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "base isolation,earthquake proof building,lead rubber bearing,skyscraper engineering,structural engineering,civil engineering,how buildings survive earthquakes,rubber pads under buildings,seismic isolation,3D engineering animation,architecture explained,Why Engineers,mega structures,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why do engineers literally slice a skyscraper off its foundation and sit it on giant rubber pads?\n\nBolting a tower straight into bedrock turns a major earthquake into a giant whip that shatters concrete. Instead, base isolation disconnects the entire building on stacked layers of steel and thick rubber.\n\nAnd to stop the skyscraper from bouncing like a giant spring after the quake stops, engineers drive a solid lead core straight through the center of every pad—turning violent shaking into harmless heat and slashing earthquake forces by 80%.\n\nWould you trust rubber pads under your skyscraper? 👇\n\n#engineering #architecture #earthquake #skyscraper #civilengineering #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: modern base-isolated hospitals and skyscrapers in earthquake zones are designed to stay completely operational even after a major quake. What structure should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 깔끔한 공학 요약)",
+                  "text": "Why do engineers slice a skyscraper off its foundation and sit it on giant rubber pads?\n\n• Bolted directly to bedrock, violent sideways shaking whips a tower until concrete shatters\n• Stacked steel plates and thick rubber let the ground slide underneath while the building barely moves\n• A solid lead core inside each pad bends and turns shaking into harmless heat, cutting earthquake forces by 80%\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "The ground rips 2 feet sideways while your coffee barely ripples upstairs—would you trust rubber pads under your skyscraper? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why engineers sit entire skyscrapers on giant rubber pads to beat earthquakes 🤯\n\n#engineering #architecture #skyscraper #earthquake #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Would you trust giant rubber pads under a 50-story skyscraper during a major quake? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP01_Taipei101_Damper",
           "episode_title": "EP01 — Taipei 101: 660-Ton Golden Wrecking Ball (TMD)",
