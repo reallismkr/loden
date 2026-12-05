@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 23:56 KST",
+  "updated_at": "2026-12-06 00:01 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -118,7 +118,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 16321
+          "yt_views": 16337
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -610,8 +610,8 @@
             "emoji": "🟡",
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 18시간 뒤 정시 발사 추천",
-            "recommended_at": "내일(6일·일) 18:00~18:30 한국시간",
-            "reason": "직전 영상 업로드 후 29.9시간 경과 (최소 권장 간격 48시간까지 18.1시간 남음)."
+            "recommended_at": "오늘(6일·일) 18:00~18:30 한국시간",
+            "reason": "직전 영상 업로드 후 30.0시간 경과 (최소 권장 간격 48시간까지 18.0시간 남음)."
           }
         }
       ]
@@ -866,8 +866,8 @@
             "emoji": "🟡",
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 43시간 뒤 정시 발사 추천",
-            "recommended_at": "모레(7일·월) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 4.9시간 경과 (최소 권장 간격 48시간까지 43.1시간 남음)."
+            "recommended_at": "내일(7일·월) 18:00~20:00 JST",
+            "reason": "직전 영상 업로드 후 5.0시간 경과 (최소 권장 간격 48시간까지 43.0시간 남음)."
           }
         },
         {
@@ -1183,17 +1183,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-07",
-            "date_label": "2026-12-07(월)",
-            "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 48시간 뒤 정시 발사 추천",
-            "recommended_at": "모레(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 0.3시간 경과 (최소 권장 간격 48시간까지 47.7시간 남음)."
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-08 22:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "EP02_Underwater_Cofferdam",
@@ -1286,7 +1279,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 12
+          "yt_views": 16
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -1376,17 +1369,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-09",
-            "date_label": "2026-12-09(수)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-10 10:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -1479,7 +1465,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 22:00",
           "yt_video_id": "",
-          "yt_views": 229
+          "yt_views": 231
         }
       ]
     },
@@ -2617,8 +2603,8 @@
             "emoji": "🟡",
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 20시간 뒤 정시 발사 추천",
-            "recommended_at": "내일(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 27.9시간 경과 (최소 권장 간격 48시간까지 20.1시간 남음)."
+            "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
+            "reason": "직전 영상 업로드 후 28.0시간 경과 (최소 권장 간격 48시간까지 20.0시간 남음)."
           }
         },
         {
@@ -2811,7 +2797,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 1615
+          "yt_views": 1617
         }
       ]
     },
@@ -4047,7 +4033,7 @@
           "episode_title": "EP02 — Why Fighter Pilots Shrink 2 Inches When They Eject",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/1SaoUXdi9n1ulr72cL9W_jGFzEfUWHVyA",
-          "schedule_note": "[2026-12-07(월)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-08(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:22.5 (반투명 시안 X-Ray 마네킹 + 발광 파란 척추 디스크 압축 + 상단 '2 TONS LOAD' HUD) · 2순위: 00:14.0 (수직 꼬리날개 위로 불꽃 뿜으며 치솟는 사출좌석 + '20 G FORCE' HUD) · 3순위: 00:02.5 (전투기 조종석 Half-Cutaway + 노랑/검정 사출 핸들 + '-2 INCHES' HUD)",
           "videos": [
             {
@@ -4137,8 +4123,8 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-07",
-            "date_label": "2026-12-07(월)",
+            "date": "2026-12-08",
+            "date_label": "2026-12-08(화)",
             "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
@@ -4152,7 +4138,7 @@
           "episode_title": "EP01 — Why the U.S. Navy Hides Submarine Propellers Under Black Tarps",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/18bVl0vMhbzcJc5RYhP4egHkAyuSveqNj",
-          "schedule_note": "[2026-12-05(토)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-06(일)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:04.5 (밤 드라이독 핵잠수함 + 검은 천막 프로펠러 + 상단 골드 '$3 BILLION' HUD + 스케일 마네킹) · 2순위: 00:25.0 (네온 레드 기포 내파 + 금속 침식 + '180 dB' 타깃 HUD) · 3순위: 00:56.0 (시안·골드 'PUMP-JET' HUD + 강철 링 속 7엽 프로펠러 무자막 클린 샷)",
           "videos": [
             {
@@ -4242,8 +4228,8 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-05",
-            "date_label": "2026-12-05(토)",
+            "date": "2026-12-06",
+            "date_label": "2026-12-06(일)",
             "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
@@ -4255,5 +4241,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-05 23:56:36 KST"
+  "ct_synced_at": "2026-12-06 00:01:53 KST"
 }
