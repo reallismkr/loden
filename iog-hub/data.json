@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 00:01 KST",
+  "updated_at": "2026-12-06 00:05 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -118,7 +118,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 16337
+          "yt_views": 16346
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -611,7 +611,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 18시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~18:30 한국시간",
-            "reason": "직전 영상 업로드 후 30.0시간 경과 (최소 권장 간격 48시간까지 18.0시간 남음)."
+            "reason": "직전 영상 업로드 후 30.1시간 경과 (최소 권장 간격 48시간까지 17.9시간 남음)."
           }
         }
       ]
@@ -867,7 +867,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 43시간 뒤 정시 발사 추천",
             "recommended_at": "내일(7일·월) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 5.0시간 경과 (최소 권장 간격 48시간까지 43.0시간 남음)."
+            "reason": "직전 영상 업로드 후 5.1시간 경과 (최소 권장 간격 48시간까지 42.9시간 남음)."
           }
         },
         {
@@ -1465,7 +1465,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 22:00",
           "yt_video_id": "",
-          "yt_views": 231
+          "yt_views": 232
         }
       ]
     },
@@ -2604,7 +2604,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 20시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 28.0시간 경과 (최소 권장 간격 48시간까지 20.0시간 남음)."
+            "reason": "직전 영상 업로드 후 28.1시간 경과 (최소 권장 간격 48시간까지 19.9시간 남음)."
           }
         },
         {
@@ -4241,5 +4241,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-06 00:01:53 KST"
+  "ct_synced_at": "2026-12-06 00:05:52 KST"
 }
