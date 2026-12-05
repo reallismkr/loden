@@ -3,12 +3,1194 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REALISM MAGAZINE — 주간 리얼리즘 매거진 &amp; 유튜브 멤버십 혜택</title>
+  <meta name="description" content="유튜브 리얼리즘(@realism_kr) 멤버십 전용 주간 디지털 매거진. 방산 대장주 심층 분석, 무기 X-Ray 해부, 19+ 금기 실록과 전 기사 1배속 오디오북 혜택을 확인하세요." />
   <meta name="robots" content="noindex, nofollow" />
-  <meta http-equiv="refresh" content="0; url=./vol01/" />
-  <title>REALISM MAGAZINE — 최신호 이동 중</title>
-  <script>location.replace("./vol01/" + location.search + location.hash);</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #f4f3ee;
+      --paper-warm: #f0ebe1;
+      --surface: #ffffff;
+      --ink: #18221d;
+      --ink-soft: #434d47;
+      --ink-muted: #68726c;
+      --forest: #254b38;
+      --forest-dark: #193426;
+      --forest-tint: #e7eee9;
+      --burgundy: #7f1d24;
+      --burgundy-tint: #f8ecec;
+      --brass: #8a6830;
+      --brass-tint: #f5efe3;
+      --line: #d8dbd2;
+      --line-strong: #c2c7bc;
+      --yt-red: #c41e25;
+      --yt-red-hover: #a6161c;
+      --shadow-sm: 0 2px 10px rgba(24, 34, 29, 0.06);
+      --shadow-md: 0 14px 36px -12px rgba(24, 34, 29, 0.16);
+      --shadow-book: 0 28px 58px -18px rgba(15, 25, 20, 0.42), 0 0 0 1px rgba(24, 34, 29, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      word-break: keep-all;
+      letter-spacing: -0.015em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .serif { font-family: 'Noto Serif KR', Georgia, serif; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(244, 243, 238, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .back-hub {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 11px;
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      background: var(--surface);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+    .back-hub:hover {
+      border-color: var(--forest);
+      color: var(--forest);
+    }
+    .brand-title {
+      font-weight: 900;
+      font-size: 15px;
+      letter-spacing: 0.08em;
+      color: var(--forest-dark);
+      white-space: nowrap;
+    }
+    .brand-title span {
+      color: var(--burgundy);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .nav-link {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      transition: color 0.15s;
+    }
+    .nav-link:hover { color: var(--forest); }
+
+    .btn-yt-sm {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 7px;
+      background: var(--yt-red);
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 800;
+      transition: background 0.16s, transform 0.16s;
+      white-space: nowrap;
+    }
+    .btn-yt-sm:hover {
+      background: var(--yt-red-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 64px;
+      background:
+        radial-gradient(ellipse 80% 60% at 80% 15%, rgba(37, 75, 56, 0.09), transparent 70%),
+        linear-gradient(180deg, #f7f6f1 0%, var(--paper) 100%);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--forest-tint);
+      border: 1px solid rgba(37, 75, 56, 0.22);
+      color: var(--forest);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+    }
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--burgundy);
+    }
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(30px, 4.1vw, 46px);
+      line-height: 1.28;
+      font-weight: 900;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+    }
+    .hero h1 .accent {
+      color: var(--forest);
+    }
+    .hero-lead {
+      margin: 0 0 28px;
+      font-size: 17px;
+      line-height: 1.82;
+      color: var(--ink-soft);
+      max-width: 560px;
+    }
+    .hero-lead strong { color: var(--ink); font-weight: 800; }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 26px;
+      border-radius: 9px;
+      background: var(--yt-red);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 800;
+      box-shadow: 0 10px 24px -8px rgba(196, 30, 37, 0.45);
+      transition: all 0.18s ease;
+    }
+    .btn-primary:hover {
+      background: var(--yt-red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -8px rgba(196, 30, 37, 0.55);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 22px;
+      border-radius: 9px;
+      background: var(--surface);
+      border: 1.5px solid var(--forest);
+      color: var(--forest);
+      font-size: 15.5px;
+      font-weight: 800;
+      transition: all 0.18s ease;
+    }
+    .btn-secondary:hover {
+      background: var(--forest);
+      color: #fff;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 18px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      max-width: 540px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+    .trust-check {
+      color: var(--forest);
+      font-weight: 900;
+    }
+
+    /* Magazine Cover Showcase */
+    .cover-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 12px 0;
+    }
+    .cover-frame {
+      position: relative;
+      width: 100%;
+      max-width: 350px;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: var(--shadow-book);
+      border: 1px solid rgba(24, 34, 29, 0.2);
+      background: var(--forest-dark);
+      transform: perspective(1000px) rotateY(-6deg) rotateX(1deg);
+      transition: transform 0.35s ease;
+    }
+    .cover-frame:hover {
+      transform: perspective(1000px) rotateY(-1deg) rotateX(0deg) translateY(-4px);
+    }
+    .cover-frame::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 14px;
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.32), rgba(255, 255, 255, 0.14) 45%, transparent);
+      z-index: 2;
+      pointer-events: none;
+    }
+    .cover-img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+    .cover-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      background: linear-gradient(180deg, rgba(16, 30, 23, 0.72) 0%, rgba(16, 30, 23, 0.1) 42%, rgba(16, 30, 23, 0.88) 100%);
+      color: #f4f3ee;
+    }
+    .cover-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      border-bottom: 1px solid rgba(244, 243, 238, 0.35);
+      padding-bottom: 8px;
+    }
+    .cover-masthead {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      line-height: 1.05;
+      margin-top: 8px;
+    }
+    .cover-bottom-tag {
+      display: inline-block;
+      padding: 4px 10px;
+      background: var(--burgundy);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    .cover-bottom-title {
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 1.38;
+      margin: 0 0 6px;
+    }
+    .cover-bottom-sub {
+      font-size: 12.5px;
+      color: #dce4de;
+      margin: 0;
+      line-height: 1.5;
+    }
+    .floating-pill {
+      position: absolute;
+      right: -8px;
+      bottom: 24px;
+      z-index: 5;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-left: 4px solid var(--forest);
+      border-radius: 8px;
+      padding: 11px 14px;
+      box-shadow: var(--shadow-md);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .floating-pill strong {
+      display: block;
+      color: var(--forest);
+      font-size: 14px;
+    }
+
+    /* Section Base */
+    section.block {
+      padding: 68px 0;
+    }
+    section.block-alt {
+      background: var(--paper-warm);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .sec-head {
+      margin-bottom: 36px;
+    }
+    .sec-kicker {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--forest);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .sec-kicker.burgundy { color: var(--burgundy); }
+    .sec-title {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 900;
+      line-height: 1.32;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .sec-desc {
+      margin: 0;
+      font-size: 16px;
+      color: var(--ink-soft);
+      max-width: 680px;
+    }
+
+    /* 4 Pillars Grid */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .pillar-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .pillar-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .pillar-media {
+      position: relative;
+      height: 210px;
+      background: var(--forest-dark);
+      overflow: hidden;
+    }
+    .pillar-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .pillar-card:hover .pillar-media img {
+      transform: scale(1.03);
+    }
+    .pillar-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 5px 11px;
+      border-radius: 5px;
+      background: rgba(24, 34, 29, 0.88);
+      color: #f4f3ee;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .pillar-badge.red {
+      background: var(--burgundy);
+    }
+    .pillar-lock {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(244, 243, 238, 0.94);
+      color: var(--ink);
+      font-size: 11.5px;
+      font-weight: 800;
+    }
+    .pillar-body {
+      padding: 22px 24px 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .pillar-part {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--forest);
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .pillar-part.red { color: var(--burgundy); }
+    .pillar-title {
+      margin: 0 0 10px;
+      font-size: 20px;
+      font-weight: 900;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+    .pillar-text {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--ink-soft);
+    }
+
+    /* Stock Chart Preview Visual inside Pillar 1 */
+    .chart-visual {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #162b20 0%, #213e2e 100%);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #e9efe9;
+    }
+    .chart-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-top: 26px;
+    }
+    .chart-ticker {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .chart-sub {
+      font-size: 12px;
+      color: #b5c9bc;
+      font-weight: 700;
+    }
+    .chart-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 7px;
+      height: 86px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .bar {
+      flex: 1;
+      border-radius: 3px 3px 0 0;
+      background: rgba(235, 214, 167, 0.35);
+    }
+    .bar.up { background: #d4a656; }
+    .bar.hi { background: #f0d399; }
+    .chart-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #d6e2d9;
+    }
+
+    /* Audio Strip */
+    .audio-banner {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-left: 5px solid var(--brass);
+      border-radius: 10px;
+      padding: 24px 26px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 20px;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .audio-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 12px;
+      background: var(--brass-tint);
+      border: 1px solid rgba(138, 104, 48, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+    }
+    .audio-banner h3 {
+      margin: 0 0 6px;
+      font-size: 19px;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .audio-banner p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-soft);
+      line-height: 1.7;
+    }
+
+    /* Membership Tiers */
+    .tiers {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+    .tier-card {
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-top: 5px solid var(--forest);
+      border-radius: 10px;
+      padding: 30px 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+    .tier-card.featured {
+      border-color: rgba(127, 29, 36, 0.35);
+      border-top: 5px solid var(--burgundy);
+      box-shadow: var(--shadow-md);
+    }
+    .tier-ribbon {
+      position: absolute;
+      top: 22px;
+      right: 22px;
+      padding: 5px 12px;
+      border-radius: 5px;
+      background: var(--burgundy);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .tier-code {
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--forest);
+      margin-bottom: 6px;
+    }
+    .tier-card.featured .tier-code { color: var(--burgundy); }
+    .tier-name {
+      margin: 0 0 10px;
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .tier-price {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+    .tier-price .num {
+      font-size: 36px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+    .tier-price .unit {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+    .tier-list {
+      list-style: none;
+      margin: 0 0 26px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .tier-list li {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink);
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+    .tier-list li .ic {
+      color: var(--forest);
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .tier-list li.highlight {
+      padding: 10px 12px;
+      border-radius: 6px;
+      background: var(--burgundy-tint);
+      border-left: 3.5px solid var(--burgundy);
+      color: var(--burgundy);
+      font-weight: 800;
+    }
+    .tier-list li.highlight .ic { color: var(--burgundy); }
+
+    .tier-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 8px;
+      font-size: 15.5px;
+      font-weight: 800;
+      transition: all 0.16s ease;
+    }
+    .tier-btn.basic {
+      background: var(--forest);
+      color: #fff;
+    }
+    .tier-btn.basic:hover { background: var(--forest-dark); }
+    .tier-btn.pro {
+      background: var(--burgundy);
+      color: #fff;
+    }
+    .tier-btn.pro:hover { background: #65141a; }
+
+    /* Rank Badges */
+    .ranks-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .rank-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 18px 10px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .rank-card.legend {
+      background: var(--forest-tint);
+      border-color: var(--forest);
+    }
+    .rank-symbol {
+      font-size: 22px;
+      font-weight: 900;
+      margin-bottom: 8px;
+      color: var(--forest);
+    }
+    .rank-card.brass .rank-symbol { color: var(--brass); }
+    .rank-card.legend .rank-symbol { color: var(--burgundy); }
+    .rank-title {
+      font-size: 15.5px;
+      font-weight: 900;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .rank-period {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    /* How it works */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 32px;
+    }
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .step-num {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--forest-tint);
+      color: var(--forest);
+      font-size: 12px;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+    .step-title {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .step-desc {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      line-height: 1.68;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      background: linear-gradient(135deg, #1b3829 0%, #13281d 100%);
+      color: #f4f3ee;
+      padding: 64px 0;
+      text-align: center;
+    }
+    .final-cta h2 {
+      margin: 0 0 14px;
+      font-size: clamp(24px, 3.3vw, 36px);
+      font-weight: 900;
+      line-height: 1.35;
+      color: #ffffff;
+    }
+    .final-cta p {
+      margin: 0 auto 28px;
+      max-width: 600px;
+      font-size: 16px;
+      color: #cfdbd2;
+      line-height: 1.78;
+    }
+    .final-btns {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 15px 24px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #f4f3ee;
+      font-size: 15px;
+      font-weight: 700;
+      transition: background 0.16s;
+    }
+    .btn-light:hover { background: rgba(255, 255, 255, 0.18); }
+
+    footer {
+      background: #102018;
+      color: #9bb0a3;
+      padding: 26px 0;
+      text-align: center;
+      font-size: 13px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .cover-stage { order: -1; }
+      .cover-frame { max-width: 300px; transform: none; }
+      .floating-pill { right: 6px; bottom: 10px; }
+      .pillars, .tiers, .steps { grid-template-columns: 1fr; }
+      .ranks-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .nav-link { display: none; }
+      .topbar-inner { height: 58px; }
+      .brand-title { font-size: 13.5px; }
+      .hero { padding: 34px 0 46px; }
+      .trust-strip { grid-template-columns: 1fr; }
+      .audio-banner { grid-template-columns: 1fr; text-align: left; }
+      section.block { padding: 48px 0; }
+      .ranks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .btn-primary, .btn-secondary { width: 100%; }
+    }
+  </style>
 </head>
-<body style="background:#f4f3ee;color:#18221d;font-family:sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
-  <p>REALISM MAGAZINE 창간호로 이동 중입니다... <a href="./vol01/">바로가기</a></p>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-group">
+        <a class="back-hub" href="https://tolog.kr/">← tolog.kr</a>
+        <div class="brand-title serif">REALISM <span>MAGAZINE</span></div>
+      </div>
+      <nav class="nav-links">
+        <a class="nav-link" href="#about">매거진 소개</a>
+        <a class="nav-link" href="#membership">멤버십 혜택</a>
+        <a class="nav-link" href="#ranks">계급장 진급표</a>
+        <a class="btn-yt-sm" href="https://www.youtube.com/@realism_kr" target="_blank" rel="noopener">
+          ▶ 유튜브 바로가기
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          유튜브 @realism_kr 공식 멤버십 전용 · 매주 발행
+        </div>
+        <h1 class="serif">
+          영상에선 다 담지 못한 진짜 이야기,<br />
+          <span class="accent">주간 REALISM MAGAZINE</span>
+        </h1>
+        <p class="hero-lead">
+          방산 대장주 공시·차트 심층 분석부터 현대·고대 무기 X-Ray 해부, 그리고 유튜브 심의상 다룰 수 없는 <strong>19+ 금기 실록</strong>까지.
+          시중 1만 원대 정기간행물급 <strong>20페이지 양면 웹진과 전 기사 1배속 오디오북</strong>을 매주 리얼리즘 멤버십 구독자께만 발행합니다.
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://www.youtube.com/@realism_kr" target="_blank" rel="noopener">
+            ▶ 유튜브 @realism_kr 바로가기
+          </a>
+          <a class="btn-secondary" href="#membership">
+            멤버십 혜택 한눈에 보기 ↓
+          </a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item"><span class="trust-check">✔</span> 35만 구독 채널 공식 주간지</div>
+          <div class="trust-item"><span class="trust-check">✔</span> 월 1,990원부터 전 기사 오디오북</div>
+          <div class="trust-item"><span class="trust-check">✔</span> PC·모바일 앱 설치 없이 즉시 열람</div>
+          <div class="trust-item"><span class="trust-check">✔</span> 매주 멤버십 커뮤니티 전용 코드 지급</div>
+        </div>
+      </div>
+
+      <div class="cover-stage">
+        <div class="cover-frame">
+          <img class="cover-img" src="./vol01/assets/cover_vol01.jpg" alt="REALISM MAGAZINE 창간호 표지 미리보기" />
+          <div class="cover-overlay">
+            <div>
+              <div class="cover-top">
+                <span>WEEKLY EDITION</span>
+                <span>MEMBERS ONLY</span>
+              </div>
+              <div class="cover-masthead serif">REALISM</div>
+            </div>
+            <div>
+              <span class="cover-bottom-tag">주간 20P 풀컬러 + 오디오북</span>
+              <h2 class="cover-bottom-title serif">방산 공시 · 무기 X-Ray · 19+ 금기 실록</h2>
+              <p class="cover-bottom-sub">매주 유튜브 @realism_kr 멤버십 커뮤니티 단독 발행</p>
+            </div>
+          </div>
+        </div>
+        <div class="floating-pill">
+          <strong>🎧 전 기사 1.0배속 음성 해설</strong>
+          페이지 자동 넘김 · 라디오 모드 지원
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Magazine Introduction -->
+  <section id="about" class="block">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">INSIDE REALISM MAGAZINE</div>
+        <h2 class="sec-title serif">매주 한 권, 4가지 핵심 코너로 꽉 채웁니다</h2>
+        <p class="sec-desc">
+          겉치레 굿즈나 어설픈 미니게임은 모두 뺐습니다. 오직 리얼리즘에서만 읽고 들을 수 있는 고밀도 주간 콘텐츠에만 집중합니다.
+        </p>
+      </div>
+
+      <div class="pillars">
+        <!-- Pillar 1 -->
+        <article class="pillar-card">
+          <div class="pillar-media">
+            <div class="chart-visual">
+              <div class="chart-top">
+                <div>
+                  <div class="chart-ticker">방산 대장주 공시·수급 해부</div>
+                  <div class="chart-sub">DART 계약부채 · 매물대 POC · 외인/기관 수급선</div>
+                </div>
+              </div>
+              <div class="chart-bars" aria-hidden="true">
+                <div class="bar" style="height:34%"></div>
+                <div class="bar" style="height:44%"></div>
+                <div class="bar up" style="height:56%"></div>
+                <div class="bar" style="height:48%"></div>
+                <div class="bar up" style="height:68%"></div>
+                <div class="bar up" style="height:74%"></div>
+                <div class="bar" style="height:62%"></div>
+                <div class="bar hi" style="height:88%"></div>
+                <div class="bar hi" style="height:96%"></div>
+              </div>
+              <div class="chart-tags">
+                <span>#DART선수금</span>
+                <span>#별도마진</span>
+                <span>#인터랙티브차트</span>
+              </div>
+            </div>
+            <span class="pillar-badge">PART 01 · 방산 인텔리전스</span>
+            <span class="pillar-lock">🔒 멤버십 전용</span>
+          </div>
+          <div class="pillar-body">
+            <div class="pillar-part">WAR ECONOMICS &amp; STOCK</div>
+            <h3 class="pillar-title serif">방산 대장주 1종목 끝장 해부</h3>
+            <p class="pillar-text">
+              증권사 리포트가 돌려 말하는 핵심 숫자를 직설적으로 풀어냅니다. DART 계약부채(선수금), 영업이익률, 글로벌 수주 파이프라인과 인터랙티브 매물대 차트까지 한눈에 정리합니다.
+            </p>
+          </div>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="pillar-card">
+          <div class="pillar-media">
+            <img src="./vol01/assets/kf21_cutaway.jpg" alt="현대 무기 X-Ray 단면도 미리보기" loading="lazy" />
+            <span class="pillar-badge">PART 02 · 현대 무기 해부</span>
+            <span class="pillar-lock">🔒 멤버십 전용</span>
+          </div>
+          <div class="pillar-body">
+            <div class="pillar-part">MODERN WEAPON X-RAY</div>
+            <h3 class="pillar-title serif">현대 K-방산 무기 정밀 단면도 &amp; X-Ray</h3>
+            <p class="pillar-text">
+              전투기 AESA 레이더, 엔진, 내부무장창, 유도무기까지 겉모습이 아닌 내부 작동 메커니즘을 고해상도 단면도와 X-Ray 작동 영상으로 생생하게 해부합니다.
+            </p>
+          </div>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article class="pillar-card">
+          <div class="pillar-media">
+            <img src="./vol01/assets/singijeon_cutaway.jpg" alt="로스트 아카이브 역사 무기 복원 미리보기" loading="lazy" />
+            <span class="pillar-badge">PART 03 · LOST ARCHIVE</span>
+            <span class="pillar-lock">🔒 멤버십 전용</span>
+          </div>
+          <div class="pillar-body">
+            <div class="pillar-part">HISTORICAL WEAPON RESTORATION</div>
+            <h3 class="pillar-title serif">영상 아카이브 없는 전설의 무기 복원</h3>
+            <p class="pillar-text">
+              문헌과 설계도 속에만 남아 있던 조선 신기전과 세계사의 전설적 병기들을 고증 기반 X-Ray 작동 영상과 군수공학 심층 칼럼으로 눈앞에 되살려냅니다.
+            </p>
+          </div>
+        </article>
+
+        <!-- Pillar 4 -->
+        <article class="pillar-card">
+          <div class="pillar-media">
+            <img src="./vol01/assets/zhongnanhai_night.jpg" alt="19+ 금기 실록 탐사 르포 미리보기" loading="lazy" />
+            <span class="pillar-badge red">PART 04 · 19+ 금기 실록</span>
+            <span class="pillar-lock">🔴 상위 계급 무삭제 6P</span>
+          </div>
+          <div class="pillar-body">
+            <div class="pillar-part red">FORBIDDEN ARCHIVE · 7 PAGES</div>
+            <h3 class="pillar-title serif">유튜브 심의 불가 — 19+ 금기 실록 르포</h3>
+            <p class="pillar-text">
+              노란딱지와 심의 규정 때문에 유튜브 영상에서는 절대 다룰 수 없었던 독재자·첩보·권력 이면의 실화를 공개 사료와 회고록 기반으로 매주 무삭제 연재합니다.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Audio Highlight -->
+      <div class="audio-banner">
+        <div class="audio-icon" aria-hidden="true">📻</div>
+        <div>
+          <h3 class="serif">글씨가 피곤한 날엔, 라디오처럼 편하게 들으세요</h3>
+          <p>
+            <strong>월 1,990원 기본 계급부터 전 기사 1.0배속 본문 음성 해설</strong>을 제공합니다.
+            지금 읽고 있는 문장이 실시간으로 하이라이트되며, 페이지가 끝나면 자동으로 다음 장으로 넘어가 운전·산책 중에도 오디오북처럼 완독할 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Membership Benefits -->
+  <section id="membership" class="block block-alt">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker burgundy">YOUTUBE MEMBERSHIP TIERS</div>
+        <h2 class="sec-title serif">유튜브 멤버십 등급별 혜택 한눈에 보기</h2>
+        <p class="sec-desc">
+          커피 한 잔 가격으로 매주 발행되는 리얼리즘 매거진과 오디오북, 유튜브 댓글 진급 계급장까지 모두 누리실 수 있습니다.
+        </p>
+      </div>
+
+      <div class="tiers">
+        <!-- Tier 1 -->
+        <div class="tier-card">
+          <div>
+            <div class="tier-code">TIER 01 · 기본 계급</div>
+            <h3 class="tier-name serif">주간 매거진 기본 구독</h3>
+            <div class="tier-price">
+              <span class="num">월 1,990원</span>
+              <span class="unit">/ 매주 발행</span>
+            </div>
+            <ul class="tier-list">
+              <li><span class="ic">✔</span><span><strong>주간 REALISM 매거진 본편</strong> (매주 신규 호 발행)</span></li>
+              <li><span class="ic">✔</span><span><strong>리얼리즘 독자 심층 분석 3편</strong> (방산·현대무기·역사)</span></li>
+              <li><span class="ic">✔</span><span><strong>전 기사 1.0배속 음성 해설</strong> + 라디오 자동 페이지 넘김</span></li>
+              <li><span class="ic">✔</span><span><strong>방산 실전 차트·공시 해부</strong> + 무기 X-Ray 작동 영상</span></li>
+              <li><span class="ic">✔</span><span><strong>19+ 금기 실록 1P 맛보기</strong> 열람</span></li>
+              <li><span class="ic">✔</span><span><strong>유튜브 댓글 6단계 진급 계급장 배지</strong></span></li>
+            </ul>
+          </div>
+          <a class="tier-btn basic" href="https://www.youtube.com/@realism_kr" target="_blank" rel="noopener">
+            ▶ 유튜브에서 기본 계급 가입하기
+          </a>
+        </div>
+
+        <!-- Tier 2 -->
+        <div class="tier-card featured">
+          <span class="tier-ribbon">★ 추천 계급</span>
+          <div>
+            <div class="tier-code">TIER 02 · 진정한 후원자</div>
+            <h3 class="tier-name serif">전권 아카이브 + 19+ 무삭제</h3>
+            <div class="tier-price">
+              <span class="num">월 4,990원</span>
+              <span class="unit">/ 풀 패키지</span>
+            </div>
+            <ul class="tier-list">
+              <li><span class="ic">✔</span><span><strong>기본 계급(1,990원) 전체 혜택 100% 포함</strong></span></li>
+              <li class="highlight"><span class="ic">★</span><span>매주 19+ 금기 실록 뒷부분 무삭제 6P 무료 열람 (전용 누아르 BGM 음성 포함)</span></li>
+              <li class="highlight"><span class="ic">★</span><span>역대 발행된 지난 호 전권 아카이브 무제한 무료 열람</span></li>
+              <li class="highlight"><span class="ic">★</span><span>리얼리즘 유튜브 본편 영상 엔딩 크레딧 후원자 이름 공식 등재</span></li>
+              <li class="highlight"><span class="ic">★</span><span>매주 신규 호 통합 열람 코드 최우선 지급</span></li>
+            </ul>
+          </div>
+          <a class="tier-btn pro" href="https://www.youtube.com/@realism_kr" target="_blank" rel="noopener">
+            ▶ 유튜브에서 진정한 후원자 가입하기
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Rank Badges & How It Works -->
+  <section id="ranks" class="block">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">RANK BADGES &amp; GUIDE</div>
+        <h2 class="sec-title serif">유튜브 댓글 6단계 진급 계급장 배지</h2>
+        <p class="sec-desc">
+          멤버십 유지 기간에 따라 유튜브 댓글 옆 계급장이 자동으로 진급합니다. 이병에서 시작해 24개월 전설의 ★장군까지 올라서세요.
+        </p>
+      </div>
+
+      <div class="ranks-grid">
+        <div class="rank-card">
+          <div class="rank-symbol">━</div>
+          <div class="rank-title">이병</div>
+          <div class="rank-period">신규 가입</div>
+        </div>
+        <div class="rank-card">
+          <div class="rank-symbol">≡</div>
+          <div class="rank-title">상병</div>
+          <div class="rank-period">1개월 유지</div>
+        </div>
+        <div class="rank-card">
+          <div class="rank-symbol">≣</div>
+          <div class="rank-title">병장</div>
+          <div class="rank-period">2개월 유지</div>
+        </div>
+        <div class="rank-card brass">
+          <div class="rank-symbol">◆◆◆</div>
+          <div class="rank-title">대위</div>
+          <div class="rank-period">6개월 유지</div>
+        </div>
+        <div class="rank-card brass">
+          <div class="rank-symbol">✿✿✿</div>
+          <div class="rank-title">대령</div>
+          <div class="rank-period">12개월 유지</div>
+        </div>
+        <div class="rank-card legend">
+          <div class="rank-symbol">★</div>
+          <div class="rank-title">★ 장군</div>
+          <div class="rank-period">24개월 전설</div>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step-card">
+          <span class="step-num">STEP 01</span>
+          <h3 class="step-title">유튜브 멤버십 가입</h3>
+          <p class="step-desc">유튜브 리얼리즘(<strong>@realism_kr</strong>) 채널 상단의 <strong>[가입]</strong> 버튼을 눌러 원하시는 계급을 선택하세요.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">STEP 02</span>
+          <h3 class="step-title">멤버십 커뮤니티 코드 확인</h3>
+          <p class="step-desc">매주 유튜브 <strong>멤버십 전용 커뮤니티</strong> 게시물로 최신 호 열람 링크와 등급별 4자리 코드가 발행됩니다.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">STEP 03</span>
+          <h3 class="step-title">PC·모바일 즉시 열람 &amp; 청취</h3>
+          <p class="step-desc">별도 앱 설치나 회원가입 없이 웹에서 바로 양면 매거진을 펼치고 1배속 오디오북을 재생하실 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2 class="serif">지금 유튜브 리얼리즘에서<br />멤버십 혜택을 시작하세요</h2>
+      <p>
+        매주 새롭게 발행되는 REALISM MAGAZINE과 전 기사 오디오북, 그리고 19+ 금기 실록 무삭제판이 유튜브 멤버십 전용 커뮤니티에서 기다리고 있습니다.
+      </p>
+      <div class="final-btns">
+        <a class="btn-primary" href="https://www.youtube.com/@realism_kr" target="_blank" rel="noopener">
+          ▶ 유튜브 @realism_kr 바로가기
+        </a>
+        <a class="btn-light" href="https://tolog.kr/">
+          ← tolog.kr 링크 허브로 돌아가기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      IOG MEDIA STUDIO · REALISM MAGAZINE (@realism_kr) · 본 매거진은 유튜브 멤버십 전용 디지털 간행물입니다.
+    </div>
+  </footer>
+
 </body>
 </html>
