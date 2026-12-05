@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-05 20:15 KST",
+  "updated_at": "2026-12-05 23:03 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1397,6 +1397,138 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "118_asics_gel_trail",
+          "episode_title": "118번 — 아식스 초코브라운 젤 트레일화 (카드뉴스 5장)",
+          "updated_at": "2026-12-05",
+          "folder_url": "https://drive.google.com/drive/folders/1hBjR543sXkT9E1LR_a_a_8VyZyWbsyqq",
+          "schedule_note": "4:5 카드뉴스 5장 · 연결 링크: https://tolog.kr/loden/118/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "videos": [
+            {
+              "name": "118_slide_01.jpg (1번 표지)",
+              "sizeMB": 0.3,
+              "viewUrl": "https://drive.google.com/file/d/1fIrL4fTqT5ZVIpg7UfObbpNN5zimjHOl/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1fIrL4fTqT5ZVIpg7UfObbpNN5zimjHOl"
+            },
+            {
+              "name": "118_slide_02.jpg",
+              "sizeMB": 0.5,
+              "viewUrl": "https://drive.google.com/file/d/1COSCOim3PtW53H8eWkBLShDtI-W34vTd/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1COSCOim3PtW53H8eWkBLShDtI-W34vTd"
+            },
+            {
+              "name": "118_slide_03.jpg",
+              "sizeMB": 0.3,
+              "viewUrl": "https://drive.google.com/file/d/1m-J_cootuWmEMqKag9GjxR79rywAG8v6/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1m-J_cootuWmEMqKag9GjxR79rywAG8v6"
+            },
+            {
+              "name": "118_slide_04.jpg",
+              "sizeMB": 0.4,
+              "viewUrl": "https://drive.google.com/file/d/1IRpr9IfUuvn1SASh-6nOU7VhOYon1v7N/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1IRpr9IfUuvn1SASh-6nOU7VhOYon1v7N"
+            },
+            {
+              "name": "118_slide_05.jpg (CTA)",
+              "sizeMB": 0.3,
+              "viewUrl": "https://drive.google.com/file/d/15FyTg9jlfonN0jOf5E29iCJsR3r6d1XY/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=15FyTg9jlfonN0jOf5E29iCJsR3r6d1XY"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "NewJeans - Supernatural (Instrumental)",
+              "note": "Y2K 2000년대 트레일화·스트릿 패션 캐러셀에 찰떡인 레트로 뉴잭스윙 비트"
+            },
+            {
+              "title": "Nujabes - Feather",
+              "note": "초코브라운·카키 톤 데일리 코디 카드뉴스에 감성을 더하는 재즈 힙합 명곡"
+            },
+            {
+              "title": "Tame Impala - Borderline",
+              "note": "패션 매거진 피드 넘길 때 힙한 리듬감을 유지해 주는 인디 그루브"
+            },
+            {
+              "title": "Men I Trust - Show Me How",
+              "note": "부드러운 무드의 스니커즈 착샷 캐러셀에서 체류 시간을 높이는 드림팝"
+            },
+            {
+              "title": "KAYTRANADA - 10% (Instrumental)",
+              "note": "트렌디한 스트릿·고프코어 룩북 피드에서 반응 좋은 세련된 하우스 비트"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n하루 종일 걸어야 하는 날엔 예쁜 것보다 발 편한 신발부터 찾게 되더라고요.\n\n2000년대 트레일화 감성에 아식스 젤 쿠셔닝이 들어가서 발바닥 충격은 싹 잡아주고, 끈 대신 토글로 슥 조이면 끝이라 출퇴근할 때 진짜 편한 거 있죠? ✨\n\n11만원대 최저가 찾느라 좀 걸렸는데 정보 필요하신 분은 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "출근길에 신발끈 묶다가 버스 놓쳐본 사람만 아는 토글 스트링의 소중함…😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "족저근막염 커뮤니티에서도 난리 난 11만원대 아식스 트레일화 🤎\n젤 쿠셔닝에 끈 없는 토글 스트링이라 신고 벗기 1초 컷 ✨\n\n#아식스운동화 #남자운동화 #데일리신발 #고프코어 #신발추천"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "정보 궁금하신 분들은 프로필 링크에서 '118번' 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "예쁜데 11만원대라 난리 난 아식스 초코브라운 젤 트레일화 🤎\n\n2000년대 트레일화 감성에 아식스 젤 쿠셔닝이 들어가 하루 종일 걸어도 발이 진짜 편하고, 끈 묶을 필요 없는 토글 스트링이라 신고 벗기까지 1초 컷이에요 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 바로 확인하세요!"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 아식스 초코브라운 젤 트레일화 (118번)\n🔗 https://tolog.kr/loden/118/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "하루 종일 걸어도 편한 11만원대 아식스 초코브라운 젤 트레일화 🤎 끈 없는 토글 스트링이라 신고 벗기도 너무 편해요!\n#아식스운동화 #트레일화 #편한운동화 #데일리코디 #남자신발추천"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티/쇼츠 본문",
+                  "text": "족저근막염도 반한 11만원대 아식스 초코브라운 젤 트레일화 🤎\n✨ 최저가 정보: https://tolog.kr/loden/118/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "product_number": "118",
+            "product_label": "아식스 초코브라운 젤 트레일화",
+            "tolog_url": "https://tolog.kr/loden/118/",
+            "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 아식스 초코브라운 젤 트레일화\n🔗 https://tolog.kr/loden/118/"
+          }
+        },
         {
           "episode_id": "117_wireless_tire_pump",
           "episode_title": "117번 — 원터치 무선 타이어 에어펌프",
