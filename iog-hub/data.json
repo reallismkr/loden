@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 00:07 KST",
+  "updated_at": "2026-12-06 01:01 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -118,7 +118,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 16346
+          "yt_views": 16304
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -323,17 +323,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-12",
-            "date_label": "2026-12-12(토)",
-            "rank": 3,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #3",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-12 18:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "20261204_07_주롱_해저_유류비축기지",
@@ -424,17 +417,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-10",
-            "date_label": "2026-12-10(목)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-10 18:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "20261206_05_인천공항_재발사",
@@ -517,9 +503,9 @@
             }
           ],
           "publish_status": "scheduled",
-          "published_at": "2026-12-06 18:00",
+          "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 71
+          "yt_views": 0
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -602,17 +588,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-08",
-            "date_label": "2026-12-08(화)",
-            "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 18시간 뒤 정시 발사 추천",
-            "recommended_at": "오늘(6일·일) 18:00~18:30 한국시간",
-            "reason": "직전 영상 업로드 후 30.1시간 경과 (최소 권장 간격 48시간까지 17.9시간 남음)."
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-08 18:00",
+          "yt_video_id": "",
+          "yt_views": 0
         }
       ]
     },
@@ -736,18 +715,8 @@
               ]
             }
           ],
-          "publish_status": "unlisted",
-          "zack_rec": {
-            "date": "2026-12-09",
-            "date_label": "2026-12-09(수)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
-          },
-          "published_at": "2026-12-05 23:46",
+          "publish_status": "scheduled",
+          "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
           "yt_views": 0
         },
@@ -861,18 +830,8 @@
               ]
             }
           ],
-          "publish_status": "unlisted",
-          "zack_rec": {
-            "date": "2026-12-07",
-            "date_label": "2026-12-07(월)",
-            "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 43시간 뒤 정시 발사 추천",
-            "recommended_at": "내일(7일·월) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 5.1시간 경과 (최소 권장 간격 48시간까지 42.9시간 남음)."
-          },
-          "published_at": "2026-12-05 23:38",
+          "publish_status": "scheduled",
+          "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
           "yt_views": 0
         },
@@ -991,7 +950,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "",
-          "yt_views": 585
+          "yt_views": 826
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -1285,7 +1244,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 16
+          "yt_views": 37
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -1471,7 +1430,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 22:00",
           "yt_video_id": "",
-          "yt_views": 232
+          "yt_views": 233
         }
       ]
     },
@@ -2608,9 +2567,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 20시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 19시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 28.1시간 경과 (최소 권장 간격 48시간까지 19.9시간 남음)."
+            "reason": "직전 영상 업로드 후 29.0시간 경과 (최소 권장 간격 48시간까지 19.0시간 남음)."
           }
         },
         {
@@ -4247,5 +4206,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-06 00:05:52 KST"
+  "ct_synced_at": "2026-12-06 01:01:31 KST"
 }
