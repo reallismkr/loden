@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 16:51 KST",
+  "updated_at": "2026-12-06 16:57 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -115,7 +115,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(6일·일) / 내일(7일·월) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 66.8회(브레이크 기준 800/h 미만) · 경과 46.6시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 66.1회(브레이크 기준 800/h 미만) · 경과 47.3시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -218,7 +218,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 17815
+          "yt_views": 17851
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -320,7 +320,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 12096
+          "yt_views": 12139
         }
       ]
     },
@@ -430,9 +430,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +176회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +196회)",
             "recommended_at": "모레(8일·화) 18:00~18:30 한국시간 이후 추천",
-            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +176회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +196회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -706,7 +706,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 2145
+          "yt_views": 2513
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1151,7 +1151,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "",
-          "yt_views": 1304
+          "yt_views": 1305
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -1358,7 +1358,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 29시간 뒤 정시 발사 추천",
             "recommended_at": "내일(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 18.7시간 경과 (최소 권장 간격 48시간까지 29.3시간 남음)."
+            "reason": "직전 영상 업로드 후 19.3시간 경과 (최소 권장 간격 48시간까지 28.7시간 남음)."
           }
         },
         {
@@ -1545,7 +1545,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 399
+          "yt_views": 422
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -3103,9 +3103,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 2시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 1시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 46.3시간 경과 (최소 권장 간격 48시간까지 1.7시간 남음)."
+            "reason": "직전 영상 업로드 후 46.9시간 경과 (최소 권장 간격 48시간까지 1.1시간 남음)."
           }
         },
         {
@@ -3394,7 +3394,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 2196
+          "yt_views": 2259
         }
       ]
     },
@@ -4630,7 +4630,7 @@
           "episode_title": "EP04 — Why the U.S. President's Car Doors Are 8 Inches Thick",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1H9EzKAz2k9xpqEBHMlfFyZBA3cpv6ATa",
-          "schedule_note": "[2026-12-08(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-09(수)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:04.5 (야간 워싱턴 도로 위 대통령 전용차 측면 도어 8인치 내부 단면 완전 노출 + 상단 '8 INCHES' 골드 HUD) · 2순위: 00:24.5 (5중 복합장갑 강철·알루미늄·티타늄·세라믹·케블라 공중 분해 + 상단 '5-LAYER ARMOR' 골드 HUD) · 3순위: 00:34.5 (10,000fps 세라믹 타일 파쇄 & 금빛 케블라 섬유 충격파 흡수 순간 + 'CERAMIC + KEVLAR' 골드 HUD)",
           "videos": [
             {
@@ -4717,7 +4717,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-09",
+            "date_label": "2026-12-09(수)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
@@ -4819,9 +4830,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +117회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +124회)",
             "recommended_at": "내일(7일·월) 17:00~19:00 EST (한국 07:00~09:00) 이후 추천",
-            "reason": "직전 영상 'Why the U.S. Navy Hides Su...'이 시간당 +117회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "reason": "직전 영상 'Why the U.S. Navy Hides Su...'이 시간당 +124회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -5018,9 +5029,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 2448
+          "yt_views": 2621
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-06 18:57:31 KST"
 }
