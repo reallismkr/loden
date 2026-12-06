@@ -312,7 +312,7 @@
     let lastSyncedCueKey = null;
     let lastSyncedCuePage = null;
 
-    fetch("./assets/audio/sync_cues.json?v=1")
+    fetch("./assets/audio/sync_cues.json?v=2")
       .then(r => r.ok ? r.json() : {})
       .then(data => { SYNC_CUES = data || {}; })
       .catch(() => {});
@@ -461,8 +461,8 @@
     const AUDIO_TRACKS = {
       lockedInvite: { src: "./assets/audio/audio_locked_invite.mp3?v=1", pageIdx: 12, title: "🔒 진정한 후원자 멤버십 안내" },
       stock: { src: "./assets/audio/audio_stock.mp3?v=exact_v10", pageIdx: 2, title: "[1/6] 한화에어로 DART 공시·전쟁경제학" },
-      kf21: { src: "./assets/audio/audio_kf21.mp3?v=exact_v10", pageIdx: 5, title: "[2/6] KF-21 보라매 X-Ray·지정학 해부" },
-      singijeon: { src: "./assets/audio/audio_singijeon.mp3?v=exact_v10", pageIdx: 8, title: "[3/6] 조선 신기전 X-Ray 5단계 발사원리" },
+      kf21: { src: "./assets/audio/audio_kf21.mp3?v=exact_v11", pageIdx: 5, title: "[2/6] KF-21 보라매 X-Ray·지정학 해부" },
+      singijeon: { src: "./assets/audio/audio_singijeon.mp3?v=exact_v11", pageIdx: 8, title: "[3/6] 조선 신기전 X-Ray 5단계 발사원리" },
       mao1: { src: "./assets/audio/audio_mao_p1.mp3?v=exact_v10", pageIdx: 11, title: "[4/6] 밤 11시 춘우당의 치파오 & 진료실" },
       mao2: { src: "./assets/audio/audio_mao_p2.mp3?v=exact_v10", pageIdx: 13, title: "[5/6] 비밀 연회 · 초대형 침대 · 채음보양" },
       mao3: { src: "./assets/audio/audio_mao_p3.mp3?v=exact_v11", pageIdx: 15, title: "[6/6] 버려진 부인 4인 · 장위펑 · 시카고 의문사" }
@@ -1343,15 +1343,15 @@
             <div>
               ${runningHeader("★ 리얼리즘 독자 분석 #02 · 국방부도 쉬쉬하는 KF-21 지정학", 8)}
 
-              <div class="mb-5">
-                <div class="mag-kicker text-[#7f1d24] mb-1.5">F-35와 싸우지 않고도 전 세계를 독식하는 비결</div>
+              <div class="mb-3.5">
+                <div class="mag-kicker text-[#7f1d24] mb-1">F-35와 싸우지 않고도 전 세계를 독식하는 비결</div>
                 <h2 class="mag-h2 font-serif-kr text-[#18221d]">
                   왜 중동 왕실과 동유럽은 F-35 대신<br/>
                   <span class="text-[#254b38]">한국 KF-21 줄을 서는가 — '틈새 패권 전략'</span>
                 </h2>
               </div>
 
-              <div class="mag-body text-[#222b26] space-y-5 mb-5">
+              <div class="mag-body text-[#222b26] space-y-3 mb-3.5">
                 <p class="dropcap">
                   밀리터리 커뮤니티에서는 늘 "KF-21이 미국 F-35를 이길 수 있느냐"는 소모적인 논쟁이 벌어집니다. 하지만 방산 수출의 본질을 꿰뚫는 전략가들은 웃습니다. <strong>KF-21의 진짜 시장은 F-35와 정면으로 붙는 시장이 아니라, '미국이 정치적 이유로 F-35를 절대 안 팔아주는 부자 나라들'</strong>이기 때문입니다.
                 </p>
@@ -1364,10 +1364,50 @@
                 <p>
                   <strong>셋째, 미국조차 KF-21을 묵인할 수밖에 없는 이유:</strong> KF-21이 많이 팔릴수록 미국 GE의 F414 엔진과 핵심 항전 부품도 함께 팔립니다. 중국·러시아 전투기가 중동·동남아에 깔리는 최악의 시나리오를 한국이 대신 막아주면서 엔진 로열티까지 챙기는 '윈-윈 구조'인 셈입니다.
                 </p>
+                <p>
+                  <strong>넷째, 돈 주고도 못 사는 '소스코드 주권'입니다.</strong> 미국 F-35는 구매국이 임무 데이터와 정비망을 미국 서버에 의존해야 하고 타국산 미사일을 마음대로 달 수 없습니다. 반면 한국은 국산 AESA 레이더와 임무컴퓨터 소스코드를 자체 보유해 구매국이 원하는 무장을 빠르게 통합해 주며, 시간당 비행 유지비도 스텔스 도료 관리 부담이 큰 F-35의 절반 수준입니다.
+                </p>
               </div>
 
-              <div class="p-4 bg-[#18221d] text-[#f4f3ee] border-l-4 border-[#d5c39c] mag-sub">
-                <strong class="text-[#ebd6a7] block mb-1">💡 리얼리즘만의 밀리터리 통찰</strong>
+              <div class="mb-3.5 bg-white border border-[#c8cdc1] p-3">
+                <div class="text-xs font-black text-[#254b38] mb-2 flex items-center justify-between">
+                  <span>🔍 국방부 브리핑에 없는 수출 전투기 3파전 실전 비교</span>
+                  <span class="text-[#545c56] font-semibold">도입·주권·유지비 기준</span>
+                </div>
+                <table class="w-full mag-table text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-[#cfd4c8] text-[#545c56] text-[12.5px]">
+                      <th class="py-1 pr-2">구분</th>
+                      <th class="py-1 px-2 text-[#254b38] font-black">KF-21 보라매</th>
+                      <th class="py-1 px-2">미국 F-35A</th>
+                      <th class="py-1 pl-2">프랑스 라팔 F4</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#eaede6] text-[13px]">
+                    <tr>
+                      <td class="py-1 pr-2 font-bold text-[#18221d]">정치 승인</td>
+                      <td class="py-1 px-2 font-bold text-[#254b38]">중동·동유럽 개방</td>
+                      <td class="py-1 px-2 text-[#7f1d24]">미 의회 엄격 통제</td>
+                      <td class="py-1 pl-2">자유(단가 2배↑)</td>
+                    </tr>
+                    <tr>
+                      <td class="py-1 pr-2 font-bold text-[#18221d]">무장 주권</td>
+                      <td class="py-1 px-2 font-bold text-[#254b38]">소스코드·유럽무장 통합</td>
+                      <td class="py-1 px-2">미국 서버·무장 종속</td>
+                      <td class="py-1 pl-2">프랑스제 중심</td>
+                    </tr>
+                    <tr>
+                      <td class="py-1 pr-2 font-bold text-[#18221d]">납기·유지</td>
+                      <td class="py-1 px-2 font-bold text-[#254b38]">빠른 납기 · 저유지비</td>
+                      <td class="py-1 px-2">대기 5년+ · 고비용</td>
+                      <td class="py-1 pl-2">생산 병목 심화</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="p-3.5 bg-[#18221d] text-[#f4f3ee] border-l-4 border-[#d5c39c] mag-sub">
+                <strong class="text-[#ebd6a7] block mb-0.5">💡 리얼리즘만의 밀리터리 통찰</strong>
                 KF-21은 "F-35보다 싸서 팔리는 보급형"이 아닙니다. <strong>미국의 수출 통제선 바로 아래에 형성된 수십조 원짜리 독점 빈틈</strong>을 정확히 찌른 한국 역사상 가장 영리한 지정학 무기입니다.
               </div>
             </div>
@@ -1383,15 +1423,15 @@
 
               ${audioBannerHtml("singijeon")}
 
-              <div class="mb-4">
+              <div class="mb-3.5">
                 <div class="mag-kicker text-[#8a6830] mb-1">1451년 문종화차 · 천무(K239)의 570년 전 원조</div>
                 <h2 class="mag-h2 text-[#18221d]">신기전 발사 메커니즘 — X-Ray 5단계 원리</h2>
               </div>
 
               <!-- Side-by-Side 9:16 ArmorCutaway Flow X-Ray Video + 5-Stage Firing Physics (Zero Black Bars!) -->
-              <div class="grid grid-cols-12 gap-4 items-stretch">
+              <div class="grid grid-cols-12 gap-4 items-stretch mb-4">
                 <figure class="col-span-5 flex flex-col">
-                  <div class="flex-1 min-h-[430px] relative overflow-hidden border-2 border-[#8a6830] bg-[#0e1316] shadow-md rounded-xs">
+                  <div class="flex-1 min-h-[385px] relative overflow-hidden border-2 border-[#8a6830] bg-[#0e1316] shadow-md rounded-xs">
                     <video id="vidSingijeonXray" autoplay loop playsinline controls poster="${ASSETS.singijeonCutaway}" class="w-full h-full object-cover block">
                       <source src="./assets/singijeon_xray_full.mp4?v=1" type="video/mp4" />
                     </video>
@@ -1402,13 +1442,34 @@
                   <figcaption class="mag-cap text-[#545c56] mt-1.5">▲ 도화선 점화 → 한지 약통 연소 → 노즐 추력 → 연쇄 발사</figcaption>
                 </figure>
 
-                <div class="col-span-7 bg-white border border-[#c8cdc1] p-4 flex flex-col justify-between space-y-2.5 mag-sub">
+                <div class="col-span-7 bg-white border border-[#c8cdc1] p-3.5 flex flex-col justify-between space-y-2 mag-sub">
                   <div class="text-sm font-black text-[#7f1d24] border-b border-[#e4e7df] pb-1.5">🔥 X-Ray 내부 투시: 100발 발사 5단계</div>
                   <div><strong class="text-[#254b38]">1단계 · 10열 지그재그 도화선 점화:</strong> 뒷판 도화선을 10발씩 10줄로 연결해 <strong>0.1초 시차 연쇄 발사</strong>로 반동을 1/10로 분산했습니다.</div>
                   <div><strong class="text-[#254b38]">2단계 · 한지 다층 압착 약통 연소:</strong> 쇠통 대신 한지를 아교로 수십 겹 말아 굳힌 약통(지름 6.2cm) 안에서 흑색화약이 초고압 연소합니다.</div>
                   <div><strong class="text-[#8a6830]">3단계 · 바닥 협착 노즐 추력:</strong> 약통 아랫구멍을 좁혀 가스를 고속 분출시킨 구조는 현대 고체로켓의 <strong>라발 노즐</strong>과 동일한 물리 원리입니다.</div>
                   <div><strong class="text-[#7f1d24]">4단계 · 5.2m 대나무 화살대 안정:</strong> 대신기전은 긴 대나무 꼬리날개로 강풍 속에서도 1~2km 적진까지 직진했습니다.</div>
                   <div><strong class="text-[#7f1d24]">5단계 · 2단 '발화통' 공중 폭발:</strong> 추진 화약이 끝나는 순간 앞쪽 종이 폭탄에 불이 옮겨붙어 적진 상공 15m에서 공중 폭발했습니다.</div>
+                </div>
+              </div>
+
+              <div class="bg-[#ecebe3] border border-[#c8cdc1] p-3.5">
+                <div class="text-sm font-black text-[#18221d] mb-2.5 flex items-center justify-between border-b border-[#d4d7cd] pb-1.5">
+                  <span>📐 1474년 『국조오례서례』 병기도설 — 현대 로켓 공학자가 경악한 3가지 비밀</span>
+                  <span class="text-xs font-bold text-[#8a6830]">세계 최고(最古) 표준 로켓 도면</span>
+                </div>
+                <div class="grid grid-cols-3 gap-3 mag-sub">
+                  <div class="bg-white/90 border border-[#d6d9cf] p-2.5">
+                    <div class="font-black text-[#254b38] mb-1">① 0.3mm 단위 표준 공차</div>
+                    <p class="text-[13.5px] leading-[1.62] text-[#222b26]">약통 안지름과 화살대 굵기를 치(3cm)·푼(3mm)·리(0.3mm) 단위로 기록해, 전국 어느 공방에서 만들어도 화차 구멍에 100% 호환되는 <strong>ISO급 표준 설계도</strong>를 완성했습니다.</p>
+                  </div>
+                  <div class="bg-white/90 border border-[#d6d9cf] p-2.5">
+                    <div class="font-black text-[#8a6830] mb-1">② 2단 지연 시한신관</div>
+                    <p class="text-[13.5px] leading-[1.62] text-[#222b26]">산화신기전과 대신기전은 추진 화약이 다 타는 찰나에만 앞쪽 발화통으로 불이 넘어가도록 <strong>별도 지연 도화선</strong>을 설계해 적진 상공에서 정확히 공중 폭발시켰습니다.</p>
+                  </div>
+                  <div class="bg-white/90 border border-[#d6d9cf] p-2.5">
+                    <div class="font-black text-[#7f1d24] mb-1">③ 장마철 들기름 방수막</div>
+                    <p class="text-[13.5px] leading-[1.62] text-[#222b26]">종이 약통의 치명적 약점인 습기를 잡기 위해 겉면에 <strong>들기름과 송진</strong>을 여러 겹 코팅했습니다. 비바람 치는 야전에서도 불발률 없이 점화되는 실전 방수 공학이었습니다.</p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1422,12 +1483,12 @@
             <div>
               ${runningHeader("1593 행주대첩 실록 · 화력전의 대반전 (2/3)", 10)}
 
-              <div class="mb-4">
+              <div class="mb-3.5">
                 <div class="mag-kicker text-[#254b38] mb-1">1593년 2월 12일 행주산성 현장 재구성</div>
                 <h2 class="mag-h2 font-serif-kr text-[#18221d]">화차 40량이 3만 정예 왜군을 꺾은 날</h2>
               </div>
 
-              <figure class="mb-4">
+              <figure class="mb-3.5">
                 <div class="aspect-[16/9] relative overflow-hidden border-2 border-[#254b38] bg-[#0e1316] shadow-md">
                   <video autoplay loop muted playsinline controls poster="${ASSETS.singijeonBattle}" class="w-full h-full object-cover block">
                     <source src="${ASSETS.singijeonVideo}" type="video/mp4" />
@@ -1439,13 +1500,34 @@
                 <figcaption class="mag-cap text-[#545c56] mt-1.5">▲ 일본 조총 유효사거리(80m) 밖에서 수천 발의 화살과 불기둥을 쏟아부은 행주산성 화차 진지</figcaption>
               </figure>
 
-              <div class="mag-body text-[#222b26] space-y-4">
+              <div class="mag-body text-[#222b26] space-y-3 mb-4">
                 <p class="dropcap">
                   1593년 2월 12일 새벽, 행주산성. 권율 장군이 이끈 조선군과 의병은 불과 <strong>2,800명</strong>이었고, 성벽 아래를 에워싼 우키타 히데이에의 정예 왜군은 <strong>3만 명</strong>이 넘었습니다. 일본군 주력 화기인 조총의 유효사거리는 약 80m. 하지만 조선군 진지에는 변이중이 개량해 올려보낸 <strong>화차 40여 량</strong>이 버티고 있었습니다.
                 </p>
                 <p>
                   왜군 선봉이 산비탈 150m 지점에 올라서는 순간, 40량의 화차에서 도화선이 일제히 타들어가며 <strong>수 초 만에 수천 발의 화살과 불기둥이 하늘을 뒤덮었습니다.</strong> 조총 사거리에 닿기도 전에 진형이 산산조각 난 왜군은 아홉 차례 파상공격 끝에 결국 총사령관 우키타까지 부상을 입고 패퇴했습니다. 영국 콩그레브 로켓(1806년)보다 <strong>350년 앞선 조선의 로켓 공학</strong>이 역사를 바꾼 순간이었습니다.
                 </p>
+                <p>
+                  <strong>왜군의 심리를 무너뜨린 진짜 비결은 '모듈 교체 순환 사격'과 음향 심리전이었습니다.</strong> 조선군과 의병들은 뒤쪽에서 미리 장전해 둔 예비 발사틀을 통째로 갈아 끼우며 쉬지 않고 화력을 쏟아부었습니다. 좁은 산비탈에 울려 퍼진 천둥 같은 굉음과 짙은 유황 연기는 1발 장전에 30~40초가 걸리던 조총 부대의 시야와 지휘 체계를 완전히 마비시켰습니다.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2.5 bg-[#18221d] text-[#f4f3ee] p-3 border-t-2 border-[#d5c39c]">
+                <div class="border-r border-[#33463c] pr-2.5">
+                  <div class="text-[11.5px] text-[#ebd6a7] font-bold">⚔️ 유효 사거리 격차</div>
+                  <div class="text-[14.5px] font-black mt-0.5">조총 80m vs 화차 150m+</div>
+                  <div class="text-[12px] text-[#cfd6d1] mt-0.5">적 사거리 밖 선제 화망 형성</div>
+                </div>
+                <div class="border-r border-[#33463c] pr-2.5">
+                  <div class="text-[11.5px] text-[#ebd6a7] font-bold">🔥 순간 화력 교환비</div>
+                  <div class="text-[14.5px] font-black mt-0.5">분당 2발 vs 1량 100발</div>
+                  <div class="text-[12px] text-[#cfd6d1] mt-0.5">예비틀 교체로 재장전 공백 제거</div>
+                </div>
+                <div>
+                  <div class="text-[11.5px] text-[#ebd6a7] font-bold">🩸 왜군 지휘부 직격</div>
+                  <div class="text-[14.5px] font-black mt-0.5">우키타·이시다·깃카와 부상</div>
+                  <div class="text-[12px] text-[#cfd6d1] mt-0.5">9차 파상공격 끝 전면 철수</div>
+                </div>
               </div>
             </div>
             ${runningFooter("LOST ARCHIVE VOL.01", "조선 신기전 2/3")}
@@ -1458,15 +1540,15 @@
             <div>
               ${runningHeader("★ 리얼리즘 독자 분석 #03 · 교과서가 숨긴 조선의 군수공장", 11)}
 
-              <div class="mb-5">
-                <div class="mag-kicker text-[#8a6830] mb-1.5">15세기판 K-방산 수직계열화와 표준화의 비밀</div>
+              <div class="mb-3.5">
+                <div class="mag-kicker text-[#8a6830] mb-1">15세기판 K-방산 수직계열화와 표준화의 비밀</div>
                 <h2 class="mag-h2 font-serif-kr text-[#18221d]">
                   왜 세종·문종은 정예 궁수 대신<br/>
                   <span class="text-[#254b38]">'농민 1명이 100발 쏘는 로켓 공장'을 세웠나</span>
                 </h2>
               </div>
 
-              <div class="mag-body text-[#222b26] space-y-5 mb-5">
+              <div class="mag-body text-[#222b26] space-y-3 mb-3.5">
                 <p class="dropcap">
                   역사 교과서는 신기전을 그저 "세종 대왕이 만든 훌륭한 전통 무기" 정도로 적고 넘어갑니다. 하지만 현대 군수 경제학의 눈으로 조선왕조실록을 다시 읽으면 소름 돋는 사실이 보입니다. <strong>신기전과 문종화차는 인구와 기병 열세를 기술 표준화로 뒤집으려 한 조선 왕실의 국가 총력 프로젝트</strong>였습니다.
                 </p>
@@ -1479,9 +1561,32 @@
                 <p>
                   <strong>셋째, 뼈아픈 역사의 교훈:</strong> 임진왜란 이후 조선이 예산 부족과 당쟁을 이유로 이 놀라운 화차 대량생산 체계를 유지하지 못하고 축소한 순간, 조선은 다시 외세의 침략 앞에 무너졌습니다.
                 </p>
+                <p>
+                  <strong>넷째, 575년 뒤 폴란드 평원에서 부활한 '화차 DNA'입니다.</strong> 문종화차가 추구했던 <strong>모듈 교체·단시간 대량 화력 집중·초고속 국산 대량생산</strong>이라는 3대 설계 철학은 오늘날 한화에어로스페이스의 <strong>K239 천무 다연장로켓</strong>에 그대로 살아 숨 쉬고 있습니다. 폴란드와 중동이 미국 하이마스 대신 천무에 줄을 서는 이유 역시 15세기 문종이 풀었던 화력 방정식과 정확히 같습니다.
+                </p>
               </div>
 
-              <div class="p-3.5 bg-[#f8f0ee] border-l-4 border-[#7f1d24] mag-sub text-[#1e1815]">
+              <div class="mb-3.5 bg-white border border-[#c8cdc1] p-3">
+                <div class="text-xs font-black text-[#254b38] mb-2 border-b border-[#e4e7df] pb-1">
+                  🧬 575년 K-방산 유전자 비교: 문종화차(1451) → K239 천무(2026)
+                </div>
+                <div class="grid grid-cols-3 gap-2.5 text-[13px] leading-[1.55]">
+                  <div class="bg-[#f4f3ee] p-2 border-l-2 border-[#254b38]">
+                    <div class="font-black text-[#18221d]">① 모듈 교체 장전</div>
+                    <div class="text-[#444e48] mt-0.5">예비 신기전기 교체 ↔ 천무 239mm 로켓 포드 고속 교체</div>
+                  </div>
+                  <div class="bg-[#f4f3ee] p-2 border-l-2 border-[#8a6830]">
+                    <div class="font-black text-[#18221d]">② 순간 포화 화력</div>
+                    <div class="text-[#444e48] mt-0.5">0.1초 시차 100발 연사 ↔ 1분 내 축구장 3개 초토화</div>
+                  </div>
+                  <div class="bg-[#f4f3ee] p-2 border-l-2 border-[#7f1d24]">
+                    <div class="font-black text-[#18221d]">③ 국산 수직계열화</div>
+                    <div class="text-[#444e48] mt-0.5">염초·한지·대나무 자급 ↔ 추진체·발사대·탄약 국내 양산</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-3 bg-[#f8f0ee] border-l-4 border-[#7f1d24] mag-sub text-[#1e1815]">
                 <strong>🔴 다음 장(12P)부터 분위기 완전 전환:</strong> 공영방송과 유튜브에서는 단 1분도 다룰 수 없었던 <strong>19+ 금기 실록 7P 탐사 르포</strong>로 들어갑니다.
               </div>
             </div>
