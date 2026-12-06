@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 15:00 KST",
+  "updated_at": "2026-12-06 15:05 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1250,6 +1250,95 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
       "episodes": [
+        {
+          "episode_id": "EP05_Roman_vs_Modern_Concrete",
+          "episode_title": "EP05 — Why 2,000-Year-Old Roman Concrete Gets Stronger (Modern vs Roman)",
+          "updated_at": "2026-12-06",
+          "folder_url": "https://drive.google.com/drive/folders/1TbFkJT7xLJJgEQTMJn6N3lPNDOzAY1ic",
+          "schedule_note": "[2026-12-11(금)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:01.8 (맑은 낮 좌측 현대 부두 붕괴 '50 YEARS' vs 우측 2,000년 로마 석조 방파제 Clash 분할) · 2순위: 00:25.0 (화이트 스튜디오 로마 콘크리트 단면 + 하얀 구형 'LIME POCKETS') · 3순위: 00:35.0 (균열 속 광물 결정 자가 치유 타임랩스 '2 WEEKS HEAL')",
+          "videos": [
+            {
+              "name": "EP05_Roman_vs_Modern_Concrete_720p.mp4",
+              "sizeMB": 69.11,
+              "viewUrl": "https://drive.google.com/file/d/193PVNODEnbQLpV_VNyE7-i2gJ6XCLMft/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=193PVNODEnbQLpV_VNyE7-i2gJ6XCLMft"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 & Clash 대결형)",
+                  "note": "현대 콘크리트는 50년이면 무너지는데, 왜 2,000년 로마 항구는 더 단단해질까?",
+                  "text": "Why 2,000-Year-Old Roman Concrete Outlasts Modern Concrete"
+                },
+                {
+                  "label": "제목 2안 (자가 치유 미스터리 강조형)",
+                  "note": "단 2주 만에 균열을 스스로 치유하는 2,000년 로마 콘크리트의 비밀",
+                  "text": "How Ancient Roman Concrete Literally Heals Its Own Cracks"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Modern concrete crumbles in 50 years—yet 2,000-year-old Roman harbors are still getting stronger against crashing ocean waves.\n\nHow Roman self-healing concrete works:\n• Inside modern concrete, salty seawater seeps into cracks and rusts steel rebar—swelling up to 6x its size and shattering the concrete from the inside out\n• Ancient Romans mixed volcanic ash with scorching-hot quicklime, trapping tiny white lime pockets inside the stone\n• When a crack forms, rushing seawater dissolves those lime pockets into a mineral paste that hardens and seals the crack completely in just 2 weeks\n• The catch: without steel rebar, Roman concrete snaps under a skyscraper's stretching forces—so engineers are now fusing Roman self-healing lime into modern steel-reinforced mixes\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #architecture #romanconcrete #concrete #civilengineering #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "고대 로마 콘크리트 vs 현대 강철 신뢰 토론 + 다음 해부 소재 유도",
+                  "text": "Be honest: would you trust 2,000-year-old Roman concrete technology under a modern skyscraper—or stick with pure modern steel? 👇\n\nDrop the next engineering mystery you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "roman concrete,modern concrete,self healing concrete,lime clasts,volcanic ash concrete,why roman concrete lasts 2000 years,steel rebar rust,structural engineering,civil engineering,ancient engineering,3D engineering animation,architecture explained,Why Engineers,materials science"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Modern concrete crumbles in 50 years—so why are 2,000-year-old Roman harbors getting stronger?\n\nInside modern concrete, seawater seeps into tiny cracks and rusts the steel rebar, swelling up to 6x its size and shattering the concrete from the inside out.\n\nAncient Romans skipped steel and mixed volcanic ash with scorching-hot quicklime—trapping white lime pockets that dissolve in seawater and seal cracks completely in just 2 weeks. Now engineers are fusing that ancient chemistry straight into modern steel-reinforced mixes.\n\nWould you trust 2,000-year-old concrete under a modern skyscraper? 👇\n\n#engineering #architecture #romanconcrete #concrete #civilengineering #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: researchers proved in 2023 that the tiny white lime clasts once dismissed as 'poor mixing' were actually the secret behind Roman concrete's self-healing power. What should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 깔끔한 공학 요약)",
+                  "text": "Modern concrete crumbles in 50 years—yet 2,000-year-old Roman harbors keep getting stronger.\n\n• Seawater rusts modern steel rebar, expanding up to 6x and shattering concrete from the inside out\n• Ancient Romans hot-mixed volcanic ash and quicklime, trapping tiny white lime pockets inside the stone\n• When cracks form, seawater turns those pockets into a mineral paste that seals the crack in 2 weeks\n• Without steel, it snaps under skyscraper tension—so engineers are now fusing both\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Ancient chemistry meets modern steel—would you trust 2,000-year-old Roman concrete tech under a modern skyscraper? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why 2,000-year-old Roman concrete heals its own cracks while modern concrete crumbles 🤯\n\n#engineering #architecture #romanconcrete #concrete #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Would you trust 2,000-year-old Roman concrete under a modern skyscraper? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP03_London_Melting_Skyscraper",
           "episode_title": "EP03 — How This London Skyscraper Melted a Parked Jaguar (Walkie-Talkie)",
