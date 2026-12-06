@@ -164,10 +164,10 @@
           ctx.beginPath(); ctx.moveTo(padL, (y0 + y1) / 2); ctx.lineTo(w - padR, (y0 + y1) / 2); ctx.stroke();
           ctx.setLineDash([]);
           if (activeMode === "poc") {
-            const lbl = "POC 기관 매집 중심대 (345k~358k)";
+            const lbl = "예시 POC 거래 집중 구간 (345k~358k)";
             ctx.font = "bold 9.5px 'Noto Sans KR', sans-serif";
             const tw = ctx.measureText(lbl).width;
-            const lx = padL + chartW * 0.36;
+            const lx = padL + chartW * 0.32;
             const ly = y0 + 2;
             ctx.fillStyle = "rgba(250, 250, 246, 0.92)";
             ctx.fillRect(lx - 4, ly - 1, tw + 8, 13);
@@ -229,13 +229,13 @@
         ctx.strokeStyle = "#7f1d24"; ctx.lineWidth = 1.6; ctx.stroke();
         ctx.fillStyle = "#7f1d24";
         ctx.font = "bold 9.5px 'Noto Sans KR', sans-serif";
-        ctx.fillText("⚡ MACD 양전환 + 거래대금 2.4x 돌파", Math.max(padL, bx - 125), by - 14);
+        ctx.fillText("예시: MACD 양전환·거래량 증가 구간", Math.max(padL, bx - 140), by - 14);
       }
       if (activeMode === "flow") {
         const fx = xFor(18), fy = yForP(data[18].high);
         ctx.fillStyle = "#7f1d24";
         ctx.font = "bold 9.5px 'Noto Sans KR', sans-serif";
-        ctx.fillText("▼ 뉴스 추격 고점 (외인 매도)", fx - 40, fy - 4);
+        ctx.fillText("▼ 예시: 단기 과열·수급 이탈 구간", Math.max(padL, fx - 55), fy - 4);
       }
 
       // 4. Lower Sub-Panel (Dynamic by activeMode)
