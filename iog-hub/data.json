@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 15:07 KST",
+  "updated_at": "2026-12-06 15:16 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -115,7 +115,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(6일·일) / 내일(7일·월) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 85.4회(브레이크 기준 800/h 미만) · 경과 45.1시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 66.6회(브레이크 기준 800/h 미만) · 경과 45.6시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -218,7 +218,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 17739
+          "yt_views": 17765
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -339,7 +339,7 @@
           "episode_title": "9호 — 두바이 아틀란티스 더 로열 (1박 1억 두바이 레고 호텔에 1,300톤 다리 띄운 한국 공법)",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/11jRZsXNPVQo1XD5j8l3ie9vDw7dgr8Vk",
-          "schedule_note": "권장 예약: 2026-12-14(월) 오후 6시 (12/12 8호 남극 장보고 과학기지 발행 후 48시간 격일 황금 슬롯)",
+          "schedule_note": "[2026-12-14(월)] 권장 예약: 2026-12-14(월) 오후 6시 (12/12 8호 남극 장보고 과학기지 발행 후 48시간 격일 황금 슬롯)",
           "thumbnail_guide": "1순위 (최강 CTR): 1:39.5 (99.5초 · 3D 아시아·중동 지도 위 싱가포르 마리나 베이 샌즈 × 두바이 아틀란티스 더 로열 + 황금 아치 + 정중앙 4괘 태극기 · 무글자) · 2순위 (클라이맥스): 1:27.5 (87.5초 · 1,300톤 강철 스카이브리지 80m 공중 부양 황금 결합 순간) · 3순위 (체감 충격): 1:00.0 (60.0초 · 90m 하늘 수영장 스카이브리지 위 중형차 800대 + '1,300톤') · 4순위 (엔딩 임팩트): 1:48.5 (108.5초 · 90m 하늘 수영장 노을 + 마네킹 엄지 척 + 4괘 태극기 + '아틀란티스 더 로열 X 대한민국')",
           "videos": [
             {
@@ -422,7 +422,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-14",
+            "date_label": "2026-12-14(월)",
+            "rank": 1,
+            "emoji": "🔴",
+            "signal": "WAIT",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +139회)",
+            "recommended_at": "모레(8일·화) 18:00~18:30 한국시간 이후 추천",
+            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +139회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+          }
         },
         {
           "episode_id": "20261205_08_남극_장보고_과학기지",
@@ -695,7 +706,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 1571
+          "yt_views": 1694
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1255,7 +1266,7 @@
           "episode_title": "EP05 — Why 2,000-Year-Old Roman Concrete Gets Stronger (Modern vs Roman)",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1TbFkJT7xLJJgEQTMJn6N3lPNDOzAY1ic",
-          "schedule_note": "[2026-12-11(금)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-12(토)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:01.8 (맑은 낮 좌측 현대 부두 붕괴 '50 YEARS' vs 우측 2,000년 로마 석조 방파제 Clash 분할) · 2순위: 00:25.0 (화이트 스튜디오 로마 콘크리트 단면 + 하얀 구형 'LIME POCKETS') · 3순위: 00:35.0 (균열 속 광물 결정 자가 치유 타임랩스 '2 WEEKS HEAL')",
           "videos": [
             {
@@ -1337,7 +1348,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-12",
+            "date_label": "2026-12-12(토)",
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "간격 조정 중 — 약 30시간 뒤 정시 발사 추천",
+            "recommended_at": "내일(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 영상 업로드 후 17.7시간 경과 (최소 권장 간격 48시간까지 30.3시간 남음)."
+          }
         },
         {
           "episode_id": "EP03_London_Melting_Skyscraper",
@@ -2735,14 +2757,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published",
+          "published_at": "2026-06-17 18:56",
+          "yt_video_id": "",
+          "yt_views": 1923059
         },
         {
           "episode_id": "BM_06_MG42_히틀러의_전기톱",
           "episode_title": "BM_06 — 총소리만 들어도 적군이 얼어붙었다는 1초 20발 괴물 기관총 (MG42 히틀러의 전기톱)",
           "updated_at": "2026-12-05",
           "folder_url": "https://drive.google.com/drive/folders/1CO_Z5z6QhS27d_XB_jjRaLyAXcFC0yef",
-          "schedule_note": "[2026-12-10(목)] 권장 업로드: 2026-12-09 (수) 20:30 KST (직전 BM_05 시간당 100회 미만 식은 후 발사) · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
+          "schedule_note": "[2026-12-11(금)] 권장 업로드: 2026-12-09 (수) 20:30 KST (직전 BM_05 시간당 100회 미만 식은 후 발사) · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
           "videos": [
             {
               "name": "EP06_BM_06_MG42_히틀러의_전기톱_7_92mm.mp4",
@@ -2830,14 +2856,14 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-10",
-            "date_label": "2026-12-10(목)",
+            "date": "2026-12-11",
+            "date_label": "2026-12-11(금)",
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 3시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 44.7시간 경과 (최소 권장 간격 48시간까지 3.3시간 남음)."
+            "reason": "직전 영상 업로드 후 45.3시간 경과 (최소 권장 간격 48시간까지 2.7시간 남음)."
           }
         },
         {
@@ -4449,7 +4475,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-07",
+            "date_label": "2026-12-07(월)",
+            "rank": 1,
+            "emoji": "🔴",
+            "signal": "WAIT",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +116회)",
+            "recommended_at": "내일(7일·월) 17:00~19:00 EST (한국 07:00~09:00) 이후 추천",
+            "reason": "직전 영상 'Why the U.S. Navy Hides Su...'이 시간당 +116회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+          }
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -4645,9 +4682,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 2248
+          "yt_views": 2317
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-06 17:16:14 KST"
 }
