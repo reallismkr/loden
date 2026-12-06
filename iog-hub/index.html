@@ -440,7 +440,7 @@
           if (!res.ok) throw new Error('HTTP ' + res.status);
           HUB = await res.json();
         }
-        statusEl.innerText = '업데이트 · ' + (HUB.updated_at || '');
+        statusEl.innerText = '업데이트 · ' + String(HUB.updated_at || '').replace(/\s*KST\s*$/i, ' (파타야)');
 
         const params = new URLSearchParams(window.location.search);
         const qCh = params.get('ch');
@@ -520,14 +520,14 @@
 
       html += '<div class="meta-box">';
       if (ep.publish_status === 'published') {
-        const pubTime = ep.published_at ? formatKoreanTime(ep.published_at) : '';
+        const pubTime = ep.published_at ? formatPattayaTimestamp(ep.published_at) : '';
         const viewsTxt = (typeof ep.yt_views === 'number' && ep.yt_views > 0) ? ' · 조회수 ' + ep.yt_views.toLocaleString() + '회' : '';
         html += '<div class="status-banner published">✅ 발행 완료' + (pubTime ? ' <small>(' + esc(pubTime) + esc(viewsTxt) + ')</small>' : '') + '</div>';
       } else if (ep.publish_status === 'scheduled') {
-        const schTime = ep.published_at ? formatKoreanTime(ep.published_at) : '';
+        const schTime = ep.published_at ? formatPattayaTimestamp(ep.published_at) : '';
         html += '<div class="status-banner scheduled">⏰ 예약 완료' + (schTime ? ' <small>(' + esc(schTime) + ')</small>' : '') + '</div>';
       } else if (ep.publish_status === 'unlisted') {
-        const upTime = ep.published_at ? formatKoreanTime(ep.published_at) : '';
+        const upTime = ep.published_at ? formatPattayaTimestamp(ep.published_at) : '';
         html += '<div class="status-banner unlisted">📤 유튜브 업로드됨 (일부공개 · 예약 대기)' + (upTime ? ' <small>(' + esc(upTime) + ')</small>' : '') + '</div>';
       }
       const hubNextHtml = buildHubNextHtml(eps, selEp);
@@ -958,29 +958,67 @@
     function esc(s) {
       return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
-    function formatKoreanTime(str) {
+    function fmt12hKr(h, min) {
+      h = ((h % 24) + 24) % 24;
+      let period, h12;
+      if (h === 0) { period = '오전'; h12 = 12; }
+      else if (h < 12) { period = '오전'; h12 = h; }
+      else if (h === 12) { period = '오후'; h12 = 12; }
+      else { period = '오후'; h12 = h - 12; }
+      return period + ' ' + h12 + '시' + (min > 0 ? ' ' + min + '분' : '');
+    }
+
+    function relDateLabel(dt) {
       const dows = ['일', '월', '화', '수', '목', '금', '토'];
       const now = new Date();
       const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
-      let out = String(str || '').replace(/(?:어제\s+|오늘\s+|내일\s+|모레\s+)?(20\d{2})-(\d{1,2})-(\d{1,2})(?:\s*\([월화수목금토일]\))?/g, (m, y, mo, da) => {
-        const yy = parseInt(y, 10), mm = parseInt(mo, 10), dd = parseInt(da, 10);
-        const dt = new Date(yy, mm - 1, dd);
-        const dow = dows[dt.getDay()];
-        const diff = Math.round((dt.getTime() - todayMid) / 86400000);
-        const rel = diff === 0 ? '오늘 ' : diff === 1 ? '내일 ' : diff === 2 ? '모레 ' : diff === -1 ? '어제 ' : '';
-        return rel + mm + '/' + dd + '(' + dow + ')';
+      const dayMid = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate()).getTime();
+      const diff = Math.round((dayMid - todayMid) / 86400000);
+      const rel = diff === 0 ? '오늘 ' : diff === 1 ? '내일 ' : diff === 2 ? '모레 ' : diff === -1 ? '어제 ' : '';
+      return rel + (dt.getMonth() + 1) + '/' + dt.getDate() + '(' + dows[dt.getDay()] + ')';
+    }
+
+    // Convert KST "YYYY-MM-DD HH:MM" timestamp -> Pattaya (UTC+7, -2h)
+    function formatPattayaTimestamp(str) {
+      const m = String(str || '').match(/(20\d{2})-(\d{1,2})-(\d{1,2})\s+(\d{1,2}):(\d{2})/);
+      if (!m) return formatKoreanTime(str);
+      const dt = new Date(parseInt(m[1], 10), parseInt(m[2], 10) - 1, parseInt(m[3], 10), parseInt(m[4], 10) - 2, parseInt(m[5], 10));
+      return relDateLabel(dt) + ' ' + fmt12hKr(dt.getHours(), dt.getMinutes()) + ' (파타야)';
+    }
+
+    // Format schedule notes into Pattaya time (KST -> -2h + "(파타야)")
+    function formatKoreanTime(str) {
+      let out = String(str || '');
+      const hasExplicitPattaya = /파타야\s*\d{1,2}:\d{2}/.test(out);
+      out = out.replace(/(?:어제\s+|오늘\s+|내일\s+|모레\s+)?(20\d{2})-(\d{1,2})-(\d{1,2})(?:\s*\([월화수목금토일]\))?/g, (m, y, mo, da) => {
+        const dt = new Date(parseInt(y, 10), parseInt(mo, 10) - 1, parseInt(da, 10));
+        return relDateLabel(dt);
       });
-      return out.replace(/(?<!오전\s|오후\s)(\b\d{1,2}):(\d{2})\b/g, (m, hh, mm) => {
-        const h = parseInt(hh, 10);
-        const min = parseInt(mm, 10);
+      if (hasExplicitPattaya) {
+        out = out.replace(/\s*\(?\s*\/?\s*KST\s*\d{1,2}:\d{2}(?:\s*~\s*\d{1,2}:\d{2})?\s*\)?/gi, '');
+        out = out.replace(/파타야\s*(\d{1,2}):(\d{2})(?:\s*~\s*(\d{1,2}):(\d{2}))?/g, (m, h1, m1, h2, m2) => {
+          const s1 = fmt12hKr(parseInt(h1, 10), parseInt(m1, 10));
+          if (h2 !== undefined) {
+            const s2 = fmt12hKr(parseInt(h2, 10), parseInt(m2, 10));
+            return s1 + '~' + s2 + ' (파타야)';
+          }
+          return s1 + ' (파타야)';
+        });
+        return out;
+      }
+      out = out.replace(/(?<!오전\s|오후\s)(\b\d{1,2}):(\d{2})\s*(?:\(?KST\)?|\(한국\/일본 동일\)|한국시간)?/gi, (m, hh, mm) => {
+        const h = parseInt(hh, 10), min = parseInt(mm, 10);
         if (isNaN(h) || h > 24 || isNaN(min) || min > 59) return m;
-        let period, h12;
-        if (h === 0 || h === 24) { period = '오전'; h12 = 12; }
-        else if (h < 12) { period = '오전'; h12 = h; }
-        else if (h === 12) { period = '오후'; h12 = 12; }
-        else { period = '오후'; h12 = h - 12; }
-        return period + ' ' + h12 + '시' + (min > 0 ? ' ' + min + '분' : '');
+        return fmt12hKr(h - 2, min) + ' (파타야)';
       });
+      out = out.replace(/(오전|오후)\s*(\d{1,2})시(?:\s*(\d{1,2})분)?(?!\s*\(파타야\))(?:\s*(?:\(?KST\)?|\(한국\/일본 동일\)|한국시간))?/gi, (m, ap, hh, mm) => {
+        let h = parseInt(hh, 10);
+        const min = parseInt(mm || '0', 10);
+        if (ap === '오후' && h < 12) h += 12;
+        if (ap === '오전' && h === 12) h = 0;
+        return fmt12hKr(h - 2, min) + ' (파타야)';
+      });
+      return out;
     }
 
     function formatScheduleHtml(str) {
@@ -1001,9 +1039,10 @@
       if (!ep || ep.publish_status === 'published' || ep.publish_status === 'scheduled' || !ep.zack_rec) return '';
       const z = ep.zack_rec;
       const dtHtml = z.date_label ? formatScheduleHtml(z.date_label) : '';
+      const tmHtml = z.time_pattaya ? ' <strong>' + esc(z.time_pattaya) + '</strong>' : '';
       const head = z.headline ? ' · ' + esc(z.headline) : '';
       const rsn = z.reason ? '<div style="font-size:12px;color:#475569;margin-top:2px;">└ ' + esc(z.reason) + '</div>' : '';
-      return '<div class="zack-line"><span class="z-tag">ZACK #' + esc(z.rank || 1) + '</span>' + esc(z.emoji || '📅') + ' 추천일: ' + dtHtml + head + rsn + '</div>';
+      return '<div class="zack-line"><span class="z-tag">ZACK #' + esc(z.rank || 1) + '</span>' + esc(z.emoji || '📅') + ' 추천일: ' + dtHtml + tmHtml + head + rsn + '</div>';
     }
 
     function buildHubNextHtml(eps, curIdx) {
