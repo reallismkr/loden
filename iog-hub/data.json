@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 21:21 KST",
+  "updated_at": "2026-12-06 22:22 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -23,7 +23,7 @@
           "episode_title": "LF03 — KF-21 양산 5호기 출고 & 항공우주 티타늄 국산화 대역전극 (모두닥 PPL · 12/9 예정)",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1uXd9Ps0sx9b5VySCNUY0GUHvmJ_O1iHy",
-          "schedule_note": "[2026-12-06(일)] 예정 업로드: 2026-12-09(수) 19:00 KST (트랙 D 롱폼 정규 슬롯) · 유료 단독 PPL(모두닥 · 09:10~10:33 · 유료광고 포함 체크 필수 · 쿠팡 브릿지 제외)",
+          "schedule_note": "[2026-12-07(월)] 예정 업로드: 2026-12-09(수) 19:00 KST (트랙 D 롱폼 정규 슬롯) · 유료 단독 PPL(모두닥 · 09:10~10:33 · 유료광고 포함 체크 필수 · 쿠팡 브릿지 제외)",
           "videos": [
             {
               "name": "LF03_KF21_티타늄_임플란트__모두닥.mp4",
@@ -108,14 +108,14 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-06",
-            "date_label": "2026-12-06(일)",
+            "date": "2026-12-07",
+            "date_label": "2026-12-07(월)",
             "rank": 1,
             "emoji": "🟢",
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
-            "recommended_at": "오늘(6일·일) / 내일(7일·월) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 59.5회(브레이크 기준 800/h 미만) · 경과 51.7시간으로 정시 편성 진행 가능합니다."
+            "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
+            "reason": "직전 영상 시간당 57.3회(브레이크 기준 800/h 미만) · 경과 52.7시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -218,7 +218,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 18070
+          "yt_views": 18123
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -320,7 +320,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 12261
+          "yt_views": 12266
         }
       ]
     },
@@ -430,9 +430,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +306회)",
-            "recommended_at": "모레(8일·화) 18:00~18:30 한국시간 이후 추천",
-            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +306회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +377회)",
+            "recommended_at": "모레(9일·수) 18:00~18:30 한국시간 이후 추천",
+            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +377회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -706,7 +706,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 5022
+          "yt_views": 5909
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1356,9 +1356,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 24시간 뒤 정시 발사 추천",
-            "recommended_at": "내일(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 23.7시간 경과 (최소 권장 간격 48시간까지 24.3시간 남음)."
+            "headline": "간격 조정 중 — 약 23시간 뒤 정시 발사 추천",
+            "recommended_at": "오늘(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 영상 업로드 후 24.8시간 경과 (최소 권장 간격 48시간까지 23.2시간 남음)."
           }
         },
         {
@@ -1545,7 +1545,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 695
+          "yt_views": 763
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -3101,11 +3101,11 @@
             "date": "2026-12-11",
             "date_label": "2026-12-11(금)",
             "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 45시간 뒤 정시 발사 추천",
-            "recommended_at": "모레(8일·화) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 3.3시간 경과 (최소 권장 간격 48시간까지 44.7시간 남음)."
+            "emoji": "🔴",
+            "signal": "WAIT",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +100회)",
+            "recommended_at": "내일(8일·화) 18:00~20:00 한국시간 이후 추천",
+            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +100회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -3298,7 +3298,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 20:00",
           "yt_video_id": "",
-          "yt_views": 1070
+          "yt_views": 1219
         },
         {
           "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
@@ -4830,9 +4830,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 47시간 뒤 정시 발사 추천",
-            "recommended_at": "모레(8일·화) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 1.4시간 경과 (최소 권장 간격 48시간까지 46.6시간 남음)."
+            "headline": "간격 조정 중 — 약 46시간 뒤 정시 발사 추천",
+            "recommended_at": "내일(8일·화) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 영상 업로드 후 2.4시간 경과 (최소 권장 간격 48시간까지 45.6시간 남음)."
           }
         },
         {
@@ -4931,7 +4931,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 9
+          "yt_views": 48
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5029,10 +5029,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 3832
+          "yt_views": 4048
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-06 23:21:37 KST"
+  "ct_synced_at": "2026-12-07 00:22:33 KST"
 }

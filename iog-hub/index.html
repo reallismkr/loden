@@ -189,6 +189,16 @@
     }
     .btn-dm-run:hover { background: #15803d; }
     .btn-dm-run:disabled { opacity: 0.65; cursor: wait; }
+    .btn-ymt {
+      background: linear-gradient(135deg, #6366f1, #7c3aed);
+      color: #fff; border: none; border-radius: 10px;
+      padding: 10px 15px; font-family: inherit; font-size: 13.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      box-shadow: 0 3px 10px rgba(99, 102, 241, 0.3);
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn-ymt:hover { opacity: 0.94; transform: translateY(-1px); }
+    .btn-ymt:disabled { opacity: 0.65; cursor: wait; transform: none; }
     .dm-status-line {
       width: 100%; font-size: 12.5px; font-weight: 600; color: var(--sub);
       background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
@@ -509,7 +519,9 @@
         if (tgHtml) html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임:<br>' + tgHtml + '</div>';
       }
       html += '<div class="video-row">';
+      let primaryVideoName = '';
       (ep.videos || []).forEach(v => {
+        if (!primaryVideoName) primaryVideoName = (v.filename || v.name || '').trim();
         if (v.directUrl) {
           const fname = (v.filename || v.name || 'video.mp4').replace(/\.mp4.*$/i, '') + '.mp4';
           const sz = v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '';
@@ -518,6 +530,10 @@
           html += '<a class="btn-dl" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener">⬇ 영상 다운로드' + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
         }
       });
+      const ymtMeta = YMT_CHANNELS[ch.id];
+      if (ymtMeta && !/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+        html += '<button class="btn-ymt" onclick="launchMultiUpload(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(primaryVideoName) + '\')">' + esc(ymtMeta.label) + '</button>';
+      }
       html += '</div>';
 
       // Upload Checklist (3 targets: 인스타 피드 · 인스타 스토리 · 틱톡)
@@ -947,6 +963,48 @@
         return '<span>📦 <strong>허브 대기 다음편 없음</strong> (총 ' + eps.length + '편 등록 · 모두 예약/발행 완료)</span>';
       }
       return '<span>📦 <strong>허브 대기 다음편 없음</strong> (현재 이 채널 허브 총 ' + eps.length + '편 등록)</span>';
+    }
+
+    const YMT_BRIDGE_URL = 'http://127.0.0.1:8899';
+    const YMT_CHANNELS = {
+      '01_realism': { label: '🚀 유·메 업로드', desc: 'Chrome · 유튜브+메타(인스타·페북)' },
+      '06_beastmode': { label: '🚀 유·메·틱 업로드', desc: 'Chrome · 유튜브+메타+틱톡' },
+      '02_kimdaehan': { label: '🚀 유·메·틱 업로드', desc: 'Chrome · 유튜브+메타+틱톡' },
+      '04_why_engineers': { label: '🚀 유·틱 업로드', desc: 'EGO(ha2ruw) · 유튜브+틱톡' },
+      '08_armor_cutaway': { label: '🚀 유·틱 업로드', desc: 'EGO(immanuel24h) · 유튜브+틱톡' },
+      '03_danmen_jp': { label: '🚀 유·틱 업로드', desc: 'EGO(shinkwankids) · 유튜브+틱톡' }
+    };
+
+    async function launchMultiUpload(btn, chId, epId, videoFilename) {
+      const origLabel = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = origLabel;
+      btn.disabled = true;
+      btn.innerText = '⏳ 스튜디오 여는 중...';
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/launch-upload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            channel_id: chId,
+            episode_id: epId,
+            video_filename: videoFilename || ''
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          throw new Error((data && data.error) || ('HTTP ' + res.status));
+        }
+        const bName = data.browser === 'ego' ? 'EGO' : 'Chrome';
+        const vidNote = data.video_found ? (' · 영상 ' + data.size_mb + 'MB 장전') : ' · 로컬 영상 없음(직접 첨부)';
+        const profWarn = data.profile_ready ? '' : ' ⚠️프로필 미로그인';
+        btn.innerText = '✅ ' + bName + ' 스튜디오 열림!';
+        showToast(bName + ' [' + data.profile_dir + '] 실행 완료' + vidNote + profWarn);
+        setTimeout(() => { btn.disabled = false; btn.innerText = origLabel; }, 3500);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = origLabel;
+        alert('PC 로컬 업로드 브리지(8899)에 연결할 수 없습니다.\nPC에서 upload_bridge_server.py가 실행 중인지 확인해 주세요.\n(' + e.message + ')');
+      }
     }
 
     loadData();
