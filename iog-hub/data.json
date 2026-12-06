@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 05:07 KST",
+  "updated_at": "2026-12-07 05:13 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -110,12 +110,13 @@
           "zack_rec": {
             "date": "2026-12-07",
             "date_label": "2026-12-07(월)",
+            "time_pattaya": "오후 5시 (파타야)",
             "rank": 1,
             "emoji": "🟢",
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 35.6회(브레이크 기준 800/h 미만) · 경과 59.5시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 35.3회(브레이크 기준 800/h 미만) · 경과 59.6시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -699,7 +700,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 8443
+          "yt_views": 8160
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1346,12 +1347,13 @@
           "zack_rec": {
             "date": "2026-12-12",
             "date_label": "2026-12-12(토)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 16시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 31.5시간 경과 (최소 권장 간격 48시간까지 16.5시간 남음)."
+            "reason": "직전 영상 업로드 후 31.6시간 경과 (최소 권장 간격 48시간까지 16.4시간 남음)."
           }
         },
         {
@@ -1538,7 +1540,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1155
+          "yt_views": 1160
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2997,12 +2999,13 @@
           "zack_rec": {
             "date": "2026-12-11",
             "date_label": "2026-12-11(금)",
+            "time_pattaya": "오후 6시 30분 (파타야)",
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +155회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +154회)",
             "recommended_at": "내일(8일·화) 18:00~20:00 한국시간 이후 추천",
-            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +155회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +154회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -4715,6 +4718,7 @@
           "zack_rec": {
             "date": "2026-12-10",
             "date_label": "2026-12-10(목)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
@@ -4820,12 +4824,13 @@
           "zack_rec": {
             "date": "2026-12-08",
             "date_label": "2026-12-08(화)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 39시간 뒤 정시 발사 추천",
             "recommended_at": "내일(8일·화) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 9.1시간 경과 (최소 권장 간격 48시간까지 38.9시간 남음)."
+            "reason": "직전 영상 업로드 후 9.2시간 경과 (최소 권장 간격 48시간까지 38.8시간 남음)."
           }
         },
         {
@@ -4924,7 +4929,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 280
+          "yt_views": 284
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5022,10 +5027,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 5133
+          "yt_views": 5143
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-07 07:07:47 KST"
+  "ct_synced_at": "2026-12-07 07:13:34 KST"
 }
