@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 04:27 KST",
+  "updated_at": "2026-12-07 04:49 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2907,7 +2907,7 @@
           "episode_title": "BM_07 — 세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 (HK MP5 9mm)",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1uLQ2jj_nkIlD-gzq-rji2Rw2nd6lhRHw",
-          "schedule_note": "권장 업로드: 2026-12-11 (금) 20:30 KST (직전 BM_06 시간당 100회 미만 식은 후 발사) · 여성 사수 턴 · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
+          "schedule_note": "[2026-12-11(금)] 권장 업로드: 2026-12-11 (금) 20:30 KST (직전 BM_06 시간당 100회 미만 식은 후 발사) · 여성 사수 턴 · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
           "videos": [
             {
               "name": "EP07_BM_07_HK_MP5_9mm_기관단총.mp4",
@@ -2993,10 +2993,17 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-06-17 18:56",
-          "yt_video_id": "",
-          "yt_views": 1923062
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-11",
+            "date_label": "2026-12-11(금)",
+            "rank": 1,
+            "emoji": "🔴",
+            "signal": "WAIT",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +155회)",
+            "recommended_at": "내일(8일·화) 18:00~20:00 한국시간 이후 추천",
+            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +155회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+          }
         },
         {
           "episode_id": "BM_06_MG42_히틀러의_전기톱",
@@ -3089,17 +3096,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-11",
-            "date_label": "2026-12-11(금)",
-            "rank": 1,
-            "emoji": "🔴",
-            "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +155회)",
-            "recommended_at": "내일(8일·화) 18:00~20:00 한국시간 이후 추천",
-            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +155회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-09 18:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
