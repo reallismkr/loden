@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 14:35 KST",
+  "updated_at": "2026-12-06 14:45 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -115,7 +115,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(6일·일) / 내일(7일·월) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 84.2회(브레이크 기준 800/h 미만) · 경과 44.9시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 85.4회(브레이크 기준 800/h 미만) · 경과 45.1시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -218,7 +218,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 17707
+          "yt_views": 17739
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -605,7 +605,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 1551
+          "yt_views": 1571
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -2561,12 +2561,12 @@
           "zack_rec": {
             "date": "2026-12-10",
             "date_label": "2026-12-10(목)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "간격 조정 중 — 약 3시간 뒤 정시 발사 추천",
+            "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
+            "reason": "직전 영상 업로드 후 44.7시간 경과 (최소 권장 간격 48시간까지 3.3시간 남음)."
           }
         },
         {
@@ -2660,17 +2660,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-08",
-            "date_label": "2026-12-08(화)",
-            "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 3시간 뒤 정시 발사 추천",
-            "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 44.6시간 경과 (최소 권장 간격 48시간까지 3.4시간 남음)."
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-08 20:30",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
@@ -4287,10 +4280,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 2223
+          "yt_views": 2248
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-06 16:35:20 KST"
+  "ct_synced_at": "2026-12-06 16:45:53 KST"
 }
