@@ -280,6 +280,20 @@
       display: inline-block; background: #1e3a8a; color: #fff;
       font-size: 11px; font-weight: 800; padding: 1px 6px; border-radius: 5px; margin-right: 5px;
     }
+    .btn-clip-link {
+      background: #ecfdf5; color: #15803d; border: 1px solid #86efac;
+      border-radius: 10px; padding: 7px 11px; font-family: inherit;
+      font-size: 12.5px; font-weight: 800; cursor: pointer; white-space: nowrap;
+    }
+    .btn-clip-link:hover { background: #dcfce7; }
+    .btn-clip-link:disabled { opacity: 0.65; cursor: wait; }
+    .clip-link-banner {
+      display: none; margin: -4px 0 12px; padding: 9px 12px; border-radius: 10px;
+      background: #f0fdf4; border: 1px solid #86efac; color: #166534;
+      font-size: 12.5px; font-weight: 700; line-height: 1.4;
+    }
+    .clip-link-banner.show { display: block; }
+    .clip-link-banner.err { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -292,10 +306,12 @@
           <div id="status" class="sub">불러오는 중...</div>
         </div>
       </div>
-      <div style="display:flex; gap:6px;">
+      <div style="display:flex; gap:6px; align-items:center;">
+        <button id="btn-clip-link" class="btn-clip-link" onclick="triggerNaverClipLink(this)" title="집 PC가 공개된 네이버 3형제 클립↔블로그 연동을 즉시 실행합니다">🔗 클립연동</button>
         <button id="btn-refresh" class="btn-ghost" onclick="loadData(true)">🔄 새로고침</button>
       </div>
     </div>
+    <div id="clip-link-banner" class="clip-link-banner"></div>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
   </div>
   <div id="toast" class="toast">복사되었습니다 ✓</div>
@@ -573,6 +589,75 @@
     const DM_API_URL = 'https://iog-upload-hub.netlify.app/.netlify/functions/dm-queue';
     const DM_API_KEY = 'iog-hub-dm-2026-secret-v1';
     let DM_POLL_TIMER = null;
+    let CLIP_POLL_TIMER = null;
+
+    async function pollNaverClipStatus(jobId) {
+      const banner = document.getElementById('clip-link-banner');
+      if (!banner) return;
+      try {
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY) + '&t=' + Date.now(), {
+          cache: 'no-store'
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const pcBadge = data.worker_online ? '🟢 PC 워커 연결됨' : '⚪ PC 워커 오프라인 (PC 켜면 자동 실행)';
+        const job = (data.jobs || []).find(j => j.id === jobId)
+          || (data.jobs || []).find(j => j.channel_id === 'naver_blog_clip');
+        banner.classList.add('show');
+        banner.classList.remove('err');
+        if (!job) {
+          banner.innerText = pcBadge + ' · 요청 확인 중...';
+          return;
+        }
+        if (job.status === 'done') {
+          banner.innerText = pcBadge + ' · ✅ ' + job.message;
+        } else if (job.status === 'failed') {
+          banner.classList.add('err');
+          banner.innerText = pcBadge + ' · ⚠️ ' + job.message;
+        } else {
+          const runTxt = job.status === 'running' ? '집 PC에서 네이버 3형제 클립↔블로그 연동 실행 중...' : '집 PC 원격 워커 대기 중 (최대 25초 내 실행)...';
+          banner.innerText = pcBadge + ' · ⏳ ' + runTxt;
+          if (CLIP_POLL_TIMER) clearTimeout(CLIP_POLL_TIMER);
+          CLIP_POLL_TIMER = setTimeout(() => { CLIP_POLL_TIMER = null; pollNaverClipStatus(job.id); }, 4000);
+        }
+      } catch (e) {
+        banner.classList.add('show', 'err');
+        banner.innerText = '⚠️ 클립 연동 상태 조회 실패: ' + e.message;
+      }
+    }
+
+    async function triggerNaverClipLink(btn) {
+      const banner = document.getElementById('clip-link-banner');
+      btn.disabled = true;
+      btn.innerText = '⏳ 전송중...';
+      try {
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY), {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+          body: JSON.stringify({
+            action: 'enqueue',
+            channel_id: 'naver_blog_clip',
+            channel_name: '네이버 3형제 클립연동',
+            episode_id: 'clip_sync_' + Date.now(),
+            episode_title: '공개된 미연동 글 전체 클립↔블로그 연동',
+            include_feed: false
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
+        showToast('🔗 네이버 클립 연동 요청 전송 완료!');
+        if (banner) {
+          banner.classList.add('show');
+          banner.classList.remove('err');
+          banner.innerText = '⏳ 집 PC 원격 워커로 연동 요청을 보냈습니다 (최대 25초 내 자동 실행)...';
+        }
+        pollNaverClipStatus(data.job && data.job.id);
+      } catch (e) {
+        alert('클립 연동 요청 실패: ' + e.message);
+      } finally {
+        setTimeout(() => { btn.disabled = false; btn.innerText = '🔗 클립연동'; }, 2000);
+      }
+    }
 
     async function refreshDmStatus(chId, epId) {
       const box = document.getElementById('dmStatusBox');
