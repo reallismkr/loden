@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 04:52 KST",
+  "updated_at": "2026-12-07 05:07 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -115,7 +115,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 38.5회(브레이크 기준 800/h 미만) · 경과 58.8시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 35.6회(브레이크 기준 800/h 미만) · 경과 59.5시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -699,7 +699,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 8160
+          "yt_views": 8443
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1349,9 +1349,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 17시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 16시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 30.8시간 경과 (최소 권장 간격 48시간까지 17.2시간 남음)."
+            "reason": "직전 영상 업로드 후 31.5시간 경과 (최소 권장 간격 48시간까지 16.5시간 남음)."
           }
         },
         {
@@ -1538,7 +1538,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1116
+          "yt_views": 1155
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2907,7 +2907,7 @@
           "episode_title": "BM_07 — 세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 (HK MP5 9mm)",
           "updated_at": "2026-12-07",
           "folder_url": "https://drive.google.com/drive/folders/1uLQ2jj_nkIlD-gzq-rji2Rw2nd6lhRHw",
-          "schedule_note": "권장 업로드: 2026-12-11 (금) 20:30 KST (직전 BM_06 시간당 100회 미만 식은 후 발사) · 여성 사수 턴 · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
+          "schedule_note": "[2026-12-11(금)] 권장 업로드: 2026-12-11 (금) 20:30 KST (직전 BM_06 시간당 100회 미만 식은 후 발사) · 여성 사수 턴 · 광고 0초 모드 (90일 300만 뷰 돌파 구간)",
           "videos": [
             {
               "name": "EP07_BM_07_HK_MP5_9mm_기관단총.mp4",
@@ -2992,7 +2992,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-11",
+            "date_label": "2026-12-11(금)",
+            "rank": 1,
+            "emoji": "🔴",
+            "signal": "WAIT",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +155회)",
+            "recommended_at": "내일(8일·화) 18:00~20:00 한국시간 이후 추천",
+            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +155회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+          }
         },
         {
           "episode_id": "BM_06_MG42_히틀러의_전기톱",
@@ -4812,9 +4823,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 40시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 39시간 뒤 정시 발사 추천",
             "recommended_at": "내일(8일·화) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 8.5시간 경과 (최소 권장 간격 48시간까지 39.5시간 남음)."
+            "reason": "직전 영상 업로드 후 9.1시간 경과 (최소 권장 간격 48시간까지 38.9시간 남음)."
           }
         },
         {
@@ -4913,7 +4924,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 219
+          "yt_views": 280
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5011,9 +5022,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 5048
+          "yt_views": 5133
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-07 07:07:47 KST"
 }
