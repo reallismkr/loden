@@ -192,13 +192,32 @@
     .btn-ymt {
       background: linear-gradient(135deg, #6366f1, #7c3aed);
       color: #fff; border: none; border-radius: 10px;
-      padding: 10px 15px; font-family: inherit; font-size: 13.5px; font-weight: 800;
+      padding: 9px 13px; font-family: inherit; font-size: 13px; font-weight: 800;
       display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
-      box-shadow: 0 3px 10px rgba(99, 102, 241, 0.3);
+      box-shadow: 0 3px 10px rgba(99, 102, 241, 0.28);
       transition: transform 0.12s ease, opacity 0.15s ease;
     }
-    .btn-ymt:hover { opacity: 0.94; transform: translateY(-1px); }
+    .btn-ymt:hover { opacity: 0.93; transform: translateY(-1px); }
     .btn-ymt:disabled { opacity: 0.65; cursor: wait; transform: none; }
+    .ymt-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+      margin-top: 10px; padding-top: 10px; border-top: 1px dashed #dde3ec;
+    }
+    .btn-plat {
+      border: 1.5px solid var(--border); background: #fff; color: var(--text);
+      border-radius: 10px; padding: 8px 12px; font-family: inherit; font-size: 13px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-plat svg { width: 17px; height: 17px; flex-shrink: 0; }
+    .btn-plat:hover { transform: translateY(-1px); }
+    .btn-plat:disabled { opacity: 0.6; cursor: wait; transform: none; }
+    .btn-plat.yt { border-color: #fecaca; background: #fef2f2; color: #b91c1c; }
+    .btn-plat.yt:hover { background: #fee2e2; }
+    .btn-plat.meta { border-color: #bfdbfe; background: #eff6ff; color: #1d4ed8; }
+    .btn-plat.meta:hover { background: #dbeafe; }
+    .btn-plat.tt { border-color: #cbd5e1; background: #f8fafc; color: #0f172a; }
+    .btn-plat.tt:hover { background: #e2e8f0; }
     .dm-status-line {
       width: 100%; font-size: 12.5px; font-weight: 600; color: var(--sub);
       background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
@@ -531,10 +550,22 @@
         }
       });
       const ymtMeta = YMT_CHANNELS[ch.id];
-      if (ymtMeta && !/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
-        html += '<button class="btn-ymt" onclick="launchMultiUpload(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(primaryVideoName) + '\')">' + esc(ymtMeta.label) + '</button>';
-      }
       html += '</div>';
+      if (ymtMeta && !/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+        const epArg = '\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(primaryVideoName) + '\'';
+        html += '<div class="ymt-bar">';
+        html += '<button class="btn-ymt" onclick="launchMultiUpload(this, ' + epArg + ', null)">' + esc(ymtMeta.label) + '</button>';
+        if (ymtMeta.platforms.includes('youtube')) {
+          html += '<button class="btn-plat yt" onclick="launchMultiUpload(this, ' + epArg + ', [\'youtube\'])">' + ICON_YT + '<span>유튜브</span></button>';
+        }
+        if (ymtMeta.platforms.includes('meta_business')) {
+          html += '<button class="btn-plat meta" onclick="launchMultiUpload(this, ' + epArg + ', [\'meta_business\'])">' + ICON_META + '<span>메타</span></button>';
+        }
+        if (ymtMeta.platforms.includes('tiktok')) {
+          html += '<button class="btn-plat tt" onclick="launchMultiUpload(this, ' + epArg + ', [\'tiktok\'])">' + ICON_TT + '<span>틱톡</span></button>';
+        }
+        html += '</div>';
+      }
 
       // Upload Checklist (3 targets: 인스타 피드 · 인스타 스토리 · 틱톡)
       const chkState = getChecks(ch.id, ep.episode_id);
@@ -966,44 +997,51 @@
     }
 
     const YMT_BRIDGE_URL = 'http://127.0.0.1:8899';
+    const ICON_YT = '<svg viewBox="0 0 24 24" fill="none"><rect width="24" height="17" y="3.5" rx="4.5" fill="#FF0000"/><path d="M10 8.5L15.8 12L10 15.5V8.5Z" fill="#FFF"/></svg>';
+    const ICON_META = '<svg viewBox="0 0 24 24" fill="none"><path d="M5.5 16.5C3.5 16.5 2.5 14.8 2.5 12.5C2.5 9.2 4.4 6.5 6.8 6.5C8.5 6.5 9.9 7.8 11.4 10.2L12 11.2L12.6 10.2C14.1 7.8 15.5 6.5 17.2 6.5C19.6 6.5 21.5 9.2 21.5 12.5C21.5 14.8 20.5 16.5 18.5 16.5C16.8 16.5 15.6 15.3 14.2 13L12 9.4L9.8 13C8.4 15.3 7.2 16.5 5.5 16.5Z" stroke="#0081FB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const ICON_TT = '<svg viewBox="0 0 24 24" fill="none"><path d="M16.5 3C16.8 5.2 18.2 6.8 20.5 7.1V10.1C18.9 10 17.6 9.5 16.5 8.7V14.8C16.5 18.2 13.8 21 10.3 21C6.9 21 4.2 18.3 4.2 14.8C4.2 11.3 6.9 8.6 10.3 8.6C10.7 8.6 11.1 8.6 11.5 8.7V11.8C11.1 11.7 10.7 11.6 10.3 11.6C8.6 11.6 7.3 13 7.3 14.8C7.3 16.5 8.6 17.9 10.3 17.9C12.2 17.9 13.4 16.6 13.4 14.5V3H16.5Z" fill="#0F172A"/></svg>';
     const YMT_CHANNELS = {
-      '01_realism': { label: '🚀 유·메 업로드', desc: 'Chrome · 유튜브+메타(인스타·페북)' },
-      '06_beastmode': { label: '🚀 유·메·틱 업로드', desc: 'Chrome · 유튜브+메타+틱톡' },
-      '02_kimdaehan': { label: '🚀 유·메·틱 업로드', desc: 'Chrome · 유튜브+메타+틱톡' },
-      '04_why_engineers': { label: '🚀 유·틱 업로드', desc: 'EGO(ha2ruw) · 유튜브+틱톡' },
-      '08_armor_cutaway': { label: '🚀 유·틱 업로드', desc: 'EGO(immanuel24h) · 유튜브+틱톡' },
-      '03_danmen_jp': { label: '🚀 유·틱 업로드', desc: 'EGO(shinkwankids) · 유튜브+틱톡' }
+      '01_realism': { label: '🚀 전체 열기', platforms: ['youtube', 'meta_business'] },
+      '06_beastmode': { label: '🚀 전체 열기', platforms: ['youtube', 'meta_business', 'tiktok'] },
+      '02_kimdaehan': { label: '🚀 전체 열기', platforms: ['youtube', 'meta_business', 'tiktok'] },
+      '04_why_engineers': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] },
+      '08_armor_cutaway': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] },
+      '03_danmen_jp': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] }
     };
 
-    async function launchMultiUpload(btn, chId, epId, videoFilename) {
-      const origLabel = btn.dataset.orig || btn.innerText;
-      btn.dataset.orig = origLabel;
+    async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms) {
+      const origHtml = btn.dataset.origHtml || btn.innerHTML;
+      btn.dataset.origHtml = origHtml;
       btn.disabled = true;
-      btn.innerText = '⏳ 스튜디오 여는 중...';
+      btn.innerText = '⏳ 여는 중...';
       try {
+        const payload = {
+          channel_id: chId,
+          episode_id: epId,
+          video_filename: videoFilename || ''
+        };
+        if (Array.isArray(onlyPlatforms) && onlyPlatforms.length) {
+          payload.platforms = onlyPlatforms;
+        }
         const res = await fetch(YMT_BRIDGE_URL + '/api/launch-upload', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            channel_id: chId,
-            episode_id: epId,
-            video_filename: videoFilename || ''
-          })
+          body: JSON.stringify(payload)
         });
         const data = await res.json();
         if (!res.ok || !data.ok) {
           throw new Error((data && data.error) || ('HTTP ' + res.status));
         }
         const bName = data.browser === 'ego' ? 'EGO' : 'Chrome';
-        const vidNote = data.video_found ? (' · 영상 ' + data.size_mb + 'MB 장전') : ' · 로컬 영상 없음(직접 첨부)';
+        const vidNote = data.video_found ? (' · 영상 ' + data.size_mb + 'MB 장전') : ' · 로컬 영상 없음';
         const profWarn = data.profile_ready ? '' : ' ⚠️프로필 미로그인';
-        btn.innerText = '✅ ' + bName + ' 스튜디오 열림!';
+        btn.innerText = '✅ 열림!';
         showToast(bName + ' [' + data.profile_dir + '] 실행 완료' + vidNote + profWarn);
-        setTimeout(() => { btn.disabled = false; btn.innerText = origLabel; }, 3500);
+        setTimeout(() => { btn.disabled = false; btn.innerHTML = origHtml; }, 2600);
       } catch (e) {
         btn.disabled = false;
-        btn.innerText = origLabel;
-        alert('PC 로컬 업로드 브리지(8899)에 연결할 수 없습니다.\nPC에서 upload_bridge_server.py가 실행 중인지 확인해 주세요.\n(' + e.message + ')');
+        btn.innerHTML = origHtml;
+        alert('PC 로컬 업로드 브리지(8899)에 연결할 수 없습니다.\n바탕화면의 IOG_업로드브리지_켜기.vbs를 1회 실행해 주세요.\n(' + e.message + ')');
       }
     }
 
