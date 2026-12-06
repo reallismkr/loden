@@ -147,6 +147,15 @@
       font-size: 13.5px; color: #92400e; background: #fffbeb; border: 1px solid #fde68a;
       border-radius: 9px; padding: 9px 12px; margin-bottom: 10px; font-weight: 600;
     }
+    .btn-thumb-dl {
+      margin-top: 8px;
+      background: #d97706; color: #fff; border: none; border-radius: 8px;
+      padding: 7px 12px; font-family: inherit; font-size: 12.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.25);
+    }
+    .btn-thumb-dl:hover { background: #b45309; }
+    .btn-thumb-dl:disabled { opacity: 0.6; cursor: wait; }
     .music-box {
       background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
       padding: 14px 16px; margin-bottom: 14px;
@@ -535,7 +544,13 @@
         } else if (typeof ep.thumbnail_guide === 'object') {
           tgHtml = Object.entries(ep.thumbnail_guide).map(([k, v]) => '• <strong>' + esc(k) + '</strong>: ' + esc(typeof v === 'object' ? JSON.stringify(v) : v)).join('<br>');
         }
-        if (tgHtml) html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임:<br>' + tgHtml + '</div>';
+        if (tgHtml) {
+          const v0Name = ((ep.videos && ep.videos[0]) ? (ep.videos[0].filename || ep.videos[0].name || '') : '').trim();
+          const thumbBtnHtml = !/iPhone|iPad|Android/i.test(navigator.userAgent || '')
+            ? '<div><button class="btn-thumb-dl" onclick="extractThumbTop1(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(v0Name) + '\')">📸 1순위 썸네일 사진 추출 + 폴더 열기</button></div>'
+            : '';
+          html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임:<br>' + tgHtml + thumbBtnHtml + '</div>';
+        }
       }
       html += '<div class="video-row">';
       let primaryVideoName = '';
@@ -1042,6 +1057,34 @@
         btn.disabled = false;
         btn.innerHTML = origHtml;
         alert('PC 로컬 업로드 브리지(8899)에 연결할 수 없습니다.\n바탕화면의 IOG_업로드브리지_켜기.vbs를 1회 실행해 주세요.\n(' + e.message + ')');
+      }
+    }
+
+    async function extractThumbTop1(btn, chId, epId, videoFilename) {
+      const origHtml = btn.dataset.origHtml || btn.innerHTML;
+      btn.dataset.origHtml = origHtml;
+      btn.disabled = true;
+      btn.innerText = '⏳ 프레임 추출 중...';
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/extract-thumb', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            channel_id: chId,
+            episode_id: epId,
+            video_filename: videoFilename || '',
+            open_folder: true
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || ('HTTP ' + res.status));
+        btn.innerText = '✅ 저장 & 폴더 열림! (' + data.seconds + '초)';
+        showToast('썸네일 저장 완료: ' + data.filename);
+        setTimeout(() => { btn.disabled = false; btn.innerHTML = origHtml; }, 3000);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerHTML = origHtml;
+        alert('썸네일 추출 실패: ' + e.message + '\n(바탕화면 IOG_업로드브리지_켜기.vbs 실행 여부를 확인해 주세요)');
       }
     }
 
