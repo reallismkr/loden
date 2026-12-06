@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 14:45 KST",
+  "updated_at": "2026-12-06 14:59 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4087,6 +4087,100 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
         {
+          "episode_id": "EP03_F35_Engine_Melting_Paradox",
+          "episode_title": "EP03 — Why an F-35 Jet Engine Doesn't Melt Inside 3,600°F Fire",
+          "updated_at": "2026-12-06",
+          "folder_url": "https://drive.google.com/drive/folders/1OmheR4QkNkOixzz-jWAsAazKRZSVliZJ",
+          "schedule_note": "[2026-12-07(월)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:02.5 (F-35 스텔스 후방 동체 청록 3D CAD 반단면 + 내부 백열 화염 + 상단 '3,600°F' 골드 HUD) · 2순위: 00:46.5 (투명 X-Ray 블레이드 내부 푸른 미로 냉각 유로 + 좌측 화염 대비 + 'INTERNAL VEINS' 시안 HUD) · 3순위: 00:54.5 (세라믹 코팅 + 레이저 미세구멍 푸른 필름쿨링 공기막 + 'FILM COOLING' 시안 HUD)",
+          "videos": [
+            {
+              "name": "EP03_ArmorCutaway_F35Engine_720p.mp4",
+              "sizeMB": 80.22,
+              "viewUrl": "https://drive.google.com/file/d/1eEucKZ0A7HjPZoCCDTbryFLBdzpZ3z9B/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1eEucKZ0A7HjPZoCCDTbryFLBdzpZ3z9B"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "F-35 제트 엔진이 화씨 3,600도 불길 속에서 녹지 않는 이유",
+                  "text": "Why an F-35 Jet Engine Doesn't Melt at 3,600°F"
+                },
+                {
+                  "label": "제목 2안 (열역학 역설형)",
+                  "note": "금속 녹는점보다 1,200도 높은 화염을 버티는 제트 엔진의 비밀",
+                  "text": "How an F-35 Engine Survives 1,200°F Past Its Melting Point"
+                },
+                {
+                  "label": "제목 3안 (미스터리·공학 충격형)",
+                  "note": "F-35 엔진 내부 3,600°F의 역설",
+                  "text": "The 3,600°F Paradox Inside an F-35 Jet Engine"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Inside an F-35's Pratt & Whitney F135 jet engine, combustion temperatures reach 3,600°F—more than 1,000°F hotter than the melting point of the nickel superalloy turbine blades spinning at 15,000 RPM.\n\nHow aerospace engineers solved the impossible heat paradox:\n• Single-Crystal Metallurgy: instead of billions of weak microscopic metal grains that crack at high heat, each turbine blade is grown as one single, unbroken crystal with zero weak seams\n• Internal Cooling Labyrinth: cooler pressurized air from the front compressor rushes through microscopic serpentine veins hollowed straight through the core of the blade\n• Laser-Drilled Film Cooling: that cool air blasts out through hundreds of tiny laser-drilled holes, wrapping the blade in an invisible aerodynamic blanket of cool air\n• Ceramic Thermal Barrier: sealed beneath a matte ceramic heat shield, the roaring 3,600°F inferno never actually touches the metal—unlocking 43,000 pounds of thrust\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme aerospace, naval, and defense physics.\n\n#engineering #f35 #jetengine #aerospace #physics #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "단결정 야금학 vs 레이저 미세구멍 필름 쿨링 양자택일 토론 유도",
+                  "text": "Single-crystal metallurgy vs. laser-drilled film cooling—which one is the more insane piece of aerospace engineering? 👇\n\nWhich extreme machine should we dissect in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "F-35 jet engine,Pratt Whitney F135,why jet engines don't melt,single crystal turbine blade,film cooling,3600 degrees jet engine,aerospace engineering,fighter jet engineering,ceramic thermal barrier coating,nickel superalloy,15000 RPM turbine,43000 lbs thrust,3D cutaway animation,Armor Cutaway,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "How does an F-35 jet engine survive 3,600°F fire inside—when its own metal melts at 2,400°F?\n\nAt 15,000 RPM, ordinary turbine blades would soften like butter and tear apart in milliseconds, shredding a $100 million fighter jet from the inside.\n\nFirst, engineers ditched normal polycrystalline metal and grew each nickel superalloy blade as ONE single, unbroken crystal—with zero weak seams.\n\nThen they hollowed each blade into a microscopic labyrinth. Cooler compressor air rushes through internal veins and blasts out through hundreds of laser-drilled holes, wrapping the ceramic-coated blade in an invisible blanket of cool air.\n\nThe roaring 3,600°F inferno never actually touches the metal—unlocking 43,000 lbs of thrust.\n\nSingle-crystal blades or laser-drilled film cooling—which engineering breakthrough blows your mind more? 👇\n\n#engineering #f35 #jetengine #aerospace #physics #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: growing a single-crystal turbine blade takes hours in a specialized vacuum investment-casting furnace where the molten alloy is cooled millimeter by millimeter from a single seed crystal. What military tech should we cut open in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why an F-35 jet engine doesn't melt inside 3,600°F fire—over 1,000°F past its metal's melting point.\n\n• Single-Crystal Blade: grown as one unbroken nickel superalloy crystal with zero weak grain boundaries\n• Internal Labyrinth: cooler compressor air rushes through microscopic serpentine veins inside the blade\n• Film Cooling Shield: air blasts out of hundreds of laser-drilled holes, wrapping the ceramic-coated surface in an invisible blanket of cool air\n• The Result: the roaring inferno never touches the metal, unlocking 43,000 lbs of thrust\n\nSave this for your next aerospace engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Single-crystal metallurgy vs. laser-drilled film cooling—which one is the more insane piece of aerospace engineering? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "How an F-35 jet engine survives 3,600°F fire past its own melting point 🔥✈️\n\n#engineering #f35 #jetengine #aerospace #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Single-crystal metal or laser-drilled air shield—which one is crazier? 👇"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "episode_id": "EP02_Ejection_Seat_Shrink",
           "episode_title": "EP02 — Why Fighter Pilots Shrink 2 Inches When They Eject",
           "updated_at": "2026-12-05",
@@ -4284,6 +4378,5 @@
         }
       ]
     }
-  ],
-  "ct_synced_at": "2026-12-06 16:45:53 KST"
+  ]
 }
