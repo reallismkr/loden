@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 14:15 KST",
+  "updated_at": "2026-12-06 14:35 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -115,7 +115,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(6일·일) / 내일(7일·월) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 70.5회(브레이크 기준 800/h 미만) · 경과 44.6시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 84.2회(브레이크 기준 800/h 미만) · 경과 44.9시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -218,7 +218,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 17498
+          "yt_views": 17707
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -605,7 +605,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 1506
+          "yt_views": 1551
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1344,7 +1344,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 327
+          "yt_views": 336
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2667,9 +2667,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 4시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 3시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 44.2시간 경과 (최소 권장 간격 48시간까지 3.8시간 남음)."
+            "reason": "직전 영상 업로드 후 44.6시간 경과 (최소 권장 간격 48시간까지 3.4시간 남음)."
           }
         },
         {
@@ -4287,10 +4287,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 2175
+          "yt_views": 2223
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-06 16:15:28 KST"
+  "ct_synced_at": "2026-12-06 16:35:20 KST"
 }
