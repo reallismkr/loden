@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 13:03 KST",
+  "updated_at": "2026-12-06 11:13 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -610,7 +610,7 @@
           "channel": "断面と理 (@danmen_ri)",
           "episode_id": "EP04_Kyoto_Machiya_Cooling",
           "episode_title": "EP04 — 교토 마치야「坪庭・通り庭・火袋」무동력 냉방과 연돌효과",
-          "updated_at": "2026-12-05",
+          "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1QI7JN1Bh2sTxaVcweXRjhv3YHP4Eitgz",
           "schedule_note": "[2026-12-09(수)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 40.5초 (교토 마치야 X-Ray 단면 + 0W + 파란 냉기→빨간 열기 대류 펌프)",
           "thumbnail_guide": [
@@ -633,7 +633,7 @@
           "videos": [
             {
               "name": "EP04_JP_Kyoto_Machiya_Cooling_720p.mp4",
-              "sizeMB": 65.43,
+              "sizeMB": 65.48,
               "viewUrl": "https://drive.google.com/file/d/1KzrAP_26bnosH71hRI-gea2-tGIFfwjS/view",
               "downloadUrl": "https://drive.google.com/uc?export=download&id=1KzrAP_26bnosH71hRI-gea2-tGIFfwjS"
             }
@@ -716,9 +716,6 @@
             }
           ],
           "publish_status": "ready",
-          "published_at": "2026-12-09 19:00",
-          "yt_video_id": "",
-          "yt_views": 0,
           "zack_rec": {
             "date": "2026-12-09",
             "date_label": "2026-12-09(수)",
@@ -727,7 +724,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 30시간 뒤 정시 발사 추천",
             "recommended_at": "내일(7일·월) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 18.1시간 경과 (최소 권장 간격 48시간까지 29.9시간 남음)."
+            "reason": "직전 영상 업로드 후 18.2시간 경과 (최소 권장 간격 48시간까지 29.8시간 남음)."
           }
         },
         {
@@ -735,9 +732,9 @@
           "channel": "断面と理 (@danmen_ri)",
           "episode_id": "EP03_Shinkansen_Tunnel_Boom",
           "episode_title": "EP03 — 신칸센 터널「미기압파」& 40m 완충공 · 15m 물총새 노즈",
-          "updated_at": "2026-12-04",
+          "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/13T-mNnZyPaSL1rDYffwMYktdoNASiEFO",
-          "schedule_note": "[2026-12-07(월)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 12.5초 (터널 출구 진홍색 동심원 충격파 + 신칸센 + 주택가)",
+          "schedule_note": "[2026-12-11(금)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 12.5초 (터널 출구 진홍색 동심원 충격파 + 신칸센 + 주택가)",
           "thumbnail_guide": [
             {
               "rank": "1순위 (강력 추천)",
@@ -758,7 +755,7 @@
           "videos": [
             {
               "name": "EP03_JP_Shinkansen_Tunnel_Boom_720p.mp4",
-              "sizeMB": 65.43,
+              "sizeMB": 65.52,
               "viewUrl": "https://drive.google.com/file/d/1TWmlO7yTdawS5B_TmMVNffKERX6uQ2aE/view",
               "downloadUrl": "https://drive.google.com/uc?export=download&id=1TWmlO7yTdawS5B_TmMVNffKERX6uQ2aE"
             }
@@ -2579,7 +2576,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 7시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 41.1시간 경과 (최소 권장 간격 48시간까지 6.9시간 남음)."
+            "reason": "직전 영상 업로드 후 41.2시간 경과 (최소 권장 간격 48시간까지 6.8시간 남음)."
           }
         },
         {
@@ -4096,17 +4093,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-08",
-            "date_label": "2026-12-08(화)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-06 22:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -4201,20 +4191,13 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-06",
-            "date_label": "2026-12-06(일)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #1",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
-          }
+          "publish_status": "published",
+          "published_at": "2026-12-05 22:00",
+          "yt_video_id": "",
+          "yt_views": 1611
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-06 13:03:55 KST"
+  "ct_synced_at": "2026-12-06 13:13:03 KST"
 }
