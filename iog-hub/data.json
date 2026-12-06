@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 12:07 KST",
+  "updated_at": "2026-12-06 12:13 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -23,7 +23,7 @@
           "episode_title": "LF03 — KF-21 양산 5호기 출고 & 항공우주 티타늄 국산화 대역전극 (모두닥 PPL · 12/9 예정)",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1uXd9Ps0sx9b5VySCNUY0GUHvmJ_O1iHy",
-          "schedule_note": "예정 업로드: 2026-12-09(수) 19:00 KST (트랙 D 롱폼 정규 슬롯) · 유료 단독 PPL(모두닥 · 09:10~10:33 · 유료광고 포함 체크 필수 · 쿠팡 브릿지 제외)",
+          "schedule_note": "[2026-12-06(일)] 예정 업로드: 2026-12-09(수) 19:00 KST (트랙 D 롱폼 정규 슬롯) · 유료 단독 PPL(모두닥 · 09:10~10:33 · 유료광고 포함 체크 필수 · 쿠팡 브릿지 제외)",
           "videos": [
             {
               "name": "LF03_KF21_티타늄_임플란트__모두닥.mp4",
@@ -105,7 +105,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-06",
+            "date_label": "2026-12-06(일)",
+            "rank": 1,
+            "emoji": "🟢",
+            "signal": "GO",
+            "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
+            "recommended_at": "오늘(6일·일) / 내일(7일·월) 19:00~20:00 한국시간",
+            "reason": "직전 영상 시간당 88.6회(브레이크 기준 800/h 미만) · 경과 42.6시간으로 정시 편성 진행 가능합니다."
+          }
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -811,9 +822,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 30시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 29시간 뒤 정시 발사 추천",
             "recommended_at": "내일(7일·월) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 18.2시간 경과 (최소 권장 간격 48시간까지 29.8시간 남음)."
+            "reason": "직전 영상 업로드 후 19.2시간 경과 (최소 권장 간격 48시간까지 28.8시간 남음)."
           }
         },
         {
@@ -1046,7 +1057,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "",
-          "yt_views": 1277
+          "yt_views": 1298
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -1340,7 +1351,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 252
+          "yt_views": 273
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2663,9 +2674,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 7시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 6시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(6일·일) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 41.2시간 경과 (최소 권장 간격 48시간까지 6.8시간 남음)."
+            "reason": "직전 영상 업로드 후 42.2시간 경과 (최소 권장 간격 48시간까지 5.8시간 남음)."
           }
         },
         {
@@ -4283,9 +4294,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 1611
+          "yt_views": 1837
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-06 14:13:54 KST"
 }
