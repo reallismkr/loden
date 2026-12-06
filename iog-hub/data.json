@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 05:14 (파타야)",
+  "updated_at": "2026-12-07 05:16 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -116,7 +116,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 35.3회(브레이크 기준 800/h 미만) · 경과 59.6시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 35.1회(브레이크 기준 800/h 미만) · 경과 59.6시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -700,7 +700,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 8160
+          "yt_views": 8443
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1353,7 +1353,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 16시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(7일·월) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 31.6시간 경과 (최소 권장 간격 48시간까지 16.4시간 남음)."
+            "reason": "직전 영상 업로드 후 31.7시간 경과 (최소 권장 간격 48시간까지 16.3시간 남음)."
           }
         },
         {
@@ -4830,7 +4830,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 39시간 뒤 정시 발사 추천",
             "recommended_at": "내일(8일·화) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 9.2시간 경과 (최소 권장 간격 48시간까지 38.8시간 남음)."
+            "reason": "직전 영상 업로드 후 9.3시간 경과 (최소 권장 간격 48시간까지 38.7시간 남음)."
           }
         },
         {
@@ -4929,7 +4929,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 284
+          "yt_views": 289
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5032,5 +5032,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-07 07:13:34 KST"
+  "ct_synced_at": "2026-12-07 07:16:40 KST"
 }
