@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-06 16:17 KST",
+  "updated_at": "2026-12-06 16:51 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4626,6 +4626,100 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
         {
+          "episode_id": "EP04_The_Beast_Armored_Door",
+          "episode_title": "EP04 — Why the U.S. President's Car Doors Are 8 Inches Thick",
+          "updated_at": "2026-12-06",
+          "folder_url": "https://drive.google.com/drive/folders/1H9EzKAz2k9xpqEBHMlfFyZBA3cpv6ATa",
+          "schedule_note": "[2026-12-08(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:04.5 (야간 워싱턴 도로 위 대통령 전용차 측면 도어 8인치 내부 단면 완전 노출 + 상단 '8 INCHES' 골드 HUD) · 2순위: 00:24.5 (5중 복합장갑 강철·알루미늄·티타늄·세라믹·케블라 공중 분해 + 상단 '5-LAYER ARMOR' 골드 HUD) · 3순위: 00:34.5 (10,000fps 세라믹 타일 파쇄 & 금빛 케블라 섬유 충격파 흡수 순간 + 'CERAMIC + KEVLAR' 골드 HUD)",
+          "videos": [
+            {
+              "name": "EP04_ArmorCutaway_BeastDoor_720p.mp4",
+              "sizeMB": 78.46,
+              "viewUrl": "https://drive.google.com/file/d/1-jxVXwemcws9vGcI5zkV5jMfB7XSn-G2/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1-jxVXwemcws9vGcI5zkV5jMfB7XSn-G2"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "미국 대통령 전용차 문짝이 8인치나 두꺼운 이유",
+                  "text": "Why the U.S. President's Car Doors Are 8 Inches Thick"
+                },
+                {
+                  "label": "제목 2안 (비교 스케일 충격형)",
+                  "note": "보잉 757 기내 문짝 무게와 맞먹는 대통령 전용차 도어",
+                  "text": "Inside the 8-Inch Door as Heavy as a Boeing 757's"
+                },
+                {
+                  "label": "제목 3안 (공학 역설형)",
+                  "note": "왜 대통령 방탄차에 순수 강철을 쓰면 안 될까?",
+                  "text": "Why Pure Steel Fails on the U.S. President's Armored Car"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "The doors on the U.S. President's armored limousine—nicknamed The Beast—are 8 inches thick and weigh as much as a Boeing 757 jet cabin door. Yet solid steel would fail instantly: an 8-inch solid steel slab would crush the suspension, while thin steel lets high-velocity kinetic impacts punch straight through in microseconds.\n\nHow defense engineers turned a 10-ton luxury sedan into a rolling vault:\n• 5-Layer Composite Sandwich: hardened steel, aircraft aluminum, titanium plates, dense ceramic tiles, and woven Kevlar bonded into a single 8-inch door\n• Ceramic + Kevlar Physics: brittle ceramic shatters on purpose to blunt extreme kinetic energy, while flexible Kevlar fibers catch and absorb the leftover shockwave\n• Positive-Pressure Seal & Steel Rims: aerospace seals lock the cabin airtight against toxic gas, and Kevlar tires hide solid steel rims inside—rolling away flat at 60 MPH\n• 5-Inch Laminated Glass: five stacked layers of glass and polycarbonate seal the windows\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme defense, aerospace, and naval physics.\n\n#engineering #thebeast #armoredcar #physics #materialscience #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "세라믹+케블라 복합장갑 vs 펑크 나도 60MPH 달리는 강철 림 런플랫 양자택일 토론 유도",
+                  "text": "5-layer ceramic-Kevlar door armor vs. solid steel run-flat rims that cruise at 60 MPH—which feature on The Beast is more impressive? 👇\n\nWhich armored machine should we dissect in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "The Beast presidential car,US president car door,8 inch armored door,composite armor,ceramic Kevlar armor,Boeing 757 door weight,run flat steel rims,positive pressure cabin,5 inch bulletproof glass,armored limousine engineering,material science,3D cutaway animation,Armor Cutaway,defense engineering,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why is the U.S. President's car door 8 inches thick—and as heavy as a Boeing 757 jet door?\n\nYou might assume it's just solid steel. In reality, an 8-inch solid steel slab would crush the suspension instantly, while thin steel fails in microseconds against extreme kinetic impacts.\n\nSo engineers built a 5-layer composite sandwich: hardened steel, aircraft aluminum, titanium plates, dense ceramic tiles, and woven Kevlar—all bonded together. The brittle ceramic shatters on purpose to blunt the impact, while woven Kevlar fibers catch and absorb the remaining shockwave.\n\nAdd aerospace positive-pressure cabin seals, 5-inch glass-and-polycarbonate windows, and solid steel rims hidden inside Kevlar tires that still roll away flat at 60 MPH—and you get a 10-ton rolling vault.\n\nComposite ceramic-Kevlar armor or 60 MPH run-flat steel rims—which piece of engineering impresses you more? 👇\n\n#engineering #thebeast #armoredcar #physics #materialscience #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: because each door on The Beast weighs roughly as much as a Boeing 757 cabin door, opening it from the inside is nearly impossible without assisted hinges. What armored vehicle or aircraft should we cut open in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why the U.S. President's car doors are 8 inches thick—weighing as much as a Boeing 757 jet door.\n\n• Why Not Solid Steel: an 8-inch solid slab crushes the suspension, while thin steel punches straight through\n• 5-Layer Composite Armor: hardened steel, aircraft aluminum, titanium plates, dense ceramic tiles, and woven Kevlar bonded together\n• Ceramic + Kevlar Physics: brittle ceramic shatters on purpose to blunt kinetic energy while Kevlar fibers absorb the leftover shockwave\n• Rolling Vault Defense: airtight positive-pressure cabin seals, 5-inch five-layer windows, and solid steel rims inside Kevlar tires that roll flat at 60 MPH\n\nSave this for your next defense engineering breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "5-layer ceramic-Kevlar door armor vs. 60 MPH solid steel run-flat rims—which engineering feature is crazier? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why the U.S. President's car door is 8 inches thick and weighs like a Boeing 757 door 🛡️🚘\n\n#engineering #thebeast #armoredcar #physics #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "5-layer ceramic-Kevlar armor or 60 MPH steel run-flat rims—which one is crazier? 👇"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
           "episode_title": "EP03 — Why an F-35 Jet Engine Doesn't Melt Inside 3,600°F Fire",
           "updated_at": "2026-12-06",
@@ -4928,6 +5022,5 @@
         }
       ]
     }
-  ],
-  "ct_synced_at": "2026-12-06 18:17:01 KST"
+  ]
 }
