@@ -373,28 +373,33 @@
 
     const SHOPPING_CH_IDS = ['05_loden', '07_imsua'];
     const PLATFORM_ORDER_MAIN = [
-      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt', 'shorts'] },
+      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt'] },
       { id: 'facebook', name: 'Facebook', aliases: ['facebook', 'fb'] },
-      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig', 'reels'] },
+      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig'] },
       { id: 'tiktok_clip', name: 'TikTok / 네이버', aliases: ['tiktok_clip', 'tiktok', 'naver_clip', 'naver'] }
     ];
     const PLATFORM_ORDER_SHOPPING = [
-      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig', 'reels'] },
+      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig'] },
       { id: 'tiktok', name: 'TikTok', aliases: ['tiktok', 'tiktok_clip'] },
       { id: 'facebook', name: 'Facebook', aliases: ['facebook', 'fb'] },
-      { id: 'naver_clip', name: '네이버 클립', aliases: ['naver_clip', 'naver', 'clip'] },
-      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt', 'shorts'] }
+      { id: 'naver_clip', name: '네이버 클립', aliases: ['naver_clip', 'naver', '네이버'] },
+      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt'] }
     ];
 
     function normalizePlatforms(chId, rawPlatforms) {
       const schema = SHOPPING_CH_IDS.includes(chId) ? PLATFORM_ORDER_SHOPPING : PLATFORM_ORDER_MAIN;
       const list = rawPlatforms || [];
       return schema.map(slot => {
-        const matched = list.find(p => {
-          const pid = String(p.id || '').toLowerCase();
-          const pname = String(p.name || '').toLowerCase();
-          return slot.aliases.some(a => pid === a || pid.includes(a) || pname.includes(a));
-        });
+        const matched =
+          list.find(p => {
+            const pid = String(p.id || '').toLowerCase();
+            return pid === slot.id || slot.aliases.includes(pid);
+          }) ||
+          list.find(p => {
+            const pid = String(p.id || '').toLowerCase();
+            const pname = String(p.name || '').toLowerCase();
+            return slot.aliases.some(a => pid.includes(a) || pname.includes(a));
+          });
         return {
           id: slot.id,
           name: slot.name,
