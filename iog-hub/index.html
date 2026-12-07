@@ -910,21 +910,45 @@
       const orig = btn.dataset.orig || btn.innerText;
       btn.dataset.orig = orig;
       btn.disabled = true;
+      btn.innerText = '⏳ ' + files.length + '개 일괄 다운로드 중...';
 
+      // 1) PC 브리지 서버(8899)로 Downloads 폴더에 일괄 저장 + 탐색기 자동 열기
+      if (!/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+        try {
+          const res = await fetch(BRIDGE_URL + '/api/batch-download', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ channel_id: chId, episode_id: epId, open_folder: true })
+          });
+          if (res.ok) {
+            const data = await res.json();
+            if (data && data.ok) {
+              btn.innerText = '✅ ' + data.count + '개 저장 완료! (폴더 열림)';
+              showToast(data.count + '개 파일 다운로드 폴더 저장 완료!');
+              setTimeout(() => { btn.disabled = false; btn.innerText = orig; }, 2600);
+              return;
+            }
+          }
+        } catch (_) {}
+      }
+
+      // 2) 폴백: Google Drive는 iframe 차단(X-Frame-Options)되므로 새 탭 링크로 순차 다운로드
       for (let i = 0; i < files.length; i++) {
         btn.innerText = '⏳ 다운로드 중 (' + (i + 1) + '/' + files.length + ')...';
-        const ifr = document.createElement('iframe');
-        ifr.style.display = 'none';
-        ifr.src = files[i].downloadUrl;
-        document.body.appendChild(ifr);
-        setTimeout(() => { try { ifr.remove(); } catch (_) {} }, 45000);
+        const a = document.createElement('a');
+        a.href = files[i].downloadUrl;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
         if (i < files.length - 1) {
-          await new Promise(r => setTimeout(r, 450));
+          await new Promise(r => setTimeout(r, 350));
         }
       }
 
-      btn.innerText = '✅ ' + files.length + '개 일괄 다운로드 시작됨!';
-      showToast(files.length + '개 파일 일괄 다운로드 시작!');
+      btn.innerText = '✅ ' + files.length + '개 다운로드 요청 완료!';
+      showToast(files.length + '개 다운로드 시작! (팝업 차단 시 주소창 허용)');
       setTimeout(() => {
         btn.disabled = false;
         btn.innerText = orig;
