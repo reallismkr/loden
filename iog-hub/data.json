@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 08:30 (파타야)",
+  "updated_at": "2026-12-07 08:31 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -116,7 +116,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 32.3회(브레이크 기준 800/h 미만) · 경과 62.8시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 32.3회(브레이크 기준 800/h 미만) · 경과 62.9시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -1663,7 +1663,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1200
+          "yt_views": 1188
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -3417,7 +3417,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 20:00",
           "yt_video_id": "",
-          "yt_views": 1925
+          "yt_views": 1923
         },
         {
           "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
@@ -5052,7 +5052,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 828
+          "yt_views": 848
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5155,5 +5155,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-07 10:30:08 KST"
+  "ct_synced_at": "2026-12-07 10:31:20 KST"
 }
