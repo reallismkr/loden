@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 13:35 (파타야)",
+  "updated_at": "2026-12-07 13:36 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -221,7 +221,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 30.0회(브레이크 기준 800/h 미만) · 경과 67.9시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 29.9회(브레이크 기준 800/h 미만) · 경과 67.9시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -1924,7 +1924,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 21:00",
           "yt_video_id": "",
-          "yt_views": 1378
+          "yt_views": 1383
         }
       ]
     },
@@ -5941,5 +5941,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-07 15:35:32 KST"
+  "ct_synced_at": "2026-12-07 15:36:54 KST"
 }
