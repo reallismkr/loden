@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 09:19 KST",
+  "updated_at": "2026-12-07 10:19 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -118,7 +118,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 18372
+          "yt_views": 18400
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -1244,7 +1244,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1188
+          "yt_views": 1200
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2464,9 +2464,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +155회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +134회)",
             "recommended_at": "내일(8일·화) 18:00~20:00 한국시간 이후 추천",
-            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +155회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "reason": "직전 영상 '1초에 75발씩 퍼부어 미사일을 공중에서 갈아버...'이 시간당 +134회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -2563,7 +2563,7 @@
           "publish_status": "scheduled",
           "published_at": "2026-12-08 20:30",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 1
         },
         {
           "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
@@ -4199,5 +4199,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-07 09:19:07 KST"
+  "ct_synced_at": "2026-12-07 10:19:54 KST"
 }
