@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>게살맛 초고단백 계란 스크램블</title>
+  <title>게살맛 초고단백 계란 스크램블 · LODEN RECIPE</title>
   <meta property="og:title" content="게살맛 초고단백 계란 스크램블 레시피 · 로덴" />
   <meta property="og:description" content="3분 완성 초고단백 레시피 &amp; 핵심재료 확인하기 👀" />
   <meta property="og:type" content="website" />
@@ -14,217 +14,620 @@
   <meta name="twitter:image" content="https://tolog.kr/loden/assets/og_122.jpg" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
+    @font-face {
+      font-family: 'Gmarket Sans';
+      src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
     * { box-sizing: border-box; }
     body {
-      margin: 0; padding: 20px 16px 48px;
-      background: #f4f5f9; color: #22252a;
-      font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
-      line-height: 1.55;
+      margin: 0;
+      background: #f4f3ee;
+      color: #18221d;
+      font-family: 'Pretendard', 'Pretendard Variable', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      font-weight: 400;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
     }
-    .wrap { max-width: 480px; margin: 0 auto; }
-    .disclosure {
-      text-align: center; font-size: 11px; color: #a1a6b2; margin-bottom: 18px;
+    .font-display {
+      font-family: 'Gmarket Sans', 'GmarketSansTTFBold', 'Paperlogy', 'Pretendard', sans-serif;
     }
-    .hero { text-align: center; margin-bottom: 24px; }
-    .hero h1 { margin: 0 0 8px; font-size: 26px; font-weight: 900; letter-spacing: -0.5px; color: #1a1c20; }
-    .hero p { margin: 0; font-size: 14px; color: #7a808d; line-height: 1.6; }
-    .sec-title { font-size: 13px; font-weight: 700; color: #7b818f; margin: 18px 0 8px 4px; }
-    .card {
-      background: #ffffff; border-radius: 18px; padding: 6px 18px;
-      box-shadow: 0 2px 12px rgba(20, 24, 38, 0.04); margin-bottom: 14px;
+    .phone-frame {
+      max-width: 480px;
+      margin: 0 auto;
+      background: #f4f3ee;
+      min-height: 100vh;
+      box-shadow: 0 20px 60px rgba(24, 34, 29, 0.12);
     }
-    .item-row {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 13px 2px; border-bottom: 1px solid #f1f2f6; font-size: 14.5px; color: #252830;
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(244, 243, 238, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #d8dbd2;
+      padding: 13px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-word {
+      font-family: Arial, sans-serif;
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      color: #18221d;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: #6e756f;
+    }
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #75a24f;
+      display: inline-block;
+    }
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #18221d;
+      color: #f4f3ee;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
       text-decoration: none;
+      letter-spacing: -0.2px;
+      transition: transform 0.15s ease, background 0.15s ease;
     }
-    .item-row:last-child { border-bottom: none; }
-    .item-left { display: flex; align-items: center; gap: 10px; font-weight: 600; }
-    .em { font-size: 17px; width: 22px; text-align: center; }
-    .amt { color: #8c92a0; font-size: 13.5px; font-weight: 500; }
-    .secret-row { cursor: pointer; }
-    .secret-row:hover { background: #fffaf2; border-radius: 10px; }
-    .secret-name { color: #e08214; font-weight: 800; }
-    .secret-amt { color: #6b7280; font-size: 13.5px; font-weight: 600; }
-    .chev { color: #e08214; font-size: 20px; font-weight: 800; }
+    .header-cta:hover { background: #254b38; }
+    .header-cta .lime-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #d5f485;
+    }
 
-    .step-row {
-      display: flex; align-items: flex-start; gap: 12px; padding: 15px 2px;
-      border-bottom: 1px solid #f1f2f6; font-size: 14.5px;
+    .container {
+      padding: 0 20px 44px;
     }
-    .step-row:last-child { border-bottom: none; }
-    .step-num {
-      flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%;
-      background: #e08b22; color: #fff; font-size: 12px; font-weight: 800;
-      display: inline-flex; align-items: center; justify-content: center; margin-top: 2px;
+
+    /* Hero */
+    .hero {
+      padding: 32px 0 26px;
+      border-bottom: 1px solid #d8dbd2;
+      text-align: center;
     }
-    .step-body { flex: 1; min-width: 0; }
-    .step-txt { color: #2b2f38; line-height: 1.62; word-break: keep-all; }
-    .top-quick-btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-      margin-top: 14px; padding: 11px 20px; border-radius: 999px;
-      background: linear-gradient(135deg, #f09728, #dc7a10); color: #ffffff;
-      font-size: 14px; font-weight: 800; text-decoration: none; letter-spacing: -0.2px;
-      box-shadow: 0 4px 14px rgba(224, 130, 20, 0.28);
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #254b38;
+      margin-bottom: 14px;
     }
-    .top-quick-btn:active { transform: scale(0.98); }
-    .step-photo-wrap {
-      margin-top: 9px; max-width: 240px; border-radius: 12px; overflow: hidden;
-      background: #f2f3f7; border: 1px solid rgba(0, 0, 0, 0.06);
+    .hero h1 {
+      margin: 0 0 14px;
+      font-family: 'Gmarket Sans', 'GmarketSansTTFBold', 'Paperlogy', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -1.2px;
+      line-height: 1.28;
+      color: #18221d;
     }
-    .step-photo {
-      display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
+    .hero h1 em {
+      font-style: normal;
+      color: #254b38;
+    }
+    .hero-lead {
+      margin: 0 auto 22px;
+      max-width: 340px;
+      font-family: 'Pretendard', 'Pretendard Variable', sans-serif;
+      font-size: 14.5px;
+      font-weight: 400;
+      line-height: 1.7;
+      color: #5b635d;
+    }
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid #d8dbd2;
+      border-bottom: 1px solid #d8dbd2;
+      margin-bottom: 20px;
+    }
+    .meta-cell {
+      padding: 12px 6px;
+      text-align: center;
+      border-right: 1px solid #d8dbd2;
+    }
+    .meta-cell:last-child { border-right: none; }
+    .meta-k {
+      font-size: 11px;
+      font-weight: 700;
+      color: #6e756f;
+      margin-bottom: 3px;
+    }
+    .meta-v {
+      font-size: 14px;
+      font-weight: 800;
+      color: #18221d;
+      letter-spacing: -0.3px;
+    }
+    .hero-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 6px;
+      background: #254b38;
+      color: #ffffff;
+      font-size: 14.5px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: -0.2px;
+      box-shadow: 0 8px 20px rgba(37, 75, 56, 0.18);
+      transition: background 0.15s ease;
+    }
+    .hero-btn:hover { background: #1d3c2c; }
+    .hero-btn .tag-lime {
+      background: #d5f485;
+      color: #18221d;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+
+    /* Section Header */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 28px 0 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #18221d;
+    }
+    .sec-num {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      color: #254b38;
+      margin-right: 8px;
+    }
+    .sec-title {
+      font-family: 'Gmarket Sans', 'GmarketSansTTFBold', 'Paperlogy', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.6px;
+      color: #18221d;
+    }
+    .sec-sub {
+      font-size: 12px;
+      font-weight: 600;
+      color: #6e756f;
+    }
+
+    /* Ingredients Table */
+    .ing-list {
+      background: #ffffff;
+      border: 1px solid #d8dbd2;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .ing-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 16px;
+      border-bottom: 1px solid #eceee8;
+      font-size: 14.5px;
+    }
+    .ing-row:last-child { border-bottom: none; }
+    .ing-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: #18221d;
+    }
+    .ing-amt {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #6e756f;
+    }
+    .ing-secret {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      background: #eef5e3;
+      border-bottom: 1px solid #d5e4be;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .ing-secret:hover { background: #e3f0cf; }
+    .ing-secret-name {
+      font-weight: 900;
+      color: #18221d;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .secret-pill-cta {
+      background: #254b38;
+      color: #d5f485;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Steps */
+    .step-card {
+      background: #ffffff;
+      border: 1px solid #d8dbd2;
+      border-radius: 8px;
+      padding: 18px 16px;
+      margin-bottom: 12px;
+    }
+    .step-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .step-badge {
+      flex-shrink: 0;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 900;
+      color: #d5f485;
+      background: #18221d;
+      padding: 4px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+      margin-top: 2px;
+    }
+    .step-text {
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: #242e28;
+    }
+    .step-text strong {
+      color: #18221d;
+      font-weight: 800;
+    }
+    .inline-secret {
+      display: inline-block;
+      background: #d5f485;
+      color: #18221d;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 1px 7px;
+      border-radius: 4px;
+      text-decoration: none;
+      margin: 0 2px;
+    }
+    .inline-secret:hover {
+      background: #254b38;
+      color: #ffffff;
+    }
+    .step-photo-box {
+      margin: 14px auto 0;
+      max-width: 250px;
+      border: 1px solid #d8dbd2;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #f4f3ee;
+    }
+    .step-photo-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
     }
     .step-photo-cap {
-      padding: 7px 11px; font-size: 12.2px; color: #6b7280; background: #fafbfc;
-      border-top: 1px solid #eef0f4; font-weight: 600;
-    }
-    .secret-inline {
-      color: #e08214; font-weight: 800; text-decoration: none;
-      border-bottom: 2px solid #f4b760; padding-bottom: 1px; cursor: pointer;
-    }
-    .secret-inline.dark {
-      color: #ffbe55; border-bottom-color: rgba(255,190,85,.5);
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #5b635d;
+      border-top: 1px solid #e6e8e1;
+      background: #fafaf7;
     }
 
-    .tips-card { padding: 16px 18px; }
-    .tips-head { font-size: 13px; font-weight: 800; color: #7b818f; margin-bottom: 8px; }
-    .tips-list { margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: #525763; }
-    .tips-list li { padding: 4px 0; }
-    .tips-list li::before { content: "· "; color: #e08214; font-weight: 900; }
+    /* Health Benefits Grid */
+    .health-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .health-card {
+      background: #ffffff;
+      border: 1px solid #d8dbd2;
+      border-left: 4px solid #254b38;
+      border-radius: 6px;
+      padding: 14px 16px;
+    }
+    .health-tag {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #254b38;
+      margin-bottom: 5px;
+    }
+    .health-title {
+      font-family: 'Gmarket Sans', 'GmarketSansTTFBold', 'Paperlogy', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: #18221d;
+      margin-bottom: 6px;
+      letter-spacing: -0.4px;
+    }
+    .health-desc {
+      font-size: 13.5px;
+      line-height: 1.64;
+      color: #555e58;
+      margin: 0;
+    }
 
-    .cta-card {
-      background: #1a1b1f; color: #ffffff; border-radius: 20px;
-      padding: 24px 20px 22px; text-align: center; margin-top: 18px;
-      box-shadow: 0 10px 28px rgba(15, 18, 28, 0.16);
+    /* Bottom Dark Editorial CTA */
+    .bottom-cta {
+      margin-top: 26px;
+      background: #18221d;
+      color: #f4f3ee;
+      border-radius: 10px;
+      padding: 26px 20px 22px;
+      position: relative;
+      overflow: hidden;
     }
-    .cta-copy { font-size: 17px; font-weight: 800; line-height: 1.55; margin-bottom: 16px; }
-    .cta-btn {
-      display: block; width: 100%; padding: 14px 18px; border-radius: 13px;
-      background: linear-gradient(135deg, #e79124, #d97a12); color: #ffffff;
-      font-size: 15.5px; font-weight: 800; text-decoration: none; cursor: pointer;
-      box-shadow: 0 4px 14px rgba(231, 145, 36, 0.35);
+    .bottom-cta-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #d5f485;
+      margin-bottom: 10px;
     }
-    .cta-btn:active { transform: scale(0.99); }
+    .bottom-cta h2 {
+      margin: 0 0 8px;
+      font-family: 'Gmarket Sans', 'GmarketSansTTFBold', 'Paperlogy', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.42;
+      letter-spacing: -0.6px;
+      color: #ffffff;
+    }
+    .bottom-cta p {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      color: #b4bdb6;
+      line-height: 1.6;
+    }
+    .lime-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 6px;
+      background: #d5f485;
+      color: #18221d;
+      font-size: 15px;
+      font-weight: 900;
+      text-decoration: none;
+      letter-spacing: -0.3px;
+    }
+    .lime-btn:hover { background: #c7eb6f; }
 
-    /* 자동 복사 안내 팝업 모달 */
-    .modal-overlay {
-      position: fixed; inset: 0; background: rgba(12, 15, 22, 0.62);
-      display: none; align-items: flex-end; justify-content: center;
-      padding: 16px; z-index: 9999; backdrop-filter: blur(3px);
-    }
-    .modal-overlay.open { display: flex; }
-    .modal-sheet {
-      width: 100%; max-width: 440px; background: #ffffff; border-radius: 22px;
-      padding: 24px 20px 18px; text-align: center;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
-      animation: slideUp .18s ease-out;
-    }
-    @keyframes slideUp { from { transform: translateY(24px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
-    .modal-pill {
-      display: inline-block; padding: 5px 12px; border-radius: 999px;
-      background: #ecfdf5; color: #059669; font-size: 12.5px; font-weight: 800; margin-bottom: 10px;
-    }
-    .modal-title { font-size: 18px; font-weight: 900; color: #181a20; line-height: 1.45; margin-bottom: 14px; }
-    .modal-title span { color: #d97706; }
-    .kw-box {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      background: #f8f9fc; border: 1.5px solid #e5e8f0; border-radius: 13px;
-      padding: 11px 14px; margin-bottom: 10px;
-    }
-    .kw-val { font-size: 17px; font-weight: 900; color: #1a1c20; letter-spacing: -0.3px; }
-    .kw-copy-btn {
-      padding: 6px 11px; border-radius: 8px; border: none;
-      background: #1a1b1f; color: #fff; font-size: 12px; font-weight: 800; cursor: pointer;
-    }
-    .modal-desc { font-size: 12.8px; color: #6b7280; margin-bottom: 16px; }
-    .modal-go-btn {
-      display: block; width: 100%; padding: 14px; border-radius: 13px;
-      background: linear-gradient(135deg, #e79124, #d97a12); color: #fff;
-      font-size: 15.5px; font-weight: 900; text-decoration: none;
-      box-shadow: 0 4px 14px rgba(231, 145, 36, 0.35);
-    }
-    .modal-close-btn {
-      margin-top: 10px; background: none; border: none; color: #9ca3af;
-      font-size: 13px; font-weight: 700; cursor: pointer; padding: 6px 16px;
+    .disclosure {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 11px;
+      color: #8b928c;
+      line-height: 1.5;
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="disclosure">쿠팡 파트너스 활동의 일환으로 일정 수수료를 제공받습니다</div>
-    <div class="hero">
-      <h1>게살맛 초고단백 계란 스크램블</h1>
-      <p>계란에 딱 한 스푼, 3분 만에 완성되는<br>부드럽고 감칠맛 폭발하는 아침 단백질 식단</p>
-      <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="top-quick-btn">⭐ 핵심재료 바로 확인하기 ›</a>
-    </div>
+  <div class="phone-frame">
+    <!-- Sticky Top Header -->
+    <header class="sticky-header">
+      <div class="brand-mark">
+        <span class="logo-word">LODEN.</span>
+        <span class="status-pill"><span class="status-dot"></span>NO.122</span>
+      </div>
+      <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="header-cta">
+        <span class="lime-dot"></span>
+        <span>핵심재료 보기 →</span>
+      </a>
+    </header>
 
-    <div class="sec-title">🛒 재료 (1인분 기준)</div>
-    <div class="card">
-      <div class="item-row">
-                  <div class="item-left"><span class="em">🥚</span><span>달걀</span></div>
-                  <span class="amt">3알 (흰자·노른자 분리)</span>
-                </div><a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="item-row secret-row">
-                  <div class="item-left"><span class="em">⭐</span><span class="secret-name">핵심재료</span><span class="secret-amt">1큐브 (또는 1/2큰술)</span></div>
-                  <span class="chev">›</span>
-                </a><div class="item-row">
-                  <div class="item-left"><span class="em">🍶</span><span>식초 (사과식초·현미식초)</span></div>
-                  <span class="amt">1큰술</span>
-                </div><div class="item-row">
-                  <div class="item-left"><span class="em">🍯</span><span>알룰로스 (또는 설탕)</span></div>
-                  <span class="amt">1큰술</span>
-                </div><div class="item-row">
-                  <div class="item-left"><span class="em">💧</span><span>물</span></div>
-                  <span class="amt">2큰술</span>
-                </div><div class="item-row">
-                  <div class="item-left"><span class="em">🧂</span><span>소금</span></div>
-                  <span class="amt">두 꼬집</span>
-                </div><div class="item-row">
-                  <div class="item-left"><span class="em">🫒</span><span>식용유 (또는 아보카도오일)</span></div>
-                  <span class="amt">1큰술</span>
-                </div>
-    </div>
+    <main class="container">
+      <!-- Editorial Hero -->
+      <section class="hero">
+        <div class="eyebrow">3-MINUTE HIGH PROTEIN RECIPE</div>
+        <h1>게살처럼 부드러운<br /><em>초고단백</em> 계란 스크램블</h1>
+        <p class="hero-lead">
+          버터도 마요네즈도 필요 없습니다. 계란 3알에 딱 한 큐브만 더하면
+          비린내 없이 깊은 감칠맛이 살아나는 아침 3분 단백질 식단입니다.
+        </p>
 
-    <div class="sec-title">👩‍🍳 3분 완성 만드는 법</div>
-    <div class="card">
-      <div class="step-row">
-              <span class="step-num">1</span>
-              <div class="step-body">
-                <div class="step-txt">작은 그릇에 <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="secret-inline">⭐ 핵심재료 ⭐</a> <strong>1큐브(반 큰술)</strong>, 식초 1큰술, 알룰로스 1큰술, 물 2큰술, 소금 한 꼬집을 넣고 고루 섞어 <strong>게살맛 특제 소스</strong>를 먼저 만들어 주세요.</div>
-                <div class="step-photo-wrap"><img src="../assets/r122_s1.webp" width="560" height="420" alt="Step 1" class="step-photo" fetchpriority="high" decoding="async" /><div class="step-photo-cap">📸 핵심재료 + 식초 + 알룰로스 특제 소스 배합</div></div>
-              </div>
-            </div><div class="step-row">
-              <span class="step-num">2</span>
-              <div class="step-body">
-                <div class="step-txt">달걀 3알은 <strong>흰자와 노른자를 따로</strong> 분리해 각각 소금 한 꼬집씩 풀어 주세요. 중약불 팬에 기름을 살짝 두르고 먼저 <strong>노른자</strong>를 몽글하게 80%만 익혀 잠깐 덜어 둡니다.</div>
-                <div class="step-photo-wrap"><img src="../assets/r122_s2.webp" width="560" height="420" alt="Step 2" class="step-photo" loading="lazy" decoding="async" /><div class="step-photo-cap">📸 노른자 먼저 80%만 촉촉하게 스크램블</div></div>
-              </div>
-            </div><div class="step-row">
-              <span class="step-num">3</span>
-              <div class="step-body">
-                <div class="step-txt">같은 팬에 <strong>흰자</strong>를 부어 몽글하게 익기 시작할 때, 만들어 둔 <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="secret-inline">⭐ 핵심재료 ⭐</a> 특제 소스를 <strong>2~3스푼</strong> 둘러 20~30초간 부드럽게 섞어 주세요. 흰자가 소스를 머금어 진짜 게살처럼 보들보들해집니다.</div>
-                <div class="step-photo-wrap"><img src="../assets/r122_s3.webp" width="560" height="420" alt="Step 3" class="step-photo" loading="lazy" decoding="async" /><div class="step-photo-cap">📸 몽글한 흰자에 핵심재료 소스 두르기</div></div>
-              </div>
-            </div><div class="step-row">
-              <span class="step-num">4</span>
-              <div class="step-body">
-                <div class="step-txt">덜어 둔 노른자를 다시 넣고 <strong>10초만 가볍게 합쳐</strong> 잔열로 마무리하면 완성! 따끈한 밥 위 덮밥이나 통밀빵에 올려 먹으면 게살 볶음처럼 술술 넘어갑니다.</div>
-                <div class="step-photo-wrap"><img src="../assets/r122_s4.webp" width="560" height="420" alt="Step 4" class="step-photo" loading="lazy" decoding="async" /><div class="step-photo-cap">📸 버터·마요네즈 없이 촉촉한 완성 한 그릇</div></div>
-              </div>
-            </div>
-    </div>
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <div class="meta-k">조리 시간</div>
+            <div class="meta-v">딱 3분</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-k">단백질</div>
+            <div class="meta-v">약 21g</div>
+          </div>
+          <div class="meta-cell">
+            <div class="meta-k">버터·마요</div>
+            <div class="meta-v">0g</div>
+          </div>
+        </div>
 
-    <div class="card tips-card">
-      <div class="tips-head">💚 이렇게 먹으면 왜 건강에 더 좋을까?</div>
-      <ul class="tips-list">
-        <li><strong>단백질 소화·흡수율 UP</strong>: <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="secret-inline">⭐ 핵심재료 ⭐</a> 속 천연 활성 성분이 위장 운동과 소화 효소 분비를 도와, 아침 공복에 계란 3알을 먹어도 속이 더부룩하지 않고 편안하게 흡수돼요.</li><li><strong>식후 혈당 스파이크 완화 &amp; 포만감 유지</strong>: 양질의 완전 단백질(계란)과 식초의 유기산, <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="secret-inline">⭐ 핵심재료 ⭐</a> 조합이 식후 혈당 급상승을 완만하게 잡아줘 오후까지 군것질 생각이 확 줄어듭니다.</li><li><strong>신진대사 활성 &amp; 아침 컨디션 관리</strong>: <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="secret-inline">⭐ 핵심재료 ⭐</a> 특유의 따뜻한 성질이 아침 체온 유지와 대사 순환을 돕고, 운동 후 근육 회복·항산화 관리에도 궁합이 아주 좋아요.</li><li><strong>저칼로리·저나트륨 식단 완성</strong>: 버터·마요네즈·굴소스 없이도 <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="secret-inline">⭐ 핵심재료 ⭐</a> 한 스푼만으로 게살 같은 깊은 감칠맛이 살아나, 다이어트 중에도 질리지 않고 매일 챙겨 먹기 딱 좋습니다.</li>
-      </ul>
-    </div>
+        <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="hero-btn">
+          <span>⭐ 핵심재료 최저가 바로 확인하기</span>
+          <span class="tag-lime">쿠팡 직행 →</span>
+        </a>
+      </section>
 
-    <div class="cta-card">
-      <div class="cta-copy">계란을 게살처럼 바꿔주는 감칠맛의 비밀,<br>바로 <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="secret-inline dark">⭐ 핵심재료 ⭐</a> 딱 한 큐브였어요</div>
-      <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="cta-btn">⭐ 핵심재료 최저가 바로 확인하기 ›</a>
-    </div>
+      <!-- 01. Ingredients -->
+      <div class="sec-head">
+        <div><span class="sec-num">01</span><span class="sec-title">재료 준비</span></div>
+        <span class="sec-sub">1인분 기준</span>
+      </div>
+      <div class="ing-list">
+        <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="ing-secret">
+          <div class="ing-secret-name">
+            <span>⭐</span>
+            <span>핵심재료 · 1큐브 (1/2큰술)</span>
+          </div>
+          <span class="secret-pill-cta">확인하기 →</span>
+        </a>
+        <div class="ing-row">
+          <div class="ing-left"><span>🥚</span><span>달걀</span></div>
+          <span class="ing-amt">3알 (흰자·노른자 분리)</span>
+        </div>
+        <div class="ing-row">
+          <div class="ing-left"><span>🍶</span><span>식초 (사과·현미식초)</span></div>
+          <span class="ing-amt">1큰술</span>
+        </div>
+        <div class="ing-row">
+          <div class="ing-left"><span>🍯</span><span>알룰로스 (또는 설탕)</span></div>
+          <span class="ing-amt">1큰술</span>
+        </div>
+        <div class="ing-row">
+          <div class="ing-left"><span>💧</span><span>물</span></div>
+          <span class="ing-amt">2큰술</span>
+        </div>
+        <div class="ing-row">
+          <div class="ing-left"><span>🧂</span><span>소금 · 식용유(아보카도오일)</span></div>
+          <span class="ing-amt">두 꼬집 · 1큰술</span>
+        </div>
+      </div>
+
+      <!-- 02. Steps -->
+      <div class="sec-head">
+        <div><span class="sec-num">02</span><span class="sec-title">3분 완성 만드는 법</span></div>
+        <span class="sec-sub">4 STEPS</span>
+      </div>
+
+      <article class="step-card">
+        <div class="step-top">
+          <span class="step-badge">01</span>
+          <div class="step-text">
+            작은 그릇에 <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="inline-secret">⭐ 핵심재료</a> <strong>1큐브(반 큰술)</strong>, 식초 1큰술, 알룰로스 1큰술, 물 2큰술, 소금 한 꼬집을 넣고 고루 섞어 <strong>게살맛 특제 소스</strong>를 먼저 만듭니다.
+          </div>
+        </div>
+        <div class="step-photo-box">
+          <img src="../assets/r122_s1.webp" fetchpriority="high" decoding="async" width="560" height="420" alt="특제 소스 배합" />
+          <div class="step-photo-cap">핵심재료 + 식초 + 알룰로스 특제 소스</div>
+        </div>
+      </article>
+
+      <article class="step-card">
+        <div class="step-top">
+          <span class="step-badge">02</span>
+          <div class="step-text">
+            달걀 3알은 <strong>흰자와 노른자를 분리</strong>해 각각 소금 한 꼬집씩 풀어 둡니다. 중약불 팬에 기름을 살짝 두르고 먼저 <strong>노른자</strong>를 몽글하게 80%만 익혀 잠깐 덜어 둡니다.
+          </div>
+        </div>
+        <div class="step-photo-box">
+          <img src="../assets/r122_s2.webp" loading="lazy" decoding="async" width="560" height="420" alt="노른자 80% 스크램블" />
+          <div class="step-photo-cap">노른자 먼저 80%만 촉촉하게 스크램블</div>
+        </div>
+      </article>
+
+      <article class="step-card">
+        <div class="step-top">
+          <span class="step-badge">03</span>
+          <div class="step-text">
+            같은 팬에 <strong>흰자</strong>를 부어 몽글하게 익기 시작할 때, <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="inline-secret">⭐ 핵심재료</a> 특제 소스를 <strong>2~3스푼</strong> 둘러 20~30초간 부드럽게 섞어 주세요. 흰자가 소스를 머금어 진짜 게살처럼 보들보들해집니다.
+          </div>
+        </div>
+        <div class="step-photo-box">
+          <img src="../assets/r122_s3.webp" loading="lazy" decoding="async" width="560" height="420" alt="흰자에 소스 두르기" />
+          <div class="step-photo-cap">몽글한 흰자에 핵심재료 소스 두르기</div>
+        </div>
+      </article>
+
+      <article class="step-card">
+        <div class="step-top">
+          <span class="step-badge">04</span>
+          <div class="step-text">
+            덜어 둔 노른자를 다시 넣고 <strong>10초만 가볍게 합쳐</strong> 잔열로 마무리하면 완성! 따끈한 밥 위 덮밥이나 바삭한 통밀빵에 올려 먹으면 게살 볶음처럼 술술 넘어갑니다.
+          </div>
+        </div>
+        <div class="step-photo-box">
+          <img src="../assets/r122_s4.webp" loading="lazy" decoding="async" width="560" height="420" alt="완성 한 그릇" />
+          <div class="step-photo-cap">버터·마요네즈 없이 촉촉한 완성 한 그릇</div>
+        </div>
+      </article>
+
+      <!-- 03. Health Benefits -->
+      <div class="sec-head">
+        <div><span class="sec-num">03</span><span class="sec-title">왜 이렇게 먹으면 건강에 좋을까?</span></div>
+        <span class="sec-sub">NUTRITION</span>
+      </div>
+
+      <div class="health-grid">
+        <div class="health-card">
+          <div class="health-tag">POINT 01 · 소화 흡수</div>
+          <div class="health-title">공복 단백질도 더부룩함 없이 편안하게</div>
+          <p class="health-desc"><a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="inline-secret">⭐ 핵심재료</a> 속 천연 활성 성분이 위장 운동과 소화 효소 분비를 도와 아침에 계란 3알을 먹어도 속이 편안합니다.</p>
+        </div>
+        <div class="health-card">
+          <div class="health-tag">POINT 02 · 혈당 &amp; 포만감</div>
+          <div class="health-title">식후 혈당 스파이크 완화 · 오래가는 포만감</div>
+          <p class="health-desc">완전 단백질(계란)과 식초의 유기산 조합이 식후 혈당 급상승을 완만하게 잡아줘 오후까지 군것질 생각이 확 줄어듭니다.</p>
+        </div>
+        <div class="health-card">
+          <div class="health-tag">POINT 03 · 대사 &amp; 컨디션</div>
+          <div class="health-title">아침 체온 유지와 신진대사 활성화</div>
+          <p class="health-desc">따뜻한 성질의 <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="inline-secret">⭐ 핵심재료</a>가 아침 대사 순환과 운동 후 피로·항산화 관리에 좋은 궁합을 만들어 줍니다.</p>
+        </div>
+        <div class="health-card">
+          <div class="health-tag">POINT 04 · 저칼로리</div>
+          <div class="health-title">버터·마요네즈 없이 깊은 감칠맛</div>
+          <p class="health-desc">기름진 소스 없이도 게살 같은 풍미가 살아나 나트륨과 칼로리 부담을 크게 줄이면서 매일 질리지 않고 챙겨 먹을 수 있습니다.</p>
+        </div>
+      </div>
+
+      <!-- Bottom Dark Luxury CTA -->
+      <section class="bottom-cta">
+        <div class="bottom-cta-eyebrow">SECRET INGREDIENT</div>
+        <h2>계란을 게살처럼 바꿔주는 비밀,<br />딱 한 큐브의 핵심재료</h2>
+        <p>매번 번거롭게 손질할 필요 없이 냉동실에서 하나씩 톡 꺼내 쓰는 큐브형으로 3분 아침 루틴을 완성해 보세요.</p>
+        <a href="https://influencers.coupang.com/s/Loden_studio?track=XxpqIdsDwxtH32SrXzQ5dmp91bkF9Fe47Xee2K9WjfY_iPslBiYCaQu7HoC9T2JJ-NW_giJopPC0LnxXoeb00ITC46xpEZJ7v9nb26St-DWhcbPp9OpTJ2Cb-ODRcaC6LBkrdquItFgxslb7VauvQGmq7GSrJWns_-PC4NF8Ow81mZGMm7N_neRM_XI=" target="_blank" rel="noopener noreferrer" class="lime-btn">
+          <span>⭐ 핵심재료 최저가 바로 확인하기</span>
+          <span>→</span>
+        </a>
+      </section>
+
+      <div class="disclosure">
+        이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+      </div>
+    </main>
   </div>
 </body>
 </html>
