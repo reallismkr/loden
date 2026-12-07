@@ -584,7 +584,8 @@
         html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
         vidList.forEach((v, vi) => {
           const shortLbl = (v.name || v.filename || ((vi + 1) + '번')).replace(/\.(jpg|jpeg|png|webp|mp4)$/i, '');
-          html += '<a class="btn-dl" style="font-size:12px;padding:6px 10px;" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener">⬇ ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+          const directDl = toDirectDriveUrl(v.downloadUrl);
+          html += '<a class="btn-dl" style="font-size:12px;padding:6px 10px;" href="' + esc(directDl) + '" target="_blank" rel="noopener">⬇ ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
         });
         html += '</div></details>';
       } else {
@@ -597,10 +598,11 @@
             const rawFname = (v.filename || v.name || 'video.mp4').trim();
             const isImg = /\.(jpg|jpeg|png|webp|gif)\b/i.test(rawFname);
             const lbl = isImg ? '⬇ 이미지 다운로드' : '⬇ 영상 다운로드';
+            const directDl = toDirectDriveUrl(v.downloadUrl);
             if (isImg) {
-              html += '<a class="btn-dl" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+              html += '<a class="btn-dl" href="' + esc(directDl) + '" target="_blank" rel="noopener">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
             } else {
-              html += '<a class="btn-dl" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + esc(v.downloadUrl) + '\', \'' + esc(rawFname) + '\')">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+              html += '<a class="btn-dl" href="' + esc(directDl) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + esc(directDl) + '\', \'' + esc(rawFname) + '\')">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
             }
           }
         });
@@ -905,6 +907,16 @@
       setTimeout(() => { t.classList.remove('show'); }, 1500);
     }
 
+    function toDirectDriveUrl(url) {
+      const s = String(url || '').trim();
+      if (!s) return s;
+      const m = s.match(/(?:[?&]id=|\/file\/d\/)([a-zA-Z0-9_-]{15,})/);
+      if (m && (s.includes('drive.google.com') || s.includes('drive.usercontent.google.com'))) {
+        return 'https://drive.usercontent.google.com/download?id=' + m[1] + '&export=download&confirm=t';
+      }
+      return s;
+    }
+
     const VIDEO_CACHE = {};
     async function downloadAllEpisodeFiles(btn, chId, epId) {
       const ch = (HUB.channels || []).find(c => c.id === chId) || {};
@@ -941,7 +953,7 @@
       for (let i = 0; i < files.length; i++) {
         btn.innerText = '⏳ 다운로드 중 (' + (i + 1) + '/' + files.length + ')...';
         const a = document.createElement('a');
-        a.href = files[i].downloadUrl;
+        a.href = toDirectDriveUrl(files[i].downloadUrl);
         a.target = '_blank';
         a.rel = 'noopener';
         document.body.appendChild(a);
