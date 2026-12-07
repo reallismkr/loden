@@ -567,17 +567,39 @@
         }
       }
       html += '<div class="video-row">';
+      const vidList = ep.videos || [];
       let primaryVideoName = '';
-      (ep.videos || []).forEach(v => {
-        if (!primaryVideoName) primaryVideoName = (v.filename || v.name || '').trim();
-        if (v.directUrl) {
-          const fname = (v.filename || v.name || 'video.mp4').replace(/\.mp4.*$/i, '') + '.mp4';
-          const sz = v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '';
-          html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(fname) + '\')">📱 사진첩 저장' + esc(sz) + '</button>';
-        } else if (v.downloadUrl) {
-          html += '<a class="btn-dl" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener">⬇ 영상 다운로드' + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
-        }
-      });
+      if (vidList.length > 0) primaryVideoName = (vidList[0].filename || vidList[0].name || '').trim();
+      const allDlItems = vidList.filter(v => !v.directUrl && v.downloadUrl);
+      const isMultiBatch = vidList.length > 1 && allDlItems.length === vidList.length;
+
+      if (isMultiBatch) {
+        const isImgBatch = vidList.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test((v.filename || v.name || '')));
+        const totalMB = vidList.reduce((acc, v) => acc + (Number(v.sizeMB) || 0), 0);
+        const unit = isImgBatch ? '장' : '개';
+        const icon = isImgBatch ? '🖼️' : '📦';
+        const szTxt = totalMB > 0 ? ' · ' + totalMB.toFixed(2) + 'MB' : '';
+        html += '<button class="btn-dl" style="background:#2563eb;color:#fff;border-color:#2563eb;font-weight:700;" onclick="downloadAllEpisodeFiles(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">'
+          + icon + ' 전체 일괄 다운로드 (' + vidList.length + unit + szTxt + ')</button>';
+        html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
+        vidList.forEach((v, vi) => {
+          const shortLbl = (v.name || v.filename || ((vi + 1) + '번')).replace(/\.(jpg|jpeg|png|webp|mp4)$/i, '');
+          html += '<a class="btn-dl" style="font-size:12px;padding:6px 10px;" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener">⬇ ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+        });
+        html += '</div></details>';
+      } else {
+        vidList.forEach(v => {
+          if (v.directUrl) {
+            const fname = (v.filename || v.name || 'video.mp4').replace(/\.mp4.*$/i, '') + '.mp4';
+            const sz = v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '';
+            html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(fname) + '\')">📱 사진첩 저장' + esc(sz) + '</button>';
+          } else if (v.downloadUrl) {
+            const isImg = /\.(jpg|jpeg|png|webp|gif)\b/i.test((v.filename || v.name || ''));
+            const lbl = isImg ? '⬇ 이미지 다운로드' : '⬇ 영상 다운로드';
+            html += '<a class="btn-dl" href="' + esc(v.downloadUrl) + '" target="_blank" rel="noopener">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+          }
+        });
+      }
       const ymtMeta = YMT_CHANNELS[ch.id];
       html += '</div>';
       if (ymtMeta && !/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
@@ -879,6 +901,36 @@
     }
 
     const VIDEO_CACHE = {};
+    async function downloadAllEpisodeFiles(btn, chId, epId) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const files = (ep.videos || []).filter(v => v && v.downloadUrl);
+      if (!files.length) return;
+
+      const orig = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = orig;
+      btn.disabled = true;
+
+      for (let i = 0; i < files.length; i++) {
+        btn.innerText = '⏳ 다운로드 중 (' + (i + 1) + '/' + files.length + ')...';
+        const ifr = document.createElement('iframe');
+        ifr.style.display = 'none';
+        ifr.src = files[i].downloadUrl;
+        document.body.appendChild(ifr);
+        setTimeout(() => { try { ifr.remove(); } catch (_) {} }, 45000);
+        if (i < files.length - 1) {
+          await new Promise(r => setTimeout(r, 450));
+        }
+      }
+
+      btn.innerText = '✅ ' + files.length + '개 일괄 다운로드 시작됨!';
+      showToast(files.length + '개 파일 일괄 다운로드 시작!');
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.innerText = orig;
+      }, 2500);
+    }
+
     async function saveVideoToPhotos(btn, url, filename) {
       const origLabel = btn.dataset.orig || btn.innerText;
       btn.dataset.orig = origLabel;
