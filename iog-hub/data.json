@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 01:58 (파타야)",
+  "updated_at": "2026-12-08 02:20 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 91432
+          "yt_views": 93774
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 91432
+          "yt_views": 93774
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -410,7 +410,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 13678
+          "yt_views": 13761
         }
       ]
     },
@@ -630,7 +630,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 2시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(8일·화) 18:00~18:30 한국시간",
-            "reason": "직전 영상 업로드 후 46.0시간 경과 (최소 권장 간격 48시간까지 2.0시간 남음)."
+            "reason": "직전 영상 업로드 후 46.3시간 경과 (최소 권장 간격 48시간까지 1.7시간 남음)."
           }
         },
         {
@@ -998,7 +998,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 9053
+          "yt_views": 9054
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1464,7 +1464,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 39시간 뒤 정시 발사 추천",
             "recommended_at": "내일(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 9.0시간 경과 (최소 권장 간격 48시간까지 39.0시간 남음)."
+            "reason": "직전 영상 업로드 후 9.3시간 경과 (최소 권장 간격 48시간까지 38.7시간 남음)."
           }
         },
         {
@@ -4203,7 +4203,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 20:00",
           "yt_video_id": "",
-          "yt_views": 1983
+          "yt_views": 1989
         },
         {
           "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
@@ -5925,5 +5925,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-08 03:58:38 KST"
+  "ct_synced_at": "2026-12-08 04:20:44 KST"
 }
