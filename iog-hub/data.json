@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 13:33 KST",
+  "updated_at": "2026-12-07 13:34 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -22,7 +22,16 @@
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
           "episode_title": "SF07 (2M_07) — “찍어내는 수준입니다” KF-21 벌써 6대 인도 × KAI FASS 0.025mm × 100% 국내산 충전드릴",
           "updated_at": "2026-12-07",
+          "folder_url": "https://drive.google.com/drive/folders/1F-piGh27Gx2hYKtSbxPP6we-y8OhgEne",
           "schedule_note": "[2026-12-09(수)] 권장 예약: 오늘 20:00 KST (트랙 C 2분 다큐 정규 슬롯) · 쿠팡 인플루언서 (리얼8) · Tolog 순번: 8 (https://tolog.kr/realism/8)",
+          "videos": [
+            {
+              "name": "SF07_KF21_6호기_FASS.mp4",
+              "sizeMB": 150.26,
+              "viewUrl": "https://drive.google.com/file/d/1_uPoS8hgSskU1qzNkEh4xFx2zlyfTE8S/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1_uPoS8hgSskU1qzNkEh4xFx2zlyfTE8S"
+            }
+          ],
           "platforms": [
             {
               "id": "youtube",
