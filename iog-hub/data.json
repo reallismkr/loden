@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 13:36 (파타야)",
+  "updated_at": "2026-12-07 15:11 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -110,18 +110,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-09",
-            "date_label": "2026-12-09(수)",
-            "time_pattaya": "오후 6시 (파타야)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "잭 방식 24시간 격일 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +1일 쿨타임"
-          }
+          "publish_status": "published",
+          "published_at": "2026-12-07 16:03",
+          "yt_video_id": "",
+          "yt_views": 2237
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -211,18 +203,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-08",
-            "date_label": "2026-12-08(화)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 1,
-            "emoji": "🟢",
-            "signal": "GO",
-            "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
-            "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 29.9회(브레이크 기준 800/h 미만) · 경과 67.9시간으로 정시 편성 진행 가능합니다."
-          }
+          "publish_status": "published",
+          "published_at": "2026-12-07 16:03",
+          "yt_video_id": "",
+          "yt_views": 2237
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -324,7 +308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 18567
+          "yt_views": 18635
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -426,7 +410,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 12540
+          "yt_views": 12812
         }
       ]
     },
@@ -644,9 +628,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +132회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +106회)",
             "recommended_at": "내일(8일·화) 18:00~18:30 한국시간 이후 추천",
-            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +132회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +106회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -1014,7 +998,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 9002
+          "yt_views": 9004
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1478,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 3시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 2시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(7일·월) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 44.6시간 경과 (최소 권장 간격 48시간까지 3.4시간 남음)."
+            "reason": "직전 영상 업로드 후 46.2시간 경과 (최소 권장 간격 48시간까지 1.8시간 남음)."
           }
         },
         {
@@ -4219,7 +4203,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 20:00",
           "yt_video_id": "",
-          "yt_views": 1948
+          "yt_views": 1954
         },
         {
           "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
@@ -5838,7 +5822,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 1238
+          "yt_views": 1262
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5936,10 +5920,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 6496
+          "yt_views": 6755
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-07 15:36:54 KST"
+  "ct_synced_at": "2026-12-07 17:11:39 KST"
 }
