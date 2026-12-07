@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 05:22 (파타야)",
+  "updated_at": "2026-12-08 06:22 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +101회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +102회)",
             "recommended_at": "내일(9일·수) 18:00~20:00 JST 이후 추천",
-            "reason": "직전 영상 '新幹線のトンネル入口にある「穴だらけの箱」が防いでい...'이 시간당 +101회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "reason": "직전 영상 '新幹線のトンネル入口にある「穴だらけの箱」が防いでい...'이 시간당 +102회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -1695,7 +1695,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1222
+          "yt_views": 1278
         },
         {
           "schema_version": "1.0",
@@ -5822,7 +5822,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 1289
+          "yt_views": 1292
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5925,5 +5925,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-08 07:22:13 KST"
+  "ct_synced_at": "2026-12-08 08:22:42 KST"
 }
