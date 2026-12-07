@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-07 10:33 (파타야)",
+  "updated_at": "2026-12-07 11:33 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -116,7 +116,7 @@
             "signal": "GO",
             "headline": "고정 편성 정시 발사 OK (브레이크 미해당)",
             "recommended_at": "오늘(7일·월) / 내일(8일·화) 19:00~20:00 한국시간",
-            "reason": "직전 영상 시간당 29.0회(브레이크 기준 800/h 미만) · 경과 64.9시간으로 정시 편성 진행 가능합니다."
+            "reason": "직전 영상 시간당 30.6회(브레이크 기준 800/h 미만) · 경과 65.9시간으로 정시 편성 진행 가능합니다."
           }
         },
         {
@@ -219,7 +219,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 18476
+          "yt_views": 18522
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -539,9 +539,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +254회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +187회)",
             "recommended_at": "내일(8일·화) 18:00~18:30 한국시간 이후 추천",
-            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +254회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
+            "reason": "직전 영상 '일본 공항 11m 가라앉는데 인천공항만 멀쩡한 ...'이 시간당 +187회로 아직 강한 상승 기류입니다 (기준: 100회/h)."
           }
         },
         {
@@ -909,7 +909,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 8998
+          "yt_views": 9002
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1373,9 +1373,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 6시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 5시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(7일·월) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 41.5시간 경과 (최소 권장 간격 48시간까지 6.5시간 남음)."
+            "reason": "직전 영상 업로드 후 42.6시간 경과 (최소 권장 간격 48시간까지 5.4시간 남음)."
           }
         },
         {
@@ -2575,7 +2575,7 @@
             "tolog_url": "https://tolog.kr/loden/122/"
           },
           "folder_url": "https://drive.google.com/drive/folders/1vpusQBYPnuAIYJouhAtPs3034OejTAd0",
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "119_solar_car_defroster",
@@ -4114,7 +4114,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 20:00",
           "yt_video_id": "",
-          "yt_views": 1925
+          "yt_views": 1948
         },
         {
           "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
@@ -5542,9 +5542,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 34시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 32시간 뒤 정시 발사 추천",
             "recommended_at": "내일(8일·화) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 14.5시간 경과 (최소 권장 간격 48시간까지 33.5시간 남음)."
+            "reason": "직전 영상 업로드 후 15.6시간 경과 (최소 권장 간격 48시간까지 32.4시간 남음)."
           }
         },
         {
@@ -5741,7 +5741,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 1229
+          "yt_views": 1239
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -5839,10 +5839,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 5975
+          "yt_views": 6158
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-07 12:33:04 KST"
+  "ct_synced_at": "2026-12-07 13:33:58 KST"
 }
