@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 10:24 (파타야)",
+  "updated_at": "2026-12-08 10:40 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1922,6 +1922,95 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
       "episodes": [
+        {
+          "episode_id": "EP07_Tunnel_Boring_Machine",
+          "episode_title": "EP07 — How a 1,000-Ton Tunnel Machine Digs Under Skyscrapers (And Gets Buried Forever)",
+          "updated_at": "2026-12-08",
+          "folder_url": "https://drive.google.com/drive/folders/1LARxUr0CVOyBYDL-J-4sKzGbo0m2KEpS",
+          "schedule_note": "[2026-12-16(수)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:46.8 (지하에 영구 매립되는 거대 강철 TBM 단면 + 빨간 3D 타이틀 'BURIED FOREVER') · 2순위: 00:17.2 (거대 회전 커터헤드 불꽃 암반 굴착 + 'CUTTERHEAD') · 3순위: 00:50.5 (맑은 낮 도심 보도블록 위 마네킹 2명 발밑에 묻힌 거대 TBM 단면 엔딩)",
+          "videos": [
+            {
+              "name": "EP07_Tunnel_Boring_Machine_720p.mp4",
+              "sizeMB": 62.3,
+              "viewUrl": "https://drive.google.com/file/d/1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 충격 반전 + 0초 호기심 극대화)",
+                  "note": "도심 마천루 밑을 뚫고 영원히 땅속에 묻히는 1,000톤 거대 기계의 비밀",
+                  "text": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever"
+                },
+                {
+                  "label": "제목 2안 (0초 훅 직결 · 공학 원리 강조형)",
+                  "note": "마천루 바로 밑에 고속도로 터널을 뚫어도 도시가 안 무너지는 이유",
+                  "text": "How a 1,000-Ton Monster Digs Highways Right Under Skyscrapers"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Simply scooping dirt beneath busy skyscrapers would trigger an instant collapse from crushing building weight and underground water.\n\nHow a 1,000-ton Tunnel Boring Machine (TBM) solves it—and its bizarre fate:\n• Up front, a giant spinning cutterhead grinds straight through solid rock and clay\n• Right behind it, a pressurized earth-balance chamber pushes back against the soil so the city above stays completely still\n• As it crawls forward, a robotic erector arm bolts curved precast concrete segments into a tight 360-degree armor ring\n• The twist: once finished, the TBM is wider than the tunnel behind it and cannot drive in reverse—so crews strip the expensive electronics and bury the giant steel shell underground forever\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #architecture #tunnel #tbm #civilengineering #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "우리 도시 발밑에 거대 기계가 묻혀 있다는 사실 인지 여부 + 다음 해부 소재 유도",
+                  "text": "Did you know giant 1,000-ton tunnel boring machines are literally buried right beneath major cities around the world? 👇\n\nDrop the next megastructure or machine you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "tunnel boring machine,TBM,how tunnels are built,underground highway,buried tunnel boring machine,civil engineering,structural engineering,subway construction,cutterhead,earth pressure balance,3D engineering animation,architecture explained,Why Engineers,megastructures"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "How do engineers carve a massive highway right under busy skyscrapers without the entire city collapsing?\n\nThey unleash a 1,000-ton Tunnel Boring Machine. Its spinning cutterhead grinds through solid rock, a pressurized chamber holds up the city above, and a robotic arm bolts 360-degree concrete armor rings behind it as it digs.\n\nThe wildest part? Once the tunnel is done, the machine can't drive in reverse—so crews strip the electronics and bury the massive steel shell underground forever.\n\nDid you know giant machines are buried right beneath our cities? 👇\n\n#engineering #architecture #tunnel #civilengineering #megastructures #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: two giant TBMs used to dig the Channel Tunnel between the UK and France are still buried deep under the English Channel today. What should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 깔끔한 공학 요약)",
+                  "text": "How a 1,000-ton Tunnel Boring Machine carves highways right beneath busy skyscrapers:\n\n• A spinning cutterhead grinds through solid rock and clay up front\n• A pressurized chamber pushes back against the earth so buildings above never shift\n• A robotic arm bolts curved concrete rings into a 360-degree shield as it crawls forward\n• Because it can't drive in reverse, crews strip the electronics at the end and bury the steel shell underground forever\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Did you know giant 1,000-ton tunnel machines are permanently buried right beneath our cities? Drop your reaction below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why engineers bury 1,000-ton tunnel machines underground forever 🤯\n\n#engineering #architecture #tunnel #civilengineering #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Did you know giant 1,000-ton machines are buried right beneath our cities? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP06_Burj_Khalifa_Wind",
           "episode_title": "EP06 — How the Burj Khalifa Confuses the Wind (Vortex Shedding & 192 Piles)",
@@ -6153,6 +6242,5 @@
         }
       ]
     }
-  ],
-  "ct_synced_at": "2026-12-08 12:24:46 KST"
+  ]
 }
