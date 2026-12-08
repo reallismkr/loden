@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 23:31 (파타야)",
+  "updated_at": "2026-12-09 00:31 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 18시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 16시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 30.5시간 경과 (최소 권장 간격 48시간까지 17.5시간 남음)."
+            "reason": "직전 영상 업로드 후 31.5시간 경과 (최소 권장 간격 48시간까지 16.5시간 남음)."
           }
         },
         {
@@ -1695,7 +1695,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1342
+          "yt_views": 1379
         },
         {
           "schema_version": "1.0",
@@ -2121,7 +2121,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 44시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 3.5시간 경과 (최소 권장 간격 48시간까지 44.5시간 남음)."
+            "reason": "직전 영상 업로드 후 4.5시간 경과 (최소 권장 간격 48시간까지 43.5시간 남음)."
           }
         },
         {
@@ -2308,7 +2308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 7
+          "yt_views": 11
         },
         {
           "episode_id": "EP02_Underwater_Cofferdam",
@@ -6184,7 +6184,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 152
+          "yt_views": 163
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6380,10 +6380,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7822
+          "yt_views": 7827
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-09 01:31:21 KST"
+  "ct_synced_at": "2026-12-09 02:31:53 KST"
 }
