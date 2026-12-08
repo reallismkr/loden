@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 10:19 KST",
+  "updated_at": "2026-12-08 10:21 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2498,6 +2498,147 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "123_nike_black_silver_mesh_sneakers",
+          "episode_title": "EP123_G_나이키블랙실버스니커즈_261207 (123번)",
+          "updated_at": "2026-12-07",
+          "schedule_note": "[2026-12-13(일)] 4:5 카드뉴스 5장 · 연결 링크: https://tolog.kr/loden/123/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "videos": [
+            {
+              "name": "EP123_G_나이키블랙실버스니커즈_261207_01.jpg (1번 표지)",
+              "filename": "EP123_G_나이키블랙실버스니커즈_261207_01.jpg",
+              "sizeMB": 0.22,
+              "viewUrl": "https://drive.google.com/file/d/1l7EQiwvRQNjn1aYGsCr3AbywlysCDI7O/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1l7EQiwvRQNjn1aYGsCr3AbywlysCDI7O&export=download&confirm=t",
+              "directUrl": "./media/05_loden_123_nike_black_silver_mesh_sneakers_01.jpg"
+            },
+            {
+              "name": "EP123_G_나이키블랙실버스니커즈_261207_02.jpg",
+              "filename": "EP123_G_나이키블랙실버스니커즈_261207_02.jpg",
+              "sizeMB": 0.25,
+              "viewUrl": "https://drive.google.com/file/d/1u2BRKvfXh367yNWr8jdzKFlSbVAvB18g/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1u2BRKvfXh367yNWr8jdzKFlSbVAvB18g&export=download&confirm=t",
+              "directUrl": "./media/05_loden_123_nike_black_silver_mesh_sneakers_02.jpg"
+            },
+            {
+              "name": "EP123_G_나이키블랙실버스니커즈_261207_03.jpg",
+              "filename": "EP123_G_나이키블랙실버스니커즈_261207_03.jpg",
+              "sizeMB": 0.23,
+              "viewUrl": "https://drive.google.com/file/d/10hBEfOI4va5-8BEk_6H6rWoHU3efa04T/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=10hBEfOI4va5-8BEk_6H6rWoHU3efa04T&export=download&confirm=t",
+              "directUrl": "./media/05_loden_123_nike_black_silver_mesh_sneakers_03.jpg"
+            },
+            {
+              "name": "EP123_G_나이키블랙실버스니커즈_261207_04.jpg",
+              "filename": "EP123_G_나이키블랙실버스니커즈_261207_04.jpg",
+              "sizeMB": 0.23,
+              "viewUrl": "https://drive.google.com/file/d/1mwSfO5K5m9Pn1SMynEB8GaJzuk4Mu1Y8/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1mwSfO5K5m9Pn1SMynEB8GaJzuk4Mu1Y8&export=download&confirm=t",
+              "directUrl": "./media/05_loden_123_nike_black_silver_mesh_sneakers_04.jpg"
+            },
+            {
+              "name": "EP123_G_나이키블랙실버스니커즈_261207_05.jpg (CTA)",
+              "filename": "EP123_G_나이키블랙실버스니커즈_261207_05.jpg",
+              "sizeMB": 0.23,
+              "viewUrl": "https://drive.google.com/file/d/1HwBuHHwrgqhMAbW6uTi5AMJwibJPl6h2/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1HwBuHHwrgqhMAbW6uTi5AMJwibJPl6h2&export=download&confirm=t",
+              "directUrl": "./media/05_loden_123_nike_black_silver_mesh_sneakers_05.jpg"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "Kaytranada - 10% (Instrumental)",
+              "note": "블랙·실버 메탈릭 스니커즈 룩북 카드뉴스에 세련된 리듬감을 주는 일렉트로닉 그루브"
+            },
+            {
+              "title": "Brent Faiyaz - Dead Man Walking (Instrumental)",
+              "note": "스트릿·데일리 운동화 착샷 피드에서 시크한 무드를 살리는 R&B 비트"
+            },
+            {
+              "title": "Steve Lacy - Bad Habit (Sped Up)",
+              "note": "패션 스니커즈 캐러셀에서 스크롤 전환율을 높여주는 트렌디 인디 팝"
+            },
+            {
+              "title": "Nujabes - Feather",
+              "note": "남성 데일리룩·신발 추천 피드에서 부담 없이 오래 듣기 좋은 재즈힙합"
+            },
+            {
+              "title": "PinkPantheress - Boy's a liar (Instrumental)",
+              "note": "2030 스니커즈·코디 피드에서 반응 좋은 경쾌한 UK 개러지 루프"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n데일리 운동화 고를 때 무난한 블랙은 심심하고, 튀는 색은 코디하기 애매하잖아요.\n\n이건 블랙 메쉬에 은은한 메탈릭 실버가 들어가서 실물이 진짜 영롱한데, 굽도 도톰하고 가벼워서 하루 종일 걸어도 발이 편한 거 있죠? ✨\n\n인기 사이즈는 금방 빠지던데 정보 필요하신 분은 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "블랙 운동화만 5켤레째인데 실버 포인트 들어가니까 또 다른 신발 맞죠…?😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "블랙에 실버 포인트 조합 실물 영롱한 나이키 데일리 메쉬 스니커즈 🖤\n가볍고 편해서 사계절 만능템 ✨ 프로필 링크 123번!\n\n#나이키운동화 #남자운동화 #데일리운동화 #스니커즈추천 #패션꿀템"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "정보 궁금하신 분들은 프로필 링크에서 '123번' 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "한 번 소개하고 나서 지금까지 문의가 끊이지 않는 블랙·실버 조합 나이키 메쉬 스니커즈 🖤\n\n가벼운 통기성 메쉬에 도톰한 굽이라 하루 종일 걸어도 발이 편하고, 청바지·조거팬츠 어디에나 툭 신기 좋습니다 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 나이키 블랙 실버 메쉬 스니커즈 (123번)\n🔗 https://tolog.kr/loden/123/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "블랙·실버 조합 실물 영롱한 나이키 데일리 메쉬 스니커즈 🖤 청바지·조거팬츠 어디든 찰떡이에요!\n#나이키운동화 #데일리운동화 #남자스니커즈 #블랙운동화 #신발추천"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티/쇼츠 본문",
+                  "text": "블랙·실버 조합 실물 영롱한 나이키 데일리 메쉬 스니커즈 🖤\n✨ 최저가 정보: https://tolog.kr/loden/123/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "product_number": 123,
+            "product_name": "나이키 블랙 실버 메쉬 스니커즈",
+            "tolog_url": "https://tolog.kr/loden/123/"
+          },
+          "folder_url": "https://drive.google.com/drive/folders/1puHWoid8AAnYTKbljVoXRQZK6POQe1KN"
+        },
+        {
           "episode_id": "EP121_G_차량조수석후크_261208",
           "episode_title": "EP121_G_차량조수석후크_261208 (121번)",
           "updated_at": "2026-12-08",
@@ -2613,142 +2754,6 @@
             "tolog_url": "https://tolog.kr/loden/121/"
           },
           "folder_url": "https://drive.google.com/drive/folders/1BMQ77fi0e21ZcKZlazalPfFwCXqKMQlJ"
-        },
-        {
-          "episode_id": "123_nike_black_silver_mesh_sneakers",
-          "episode_title": "EP123_G_나이키블랙실버스니커즈_261207 (123번)",
-          "updated_at": "2026-12-07",
-          "schedule_note": "[2026-12-13(일)] 4:5 카드뉴스 5장 · 연결 링크: https://tolog.kr/loden/123/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "videos": [
-            {
-              "name": "EP123_G_나이키블랙실버스니커즈_261207_01.jpg (1번 표지)",
-              "filename": "EP123_G_나이키블랙실버스니커즈_261207_01.jpg",
-              "sizeMB": 0.22,
-              "viewUrl": "https://drive.google.com/file/d/1l7EQiwvRQNjn1aYGsCr3AbywlysCDI7O/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1l7EQiwvRQNjn1aYGsCr3AbywlysCDI7O&export=download&confirm=t"
-            },
-            {
-              "name": "EP123_G_나이키블랙실버스니커즈_261207_02.jpg",
-              "filename": "EP123_G_나이키블랙실버스니커즈_261207_02.jpg",
-              "sizeMB": 0.25,
-              "viewUrl": "https://drive.google.com/file/d/1u2BRKvfXh367yNWr8jdzKFlSbVAvB18g/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1u2BRKvfXh367yNWr8jdzKFlSbVAvB18g&export=download&confirm=t"
-            },
-            {
-              "name": "EP123_G_나이키블랙실버스니커즈_261207_03.jpg",
-              "filename": "EP123_G_나이키블랙실버스니커즈_261207_03.jpg",
-              "sizeMB": 0.23,
-              "viewUrl": "https://drive.google.com/file/d/10hBEfOI4va5-8BEk_6H6rWoHU3efa04T/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=10hBEfOI4va5-8BEk_6H6rWoHU3efa04T&export=download&confirm=t"
-            },
-            {
-              "name": "EP123_G_나이키블랙실버스니커즈_261207_04.jpg",
-              "filename": "EP123_G_나이키블랙실버스니커즈_261207_04.jpg",
-              "sizeMB": 0.23,
-              "viewUrl": "https://drive.google.com/file/d/1mwSfO5K5m9Pn1SMynEB8GaJzuk4Mu1Y8/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1mwSfO5K5m9Pn1SMynEB8GaJzuk4Mu1Y8&export=download&confirm=t"
-            },
-            {
-              "name": "EP123_G_나이키블랙실버스니커즈_261207_05.jpg (CTA)",
-              "filename": "EP123_G_나이키블랙실버스니커즈_261207_05.jpg",
-              "sizeMB": 0.23,
-              "viewUrl": "https://drive.google.com/file/d/1HwBuHHwrgqhMAbW6uTi5AMJwibJPl6h2/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1HwBuHHwrgqhMAbW6uTi5AMJwibJPl6h2&export=download&confirm=t"
-            }
-          ],
-          "music_picks": [
-            {
-              "title": "Kaytranada - 10% (Instrumental)",
-              "note": "블랙·실버 메탈릭 스니커즈 룩북 카드뉴스에 세련된 리듬감을 주는 일렉트로닉 그루브"
-            },
-            {
-              "title": "Brent Faiyaz - Dead Man Walking (Instrumental)",
-              "note": "스트릿·데일리 운동화 착샷 피드에서 시크한 무드를 살리는 R&B 비트"
-            },
-            {
-              "title": "Steve Lacy - Bad Habit (Sped Up)",
-              "note": "패션 스니커즈 캐러셀에서 스크롤 전환율을 높여주는 트렌디 인디 팝"
-            },
-            {
-              "title": "Nujabes - Feather",
-              "note": "남성 데일리룩·신발 추천 피드에서 부담 없이 오래 듣기 좋은 재즈힙합"
-            },
-            {
-              "title": "PinkPantheress - Boy's a liar (Instrumental)",
-              "note": "2030 스니커즈·코디 피드에서 반응 좋은 경쾌한 UK 개러지 루프"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Feed",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n데일리 운동화 고를 때 무난한 블랙은 심심하고, 튀는 색은 코디하기 애매하잖아요.\n\n이건 블랙 메쉬에 은은한 메탈릭 실버가 들어가서 실물이 진짜 영롱한데, 굽도 도톰하고 가벼워서 하루 종일 걸어도 발이 편한 거 있죠? ✨\n\n인기 사이즈는 금방 빠지던데 정보 필요하신 분은 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "블랙 운동화만 5켤레째인데 실버 포인트 들어가니까 또 다른 신발 맞죠…?😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "블랙에 실버 포인트 조합 실물 영롱한 나이키 데일리 메쉬 스니커즈 🖤\n가볍고 편해서 사계절 만능템 ✨ 프로필 링크 123번!\n\n#나이키운동화 #남자운동화 #데일리운동화 #스니커즈추천 #패션꿀템"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "정보 궁금하신 분들은 프로필 링크에서 '123번' 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "한 번 소개하고 나서 지금까지 문의가 끊이지 않는 블랙·실버 조합 나이키 메쉬 스니커즈 🖤\n\n가벼운 통기성 메쉬에 도톰한 굽이라 하루 종일 걸어도 발이 편하고, 청바지·조거팬츠 어디에나 툭 신기 좋습니다 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 나이키 블랙 실버 메쉬 스니커즈 (123번)\n🔗 https://tolog.kr/loden/123/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "블랙·실버 조합 실물 영롱한 나이키 데일리 메쉬 스니커즈 🖤 청바지·조거팬츠 어디든 찰떡이에요!\n#나이키운동화 #데일리운동화 #남자스니커즈 #블랙운동화 #신발추천"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 커뮤니티/쇼츠 본문",
-                  "text": "블랙·실버 조합 실물 영롱한 나이키 데일리 메쉬 스니커즈 🖤\n✨ 최저가 정보: https://tolog.kr/loden/123/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": 123,
-            "product_name": "나이키 블랙 실버 메쉬 스니커즈",
-            "tolog_url": "https://tolog.kr/loden/123/"
-          },
-          "folder_url": "https://drive.google.com/drive/folders/1puHWoid8AAnYTKbljVoXRQZK6POQe1KN"
         },
         {
           "episode_id": "122_son_high_protein_egg_recipe",

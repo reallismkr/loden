@@ -575,10 +575,26 @@
       const vidList = ep.videos || [];
       let primaryVideoName = '';
       if (vidList.length > 0) primaryVideoName = (vidList[0].filename || vidList[0].name || '').trim();
+      const allDirectItems = vidList.filter(v => v.directUrl);
+      const isMultiDirect = vidList.length > 1 && allDirectItems.length === vidList.length;
       const allDlItems = vidList.filter(v => !v.directUrl && v.downloadUrl);
       const isMultiBatch = vidList.length > 1 && allDlItems.length === vidList.length;
 
-      if (isMultiBatch) {
+      if (isMultiDirect) {
+        const isImgBatch = vidList.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test((v.filename || v.name || v.directUrl || '')));
+        const totalMB = vidList.reduce((acc, v) => acc + (Number(v.sizeMB) || 0), 0);
+        const unit = isImgBatch ? '장' : '개';
+        const szTxt = totalMB > 0 ? ' · ' + totalMB.toFixed(2) + 'MB' : '';
+        html += '<button class="btn-save-photo" onclick="saveAllMediaToPhotos(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">'
+          + '📱 전체 사진첩 저장 (' + vidList.length + unit + szTxt + ')</button>';
+        html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
+        vidList.forEach((v, vi) => {
+          const rawFname = (v.filename || v.name || ('file_' + (vi + 1))).trim();
+          const shortLbl = (v.name || v.filename || ((vi + 1) + '번')).replace(/\.(jpg|jpeg|png|webp|mp4)$/i, '');
+          html += '<button class="btn-dl" style="font-size:12px;padding:6px 10px;" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(rawFname) + '\')">📱 ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</button>';
+        });
+        html += '</div></details>';
+      } else if (isMultiBatch) {
         const isImgBatch = vidList.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test((v.filename || v.name || '')));
         const totalMB = vidList.reduce((acc, v) => acc + (Number(v.sizeMB) || 0), 0);
         const unit = isImgBatch ? '장' : '개';
@@ -596,7 +612,9 @@
       } else {
         vidList.forEach(v => {
           if (v.directUrl) {
-            const fname = (v.filename || v.name || 'video.mp4').replace(/\.mp4.*$/i, '') + '.mp4';
+            const rawFname = (v.filename || v.name || 'video.mp4').trim();
+            const isImg = /\.(jpg|jpeg|png|webp|gif)\b/i.test(rawFname) || /\.(jpg|jpeg|png|webp|gif)(\?|$)/i.test(v.directUrl);
+            const fname = isImg ? rawFname : (rawFname.replace(/\.mp4.*$/i, '') + '.mp4');
             const sz = v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '';
             html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(fname) + '\')">📱 사진첩 저장' + esc(sz) + '</button>';
           } else if (v.downloadUrl) {
@@ -1027,16 +1045,138 @@
       return false;
     }
 
+    function guessMimeType(nameOrUrl) {
+      const s = String(nameOrUrl || '').toLowerCase();
+      if (/\.png(\?|$)/.test(s)) return 'image/png';
+      if (/\.webp(\?|$)/.test(s)) return 'image/webp';
+      if (/\.gif(\?|$)/.test(s)) return 'image/gif';
+      if (/\.jpe?g(\?|$)/.test(s)) return 'image/jpeg';
+      return 'video/mp4';
+    }
+
+    async function saveAllMediaToPhotos(btn, chId, epId) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const items = (ep.videos || []).filter(v => v && v.directUrl);
+      if (!items.length) return;
+
+      const origLabel = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = origLabel;
+      const isImgBatch = items.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test(v.filename || v.name || v.directUrl || ''));
+      const saveHint = isImgBatch ? (items.length + '개의 이미지 저장') : '사진첩 저장';
+
+      // PC(데스크탑)에서는 8899 브리지로 Downloads 폴더 일괄 저장 우선 시도
+      if (!/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+        try {
+          const ctrl = new AbortController();
+          const t = setTimeout(() => ctrl.abort(), 600);
+          const hRes = await fetch(YMT_BRIDGE_URL + '/api/health', { signal: ctrl.signal });
+          clearTimeout(t);
+          if (hRes.ok) {
+            btn.disabled = true;
+            btn.innerText = '⏳ ' + items.length + '개 일괄 저장 중...';
+            const res = await fetch(YMT_BRIDGE_URL + '/api/batch-download', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ channel_id: chId, episode_id: epId, open_folder: true })
+            });
+            if (res.ok) {
+              const data = await res.json();
+              if (data && data.ok) {
+                btn.innerText = '✅ ' + data.count + '개 저장 완료! (폴더 열림)';
+                showToast(data.count + '개 파일 다운로드 폴더 저장 완료!');
+                setTimeout(() => { btn.disabled = false; btn.innerText = origLabel; }, 2600);
+                return;
+              }
+            }
+          }
+        } catch (_) {}
+      }
+
+      async function triggerMultiShareOrDownload(files) {
+        if (navigator.canShare && navigator.canShare({ files })) {
+          try {
+            await navigator.share({ files, title: ep.episode_title || epId });
+            btn.classList.remove('ready');
+            btn.innerText = '✅ 공유창 열림! (' + saveHint + ')';
+            setTimeout(() => { btn.innerText = origLabel; }, 2200);
+            return true;
+          } catch (err) {
+            if (err && err.name === 'AbortError') {
+              btn.innerText = origLabel;
+              return true;
+            }
+            // iOS Safari: 비동기 fetch 후 제스처 만료 -> 한 번 더 탭하면 캐시에서 즉시 공유창 오픈
+            btn.classList.add('ready');
+            btn.innerText = '✅ 준비 완료! 한 번 더 눌러 [' + saveHint + ']';
+            showToast('준비 완료! 버튼을 한 번 더 누르면 사진첩에 ' + files.length + '장 바로 저장됩니다');
+            return false;
+          }
+        }
+        // 공유 미지원 브라우저(노트북 등) -> 순차 직접 다운로드
+        for (let i = 0; i < files.length; i++) {
+          const blobUrl = URL.createObjectURL(files[i]);
+          const a = document.createElement('a');
+          a.href = blobUrl;
+          a.download = files[i].name;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+          if (i < files.length - 1) await new Promise(r => setTimeout(r, 250));
+        }
+        btn.innerText = '✅ ' + files.length + '개 다운로드 완료!';
+        setTimeout(() => { btn.innerText = origLabel; }, 2200);
+        return true;
+      }
+
+      const allCached = items.every(v => !!VIDEO_CACHE[v.directUrl]);
+      if (allCached) {
+        await triggerMultiShareOrDownload(items.map(v => VIDEO_CACHE[v.directUrl]));
+        return;
+      }
+
+      btn.disabled = true;
+      try {
+        const files = [];
+        for (let i = 0; i < items.length; i++) {
+          const v = items[i];
+          if (VIDEO_CACHE[v.directUrl]) {
+            files.push(VIDEO_CACHE[v.directUrl]);
+            continue;
+          }
+          btn.innerText = '⏳ 불러오는 중 (' + (i + 1) + '/' + items.length + ')...';
+          const res = await fetch(v.directUrl);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const rawBlob = await res.blob();
+          const mime = guessMimeType(v.filename || v.directUrl);
+          const fname = (v.filename || v.name || ('slide_' + String(i + 1).padStart(2, '0') + '.jpg')).replace(/\s*\(.*?\)\s*$/, '').trim();
+          const file = new File([rawBlob], fname, { type: mime });
+          VIDEO_CACHE[v.directUrl] = file;
+          files.push(file);
+        }
+        btn.disabled = false;
+        await triggerMultiShareOrDownload(files);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = origLabel;
+        alert('파일 불러오기 실패: ' + e.message);
+      }
+    }
+
     async function saveVideoToPhotos(btn, url, filename) {
       const origLabel = btn.dataset.orig || btn.innerText;
       btn.dataset.orig = origLabel;
+      const mime = guessMimeType(filename || url);
+      const isImg = mime.startsWith('image/');
+      const saveHint = isImg ? '이미지 저장' : '비디오 저장';
 
       async function triggerShareOrDownload(file) {
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
           try {
             await navigator.share({ files: [file], title: filename });
             btn.classList.remove('ready');
-            btn.innerText = '✅ 공유창 열림! (비디오 저장)';
+            btn.innerText = '✅ 공유창 열림! (' + saveHint + ')';
             setTimeout(() => { btn.innerText = origLabel; }, 2200);
             return true;
           } catch (err) {
@@ -1046,7 +1186,7 @@
             }
             // iOS Safari user gesture expired after async fetch -> 1 more tap opens share sheet immediately
             btn.classList.add('ready');
-            btn.innerText = '✅ 준비 완료! 눌러서 [비디오 저장]';
+            btn.innerText = '✅ 준비 완료! 눌러서 [' + saveHint + ']';
             showToast('준비 완료! 버튼을 한 번 더 눌러주세요');
             return false;
           }
@@ -1071,7 +1211,7 @@
       }
 
       btn.disabled = true;
-      btn.innerText = '⏳ 영상 불러오는 중...';
+      btn.innerText = isImg ? '⏳ 이미지 불러오는 중...' : '⏳ 영상 불러오는 중...';
       try {
         const res = await fetch(url);
         if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -1089,18 +1229,18 @@
             const pct = Math.min(99, Math.round((loaded / total) * 100));
             btn.innerText = '⏳ 불러오는 중 ' + pct + '%';
           }
-          blob = new Blob(chunks, { type: 'video/mp4' });
+          blob = new Blob(chunks, { type: mime });
         } else {
           blob = await res.blob();
         }
-        const file = new File([blob], filename, { type: 'video/mp4' });
+        const file = new File([blob], filename, { type: mime });
         VIDEO_CACHE[url] = file;
         btn.disabled = false;
         await triggerShareOrDownload(file);
       } catch (e) {
         btn.disabled = false;
         btn.innerText = origLabel;
-        alert('영상 불러오기 실패: ' + e.message);
+        alert('불러오기 실패: ' + e.message);
       }
     }
     function esc(s) {
