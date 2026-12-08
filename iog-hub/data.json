@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 10:01 KST",
+  "updated_at": "2026-12-08 10:19 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1922,6 +1922,95 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
       "episodes": [
+        {
+          "episode_id": "EP06_Burj_Khalifa_Wind",
+          "episode_title": "EP06 — How the Burj Khalifa Confuses the Wind (Vortex Shedding & 192 Piles)",
+          "updated_at": "2026-12-08",
+          "folder_url": "https://drive.google.com/drive/folders/1KtTmqDwktfk6GMfUzf93-KM4jEdPFrQz",
+          "schedule_note": "[2026-12-14(월)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:02.0 (맑은 사막 하늘 위 버즈 칼리파 첨탑 + 파란 강풍 기류 + '2,700 FT' 골드 3D 타이틀) · 2순위: 00:35.0 (다크 풍동 X-Ray 나선형 타워 + 청록 CAD 그래프 + '-40% SWAY') · 3순위: 00:49.5 (지하 X-Ray 192개 거대 콘크리트 말뚝 숲 + '160 FT DEEP')",
+          "videos": [
+            {
+              "name": "EP06_Burj_Khalifa_Wind_720p.mp4",
+              "sizeMB": 68.42,
+              "viewUrl": "https://drive.google.com/file/d/1LRUcGzDpRJMiWC1q8qFOdmHb3tdV1WFb/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1LRUcGzDpRJMiWC1q8qFOdmHb3tdV1WFb"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 & 유체역학 핵심)",
+                  "note": "2,700피트 사막 강풍을 속여버린 버즈 칼리파 Y자 나선 설계의 비밀",
+                  "text": "How the Burj Khalifa Confuses the Wind at 2,700 Feet"
+                },
+                {
+                  "label": "제목 2안 (극한 질문·반전 공학형)",
+                  "note": "강풍에도 안 부러지고 사막 모래 위에서도 안 가라앉는 이유",
+                  "text": "Why Desert Winds Can't Snap the Burj Khalifa in Half"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "At 2,700 feet tall, fierce desert winds should snap the world's tallest skyscraper in half—yet the Burj Khalifa barely sways.\n\nHow engineers defeated both wind and loose desert sand:\n• When wind hits a flat rectangular tower, alternating whirlpools (vortex shedding) slam left and right in a deadly resonant rhythm\n• Instead of a flat box, the Burj Khalifa uses a giant Y-shaped floor plan with 27 spiral setbacks stepping inward like a staircase\n• Every time the wind tries to form a whirlpool, the next setback slices it to shreds—cutting wind sway by over 40%\n• To hold 500,000 tons of concrete on loose desert sand, engineers drove 192 massive concrete piles 160 feet underground, gripping the earth by sheer friction\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #architecture #burjkhalifa #skyscraper #structuralengineering #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "폭풍우 치는 날 2,700피트 꼭대기 층 거주 가능 여부 토론 + 다음 소재 유도",
+                  "text": "Be honest: would you actually live on the top floor of a 2,700-foot skyscraper during a raging desert storm? 👇\n\nDrop the next megastructure you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "burj khalifa,vortex shedding,how burj khalifa survives wind,burj khalifa foundation,192 piles,friction piles,skyscraper engineering,structural engineering,civil engineering,aerodynamics,3D engineering animation,architecture explained,Why Engineers,megastructures"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "At 2,700 feet tall, desert winds should snap the Burj Khalifa in half—so why doesn't it?\n\nA flat rectangular skyscraper creates massive alternating whirlpools (vortex shedding) that slam it left and right until it tears apart. So engineers gave the Burj Khalifa a giant Y-shaped footprint with 27 spiral setbacks that slice wind vortices to shreds—cutting wind sway by over 40%.\n\nAnd to hold 500,000 tons on loose desert sand, they drove 192 massive concrete piles 160 feet deep, gripping the earth by sheer friction.\n\nWould you live on the top floor in a storm? 👇\n\n#engineering #architecture #burjkhalifa #skyscraper #civilengineering #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: the Burj Khalifa's spire still gently sways up to 5 feet side-to-side in extreme wind—just slowly enough that people inside barely feel it. What structure should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 깔끔한 공학 요약)",
+                  "text": "At 2,700 feet tall, desert winds should snap the Burj Khalifa in half—yet it barely budges.\n\n• Flat box towers spawn deadly alternating whirlpools that rock them left and right\n• A Y-shaped plan with 27 spiral setbacks slices every vortex to shreds, cutting wind sway by over 40%\n• Beneath loose desert sand, 192 massive concrete piles reach 160 feet deep to hold 500,000 tons by pure friction\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "2,700 feet in the air held up by friction piles in desert sand—would you live on the top floor during a storm? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "How the Burj Khalifa literally confuses the wind at 2,700 feet 🤯\n\n#engineering #architecture #burjkhalifa #skyscraper #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Would you live on the top floor of the Burj Khalifa in a storm? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP05_Roman_vs_Modern_Concrete",
           "episode_title": "EP05 — Why 2,000-Year-Old Roman Concrete Gets Stronger (Modern vs Roman)",
