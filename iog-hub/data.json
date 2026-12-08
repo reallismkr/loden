@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 01:32 (파타야)",
+  "updated_at": "2026-12-09 02:32 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 16시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 14시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 32.5시간 경과 (최소 권장 간격 48시간까지 15.5시간 남음)."
+            "reason": "직전 영상 업로드 후 33.5시간 경과 (최소 권장 간격 48시간까지 14.5시간 남음)."
           }
         },
         {
@@ -2121,7 +2121,7 @@
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 42시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 5.5시간 경과 (최소 권장 간격 48시간까지 42.5시간 남음)."
+            "reason": "직전 영상 업로드 후 6.5시간 경과 (최소 권장 간격 48시간까지 41.5시간 남음)."
           }
         },
         {
@@ -2401,7 +2401,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1252
+          "yt_views": 1254
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -6184,7 +6184,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 199
+          "yt_views": 193
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6385,5 +6385,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-09 03:32:24 KST"
+  "ct_synced_at": "2026-12-09 04:32:56 KST"
 }
