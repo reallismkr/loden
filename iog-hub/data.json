@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 12:25 (파타야)",
+  "updated_at": "2026-12-08 13:26 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 29시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 28시간 뒤 정시 발사 추천",
             "recommended_at": "내일(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 19.4시간 경과 (최소 권장 간격 48시간까지 28.6시간 남음)."
+            "reason": "직전 영상 업로드 후 20.4시간 경과 (최소 권장 간격 48시간까지 27.6시간 남음)."
           }
         },
         {
@@ -1695,7 +1695,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1292
+          "yt_views": 1312
         },
         {
           "schema_version": "1.0",
@@ -1908,7 +1908,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 21:00",
           "yt_video_id": "",
-          "yt_views": 1395
+          "yt_views": 1396
         }
       ]
     },
@@ -2121,7 +2121,7 @@
             "signal": "GO",
             "headline": "냉각 완료! 다음 영상 발사 타이밍입니다",
             "recommended_at": "오늘(8일·화) / 내일(9일·수) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 경과 62.8시간(기준 48h 충족) + 시간당 1.6회(기준 100회/h 미만)로 완전 냉각되었습니다."
+            "reason": "직전 영상 경과 63.8시간(기준 48h 충족) + 시간당 1.6회(기준 100회/h 미만)로 완전 냉각되었습니다."
           }
         },
         {
@@ -6152,7 +6152,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 1292
+          "yt_views": 1295
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -6255,5 +6255,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-08 14:25:46 KST"
+  "ct_synced_at": "2026-12-08 15:26:16 KST"
 }
