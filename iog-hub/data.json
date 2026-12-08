@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 04:33 (파타야)",
+  "updated_at": "2026-12-09 05:34 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 12시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 11시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 35.6시간 경과 (최소 권장 간격 48시간까지 12.4시간 남음)."
+            "reason": "직전 영상 업로드 후 36.6시간 경과 (최소 권장 간격 48시간까지 11.4시간 남음)."
           }
         },
         {
@@ -2119,9 +2119,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 39시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 38시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 8.6시간 경과 (최소 권장 간격 48시간까지 39.4시간 남음)."
+            "reason": "직전 영상 업로드 후 9.6시간 경과 (최소 권장 간격 48시간까지 38.4시간 남음)."
           }
         },
         {
@@ -2401,7 +2401,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1259
+          "yt_views": 1254
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -6385,5 +6385,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-09 06:33:59 KST"
+  "ct_synced_at": "2026-12-09 07:34:30 KST"
 }
