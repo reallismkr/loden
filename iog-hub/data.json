@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 10:40 KST",
+  "updated_at": "2026-12-08 11:25 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 31시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 30시간 뒤 정시 발사 추천",
             "recommended_at": "내일(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 17.4시간 경과 (최소 권장 간격 48시간까지 30.6시간 남음)."
+            "reason": "직전 영상 업로드 후 18.4시간 경과 (최소 권장 간격 48시간까지 29.6시간 남음)."
           }
         },
         {
@@ -2009,7 +2009,19 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-16",
+            "date_label": "2026-12-16(수)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "잭 방식 48시간 격일 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+          }
         },
         {
           "episode_id": "EP06_Burj_Khalifa_Wind",
@@ -2109,7 +2121,7 @@
             "signal": "GO",
             "headline": "냉각 완료! 다음 영상 발사 타이밍입니다",
             "recommended_at": "오늘(8일·화) / 내일(9일·수) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 경과 60.8시간(기준 48h 충족) + 시간당 1.5회(기준 100회/h 미만)로 완전 냉각되었습니다."
+            "reason": "직전 영상 경과 61.8시간(기준 48h 충족) + 시간당 1.6회(기준 100회/h 미만)로 완전 냉각되었습니다."
           }
         },
         {
@@ -2389,7 +2401,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1242
+          "yt_views": 1244
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2738,7 +2750,7 @@
             "tolog_url": "https://tolog.kr/loden/123/"
           },
           "folder_url": "https://drive.google.com/drive/folders/1puHWoid8AAnYTKbljVoXRQZK6POQe1KN",
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP121_G_차량조수석후크_261208",
@@ -6238,9 +6250,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7795
+          "yt_views": 7806
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-08 13:25:16 KST"
 }
