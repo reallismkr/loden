@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-08 21:30 (파타야)",
+  "updated_at": "2026-12-08 22:30 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 20시간 뒤 정시 발사 추천",
-            "recommended_at": "내일(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 28.5시간 경과 (최소 권장 간격 48시간까지 19.5시간 남음)."
+            "headline": "간격 조정 중 — 약 18시간 뒤 정시 발사 추천",
+            "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
+            "reason": "직전 영상 업로드 후 29.5시간 경과 (최소 권장 간격 48시간까지 18.5시간 남음)."
           }
         },
         {
@@ -2120,8 +2120,8 @@
             "emoji": "🟡",
             "signal": "WATCH",
             "headline": "간격 조정 중 — 약 46시간 뒤 정시 발사 추천",
-            "recommended_at": "모레(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 1.5시간 경과 (최소 권장 간격 48시간까지 46.5시간 남음)."
+            "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 영상 업로드 후 2.5시간 경과 (최소 권장 간격 48시간까지 45.5시간 남음)."
           }
         },
         {
@@ -2308,7 +2308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 11
+          "yt_views": 7
         },
         {
           "episode_id": "EP02_Underwater_Cofferdam",
@@ -2401,7 +2401,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1251
+          "yt_views": 1252
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -2738,7 +2738,7 @@
             "product_name": "10년 아침 건강주스 1분 레시피",
             "tolog_url": "https://tolog.kr/loden/124/"
           },
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "123_nike_black_silver_mesh_sneakers",
@@ -6184,7 +6184,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 27
+          "yt_views": 54
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6385,5 +6385,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-08 23:30:18 KST"
+  "ct_synced_at": "2026-12-09 00:30:49 KST"
 }
