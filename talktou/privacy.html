@@ -42,10 +42,9 @@
       <h2>1. 개인정보 수집 및 대화 데이터 처리 원칙 (Zero-Log)</h2>
       <p><strong>TalktoU</strong>는 사용자의 사적인 DM 대화 기록, 브라우저 쿠키, 메신저 계정 비밀번호 및 인증 토큰을 수집·저장·판매하지 않습니다.</p>
       <ul>
-        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 내 언어, 상대 언어, 화자 성별, 기본 말투, 플로팅 바 모드, 테마 색상, 패널 위치/크기 및 선택형 개인 API 키(BYOK)는 사용자 브라우저 내부에만 저장됩니다.</li>
+        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 내 언어, 상대 언어, 화자 성별, 기본 말투, 플로팅 바 모드, 테마 색상, 패널 위치/크기 및 Pro 라이선스 키는 사용자 브라우저 내부에만 저장됩니다.</li>
         <li><strong>실시간 번역 처리 및 즉시 폐기</strong>: 사용자가 활성화된 메신저 화면에서 수신 번역 또는 <code>Ctrl+Enter</code> 변환을 실행할 때, 해당 텍스트만 암호화(HTTPS) 전송되어 번역 결과를 반환한 직후 메모리에서 폐기됩니다. 운영자 데이터베이스에 대화 원문이나 번역 로그를 저장하지 않습니다.</li>
-        <li><strong>BYOK(개인 API 키) 모드</strong>: 사용자가 본인 API 키를 등록한 경우 번역 요청은 사용자 브라우저에서 지정된 AI API 제공자로 직접 전송됩니다.</li>
-        <li><strong>웹 계정 및 Pro 클라우드 결제 (출시 예정)</strong>: 정식 오픈 시 로그인 이메일 및 구독 상태 확인에 필요한 최소 정보만 암호화 처리하며, 언제든 계정 삭제를 요청할 수 있습니다.</li>
+        <li><strong>Pro 라이선스 및 일일 무료 쿼터</strong>: 무료 일일 한도(번역 100회 · AI 5회) 관리 및 Pro 구독 확인을 위해 익명 기기 ID(<code>X-Client-Id</code>)와 라이선스 상태만 최소한으로 처리하며, 언제든 삭제를 요청할 수 있습니다.</li>
       </ul>
 
       <h2>2. 브라우저 권한 및 호스트 접근 범위 소명</h2>
@@ -70,7 +69,7 @@
       <p><strong>TalktoU (Real-Time Native DM Translator)</strong> does not store, sell, or log your private DM conversations, browsing history, cookies, or messenger credentials.</p>
       <ul>
         <li><strong>Zero-Log Translation</strong>: Text sent for real-time translation or <code>Ctrl+Enter</code> reply conversion is transmitted over HTTPS and discarded immediately after returning the translation.</li>
-        <li><strong>Local Preferences &amp; Optional BYOK</strong>: Language, tone, gender, theme, panel layout, and optional personal API keys (BYOK) are stored strictly in <code>chrome.storage.local</code> on your device.</li>
+        <li><strong>Local Preferences</strong>: Language, tone, gender, theme, panel layout, and Pro license key status are stored strictly in <code>chrome.storage.local</code> on your device.</li>
         <li><strong>Minimal Permissions</strong>: Content scripts run exclusively on supported messaging domains (Instagram, Facebook Messenger, X/Twitter, WhatsApp Web, TikTok) and never execute on banking, payment, or authentication sites.</li>
         <li><strong>100% Manual Send Safety</strong>: The extension never auto-sends messages or runs account automation macros. Users always review and send messages manually.</li>
         <li>Contact: <strong>contact@tolog.kr</strong></li>
