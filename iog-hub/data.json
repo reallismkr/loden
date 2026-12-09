@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 12:20 KST",
+  "updated_at": "2026-12-09 12:38 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1463,9 +1463,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 5시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 4시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 42.6시간 경과 (최소 권장 간격 48시간까지 5.4시간 남음)."
+            "reason": "직전 영상 업로드 후 43.6시간 경과 (최소 권장 간격 48시간까지 4.4시간 남음)."
           }
         },
         {
@@ -1909,7 +1909,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 21:00",
           "yt_video_id": "",
-          "yt_views": 1402
+          "yt_views": 1404
         }
       ]
     },
@@ -2121,9 +2121,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 32시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 31시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 15.6시간 경과 (최소 권장 간격 48시간까지 32.4시간 남음)."
+            "reason": "직전 영상 업로드 후 16.6시간 경과 (최소 권장 간격 48시간까지 31.4시간 남음)."
           }
         },
         {
@@ -2743,7 +2743,8 @@
             "product_number": 128,
             "product_name": "발렌시아가맛 올블랙 키높이 아디다스",
             "tolog_url": "https://tolog.kr/loden/128/"
-          }
+          },
+          "publish_status": "ready"
         },
         {
           "episode_id": "EP127_G_삼겹살반값소고기수육_261209",
@@ -2876,7 +2877,8 @@
             "product_number": 127,
             "product_name": "삼겹살 반값 고단백 소고기 부위",
             "tolog_url": "https://tolog.kr/loden/127/"
-          }
+          },
+          "publish_status": "ready"
         },
         {
           "episode_id": "EP126_G_소지섭닭가슴살치트키_261209",
@@ -3009,7 +3011,8 @@
             "product_number": 126,
             "product_name": "감칠맛 닭가슴살 치트키 소스",
             "tolog_url": "https://tolog.kr/loden/126/"
-          }
+          },
+          "publish_status": "published"
         },
         {
           "episode_id": "EP124_G_김강우10년건강주스_261208",
@@ -3142,7 +3145,8 @@
             "product_number": 124,
             "product_name": "10년 아침 건강주스 1분 레시피",
             "tolog_url": "https://tolog.kr/loden/124/"
-          }
+          },
+          "publish_status": "published"
         },
         {
           "episode_id": "123_nike_black_silver_mesh_sneakers",
@@ -6630,5 +6634,6 @@
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-09 14:38:05 KST"
 }
