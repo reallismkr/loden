@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 06:35 (파타야)",
+  "updated_at": "2026-12-09 07:35 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 10시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 9시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 37.6시간 경과 (최소 권장 간격 48시간까지 10.4시간 남음)."
+            "reason": "직전 영상 업로드 후 38.6시간 경과 (최소 권장 간격 48시간까지 9.4시간 남음)."
           }
         },
         {
@@ -1695,7 +1695,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1379
+          "yt_views": 1382
         },
         {
           "schema_version": "1.0",
@@ -2119,9 +2119,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 37시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 36시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 10.6시간 경과 (최소 권장 간격 48시간까지 37.4시간 남음)."
+            "reason": "직전 영상 업로드 후 11.6시간 경과 (최소 권장 간격 48시간까지 36.4시간 남음)."
           }
         },
         {
@@ -2308,7 +2308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 28
+          "yt_views": 30
         },
         {
           "episode_id": "EP02_Underwater_Cofferdam",
@@ -6184,7 +6184,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 193
+          "yt_views": 220
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6380,10 +6380,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7827
+          "yt_views": 7832
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-09 08:35:01 KST"
+  "ct_synced_at": "2026-12-09 09:35:31 KST"
 }
