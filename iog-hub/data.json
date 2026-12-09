@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 14:09 KST",
+  "updated_at": "2026-12-09 14:39 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1463,9 +1463,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 3시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 2시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 44.6시간 경과 (최소 권장 간격 48시간까지 3.4시간 남음)."
+            "reason": "직전 영상 업로드 후 45.6시간 경과 (최소 권장 간격 48시간까지 2.4시간 남음)."
           }
         },
         {
@@ -1696,7 +1696,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1382
+          "yt_views": 1386
         },
         {
           "schema_version": "1.0",
@@ -2121,9 +2121,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 30시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 29시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 17.6시간 경과 (최소 권장 간격 48시간까지 30.4시간 남음)."
+            "reason": "직전 영상 업로드 후 18.6시간 경과 (최소 권장 간격 48시간까지 29.4시간 남음)."
           }
         },
         {
@@ -2719,7 +2719,8 @@
             "product_number": 129,
             "product_name": "근성장 33% 치트키 독일산 보충제",
             "tolog_url": "https://tolog.kr/loden/129/"
-          }
+          },
+          "publish_status": "ready"
         },
         {
           "episode_id": "EP128_G_발렌시아가맛아디다스운동화_261209",
@@ -6620,9 +6621,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7666
+          "yt_views": 7676
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-09 16:39:10 KST"
 }
