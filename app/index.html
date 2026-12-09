@@ -562,7 +562,7 @@
     .sec-card p { font-size: 13px; color: var(--muted); }
 
     /* Download Split */
-    .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+    .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 18px; }
     .dl-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow); }
     .dl-card.featured { border: 2px solid var(--accent); }
     .dl-tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
@@ -1043,9 +1043,9 @@
       <h2 class="sec-title">해킹 걱정 0% — 4중 철통보안 설계</h2>
       <p class="sec-sub">요즘 확장 프로그램 보안 사고가 많지만, OneClip Studio는 처음부터 보안 최우선으로 설계했습니다.</p>
       <div class="sec-grid">
-        <div class="sec-card"><h3>🔒 127.0.0.1 로컬 전용</h3><p>외부 네트워크로 포트를 열지 않으며, 모바일 QR 전송 시에만 임시 포트를 열었다가 10분 뒤 자동 닫힘 처리합니다.</p></div>
+        <div class="sec-card"><h3>🔒 127.0.0.1 로컬 전용</h3><p>외부 네트워크로 포트를 열지 않으며, 모바일 QR 전송 시에만 임시 LAN 링크를 열었다가 30분 뒤 자동 만료 처리합니다.</p></div>
         <div class="sec-card"><h3>🛡️ Origin + DNS Rebinding 차단</h3><p>허용된 확장 프로그램 Origin과 로컬 Host 헤더를 이중 검증해 악성 웹사이트의 로컬 API 호출(CSRF)을 403 즉시 차단합니다.</p></div>
-        <div class="sec-card"><h3>🏦 은행·인증·OTT 68곳 자동 제외</h3><p>국내 전 은행·홈택스·구글 계정·유튜브 스튜디오 및 55개 DRM 사이트에서는 스크립트가 아예 실행되지 않습니다.</p></div>
+        <div class="sec-card"><h3>🏦 은행·인증·OTT 66+ 패턴 자동 제외</h3><p>국내 주요 은행·홈택스·구글 계정·유튜브 스튜디오 및 53+ DRM/OTT 사이트에서는 확장 스크립트와 감지가 자동 비활성화됩니다.</p></div>
         <div class="sec-card"><h3>🔐 엄격한 CSP &amp; 쿠키 수집 0%</h3><p>공식 사이트에 엄격한 Content-Security-Policy를 적용했고, 브라우저 쿠키·개인정보를 외부 서버로 일절 전송하지 않습니다.</p></div>
       </div>
     </section>

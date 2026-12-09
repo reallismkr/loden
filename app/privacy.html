@@ -35,29 +35,32 @@
     <article class="doc">
       <h1>개인정보처리방침 (Privacy Policy)</h1>
       <div class="meta">
-        시행일: 2026년 12월 9일 · 운영자: IOG · 문의: contact@tolog.kr · 홈페이지: https://tolog.kr/app
+        시행일: 2026년 12월 9일 · 운영자: IOG · 문의: contact@tolog.kr · 홈페이지: https://tolog.kr/app/
       </div>
 
-      <h2>1. 개인정보 수집 및 외부 전송 원칙 (수집 0%)</h2>
+      <h2>1. 개인정보 수집 및 데이터 처리 원칙</h2>
       <p><strong>OneClip Studio</strong> 크롬 확장 프로그램 및 선택형 데스크탑 헬퍼는 사용자의 개인정보, 브라우징 기록, 쿠키, 인증 토큰을 운영자 서버나 제3자 서버로 수집·저장·판매하지 않습니다.</p>
       <ul>
-        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 테마, 패널 위치/크기, 팝업 차단 ON/OFF, 메모·할 일, 캡처 스타일 설정은 사용자 브라우저 내부에만 저장됩니다.</li>
-        <li><strong>100% 로컬 처리</strong>: 화면 영역 캡처, 인라인 편집, PNG 저장, 로컬 미디어 처리 및 컷분할은 모두 사용자 PC 내부에서만 처리됩니다.</li>
-        <li><strong>선택형 AI 기능 (사용자 직접 API 키 입력 시)</strong>: 사용자가 선택적으로 개인 API 키를 등록해 AI 요약·OCR 기능을 직접 실행한 경우에만 해당 입력 내용이 사용자가 지정한 AI API로 직접 전송되며, 운영자 서버를 경유하지 않습니다.</li>
+        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 테마, 패널 위치/크기, 팝업 차단 ON/OFF, 사이트 예외 목록, 요소 지우개 규칙, 알람·타이머, 메모·할 일, 캡처 스타일 설정은 사용자 브라우저 내부에만 저장됩니다.</li>
+        <li><strong>100% 로컬 처리</strong>: 화면 영역 캡처, 스마트 멀티페이지 PDF 생성, 인라인 편집, 오프라인 QR 코드 생성, PNG 저장, 로컬 미디어 처리 및 컷분할은 모두 사용자 PC 내부에서만 처리됩니다.</li>
+        <li><strong>선택형 AI 기능 (사용자 직접 API 키 입력 시)</strong>: 사용자가 선택적으로 개인 API 키를 등록해 AI 요약·OCR 기능을 직접 실행한 경우에만 해당 텍스트·이미지가 사용자가 지정한 AI API 제공자로 직접 전송되며, 운영자 서버를 경유하지 않습니다.</li>
+        <li><strong>웹 계정 및 클라우드 AI 기능 (출시 예정)</strong>: 향후 정식 오픈 예정인 웹 로그인(Supabase/Google OAuth) 및 클라우드 GPU 기능은 현재 미리보기 상태이며, 정식 제공 시 이메일·인증 세션의 처리 목적·보관·삭제 절차를 본 방침에 사전 공개합니다.</li>
       </ul>
 
-      <h2>2. 브라우저 권한 사용 목적 (Chrome Web Store 단일 목적 소명)</h2>
+      <h2>2. 브라우저 권한 및 호스트 접근 범위 소명</h2>
       <ul>
-        <li><code>activeTab</code> / <code>tabs</code> / <code>scripting</code>: 사용자가 직접 호출한 화면 영역 캡처, 플로팅 패널 표시, 악성 광고 팝업 탭 차단을 위해 사용합니다.</li>
-        <li><code>storage</code>: 사용자 UI 설정, 위젯 메모·할 일 상태를 기기 내에 로컬 저장하기 위해 사용합니다.</li>
-        <li><code>webRequest</code>: 사용자가 현재 열람 중인 페이지의 미디어 스트림 메타데이터 감지(OTT/DRM 보호 사이트 및 금융·인증 사이트 제외)를 위해 사용합니다.</li>
+        <li><code>activeTab</code> / <code>tabs</code> / <code>scripting</code>: 사용자가 직접 호출한 화면 영역·전체 페이지 캡처, 플로팅 패널 표시, 악성 광고 팝업 탭 차단을 위해 사용합니다.</li>
+        <li><code>downloads</code>: 스마트 멀티페이지 PDF 및 캡처 PNG 파일을 사용자 기기의 다운로드 폴더에 저장하기 위해 사용합니다.</li>
+        <li><code>storage</code>: 사용자 UI 설정, 위젯 메모·할 일, 알람, 요소 지우개 규칙을 기기 내에 로컬 저장하기 위해 사용합니다.</li>
+        <li><code>webRequest</code>: 사용자가 열람 중인 비제한 페이지의 미디어 스트림 메타데이터 감지(OTT/DRM 보호 사이트 및 금융·인증 사이트 제외)를 위해 사용합니다.</li>
+        <li><code>host_permissions (&lt;all_urls&gt;)</code> 및 콘텐츠 스크립트: 일반 HTTP(S) 웹페이지에서 팝업·쿠키 배너 차단(<code>popup_guard.js</code>, <code>document_start</code>, <code>MAIN</code> world), 요소 지우개·캡처·플로팅 패널(<code>content.js</code>, <code>document_idle</code>)을 제공하기 위해 필요합니다.</li>
       </ul>
 
       <h2>3. 보안 및 저작권 정책 준수</h2>
       <ul>
-        <li>Netflix, Disney+, TVING, Wavve 등 53개 이상의 OTT/DRM 보호 사이트와 국내 은행·홈택스·계정 인증 도메인에서는 확장 스크립트가 자동으로 비활성화됩니다.</li>
+        <li>Netflix, Disney+, TVING, Wavve 등 53개 이상의 OTT/DRM 보호 사이트와 국내 주요 은행·홈택스·계정 인증 도메인(총 66개 이상 제외 패턴)에서는 확장 스크립트와 미디어 감지가 자동으로 비활성화됩니다.</li>
         <li>Chrome Web Store 정책에 따라 스토어 배포판은 YouTube 동영상 다운로드를 지원하지 않습니다.</li>
-        <li>선택형 데스크탑 헬퍼는 <code>127.0.0.1</code> 로컬 루프백 주소에서만 동작하며, 허용된 확장 프로그램 Origin 외 외부 웹사이트의 요청을 차단합니다.</li>
+        <li>선택형 데스크탑 헬퍼는 <code>127.0.0.1:8899</code> 로컬 루프백 전용으로 동작하며, <code>Host</code> 헤더 및 확장 프로그램 <code>Origin</code>을 이중 검증해 외부 웹사이트의 요청을 <code>403</code> 차단합니다. (모바일 LAN 파일 전송은 사용자가 QR 전송을 직접 실행할 때만 30분 한시 개방됩니다.)</li>
       </ul>
 
       <h2>4. 제3자 제공 및 문의</h2>
@@ -66,11 +69,12 @@
       <hr />
 
       <h1>Privacy Policy (English Summary)</h1>
-      <p><strong>OneClip Studio</strong> does not collect, track, store, or sell any personal data, browsing history, or cookies.</p>
+      <p><strong>OneClip Studio</strong> does not collect, track, store, or sell personal data, browsing history, or cookies on operator servers.</p>
       <ul>
-        <li>All preferences, notes, captures, and optional desktop helper operations are processed 100% locally on the user's device.</li>
-        <li>Permissions (<code>activeTab</code>, <code>tabs</code>, <code>scripting</code>, <code>storage</code>, <code>webRequest</code>) are used strictly for user-initiated screen capture, ad-popup blocking, floating widgets, and media detection on non-restricted sites.</li>
-        <li>DRM-protected streaming services (53+ sites) and banking/authentication domains are excluded automatically. In compliance with Chrome Web Store policies, the Store edition does not support YouTube video downloading.</li>
+        <li><strong>Local Processing</strong>: Preferences, notes, alarms, captures, smart multi-page PDFs, offline QR codes, and optional desktop helper operations run locally on the user's device.</li>
+        <li><strong>Optional BYOK AI</strong>: Only when the user voluntarily provides a personal API key and invokes AI summary or OCR does the selected text or image go directly from the user's device to the chosen AI API provider. Upcoming cloud/account features are currently preview-only.</li>
+        <li><strong>Permissions &amp; Host Access</strong>: <code>activeTab</code>, <code>tabs</code>, <code>scripting</code>, <code>downloads</code>, <code>storage</code>, <code>webRequest</code>, and <code>&lt;all_urls&gt;</code> are used strictly for user-initiated screen capture/PDF saving, ad/cookie popup blocking (<code>document_start</code>/<code>MAIN</code> world), element zapper, floating widgets, and media detection on non-restricted sites.</li>
+        <li><strong>Compliance</strong>: 53+ DRM/OTT services and major banking/auth domains (66+ exclusion patterns) are automatically excluded. The Chrome Web Store edition does not support YouTube downloading.</li>
         <li>Contact: <strong>contact@tolog.kr</strong></li>
       </ul>
     </article>
