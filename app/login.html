@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1초 시작하기 (로그인 · 가입) — OneClip Studio</title>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    :root {
+      --bg: #070b14; --card: rgba(255,255,255,0.06); --border: rgba(255,255,255,0.14);
+      --text: #f8fafc; --muted: #94a3b8; --accent: #3b82f6; --green: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 25% 10%, rgba(59,130,246,0.22), transparent 45%),
+                  radial-gradient(circle at 80% 85%, rgba(139,92,246,0.18), transparent 45%),
+                  var(--bg);
+      color: var(--text); min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 24px;
+    }
+    .back {
+      position: fixed; top: 20px; left: 22px; font-size: 13.5px; font-weight: 600;
+      color: #93c5fd; text-decoration: none;
+    }
+    .back:hover { text-decoration: underline; }
+    .card {
+      width: 100%; max-width: 410px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+      border: 1px solid var(--border); border-radius: 26px; padding: 32px 28px;
+      backdrop-filter: blur(22px); box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    .logo { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 18px; }
+    .logo-ico {
+      width: 36px; height: 36px; border-radius: 11px;
+      background: linear-gradient(135deg, #2563eb, #60a5fa);
+      display: grid; place-items: center; font-size: 18px;
+    }
+    .logo span { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; }
+    h1 { text-align: center; font-size: 22px; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.02em; }
+    .sub { text-align: center; font-size: 13.5px; color: var(--muted); margin-bottom: 24px; line-height: 1.5; }
+
+    .btn-google {
+      width: 100%; padding: 13px 16px; border-radius: 14px; border: none;
+      background: #ffffff; color: #0f172a; font-size: 15px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      cursor: pointer; transition: transform 0.14s ease, box-shadow 0.14s ease;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3); font-family: inherit;
+    }
+    .btn-google:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(59,130,246,0.3); }
+
+    .divider {
+      display: flex; align-items: center; gap: 10px; margin: 20px 0;
+      color: var(--muted); font-size: 12px;
+    }
+    .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+
+    .inp {
+      width: 100%; padding: 12px 14px; border-radius: 12px;
+      background: rgba(15,23,42,0.75); border: 1px solid var(--border);
+      color: #fff; font-size: 14px; outline: none; margin-bottom: 10px; font-family: inherit;
+    }
+    .inp:focus { border-color: #60a5fa; }
+    .btn-sub {
+      width: 100%; padding: 12px; border-radius: 12px;
+      background: rgba(59,130,246,0.22); border: 1px solid rgba(96,165,250,0.45);
+      color: #dbeafe; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit;
+    }
+    .btn-sub:hover { background: rgba(59,130,246,0.35); }
+
+    .perks {
+      margin-top: 20px; padding: 13px 14px; border-radius: 14px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+      font-size: 12px; color: #cbd5e1; line-height: 1.55;
+    }
+    .perks b { color: var(--green); }
+    .msg {
+      margin-top: 12px; padding: 10px 12px; border-radius: 11px; font-size: 12.5px;
+      display: none; line-height: 1.45;
+    }
+    .msg.ok { display: block; background: rgba(16,185,129,0.16); border: 1px solid rgba(52,211,153,0.4); color: #a7f3d0; }
+    .msg.info { display: block; background: rgba(59,130,246,0.16); border: 1px solid rgba(96,165,250,0.4); color: #bfdbfe; }
+
+    /* Logged-in Dashboard View */
+    .dash { display: none; }
+    .dash-box {
+      background: rgba(15,23,42,0.7); border: 1px solid var(--border);
+      border-radius: 16px; padding: 16px; margin-bottom: 14px;
+    }
+    .dash-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 13px; }
+    .credit-big { font-size: 28px; font-weight: 800; color: #60a5fa; }
+    .foot-note { text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 16px; }
+    .foot-note a { color: #93c5fd; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <a href="./" class="back">← OneClip Studio 홈</a>
+
+  <div class="card">
+    <div class="logo">
+      <span class="logo-ico">⚡</span>
+      <span>OneClip Studio</span>
+    </div>
+
+    <!-- Auth View -->
+    <div id="authView">
+      <h1>1초 만에 무료로 시작하기</h1>
+      <p class="sub">복잡한 비밀번호·마케팅 수신 동의 0%<br />가입 즉시 로컬 전체 기능 + 무료 AI 체험이 열립니다.</p>
+
+      <button id="btnGoogleLogin" class="btn-google" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58l3.7 2.87c2.16-1.99 3.72-4.93 3.72-8.69z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="#34A353" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.7-2.87c-.98.66-2.23 1.06-3.58 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/></svg>
+        <span>Google로 1초 계속하기</span>
+      </button>
+
+      <div class="divider">또는 비밀번호 없이 이메일 6자리 코드</div>
+
+      <input id="inpEmail" class="inp" type="email" placeholder="name@example.com" autocomplete="email" />
+      <div id="otpWrap" style="display:none;">
+        <input id="inpOtp" class="inp" type="text" inputmode="numeric" maxlength="6" placeholder="이메일로 받은 6자리 코드 입력" />
+      </div>
+      <button id="btnEmailOtp" class="btn-sub" type="button">이메일 6자리 로그인 코드 받기</button>
+
+      <div id="authMsg" class="msg"></div>
+
+      <div class="perks">
+        <b>✓ 무료 플랜 포함 혜택</b><br />
+        • 로컬 고속 저장·캡처·팝업차단·위젯 <b>평생 무제한</b><br />
+        • 클라우드 AI 워터마크·자막 제거 <b>무료 체험 크레딧</b> 제공
+      </div>
+
+      <div class="foot-note">
+        계속 진행하면 <a href="./privacy.html">개인정보처리방침</a>에 동의하게 됩니다.
+      </div>
+    </div>
+
+    <!-- Logged-in Dashboard View -->
+    <div id="dashView" class="dash">
+      <h1>환영합니다!</h1>
+      <p class="sub" id="userEmailLabel">creator@example.com</p>
+
+      <div class="dash-box">
+        <div class="dash-row">
+          <span style="color:var(--muted);">현재 플랜</span>
+          <strong style="color:#6ee7b7;">Free (무료)</strong>
+        </div>
+        <div class="dash-row" style="margin-bottom:0;">
+          <span style="color:var(--muted);">AI 워터마크 제거 크레딧</span>
+          <span class="credit-big">1 회 <small style="font-size:12px;color:var(--muted);">무료</small></span>
+        </div>
+      </div>
+
+      <a href="./#download" class="btn-google" style="margin-bottom:10px;text-decoration:none;">⚡ 데스크탑 헬퍼 &amp; 확장 설치하기</a>
+      <button id="btnLogout" class="btn-sub" type="button">로그아웃</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // ============================================================
+      // Supabase 프로젝트 생성 후 아래 2줄만 채우면 즉시 실제 로그인 작동!
+      // (가이드: D:\IOG_미디어다운로더\release_web\SUPABASE_SETUP_GUIDE.md)
+      // ============================================================
+      const SUPABASE_URL = "";
+      const SUPABASE_ANON_KEY = "";
+
+      const authView = document.getElementById("authView");
+      const dashView = document.getElementById("dashView");
+      const userEmailLabel = document.getElementById("userEmailLabel");
+      const msgEl = document.getElementById("authMsg");
+      const inpEmail = document.getElementById("inpEmail");
+      const inpOtp = document.getElementById("inpOtp");
+      const otpWrap = document.getElementById("otpWrap");
+      const btnOtp = document.getElementById("btnEmailOtp");
+
+      const isConfigured = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase);
+      const sb = isConfigured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+      let otpSent = false;
+
+      function showMsg(text, kind) {
+        msgEl.textContent = text;
+        msgEl.className = "msg " + (kind || "info");
+      }
+
+      function showDash(email) {
+        authView.style.display = "none";
+        dashView.style.display = "block";
+        userEmailLabel.textContent = email || "creator@tolog.kr";
+      }
+
+      function showAuth() {
+        dashView.style.display = "none";
+        authView.style.display = "block";
+      }
+
+      if (sb) {
+        sb.auth.getSession().then(({ data }) => {
+          if (data?.session?.user) showDash(data.session.user.email);
+        });
+        sb.auth.onAuthStateChange((_ev, session) => {
+          if (session?.user) showDash(session.user.email);
+          else showAuth();
+        });
+      }
+
+      document.getElementById("btnGoogleLogin").addEventListener("click", async () => {
+        if (!sb) {
+          showMsg("🔧 [미리보기 모드] Supabase OAuth 키 연결 전 데모 로그인 화면으로 이동합니다.", "info");
+          setTimeout(() => showDash("demo-creator@gmail.com (미리보기)"), 900);
+          return;
+        }
+        const { error } = await sb.auth.signInWithOAuth({
+          provider: "google",
+          options: { redirectTo: window.location.origin + "/app/login.html" }
+        });
+        if (error) showMsg("Google 로그인 오류: " + error.message, "info");
+      });
+
+      btnOtp.addEventListener("click", async () => {
+        const email = (inpEmail.value || "").trim();
+        if (!email || !email.includes("@")) {
+          showMsg("올바른 이메일 주소를 입력해 주세요.", "info");
+          return;
+        }
+        if (!sb) {
+          showMsg("🔧 [미리보기 모드] Supabase 키 연결 후 실제 6자리 코드가 메일로 발송됩니다.", "info");
+          setTimeout(() => showDash(email + " (미리보기)"), 900);
+          return;
+        }
+        if (!otpSent) {
+          const { error } = await sb.auth.signInWithOtp({ email });
+          if (error) { showMsg("발송 오류: " + error.message, "info"); return; }
+          otpSent = true;
+          otpWrap.style.display = "block";
+          btnOtp.textContent = "6자리 코드 확인하고 로그인";
+          showMsg("✉️ 6자리 인증 코드를 메일로 보냈습니다!", "ok");
+        } else {
+          const token = (inpOtp.value || "").trim();
+          const { data, error } = await sb.auth.verifyOtp({ email, token, type: "email" });
+          if (error) { showMsg("코드가 올바르지 않습니다: " + error.message, "info"); return; }
+          if (data?.user) showDash(data.user.email);
+        }
+      });
+
+      document.getElementById("btnLogout").addEventListener("click", async () => {
+        if (sb) await sb.auth.signOut();
+        showAuth();
+      });
+    })();
+  </script>
+</body>
+</html>
