@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 07:35 (파타야)",
+  "updated_at": "2026-12-09 08:36 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1462,9 +1462,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 9시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 8시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(9일·수) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 38.6시간 경과 (최소 권장 간격 48시간까지 9.4시간 남음)."
+            "reason": "직전 영상 업로드 후 39.6시간 경과 (최소 권장 간격 48시간까지 8.4시간 남음)."
           }
         },
         {
@@ -1812,7 +1812,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "",
-          "yt_views": 1362
+          "yt_views": 1365
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -2119,9 +2119,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 36시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 35시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 11.6시간 경과 (최소 권장 간격 48시간까지 36.4시간 남음)."
+            "reason": "직전 영상 업로드 후 12.6시간 경과 (최소 권장 간격 48시간까지 35.4시간 남음)."
           }
         },
         {
@@ -2401,7 +2401,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 23:37",
           "yt_video_id": "",
-          "yt_views": 1259
+          "yt_views": 1261
         },
         {
           "episode_id": "EP04_Earthquake_Base_Isolation",
@@ -6184,7 +6184,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 220
+          "yt_views": 228
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6282,7 +6282,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 1295
+          "yt_views": 1296
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -6380,10 +6380,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7832
+          "yt_views": 7834
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-09 09:35:31 KST"
+  "ct_synced_at": "2026-12-09 10:36:01 KST"
 }
