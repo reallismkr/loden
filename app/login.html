@@ -114,8 +114,31 @@
 
     .dash { display: none; }
     .dash-box { background: var(--inp-bg); border: 1px solid var(--border); border-radius: 16px; padding: 16px; margin-bottom: 14px; }
-    .dash-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 13px; }
-    .credit-big { font-size: 28px; font-weight: 800; color: var(--accent); }
+    .dash-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 13px; }
+    .credit-big { font-size: 24px; font-weight: 800; color: var(--accent); }
+    .plan-pill { padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; background: rgba(16,185,129,0.14); color: var(--green); }
+    .plan-pill.pro { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; }
+    .upgrade-box { background: var(--accent-soft); border: 1px solid var(--border); border-radius: 16px; padding: 14px; margin-bottom: 14px; }
+    .upgrade-title { font-size: 13px; font-weight: 800; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+    .pack-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .btn-pack {
+      padding: 9px 10px; border-radius: 11px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); font-size: 12px; font-weight: 700;
+      cursor: pointer; font-family: inherit; text-align: center; transition: transform 0.12s ease;
+    }
+    .btn-pack:hover { transform: translateY(-1px); border-color: var(--accent); }
+    .btn-pro {
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: none;
+      background: linear-gradient(135deg, #2563eb, #6366f1); color: #fff;
+      font-size: 14px; font-weight: 800; cursor: pointer; font-family: inherit;
+      box-shadow: 0 8px 20px rgba(37,99,235,0.28); transition: opacity 0.14s ease;
+    }
+    .btn-pro:hover { opacity: 0.93; }
+    .btn-ghost {
+      width: 100%; padding: 10px; border-radius: 12px; border: 1px solid var(--border);
+      background: transparent; color: var(--muted); font-size: 13px; font-weight: 700;
+      cursor: pointer; font-family: inherit; margin-top: 8px;
+    }
     .foot-note { text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 16px; }
     .foot-note a { color: var(--accent); text-decoration: underline; }
   </style>
@@ -164,11 +187,35 @@
       <h1>환영합니다!</h1>
       <p class="sub" id="userEmailLabel">creator@example.com</p>
       <div class="dash-box">
-        <div class="dash-row"><span style="color:var(--muted);">현재 플랜</span><strong style="color:var(--green);">Free (무료)</strong></div>
-        <div class="dash-row" style="margin-bottom:0;"><span style="color:var(--muted);">AI 워터마크 제거 무료 체험</span><span class="credit-big">30 초 <small style="font-size:12px;color:var(--muted);">1회 무료</small></span></div>
+        <div class="dash-row">
+          <span style="color:var(--muted);">현재 플랜</span>
+          <span id="planBadge" class="plan-pill">Free (무료)</span>
+        </div>
+        <div class="dash-row">
+          <span style="color:var(--muted);">AI 워터마크 제거 잔여 시간</span>
+          <span id="wmTimeLabel" class="credit-big">30초</span>
+        </div>
+        <div class="dash-row" style="margin-bottom:0;">
+          <span style="color:var(--muted);">AI 대본 잔여 횟수</span>
+          <strong id="scriptCreditLabel" style="font-size:14px;">3회</strong>
+        </div>
       </div>
-      <a href="./#download" class="btn-google" style="margin-bottom:10px;text-decoration:none;">⚡ 130KB 확장 &amp; 데스크탑 헬퍼 설치</a>
-      <button id="btnLogout" class="btn-sub" type="button">로그아웃</button>
+
+      <div class="upgrade-box">
+        <div class="upgrade-title">
+          <span>🚀 Creator PRO · AI 시간 충전</span>
+          <span style="font-size:11px;color:var(--muted);">미사용 시간 영구 이월</span>
+        </div>
+        <button id="btnBuyPro" class="btn-pro" type="button">★ Creator PRO 시작하기 · ₩14,900/월</button>
+        <div class="pack-btns">
+          <button id="btnBuyPack25" class="btn-pack" type="button">⚡ 25분 팩<br /><small style="color:var(--accent);">₩9,900</small></button>
+          <button id="btnBuyPack125" class="btn-pack" type="button">💎 125분 팩<br /><small style="color:var(--accent);">₩39,000</small></button>
+        </div>
+        <div id="billingMsg" class="msg"></div>
+      </div>
+
+      <a href="./#download" class="btn-google" style="margin-bottom:4px;text-decoration:none;">⚡ PC 풀버전(130KB 확장 + 헬퍼) 다운로드</a>
+      <button id="btnLogout" class="btn-ghost" type="button">로그아웃</button>
     </div>
   </div>
 
@@ -186,9 +233,21 @@
 
       const SUPABASE_URL = "https://dunqivouthgwkosjgzzz.supabase.co";
       const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR1bnFpdm91dGhnd2tvc2pnenp6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4MTg0ODQsImV4cCI6MjExMjM5NDQ4NH0.TaLs5tAGGcCfpatMHF4r4ds92SIN6Kdb2euBAsPIfKw";
+
+      // Polar Checkout Links (filled once Polar products are created)
+      const POLAR_CHECKOUT = {
+        pro: "",
+        pack25: "",
+        pack125: ""
+      };
+
       const authView = document.getElementById("authView");
       const dashView = document.getElementById("dashView");
       const userEmailLabel = document.getElementById("userEmailLabel");
+      const planBadge = document.getElementById("planBadge");
+      const wmTimeLabel = document.getElementById("wmTimeLabel");
+      const scriptCreditLabel = document.getElementById("scriptCreditLabel");
+      const billingMsg = document.getElementById("billingMsg");
       const msgEl = document.getElementById("authMsg");
       const inpEmail = document.getElementById("inpEmail");
       const inpOtp = document.getElementById("inpOtp");
@@ -198,20 +257,94 @@
       const isConfigured = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase);
       const sb = isConfigured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
       let otpSent = false;
+      let currentSession = null;
 
       function showMsg(text, kind) { msgEl.textContent = text; msgEl.className = "msg " + (kind || "info"); }
-      function showDash(email) { authView.style.display = "none"; dashView.style.display = "block"; userEmailLabel.textContent = email || "creator@tolog.kr"; }
-      function showAuth() { dashView.style.display = "none"; authView.style.display = "block"; }
+      function showBillingMsg(text, kind) { billingMsg.textContent = text; billingMsg.className = "msg " + (kind || "info"); }
+
+      function formatSeconds(sec) {
+        const s = Math.max(0, Number(sec) || 0);
+        if (s < 60) return s + "초";
+        const m = Math.floor(s / 60);
+        const r = s % 60;
+        return r > 0 ? (m + "분 " + r + "초") : (m + "분");
+      }
+
+      function syncExtensionAuth(session, profile) {
+        const payload = {
+          access_token: session?.access_token || "",
+          refresh_token: session?.refresh_token || "",
+          user_id: session?.user?.id || "",
+          email: session?.user?.email || "",
+          oc_plan: profile?.plan || "free",
+          wm_seconds_left: Number(profile?.wm_seconds_left ?? 30),
+          script_credits_left: Number(profile?.script_credits_left ?? 3),
+          updated_at: Date.now()
+        };
+        try { localStorage.setItem("oneclip_auth_session", JSON.stringify(payload)); } catch (_) {}
+        try { window.postMessage({ type: "ONECLIP_AUTH_SYNC", payload }, window.location.origin); } catch (_) {}
+      }
+
+      async function loadAndRenderProfile(session) {
+        currentSession = session;
+        authView.style.display = "none";
+        dashView.style.display = "block";
+        userEmailLabel.textContent = session?.user?.email || "creator@tolog.kr";
+
+        let profile = { plan: "free", wm_seconds_left: 30, script_credits_left: 3, subscription_status: "none" };
+        if (sb && session?.user?.id) {
+          const { data } = await sb
+            .from("profiles")
+            .select("plan, wm_seconds_left, script_credits_left, subscription_status, current_period_end")
+            .eq("id", session.user.id)
+            .maybeSingle();
+          if (data) profile = data;
+        }
+
+        const isPro = profile.plan === "pro";
+        planBadge.textContent = isPro ? "★ Creator PRO" : "Free (무료)";
+        planBadge.className = "plan-pill" + (isPro ? " pro" : "");
+        wmTimeLabel.textContent = formatSeconds(profile.wm_seconds_left);
+        scriptCreditLabel.textContent = isPro ? "무제한 (PRO)" : (Number(profile.script_credits_left ?? 3) + "회");
+        document.getElementById("btnBuyPro").textContent = isPro
+          ? "✓ Creator PRO 구독 중 (추가 시간팩 충전 가능)"
+          : "★ Creator PRO 시작하기 · ₩14,900/월";
+
+        syncExtensionAuth(session, profile);
+      }
+
+      function showAuth() {
+        currentSession = null;
+        dashView.style.display = "none";
+        authView.style.display = "block";
+        try { localStorage.removeItem("oneclip_auth_session"); } catch (_) {}
+        try { window.postMessage({ type: "ONECLIP_AUTH_LOGOUT" }, window.location.origin); } catch (_) {}
+      }
+
+      function openPolarCheckout(key) {
+        const baseUrl = POLAR_CHECKOUT[key];
+        if (!baseUrl) {
+          showBillingMsg("🔧 Polar 결제 링크 연결 마무리 중입니다. 곧 바로 결제하실 수 있습니다!", "info");
+          return;
+        }
+        const url = new URL(baseUrl);
+        if (currentSession?.user?.email) url.searchParams.set("customer_email", currentSession.user.email);
+        if (currentSession?.user?.id) url.searchParams.set("metadata[user_id]", currentSession.user.id);
+        window.open(url.toString(), "_blank", "noopener,noreferrer");
+      }
+
+      document.getElementById("btnBuyPro").addEventListener("click", () => openPolarCheckout("pro"));
+      document.getElementById("btnBuyPack25").addEventListener("click", () => openPolarCheckout("pack25"));
+      document.getElementById("btnBuyPack125").addEventListener("click", () => openPolarCheckout("pack125"));
 
       if (sb) {
-        sb.auth.getSession().then(({ data }) => { if (data?.session?.user) showDash(data.session.user.email); });
-        sb.auth.onAuthStateChange((_ev, session) => { if (session?.user) showDash(session.user.email); else showAuth(); });
+        sb.auth.getSession().then(({ data }) => { if (data?.session?.user) loadAndRenderProfile(data.session); });
+        sb.auth.onAuthStateChange((_ev, session) => { if (session?.user) loadAndRenderProfile(session); else showAuth(); });
       }
 
       document.getElementById("btnGoogleLogin").addEventListener("click", async () => {
         if (!sb) {
           showMsg("🔧 [미리보기 모드] Supabase 키 연결 전 데모 대시보드로 이동합니다.", "info");
-          setTimeout(() => showDash("demo-creator@gmail.com (미리보기)"), 800);
           return;
         }
         const { error } = await sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: window.location.origin + "/app/login.html" } });
@@ -223,7 +356,6 @@
         if (!email || !email.includes("@")) { showMsg("올바른 이메일 주소를 입력해 주세요.", "info"); return; }
         if (!sb) {
           showMsg("🔧 [미리보기 모드] Supabase 키 연결 후 실제 6자리 코드가 메일로 발송됩니다.", "info");
-          setTimeout(() => showDash(email + " (미리보기)"), 800);
           return;
         }
         if (!otpSent) {
@@ -234,7 +366,7 @@
         } else {
           const { data, error } = await sb.auth.verifyOtp({ email, token: (inpOtp.value || "").trim(), type: "email" });
           if (error) { showMsg("코드가 올바르지 않습니다: " + error.message, "info"); return; }
-          if (data?.user) showDash(data.user.email);
+          if (data?.session) loadAndRenderProfile(data.session);
         }
       });
 
