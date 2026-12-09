@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 23:44 (파타야)",
+  "updated_at": "2026-12-10 00:44 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1463,9 +1463,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 41시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 40시간 뒤 정시 발사 추천",
             "recommended_at": "내일(11일·금) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 6.7시간 경과 (최소 권장 간격 48시간까지 41.3시간 남음)."
+            "reason": "직전 영상 업로드 후 7.7시간 경과 (최소 권장 간격 48시간까지 40.3시간 남음)."
           }
         },
         {
@@ -1581,7 +1581,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 28
+          "yt_views": 45
         },
         {
           "schema_version": "1.0",
@@ -1813,7 +1813,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "",
-          "yt_views": 1367
+          "yt_views": 1368
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -2222,9 +2222,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 20시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 19시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 27.7시간 경과 (최소 권장 간격 48시간까지 20.3시간 남음)."
+            "reason": "직전 영상 업로드 후 28.7시간 경과 (최소 권장 간격 48시간까지 19.3시간 남음)."
           }
         },
         {
@@ -6591,9 +6591,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 20시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 19시간 뒤 정시 발사 추천",
             "recommended_at": "오늘(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 27.7시간 경과 (최소 권장 간격 48시간까지 20.3시간 남음)."
+            "reason": "직전 영상 업로드 후 28.7시간 경과 (최소 권장 간격 48시간까지 19.3시간 남음)."
           }
         },
         {
@@ -6790,7 +6790,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 458
+          "yt_views": 510
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6986,10 +6986,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7685
+          "yt_views": 7690
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-10 01:44:09 KST"
+  "ct_synced_at": "2026-12-10 02:44:41 KST"
 }
