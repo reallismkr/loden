@@ -1,112 +1,221 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="gray">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OneClip Studio — 올인원 크리에이터 캡처 · 팝업차단 · 로컬 미디어 스튜디오</title>
-  <meta name="description" content="광고 0%, 스파이웨어 0%, 100% 로컬 처리. 원형/사각 캡처, OCR 번역, 화면 녹화, 전면 광고 차단, 플로팅 위젯, 8분할 고속 저장, 1프레임 컷분할, AI 워터마크 제거까지." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>OneClip Studio — 단 90KB 올인원 크리에이터 캡처 · 팝업차단 · 로컬 미디어 스튜디오</title>
+  <meta name="description" content="설치 용량 단 90KB! 확장 6개 깔 필요 없이 OneClip 하나로 캡처·OCR·녹화·전면광고차단·위젯·8분할저장·컷분할·AI워터마크제거까지. 광고 0%, 100% 로컬 철통보안." />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
-    :root {
-      --bg: #070b14;
-      --bg-card: rgba(255, 255, 255, 0.05);
-      --bg-card-hover: rgba(255, 255, 255, 0.085);
-      --border: rgba(255, 255, 255, 0.12);
+    /* === 5 Signature Styles (Default: Neutral Gray Liquid Glass) === */
+    :root, html[data-theme="gray"] {
+      --bg-base: #eef1f5;
+      --bg-grad1: rgba(148, 163, 184, 0.28);
+      --bg-grad2: rgba(203, 213, 225, 0.45);
+      --nav-bg: rgba(242, 244, 248, 0.78);
+      --card-bg: rgba(255, 255, 255, 0.68);
+      --card-hover: rgba(255, 255, 255, 0.88);
+      --card-border: rgba(15, 23, 42, 0.10);
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.12);
+      --accent-glow: rgba(37, 99, 235, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 12px 34px rgba(15, 23, 42, 0.08);
+      --oc-bg: rgba(255, 255, 255, 0.84);
+      --oc-surface: rgba(241, 245, 249, 0.9);
+      --oc-border: rgba(15, 23, 42, 0.11);
+      --oc-text: #0f172a;
+      --oc-muted: #64748b;
+      --oc-tint: rgba(100, 116, 139, 0.12);
+    }
+    html[data-theme="dark"] {
+      --bg-base: #090d16;
+      --bg-grad1: rgba(59, 130, 246, 0.18);
+      --bg-grad2: rgba(139, 92, 246, 0.15);
+      --nav-bg: rgba(9, 13, 22, 0.78);
+      --card-bg: rgba(255, 255, 255, 0.055);
+      --card-hover: rgba(255, 255, 255, 0.095);
+      --card-border: rgba(255, 255, 255, 0.12);
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #3b82f6;
-      --accent-glow: rgba(59, 130, 246, 0.35);
+      --accent-soft: rgba(59, 130, 246, 0.18);
+      --accent-glow: rgba(59, 130, 246, 0.36);
       --green: #34d399;
-      --purple: #a78bfa;
-      /* Live OneClip Panel Tint */
-      --oc-tint: rgba(59, 130, 246, 0.14);
-      --oc-accent: #3b82f6;
-      --oc-bg: rgba(18, 24, 38, 0.88);
+      --red: #f87171;
+      --shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+      --oc-bg: rgba(17, 24, 39, 0.88);
       --oc-surface: rgba(255, 255, 255, 0.07);
-      --oc-border: rgba(255, 255, 255, 0.14);
+      --oc-border: rgba(255, 255, 255, 0.13);
       --oc-text: #f8fafc;
       --oc-muted: #94a3b8;
+      --oc-tint: rgba(59, 130, 246, 0.16);
     }
-    .oc-window.light {
-      --oc-bg: rgba(248, 250, 255, 0.94);
-      --oc-surface: rgba(255, 255, 255, 0.85);
-      --oc-border: rgba(15, 23, 42, 0.12);
+    html[data-theme="blue"] {
+      --bg-base: #eaf2ff;
+      --bg-grad1: rgba(59, 130, 246, 0.24);
+      --bg-grad2: rgba(56, 189, 248, 0.22);
+      --nav-bg: rgba(236, 244, 255, 0.8);
+      --card-bg: rgba(255, 255, 255, 0.72);
+      --card-hover: rgba(255, 255, 255, 0.92);
+      --card-border: rgba(37, 99, 235, 0.16);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.13);
+      --accent-glow: rgba(37, 99, 235, 0.32);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(37, 99, 235, 0.10);
+      --oc-bg: rgba(255, 255, 255, 0.86);
+      --oc-surface: rgba(239, 246, 255, 0.9);
+      --oc-border: rgba(37, 99, 235, 0.16);
       --oc-text: #0f172a;
-      --oc-muted: #64748b;
+      --oc-muted: #475569;
+      --oc-tint: rgba(59, 130, 246, 0.18);
     }
+    html[data-theme="rose"] {
+      --bg-base: #fdf2f6;
+      --bg-grad1: rgba(244, 114, 182, 0.22);
+      --bg-grad2: rgba(192, 132, 252, 0.18);
+      --nav-bg: rgba(253, 242, 246, 0.8);
+      --card-bg: rgba(255, 255, 255, 0.74);
+      --card-hover: rgba(255, 255, 255, 0.94);
+      --card-border: rgba(219, 39, 119, 0.15);
+      --text: #1f1221;
+      --muted: #6b4c63;
+      --accent: #db2777;
+      --accent-soft: rgba(219, 39, 119, 0.12);
+      --accent-glow: rgba(219, 39, 119, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(219, 39, 119, 0.09);
+      --oc-bg: rgba(255, 255, 255, 0.88);
+      --oc-surface: rgba(253, 242, 248, 0.92);
+      --oc-border: rgba(219, 39, 119, 0.16);
+      --oc-text: #1f1221;
+      --oc-muted: #6b4c63;
+      --oc-tint: rgba(236, 72, 153, 0.16);
+    }
+    html[data-theme="mint"] {
+      --bg-base: #ecfdf5;
+      --bg-grad1: rgba(16, 185, 129, 0.2);
+      --bg-grad2: rgba(45, 212, 191, 0.2);
+      --nav-bg: rgba(236, 253, 245, 0.8);
+      --card-bg: rgba(255, 255, 255, 0.74);
+      --card-hover: rgba(255, 255, 255, 0.94);
+      --card-border: rgba(5, 150, 105, 0.16);
+      --text: #06281e;
+      --muted: #3b6356;
+      --accent: #059669;
+      --accent-soft: rgba(5, 150, 105, 0.12);
+      --accent-glow: rgba(5, 150, 105, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(5, 150, 105, 0.09);
+      --oc-bg: rgba(255, 255, 255, 0.88);
+      --oc-surface: rgba(236, 253, 245, 0.92);
+      --oc-border: rgba(5, 150, 105, 0.16);
+      --oc-text: #06281e;
+      --oc-muted: #3b6356;
+      --oc-tint: rgba(16, 185, 129, 0.16);
+    }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: radial-gradient(circle at 18% 0%, rgba(59,130,246,0.18), transparent 44%),
-                  radial-gradient(circle at 86% 14%, rgba(139,92,246,0.14), transparent 40%),
-                  var(--bg);
+      background: radial-gradient(circle at 15% 0%, var(--bg-grad1), transparent 46%),
+                  radial-gradient(circle at 88% 12%, var(--bg-grad2), transparent 44%),
+                  var(--bg-base);
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
     }
     a { color: inherit; text-decoration: none; }
     .container { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
 
-    /* Nav */
+    /* Nav (OneClip Signature Header) */
     nav {
       position: sticky; top: 0; z-index: 50;
-      backdrop-filter: blur(20px) saturate(160%);
-      -webkit-backdrop-filter: blur(20px) saturate(160%);
-      background: rgba(7, 11, 20, 0.78);
-      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--card-border);
     }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 14px; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 12px; flex-wrap: wrap; padding: 8px 0; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
     .brand-badge {
       width: 30px; height: 30px; border-radius: 9px;
-      background: linear-gradient(135deg, #2563eb, #60a5fa);
+      background: var(--accent); color: #fff;
       display: grid; place-items: center; font-size: 15px;
       box-shadow: 0 4px 14px var(--accent-glow);
     }
-    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 14px; color: var(--muted); }
+
+    /* 5-Style Signature Theme Switcher */
+    .theme-bar {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 5px 11px; border-radius: 999px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .theme-bar span { font-size: 11px; font-weight: 700; color: var(--muted); margin-right: 2px; }
+    .t-dot {
+      width: 15px; height: 15px; border-radius: 50%; cursor: pointer;
+      border: 2px solid transparent; transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .t-dot:hover { transform: scale(1.2); }
+    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
+
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 13.5px; color: var(--muted); font-weight: 600; }
     .nav-links a:hover { color: var(--text); }
     .nav-login {
       padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700;
-      background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.18);
-      color: #fff !important; transition: background 0.16s ease;
+      background: var(--accent); color: #fff !important;
+      box-shadow: 0 4px 14px var(--accent-glow);
     }
-    .nav-login:hover { background: rgba(59,130,246,0.28); border-color: rgba(96,165,250,0.55); }
 
     /* Hero */
-    .hero { text-align: center; padding: 72px 0 42px; }
+    .hero { text-align: center; padding: 68px 0 38px; }
+    .pill-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 18px; }
     .pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 14px; border-radius: 999px;
-      background: rgba(59,130,246,0.14); border: 1px solid rgba(96,165,250,0.32);
-      color: #93c5fd; font-size: 13px; font-weight: 600; margin-bottom: 18px;
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 13px; border-radius: 999px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      color: var(--text); font-size: 12.5px; font-weight: 700; backdrop-filter: blur(14px);
     }
+    .pill.hl { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
     .hero h1 {
       font-size: clamp(32px, 5vw, 52px); font-weight: 800;
       letter-spacing: -0.03em; line-height: 1.18; margin-bottom: 16px;
-      background: linear-gradient(180deg, #ffffff 30%, #cbd5e1 100%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero p { max-width: 660px; margin: 0 auto 28px; color: var(--muted); font-size: 16.5px; }
+    .hero p { max-width: 670px; margin: 0 auto 28px; color: var(--muted); font-size: 16.5px; }
     .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       padding: 13px 24px; border-radius: 14px; font-weight: 700; font-size: 15px;
-      transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
-      cursor: pointer; border: 1px solid transparent;
+      transition: transform 0.16s ease, box-shadow 0.16s ease; cursor: pointer; border: 1px solid transparent;
     }
     .btn:hover { transform: translateY(-1px); }
-    .btn-primary { background: linear-gradient(135deg, #2563eb, #3b82f6); color: #fff; box-shadow: 0 8px 26px var(--accent-glow); }
-    .btn-glass { background: var(--bg-card); border-color: var(--border); color: var(--text); backdrop-filter: blur(14px); }
-    .btn-glass:hover { background: var(--bg-card-hover); }
+    .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 24px var(--accent-glow); }
+    .btn-glass { background: var(--card-bg); border-color: var(--card-border); color: var(--text); backdrop-filter: blur(16px); }
+    .btn-glass:hover { background: var(--card-hover); }
 
-    /* Trust Strip */
-    .trust-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 14px 0 52px; }
+    /* Trust / Weight / Security Strip */
+    .trust-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 16px 0 48px; }
     .trust-item {
-      background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 14px 16px; text-align: center; backdrop-filter: blur(16px);
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 18px; padding: 16px; text-align: center;
+      backdrop-filter: blur(18px); box-shadow: var(--shadow);
     }
-    .trust-item strong { display: block; font-size: 14.5px; margin-bottom: 2px; color: #fff; }
+    .trust-item strong { display: block; font-size: 15px; margin-bottom: 3px; color: var(--text); }
+    .trust-item .big-num { color: var(--accent); font-weight: 900; }
     .trust-item span { font-size: 12.5px; color: var(--muted); }
 
     /* Section */
@@ -114,182 +223,124 @@
     .sec-title { font-size: 28px; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 8px; text-align: center; }
     .sec-sub { color: var(--muted); text-align: center; font-size: 15px; margin-bottom: 28px; }
 
+    /* === Differentiation: 6 Extensions 7 Steps vs OneClip 1-Click === */
+    .diff-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 12px; }
+    @media (max-width: 780px) { .diff-grid { grid-template-columns: 1fr; } }
+    .diff-card {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 22px; padding: 24px; backdrop-filter: blur(18px); box-shadow: var(--shadow);
+    }
+    .diff-card.win { border: 2px solid var(--accent); }
+    .diff-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .diff-head h3 { font-size: 18px; font-weight: 800; }
+    .diff-badge { font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+    .diff-badge.bad { background: rgba(239,68,68,0.14); color: var(--red); }
+    .diff-badge.good { background: var(--accent-soft); color: var(--accent); }
+    .flow-pills { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .flow-pill {
+      font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 10px;
+      background: rgba(127,127,127,0.1); border: 1px solid var(--card-border); color: var(--muted);
+    }
+    .diff-card.win .flow-pill { background: var(--accent-soft); border-color: transparent; color: var(--text); font-weight: 700; }
+    .diff-summary { font-size: 13.5px; color: var(--muted); }
+    .diff-card.win .diff-summary strong { color: var(--accent); }
+
     /* === Interactive Real-UI Showcase (11 Features) === */
-    .showcase {
-      display: grid;
-      grid-template-columns: 390px 1fr;
-      gap: 22px;
-      align-items: start;
-    }
-    @media (max-width: 940px) {
-      .showcase { grid-template-columns: 1fr; }
-    }
-    .feat-list {
-      display: flex; flex-direction: column; gap: 7px;
-      max-height: 615px; overflow-y: auto; padding-right: 4px;
-    }
+    .showcase { display: grid; grid-template-columns: 390px 1fr; gap: 22px; align-items: start; }
+    @media (max-width: 940px) { .showcase { grid-template-columns: 1fr; } }
+    .feat-list { display: flex; flex-direction: column; gap: 7px; max-height: 615px; overflow-y: auto; padding-right: 4px; }
     .feat-list::-webkit-scrollbar { width: 4px; }
-    .feat-list::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.16); border-radius: 99px; }
+    .feat-list::-webkit-scrollbar-thumb { background: rgba(127,127,127,0.3); border-radius: 99px; }
     .feat-tab {
       text-align: left; width: 100%;
-      background: var(--bg-card); border: 1px solid var(--border);
+      background: var(--card-bg); border: 1px solid var(--card-border);
       border-radius: 14px; padding: 11px 13px; cursor: pointer;
       transition: all 0.18s ease; color: var(--text);
-      display: flex; align-items: center; gap: 11px;
-      font-family: inherit;
+      display: flex; align-items: center; gap: 11px; font-family: inherit;
     }
-    .feat-tab:hover { background: var(--bg-card-hover); border-color: rgba(96,165,250,0.35); }
-    .feat-tab.active {
-      background: linear-gradient(135deg, rgba(37,99,235,0.24), rgba(59,130,246,0.08));
-      border-color: rgba(96,165,250,0.75);
-      box-shadow: 0 6px 20px rgba(37,99,235,0.22);
-    }
+    .feat-tab:hover { background: var(--card-hover); }
+    .feat-tab.active { background: var(--card-hover); border-color: var(--accent); box-shadow: 0 6px 18px var(--accent-glow); }
     .feat-ico {
       width: 32px; height: 32px; border-radius: 10px; flex-shrink: 0;
-      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
-      display: grid; place-items: center; font-size: 15px;
+      background: var(--accent-soft); display: grid; place-items: center; font-size: 15px;
     }
-    .feat-tab.active .feat-ico { background: rgba(59,130,246,0.28); border-color: rgba(147,197,253,0.55); }
     .feat-meta h3 { font-size: 13.5px; font-weight: 700; display: flex; align-items: center; gap: 6px; line-height: 1.25; }
     .feat-meta p { font-size: 11.5px; color: var(--muted); line-height: 1.35; margin-top: 2px; }
-    .badge-tag {
-      font-size: 9.5px; font-weight: 700; padding: 1px 6px; border-radius: 999px;
-      background: rgba(52,211,153,0.16); color: #6ee7b7; border: 1px solid rgba(52,211,153,0.35);
-    }
-    .badge-tag.pro { background: rgba(167,139,250,0.2); color: #c4b5fd; border-color: rgba(167,139,250,0.45); }
+    .badge-tag { font-size: 9.5px; font-weight: 700; padding: 1px 6px; border-radius: 999px; background: rgba(16,185,129,0.16); color: var(--green); }
+    .badge-tag.pro { background: rgba(139,92,246,0.18); color: #7c3aed; }
+    html[data-theme="dark"] .badge-tag.pro { color: #c4b5fd; }
 
     /* Right Real OneClip Studio Stage */
     .stage-wrap {
-      background: linear-gradient(180deg, rgba(15,23,42,0.82), rgba(9,14,26,0.92));
-      border: 1px solid rgba(96,165,250,0.28);
-      border-radius: 24px; padding: 20px;
-      box-shadow: 0 22px 54px rgba(0,0,0,0.48);
-      position: sticky; top: 80px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 24px; padding: 20px; backdrop-filter: blur(22px);
+      box-shadow: var(--shadow); position: sticky; top: 80px;
     }
-    .stage-meta-top {
-      display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; gap: 10px;
-    }
-    .stage-pill {
-      font-size: 11.5px; font-weight: 700; color: #93c5fd;
-      background: rgba(59,130,246,0.16); border: 1px solid rgba(96,165,250,0.32);
-      padding: 4px 11px; border-radius: 999px;
-    }
+    .stage-meta-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; gap: 10px; }
+    .stage-pill { font-size: 11.5px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 4px 11px; border-radius: 999px; }
     .try-hint { font-size: 11.5px; color: var(--muted); }
 
-    /* Authentic OneClip Studio Apple Liquid Glass Panel Replica */
     .oc-stage-bg {
       border-radius: 18px; padding: 18px;
-      background: radial-gradient(circle at 20% 20%, rgba(59,130,246,0.22), transparent 55%),
-                  radial-gradient(circle at 80% 80%, rgba(168,85,247,0.18), transparent 50%),
-                  linear-gradient(135deg, #101829, #182238);
-      border: 1px solid rgba(255,255,255,0.09);
+      background: radial-gradient(circle at 20% 20%, var(--bg-grad1), transparent 55%),
+                  radial-gradient(circle at 80% 80%, var(--bg-grad2), transparent 55%),
+                  rgba(127,127,127,0.12);
+      border: 1px solid var(--card-border);
       display: flex; align-items: center; justify-content: center;
-      min-height: 365px; margin-bottom: 16px; position: relative; overflow: hidden;
+      min-height: 360px; margin-bottom: 16px;
     }
     .oc-window {
-      width: 100%; max-width: 470px;
-      border-radius: 20px;
+      width: 100%; max-width: 470px; border-radius: 20px;
       background: linear-gradient(180deg, var(--oc-tint), transparent 45%), var(--oc-bg);
       border: 1px solid var(--oc-border);
-      box-shadow: 0 20px 44px rgba(0,0,0,0.52), inset 0 1px 0 rgba(255,255,255,0.14);
-      color: var(--oc-text);
-      overflow: hidden;
-      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+      color: var(--oc-text); overflow: hidden;
     }
-    .oc-hdr {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 10px 13px; border-bottom: 1px solid var(--oc-border);
-      gap: 8px;
-    }
+    .oc-hdr { display: flex; align-items: center; justify-content: space-between; padding: 10px 13px; border-bottom: 1px solid var(--oc-border); gap: 8px; }
     .oc-tints { display: flex; align-items: center; gap: 6px; }
-    .oc-dot {
-      width: 12px; height: 12px; border-radius: 50%; cursor: pointer;
-      border: 1.5px solid rgba(255,255,255,0.45); transition: transform 0.14s ease;
-    }
+    .oc-dot { width: 12px; height: 12px; border-radius: 50%; cursor: pointer; border: 1.5px solid rgba(127,127,127,0.4); transition: transform 0.14s ease; }
     .oc-dot:hover { transform: scale(1.22); }
-    .oc-title { font-size: 12px; font-weight: 800; letter-spacing: -0.01em; opacity: 0.92; }
+    .oc-title { font-size: 12px; font-weight: 800; }
     .oc-win-btns { display: flex; align-items: center; gap: 5px; }
     .oc-wbtn {
       width: 24px; height: 24px; border-radius: 8px; border: 1px solid var(--oc-border);
-      background: var(--oc-surface); color: var(--oc-text);
-      display: grid; place-items: center; font-size: 11px; cursor: pointer;
+      background: var(--oc-surface); color: var(--oc-text); display: grid; place-items: center; font-size: 11px; cursor: pointer;
     }
-    .oc-wbtn.active { background: var(--oc-accent); color: #fff; border-color: transparent; }
+    .oc-wbtn.active { background: var(--accent); color: #fff; border-color: transparent; }
 
-    .oc-body { padding: 13px; min-height: 280px; position: relative; }
+    .oc-body { padding: 13px; min-height: 276px; }
     .demo-scene { display: none; animation: fadeIn 0.22s ease; }
     .demo-scene.active { display: block; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* Authentic Mini Components inside OneClip Panel */
-    .oc-card {
-      background: var(--oc-surface); border: 1px solid var(--oc-border);
-      border-radius: 13px; padding: 10px 11px; margin-bottom: 9px;
-    }
+    .oc-card { background: var(--oc-surface); border: 1px solid var(--oc-border); border-radius: 13px; padding: 10px 11px; margin-bottom: 9px; }
     .oc-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .oc-chip {
-      font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 8px;
-      background: var(--oc-surface); border: 1px solid var(--oc-border); color: var(--oc-text);
-    }
-    .oc-chip.blue { background: var(--oc-accent); color: #fff; border-color: transparent; }
+    .oc-chip { font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 8px; background: var(--oc-surface); border: 1px solid var(--oc-border); color: var(--oc-text); }
+    .oc-chip.blue { background: var(--accent); color: #fff; border-color: transparent; }
     .oc-switch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
-    .oc-sw {
-      display: flex; align-items: center; justify-content: space-between;
-      font-size: 10.5px; padding: 5px 8px; border-radius: 9px;
-      background: rgba(127,127,127,0.1); border: 1px solid var(--oc-border);
-    }
-    .oc-sw i {
-      width: 22px; height: 12px; border-radius: 999px; background: #22c55e; position: relative; display: inline-block;
-    }
-    .oc-sw i::after {
-      content: ""; position: absolute; right: 2px; top: 2px; width: 8px; height: 8px; border-radius: 50%; background: #fff;
-    }
+    .oc-sw { display: flex; align-items: center; justify-content: space-between; font-size: 10.5px; padding: 5px 8px; border-radius: 9px; background: rgba(127,127,127,0.08); border: 1px solid var(--oc-border); }
+    .oc-sw i { width: 22px; height: 12px; border-radius: 999px; background: #22c55e; position: relative; display: inline-block; }
+    .oc-sw i::after { content: ""; position: absolute; right: 2px; top: 2px; width: 8px; height: 8px; border-radius: 50%; background: #fff; }
     .oc-prog { height: 7px; border-radius: 999px; background: rgba(127,127,127,0.2); overflow: hidden; margin-top: 7px; }
-    .oc-prog b { display: block; height: 100%; background: linear-gradient(90deg, var(--oc-accent), #38bdf8); animation: progRun 3s infinite ease-in-out; }
+    .oc-prog b { display: block; height: 100%; background: var(--accent); animation: progRun 3s infinite ease-in-out; }
     @keyframes progRun { 0% { width: 15%; } 75%, 95% { width: 100%; } 100% { width: 15%; } }
 
-    /* Scene specific micro-layouts */
-    .cap-canvas {
-      height: 175px; border-radius: 12px; position: relative; overflow: hidden;
-      background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid var(--oc-border);
-      margin-bottom: 9px;
-    }
-    .cap-circle {
-      position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
-      width: 112px; height: 112px; border-radius: 50%;
-      background: linear-gradient(135deg, #38bdf8, #6366f1);
-      border: 3px solid #fff; box-shadow: 0 10px 26px rgba(0,0,0,0.55);
-      display: grid; place-items: center; font-size: 36px;
-      animation: capPulse 3.6s infinite ease-in-out;
-    }
+    .cap-canvas { height: 175px; border-radius: 12px; position: relative; overflow: hidden; background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid var(--oc-border); margin-bottom: 9px; }
+    .cap-circle { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 112px; height: 112px; border-radius: 50%; background: linear-gradient(135deg, #38bdf8, #6366f1); border: 3px solid #fff; box-shadow: 0 10px 26px rgba(0,0,0,0.45); display: grid; place-items: center; font-size: 36px; animation: capPulse 3.6s infinite ease-in-out; }
     @keyframes capPulse { 0%,100% { border-radius: 14px; width: 124px; height: 92px; } 45%,80% { border-radius: 50%; width: 112px; height: 112px; } }
-    .cap-pill {
-      position: absolute; top: 10px; left: 10px; font-size: 10.5px; font-weight: 700;
-      padding: 3px 9px; border-radius: 999px; background: rgba(15,23,42,0.86); color: #93c5fd;
-      border: 1px solid rgba(96,165,250,0.45);
-    }
+    .cap-pill { position: absolute; top: 10px; left: 10px; font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(15,23,42,0.86); color: #93c5fd; }
 
     .wid-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
-    .wid-clock {
-      height: 112px; border-radius: 13px; background: var(--oc-surface); border: 1px solid var(--oc-border);
-      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
-    }
-    .dial { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--oc-border); position: relative; background: rgba(127,127,127,0.08); }
+    .wid-clock { height: 112px; border-radius: 13px; background: var(--oc-surface); border: 1px solid var(--oc-border); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+    .dial { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--oc-border); position: relative; }
     .dial-h { position: absolute; left: 50%; top: 16px; width: 2px; height: 16px; background: var(--oc-text); transform-origin: bottom; transform: translateX(-50%) rotate(45deg); }
-    .dial-s { position: absolute; left: 50%; top: 8px; width: 1.5px; height: 24px; background: var(--oc-accent); transform-origin: bottom; animation: spinSec 6s linear infinite; }
+    .dial-s { position: absolute; left: 50%; top: 8px; width: 1.5px; height: 24px; background: var(--accent); transform-origin: bottom; animation: spinSec 6s linear infinite; }
     @keyframes spinSec { from { transform: translateX(-50%) rotate(0deg); } to { transform: translateX(-50%) rotate(360deg); } }
-    .cal-mini {
-      height: 112px; border-radius: 13px; background: var(--oc-surface); border: 1px solid var(--oc-border);
-      padding: 8px 10px; font-size: 10px;
-    }
+    .cal-mini { height: 112px; border-radius: 13px; background: var(--oc-surface); border: 1px solid var(--oc-border); padding: 8px 10px; font-size: 10px; }
     .cal-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; text-align: center; margin-top: 6px; opacity: 0.85; }
-    .cal-today { background: var(--oc-accent); color: #fff; border-radius: 50%; font-weight: 800; }
+    .cal-today { background: var(--accent); color: #fff; border-radius: 50%; font-weight: 800; }
 
-    /* Real Before/After Video Comparator */
-    .d6-frame {
-      width: 100%; height: 235px; border-radius: 13px; position: relative; overflow: hidden;
-      background: #0b1120; border: 1px solid rgba(167,139,250,0.5);
-    }
+    .d6-frame { width: 100%; height: 235px; border-radius: 13px; position: relative; overflow: hidden; background: #0b1120; border: 1px solid var(--accent); }
     .d6-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
     .d6-after-wrap { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 0 0 var(--split, 50%)); }
     .d6-frame.auto-scan .d6-after-wrap { animation: d6Wipe 4.6s infinite ease-in-out; }
@@ -297,49 +348,37 @@
     .d6-tag { position: absolute; top: 8px; z-index: 4; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
     .d6-tag.before { left: 8px; background: rgba(239,68,68,0.82); color: #fff; }
     .d6-tag.after { right: 8px; background: rgba(139,92,246,0.88); color: #fff; }
-    .d6-beam {
-      position: absolute; top: 0; bottom: 0; width: 3px; left: var(--split, 50%); z-index: 5;
-      background: linear-gradient(180deg, #c4b5fd, #38bdf8, #c4b5fd);
-      box-shadow: 0 0 16px 4px rgba(167,139,250,0.8); pointer-events: none;
-    }
+    .d6-beam { position: absolute; top: 0; bottom: 0; width: 3px; left: var(--split, 50%); z-index: 5; background: linear-gradient(180deg, #c4b5fd, #38bdf8, #c4b5fd); box-shadow: 0 0 16px 4px rgba(167,139,250,0.8); pointer-events: none; }
     .d6-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; }
-    .d6-hint {
-      position: absolute; bottom: 7px; left: 50%; transform: translateX(-50%); z-index: 5;
-      font-size: 10px; font-weight: 700; color: #fff; background: rgba(15,23,42,0.78);
-      padding: 2px 9px; border-radius: 999px; pointer-events: none; white-space: nowrap;
-    }
+    .d6-hint { position: absolute; bottom: 7px; left: 50%; transform: translateX(-50%); z-index: 5; font-size: 10px; font-weight: 700; color: #fff; background: rgba(15,23,42,0.8); padding: 2px 9px; border-radius: 999px; pointer-events: none; white-space: nowrap; }
     @keyframes d6Wipe { 0%,10% { clip-path: inset(0 0 0 92%); } 48%,62% { clip-path: inset(0 0 0 8%); } 100% { clip-path: inset(0 0 0 92%); } }
     @keyframes d6Beam { 0%,10% { left: 92%; } 48%,62% { left: 8%; } 100% { left: 92%; } }
 
-    .stage-info h4 { font-size: 17.5px; font-weight: 800; margin-bottom: 5px; letter-spacing: -0.02em; }
-    .stage-info .desc { font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px; }
+    .stage-info h4 { font-size: 17.5px; font-weight: 800; margin-bottom: 5px; }
+    .stage-info .desc { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; }
     .steps-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     @media (max-width: 600px) { .steps-row { grid-template-columns: 1fr; } }
-    .step-chip {
-      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.09);
-      border-radius: 12px; padding: 9px 10px; font-size: 11.5px; color: #e2e8f0;
-    }
-    .step-chip b { display: block; color: #60a5fa; font-size: 10.5px; margin-bottom: 2px; }
+    .step-chip { background: rgba(127,127,127,0.08); border: 1px solid var(--card-border); border-radius: 12px; padding: 9px 10px; font-size: 11.5px; color: var(--text); }
+    .step-chip b { display: block; color: var(--accent); font-size: 10.5px; margin-bottom: 2px; }
+
+    /* Security Fortress Section */
+    .sec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .sec-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px; padding: 20px; backdrop-filter: blur(18px); box-shadow: var(--shadow); }
+    .sec-card h3 { font-size: 15.5px; font-weight: 800; margin-bottom: 6px; }
+    .sec-card p { font-size: 13px; color: var(--muted); }
 
     /* Download Split */
     .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
-    .dl-card {
-      background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 22px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .dl-card.featured {
-      border-color: rgba(96,165,250,0.45);
-      background: linear-gradient(180deg, rgba(37,99,235,0.14), rgba(255,255,255,0.04));
-    }
-    .dl-tag { display: inline-block; font-size: 12px; font-weight: 700; color: #93c5fd; margin-bottom: 8px; }
+    .dl-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow); }
+    .dl-card.featured { border: 2px solid var(--accent); }
+    .dl-tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
     .dl-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
-    .dl-card ul { list-style: none; margin: 14px 0 22px; font-size: 13.5px; color: #cbd5e1; }
+    .dl-card ul { list-style: none; margin: 14px 0 22px; font-size: 13.5px; color: var(--muted); }
     .dl-card li { padding: 4px 0; }
-    .dl-card li::before { content: "✓ "; color: var(--green); font-weight: 700; }
+    .dl-card li::before { content: "✓ "; color: var(--green); font-weight: 800; }
     .dl-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
 
-    /* Footer */
-    footer { margin-top: 56px; padding: 30px 0 46px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+    footer { margin-top: 56px; padding: 30px 0 46px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
     .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
     .foot-links { display: flex; gap: 18px; }
     .foot-links a:hover { color: var(--text); text-decoration: underline; }
@@ -352,10 +391,22 @@
         <span class="brand-badge">⚡</span>
         <span>OneClip Studio</span>
       </a>
+
+      <!-- OneClip Signature 5-Style Switcher -->
+      <div class="theme-bar" title="OneClip 시그니처 5가지 스타일 전환">
+        <span>시그니처 테마</span>
+        <button class="t-dot active" data-set-theme="gray" style="background:#94a3b8" title="뉴트럴 그레이 (기본)"></button>
+        <button class="t-dot" data-set-theme="dark" style="background:#111827" title="미드나잇 다크"></button>
+        <button class="t-dot" data-set-theme="blue" style="background:#3b82f6" title="오션 블루"></button>
+        <button class="t-dot" data-set-theme="rose" style="background:#ec4899" title="로즈 핑크"></button>
+        <button class="t-dot" data-set-theme="mint" style="background:#10b981" title="에메랄드 민트"></button>
+      </div>
+
       <div class="nav-links">
-        <a href="#features">11대 전체 기능</a>
+        <a href="#why">왜 OneClip인가</a>
+        <a href="#features">11대 기능</a>
+        <a href="#security">철통보안</a>
         <a href="#download">설치하기</a>
-        <a href="./privacy.html">개인정보처리방침</a>
         <a href="./login.html" class="nav-login">Google 1초 로그인</a>
       </div>
     </div>
@@ -363,154 +414,129 @@
 
   <main class="container">
     <header class="hero">
-      <div class="pill">v4.3 · 광고 0% · 스파이웨어 0% · 11대 올인원 크리에이터 툴킷</div>
-      <h1>실제 크리에이터가 매일 쓰는<br />초슬림 Apple Glass 미디어 스튜디오</h1>
+      <div class="pill-row">
+        <span class="pill hl">⚡ 설치 용량 단 90KB (사진 1장보다 10배 가벼움)</span>
+        <span class="pill">🛡️ 광고 0% · 쿠키 수집 0% · 철통보안</span>
+      </div>
+      <h1>확장 6개 깔 필요 없이,<br />단 90KB OneClip 하나로 끝내세요</h1>
       <p>
-        원형 캡처·OCR 번역·화면 녹화·전면 광고 차단·플로팅 시계/달력/메모 위젯부터
-        8분할 고속 저장·구간 클립·1프레임 컷분할·AI 자막/워터마크 제거까지 단 하나의 유리 패널로 끝내세요.
+        캡처·OCR 번역·화면 녹화·전면 광고 차단·플로팅 위젯·8분할 고속 저장·구간 트림·1프레임 컷분할·AI 워터마크 제거까지.
+        가벼워서 크롬이 절대 느려지지 않는 올인원 Apple Liquid Glass 스튜디오입니다.
       </p>
       <div class="cta-row">
         <a href="./login.html" class="btn btn-primary">Google로 1초 시작하기 (무료)</a>
-        <a href="#features" class="btn btn-glass">실제 UI 미리보기</a>
+        <a href="#features" class="btn btn-glass">11대 기능 직접 체험</a>
       </div>
     </header>
 
     <div class="trust-strip">
-      <div class="trust-item"><strong>광고 0% (Zero Ads)</strong><span>무료 버전에도 배너·팝업 광고 없음</span></div>
-      <div class="trust-item"><strong>100% 로컬 프라이버시</strong><span>쿠키 수집 없음 · 외부 서버 전송 0%</span></div>
-      <div class="trust-item"><strong>OTT·금융 68개 자동 보호</strong><span>DRM 보호 사이트 및 은행·인증 자동 제외</span></div>
-      <div class="trust-item"><strong>127.0.0.1 로컬 보안</strong><span>허용 확장 Origin 외 외부 요청 차단</span></div>
+      <div class="trust-item"><strong><span class="big-num">90 KB</span> 초경량 코어</strong><span>타사 대비 1/20 용량 · 크롬 속도 저하 0%</span></div>
+      <div class="trust-item"><strong>11대 기능 올인원</strong><span>확장 프로그램 6개를 단 1개로 통합</span></div>
+      <div class="trust-item"><strong>철통보안 4중 방어</strong><span>CSP · 127.0.0.1 · Origin/Host 검증</span></div>
+      <div class="trust-item"><strong>광고·트래커 0%</strong><span>외부 서버 전송 없음 · OTT/금융 68곳 보호</span></div>
     </div>
 
+    <!-- Why OneClip (Differentiation) -->
+    <section id="why">
+      <h2 class="sec-title">남들은 6개 깔고 7단계, 우리는 단 1개로 1클릭</h2>
+      <p class="sec-sub">작업 흐름이 끊기지 않아야 진짜 크리에이터 도구입니다.</p>
+      <div class="diff-grid">
+        <div class="diff-card">
+          <div class="diff-head">
+            <h3>기존 방식 (확장 5~6개 덕지덕지)</h3>
+            <span class="diff-badge bad">크롬 램 폭증 · 5분 낭비</span>
+          </div>
+          <div class="flow-pills">
+            <span class="flow-pill">① 주소 복사</span>
+            <span class="flow-pill">② 다운로드 사이트 열기</span>
+            <span class="flow-pill">③ 악성 광고 팝업 닫기</span>
+            <span class="flow-pill">④ 컷편집 프로그램 실행</span>
+            <span class="flow-pill">⑤ 워터마크 제거 사이트 재업로드</span>
+            <span class="flow-pill">⑥ 캡처 확장 따로 설치</span>
+            <span class="flow-pill">⑦ 폰으로 카톡 전송</span>
+          </div>
+          <p class="diff-summary">확장 프로그램이 많아질수록 브라우저는 무거워지고, 출처 불명 다운로드 사이트의 팝업·악성코드 위험에 계속 노출됩니다.</p>
+        </div>
+
+        <div class="diff-card win">
+          <div class="diff-head">
+            <h3>OneClip Studio (단 90KB · 단 1개)</h3>
+            <span class="diff-badge good">원스톱 1클릭 · 10초 완료</span>
+          </div>
+          <div class="flow-pills">
+            <span class="flow-pill">✂ 원형캡처·OCR·녹화</span>
+            <span class="flow-pill">🛡️ 전면광고 자동 차단</span>
+            <span class="flow-pill">⚡ 8분할 로컬 저장</span>
+            <span class="flow-pill">📐 구간트림·1프레임 컷</span>
+            <span class="flow-pill">✨ AI 워터마크 제거</span>
+            <span class="flow-pill">📱 폰 QR 3초 전송</span>
+          </div>
+          <p class="diff-summary"><strong>딱 90KB 확장 하나</strong>로 캡처부터 편집 준비·폰 전송까지 브라우저 안에서 한 번에 끝냅니다. 가볍고 깔끔합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 Features Real-UI Showcase -->
     <section id="features">
       <h2 class="sec-title">실제 OneClip Studio UI로 11대 기능 체험하기</h2>
-      <p class="sec-sub">왼쪽 기능에 마우스를 올리면 오른쪽 실제 앱 패널이 전환됩니다. 패널 상단 6색 틴트와 다크/라이트 버튼도 직접 눌러보세요!</p>
+      <p class="sec-sub">왼쪽 기능에 마우스를 올리면 오른쪽 실제 앱 패널이 전환됩니다. 상단 5가지 시그니처 테마도 직접 바꿔보세요!</p>
 
       <div class="showcase">
         <div class="feat-list" id="featList">
-          <button class="feat-tab active" data-feat="0" type="button">
-            <span class="feat-ico">✂️</span>
-            <div class="feat-meta"><h3>원형·사각 캡처 &amp; 인라인 편집 <span class="badge-tag">단독</span></h3><p>Shift 1:1 정원 · 투명 PNG · 제한 탭 네이티브 캡처</p></div>
-          </button>
-          <button class="feat-tab" data-feat="1" type="button">
-            <span class="feat-ico">🔤</span>
-            <div class="feat-meta"><h3>캡처 OCR 글자 추출 &amp; 1클릭 번역</h3><p>이미지 속 한·중·일·영 텍스트 복사 &amp; 한국어 즉시 번역</p></div>
-          </button>
-          <button class="feat-tab" data-feat="2" type="button">
-            <span class="feat-ico">🎥</span>
-            <div class="feat-meta"><h3>네이티브 화면 녹화 (MP4)</h3><p>원하는 영역·화면을 1클릭 고화질 MP4로 즉시 녹화</p></div>
-          </button>
-          <button class="feat-tab" data-feat="3" type="button">
-            <span class="feat-ico">🛡️</span>
-            <div class="feat-meta"><h3>스마트 전면 광고 팝업 차단 <span class="badge-tag">단독</span></h3><p>기사 덮는 전면 모달 제거 · 스크롤 잠금 즉시 해제</p></div>
-          </button>
-          <button class="feat-tab" data-feat="4" type="button">
-            <span class="feat-ico">🎨</span>
-            <div class="feat-meta"><h3>Apple Glass 6색 틴트 &amp; 미니바 <span class="badge-tag">단독</span></h3><p>라이트/다크 · 핀 고정 · 일자 캡슐 · 전 탭 영구 동기화</p></div>
-          </button>
-          <button class="feat-tab" data-feat="5" type="button">
-            <span class="feat-ico">🕰️</span>
-            <div class="feat-meta"><h3>플로팅 위젯 (시계·달력·메모) <span class="badge-tag">단독</span></h3><p>아날로그 시계 · 달력 · 포모도로 · 영상 타임스탬프 메모</p></div>
-          </button>
-          <button class="feat-tab" data-feat="6" type="button">
-            <span class="feat-ico">⚡</span>
-            <div class="feat-meta"><h3>8분할 로컬 고속 저장 &amp; 화질 선택</h3><p>4K/1080p · HLS 16병렬 · MP3 추출 · 호버 원클릭</p></div>
-          </button>
-          <button class="feat-tab" data-feat="7" type="button">
-            <span class="feat-ico">📐</span>
-            <div class="feat-meta"><h3>캡컷식 구간 클립 &amp; 일괄 이어받기</h3><p>필요한 초 구간만 칼컷 저장 · 대량 Batch 큐 &amp; 이어받기</p></div>
-          </button>
-          <button class="feat-tab" data-feat="8" type="button">
-            <span class="feat-ico">🎬</span>
-            <div class="feat-meta"><h3>1프레임 컷분할 · 캡컷 · QR 전송</h3><p>잔프레임 0% 컷분리 · 캡컷 바로 열기 · 폰 QR 3초 전송</p></div>
-          </button>
-          <button class="feat-tab" data-feat="9" type="button">
-            <span class="feat-ico">🧠</span>
-            <div class="feat-meta"><h3>AI 자막 · 3초 훅 분석 &amp; 3종 대본</h3><p>자막 추출 → 훅 분석 → 3가지 버전 쇼츠 대본 자동 저장</p></div>
-          </button>
-          <button class="feat-tab" data-feat="10" type="button">
-            <span class="feat-ico">✨</span>
-            <div class="feat-meta"><h3>AI 글자·워터마크 제거 <span class="badge-tag pro">실제영상</span></h3><p>한·중·일·영 다줄 자막 &amp; 이동 로고 100% 자동 복원</p></div>
-          </button>
+          <button class="feat-tab active" data-feat="0" type="button"><span class="feat-ico">✂️</span><div class="feat-meta"><h3>원형·사각 캡처 &amp; 인라인 편집 <span class="badge-tag">단독</span></h3><p>Shift 1:1 정원 · 투명 PNG · 제한 탭 네이티브 캡처</p></div></button>
+          <button class="feat-tab" data-feat="1" type="button"><span class="feat-ico">🔤</span><div class="feat-meta"><h3>캡처 OCR 글자 추출 &amp; 1클릭 번역</h3><p>이미지 속 한·중·일·영 텍스트 복사 &amp; 한국어 즉시 번역</p></div></button>
+          <button class="feat-tab" data-feat="2" type="button"><span class="feat-ico">🎥</span><div class="feat-meta"><h3>네이티브 화면 녹화 (MP4)</h3><p>원하는 영역·화면을 1클릭 고화질 MP4로 즉시 녹화</p></div></button>
+          <button class="feat-tab" data-feat="3" type="button"><span class="feat-ico">🛡️</span><div class="feat-meta"><h3>스마트 전면 광고 팝업 차단 <span class="badge-tag">단독</span></h3><p>기사 덮는 전면 모달 제거 · 스크롤 잠금 즉시 해제</p></div></button>
+          <button class="feat-tab" data-feat="4" type="button"><span class="feat-ico">🎨</span><div class="feat-meta"><h3>시그니처 5가지 테마 &amp; 미니바 <span class="badge-tag">단독</span></h3><p>그레이·다크·블루·로즈·민트 · 일자 캡슐 · 전 탭 동기화</p></div></button>
+          <button class="feat-tab" data-feat="5" type="button"><span class="feat-ico">🕰️</span><div class="feat-meta"><h3>플로팅 위젯 (시계·달력·메모) <span class="badge-tag">단독</span></h3><p>아날로그 시계 · 달력 · 포모도로 · 영상 타임스탬프 메모</p></div></button>
+          <button class="feat-tab" data-feat="6" type="button"><span class="feat-ico">⚡</span><div class="feat-meta"><h3>8분할 로컬 고속 저장 &amp; 화질 선택</h3><p>4K/1080p · HLS 16병렬 · MP3 추출 · 호버 원클릭</p></div></button>
+          <button class="feat-tab" data-feat="7" type="button"><span class="feat-ico">📐</span><div class="feat-meta"><h3>캡컷식 구간 클립 &amp; 일괄 이어받기</h3><p>필요한 초 구간만 칼컷 저장 · 대량 Batch 큐 &amp; 이어받기</p></div></button>
+          <button class="feat-tab" data-feat="8" type="button"><span class="feat-ico">🎬</span><div class="feat-meta"><h3>1프레임 컷분할 · 캡컷 · QR 전송</h3><p>잔프레임 0% 컷분리 · 캡컷 바로 열기 · 폰 QR 3초 전송</p></div></button>
+          <button class="feat-tab" data-feat="9" type="button"><span class="feat-ico">🧠</span><div class="feat-meta"><h3>AI 자막 · 3초 훅 분석 &amp; 3종 대본</h3><p>자막 추출 → 훅 분석 → 3가지 버전 쇼츠 대본 자동 저장</p></div></button>
+          <button class="feat-tab" data-feat="10" type="button"><span class="feat-ico">✨</span><div class="feat-meta"><h3>AI 글자·워터마크 제거 <span class="badge-tag pro">실제영상</span></h3><p>한·중·일·영 다줄 자막 &amp; 이동 로고 100% 자동 복원</p></div></button>
         </div>
 
         <div class="stage-wrap">
           <div class="stage-meta-top">
             <span class="stage-pill" id="stagePill">실제 UI 프리뷰 · 확장 단독 100% 작동</span>
-            <span class="try-hint">↑ 패널 상단 틴트·테마를 직접 눌러보세요</span>
+            <span class="try-hint">상단 5색 테마 도트를 누르면 사이트 전체가 바뀝니다</span>
           </div>
 
           <div class="oc-stage-bg">
             <div class="oc-window" id="ocWindow">
               <div class="oc-hdr">
                 <div class="oc-tints">
-                  <span class="oc-dot" style="background:#3b82f6" data-tint="rgba(59,130,246,0.16)" data-acc="#3b82f6" title="블루 틴트"></span>
-                  <span class="oc-dot" style="background:#ef4444" data-tint="rgba(239,68,68,0.16)" data-acc="#ef4444" title="레드 틴트"></span>
-                  <span class="oc-dot" style="background:#f59e0b" data-tint="rgba(245,158,11,0.16)" data-acc="#f59e0b" title="앰버 틴트"></span>
-                  <span class="oc-dot" style="background:#10b981" data-tint="rgba(16,185,129,0.16)" data-acc="#10b981" title="그린 틴트"></span>
-                  <span class="oc-dot" style="background:#8b5cf6" data-tint="rgba(139,92,246,0.16)" data-acc="#8b5cf6" title="퍼플 틴트"></span>
-                  <span class="oc-dot" style="background:#ec4899" data-tint="rgba(236,72,153,0.16)" data-acc="#ec4899" title="핑크 틴트"></span>
+                  <span class="oc-dot" style="background:#94a3b8" data-set-theme="gray" title="그레이 기본"></span>
+                  <span class="oc-dot" style="background:#111827" data-set-theme="dark" title="미드나잇 다크"></span>
+                  <span class="oc-dot" style="background:#3b82f6" data-set-theme="blue" title="오션 블루"></span>
+                  <span class="oc-dot" style="background:#ec4899" data-set-theme="rose" title="로즈 핑크"></span>
+                  <span class="oc-dot" style="background:#10b981" data-set-theme="mint" title="에메랄드 민트"></span>
                 </div>
                 <span class="oc-title">OneClip Studio</span>
                 <div class="oc-win-btns">
-                  <button class="oc-wbtn" id="btnOcTheme" type="button" title="라이트/다크 전환">☀</button>
                   <button class="oc-wbtn active" type="button" title="화면 고정">📌</button>
                   <button class="oc-wbtn" type="button" title="일자 미니바">➖</button>
                 </div>
               </div>
 
               <div class="oc-body">
-                <!-- 0: Capture -->
                 <div class="demo-scene active" data-scene="0">
-                  <div class="cap-canvas">
-                    <span class="cap-pill">○ 원형 · Shift 1:1 정원 스냅</span>
-                    <div class="cap-circle">🎨</div>
-                  </div>
-                  <div class="oc-row">
-                    <span class="oc-chip blue">○ 원형 캡처</span>
-                    <span class="oc-chip">□ 사각</span>
-                    <span class="oc-chip">테두리 4px</span>
-                    <span class="oc-chip">투명 PNG 복사</span>
-                  </div>
+                  <div class="cap-canvas"><span class="cap-pill">○ 원형 · Shift 1:1 정원 스냅</span><div class="cap-circle">🎨</div></div>
+                  <div class="oc-row"><span class="oc-chip blue">○ 원형 캡처</span><span class="oc-chip">□ 사각</span><span class="oc-chip">테두리 4px</span><span class="oc-chip">투명 PNG 복사</span></div>
                 </div>
-
-                <!-- 1: OCR & Translate -->
                 <div class="demo-scene" data-scene="1">
-                  <div class="oc-card">
-                    <div style="font-size:11px;color:var(--oc-muted);margin-bottom:4px;">📷 캡처된 화면 텍스트</div>
-                    <div style="font-size:13px;font-weight:700;">"One-click local studio for creators"</div>
-                  </div>
-                  <div class="oc-card" style="border-color:rgba(96,165,250,0.45);">
-                    <div class="oc-row" style="margin-bottom:5px;">
-                      <span style="font-size:11px;font-weight:700;color:#60a5fa;">🔤 AI 텍스트 추출 + 한국어 번역 완료</span>
-                      <span class="oc-chip blue">복사됨 ✓</span>
-                    </div>
-                    <div style="font-size:13px;">"크리에이터를 위한 원클릭 로컬 스튜디오"</div>
-                  </div>
+                  <div class="oc-card"><div style="font-size:11px;color:var(--oc-muted);margin-bottom:4px;">📷 캡처된 화면 텍스트</div><div style="font-size:13px;font-weight:700;">"One-click 90KB studio for creators"</div></div>
+                  <div class="oc-card" style="border-color:var(--accent);"><div class="oc-row" style="margin-bottom:5px;"><span style="font-size:11px;font-weight:700;color:var(--accent);">🔤 AI 텍스트 추출 + 한국어 번역 완료</span><span class="oc-chip blue">복사됨 ✓</span></div><div style="font-size:13px;">"크리에이터를 위한 90KB 원클릭 스튜디오"</div></div>
                 </div>
-
-                <!-- 2: Native Screen Recording -->
                 <div class="demo-scene" data-scene="2">
                   <div class="oc-card" style="text-align:center;padding:24px 14px;">
-                    <div style="display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:rgba(239,68,68,0.18);border:1px solid rgba(248,113,113,0.5);color:#fca5a5;font-size:12px;font-weight:800;margin-bottom:14px;">
-                      ● REC 00:18 · 60fps MP4 녹화 중
-                    </div>
+                    <div style="display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:rgba(239,68,68,0.16);color:var(--red);font-size:12px;font-weight:800;margin-bottom:14px;">● REC 00:18 · 60fps MP4 녹화 중</div>
                     <div style="font-size:13px;color:var(--oc-muted);margin-bottom:14px;">선택한 화면 영역을 워터마크 없이 로컬 PC에 직접 저장합니다.</div>
-                    <div class="oc-row" style="justify-content:center;">
-                      <span class="oc-chip blue">⏹ 녹화 종료 및 저장</span>
-                      <span class="oc-chip">📂 저장 폴더 열기</span>
-                    </div>
+                    <div class="oc-row" style="justify-content:center;"><span class="oc-chip blue">⏹ 녹화 종료 및 저장</span><span class="oc-chip">📂 저장 폴더 열기</span></div>
                   </div>
                 </div>
-
-                <!-- 3: Ad Guard -->
                 <div class="demo-scene" data-scene="3">
-                  <div class="oc-card">
-                    <div class="oc-row">
-                      <strong style="font-size:13px;">🛡️ 스마트 전면 광고·팝업 차단</strong>
-                      <span class="oc-chip" style="background:rgba(34,197,94,0.2);color:#4ade80;border-color:rgba(34,197,94,0.4);">ON · 작동 중</span>
-                    </div>
-                  </div>
+                  <div class="oc-card"><div class="oc-row"><strong style="font-size:13px;">🛡️ 스마트 전면 광고·팝업 차단</strong><span class="oc-chip" style="color:var(--green);">ON · 작동 중</span></div></div>
                   <div class="oc-card" style="font-size:12px;">
                     <div style="margin-bottom:6px;">✓ Taboola "계속 읽어보세요" 전면 모달 자동 제거</div>
                     <div style="margin-bottom:6px;">✓ Google Vignette / Dable / Outbrain 오버레이 차단</div>
@@ -518,121 +544,37 @@
                     <div style="color:var(--oc-muted);">※ 은행·홈택스·OTT 68개 사이트는 자동 제외</div>
                   </div>
                 </div>
-
-                <!-- 4: Glass 6-tint & Minibar -->
                 <div class="demo-scene" data-scene="4">
-                  <div class="oc-card">
-                    <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">🎨 위 상단 6색 틴트 &amp; ☀ 버튼을 지금 직접 눌러보세요!</div>
-                    <div style="font-size:11.5px;color:var(--oc-muted);">설정한 테마·틴트·위치·크기가 모든 크롬 탭과 새 창에 실시간으로 동기화됩니다.</div>
-                  </div>
-                  <div class="oc-card">
-                    <div style="font-size:11px;color:var(--oc-muted);margin-bottom:6px;">➖ 축소 시 일자 미니 유리 캡슐 모드</div>
-                    <div style="display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--oc-surface);border:1px solid var(--oc-border);font-size:12px;">
-                      <span>●</span><span>✂ ○/□</span><span>4K</span><span>⬇ 1클릭</span><span>📌</span>
-                    </div>
-                  </div>
+                  <div class="oc-card"><div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">🎨 위 5개 스타일 도트를 지금 직접 눌러보세요!</div><div style="font-size:11.5px;color:var(--oc-muted);">뉴트럴 그레이·다크·블루·로즈·민트 5가지 시그니처 스타일이 전 탭과 창에 실시간 동기화됩니다.</div></div>
+                  <div class="oc-card"><div style="font-size:11px;color:var(--oc-muted);margin-bottom:6px;">➖ 축소 시 방해 0% 일자 미니 유리 캡슐</div><div style="display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--oc-surface);border:1px solid var(--oc-border);font-size:12px;"><span>●</span><span>✂ ○/□</span><span>4K</span><span>⬇ 1클릭</span><span>📌</span></div></div>
                 </div>
-
-                <!-- 5: Floating Widget (Real screenshot replica) -->
                 <div class="demo-scene" data-scene="5">
                   <div class="wid-grid">
-                    <div class="wid-clock">
-                      <div class="dial"><div class="dial-h"></div><div class="dial-s"></div></div>
-                      <span style="font-size:10.5px;color:var(--oc-muted);">시계 · 디지털 · 타이머</span>
-                    </div>
-                    <div class="cal-mini">
-                      <div style="font-weight:800;font-size:10.5px;">DECEMBER · 12월</div>
-                      <div class="cal-days">
-                        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
-                        <span>8</span><span class="cal-today">9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
-                        <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
-                      </div>
-                    </div>
+                    <div class="wid-clock"><div class="dial"><div class="dial-h"></div><div class="dial-s"></div></div><span style="font-size:10.5px;color:var(--oc-muted);">시계 · 디지털 · 타이머</span></div>
+                    <div class="cal-mini"><div style="font-weight:800;font-size:10.5px;">DECEMBER · 12월</div><div class="cal-days"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="cal-today">9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div></div>
                   </div>
-                  <div class="oc-card" style="margin-bottom:0;">
-                    <div class="oc-row" style="margin-bottom:5px;">
-                      <span style="font-size:11px;font-weight:700;">메모 / 할일</span>
-                      <span class="oc-chip blue" style="font-size:10px;padding:2px 7px;">+ 시간찍기</span>
-                    </div>
-                    <div style="font-size:11.5px;color:var(--oc-muted);">[01:24] 인트로 훅 장면 참고 — 자동 저장 &amp; 공유하기 지원</div>
-                  </div>
+                  <div class="oc-card" style="margin-bottom:0;"><div class="oc-row" style="margin-bottom:5px;"><span style="font-size:11px;font-weight:700;">메모 / 할일</span><span class="oc-chip blue" style="font-size:10px;padding:2px 7px;">+ 시간찍기</span></div><div style="font-size:11.5px;color:var(--oc-muted);">[01:24] 인트로 훅 장면 참고 — 자동 저장 &amp; 공유하기 지원</div></div>
                 </div>
-
-                <!-- 6: 8-Thread Download -->
                 <div class="demo-scene" data-scene="6">
-                  <div class="oc-card">
-                    <div class="oc-row" style="margin-bottom:6px;">
-                      <span class="oc-chip">저장: 다운로드\MediaStudio</span>
-                      <span class="oc-chip blue">4K (2160p) ▾</span>
-                    </div>
-                    <div class="oc-switch-grid">
-                      <div class="oc-sw"><span>호버</span><i></i></div>
-                      <div class="oc-sw"><span>팝업차단</span><i></i></div>
-                      <div class="oc-sw"><span>컷분할</span><i></i></div>
-                    </div>
-                  </div>
-                  <div class="oc-card" style="margin-bottom:0;">
-                    <div class="oc-row" style="font-size:11.5px;font-weight:700;">
-                      <span>⚡ 8분할 병렬 저장 · H.264/AAC</span>
-                      <span style="color:#34d399;">84.2 MB/s</span>
-                    </div>
-                    <div class="oc-prog"><b></b></div>
-                  </div>
+                  <div class="oc-card"><div class="oc-row" style="margin-bottom:6px;"><span class="oc-chip">저장: 다운로드\MediaStudio</span><span class="oc-chip blue">4K (2160p) ▾</span></div><div class="oc-switch-grid"><div class="oc-sw"><span>호버</span><i></i></div><div class="oc-sw"><span>팝업차단</span><i></i></div><div class="oc-sw"><span>컷분할</span><i></i></div></div></div>
+                  <div class="oc-card" style="margin-bottom:0;"><div class="oc-row" style="font-size:11.5px;font-weight:700;"><span>⚡ 8분할 병렬 저장 · H.264/AAC</span><span style="color:var(--green);">84.2 MB/s</span></div><div class="oc-prog"><b></b></div></div>
                 </div>
-
-                <!-- 7: Trim & Batch -->
                 <div class="demo-scene" data-scene="7">
-                  <div class="oc-card">
-                    <div class="oc-row" style="font-size:11.5px;font-weight:700;margin-bottom:8px;">
-                      <span>📐 캡컷식 구간 클립 트림</span>
-                      <span style="color:#60a5fa;">00:12 ~ 00:27 (15초만 저장)</span>
-                    </div>
-                    <div style="height:14px;border-radius:8px;background:rgba(127,127,127,0.2);position:relative;overflow:hidden;">
-                      <div style="position:absolute;left:22%;width:36%;top:0;bottom:0;background:linear-gradient(90deg,#2563eb,#60a5fa);border:2px solid #fff;border-radius:6px;"></div>
-                    </div>
-                  </div>
-                  <div class="oc-card" style="margin-bottom:0;font-size:11.5px;">
-                    <div class="oc-row"><span>📦 일괄 다운로드 큐 (5개 대기)</span><span class="oc-chip blue">▶ 이어받기</span></div>
-                  </div>
+                  <div class="oc-card"><div class="oc-row" style="font-size:11.5px;font-weight:700;margin-bottom:8px;"><span>📐 캡컷식 구간 클립 트림</span><span style="color:var(--accent);">00:12 ~ 00:27 (15초만 저장)</span></div><div style="height:14px;border-radius:8px;background:rgba(127,127,127,0.2);position:relative;overflow:hidden;"><div style="position:absolute;left:22%;width:36%;top:0;bottom:0;background:var(--accent);border:2px solid #fff;border-radius:6px;"></div></div></div>
+                  <div class="oc-card" style="margin-bottom:0;font-size:11.5px;"><div class="oc-row"><span>📦 일괄 다운로드 큐 (5개 대기)</span><span class="oc-chip blue">▶ 이어받기</span></div></div>
                 </div>
-
-                <!-- 8: Scene Cut + CapCut + QR -->
                 <div class="demo-scene" data-scene="8">
-                  <div class="oc-card">
-                    <div style="font-size:12px;font-weight:700;margin-bottom:7px;">🎬 1프레임 칼컷 분리 완료 (_scenes/ · 3개 클립)</div>
-                    <div class="oc-row" style="gap:6px;">
-                      <span class="oc-chip" style="flex:1;text-align:center;">Scene_01</span>
-                      <span class="oc-chip" style="flex:1;text-align:center;">Scene_02</span>
-                      <span class="oc-chip" style="flex:1;text-align:center;">Scene_03</span>
-                    </div>
-                  </div>
-                  <div class="oc-row" style="gap:6px;">
-                    <span class="oc-chip blue" style="flex:1;text-align:center;">🎬 캡컷 바로 열기</span>
-                    <span class="oc-chip" style="flex:1;text-align:center;">📱 폰 QR 3초 전송</span>
-                    <span class="oc-chip" style="flex:1;text-align:center;">🎞 GIF/MP3</span>
-                  </div>
+                  <div class="oc-card"><div style="font-size:12px;font-weight:700;margin-bottom:7px;">🎬 1프레임 칼컷 분리 완료 (_scenes/ · 3개 클립)</div><div class="oc-row" style="gap:6px;"><span class="oc-chip" style="flex:1;text-align:center;">Scene_01</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_02</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_03</span></div></div>
+                  <div class="oc-row" style="gap:6px;"><span class="oc-chip blue" style="flex:1;text-align:center;">🎬 캡컷 바로 열기</span><span class="oc-chip" style="flex:1;text-align:center;">📱 폰 QR 3초 전송</span><span class="oc-chip" style="flex:1;text-align:center;">🎞 GIF/MP3</span></div>
                 </div>
-
-                <!-- 9: AI Script & Hook -->
                 <div class="demo-scene" data-scene="9">
-                  <div class="oc-card">
-                    <div style="font-size:11.5px;font-weight:700;color:#60a5fa;margin-bottom:5px;">🧠 3초 훅 분석 결과</div>
-                    <div style="font-size:12px;">첫 2초 시각 대비 + 질문형 훅으로 이탈 방어율 우수 → 3종 쇼츠 대본 자동 생성 완료</div>
-                  </div>
-                  <div class="oc-row" style="gap:6px;">
-                    <span class="oc-chip blue" style="flex:1;text-align:center;">버전1: 정보형</span>
-                    <span class="oc-chip" style="flex:1;text-align:center;">버전2: 반전형</span>
-                    <span class="oc-chip" style="flex:1;text-align:center;">버전3: 스토리형</span>
-                  </div>
+                  <div class="oc-card"><div style="font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:5px;">🧠 3초 훅 분석 결과</div><div style="font-size:12px;">첫 2초 시각 대비 + 질문형 훅 분석 완료 → 3종 쇼츠/릴스 대본 자동 생성</div></div>
+                  <div class="oc-row" style="gap:6px;"><span class="oc-chip blue" style="flex:1;text-align:center;">버전1: 정보형</span><span class="oc-chip" style="flex:1;text-align:center;">버전2: 반전형</span><span class="oc-chip" style="flex:1;text-align:center;">버전3: 스토리형</span></div>
                 </div>
-
-                <!-- 10: Real AI Watermark Remover Before/After Video -->
                 <div class="demo-scene" data-scene="10">
                   <div class="d6-frame auto-scan" id="wmCompareBox">
                     <video id="wmVidBefore" class="d6-vid" src="./media/demo_wm_before.mp4" autoplay loop muted playsinline></video>
-                    <div class="d6-after-wrap">
-                      <video id="wmVidAfter" class="d6-vid" src="./media/demo_wm_after.mp4" autoplay loop muted playsinline></video>
-                    </div>
+                    <div class="d6-after-wrap"><video id="wmVidAfter" class="d6-vid" src="./media/demo_wm_after.mp4" autoplay loop muted playsinline></video></div>
                     <span class="d6-tag before">BEFORE · 2줄 자막 + 이동 로고</span>
                     <span class="d6-tag after">AFTER · 실제 AI 제거</span>
                     <div class="d6-beam"></div>
@@ -657,8 +599,21 @@
       </div>
     </section>
 
+    <!-- Security Fortress -->
+    <section id="security">
+      <h2 class="sec-title">해킹 걱정 0% — 4중 철통보안 설계</h2>
+      <p class="sec-sub">요즘 확장 프로그램 보안 사고가 많지만, OneClip Studio는 처음부터 보안 최우선으로 설계했습니다.</p>
+      <div class="sec-grid">
+        <div class="sec-card"><h3>🔒 127.0.0.1 로컬 전용</h3><p>외부 네트워크로 포트를 열지 않으며, 모바일 QR 전송 시에만 임시 포트를 열었다가 10분 뒤 자동 닫힘 처리합니다.</p></div>
+        <div class="sec-card"><h3>🛡️ Origin + DNS Rebinding 차단</h3><p>허용된 확장 프로그램 Origin과 로컬 Host 헤더를 이중 검증해 악성 웹사이트의 로컬 API 호출(CSRF)을 403 즉시 차단합니다.</p></div>
+        <div class="sec-card"><h3>🏦 은행·인증·OTT 68곳 자동 제외</h3><p>국내 전 은행·홈택스·구글 계정·유튜브 스튜디오 및 55개 DRM 사이트에서는 스크립트가 아예 실행되지 않습니다.</p></div>
+        <div class="sec-card"><h3>🔐 엄격한 CSP &amp; 쿠키 수집 0%</h3><p>공식 사이트에 엄격한 Content-Security-Policy를 적용했고, 브라우저 쿠키·개인정보를 외부 서버로 일절 전송하지 않습니다.</p></div>
+      </div>
+    </section>
+
+    <!-- Download Split -->
     <section id="download">
-      <h2 class="sec-title">설치하기 (Windows · Chrome / Edge)</h2>
+      <h2 class="sec-title">설치하기 (단 90KB · 10초 완료)</h2>
       <p class="sec-sub">확장만 깔아도 캡처·팝업차단·위젯이 바로 작동하며, 무료 헬퍼를 켜면 11대 기능 전체가 열립니다.</p>
       <div class="dl-grid">
         <div class="dl-card featured">
@@ -668,7 +623,7 @@
             <ul>
               <li>8분할 고속 저장 · 구간 트림 · 1프레임 자동 컷분할</li>
               <li>제한 탭 네이티브 캡처 · MP4 화면 녹화 · 캡컷 연동</li>
-              <li>127.0.0.1 로컬 전용 · 외부 데이터 전송 0%</li>
+              <li>127.0.0.1 전용 · DNS Rebinding &amp; Origin 2중 방어</li>
               <li>모바일 QR 전송 시에만 임시 LAN 포트 자동 개방</li>
             </ul>
           </div>
@@ -680,17 +635,17 @@
 
         <div class="dl-card">
           <div>
-            <span class="dl-tag">STEP 2 · CHROME EXTENSION v4.3</span>
-            <h3>크롬 확장 프로그램</h3>
+            <span class="dl-tag">STEP 2 · ULTRA-LIGHT 90KB EXTENSION</span>
+            <h3>크롬 확장 프로그램 (단 90KB)</h3>
             <ul>
-              <li>원형/사각 캡처 · OCR · 전면 광고 차단 · 플로팅 위젯</li>
+              <li>전체 11대 기능 코어 압축 크기 단 90KB (속도 저하 0%)</li>
               <li>확장 단독으로도 캡처·편집·팝업차단·위젯 100% 작동</li>
               <li>데스크탑 헬퍼 실행 시 자동으로 로컬 고속 엔진 연결</li>
               <li>Chrome Web Store 심사 등록 진행 중</li>
             </ul>
           </div>
           <div>
-            <a href="./downloads/OneClip_Extension_Direct_v4.3.zip" class="btn btn-glass" style="width:100%;">확장 프로그램 패키지 다운로드 (.zip)</a>
+            <a href="./downloads/OneClip_Extension_Direct_v4.3.zip" class="btn btn-glass" style="width:100%;">초경량 확장 패키지 다운로드 (90KB)</a>
             <p class="dl-note">압축 해제 후 <code>chrome://extensions</code> → 개발자 모드 ON → [압축해제된 확장 프로그램을 로드합니다]로 10초 설치.</p>
           </div>
         </div>
@@ -711,12 +666,28 @@
 
   <script>
     (function () {
+      // 1) Signature 5-Style Theme Switcher (persisted across site)
+      const THEME_KEY = "oneclip_site_theme";
+      function applyTheme(t) {
+        const valid = ["gray", "dark", "blue", "rose", "mint"].includes(t) ? t : "gray";
+        document.documentElement.setAttribute("data-theme", valid);
+        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        document.querySelectorAll(".t-dot").forEach((d) => {
+          d.classList.toggle("active", d.dataset.setTheme === valid);
+        });
+      }
+      try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
+      document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+        btn.addEventListener("click", () => applyTheme(btn.dataset.setTheme));
+      });
+
+      // 2) 11-Feature Interactive Showcase
       const DATA = [
         { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "원형·사각 영역 캡처 & 인라인 편집", desc: "캡처 버튼에 마우스를 올리면 원형(○)·사각(□) 선택 캡슐이 열리고, 드래그 중 Shift를 누르면 1:1 정원·정사각형으로 고정됩니다. 새 탭·로컬 파일도 네이티브 캡처로 자동 지원합니다.", steps: [["STEP 1", "✂ 영역 캡처 호버 → ○/□ 선택"], ["STEP 2", "드래그 + Shift(1:1 정원 스냅)"], ["STEP 3", "테두리·그림자 적용 후 투명 PNG 저장"]] },
         { pill: "실제 UI 프리뷰 · AI OCR", title: "캡처 OCR 텍스트 추출 & 1클릭 번역", desc: "드래그로 캡처한 이미지 속 한국어·영어·중국어·일본어 글자를 즉시 텍스트로 추출하고, 버튼 한 번으로 자연스러운 한국어 번역까지 복사합니다.", steps: [["STEP 1", "글자가 있는 영역을 드래그 캡처"], ["STEP 2", "인라인 툴바에서 [🔤 OCR/번역] 클릭"], ["STEP 3", "추출 텍스트·번역문 즉시 클립보드 복사"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "네이티브 화면 녹화 (MP4)", desc: "별도 녹화 프로그램 없이 브라우저 패널에서 원하는 화면 영역을 고화질 MP4로 즉시 녹화하고 내 PC 저장 폴더에 자동 저장합니다.", steps: [["STEP 1", "패널에서 [🎥 화면 녹화] 클릭"], ["STEP 2", "녹화할 화면 영역 지정 후 시작"], ["STEP 3", "종료 시 H.264 MP4 자동 저장"]] },
         { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "스마트 전면 광고 팝업 차단", desc: "뉴스·블로그 기사를 덮는 Taboola·Google Vignette·Dable 전면 광고 모달과 스크롤 잠금을 0.1초 만에 자동 제거하고, 악성 새 탭 팝업도 차단합니다.", steps: [["STEP 1", "[팝업차단] 토글 ON (기본 활성)"], ["STEP 2", "전면 광고 모달·스크롤 잠금 자동 제거"], ["STEP 3", "은행·홈택스·OTT 68곳은 안전 제외"]] },
-        { pill: "실제 UI 프리뷰 · 직접 눌러보세요!", title: "Apple Glass 6색 틴트 & 초슬림 미니바", desc: "6가지 컬러 틴트, 라이트/다크 모드, 화면 핀 고정, 일자 미니 캡슐 축소를 지원하며 모든 설정이 전 탭·새 창에 실시간으로 영구 동기화됩니다.", steps: [["STEP 1", "상단 6색 틴트·☀ 버튼으로 취향 맞춤"], ["STEP 2", "[➖] 클릭 시 방해 0% 일자 미니바 축소"], ["STEP 3", "모든 탭·창에서 동일한 위치·테마 유지"]] },
+        { pill: "실제 UI 프리뷰 · 시그니처 5스타일", title: "시그니처 5가지 테마 & 초슬림 미니바", desc: "뉴트럴 그레이(기본)·미드나잇 다크·오션 블루·로즈 핑크·에메랄드 민트 5가지 스타일과 일자 미니 캡슐을 지원하며 모든 탭·창에 실시간 영구 동기화됩니다.", steps: [["STEP 1", "상단 5색 스타일 도트로 취향 맞춤"], ["STEP 2", "[➖] 클릭 시 방해 0% 일자 미니바 축소"], ["STEP 3", "모든 탭·창에서 동일한 위치·테마 유지"]] },
         { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "플로팅 위젯 (시계·달력·타이머·메모)", desc: "아날로그/디지털 시계, 달력, 포모도로 타이머, 할 일 체크리스트와 영상 재생 시간을 1클릭 기록하는 타임스탬프 메모를 화면 구석에 고정합니다.", steps: [["STEP 1", "위젯 탭에서 시계·달력·타이머 선택"], ["STEP 2", "영상 보다가 [+ 시간찍기] 1클릭 삽입"], ["STEP 3", "브라우저 로컬 자동 저장 & 공유하기"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "8분할 로컬 고속 저장 & 화질 선택", desc: "외부 서버를 거치지 않고 내 PC에서 8분할 병렬(HLS 16병렬)로 고속 저장하며, 4K/1080p/720p 화질 선택과 MP3 추출·영상 위 호버 버튼을 제공합니다.", steps: [["STEP 1", "화질(4K/1080p) 및 저장 폴더 선택"], ["STEP 2", "영상 호버 버튼 또는 패널 1클릭 저장"], ["STEP 3", "편집기 100% 호환 H.264/AAC 자동 변환"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "캡컷식 구간 클립 트림 & 일괄 이어받기", desc: "긴 영상 전체를 받을 필요 없이 원하는 시작~끝 초 구간만 칼컷으로 저장하고, 여러 URL을 한 번에 큐에 넣어 일괄 저장·중단 시 이어받기까지 지원합니다.", steps: [["STEP 1", "구간 바에서 필요한 시작~끝 초 지정"], ["STEP 2", "구간만 고속 클립 저장 (용량 90% 절감)"], ["STEP 3", "일괄(Batch) 목록 저장 & 실패 건 이어받기"]] },
@@ -731,10 +702,7 @@
       const titleEl = document.getElementById("stageTitle");
       const descEl = document.getElementById("stageDesc");
       const stepsEl = document.getElementById("stageSteps");
-      const ocWin = document.getElementById("ocWindow");
-
-      let cur = 0;
-      let userPinned = false;
+      let cur = 0, userPinned = false;
 
       function activate(idx) {
         cur = idx;
@@ -752,22 +720,6 @@
         tab.addEventListener("click", () => { userPinned = true; activate(idx); });
       });
 
-      // Interactive 6-color tint & light/dark toggle inside real OneClip preview window
-      document.querySelectorAll(".oc-dot").forEach((dot) => {
-        dot.addEventListener("click", () => {
-          document.documentElement.style.setProperty("--oc-tint", dot.dataset.tint);
-          document.documentElement.style.setProperty("--oc-accent", dot.dataset.acc);
-        });
-      });
-      const btnTheme = document.getElementById("btnOcTheme");
-      if (btnTheme && ocWin) {
-        btnTheme.addEventListener("click", () => {
-          const isLight = ocWin.classList.toggle("light");
-          btnTheme.textContent = isLight ? "☾" : "☀";
-        });
-      }
-
-      // Real Before/After video sync & drag slider
       const cmpBox = document.getElementById("wmCompareBox");
       const slider = document.getElementById("wmSplitSlider");
       const vBefore = document.getElementById("wmVidBefore");
@@ -780,15 +732,11 @@
       }
       if (vBefore && vAfter) {
         setInterval(() => {
-          if (Math.abs(vBefore.currentTime - vAfter.currentTime) > 0.12) {
-            vAfter.currentTime = vBefore.currentTime;
-          }
+          if (Math.abs(vBefore.currentTime - vAfter.currentTime) > 0.12) vAfter.currentTime = vBefore.currentTime;
         }, 400);
       }
 
-      setInterval(() => {
-        if (!userPinned) activate((cur + 1) % DATA.length);
-      }, 6000);
+      setInterval(() => { if (!userPinned) activate((cur + 1) % DATA.length); }, 6000);
     })();
   </script>
 </body>
