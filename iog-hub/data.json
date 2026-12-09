@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 19:41 (파타야)",
+  "updated_at": "2026-12-09 20:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1463,9 +1463,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 45시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 44시간 뒤 정시 발사 추천",
             "recommended_at": "모레(11일·금) 18:00~20:00 JST",
-            "reason": "직전 영상 업로드 후 2.7시간 경과 (최소 권장 간격 48시간까지 45.3시간 남음)."
+            "reason": "직전 영상 업로드 후 3.7시간 경과 (최소 권장 간격 48시간까지 44.3시간 남음)."
           }
         },
         {
@@ -1909,7 +1909,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 21:00",
           "yt_video_id": "",
-          "yt_views": 1404
+          "yt_views": 1410
         }
       ]
     },
@@ -2121,9 +2121,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 24시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 23시간 뒤 정시 발사 추천",
             "recommended_at": "내일(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 23.7시간 경과 (최소 권장 간격 48시간까지 24.3시간 남음)."
+            "reason": "직전 영상 업로드 후 24.7시간 경과 (최소 권장 간격 48시간까지 23.3시간 남음)."
           }
         },
         {
@@ -6538,7 +6538,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 282
+          "yt_views": 307
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6739,5 +6739,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-09 21:41:51 KST"
+  "ct_synced_at": "2026-12-09 22:42:23 KST"
 }
