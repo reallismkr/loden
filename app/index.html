@@ -315,8 +315,34 @@
 
     .oc-card { background: var(--oc-surface); border: 1px solid var(--oc-border); border-radius: 13px; padding: 10px 11px; margin-bottom: 9px; }
     .oc-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .oc-chip { font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 8px; background: var(--oc-surface); border: 1px solid var(--oc-border); color: var(--oc-text); }
-    .oc-chip.blue { background: var(--accent); color: #fff; border-color: transparent; }
+    .oc-chip { font-size: 11px; font-weight: 700; padding: 5px 9px; border-radius: 8px; background: var(--oc-surface); border: 1px solid var(--oc-border); color: var(--oc-text); cursor: pointer; transition: all 0.14s ease; font-family: inherit; }
+    .oc-chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .oc-chip.blue, .oc-chip.active { background: var(--accent); color: #fff; border-color: transparent; box-shadow: 0 3px 10px var(--accent-glow); }
+    .oc-btn-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .cap-canvas.transparent-bg {
+      background-image: linear-gradient(45deg, #334155 25%, transparent 25%), linear-gradient(-45deg, #334155 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #334155 75%), linear-gradient(-45deg, transparent 75%, #334155 75%);
+      background-size: 16px 16px; background-position: 0 0, 0 8px, 8px -8px, -8px 0px; background-color: #1e293b;
+    }
+    .cap-shape {
+      position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+      width: 112px; height: 112px; border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      border: 2px dashed rgba(255,255,255,0.85);
+      display: grid; place-items: center; font-size: 34px; transition: all 0.25s ease;
+    }
+    .cap-shape.rect { width: 158px; height: 98px; border-radius: 12px; }
+    .cap-shape.bordered { border: 4px solid #ffffff; box-shadow: 0 14px 32px rgba(0,0,0,0.65); }
+    .cap-shape.fullpage { width: 110px; height: 146px; border-radius: 8px; background: linear-gradient(180deg, #334155 0%, #1e293b 50%, #0f172a 100%); font-size: 12px; color: #e2e8f0; flex-direction: column; display: flex; justify-content: space-around; padding: 8px; }
+    .cap-arrow {
+      position: absolute; right: 56px; top: 34px; font-size: 28px; color: #f43f5e; font-weight: 900;
+      text-shadow: 0 3px 10px rgba(0,0,0,0.6); display: none;
+    }
+    .cap-arrow.show { display: block; }
+    .cap-toast {
+      position: absolute; bottom: 10px; right: 10px; font-size: 10.5px; font-weight: 700;
+      padding: 4px 10px; border-radius: 999px; background: rgba(16,185,129,0.9); color: #fff; display: none;
+    }
+    .cap-toast.show { display: block; }
     .oc-switch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
     .oc-sw { display: flex; align-items: center; justify-content: space-between; font-size: 10.5px; padding: 5px 8px; border-radius: 9px; background: rgba(127,127,127,0.08); border: 1px solid var(--oc-border); }
     .oc-sw i { width: 22px; height: 12px; border-radius: 999px; background: #22c55e; position: relative; display: inline-block; }
@@ -430,7 +456,7 @@
     </header>
 
     <div class="trust-strip">
-      <div class="trust-item"><strong><span class="big-num">90 KB</span> 초경량 코어</strong><span>타사 대비 1/20 용량 · 크롬 속도 저하 0%</span></div>
+      <div class="trust-item"><strong><span class="big-num">90 KB</span> 초경량 코어</strong><span>타사 대비 1/20 · 스마트폰 사진 1장보다 30배 가벼움 (속도 저하 0%)</span></div>
       <div class="trust-item"><strong>11대 기능 올인원</strong><span>확장 프로그램 6개를 단 1개로 통합</span></div>
       <div class="trust-item"><strong>철통보안 4중 방어</strong><span>CSP · 127.0.0.1 · Origin/Host 검증</span></div>
       <div class="trust-item"><strong>광고·트래커 0%</strong><span>외부 서버 전송 없음 · OTT/금융 68곳 보호</span></div>
@@ -520,57 +546,152 @@
               </div>
 
               <div class="oc-body">
+                <!-- 0: Interactive Capture -->
                 <div class="demo-scene active" data-scene="0">
-                  <div class="cap-canvas"><span class="cap-pill">○ 원형 · Shift 1:1 정원 스냅</span><div class="cap-circle">🎨</div></div>
-                  <div class="oc-row"><span class="oc-chip blue">○ 원형 캡처</span><span class="oc-chip">□ 사각</span><span class="oc-chip">테두리 4px</span><span class="oc-chip">투명 PNG 복사</span></div>
+                  <div class="cap-canvas" id="capCanvas">
+                    <span class="cap-pill" id="capPill">○ 원형 캡처 · Shift 누르면 1:1 정원 스냅</span>
+                    <div class="cap-shape bordered" id="capShape">🎨</div>
+                    <div class="cap-arrow" id="capArrow">↙</div>
+                    <div class="cap-toast" id="capToast">투명 PNG 클립보드 복사 완료 ✓</div>
+                  </div>
+                  <div class="oc-btn-bar" data-sub-group="cap">
+                    <button class="oc-chip active" type="button" data-cap="circle">○ 원형 캡처</button>
+                    <button class="oc-chip" type="button" data-cap="rect">□ 사각 캡처</button>
+                    <button class="oc-chip" type="button" data-cap="border">테두리·그림자</button>
+                    <button class="oc-chip" type="button" data-cap="arrow">↗ 화살표·편집</button>
+                    <button class="oc-chip" type="button" data-cap="fullpage">📜 전체 스크롤 PNG</button>
+                    <button class="oc-chip" type="button" data-cap="png">투명 PNG 복사</button>
+                  </div>
                 </div>
+
+                <!-- 1: Interactive OCR & Translate -->
                 <div class="demo-scene" data-scene="1">
-                  <div class="oc-card"><div style="font-size:11px;color:var(--oc-muted);margin-bottom:4px;">📷 캡처된 화면 텍스트</div><div style="font-size:13px;font-weight:700;">"One-click 90KB studio for creators"</div></div>
-                  <div class="oc-card" style="border-color:var(--accent);"><div class="oc-row" style="margin-bottom:5px;"><span style="font-size:11px;font-weight:700;color:var(--accent);">🔤 AI 텍스트 추출 + 한국어 번역 완료</span><span class="oc-chip blue">복사됨 ✓</span></div><div style="font-size:13px;">"크리에이터를 위한 90KB 원클릭 스튜디오"</div></div>
+                  <div class="oc-card">
+                    <div style="font-size:11px;color:var(--oc-muted);margin-bottom:4px;">📷 캡처된 원문 (영문·중문·일문 자동 인식)</div>
+                    <div style="font-size:13px;font-weight:700;" id="ocrSrcText">"One-click 90KB studio for creators"</div>
+                  </div>
+                  <div class="oc-card" style="border-color:var(--accent);">
+                    <div style="font-size:11px;font-weight:700;color:var(--accent);margin-bottom:4px;" id="ocrModeLbl">🔤 텍스트 추출 결과</div>
+                    <div style="font-size:13px;" id="ocrOutText">One-click 90KB studio for creators</div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-ocr="extract">원문 추출</button>
+                    <button class="oc-chip" type="button" data-ocr="ko">🇰🇷 한국어 1클릭 번역</button>
+                    <button class="oc-chip" type="button" data-ocr="cn">🇨🇳 중국어 예시</button>
+                  </div>
                 </div>
+
+                <!-- 2: Interactive Screen Recording -->
                 <div class="demo-scene" data-scene="2">
-                  <div class="oc-card" style="text-align:center;padding:24px 14px;">
-                    <div style="display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:rgba(239,68,68,0.16);color:var(--red);font-size:12px;font-weight:800;margin-bottom:14px;">● REC 00:18 · 60fps MP4 녹화 중</div>
-                    <div style="font-size:13px;color:var(--oc-muted);margin-bottom:14px;">선택한 화면 영역을 워터마크 없이 로컬 PC에 직접 저장합니다.</div>
-                    <div class="oc-row" style="justify-content:center;"><span class="oc-chip blue">⏹ 녹화 종료 및 저장</span><span class="oc-chip">📂 저장 폴더 열기</span></div>
+                  <div class="oc-card" style="text-align:center;padding:20px 14px;">
+                    <div id="recBadge" style="display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:rgba(239,68,68,0.16);color:var(--red);font-size:12px;font-weight:800;margin-bottom:10px;">● REC 00:18 · 선택 영역 60fps MP4</div>
+                    <div id="recDesc" style="font-size:12.5px;color:var(--oc-muted);">지정한 영역만 깔끔하게 MP4로 로컬 PC에 즉시 저장합니다.</div>
+                  </div>
+                  <div class="oc-btn-bar" style="justify-content:center;">
+                    <button class="oc-chip active" type="button" data-rec="area">영역 녹화</button>
+                    <button class="oc-chip" type="button" data-rec="full">전체 화면 녹화</button>
+                    <button class="oc-chip" type="button" data-rec="save">⏹ 종료 &amp; 폴더 열기</button>
                   </div>
                 </div>
+
+                <!-- 3: Interactive Ad Guard -->
                 <div class="demo-scene" data-scene="3">
-                  <div class="oc-card"><div class="oc-row"><strong style="font-size:13px;">🛡️ 스마트 전면 광고·팝업 차단</strong><span class="oc-chip" style="color:var(--green);">ON · 작동 중</span></div></div>
-                  <div class="oc-card" style="font-size:12px;">
-                    <div style="margin-bottom:6px;">✓ Taboola "계속 읽어보세요" 전면 모달 자동 제거</div>
-                    <div style="margin-bottom:6px;">✓ Google Vignette / Dable / Outbrain 오버레이 차단</div>
-                    <div style="margin-bottom:6px;">✓ <code>overflow: hidden</code> 스크롤 잠금 즉시 해제</div>
-                    <div style="color:var(--oc-muted);">※ 은행·홈택스·OTT 68개 사이트는 자동 제외</div>
+                  <div class="oc-card"><div class="oc-row"><strong style="font-size:13px;">🛡️ 스마트 전면 광고·팝업 차단</strong><span class="oc-chip active" style="background:var(--green);">ON</span></div></div>
+                  <div class="oc-card" style="font-size:12px;min-height:92px;" id="adGuardBox">
+                    ✓ Taboola "계속 읽어보세요" · Google Vignette · Dable 전면 모달을 0.1초 만에 자동 제거하고 <code>overflow: hidden</code> 스크롤 잠금을 해제합니다.
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-ad="modal">전면 광고 모달 제거</button>
+                    <button class="oc-chip" type="button" data-ad="popup">악성 새 탭 자동 종료</button>
+                    <button class="oc-chip" type="button" data-ad="safe">은행·OTT 68곳 보호</button>
                   </div>
                 </div>
+
+                <!-- 4: Interactive 5-Theme & Minibar -->
                 <div class="demo-scene" data-scene="4">
-                  <div class="oc-card"><div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">🎨 위 5개 스타일 도트를 지금 직접 눌러보세요!</div><div style="font-size:11.5px;color:var(--oc-muted);">뉴트럴 그레이·다크·블루·로즈·민트 5가지 시그니처 스타일이 전 탭과 창에 실시간 동기화됩니다.</div></div>
-                  <div class="oc-card"><div style="font-size:11px;color:var(--oc-muted);margin-bottom:6px;">➖ 축소 시 방해 0% 일자 미니 유리 캡슐</div><div style="display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--oc-surface);border:1px solid var(--oc-border);font-size:12px;"><span>●</span><span>✂ ○/□</span><span>4K</span><span>⬇ 1클릭</span><span>📌</span></div></div>
-                </div>
-                <div class="demo-scene" data-scene="5">
-                  <div class="wid-grid">
-                    <div class="wid-clock"><div class="dial"><div class="dial-h"></div><div class="dial-s"></div></div><span style="font-size:10.5px;color:var(--oc-muted);">시계 · 디지털 · 타이머</span></div>
-                    <div class="cal-mini"><div style="font-weight:800;font-size:10.5px;">DECEMBER · 12월</div><div class="cal-days"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="cal-today">9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div></div>
+                  <div class="oc-card" id="styleModeBox">
+                    <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">🎨 5가지 시그니처 테마 실시간 전환</div>
+                    <div style="font-size:11.5px;color:var(--oc-muted);">상단 5색 도트(그레이·다크·블루·로즈·민트)를 클릭하면 웹사이트와 앱 패널 전체가 즉시 바뀝니다.</div>
                   </div>
-                  <div class="oc-card" style="margin-bottom:0;"><div class="oc-row" style="margin-bottom:5px;"><span style="font-size:11px;font-weight:700;">메모 / 할일</span><span class="oc-chip blue" style="font-size:10px;padding:2px 7px;">+ 시간찍기</span></div><div style="font-size:11.5px;color:var(--oc-muted);">[01:24] 인트로 훅 장면 참고 — 자동 저장 &amp; 공유하기 지원</div></div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-ui="full">풀 패널 모드</button>
+                    <button class="oc-chip" type="button" data-ui="mini">➖ 일자 미니 캡슐</button>
+                    <button class="oc-chip" type="button" data-ui="sync">🔄 전 탭 영구 동기화</button>
+                  </div>
                 </div>
+
+                <!-- 5: Interactive Floating Widget -->
+                <div class="demo-scene" data-scene="5">
+                  <div id="widStage">
+                    <div class="wid-grid">
+                      <div class="wid-clock"><div class="dial"><div class="dial-h"></div><div class="dial-s"></div></div><span style="font-size:10.5px;color:var(--oc-muted);">아날로그 시계</span></div>
+                      <div class="cal-mini"><div style="font-weight:800;font-size:10.5px;">DECEMBER · 12월</div><div class="cal-days"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="cal-today">9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div></div>
+                    </div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-wid="clock">🕰 시계·달력</button>
+                    <button class="oc-chip" type="button" data-wid="timer">⏱ 포모도로 타이머</button>
+                    <button class="oc-chip" type="button" data-wid="memo">📝 +시간찍기 메모</button>
+                    <button class="oc-chip" type="button" data-wid="todo">☑ 할일·공유하기</button>
+                  </div>
+                </div>
+
+                <!-- 6: Interactive 8-Thread Download -->
                 <div class="demo-scene" data-scene="6">
-                  <div class="oc-card"><div class="oc-row" style="margin-bottom:6px;"><span class="oc-chip">저장: 다운로드\MediaStudio</span><span class="oc-chip blue">4K (2160p) ▾</span></div><div class="oc-switch-grid"><div class="oc-sw"><span>호버</span><i></i></div><div class="oc-sw"><span>팝업차단</span><i></i></div><div class="oc-sw"><span>컷분할</span><i></i></div></div></div>
-                  <div class="oc-card" style="margin-bottom:0;"><div class="oc-row" style="font-size:11.5px;font-weight:700;"><span>⚡ 8분할 병렬 저장 · H.264/AAC</span><span style="color:var(--green);">84.2 MB/s</span></div><div class="oc-prog"><b></b></div></div>
+                  <div class="oc-card">
+                    <div class="oc-row" style="margin-bottom:6px;"><span class="oc-chip">다운로드\MediaStudio</span><span class="oc-chip active" id="dlQualLbl">4K (2160p)</span></div>
+                    <div class="oc-row" style="font-size:11.5px;font-weight:700;margin-top:8px;"><span id="dlEngineLbl">⚡ 8분할 병렬 저장 · H.264/AAC</span><span style="color:var(--green);">84.2 MB/s</span></div>
+                    <div class="oc-prog"><b></b></div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-dl="4k">4K 최고화질</button>
+                    <button class="oc-chip" type="button" data-dl="1080">1080p 추천</button>
+                    <button class="oc-chip" type="button" data-dl="mp3">🎵 MP3 오디오만</button>
+                    <button class="oc-chip" type="button" data-dl="hover">영상 호버 버튼</button>
+                  </div>
                 </div>
+
+                <!-- 7: Interactive Trim & Batch -->
                 <div class="demo-scene" data-scene="7">
-                  <div class="oc-card"><div class="oc-row" style="font-size:11.5px;font-weight:700;margin-bottom:8px;"><span>📐 캡컷식 구간 클립 트림</span><span style="color:var(--accent);">00:12 ~ 00:27 (15초만 저장)</span></div><div style="height:14px;border-radius:8px;background:rgba(127,127,127,0.2);position:relative;overflow:hidden;"><div style="position:absolute;left:22%;width:36%;top:0;bottom:0;background:var(--accent);border:2px solid #fff;border-radius:6px;"></div></div></div>
-                  <div class="oc-card" style="margin-bottom:0;font-size:11.5px;"><div class="oc-row"><span>📦 일괄 다운로드 큐 (5개 대기)</span><span class="oc-chip blue">▶ 이어받기</span></div></div>
+                  <div class="oc-card" id="trimStage">
+                    <div class="oc-row" style="font-size:11.5px;font-weight:700;margin-bottom:8px;"><span>📐 캡컷식 구간 클립 트림</span><span style="color:var(--accent);">00:12 ~ 00:27 (15초만 저장)</span></div>
+                    <div style="height:14px;border-radius:8px;background:rgba(127,127,127,0.2);position:relative;overflow:hidden;"><div style="position:absolute;left:22%;width:36%;top:0;bottom:0;background:var(--accent);border:2px solid #fff;border-radius:6px;"></div></div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-tr="trim">구간 클립 트림</button>
+                    <button class="oc-chip" type="button" data-tr="batch">📦 일괄(Batch) 저장</button>
+                    <button class="oc-chip" type="button" data-tr="resume">▶ 중단 시 이어받기</button>
+                  </div>
                 </div>
+
+                <!-- 8: Interactive Scene Cut + CapCut + QR -->
                 <div class="demo-scene" data-scene="8">
-                  <div class="oc-card"><div style="font-size:12px;font-weight:700;margin-bottom:7px;">🎬 1프레임 칼컷 분리 완료 (_scenes/ · 3개 클립)</div><div class="oc-row" style="gap:6px;"><span class="oc-chip" style="flex:1;text-align:center;">Scene_01</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_02</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_03</span></div></div>
-                  <div class="oc-row" style="gap:6px;"><span class="oc-chip blue" style="flex:1;text-align:center;">🎬 캡컷 바로 열기</span><span class="oc-chip" style="flex:1;text-align:center;">📱 폰 QR 3초 전송</span><span class="oc-chip" style="flex:1;text-align:center;">🎞 GIF/MP3</span></div>
+                  <div class="oc-card" id="cutStage">
+                    <div style="font-size:12px;font-weight:700;margin-bottom:7px;">🎬 1프레임 칼컷 분리 완료 (_scenes/ · 3개 클립)</div>
+                    <div class="oc-row" style="gap:6px;"><span class="oc-chip" style="flex:1;text-align:center;">Scene_01</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_02</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_03</span></div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-cut="scene">✂ 1프레임 컷분할</button>
+                    <button class="oc-chip" type="button" data-cut="capcut">🎬 캡컷 바로 열기</button>
+                    <button class="oc-chip" type="button" data-cut="qr">📱 폰 QR 3초 전송</button>
+                    <button class="oc-chip" type="button" data-cut="gif">🎞 GIF/스틸샷 변환</button>
+                  </div>
                 </div>
+
+                <!-- 9: Interactive AI Script & Hook -->
                 <div class="demo-scene" data-scene="9">
-                  <div class="oc-card"><div style="font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:5px;">🧠 3초 훅 분석 결과</div><div style="font-size:12px;">첫 2초 시각 대비 + 질문형 훅 분석 완료 → 3종 쇼츠/릴스 대본 자동 생성</div></div>
-                  <div class="oc-row" style="gap:6px;"><span class="oc-chip blue" style="flex:1;text-align:center;">버전1: 정보형</span><span class="oc-chip" style="flex:1;text-align:center;">버전2: 반전형</span><span class="oc-chip" style="flex:1;text-align:center;">버전3: 스토리형</span></div>
+                  <div class="oc-card" id="aiScriptBox">
+                    <div style="font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:5px;">🧠 3초 훅 분석 · 정보형 대본</div>
+                    <div style="font-size:12px;">"아직도 확장 프로그램 6개 깔고 쓰세요? 단 90KB 하나로 끝내는 방법 알려드립니다."</div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-sc="info">버전1: 정보형</button>
+                    <button class="oc-chip" type="button" data-sc="twist">버전2: 반전형</button>
+                    <button class="oc-chip" type="button" data-sc="story">버전3: 스토리형</button>
+                  </div>
                 </div>
+
+                <!-- 10: Real AI Watermark Remover Before/After Video -->
                 <div class="demo-scene" data-scene="10">
                   <div class="d6-frame auto-scan" id="wmCompareBox">
                     <video id="wmVidBefore" class="d6-vid" src="./media/demo_wm_before.mp4" autoplay loop muted playsinline></video>
@@ -718,6 +839,143 @@
       tabs.forEach((tab, idx) => {
         tab.addEventListener("mouseenter", () => { userPinned = true; activate(idx); });
         tab.addEventListener("click", () => { userPinned = true; activate(idx); });
+      });
+
+      // 3) Interactive Sub-buttons inside all OneClip preview panels
+      function setSubActive(btn) {
+        const bar = btn.closest(".oc-btn-bar");
+        if (bar) bar.querySelectorAll(".oc-chip").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        userPinned = true;
+      }
+
+      // 0: Capture sub-buttons
+      const capCanvas = document.getElementById("capCanvas");
+      const capShape = document.getElementById("capShape");
+      const capPill = document.getElementById("capPill");
+      const capArrow = document.getElementById("capArrow");
+      const capToast = document.getElementById("capToast");
+      document.querySelectorAll("[data-cap]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.cap;
+          capCanvas.classList.toggle("transparent-bg", m === "png");
+          capArrow.classList.toggle("show", m === "arrow");
+          capToast.classList.toggle("show", m === "png");
+          capShape.className = "cap-shape";
+          if (m === "circle") { capShape.classList.add("bordered"); capShape.textContent = "🎨"; capPill.textContent = "○ 원형 캡처 · Shift 1:1 정원 스냅"; }
+          else if (m === "rect") { capShape.classList.add("rect", "bordered"); capShape.textContent = "🖼️"; capPill.textContent = "□ 사각 영역 캡처 · 자유 비율 / Shift 1:1"; }
+          else if (m === "border") { capShape.classList.add("bordered"); capShape.textContent = "✨"; capPill.textContent = "외곽선 4px + Apple 드롭 섀도우 자동 적용"; }
+          else if (m === "arrow") { capShape.classList.add("rect", "bordered"); capShape.textContent = "🖍️"; capPill.textContent = "인라인 화살표 · 펜 · 모자이크 · 텍스트 주석"; }
+          else if (m === "fullpage") { capShape.classList.add("fullpage"); capShape.innerHTML = "<span>상단 헤더</span><span>본문 자동 스크롤</span><span>하단 푸터까지 1장 PNG</span>"; capPill.textContent = "📜 전체 웹페이지 스크롤 캡처 (자동 이어붙이기)"; }
+          else if (m === "png") { capShape.classList.add("bordered"); capShape.textContent = "🎨"; capPill.textContent = "배경 완전 투명 PNG · 바로 붙여넣기 가능"; }
+        });
+      });
+
+      // 1: OCR sub-buttons
+      document.querySelectorAll("[data-ocr]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.ocr;
+          const src = document.getElementById("ocrSrcText");
+          const lbl = document.getElementById("ocrModeLbl");
+          const out = document.getElementById("ocrOutText");
+          if (m === "extract") { src.textContent = '"One-click 90KB studio for creators"'; lbl.textContent = "🔤 원문 텍스트 추출 완료"; out.textContent = "One-click 90KB studio for creators"; }
+          else if (m === "ko") { src.textContent = '"One-click 90KB studio for creators"'; lbl.textContent = "🇰🇷 한국어 1클릭 번역 완료 (복사됨 ✓)"; out.textContent = "크리에이터를 위한 90KB 원클릭 스튜디오"; }
+          else { src.textContent = '"简单三步养出上镜眼" (샤오홍슈 화면 캡처)'; lbl.textContent = "🇨🇳→🇰🇷 중국어 자동 인식 & 번역"; out.textContent = "간단한 3단계로 화면발 잘 받는 눈 만들기"; }
+        });
+      });
+
+      // 2: Recording sub-buttons
+      document.querySelectorAll("[data-rec]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.rec;
+          const b = document.getElementById("recBadge"), d = document.getElementById("recDesc");
+          if (m === "area") { b.textContent = "● REC 00:18 · 선택 영역 60fps MP4"; d.textContent = "지정한 영역만 깔끔하게 MP4로 로컬 PC에 즉시 저장합니다."; }
+          else if (m === "full") { b.textContent = "● REC 00:42 · 전체 모니터 1080p MP4"; d.textContent = "듀얼 모니터·전체 화면 강의를 워터마크 없이 녹화합니다."; }
+          else { b.textContent = "✓ 녹화 완료 · screen_rec.mp4 저장됨"; d.textContent = "H.264 자동 호환 처리 후 탐색기에서 바로 파일을 선택해 엽니다."; }
+        });
+      });
+
+      // 3: Ad Guard sub-buttons
+      document.querySelectorAll("[data-ad]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.ad, box = document.getElementById("adGuardBox");
+          if (m === "modal") box.innerHTML = '✓ Taboola "계속 읽어보세요" · Google Vignette · Dable 전면 모달을 0.1초 만에 자동 제거하고 <code>overflow: hidden</code> 스크롤 잠금을 해제합니다.';
+          else if (m === "popup") box.textContent = "✓ 영상 클릭 시 뜨는 광고 새 탭·팝언더를 0.1초 만에 자동 닫고 원래 보고 있던 탭으로 즉시 복귀합니다.";
+          else box.textContent = "✓ 국민·신한·토스·홈택스·유튜브 스튜디오·넷플릭스·티빙 등 68개 금융/인증/OTT 사이트에서는 자동 비활성화됩니다.";
+        });
+      });
+
+      // 4: Style & Minibar sub-buttons
+      document.querySelectorAll("[data-ui]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.ui, box = document.getElementById("styleModeBox");
+          if (m === "full") box.innerHTML = '<div style="font-size:12.5px;font-weight:700;margin-bottom:4px;">🎨 5가지 시그니처 테마 실시간 전환</div><div style="font-size:11.5px;color:var(--oc-muted);">뉴트럴 그레이(기본)·다크·블루·로즈·민트 스타일이 웹사이트와 앱 패널에 동일하게 적용됩니다.</div>';
+          else if (m === "mini") box.innerHTML = '<div style="font-size:11px;color:var(--oc-muted);margin-bottom:6px;">➖ 축소 시 화면 방해 0% 일자 미니 캡슐</div><div style="display:inline-flex;gap:8px;padding:6px 12px;border-radius:999px;background:var(--card-bg);border:1px solid var(--oc-border);font-size:12px;"><span>●</span><span>✂ ○/□</span><span>4K</span><span>⬇ 1클릭</span><span>📌</span></div>';
+          else box.innerHTML = '<div style="font-size:12.5px;font-weight:700;margin-bottom:4px;">🔄 모든 탭 &amp; 새 창 100% 영구 동기화</div><div style="font-size:11.5px;color:var(--oc-muted);">창 크기·위치·핀 고정·테마·캡처 스타일이 다른 탭이나 새 창을 열어도 그대로 유지됩니다.</div>';
+        });
+      });
+
+      // 5: Widget sub-buttons
+      document.querySelectorAll("[data-wid]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.wid, st = document.getElementById("widStage");
+          if (m === "clock") st.innerHTML = '<div class="wid-grid"><div class="wid-clock"><div class="dial"><div class="dial-h"></div><div class="dial-s"></div></div><span style="font-size:10.5px;color:var(--oc-muted);">아날로그 시계</span></div><div class="cal-mini"><div style="font-weight:800;font-size:10.5px;">DECEMBER · 12월</div><div class="cal-days"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="cal-today">9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div></div></div>';
+          else if (m === "timer") st.innerHTML = '<div class="oc-card" style="text-align:center;padding:18px;"><div style="font-size:28px;font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums;">24:59</div><div style="font-size:11.5px;color:var(--oc-muted);">⏱ 포모도로 집중 타이머 · 5/15/25/50분 프리셋</div></div>';
+          else if (m === "memo") st.innerHTML = '<div class="oc-card"><div class="oc-row" style="margin-bottom:6px;"><strong style="font-size:11.5px;">📝 영상 타임스탬프 메모</strong><span class="oc-chip active" style="font-size:10px;padding:2px 7px;">+ 01:24 삽입됨</span></div><div style="font-size:12px;">[01:24] 인트로 훅 전환 장면 참고 (클릭 시 해당 초로 이동)</div></div>';
+          else st.innerHTML = '<div class="oc-card" style="font-size:12px;"><div>☑ 썸네일 원형 캡처 완료</div><div>☐ 1프레임 컷분할 후 캡컷 업로드</div><div style="margin-top:6px;color:var(--accent);font-weight:700;">↗ iOS 공유 시트로 메모·할일 1클릭 내보내기</div></div>';
+        });
+      });
+
+      // 6: Download sub-buttons
+      document.querySelectorAll("[data-dl]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.dl, q = document.getElementById("dlQualLbl"), e = document.getElementById("dlEngineLbl");
+          if (m === "4k") { q.textContent = "4K (2160p)"; e.textContent = "⚡ 8분할 병렬 저장 · H.264/AAC 자동 호환"; }
+          else if (m === "1080") { q.textContent = "1080p 추천"; e.textContent = "⚡ HLS 16병렬 고속 저장 · 편집기 최적화"; }
+          else if (m === "mp3") { q.textContent = "MP3 320kbps"; e.textContent = "🎵 영상에서 고음질 오디오(MP3)만 즉시 추출"; }
+          else { q.textContent = "호버 ON"; e.textContent = "👆 재생 중인 영상 좌측 상단 호버 버튼 1클릭 저장"; }
+        });
+      });
+
+      // 7: Trim & Batch sub-buttons
+      document.querySelectorAll("[data-tr]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.tr, st = document.getElementById("trimStage");
+          if (m === "trim") st.innerHTML = '<div class="oc-row" style="font-size:11.5px;font-weight:700;margin-bottom:8px;"><span>📐 캡컷식 구간 클립 트림</span><span style="color:var(--accent);">00:12 ~ 00:27 (15초만 저장)</span></div><div style="height:14px;border-radius:8px;background:rgba(127,127,127,0.2);position:relative;overflow:hidden;"><div style="position:absolute;left:22%;width:36%;top:0;bottom:0;background:var(--accent);border:2px solid #fff;border-radius:6px;"></div></div>';
+          else if (m === "batch") st.innerHTML = '<div style="font-size:12px;font-weight:700;margin-bottom:5px;">📦 일괄(Batch) 다운로드 큐 (5개 동시 등록)</div><div style="font-size:11.5px;color:var(--oc-muted);">URL 여러 줄을 붙여넣으면 순서대로 자동 고속 저장됩니다.</div>';
+          else st.innerHTML = '<div style="font-size:12px;font-weight:700;margin-bottom:5px;">▶ 중단 시 자동 이어받기 (Resume)</div><div style="font-size:11.5px;color:var(--oc-muted);">네트워크가 끊겨도 완료된 항목을 기억해 실패 건만 이어서 받습니다.</div>';
+        });
+      });
+
+      // 8: Cut + CapCut + QR sub-buttons
+      document.querySelectorAll("[data-cut]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.cut, st = document.getElementById("cutStage");
+          if (m === "scene") st.innerHTML = '<div style="font-size:12px;font-weight:700;margin-bottom:7px;">🎬 1프레임 칼컷 분리 완료 (_scenes/ · 3개 클립)</div><div class="oc-row" style="gap:6px;"><span class="oc-chip" style="flex:1;text-align:center;">Scene_01</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_02</span><span class="oc-chip" style="flex:1;text-align:center;">Scene_03</span></div>';
+          else if (m === "capcut") st.innerHTML = '<div style="font-size:12px;font-weight:700;margin-bottom:4px;">🎬 캡컷(CapCut) PC 앱 바로 열기</div><div style="font-size:11.5px;color:var(--oc-muted);">다운받은 영상·컷분할 폴더를 클릭 한 번으로 캡컷 편집 준비 상태로 엽니다.</div>';
+          else if (m === "qr") st.innerHTML = '<div style="font-size:12px;font-weight:700;margin-bottom:4px;">📱 같은 Wi-Fi 폰으로 QR 3초 직전송</div><div style="font-size:11.5px;color:var(--oc-muted);">외부 클라우드·카톡 거치지 않고 로컬 LAN으로 아이폰/갤럭시 사진첩에 직접 전송합니다.</div>';
+          else st.innerHTML = '<div style="font-size:12px;font-weight:700;margin-bottom:4px;">🎞 GIF · MP3 · 핵심 스틸샷 JPG 1클릭 변환</div><div style="font-size:11.5px;color:var(--oc-muted);">저장된 영상에서 블로그용 GIF, 오디오 MP3, 고화질 썸네일 JPG를 즉시 뽑습니다.</div>';
+        });
+      });
+
+      // 9: AI Script sub-buttons
+      document.querySelectorAll("[data-sc]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setSubActive(btn);
+          const m = btn.dataset.sc, box = document.getElementById("aiScriptBox");
+          if (m === "info") box.innerHTML = '<div style="font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:5px;">🧠 3초 훅 분석 · 버전1 (정보형 대본)</div><div style="font-size:12px;">"아직도 확장 프로그램 6개 깔고 쓰세요? 단 90KB 하나로 끝내는 방법 알려드립니다."</div>';
+          else if (m === "twist") box.innerHTML = '<div style="font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:5px;">🧠 3초 훅 분석 · 버전2 (반전형 대본)</div><div style="font-size:12px;">"크롬이 느려진 진짜 이유, 컴퓨터 탓이 아니었습니다. 무거운 확장 6개를 이것 1개로 바꿔보세요."</div>';
+          else box.innerHTML = '<div style="font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:5px;">🧠 3초 훅 분석 · 버전3 (스토리형 대본)</div><div style="font-size:12px;">"매일 캡처하고 컷 따고 워터마크 지우다 2시간 날리던 제가, 이제는 10초 만에 끝냅니다."</div>';
+        });
       });
 
       const cmpBox = document.getElementById("wmCompareBox");
