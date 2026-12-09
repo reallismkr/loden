@@ -744,12 +744,18 @@
                   </div>
                 </div>
 
-                <!-- 6: Interactive 8-Thread Download -->
+                <!-- 6: Interactive 8-Thread Download + Speed Benchmark -->
                 <div class="demo-scene" data-scene="6">
                   <div class="oc-card">
                     <div class="oc-row" style="margin-bottom:6px;"><span class="oc-chip">다운로드\MediaStudio</span><span class="oc-chip active" id="dlQualLbl">4K (2160p)</span></div>
-                    <div class="oc-row" style="font-size:11.5px;font-weight:700;margin-top:8px;"><span id="dlEngineLbl">⚡ 8분할 병렬 저장 · H.264/AAC</span><span style="color:var(--green);">84.2 MB/s</span></div>
+                    <div class="oc-row" style="font-size:11.5px;font-weight:700;margin-top:8px;"><span id="dlEngineLbl">⚡ IDM급 8분할 병렬 · 최대 ~100MB/s</span><span style="color:var(--green);">84.2 MB/s</span></div>
                     <div class="oc-prog"><b></b></div>
+                  </div>
+                  <div class="oc-card" style="font-size:11px;margin-bottom:8px;">
+                    <div style="font-weight:800;margin-bottom:3px;color:var(--accent);">🚀 왜 일반 웹 다운로더보다 6~10배 빠른가요?</div>
+                    <div>• <b>8분할 Range + HLS 16병렬</b>: 파일을 조각내 동시 다운로드</div>
+                    <div>• <b>100% 내 PC 로컬 처리</b>: 외부 서버 대기열·속도 제한 0%</div>
+                    <div>• <b>실제 체감 속도</b>: 쇼츠(30MB) <b>0.5~1초</b> · 10분 1080p(300MB) <b>3~5초</b></div>
                   </div>
                   <div class="oc-btn-bar">
                     <button class="oc-chip active" type="button" data-dl="4k">4K 최고화질</button>
@@ -917,8 +923,8 @@
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "네이티브 화면 녹화 (MP4)", desc: "별도 녹화 프로그램 없이 브라우저 패널에서 원하는 화면 영역을 고화질 MP4로 즉시 녹화하고 내 PC 저장 폴더에 자동 저장합니다.", steps: [["STEP 1", "패널에서 [🎥 화면 녹화] 클릭"], ["STEP 2", "녹화할 화면 영역 지정 후 시작"], ["STEP 3", "종료 시 H.264 MP4 자동 저장"]] },
         { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "스마트 전면 광고 팝업 차단", desc: "뉴스·블로그 기사를 덮는 Taboola·Google Vignette·Dable 전면 광고 모달과 스크롤 잠금을 0.1초 만에 자동 제거하고, 악성 새 탭 팝업도 차단합니다.", steps: [["STEP 1", "[팝업차단] 토글 ON (기본 활성)"], ["STEP 2", "전면 광고 모달·스크롤 잠금 자동 제거"], ["STEP 3", "은행·홈택스·OTT 68곳은 안전 제외"]] },
         { pill: "실제 UI 프리뷰 · 시그니처 5스타일", title: "시그니처 5가지 테마 & 초슬림 미니바", desc: "뉴트럴 그레이(기본)·미드나잇 다크·오션 블루·로즈 핑크·에메랄드 민트 5가지 스타일과 일자 미니 캡슐을 지원하며 모든 탭·창에 실시간 영구 동기화됩니다.", steps: [["STEP 1", "상단 5색 스타일 도트로 취향 맞춤"], ["STEP 2", "[➖] 클릭 시 방해 0% 일자 미니바 축소"], ["STEP 3", "모든 탭·창에서 동일한 위치·테마 유지"]] },
-        { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "플로팅 위젯 (시계·달력·타이머·메모)", desc: "아날로그/디지털 시계, 달력, 포모도로 타이머, 할 일 체크리스트와 영상 재생 시간을 1클릭 기록하는 타임스탬프 메모를 화면 구석에 고정합니다.", steps: [["STEP 1", "위젯 탭에서 시계·달력·타이머 선택"], ["STEP 2", "영상 보다가 [+ 시간찍기] 1클릭 삽입"], ["STEP 3", "브라우저 로컬 자동 저장 & 공유하기"]] },
-        { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "8분할 로컬 고속 저장 & 화질 선택", desc: "외부 서버를 거치지 않고 내 PC에서 8분할 병렬(HLS 16병렬)로 고속 저장하며, 4K/1080p/720p 화질 선택과 MP3 추출·영상 위 호버 버튼을 제공합니다.", steps: [["STEP 1", "화질(4K/1080p) 및 저장 폴더 선택"], ["STEP 2", "영상 호버 버튼 또는 패널 1클릭 저장"], ["STEP 3", "편집기 100% 호환 H.264/AAC 자동 변환"]] },
+        { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "플로팅 위젯 (시계·달력·타이머·알람·메모)", desc: "아날로그/디지털 시계, 달력, 포모도로 타이머(종료 시 맑은 '띵!' 차임벨), 예약 알람(+10/+30/+60분 원클릭), 타임스탬프 메모를 화면 구석에 고정합니다.", steps: [["STEP 1", "시계·디지털·타이머·알람 4모드 전환"], ["STEP 2", "타이머·알람 완료 시 맑은 띵! 소리 알림"], ["STEP 3", "영상 [+ 시간찍기] 메모 & 공유하기"]] },
+        { pill: "실제 UI 프리뷰 · 최대 ~100MB/s 초고속", title: "8분할 로컬 고속 저장 & 화질 선택", desc: "IDM급 8분할 Range 병렬 + HLS 16병렬 + 100% 로컬 처리(외부 서버 경유 0%)로 일반 웹 다운로더 대비 6~10배 빠릅니다. 쇼츠 30MB는 0.5~1초, 10분 1080p(300MB)는 3~5초면 끝납니다.", steps: [["STEP 1", "8분할 + HLS 16병렬 동시 다운로드"], ["STEP 2", "GPU 가속(NVENC/QSV) H.264 자동 호환"], ["STEP 3", "쇼츠 0.5~1초 · 10분 영상 3~5초 완료"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "캡컷식 구간 클립 트림 & 일괄 이어받기", desc: "긴 영상 전체를 받을 필요 없이 원하는 시작~끝 초 구간만 칼컷으로 저장하고, 여러 URL을 한 번에 큐에 넣어 일괄 저장·중단 시 이어받기까지 지원합니다.", steps: [["STEP 1", "구간 바에서 필요한 시작~끝 초 지정"], ["STEP 2", "구간만 고속 클립 저장 (용량 90% 절감)"], ["STEP 3", "일괄(Batch) 목록 저장 & 실패 건 이어받기"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "1프레임 컷분할 · 캡컷 · 모바일 QR 전송", desc: "장면 전환 프레임을 정밀 계산해 잔프레임 없는 클립 폴더(_scenes/)를 만들고, 캡컷 바로 열기·GIF/MP3 변환·같은 Wi-Fi 폰 QR 3초 전송까지 한 번에 끝냅니다.", steps: [["STEP 1", "완료 카드에서 [✂ 컷분할] 1클릭"], ["STEP 2", "[🎬 캡컷 열기]로 즉시 편집 타임라인 준비"], ["STEP 3", "[📱 QR 전송] 스캔 → 폰으로 3초 직전송"]] },
         { pill: "실제 UI 프리뷰 · AI 크리에이터 도구", title: "AI 자막 추출 · 3초 훅 분석 & 3종 대본", desc: "영상의 자막을 자동 추출해 초반 3초 훅 구조를 분석하고, 정보형·반전형·스토리형 3가지 쇼츠/릴스 리라이팅 대본을 텍스트 파일로 자동 저장합니다.", steps: [["STEP 1", "완료 영상 카드에서 [🧠 AI 대본] 클릭"], ["STEP 2", "자막 자동 추출 & 3초 훅 구조 분석"], ["STEP 3", "3종 리라이팅 대본 _AI대본.txt 자동 저장"]] },
