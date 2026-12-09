@@ -14,8 +14,20 @@
     { code: "ar",    label: "العربية",  short: "AR",   dir: "rtl" },
   ];
   const LANG_MAP = Object.fromEntries(LANGS.map((l) => [l.code, l]));
-  const KO_RE = /[가-힣]/;
+  const KO_RE = /[가-힣₩]/;
   const ATTRS = ["placeholder", "title", "aria-label", "alt"];
+
+  // Localized SaaS pricing map (keeps ~21% savings ratio on 500-pack across all 9 locales)
+  const PRICE_MAP = {
+    en:      { "₩0": "$0",      "₩14,900": "$9.99",    "₩9,900": "$6.99",    "₩39,000": "$27.49" },
+    ja:      { "₩0": "¥0",      "₩14,900": "¥1,580",   "₩9,900": "¥1,080",   "₩39,000": "¥4,280" },
+    es:      { "₩0": "$0",      "₩14,900": "$9.99",    "₩9,900": "$6.99",    "₩39,000": "$27.49" },
+    "zh-TW": { "₩0": "NT$0",    "₩14,900": "NT$349",   "₩9,900": "NT$229",   "₩39,000": "NT$899" },
+    pt:      { "₩0": "R$ 0",    "₩14,900": "R$ 49,90", "₩9,900": "R$ 34,90", "₩39,000": "R$ 137,90" },
+    de:      { "₩0": "0 €",     "₩14,900": "9,99 €",   "₩9,900": "6,99 €",   "₩39,000": "27,49 €" },
+    th:      { "₩0": "฿0",      "₩14,900": "฿349",     "₩9,900": "฿249",     "₩39,000": "฿980" },
+    ar:      { "₩0": "$0",      "₩14,900": "$9.99",    "₩9,900": "$6.99",    "₩39,000": "$27.49" },
+  };
 
   // Dynamic template translations for guide.html search status
   const SEARCH_PATTERNS = {
@@ -109,7 +121,9 @@
     const key = normStr(orig);
     if (!key) return orig;
 
-    let translated = dict && Object.prototype.hasOwnProperty.call(dict, key) ? dict[key] : null;
+    let translated =
+      (PRICE_MAP[lang] && Object.prototype.hasOwnProperty.call(PRICE_MAP[lang], key) ? PRICE_MAP[lang][key] : null) ||
+      (dict && Object.prototype.hasOwnProperty.call(dict, key) ? dict[key] : null);
 
     if (!translated && lang !== "ko") {
       const fm = key.match(SEARCH_PATTERNS.found.re);
@@ -388,7 +402,9 @@
         font-family: "Segoe UI", Tahoma, Arial, "Pretendard Variable", sans-serif;
       }
       html[dir="rtl"] code,
-      html[dir="rtl"] pre {
+      html[dir="rtl"] pre,
+      html[dir="rtl"] .price-num,
+      html[dir="rtl"] .pack-price strong {
         direction: ltr;
         unicode-bidi: isolate;
       }
