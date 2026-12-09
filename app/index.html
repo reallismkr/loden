@@ -319,30 +319,97 @@
     .oc-chip:hover { border-color: var(--accent); transform: translateY(-1px); }
     .oc-chip.blue, .oc-chip.active { background: var(--accent); color: #fff; border-color: transparent; box-shadow: 0 3px 10px var(--accent-glow); }
     .oc-btn-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .cap-canvas {
+      height: 196px; border-radius: 13px; position: relative; overflow: hidden;
+      background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid var(--oc-border);
+      margin-bottom: 9px; padding: 36px 14px 44px;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.25s ease, padding 0.2s ease;
+    }
     .cap-canvas.transparent-bg {
-      background-image: linear-gradient(45deg, #334155 25%, transparent 25%), linear-gradient(-45deg, #334155 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #334155 75%), linear-gradient(-45deg, transparent 75%, #334155 75%);
-      background-size: 16px 16px; background-position: 0 0, 0 8px, 8px -8px, -8px 0px; background-color: #1e293b;
+      background-image: linear-gradient(45deg, #cbd5e1 25%, transparent 25%), linear-gradient(-45deg, #cbd5e1 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #cbd5e1 75%), linear-gradient(-45deg, transparent 75%, #cbd5e1 75%);
+      background-size: 14px 14px; background-position: 0 0, 0 7px, 7px -7px, -7px 0px; background-color: #f1f5f9;
     }
-    .cap-shape {
-      position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
-      width: 112px; height: 112px; border-radius: 50%;
-      background: linear-gradient(135deg, #38bdf8, #6366f1);
-      border: 2px dashed rgba(255,255,255,0.85);
-      display: grid; place-items: center; font-size: 34px; transition: all 0.25s ease;
+    .cap-canvas.bg-aurora { background: linear-gradient(135deg, #7c3aed, #ec4899, #f59e0b); }
+    .cap-canvas.bg-ocean { background: linear-gradient(135deg, #38bdf8, #2563eb, #1e3a8a); }
+    .cap-canvas.bg-mint { background: linear-gradient(135deg, #34d399, #14b8a6, #0ea5e9); }
+    .cap-canvas.bg-sunset { background: linear-gradient(135deg, #f97316, #ec4899, #eab308); }
+    .cap-canvas.bg-titanium { background: linear-gradient(135deg, #334155, #0f172a); }
+    .cap-pill {
+      position: absolute; top: 8px; left: 10px; right: 10px; z-index: 4;
+      font-size: 10.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+      background: rgba(15,23,42,0.88); color: #93c5fd; width: fit-content; max-width: calc(100% - 20px);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
-    .cap-shape.rect { width: 158px; height: 98px; border-radius: 12px; }
-    .cap-shape.bordered { border: 4px solid #ffffff; box-shadow: 0 14px 32px rgba(0,0,0,0.65); }
-    .cap-shape.fullpage { width: 110px; height: 146px; border-radius: 8px; background: linear-gradient(180deg, #334155 0%, #1e293b 50%, #0f172a 100%); font-size: 12px; color: #e2e8f0; flex-direction: column; display: flex; justify-content: space-around; padding: 8px; }
-    .cap-arrow {
-      position: absolute; right: 56px; top: 34px; font-size: 28px; color: #f43f5e; font-weight: 900;
-      text-shadow: 0 3px 10px rgba(0,0,0,0.6); display: none;
+    /* Authentic LIVE PREVIEW news capture card (matches real Capture Studio UI 100%) */
+    .cap-preview-card {
+      position: relative; background: #ffffff; color: #0f172a;
+      padding: 12px 16px; border-radius: 10px;
+      border: 4px solid #0f172a; box-shadow: 0 10px 24px rgba(0,0,0,0.32);
+      width: 240px; text-align: left; transition: all 0.2s ease;
     }
-    .cap-arrow.show { display: block; }
-    .cap-toast {
-      position: absolute; bottom: 10px; right: 10px; font-size: 10.5px; font-weight: 700;
-      padding: 4px 10px; border-radius: 999px; background: rgba(16,185,129,0.9); color: #fff; display: none;
+    .cap-preview-card.circle-mode {
+      width: 110px; height: 110px; border-radius: 50%; padding: 0;
+      display: grid; place-items: center; text-align: center;
+      background: linear-gradient(135deg, #38bdf8, #6366f1); color: #fff;
     }
-    .cap-toast.show { display: block; }
+    .cap-preview-card.fullpage-mode {
+      width: 175px; height: 112px; padding: 8px 10px; overflow: hidden;
+      display: flex; flex-direction: column; justify-content: space-between; font-size: 10.5px;
+    }
+    .cap-preview-card.pinned-mode {
+      transform: rotate(-1.5deg) scale(1.03);
+      box-shadow: 0 16px 34px rgba(37,99,235,0.45);
+    }
+    .cap-hl { background: transparent; border-radius: 3px; padding: 0 2px; transition: background 0.18s ease; }
+    .cap-hl.yellow { background: rgba(250, 204, 21, 0.72); }
+    .cap-hl.pink { background: rgba(244, 114, 182, 0.58); }
+    .cap-hl.mint { background: rgba(52, 211, 153, 0.62); }
+    .cap-blur-txt { transition: filter 0.18s ease; }
+    .cap-blur-txt.blurred { filter: blur(4.5px); user-select: none; }
+    .cap-arrow-svg { position: absolute; right: -26px; top: -12px; font-size: 26px; color: #ef4444; font-weight: 900; display: none; text-shadow: 0 2px 8px rgba(0,0,0,0.45); }
+    .cap-arrow-svg.show { display: block; }
+    .cap-pin-tag { position: absolute; top: -11px; right: -8px; background: #2563eb; color: #fff; font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 999px; display: none; box-shadow: 0 3px 10px rgba(0,0,0,0.35); }
+    .cap-pin-tag.show { display: inline-block; }
+
+    /* Authentic Dark Glass Inline Editor Toolbar (matches screenshot 4 100%) */
+    .inline-tb {
+      position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); z-index: 5;
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px 6px;
+      border-radius: 12px; background: rgba(17, 24, 39, 0.92);
+      border: 1px solid rgba(255,255,255,0.16); box-shadow: 0 8px 22px rgba(0,0,0,0.45);
+      white-space: nowrap;
+    }
+    .itb-btn {
+      border: none; border-radius: 7px; padding: 4px 7px; font-size: 10.5px; font-weight: 700;
+      background: rgba(255,255,255,0.1); color: #f8fafc; cursor: pointer; font-family: inherit;
+    }
+    .itb-btn:hover { background: rgba(255,255,255,0.22); }
+    .itb-btn.active { background: #3b82f6; color: #fff; }
+    .itb-btn.save { background: #22c55e; color: #fff; }
+    .itb-btn.close { background: #ef4444; color: #fff; }
+    .hl-dots { display: none; align-items: center; gap: 4px; margin-left: 2px; padding-left: 4px; border-left: 1px solid rgba(255,255,255,0.18); }
+    .hl-dots.show { display: inline-flex; }
+    .hl-dot { width: 11px; height: 11px; border-radius: 50%; cursor: pointer; border: 1.5px solid #fff; }
+
+    /* Real Capture Studio Settings Sub-Panel (Backgrounds & Sliders) */
+    .cap-sub-panel {
+      margin-top: 8px; padding: 9px 10px; border-radius: 11px;
+      background: var(--oc-surface); border: 1px solid var(--oc-border);
+      display: none; font-size: 11px;
+    }
+    .cap-sub-panel.show { display: block; }
+    .sns-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; margin-top: 6px; }
+    .sns-item {
+      border: 1.5px solid var(--oc-border); border-radius: 8px; padding: 4px 2px;
+      text-align: center; cursor: pointer; background: var(--card-bg); font-size: 9.5px; font-weight: 700; color: var(--oc-text);
+    }
+    .sns-item.active { border-color: var(--accent); }
+    .sns-swatch { height: 18px; border-radius: 5px; margin-bottom: 3px; }
+    .slider-row { display: flex; align-items: center; gap: 8px; margin-top: 5px; }
+    .slider-row label { width: 68px; font-size: 10.5px; font-weight: 700; color: var(--oc-text); }
+    .slider-row input[type=range] { flex: 1; accent-color: var(--accent); }
+    .slider-row span { width: 32px; text-align: right; font-size: 10.5px; font-weight: 800; color: var(--accent); }
     .oc-switch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
     .oc-sw { display: flex; align-items: center; justify-content: space-between; font-size: 10.5px; padding: 5px 8px; border-radius: 9px; background: rgba(127,127,127,0.08); border: 1px solid var(--oc-border); }
     .oc-sw i { width: 22px; height: 12px; border-radius: 999px; background: #22c55e; position: relative; display: inline-block; }
@@ -509,7 +576,7 @@
 
       <div class="showcase">
         <div class="feat-list" id="featList">
-          <button class="feat-tab active" data-feat="0" type="button"><span class="feat-ico">✂️</span><div class="feat-meta"><h3>원형·사각 캡처 &amp; 인라인 편집 <span class="badge-tag">단독</span></h3><p>Shift 1:1 정원 · 투명 PNG · 제한 탭 네이티브 캡처</p></div></button>
+          <button class="feat-tab active" data-feat="0" type="button"><span class="feat-ico">✂️</span><div class="feat-meta"><h3>캡처 스튜디오 (원형·편집·SNS배경·핀고정) <span class="badge-tag">단독</span></h3><p>형광펜 3색 · 블러 · 화살표 · 화면 핀고정 · 그라데이션 6종 · 스크롤 캡처</p></div></button>
           <button class="feat-tab" data-feat="1" type="button"><span class="feat-ico">🔤</span><div class="feat-meta"><h3>캡처 OCR 글자 추출 &amp; 1클릭 번역</h3><p>이미지 속 한·중·일·영 텍스트 복사 &amp; 한국어 즉시 번역</p></div></button>
           <button class="feat-tab" data-feat="2" type="button"><span class="feat-ico">🎥</span><div class="feat-meta"><h3>네이티브 화면 녹화 (MP4)</h3><p>원하는 영역·화면을 1클릭 고화질 MP4로 즉시 녹화</p></div></button>
           <button class="feat-tab" data-feat="3" type="button"><span class="feat-ico">🛡️</span><div class="feat-meta"><h3>스마트 전면 광고 팝업 차단 <span class="badge-tag">단독</span></h3><p>기사 덮는 전면 모달 제거 · 스크롤 잠금 즉시 해제</p></div></button>
@@ -546,21 +613,62 @@
               </div>
 
               <div class="oc-body">
-                <!-- 0: Interactive Capture -->
+                <!-- 0: Authentic Capture Studio (100% real UI: Inline Toolbar + SNS Gradients + Border/Shadow Sliders + Pin) -->
                 <div class="demo-scene active" data-scene="0">
-                  <div class="cap-canvas" id="capCanvas">
-                    <span class="cap-pill" id="capPill">○ 원형 캡처 · Shift 누르면 1:1 정원 스냅</span>
-                    <div class="cap-shape bordered" id="capShape">🎨</div>
-                    <div class="cap-arrow" id="capArrow">↙</div>
-                    <div class="cap-toast" id="capToast">투명 PNG 클립보드 복사 완료 ✓</div>
+                  <div class="cap-canvas bg-aurora" id="capCanvas">
+                    <span class="cap-pill" id="capPill">LIVE PREVIEW · 실제 캡처 스튜디오 UI 체험 (하단 툴바 직접 클릭!)</span>
+                    <div class="cap-preview-card" id="capCard">
+                      <span class="cap-pin-tag" id="capPinTag">📌 화면 핀고정 중</span>
+                      <span class="cap-arrow-svg" id="capArrowSvg">↙</span>
+                      <div id="capCardInner">
+                        <div style="font-size:10px;font-weight:800;color:#2563eb;margin-bottom:2px;">LIVE PREVIEW</div>
+                        <div style="font-size:13.5px;font-weight:800;margin-bottom:3px;"><span class="cap-hl yellow" id="capHlSpan">뉴스 제목 캡처 미리보기</span></div>
+                        <div style="font-size:10.5px;color:#64748b;" class="cap-blur-txt" id="capBlurSpan">개인정보·계좌번호 1클릭 블러 처리</div>
+                      </div>
+                    </div>
+
+                    <!-- Authentic Inline Capture Toolbar (Screenshot 4 exact replica) -->
+                    <div class="inline-tb">
+                      <button class="itb-btn active" type="button" data-itb="hl">형광펜</button>
+                      <span class="hl-dots show" id="hlDots">
+                        <span class="hl-dot" style="background:#facc15" data-hlc="yellow" title="노랑"></span>
+                        <span class="hl-dot" style="background:#f472b6" data-hlc="pink" title="핑크"></span>
+                        <span class="hl-dot" style="background:#34d399" data-hlc="mint" title="민트"></span>
+                      </span>
+                      <button class="itb-btn" type="button" data-itb="blur">블러</button>
+                      <button class="itb-btn" type="button" data-itb="arrow">화살표</button>
+                      <button class="itb-btn" type="button" data-itb="pin">📌 핀고정</button>
+                      <button class="itb-btn save" type="button" data-itb="save">✓ 저장</button>
+                    </div>
                   </div>
-                  <div class="oc-btn-bar" data-sub-group="cap">
-                    <button class="oc-chip active" type="button" data-cap="circle">○ 원형 캡처</button>
-                    <button class="oc-chip" type="button" data-cap="rect">□ 사각 캡처</button>
-                    <button class="oc-chip" type="button" data-cap="border">테두리·그림자</button>
-                    <button class="oc-chip" type="button" data-cap="arrow">↗ 화살표·편집</button>
+
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-cap="rect">□ 사각·편집</button>
+                    <button class="oc-chip" type="button" data-cap="circle">○ 원형 (Shift 1:1)</button>
+                    <button class="oc-chip" type="button" data-cap="bg">🎨 SNS 배경·카드</button>
+                    <button class="oc-chip" type="button" data-cap="border">⚙ 테두리·그림자</button>
                     <button class="oc-chip" type="button" data-cap="fullpage">📜 전체 스크롤 PNG</button>
-                    <button class="oc-chip" type="button" data-cap="png">투명 PNG 복사</button>
+                    <button class="oc-chip" type="button" data-cap="delay">⏱ 3초 딜레이</button>
+                  </div>
+
+                  <!-- Real SNS Background Picker (Screenshot 2 replica) -->
+                  <div class="cap-sub-panel" id="capBgPanel">
+                    <div style="font-weight:800;">SNS 감성 그라데이션 배경 (클릭해 적용)</div>
+                    <div class="sns-grid">
+                      <div class="sns-item" data-sns="transparent-bg"><div class="sns-swatch" style="background:repeating-conic-gradient(#cbd5e1 0% 25%,#fff 0% 50%) 50%/8px 8px"></div>없음</div>
+                      <div class="sns-item active" data-sns="bg-aurora"><div class="sns-swatch" style="background:linear-gradient(135deg,#7c3aed,#ec4899,#f59e0b)"></div>오로라</div>
+                      <div class="sns-item" data-sns="bg-ocean"><div class="sns-swatch" style="background:linear-gradient(135deg,#38bdf8,#2563eb,#1e3a8a)"></div>오션</div>
+                      <div class="sns-item" data-sns="bg-mint"><div class="sns-swatch" style="background:linear-gradient(135deg,#34d399,#14b8a6,#0ea5e9)"></div>민트</div>
+                      <div class="sns-item" data-sns="bg-sunset"><div class="sns-swatch" style="background:linear-gradient(135deg,#f97316,#ec4899,#eab308)"></div>선셋</div>
+                      <div class="sns-item" data-sns="bg-titanium"><div class="sns-swatch" style="background:linear-gradient(135deg,#334155,#0f172a)"></div>티타늄</div>
+                    </div>
+                  </div>
+
+                  <!-- Real Border & Shadow Live Sliders (Screenshot 3 replica) -->
+                  <div class="cap-sub-panel" id="capBorderPanel">
+                    <div class="slider-row"><label>테두리 획</label><input id="slBorderW" type="range" min="0" max="10" value="4" /><span id="valBorderW">4px</span></div>
+                    <div class="slider-row"><label>모서리 둥글기</label><input id="slRadius" type="range" min="0" max="24" value="10" /><span id="valRadius">10px</span></div>
+                    <div class="slider-row"><label>그림자 강도</label><input id="slShadow" type="range" min="0" max="40" value="24" /><span id="valShadow">24px</span></div>
                   </div>
                 </div>
 
@@ -849,28 +957,110 @@
         userPinned = true;
       }
 
-      // 0: Capture sub-buttons
+      // 0: Authentic Capture Studio interactive controls (Inline Toolbar + SNS Gradients + Sliders + Pin)
       const capCanvas = document.getElementById("capCanvas");
-      const capShape = document.getElementById("capShape");
+      const capCard = document.getElementById("capCard");
+      const capCardInner = document.getElementById("capCardInner");
       const capPill = document.getElementById("capPill");
-      const capArrow = document.getElementById("capArrow");
-      const capToast = document.getElementById("capToast");
+      const capHlSpan = document.getElementById("capHlSpan");
+      const capBlurSpan = document.getElementById("capBlurSpan");
+      const capArrowSvg = document.getElementById("capArrowSvg");
+      const capPinTag = document.getElementById("capPinTag");
+      const hlDots = document.getElementById("hlDots");
+      const capBgPanel = document.getElementById("capBgPanel");
+      const capBorderPanel = document.getElementById("capBorderPanel");
+      const defaultCardHTML = capCardInner.innerHTML;
+
+      // Inline dark toolbar buttons (형광펜 / 블러 / 화살표 / 핀고정 / 저장)
+      document.querySelectorAll("[data-itb]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          userPinned = true;
+          const act = btn.dataset.itb;
+          if (act === "hl") {
+            btn.classList.toggle("active");
+            const on = btn.classList.contains("active");
+            hlDots.classList.toggle("show", on);
+            const sp = document.getElementById("capHlSpan");
+            if (sp) sp.className = on ? "cap-hl yellow" : "cap-hl";
+            capPill.textContent = on ? "🖍️ 형광펜 ON · 노랑/핑크/민트 3색 지원" : "형광펜 OFF";
+          } else if (act === "blur") {
+            btn.classList.toggle("active");
+            const on = btn.classList.contains("active");
+            const sp = document.getElementById("capBlurSpan");
+            if (sp) sp.classList.toggle("blurred", on);
+            capPill.textContent = on ? "💧 블러 적용됨 · 개인정보/계좌번호 안전 가림" : "블러 해제됨";
+          } else if (act === "arrow") {
+            btn.classList.toggle("active");
+            capArrowSvg.classList.toggle("show", btn.classList.contains("active"));
+            capPill.textContent = "↗ 화살표 주석 추가 · 원하는 위치 강조";
+          } else if (act === "pin") {
+            btn.classList.toggle("active");
+            const on = btn.classList.contains("active");
+            capCard.classList.toggle("pinned-mode", on);
+            capPinTag.classList.toggle("show", on);
+            capPill.textContent = on ? "📌 화면 핀고정 ON · 다른 창 위에도 스티커처럼 고정!" : "핀고정 해제됨";
+          } else if (act === "save") {
+            capPill.textContent = "✓ PNG 저장 + 클립보드 자동 복사 완료!";
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-hlc]").forEach((dot) => {
+        dot.addEventListener("click", () => {
+          const sp = document.getElementById("capHlSpan");
+          if (sp) sp.className = "cap-hl " + dot.dataset.hlc;
+        });
+      });
+
+      // Capture mode chips
       document.querySelectorAll("[data-cap]").forEach((btn) => {
         btn.addEventListener("click", () => {
           setSubActive(btn);
           const m = btn.dataset.cap;
-          capCanvas.classList.toggle("transparent-bg", m === "png");
-          capArrow.classList.toggle("show", m === "arrow");
-          capToast.classList.toggle("show", m === "png");
-          capShape.className = "cap-shape";
-          if (m === "circle") { capShape.classList.add("bordered"); capShape.textContent = "🎨"; capPill.textContent = "○ 원형 캡처 · Shift 1:1 정원 스냅"; }
-          else if (m === "rect") { capShape.classList.add("rect", "bordered"); capShape.textContent = "🖼️"; capPill.textContent = "□ 사각 영역 캡처 · 자유 비율 / Shift 1:1"; }
-          else if (m === "border") { capShape.classList.add("bordered"); capShape.textContent = "✨"; capPill.textContent = "외곽선 4px + Apple 드롭 섀도우 자동 적용"; }
-          else if (m === "arrow") { capShape.classList.add("rect", "bordered"); capShape.textContent = "🖍️"; capPill.textContent = "인라인 화살표 · 펜 · 모자이크 · 텍스트 주석"; }
-          else if (m === "fullpage") { capShape.classList.add("fullpage"); capShape.innerHTML = "<span>상단 헤더</span><span>본문 자동 스크롤</span><span>하단 푸터까지 1장 PNG</span>"; capPill.textContent = "📜 전체 웹페이지 스크롤 캡처 (자동 이어붙이기)"; }
-          else if (m === "png") { capShape.classList.add("bordered"); capShape.textContent = "🎨"; capPill.textContent = "배경 완전 투명 PNG · 바로 붙여넣기 가능"; }
+          capBgPanel.classList.toggle("show", m === "bg");
+          capBorderPanel.classList.toggle("show", m === "border");
+          capCard.classList.remove("circle-mode", "fullpage-mode");
+          if (m === "circle") {
+            capCard.classList.add("circle-mode");
+            capCardInner.innerHTML = '<div style="font-size:32px;">🎨</div>';
+            capPill.textContent = "○ 원형 캡처 · 드래그 중 Shift 누르면 1:1 정원 스냅";
+          } else if (m === "fullpage") {
+            capCard.classList.add("fullpage-mode");
+            capCardInner.innerHTML = '<div style="font-weight:800;color:#2563eb;">상단 헤더</div><div style="color:#475569;">본문 자동 스크롤 촬영 ↓</div><div style="color:#64748b;">하단 푸터까지 1장 PNG 완성</div>';
+            capPill.textContent = "📜 전체 웹페이지 자동 스크롤 PNG 캡처";
+          } else if (m === "delay") {
+            capCardInner.innerHTML = '<div style="text-align:center;"><div style="font-size:24px;font-weight:900;color:#2563eb;">3… 2… 1… 📸</div><div style="font-size:10.5px;color:#64748b;">호버 메뉴·드롭다운 펼쳐놓고 그대로 캡처!</div></div>';
+            capPill.textContent = "⏱ 3초 딜레이 캡처 · 마우스 호버 메뉴 촬영용";
+          } else {
+            capCardInner.innerHTML = defaultCardHTML;
+            if (m === "bg") capPill.textContent = "🎨 SNS 감성 그라데이션 배경 6종 (아래에서 선택)";
+            else if (m === "border") capPill.textContent = "⚙ 테두리 획·모서리·그림자 실시간 슬라이더 조절";
+            else capPill.textContent = "□ 사각 캡처 · 형광펜·블러·화살표·핀고정 인라인 편집";
+          }
         });
       });
+
+      // SNS 6-background switcher
+      document.querySelectorAll("[data-sns]").forEach((item) => {
+        item.addEventListener("click", () => {
+          document.querySelectorAll("[data-sns]").forEach((x) => x.classList.remove("active"));
+          item.classList.add("active");
+          capCanvas.classList.remove("transparent-bg", "bg-aurora", "bg-ocean", "bg-mint", "bg-sunset", "bg-titanium");
+          capCanvas.classList.add(item.dataset.sns);
+        });
+      });
+
+      // Live Border / Radius / Shadow sliders
+      const slBW = document.getElementById("slBorderW"), slRad = document.getElementById("slRadius"), slSh = document.getElementById("slShadow");
+      function syncCardStyle() {
+        capCard.style.borderWidth = slBW.value + "px";
+        capCard.style.borderRadius = capCard.classList.contains("circle-mode") ? "50%" : slRad.value + "px";
+        capCard.style.boxShadow = `0 ${Math.round(slSh.value * 0.45)}px ${slSh.value}px rgba(0,0,0,0.38)`;
+        document.getElementById("valBorderW").textContent = slBW.value + "px";
+        document.getElementById("valRadius").textContent = slRad.value + "px";
+        document.getElementById("valShadow").textContent = slSh.value + "px";
+      }
+      [slBW, slRad, slSh].forEach((s) => s && s.addEventListener("input", syncCardStyle));
 
       // 1: OCR sub-buttons
       document.querySelectorAll("[data-ocr]").forEach((btn) => {
