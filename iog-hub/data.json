@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 12:19 KST",
+  "updated_at": "2026-12-09 12:20 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1128,7 +1128,8 @@
               "name": "EP07_JP_Akashi_Kaikyo_Bridge_720p.mp4",
               "sizeMB": 58.62,
               "viewUrl": "https://drive.google.com/file/d/1TDEXreHmvmuxx5y6Fl-21oGMkZy-YUKD/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1TDEXreHmvmuxx5y6Fl-21oGMkZy-YUKD&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1TDEXreHmvmuxx5y6Fl-21oGMkZy-YUKD&export=download&confirm=t",
+              "filename": "EP07_JP_Akashi_Kaikyo_Bridge_720p.mp4"
             }
           ],
           "platforms": [
@@ -1934,7 +1935,8 @@
               "name": "EP07_Tunnel_Boring_Machine_720p.mp4",
               "sizeMB": 62.3,
               "viewUrl": "https://drive.google.com/file/d/1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy/view",
-              "downloadUrl": "https://drive.google.com/uc?export=download&id=1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy"
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy",
+              "filename": "EP07_Tunnel_Boring_Machine_720p.mp4"
             }
           ],
           "platforms": [
@@ -3412,25 +3414,33 @@
               "name": "122_slide_01.jpg (1번 표지)",
               "sizeMB": 0.3,
               "viewUrl": "https://drive.google.com/file/d/1-ucc0lH1Wo5vyVl2tPTXjZ8slB_bEImy/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1-ucc0lH1Wo5vyVl2tPTXjZ8slB_bEImy&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1-ucc0lH1Wo5vyVl2tPTXjZ8slB_bEImy&export=download&confirm=t",
+              "directUrl": "./media/05_loden_122_son_high_protein_egg_recipe_01.jpg",
+              "filename": "122_slide_01.jpg"
             },
             {
               "name": "122_slide_02.jpg",
               "sizeMB": 0.31,
               "viewUrl": "https://drive.google.com/file/d/1ZQD0-MjfvkTtmbe9kFz1d9WwYFE5TLIZ/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZQD0-MjfvkTtmbe9kFz1d9WwYFE5TLIZ&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZQD0-MjfvkTtmbe9kFz1d9WwYFE5TLIZ&export=download&confirm=t",
+              "directUrl": "./media/05_loden_122_son_high_protein_egg_recipe_02.jpg",
+              "filename": "122_slide_02.jpg"
             },
             {
               "name": "122_slide_03.jpg",
               "sizeMB": 0.28,
               "viewUrl": "https://drive.google.com/file/d/1OsMyjN56XIrOnorA6G0ddUhNq6vBvzSe/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1OsMyjN56XIrOnorA6G0ddUhNq6vBvzSe&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1OsMyjN56XIrOnorA6G0ddUhNq6vBvzSe&export=download&confirm=t",
+              "directUrl": "./media/05_loden_122_son_high_protein_egg_recipe_03.jpg",
+              "filename": "122_slide_03.jpg"
             },
             {
               "name": "122_slide_04.jpg (CTA)",
               "sizeMB": 0.36,
               "viewUrl": "https://drive.google.com/file/d/1155vzpXtMGf5EkUkwysmdVIOO6DwRztV/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1155vzpXtMGf5EkUkwysmdVIOO6DwRztV&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1155vzpXtMGf5EkUkwysmdVIOO6DwRztV&export=download&confirm=t",
+              "directUrl": "./media/05_loden_122_son_high_protein_egg_recipe_04.jpg",
+              "filename": "122_slide_04.jpg"
             }
           ],
           "music_picks": [
@@ -3652,27 +3662,35 @@
           "videos": [
             {
               "name": "120_slide_01.jpg (1번 표지)",
-              "sizeMB": 0.3,
+              "sizeMB": 0.31,
               "viewUrl": "https://drive.google.com/file/d/1Wfcf9hNzTf6lgerabpGf6YnWa5pCbzbK/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Wfcf9hNzTf6lgerabpGf6YnWa5pCbzbK&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Wfcf9hNzTf6lgerabpGf6YnWa5pCbzbK&export=download&confirm=t",
+              "directUrl": "./media/05_loden_120_arcteryx_ultralight_backpack_01.jpg",
+              "filename": "120_slide_01.jpg"
             },
             {
               "name": "120_slide_02.jpg",
-              "sizeMB": 0.3,
+              "sizeMB": 0.31,
               "viewUrl": "https://drive.google.com/file/d/1SsDkUYBydE5_dcDOA5d94DIjo2hdpljS/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1SsDkUYBydE5_dcDOA5d94DIjo2hdpljS&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1SsDkUYBydE5_dcDOA5d94DIjo2hdpljS&export=download&confirm=t",
+              "directUrl": "./media/05_loden_120_arcteryx_ultralight_backpack_02.jpg",
+              "filename": "120_slide_02.jpg"
             },
             {
               "name": "120_slide_03.jpg",
               "sizeMB": 0.4,
               "viewUrl": "https://drive.google.com/file/d/1w75FgNWhPaP9vYYp7ea6ZD7DXRL8mHpk/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1w75FgNWhPaP9vYYp7ea6ZD7DXRL8mHpk&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1w75FgNWhPaP9vYYp7ea6ZD7DXRL8mHpk&export=download&confirm=t",
+              "directUrl": "./media/05_loden_120_arcteryx_ultralight_backpack_03.jpg",
+              "filename": "120_slide_03.jpg"
             },
             {
               "name": "120_slide_04.jpg (CTA)",
-              "sizeMB": 0.3,
+              "sizeMB": 0.31,
               "viewUrl": "https://drive.google.com/file/d/1nW9p1xLjNfcyKP-T--ZdUmCuZ5565QZu/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1nW9p1xLjNfcyKP-T--ZdUmCuZ5565QZu&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1nW9p1xLjNfcyKP-T--ZdUmCuZ5565QZu&export=download&confirm=t",
+              "directUrl": "./media/05_loden_120_arcteryx_ultralight_backpack_04.jpg",
+              "filename": "120_slide_04.jpg"
             }
           ],
           "music_picks": [
@@ -3779,33 +3797,43 @@
           "videos": [
             {
               "name": "118_slide_01.jpg (1번 표지)",
-              "sizeMB": 0.3,
+              "sizeMB": 0.32,
               "viewUrl": "https://drive.google.com/file/d/1fIrL4fTqT5ZVIpg7UfObbpNN5zimjHOl/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1fIrL4fTqT5ZVIpg7UfObbpNN5zimjHOl&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1fIrL4fTqT5ZVIpg7UfObbpNN5zimjHOl&export=download&confirm=t",
+              "directUrl": "./media/05_loden_118_asics_gel_trail_01.jpg",
+              "filename": "118_slide_01.jpg"
             },
             {
               "name": "118_slide_02.jpg",
-              "sizeMB": 0.5,
+              "sizeMB": 0.46,
               "viewUrl": "https://drive.google.com/file/d/1COSCOim3PtW53H8eWkBLShDtI-W34vTd/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1COSCOim3PtW53H8eWkBLShDtI-W34vTd&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1COSCOim3PtW53H8eWkBLShDtI-W34vTd&export=download&confirm=t",
+              "directUrl": "./media/05_loden_118_asics_gel_trail_02.jpg",
+              "filename": "118_slide_02.jpg"
             },
             {
               "name": "118_slide_03.jpg",
-              "sizeMB": 0.3,
+              "sizeMB": 0.25,
               "viewUrl": "https://drive.google.com/file/d/1m-J_cootuWmEMqKag9GjxR79rywAG8v6/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1m-J_cootuWmEMqKag9GjxR79rywAG8v6&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1m-J_cootuWmEMqKag9GjxR79rywAG8v6&export=download&confirm=t",
+              "directUrl": "./media/05_loden_118_asics_gel_trail_03.jpg",
+              "filename": "118_slide_03.jpg"
             },
             {
               "name": "118_slide_04.jpg",
-              "sizeMB": 0.4,
+              "sizeMB": 0.36,
               "viewUrl": "https://drive.google.com/file/d/1IRpr9IfUuvn1SASh-6nOU7VhOYon1v7N/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1IRpr9IfUuvn1SASh-6nOU7VhOYon1v7N&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1IRpr9IfUuvn1SASh-6nOU7VhOYon1v7N&export=download&confirm=t",
+              "directUrl": "./media/05_loden_118_asics_gel_trail_04.jpg",
+              "filename": "118_slide_04.jpg"
             },
             {
               "name": "118_slide_05.jpg (CTA)",
-              "sizeMB": 0.3,
+              "sizeMB": 0.33,
               "viewUrl": "https://drive.google.com/file/d/15FyTg9jlfonN0jOf5E29iCJsR3r6d1XY/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=15FyTg9jlfonN0jOf5E29iCJsR3r6d1XY&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=15FyTg9jlfonN0jOf5E29iCJsR3r6d1XY&export=download&confirm=t",
+              "directUrl": "./media/05_loden_118_asics_gel_trail_05.jpg",
+              "filename": "118_slide_05.jpg"
             }
           ],
           "music_picks": [
@@ -4509,7 +4537,8 @@
               "name": "EP07_BM_07_HK_MP5_9mm_기관단총.mp4",
               "sizeMB": 61.65,
               "viewUrl": "https://drive.google.com/file/d/1e7PqW-ZwRBmwAntg4OdDtgaSSXaRljnQ/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1e7PqW-ZwRBmwAntg4OdDtgaSSXaRljnQ&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1e7PqW-ZwRBmwAntg4OdDtgaSSXaRljnQ&export=download&confirm=t",
+              "filename": "EP07_BM_07_HK_MP5_9mm_기관단총.mp4"
             }
           ],
           "platforms": [
