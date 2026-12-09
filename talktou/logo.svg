@@ -1,22 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="dmBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="52%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#4f46e5"/>
+    <!-- Apple Sunset (Global Instagram-inspired Liquid Glass) -->
+    <linearGradient id="ttBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="46%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
     </linearGradient>
-    <linearGradient id="dmGloss" x1="32" y1="2" x2="32" y2="34" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+    <!-- Warm Top-Left Peach Glow -->
+    <radialGradient id="ttGlow" cx="14" cy="12" r="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Apple Liquid Glass Top Specular Highlight -->
+    <linearGradient id="ttGloss" x1="32" y1="2" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.36"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#dmBg)"/>
-  <rect x="3" y="3" width="58" height="29" rx="15" fill="url(#dmGloss)"/>
-  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
-  <!-- Chat Bubble Outline -->
-  <path d="M16 25.5C16 19.7 21.1 15 27.5 15H36.5C42.9 15 48 19.7 48 25.5V34.5C48 40.3 42.9 45 36.5 45H28.8L20.4 50.4C19.4 51.05 18.1 50.32 18.1 49.14V43.4C16.75 41.3 16 38.75 16 36V25.5Z" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- Globe Meridian Inside Bubble (Real-time Translation) -->
-  <circle cx="32" cy="30" r="8.2" stroke="#ffffff" stroke-width="2.6"/>
-  <path d="M24.2 30H39.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M32 21.8C34.4 24.2 35.6 27 35.6 30C35.6 33 34.4 35.8 32 38.2C29.6 35.8 28.4 33 28.4 30C28.4 27 29.6 24.2 32 21.8Z" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- iOS Squircle Base -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ttBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ttGlow)"/>
+  <rect x="3" y="3" width="58" height="29" rx="15" fill="url(#ttGloss)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#ffffff" stroke-opacity="0.30" stroke-width="1.5"/>
+
+  <!-- Back Frosted Glass Bubble (Incoming Message) -->
+  <path d="M25 14H44C48.42 14 52 17.58 52 22V30C52 34.42 48.42 38 44 38H42V42.4C42 43.35 40.92 43.9 40.15 43.34L33 38H25C20.58 38 17 34.42 17 30V22C17 17.58 20.58 14 25 14Z" fill="#ffffff" fill-opacity="0.38" stroke="#ffffff" stroke-opacity="0.62" stroke-width="1.4"/>
+
+  <!-- Front Solid White Bubble (Translated Reply) -->
+  <path d="M20 24H39C43.42 24 47 27.58 47 32V39C47 43.42 43.42 47 39 47H28.5L20.8 52.3C19.95 52.88 18.8 52.27 18.8 51.24V46.8C14.85 46.1 12 42.9 12 39V32C12 27.58 15.58 24 20 24Z" fill="#ffffff"/>
+
+  <!-- 3 Liquid Dots (Live Conversation / Translation) -->
+  <circle cx="22.5" cy="35.5" r="2.6" fill="#db2777"/>
+  <circle cx="29.5" cy="35.5" r="2.6" fill="#db2777" fill-opacity="0.72"/>
+  <circle cx="36.5" cy="35.5" r="2.6" fill="#db2777" fill-opacity="0.44"/>
 </svg>
