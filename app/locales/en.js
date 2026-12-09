@@ -875,5 +875,10 @@ window.ONECLIP_LOCALES["en"] = {
   "🧠 프리미엄 AI 3초 훅·3종 대본:": "🧠 Premium AI 3s Hook & 3 Scripts:",
   "🪄 1클릭 요소 지우개": "🪄 1-Click Element Zapper",
   "🪄 1클릭 요소 지우개 (Zapper) & ↺ 복원": "🪄 1-Click Element Zapper & ↺ Restore",
-  "🪄 지우개": "🪄 Zapper"
+  "🪄 지우개": "🪄 Zapper",
+  "🎁 회원가입 시 매일 무료 AI 크레딧 지급": "🎁 Free Daily AI Credits Upon Sign-Up",
+  "⬇️ 지금 바로 다운로드": "⬇️ Download Now",
+  "🎁 무료 회원가입만 해도 매일 무료 AI 크레딧이 충전됩니다!": "🎁 Sign up for free and get free AI credits recharged every day!",
+  "결제·카드 등록 없이 Google 1초 가입만으로 매일 클라우드 RTX 4090 AI 워터마크 제거 · AI 대본 크레딧을 무료로 받으세요.": "No card or payment required — sign up in 1 second with Google to get free daily credits for cloud RTX 4090 AI watermark removal & AI scripts.",
+  "무료 가입하고 매일 크레딧 받기 →": "Sign Up Free & Get Daily Credits →"
 };

@@ -875,5 +875,10 @@ window.ONECLIP_LOCALES["de"] = {
   "🧠 프리미엄 AI 3초 훅·3종 대본:": "🧠 Premium-AI 3-Sek.-Hook & 3 Skripte:",
   "🪄 1클릭 요소 지우개": "🪄 1-Klick-Radierer",
   "🪄 1클릭 요소 지우개 (Zapper) & ↺ 복원": "🪄 1-Klick-Radierer (Zapper) & ↺ Wiederherstellen",
-  "🪄 지우개": "🪄 Radierer"
+  "🪄 지우개": "🪄 Radierer",
+  "🎁 회원가입 시 매일 무료 AI 크레딧 지급": "🎁 Täglich kostenlose AI-Credits bei Anmeldung",
+  "⬇️ 지금 바로 다운로드": "⬇️ Jetzt herunterladen",
+  "🎁 무료 회원가입만 해도 매일 무료 AI 크레딧이 충전됩니다!": "🎁 Kostenlos anmelden und täglich gratis AI-Credits erhalten!",
+  "결제·카드 등록 없이 Google 1초 가입만으로 매일 클라우드 RTX 4090 AI 워터마크 제거 · AI 대본 크레딧을 무료로 받으세요.": "Ohne Zahlung oder Kreditkarte: In 1 Sekunde mit Google anmelden und täglich kostenlose Credits für Cloud-RTX-4090 AI-Wasserzeichenentfernung & AI-Skripte erhalten.",
+  "무료 가입하고 매일 크레딧 받기 →": "Kostenlos anmelden & tägliche Credits sichern →"
 };

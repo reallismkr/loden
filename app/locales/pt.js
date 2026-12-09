@@ -875,5 +875,10 @@ window.ONECLIP_LOCALES["pt"] = {
   "🧠 프리미엄 AI 3초 훅·3종 대본:": "🧠 Gancho AI 3 s + 3 roteiros premium:",
   "🪄 1클릭 요소 지우개": "🪄 Borracha de elementos 1 clique",
   "🪄 1클릭 요소 지우개 (Zapper) & ↺ 복원": "🪄 Borracha de elementos 1 clique (Zapper) e ↺ Restaurar",
-  "🪄 지우개": "🪄 Borracha"
+  "🪄 지우개": "🪄 Borracha",
+  "🎁 회원가입 시 매일 무료 AI 크레딧 지급": "🎁 Créditos de AI grátis todos os dias ao se cadastrar",
+  "⬇️ 지금 바로 다운로드": "⬇️ Baixar agora",
+  "🎁 무료 회원가입만 해도 매일 무료 AI 크레딧이 충전됩니다!": "🎁 Cadastre-se grátis e receba créditos de AI todos os dias!",
+  "결제·카드 등록 없이 Google 1초 가입만으로 매일 클라우드 RTX 4090 AI 워터마크 제거 · AI 대본 크레딧을 무료로 받으세요.": "Sem cartão ou pagamento: cadastre-se em 1 segundo com Google e ganhe créditos diários grátis para remoção de marca d'água AI em RTX 4090 e roteiros AI.",
+  "무료 가입하고 매일 크레딧 받기 →": "Cadastre-se grátis e ganhe créditos diários →"
 };
