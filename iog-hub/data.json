@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 23:29 KST",
+  "updated_at": "2026-12-09 23:31 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1923,6 +1923,95 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
       "episodes": [
+        {
+          "episode_id": "EP08_Windowless_Skyscraper",
+          "episode_title": "EP08 — Why Does This 550-Foot New York Skyscraper Have Zero Windows? (33 Thomas St)",
+          "updated_at": "2026-12-09",
+          "folder_url": "https://drive.google.com/drive/folders/1FevMZYQ-p-6nagG2DPHJh-gGAwcahOMf",
+          "schedule_note": "[2026-12-18(금)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:08.5 (핵충격파를 막아내는 무창 화강암 요새 + 빨간 3D 타이틀 'NUCLEAR FORTRESS') · 2순위: 00:01.8 (맑은 낮 맨해튼 도심 속 550피트 무창 거인 + 골드 3D 타이틀 '550 FT · 0 WINDOWS') · 3순위: 00:39.5 (상부 대형 팬 & 방폭 필터로 청색 냉기가 적색 발열을 진압하는 X-Ray 단면 + 'BLAST FILTERS')",
+          "videos": [
+            {
+              "name": "EP08_Windowless_Skyscraper_720p.mp4",
+              "sizeMB": 62.05,
+              "viewUrl": "https://drive.google.com/file/d/1WDw5YPd7rPGvPB0ao7566_3GJIFx7l_M/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1WDw5YPd7rPGvPB0ao7566_3GJIFx7l_M&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 호기심 + 미스터리 반전 극대화)",
+                  "note": "뉴욕 맨해튼 한복판 550피트 마천루에 창문이 단 하나도 없는 진짜 이유",
+                  "text": "Why This 550-Foot New York Skyscraper Has ZERO Windows"
+                },
+                {
+                  "label": "제목 2안 (핵방호 요새 컨셉 강조형)",
+                  "note": "사람이 아닌 핵전쟁 속 통신망을 지키기 위해 지어진 창문 없는 콘크리트 요새",
+                  "text": "The Windowless New York Skyscraper Built to Survive a Nuclear Blast"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Right in downtown Manhattan stands a 550-foot granite skyscraper with not a single window—33 Thomas Street, built in 1974.\n\nHow engineers designed a nuclear-hardened fortress—and solved its deadliest internal flaw:\n• Thick reinforced concrete and granite slabs replace fragile glass to shield vital phone networks from a nuclear blast\n• Inside, soaring 18-foot floors pack giant telecommunications switching machines instead of offices\n• Deep underground, massive fuel tanks and backup generators let the tower run completely off-grid for two full weeks\n• The brutal catch: thousands of nonstop machines trapped inside solid concrete would cook the entire building alive\n• The fix: colossal upper-floor concrete vents, heavy blast filters, and giant fans blast cold air down vertical shafts and shoot scorching exhaust straight out the roof\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #architecture #skyscraper #nyc #33thomasstreet #civilengineering #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "창문 없는 마천루 안에서 2주간 밀폐 생활 가능 여부 + 다음 해부 소재 유도",
+                  "text": "Would you spend two full weeks sealed inside a windowless concrete skyscraper with zero daylight? 👇\n\nDrop the next mysterious building or megastructure you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "33 Thomas Street,windowless skyscraper,New York skyscraper no windows,AT&T Long Lines Building,nuclear bunker skyscraper,brutalist architecture,structural engineering,hvac engineering,blast filters,3D engineering animation,architecture explained,Why Engineers,megastructures"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why does this 550-foot New York skyscraper have ZERO windows?\n\nBuilt in 1974, 33 Thomas Street wasn't designed for people—it was engineered as a concrete-and-granite fortress to protect vital phone networks from a nuclear blast, with underground fuel tanks and generators to run off-grid for two weeks.\n\nThe brutal problem? Sealing thousands of nonstop switching machines inside a windowless concrete box would cook the building from within. So engineers carved colossal vents into the upper floors, using giant fans and heavy blast filters to blast cold air down vertical shafts and shoot scorching exhaust straight out the roof.\n\nWould you spend two weeks sealed inside a windowless skyscraper? 👇\n\n#engineering #architecture #skyscraper #nyc #civilengineering #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: each floor inside 33 Thomas Street is 18 feet tall—almost double a normal skyscraper floor—just to fit the massive switching racks and overhead cooling ducts. What building should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 깔끔한 공학 요약)",
+                  "text": "Why this 550-foot New York skyscraper (33 Thomas St) has zero windows:\n\n• Built in 1974 with thick reinforced concrete and granite slabs instead of glass to shield vital phone networks from a nuclear blast\n• Towering 18-foot floors inside pack giant switching machines instead of offices\n• Massive underground fuel tanks and generators keep it running completely off-grid for two full weeks\n• To stop thousands of machines from cooking the sealed tower alive, colossal upper vents pull outside air through heavy blast filters, blast it down vertical shafts, and shoot scorching exhaust straight out the roof\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Would you spend two weeks sealed inside a windowless skyscraper? Drop your answer below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why this 550-foot New York skyscraper has ZERO windows 🤯\n\n#engineering #architecture #skyscraper #nyc #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Would you spend two weeks sealed inside a windowless skyscraper? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP07_Tunnel_Boring_Machine",
           "episode_title": "EP07 — How a 1,000-Ton Tunnel Machine Digs Under Skyscrapers (And Gets Buried Forever)",
