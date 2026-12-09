@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="gray">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>IOG 앱 스튜디오 — OneClip Studio · TalktoU · 공식 크리에이터 앱 허브</title>
+  <meta name="description" content="IOG Media Studio가 만든 Apple Liquid Glass 크리에이터 앱 라인업 — OneClip Studio, TalktoU 실시간 원어민 DM 번역기 및 차기 출시 예정 앱을 한곳에서 만나보세요." />
+  <link rel="icon" type="image/svg+xml" href="../app/logo.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IOG 앱 스튜디오" />
+  <meta property="og:url" content="https://tolog.kr/apps/" />
+  <meta property="og:title" content="IOG 앱 스튜디오 — OneClip · TalktoU 공식 앱 허브" />
+  <meta property="og:description" content="OneClip Studio, TalktoU 실시간 DM 번역기 및 차기 IOG 크리에이터 앱을 한곳에서 확인하세요." />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root, html[data-theme="gray"] {
+      --bg-base: #eef1f5; --bg-grad1: rgba(148,163,184,0.28); --bg-grad2: rgba(203,213,225,0.45);
+      --nav-bg: rgba(242,244,248,0.80); --card-bg: rgba(255,255,255,0.72); --card-hover: rgba(255,255,255,0.92);
+      --card-border: rgba(15,23,42,0.10); --text: #111827; --muted: #4b5563;
+      --accent: #2563eb; --accent-soft: rgba(37,99,235,0.12); --accent-glow: rgba(37,99,235,0.28);
+      --green: #059669; --shadow: 0 12px 34px rgba(15,23,42,0.08);
+    }
+    html[data-theme="dark"] {
+      --bg-base: #090d16; --bg-grad1: rgba(59,130,246,0.18); --bg-grad2: rgba(139,92,246,0.15);
+      --nav-bg: rgba(9,13,22,0.80); --card-bg: rgba(255,255,255,0.055); --card-hover: rgba(255,255,255,0.10);
+      --card-border: rgba(255,255,255,0.12); --text: #f8fafc; --muted: #94a3b8;
+      --accent: #3b82f6; --accent-soft: rgba(59,130,246,0.18); --accent-glow: rgba(59,130,246,0.36);
+      --green: #34d399; --shadow: 0 18px 44px rgba(0,0,0,0.45);
+    }
+    html[data-theme="blue"] {
+      --bg-base: #eaf2ff; --bg-grad1: rgba(59,130,246,0.24); --bg-grad2: rgba(56,189,248,0.22);
+      --nav-bg: rgba(236,244,255,0.82); --card-bg: rgba(255,255,255,0.76); --card-hover: rgba(255,255,255,0.94);
+      --card-border: rgba(37,99,235,0.16); --text: #0f172a; --muted: #475569;
+      --accent: #2563eb; --accent-soft: rgba(37,99,235,0.13); --accent-glow: rgba(37,99,235,0.32);
+      --green: #059669; --shadow: 0 14px 36px rgba(37,99,235,0.10);
+    }
+    html[data-theme="rose"] {
+      --bg-base: #fdf2f6; --bg-grad1: rgba(244,114,182,0.22); --bg-grad2: rgba(192,132,252,0.18);
+      --nav-bg: rgba(253,242,246,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+      --card-border: rgba(219,39,119,0.15); --text: #1f1221; --muted: #6b4c63;
+      --accent: #db2777; --accent-soft: rgba(219,39,119,0.12); --accent-glow: rgba(219,39,119,0.28);
+      --green: #059669; --shadow: 0 14px 36px rgba(219,39,119,0.09);
+    }
+    html[data-theme="mint"] {
+      --bg-base: #ecfdf5; --bg-grad1: rgba(16,185,129,0.20); --bg-grad2: rgba(45,212,191,0.20);
+      --nav-bg: rgba(236,253,245,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+      --card-border: rgba(5,150,105,0.16); --text: #06281e; --muted: #3b6356;
+      --accent: #059669; --accent-soft: rgba(5,150,105,0.12); --accent-glow: rgba(5,150,105,0.28);
+      --green: #059669; --shadow: 0 14px 36px rgba(5,150,105,0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 15% 0%, var(--bg-grad1), transparent 46%),
+                  radial-gradient(circle at 88% 12%, var(--bg-grad2), transparent 44%),
+                  var(--bg-base);
+      color: var(--text); line-height: 1.6; min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(22px) saturate(165%); -webkit-backdrop-filter: blur(22px) saturate(165%);
+      background: var(--nav-bg); border-bottom: 1px solid var(--card-border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 12px; flex-wrap: wrap; padding: 8px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 850; font-size: 17px; letter-spacing: -0.02em; }
+    .brand-mark {
+      width: 30px; height: 30px; border-radius: 9px; background: var(--accent); color: #fff;
+      display: grid; place-items: center; font-size: 14px; font-weight: 900;
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
+    .theme-bar {
+      display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px; border-radius: 999px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+    }
+    .theme-bar span { font-size: 11px; font-weight: 700; color: var(--muted); }
+    .t-dot { width: 15px; height: 15px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.15s ease; }
+    .t-dot:hover { transform: scale(1.2); }
+    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 13.5px; color: var(--muted); font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+
+    .hero { text-align: center; padding: 64px 0 38px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); border: 1px solid var(--accent); color: var(--accent);
+      font-size: 12.5px; font-weight: 800; margin-bottom: 16px;
+    }
+    .hero h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.18; margin-bottom: 14px; }
+    .hero p { max-width: 620px; margin: 0 auto; color: var(--muted); font-size: 16px; }
+
+    .apps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; padding: 14px 0 34px; }
+    @media (max-width: 820px) { .apps-grid { grid-template-columns: 1fr; } }
+
+    .app-card {
+      background: var(--card-bg); border: 1.5px solid var(--card-border);
+      border-radius: 26px; padding: 28px; backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+      box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+    }
+    .app-card:hover {
+      transform: translateY(-4px); background: var(--card-hover);
+      border-color: var(--accent); box-shadow: 0 20px 44px var(--accent-glow);
+    }
+    .app-card.featured { border-color: var(--accent); }
+    .app-card.soon { border-style: dashed; opacity: 0.92; }
+    .app-card.soon:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+
+    .app-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .app-id { display: flex; align-items: center; gap: 14px; }
+    .app-logo { width: 54px; height: 54px; border-radius: 15px; box-shadow: 0 8px 20px var(--accent-glow); flex-shrink: 0; }
+    .app-logo-placeholder {
+      width: 54px; height: 54px; border-radius: 15px; flex-shrink: 0;
+      background: var(--accent-soft); border: 1.5px dashed var(--accent); color: var(--accent);
+      display: grid; place-items: center; font-size: 22px; font-weight: 900;
+    }
+    .app-name { font-size: 22px; font-weight: 900; letter-spacing: -0.025em; line-height: 1.2; }
+    .app-sub { font-size: 12.5px; font-weight: 700; color: var(--muted); margin-top: 2px; }
+
+    .status-pill { font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+    .status-pill.live { background: rgba(5,150,105,0.14); color: var(--green); }
+    .status-pill.new { background: var(--accent); color: #fff; box-shadow: 0 4px 12px var(--accent-glow); }
+    .status-pill.soon { background: rgba(127,127,127,0.14); color: var(--muted); }
+
+    .app-desc { font-size: 14.5px; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 22px; }
+    .tag {
+      font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(127,127,127,0.09); border: 1px solid var(--card-border); color: var(--text);
+    }
+
+    .app-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      padding: 12px 18px; border-radius: 13px; font-weight: 800; font-size: 14px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { flex: 1; background: var(--accent); color: #fff; box-shadow: 0 8px 22px var(--accent-glow); }
+    .btn-glass { background: var(--card-bg); border-color: var(--card-border); color: var(--text); }
+    .btn-glass:hover { background: var(--card-hover); }
+
+    .sec-head { text-align: center; margin: 26px 0 18px; }
+    .sec-head h2 { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 4px; }
+    .sec-head p { font-size: 14px; color: var(--muted); }
+
+    footer { margin-top: 48px; padding: 28px 0 46px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
+    .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a:hover { color: var(--text); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <span class="brand-mark">IOG</span>
+        <span>IOG 앱 스튜디오</span>
+      </a>
+
+      <div class="theme-bar" title="시그니처 5가지 스타일 전환">
+        <span>시그니처 테마</span>
+        <button class="t-dot active" data-set-theme="gray" style="background:#94a3b8" title="뉴트럴 그레이"></button>
+        <button class="t-dot" data-set-theme="dark" style="background:#111827" title="미드나잇 다크"></button>
+        <button class="t-dot" data-set-theme="blue" style="background:#3b82f6" title="오션 블루"></button>
+        <button class="t-dot" data-set-theme="rose" style="background:#ec4899" title="로즈 핑크"></button>
+        <button class="t-dot" data-set-theme="mint" style="background:#10b981" title="에메랄드 민트"></button>
+      </div>
+
+      <div class="nav-links">
+        <a href="../">← TOLOG 허브</a>
+        <a href="../app/">OneClip Studio</a>
+        <a href="../talktou/">TalktoU</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <span class="pill">✦ APPLE LIQUID GLASS · IOG APP STUDIO</span>
+      <h1>크리에이터와 글로벌 소통을 위한<br />초경량 IOG 앱 스튜디오</h1>
+      <p>
+        광고·트래커 0%, 동일한 Apple Liquid Glass 디자인과 시그니처 5테마로 설계된
+        IOG의 공식 크롬 확장 &amp; 데스크탑 앱 라인업을 한곳에서 만나보세요.
+      </p>
+    </header>
+
+    <!-- Live Apps -->
+    <section class="apps-grid" aria-label="출시된 IOG 앱">
+      <!-- App 1: OneClip Studio -->
+      <article class="app-card featured">
+        <div>
+          <div class="app-top">
+            <div class="app-id">
+              <img class="app-logo" src="../app/logo.svg" alt="OneClip Studio" />
+              <div>
+                <div class="app-name">OneClip Studio</div>
+                <div class="app-sub">단 130KB 올인원 크리에이터 스튜디오</div>
+              </div>
+            </div>
+            <span class="status-pill live">● LIVE</span>
+          </div>
+          <p class="app-desc">
+            확장 6개 깔 필요 없이 단 130KB 하나로! 원형·사각 캡처, 스마트 PDF, 쿠키/전면광고 팝업차단, 1클릭 지우개, 플로팅 위젯, 8분할 초고속 저장, 1프레임 컷분할, AI 워터마크 제거까지.
+          </p>
+          <div class="tag-row">
+            <span class="tag">⚡ 130KB 초경량</span>
+            <span class="tag">✂️ 캡처·스마트 PDF</span>
+            <span class="tag">🛡️ 팝업차단·지우개</span>
+            <span class="tag">✨ AI 워터마크 제거</span>
+          </div>
+        </div>
+        <div class="app-actions">
+          <a href="../app/" class="btn btn-primary">OneClip 공홈 &amp; 다운로드 →</a>
+          <a href="../app/guide.html" class="btn btn-glass">사용기능법</a>
+        </div>
+      </article>
+
+      <!-- App 2: TalktoU -->
+      <article class="app-card featured">
+        <div>
+          <div class="app-top">
+            <div class="app-id">
+              <img class="app-logo" src="../talktou/logo.svg" alt="TalktoU" />
+              <div>
+                <div class="app-name">TalktoU</div>
+                <div class="app-sub">실시간 원어민 DM 번역기 (100% 수동 안전 모드)</div>
+              </div>
+            </div>
+            <span class="status-pill new">★ NEW</span>
+          </div>
+          <p class="app-desc">
+            복사·붙여넣기 없이 인스타·페북 메신저·X·왓츠앱·틱톡 DM을 실시간 원어민 번역! <strong>Ctrl+Enter</strong> 자동 언어 감지·성별/말투 맞춤 변환, 자동 발송 0% 계정 안전 설계.
+          </p>
+          <div class="tag-row">
+            <span class="tag">💬 5대 글로벌 DM</span>
+            <span class="tag">⚡ Ctrl+Enter 변환</span>
+            <span class="tag">🎭 성별·말투 3종</span>
+            <span class="tag">🛡️ 100% 수동 전송</span>
+          </div>
+        </div>
+        <div class="app-actions">
+          <a href="../talktou/" class="btn btn-primary">TalktoU 공홈 &amp; UI 체험 →</a>
+          <a href="../talktou/guide.html" class="btn btn-glass">사용기능법</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Upcoming Apps -->
+    <div class="sec-head">
+      <h2>출시 예정 라인업 (IOG Labs)</h2>
+      <p>동일한 Apple Liquid Glass UX와 IOG 패밀리 계정으로 순차 확장됩니다.</p>
+    </div>
+
+    <section class="apps-grid" aria-label="출시 예정 앱">
+      <article class="app-card soon">
+        <div>
+          <div class="app-top">
+            <div class="app-id">
+              <div class="app-logo-placeholder">🖥️</div>
+              <div>
+                <div class="app-name">TalktoU Desktop</div>
+                <div class="app-sub">PC 카카오톡 · 라인 실시간 오버레이 번역</div>
+              </div>
+            </div>
+            <span class="status-pill soon">COMING SOON</span>
+          </div>
+          <p class="app-desc">
+            웹 브라우저 5대 DM에서 검증된 TalktoU의 실시간 번역과 Ctrl+Enter 원어민 답장 변환을 Windows PC 카카오톡·LINE 데스크탑 앱까지 그대로 확장합니다.
+          </p>
+          <div class="tag-row">
+            <span class="tag">PC 카카오톡</span>
+            <span class="tag">PC LINE</span>
+            <span class="tag">TalktoU 계정 통합</span>
+          </div>
+        </div>
+        <div class="app-actions">
+          <a href="../talktou/login.html" class="btn btn-glass" style="width:100%;">출시 알림 신청하기 →</a>
+        </div>
+      </article>
+
+      <article class="app-card soon">
+        <div>
+          <div class="app-top">
+            <div class="app-id">
+              <div class="app-logo-placeholder">✦</div>
+              <div>
+                <div class="app-name">Next Creator App</div>
+                <div class="app-sub">차기 IOG 크리에이터 생산성 유틸리티</div>
+              </div>
+            </div>
+            <span class="status-pill soon">IN LABS</span>
+          </div>
+          <p class="app-desc">
+            영상 제작·글로벌 채널 운영·일상 생산성에서 반복되는 번거로움을 단 1클릭으로 줄여주는 새로운 Apple Liquid Glass 앱을 준비 중입니다.
+          </p>
+          <div class="tag-row">
+            <span class="tag">초경량 로컬 우선</span>
+            <span class="tag">시그니처 5테마</span>
+            <span class="tag">패밀리 번들 예정</span>
+          </div>
+        </div>
+        <div class="app-actions">
+          <a href="mailto:contact@tolog.kr" class="btn btn-glass" style="width:100%;">기능 제안 · 문의하기</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <div class="foot-inner">
+        <div>© 2026 IOG Media Studio · IOG App Studio (tolog.kr/apps)</div>
+        <div class="foot-links">
+          <a href="../">TOLOG 메인 허브</a>
+          <a href="../app/">OneClip Studio</a>
+          <a href="../talktou/">TalktoU</a>
+          <a href="mailto:contact@tolog.kr">문의: contact@tolog.kr</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const THEME_KEY = "talktou_site_theme";
+      function applyTheme(t) {
+        const valid = ["gray", "dark", "blue", "rose", "mint"].includes(t) ? t : "gray";
+        document.documentElement.setAttribute("data-theme", valid);
+        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        document.querySelectorAll(".t-dot").forEach((d) => d.classList.toggle("active", d.dataset.setTheme === valid));
+      }
+      try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
+      document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="gray">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>TalktoU — 인스타·페북·X·왓츠앱·틱톡 실시간 원어민 DM 번역 (100% 수동 전송 안전 모드)</title>
+  <meta name="description" content="복사·붙여넣기 없이 인스타·페북 메신저·X·왓츠앱·틱톡 DM을 실시간 원어민 번역! TalktoU의 Ctrl+Enter 자동 언어 감지 변환, 말투·성별 맞춤, 100% 수동 전송 안전 모드로 계정 정지 위험 0%." />
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="apple-touch-icon" href="./logo.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TalktoU" />
+  <meta property="og:url" content="https://tolog.kr/talktou/" />
+  <meta property="og:title" content="TalktoU — 5대 글로벌 DM 실시간 원어민 번역" />
+  <meta property="og:description" content="상대방 DM 실시간 원어민 번역 + 내 답장 Ctrl+Enter 자동 언어 감지 변환. 자동 발송 0%, 100% 수동 전송 안전 모드." />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    /* === 5 Signature Styles (100% Unified with OneClip Studio Apple Liquid Glass) === */
+    :root, html[data-theme="gray"] {
+      --bg-base: #eef1f5;
+      --bg-grad1: rgba(148, 163, 184, 0.28);
+      --bg-grad2: rgba(203, 213, 225, 0.45);
+      --nav-bg: rgba(242, 244, 248, 0.78);
+      --card-bg: rgba(255, 255, 255, 0.68);
+      --card-hover: rgba(255, 255, 255, 0.88);
+      --card-border: rgba(15, 23, 42, 0.10);
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.12);
+      --accent-glow: rgba(37, 99, 235, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 12px 34px rgba(15, 23, 42, 0.08);
+      --oc-bg: rgba(255, 255, 255, 0.84);
+      --oc-surface: rgba(241, 245, 249, 0.9);
+      --oc-border: rgba(15, 23, 42, 0.11);
+      --oc-text: #0f172a;
+      --oc-muted: #64748b;
+      --oc-tint: rgba(100, 116, 139, 0.12);
+    }
+    html[data-theme="dark"] {
+      --bg-base: #090d16;
+      --bg-grad1: rgba(59, 130, 246, 0.18);
+      --bg-grad2: rgba(139, 92, 246, 0.15);
+      --nav-bg: rgba(9, 13, 22, 0.78);
+      --card-bg: rgba(255, 255, 255, 0.055);
+      --card-hover: rgba(255, 255, 255, 0.095);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.18);
+      --accent-glow: rgba(59, 130, 246, 0.36);
+      --green: #34d399;
+      --red: #f87171;
+      --shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+      --oc-bg: rgba(17, 24, 39, 0.88);
+      --oc-surface: rgba(255, 255, 255, 0.07);
+      --oc-border: rgba(255, 255, 255, 0.13);
+      --oc-text: #f8fafc;
+      --oc-muted: #94a3b8;
+      --oc-tint: rgba(59, 130, 246, 0.16);
+    }
+    html[data-theme="blue"] {
+      --bg-base: #eaf2ff;
+      --bg-grad1: rgba(59, 130, 246, 0.24);
+      --bg-grad2: rgba(56, 189, 248, 0.22);
+      --nav-bg: rgba(236, 244, 255, 0.8);
+      --card-bg: rgba(255, 255, 255, 0.72);
+      --card-hover: rgba(255, 255, 255, 0.92);
+      --card-border: rgba(37, 99, 235, 0.16);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.13);
+      --accent-glow: rgba(37, 99, 235, 0.32);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(37, 99, 235, 0.10);
+      --oc-bg: rgba(255, 255, 255, 0.86);
+      --oc-surface: rgba(239, 246, 255, 0.9);
+      --oc-border: rgba(37, 99, 235, 0.16);
+      --oc-text: #0f172a;
+      --oc-muted: #475569;
+      --oc-tint: rgba(59, 130, 246, 0.18);
+    }
+    html[data-theme="rose"] {
+      --bg-base: #fdf2f6;
+      --bg-grad1: rgba(244, 114, 182, 0.22);
+      --bg-grad2: rgba(192, 132, 252, 0.18);
+      --nav-bg: rgba(253, 242, 246, 0.8);
+      --card-bg: rgba(255, 255, 255, 0.74);
+      --card-hover: rgba(255, 255, 255, 0.94);
+      --card-border: rgba(219, 39, 119, 0.15);
+      --text: #1f1221;
+      --muted: #6b4c63;
+      --accent: #db2777;
+      --accent-soft: rgba(219, 39, 119, 0.12);
+      --accent-glow: rgba(219, 39, 119, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(219, 39, 119, 0.09);
+      --oc-bg: rgba(255, 255, 255, 0.88);
+      --oc-surface: rgba(253, 242, 248, 0.92);
+      --oc-border: rgba(219, 39, 119, 0.16);
+      --oc-text: #1f1221;
+      --oc-muted: #6b4c63;
+      --oc-tint: rgba(236, 72, 153, 0.16);
+    }
+    html[data-theme="mint"] {
+      --bg-base: #ecfdf5;
+      --bg-grad1: rgba(16, 185, 129, 0.2);
+      --bg-grad2: rgba(45, 212, 191, 0.2);
+      --nav-bg: rgba(236, 253, 245, 0.8);
+      --card-bg: rgba(255, 255, 255, 0.74);
+      --card-hover: rgba(255, 255, 255, 0.94);
+      --card-border: rgba(5, 150, 105, 0.16);
+      --text: #06281e;
+      --muted: #3b6356;
+      --accent: #059669;
+      --accent-soft: rgba(5, 150, 105, 0.12);
+      --accent-glow: rgba(5, 150, 105, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(5, 150, 105, 0.09);
+      --oc-bg: rgba(255, 255, 255, 0.88);
+      --oc-surface: rgba(236, 253, 245, 0.92);
+      --oc-border: rgba(5, 150, 105, 0.16);
+      --oc-text: #06281e;
+      --oc-muted: #3b6356;
+      --oc-tint: rgba(16, 185, 129, 0.16);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 15% 0%, var(--bg-grad1), transparent 46%),
+                  radial-gradient(circle at 88% 12%, var(--bg-grad2), transparent 44%),
+                  var(--bg-base);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
+
+    /* Nav (IOG Signature Header) */
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--card-border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 12px; flex-wrap: wrap; padding: 8px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
+    .brand-badge {
+      width: 30px; height: 30px; border-radius: 9px;
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+
+    /* 5-Style Signature Theme Switcher */
+    .theme-bar {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 5px 11px; border-radius: 999px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .theme-bar span { font-size: 11px; font-weight: 700; color: var(--muted); margin-right: 2px; }
+    .t-dot {
+      width: 15px; height: 15px; border-radius: 50%; cursor: pointer;
+      border: 2px solid transparent; transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .t-dot:hover { transform: scale(1.2); }
+    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
+
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 13.5px; color: var(--muted); font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-login {
+      padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700;
+      background: var(--accent); color: #fff !important;
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
+
+    /* Hero */
+    .hero { text-align: center; padding: 68px 0 38px; }
+    .pill-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 18px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 13px; border-radius: 999px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      color: var(--text); font-size: 12.5px; font-weight: 700; backdrop-filter: blur(14px);
+    }
+    .pill.hl { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+    .pill.safe { background: rgba(5, 150, 105, 0.12); border-color: rgba(5, 150, 105, 0.38); color: var(--green); }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px); font-weight: 800;
+      letter-spacing: -0.03em; line-height: 1.18; margin-bottom: 16px;
+    }
+    .hero p { max-width: 680px; margin: 0 auto 28px; color: var(--muted); font-size: 16.5px; }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 24px; border-radius: 14px; font-weight: 700; font-size: 15px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease; cursor: pointer; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 24px var(--accent-glow); }
+    .btn-glass { background: var(--card-bg); border-color: var(--card-border); color: var(--text); backdrop-filter: blur(16px); }
+    .btn-glass:hover { background: var(--card-hover); }
+
+    /* Trust Strip */
+    .trust-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 16px 0 48px; }
+    .trust-item {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 18px; padding: 16px; text-align: center;
+      backdrop-filter: blur(18px); box-shadow: var(--shadow);
+    }
+    .trust-item strong { display: block; font-size: 15px; margin-bottom: 3px; color: var(--text); }
+    .trust-item .big-num { color: var(--accent); font-weight: 900; }
+    .trust-item span { font-size: 12.5px; color: var(--muted); }
+
+    /* Supported Platform Strip */
+    .plat-strip {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 9px;
+      margin: -22px 0 44px;
+    }
+    .plat-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 14px; border-radius: 999px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      font-size: 12.5px; font-weight: 700; color: var(--text);
+      backdrop-filter: blur(14px); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    }
+    .plat-chip.soon {
+      border-style: dashed; border-color: var(--accent); color: var(--accent); background: var(--accent-soft);
+    }
+
+    /* Section */
+    section { padding: 34px 0; }
+    .sec-title { font-size: 28px; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 8px; text-align: center; }
+    .sec-sub { color: var(--muted); text-align: center; font-size: 15px; margin-bottom: 28px; }
+
+    /* Differentiation */
+    .diff-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 12px; }
+    @media (max-width: 780px) { .diff-grid { grid-template-columns: 1fr; } }
+    .diff-card {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 22px; padding: 24px; backdrop-filter: blur(18px); box-shadow: var(--shadow);
+    }
+    .diff-card.win { border: 2px solid var(--accent); }
+    .diff-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 8px; flex-wrap: wrap; }
+    .diff-head h3 { font-size: 18px; font-weight: 800; }
+    .diff-badge { font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+    .diff-badge.bad { background: rgba(239,68,68,0.14); color: var(--red); }
+    .diff-badge.good { background: var(--accent-soft); color: var(--accent); }
+    .flow-pills { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .flow-pill {
+      font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 10px;
+      background: rgba(127,127,127,0.1); border: 1px solid var(--card-border); color: var(--muted);
+    }
+    .diff-card.win .flow-pill { background: var(--accent-soft); border-color: transparent; color: var(--text); font-weight: 700; }
+    .diff-summary { font-size: 13.5px; color: var(--muted); }
+    .diff-card.win .diff-summary strong { color: var(--accent); }
+
+    /* Comparison Table */
+    .cmp-wrap {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 24px; overflow: hidden;
+      box-shadow: 0 22px 54px rgba(15, 23, 42, 0.09);
+      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+    }
+    .cmp-scroll { overflow-x: auto; }
+    .cmp-table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 640px; font-size: 13.5px; }
+    .cmp-table th, .cmp-table td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--card-border); vertical-align: middle; }
+    .cmp-table thead th { font-size: 13px; font-weight: 800; color: var(--muted); background: rgba(127, 127, 127, 0.04); }
+    .cmp-table thead th.col-win {
+      color: #ffffff;
+      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #0ea5e9 100%);
+      border-left: 2px solid #2563eb; border-right: 2px solid #2563eb;
+      padding-top: 18px; padding-bottom: 18px;
+    }
+    .cmp-win-hdr { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 15px; font-weight: 900; color: #ffffff; }
+    .cmp-win-pill { font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.22); color: #ffffff; }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-feat-row { display: flex; align-items: center; gap: 12px; }
+    .cmp-feat-ico { width: 36px; height: 36px; border-radius: 11px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 17px; flex-shrink: 0; }
+    .cmp-feat-name { font-size: 14.5px; font-weight: 850; color: var(--text); display: block; line-height: 1.25; margin-bottom: 3px; }
+    .cmp-feat-tags { font-size: 12px; font-weight: 600; color: var(--muted); }
+    .cmp-win-cell {
+      background: linear-gradient(180deg, rgba(37, 99, 235, 0.075), rgba(37, 99, 235, 0.045));
+      border-left: 2px solid rgba(37, 99, 235, 0.42); border-right: 2px solid rgba(37, 99, 235, 0.42);
+      font-weight: 800; color: var(--text);
+    }
+    .cmp-free-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 900;
+      background: linear-gradient(135deg, #2563eb, #0284c7); color: #ffffff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+    }
+    .cmp-win-sub { font-size: 12px; font-weight: 600; color: var(--text); opacity: 0.78; margin-top: 5px; }
+    .cmp-paid { color: var(--muted); font-size: 12.5px; opacity: 0.85; }
+    .cmp-price-bad { display: inline-block; margin-top: 3px; font-size: 12px; font-weight: 700; color: var(--red); }
+    .cmp-total-row td { background: rgba(127, 127, 127, 0.05); font-weight: 900; font-size: 14.5px; }
+    .cmp-total-row td.cmp-win-cell {
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      color: #ffffff; border-left: 2px solid #2563eb; border-right: 2px solid #2563eb; font-size: 15px;
+    }
+    .cmp-note { padding: 13px 20px; font-size: 12px; color: var(--muted); background: rgba(127, 127, 127, 0.03); border-top: 1px solid var(--card-border); line-height: 1.55; }
+
+    /* === Interactive Real-UI Showcase === */
+    .showcase { display: grid; grid-template-columns: 380px 1fr; gap: 22px; align-items: start; }
+    @media (max-width: 940px) { .showcase { grid-template-columns: 1fr; } }
+    .feat-list { display: flex; flex-direction: column; gap: 8px; }
+    .feat-tab {
+      text-align: left; width: 100%;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 14px; padding: 12px 14px; cursor: pointer;
+      transition: all 0.18s ease; color: var(--text);
+      display: flex; align-items: center; gap: 11px; font-family: inherit;
+    }
+    .feat-tab:hover { background: var(--card-hover); }
+    .feat-tab.active { background: var(--card-hover); border-color: var(--accent); box-shadow: 0 6px 18px var(--accent-glow); }
+    .feat-ico { width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0; background: var(--accent-soft); display: grid; place-items: center; font-size: 16px; }
+    .feat-meta h3 { font-size: 13.5px; font-weight: 750; display: flex; align-items: center; gap: 6px; line-height: 1.25; flex-wrap: wrap; }
+    .feat-meta p { font-size: 11.5px; color: var(--muted); line-height: 1.35; margin-top: 2px; }
+    .badge-tag { font-size: 9.5px; font-weight: 800; padding: 1px 6px; border-radius: 999px; background: rgba(16,185,129,0.16); color: var(--green); }
+    .badge-tag.pro { background: rgba(139,92,246,0.18); color: #7c3aed; }
+    html[data-theme="dark"] .badge-tag.pro { color: #c4b5fd; }
+
+    /* Right Real DM Translator Stage (.oc-window) */
+    .stage-wrap {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 24px; padding: 20px; backdrop-filter: blur(22px);
+      box-shadow: var(--shadow); position: sticky; top: 80px;
+    }
+    .stage-meta-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; gap: 10px; flex-wrap: wrap; }
+    .stage-pill { font-size: 11.5px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 4px 11px; border-radius: 999px; }
+    .try-hint { font-size: 11.5px; color: var(--muted); }
+
+    .oc-stage-bg {
+      border-radius: 18px; padding: 16px;
+      background: radial-gradient(circle at 20% 20%, var(--bg-grad1), transparent 55%),
+                  radial-gradient(circle at 80% 80%, var(--bg-grad2), transparent 55%),
+                  rgba(127,127,127,0.12);
+      border: 1px solid var(--card-border);
+      display: flex; align-items: center; justify-content: center;
+      min-height: 390px; margin-bottom: 16px;
+    }
+    .oc-window {
+      width: 100%; max-width: 500px; border-radius: 20px;
+      background: linear-gradient(180deg, var(--oc-tint), transparent 45%), var(--oc-bg);
+      border: 1px solid var(--oc-border);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+      color: var(--oc-text); overflow: hidden;
+    }
+    .oc-hdr { display: flex; align-items: center; justify-content: space-between; padding: 10px 13px; border-bottom: 1px solid var(--oc-border); gap: 8px; }
+    .oc-tints { display: flex; align-items: center; gap: 6px; }
+    .oc-dot { width: 12px; height: 12px; border-radius: 50%; cursor: pointer; border: 1.5px solid rgba(127,127,127,0.4); transition: transform 0.14s ease; }
+    .oc-dot:hover { transform: scale(1.22); }
+    .oc-title { font-size: 12px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+    .safe-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); display: inline-block; box-shadow: 0 0 8px var(--green); }
+    .oc-win-btns { display: flex; align-items: center; gap: 5px; }
+    .oc-wbtn {
+      width: 24px; height: 24px; border-radius: 8px; border: 1px solid var(--oc-border);
+      background: var(--oc-surface); color: var(--oc-text); display: grid; place-items: center; font-size: 11px; cursor: pointer;
+    }
+    .oc-wbtn.active { background: var(--accent); color: #fff; border-color: transparent; }
+
+    .oc-body { padding: 13px; min-height: 310px; }
+    .demo-scene { display: none; animation: fadeIn 0.22s ease; }
+    .demo-scene.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .oc-card { background: var(--oc-surface); border: 1px solid var(--oc-border); border-radius: 13px; padding: 10px 12px; margin-bottom: 9px; }
+    .oc-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .oc-chip { font-size: 11px; font-weight: 700; padding: 5px 9px; border-radius: 8px; background: var(--oc-surface); border: 1px solid var(--oc-border); color: var(--oc-text); cursor: pointer; transition: all 0.14s ease; font-family: inherit; }
+    .oc-chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .oc-chip.active { background: var(--accent); color: #fff; border-color: transparent; box-shadow: 0 3px 10px var(--accent-glow); }
+    .oc-btn-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+    /* Interactive DM Chat UI inside .oc-window */
+    .dm-chat-box {
+      border-radius: 14px; padding: 11px;
+      background: var(--card-bg); border: 1px solid var(--oc-border);
+      margin-bottom: 9px;
+    }
+    .dm-chat-hdr {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 8px; margin-bottom: 9px; border-bottom: 1px solid var(--oc-border);
+      font-size: 11.5px; font-weight: 800;
+    }
+    .dm-plat-tag {
+      font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+    }
+    .dm-bubble-in {
+      background: var(--oc-surface); border: 1px solid var(--oc-border);
+      border-radius: 13px 13px 13px 4px; padding: 9px 11px; margin-bottom: 8px; max-width: 94%;
+    }
+    .dm-orig { font-size: 12px; color: var(--oc-text); font-weight: 600; line-height: 1.45; }
+    .dm-trans {
+      margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--oc-border);
+      font-size: 12px; color: var(--accent); font-weight: 700; line-height: 1.45;
+      display: flex; align-items: flex-start; gap: 5px;
+    }
+    .dm-bubble-out {
+      margin-left: auto; max-width: 90%;
+      background: var(--accent); color: #fff;
+      border-radius: 13px 13px 4px 13px; padding: 8px 11px; font-size: 12px; font-weight: 600;
+    }
+    .dm-input-wrap {
+      display: flex; gap: 6px; align-items: center; margin-top: 8px;
+    }
+    .dm-input {
+      flex: 1; padding: 9px 11px; border-radius: 11px;
+      background: var(--oc-surface); border: 1.5px solid var(--oc-border);
+      color: var(--oc-text); font-size: 12px; font-weight: 600; font-family: inherit; outline: none;
+    }
+    .dm-input:focus { border-color: var(--accent); }
+    .dm-convert-btn {
+      padding: 9px 11px; border-radius: 11px; border: none;
+      background: var(--accent); color: #fff; font-size: 11px; font-weight: 800;
+      cursor: pointer; white-space: nowrap; font-family: inherit;
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+    .dm-convert-btn:hover { opacity: 0.92; }
+    .dm-safe-banner {
+      margin-top: 8px; padding: 7px 10px; border-radius: 10px;
+      background: rgba(5, 150, 105, 0.12); border: 1px solid rgba(5, 150, 105, 0.32);
+      color: var(--green); font-size: 11px; font-weight: 700;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .safety-item {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 10px; border-radius: 10px;
+      background: var(--oc-surface); border: 1px solid var(--oc-border);
+      margin-bottom: 6px; font-size: 12px; font-weight: 700;
+    }
+    .safety-pill-ok {
+      font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+      background: rgba(5, 150, 105, 0.14); color: var(--green);
+    }
+
+    .stage-info h4 { font-size: 17.5px; font-weight: 800; margin-bottom: 5px; }
+    .stage-info .desc { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; }
+    .steps-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 600px) { .steps-row { grid-template-columns: 1fr; } }
+    .step-chip { background: rgba(127,127,127,0.08); border: 1px solid var(--card-border); border-radius: 12px; padding: 9px 10px; font-size: 11.5px; color: var(--text); }
+    .step-chip b { display: block; color: var(--accent); font-size: 10.5px; margin-bottom: 2px; }
+
+    /* Security Fortress Section */
+    .sec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .sec-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px; padding: 20px; backdrop-filter: blur(18px); box-shadow: var(--shadow); }
+    .sec-card h3 { font-size: 15.5px; font-weight: 800; margin-bottom: 6px; }
+    .sec-card p { font-size: 13px; color: var(--muted); }
+
+    /* Download Card */
+    .dl-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow); backdrop-filter: blur(18px); }
+    .dl-card.featured { border: 2px solid var(--accent); }
+    .dl-tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+    .dl-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    .dl-card ul { list-style: none; margin: 14px 0 22px; font-size: 13.5px; color: var(--muted); }
+    .dl-card li { padding: 4px 0; }
+    .dl-card li::before { content: "✓ "; color: var(--green); font-weight: 800; }
+    .dl-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+
+    /* Pricing Section (100% Unified with OneClip Studio) */
+    .credit-rule-pill {
+      max-width: 780px; margin: -10px auto 26px; padding: 11px 18px; border-radius: 15px;
+      background: var(--accent-soft); border: 1px solid rgba(37, 99, 235, 0.25);
+      text-align: center; font-size: 13.5px; font-weight: 700; color: var(--text);
+      backdrop-filter: blur(14px);
+    }
+    .credit-rule-pill strong { color: var(--accent); font-weight: 900; }
+    .price-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-bottom: 18px; }
+    @media (max-width: 780px) { .price-grid { grid-template-columns: 1fr; } }
+    .price-card {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 24px; padding: 28px 26px; backdrop-filter: blur(20px);
+      box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between;
+      position: relative;
+    }
+    .price-card.pro {
+      border: 2px solid var(--accent);
+      background: linear-gradient(165deg, var(--accent-soft) 0%, var(--card-bg) 52%);
+      box-shadow: 0 18px 46px var(--accent-glow);
+    }
+    .price-top-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .price-name { font-size: 20px; font-weight: 900; letter-spacing: -0.02em; }
+    .price-badge { font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: rgba(5, 150, 105, 0.14); color: var(--green); }
+    .price-badge.pro { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; box-shadow: 0 4px 12px var(--accent-glow); }
+    .price-amount { display: flex; align-items: baseline; gap: 6px; margin: 4px 0 8px; }
+    .price-num { font-size: 34px; font-weight: 900; letter-spacing: -0.03em; color: var(--text); }
+    .price-unit { font-size: 14px; font-weight: 700; color: var(--muted); }
+    .price-desc { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+    .price-list { list-style: none; margin: 0 0 22px; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; color: var(--text); }
+    .price-list li { display: flex; align-items: flex-start; gap: 8px; line-height: 1.45; }
+    .price-list li::before { content: "✓"; color: var(--green); font-weight: 900; flex-shrink: 0; }
+    .price-card.pro .price-list li::before { color: var(--accent); }
+    .price-rollover {
+      font-size: 12px; font-weight: 700; padding: 8px 12px; border-radius: 11px;
+      background: rgba(127, 127, 127, 0.08); border: 1px solid var(--card-border);
+      color: var(--muted); margin-bottom: 16px;
+    }
+    .price-rollover strong { color: var(--text); }
+
+    .pack-wrap {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 22px; padding: 20px 24px; backdrop-filter: blur(18px); box-shadow: var(--shadow);
+    }
+    .pack-hdr { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+    .pack-hdr h3 { font-size: 16.5px; font-weight: 850; }
+    .pack-hdr span { font-size: 12.5px; font-weight: 700; color: var(--green); background: rgba(5,150,105,0.12); padding: 4px 11px; border-radius: 999px; }
+    .pack-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    @media (max-width: 720px) { .pack-grid { grid-template-columns: 1fr; } }
+    .pack-card {
+      background: rgba(127, 127, 127, 0.055); border: 1px solid var(--card-border);
+      border-radius: 16px; padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .pack-card.best { border-color: var(--accent); background: var(--accent-soft); }
+    .pack-info h4 { font-size: 15.5px; font-weight: 850; display: flex; align-items: center; gap: 7px; margin-bottom: 4px; }
+    .pack-save-tag { font-size: 10.5px; font-weight: 800; padding: 2px 7px; border-radius: 999px; background: var(--accent); color: #fff; }
+    .pack-info p { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+    .pack-price { text-align: right; flex-shrink: 0; }
+    .pack-price strong { display: block; font-size: 21px; font-weight: 900; letter-spacing: -0.02em; }
+    .pack-price span { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+    .price-footnote { margin-top: 14px; text-align: center; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+
+    /* Accordion FAQ Section */
+    .faq-cats { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 22px; }
+    .faq-cat-btn {
+      padding: 7px 15px; border-radius: 999px; font-size: 13px; font-weight: 700;
+      background: var(--card-bg); border: 1px solid var(--card-border); color: var(--muted);
+      cursor: pointer; font-family: inherit; backdrop-filter: blur(14px); transition: all 0.18s ease;
+    }
+    .faq-cat-btn:hover { background: var(--card-hover); color: var(--text); }
+    .faq-cat-btn.active { background: var(--accent); color: #fff; border-color: transparent; box-shadow: 0 4px 14px var(--accent-glow); }
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 11px; }
+    .faq-item {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 18px; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow); overflow: hidden;
+      transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .faq-item.open { background: var(--card-hover); border-color: var(--accent); box-shadow: 0 12px 30px var(--accent-glow); }
+    .faq-item.hidden { display: none; }
+    .faq-q {
+      width: 100%; border: none; background: transparent; color: var(--text);
+      padding: 18px 22px; text-align: left; cursor: pointer; font-family: inherit;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      font-size: 15.5px; font-weight: 800; line-height: 1.45; letter-spacing: -0.015em;
+    }
+    .faq-q-left { display: flex; align-items: center; gap: 11px; }
+    .faq-q-badge { flex-shrink: 0; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+    .faq-chev {
+      flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+      background: rgba(127,127,127,0.10); border: 1px solid var(--card-border);
+      display: grid; place-items: center; color: var(--muted);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, color 0.2s ease;
+    }
+    .faq-item.open .faq-chev { transform: rotate(180deg); background: var(--accent); color: #fff; border-color: transparent; }
+    .faq-a-wrap { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
+    .faq-item.open .faq-a-wrap { grid-template-rows: 1fr; }
+    .faq-a-inner { overflow: hidden; }
+    .faq-a { padding: 0 22px 19px 22px; font-size: 14px; color: var(--muted); line-height: 1.7; border-top: 1px solid var(--card-border); padding-top: 14px; }
+    .faq-a strong { color: var(--text); }
+    .faq-a a { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .faq-guide-banner {
+      max-width: 860px; margin: 24px auto 0;
+      background: linear-gradient(135deg, var(--accent-soft), var(--card-bg));
+      border: 1.5px solid var(--accent); border-radius: 22px; padding: 22px 26px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      backdrop-filter: blur(18px); box-shadow: var(--shadow);
+    }
+    .faq-guide-banner h3 { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+    .faq-guide-banner p { font-size: 13.5px; color: var(--muted); }
+
+    footer { margin-top: 56px; padding: 30px 0 46px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
+    .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a:hover { color: var(--text); text-decoration: underline; }
+  </style>
+  <script src="./i18n.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <img class="brand-badge" src="./logo.svg" alt="TalktoU" />
+        <span>TalktoU</span>
+      </a>
+
+      <!-- IOG Signature 5-Style Switcher -->
+      <div class="theme-bar" title="시그니처 5가지 스타일 전환">
+        <span>시그니처 테마</span>
+        <button class="t-dot active" data-set-theme="gray" style="background:#94a3b8" title="뉴트럴 그레이 (기본)"></button>
+        <button class="t-dot" data-set-theme="dark" style="background:#111827" title="미드나잇 다크"></button>
+        <button class="t-dot" data-set-theme="blue" style="background:#3b82f6" title="오션 블루"></button>
+        <button class="t-dot" data-set-theme="rose" style="background:#ec4899" title="로즈 핑크"></button>
+        <button class="t-dot" data-set-theme="mint" style="background:#10b981" title="에메랄드 민트"></button>
+      </div>
+
+      <div class="nav-links">
+        <a href="#why">왜 TalktoU인가</a>
+        <a href="#features">실시간 체험</a>
+        <a href="#pricing">요금제</a>
+        <a href="./guide.html">사용기능법</a>
+        <a href="#faq">FAQ</a>
+        <a href="#download">설치하기</a>
+        <a href="./login.html" class="nav-login">Google 1초 로그인</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <div class="pill-row">
+        <span class="pill safe">🛡️ 100% 수동 전송 안전 모드 · 계정 정지 위험 0%</span>
+        <span class="pill hl">💬 5대 글로벌 DM 실시간 지원 · PC 카톡/라인 확장 예정</span>
+        <span class="pill">⚡ Ctrl+Enter 자동 언어 감지 · 성별/말투 원어민 변환</span>
+      </div>
+      <h1>복사·붙여넣기 없이,<br />모든 해외 DM을 원어민처럼 대화하세요</h1>
+      <p>
+        인스타그램 · 페이스북 메신저 · X(트위터) · 왓츠앱 · 틱톡 DM까지.
+        <strong>상대방 메시지는 실시간 자동 번역</strong>되고, 내 한국어 답장은 <strong>Ctrl+Enter 한 번</strong>으로
+        상대 언어·성별·말투에 맞춘 자연스러운 원어민 표현으로 즉시 변환됩니다.
+      </p>
+      <div class="cta-row">
+        <a href="#features" class="btn btn-primary">💬 지금 바로 UI 체험하기</a>
+        <a href="#download" class="btn btn-glass">⬇️ 크롬 확장 설치 안내</a>
+        <a href="./guide.html" class="btn btn-glass">📖 사용기능법 보기</a>
+      </div>
+    </header>
+
+    <div class="trust-strip">
+      <div class="trust-item"><strong><span class="big-num">100%</span> 수동 전송 안전</strong><span>자동 발송·매크로 0% · 계정 보호 최우선</span></div>
+      <div class="trust-item"><strong>5대 DM + PC 확장</strong><span>인스타·페북·X·왓츠앱·틱톡 (+ 카톡·라인 예정)</span></div>
+      <div class="trust-item"><strong>Ctrl+Enter 원어민 변환</strong><span>상대 언어 자동 감지 · 내 말투/반말/존댓말</span></div>
+      <div class="trust-item"><strong>대화 기록 미저장</strong><span>민감 사이트 원천 제외 · 최소 권한 설계</span></div>
+    </div>
+
+    <div class="plat-strip" aria-label="지원 플랫폼">
+      <span class="plat-chip">📸 Instagram DM</span>
+      <span class="plat-chip">💙 Facebook Messenger</span>
+      <span class="plat-chip">𝕏 X (Twitter) DM</span>
+      <span class="plat-chip">🟢 WhatsApp Web</span>
+      <span class="plat-chip">🎵 TikTok DM</span>
+      <span class="plat-chip soon">🖥️ PC 카카오톡 · 라인 데스크탑 (확장 예정)</span>
+    </div>
+
+    <!-- Install Section -->
+    <section id="download" style="padding-top:18px;">
+      <h2 class="sec-title">설치하기 (크롬 웹스토어 심사 준비 중 · 10초 시작)</h2>
+      <p class="sec-sub">OneClip Studio와 동일한 Apple Liquid Glass 디자인 · 무거운 외부 프로그램 없이 크롬 확장 하나로 5대 DM에 즉시 적용됩니다.</p>
+
+      <div class="dl-card featured" style="max-width:860px;margin:0 auto;">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+            <span class="dl-tag" style="margin:0;">CHROME EXTENSION v3.1 · 100% MANUAL SEND SAFE MODE</span>
+            <span class="pill safe" style="padding:4px 11px;font-size:11.5px;">자동 발송 0% · 계정 안전</span>
+          </div>
+          <h3>TalktoU — 실시간 원어민 DM 번역기 (Chrome · Edge · Whale · Brave)</h3>
+          <ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 18px;margin:14px 0 18px;">
+            <li><strong>5대 글로벌 DM 실시간 오버레이:</strong> 인스타·페북 메신저·X·왓츠앱·틱톡 DM 자동 인식</li>
+            <li><strong>Ctrl+Enter 자동 언어 감지 변환:</strong> 한국어로 입력 후 단축키 한 번으로 원어민 문장 완성</li>
+            <li><strong>화자 성별 &amp; 3종 말투 맞춤:</strong> 남성/여성 어조 + 내 말투·친근 반말·정중 존댓말 선택</li>
+            <li><strong>/? AI 답변 &amp; 사진 1클릭 번역:</strong> 막히는 답장 추천 및 채팅방 이미지 텍스트 즉시 번역</li>
+          </ul>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-bottom:18px;">
+            <div style="padding:11px 14px;border-radius:13px;background:rgba(127,127,127,0.07);border:1px solid var(--card-border);font-size:12.5px;color:var(--muted);line-height:1.5;">
+              <strong style="color:var(--accent);display:block;margin-bottom:2px;">STEP 1 · 확장 설치 &amp; 언어 선택</strong>
+              크롬 확장 설치 후 내 언어(한국어)와 기본 말투·성별만 한 번 설정하세요.
+            </div>
+            <div style="padding:11px 14px;border-radius:13px;background:rgba(127,127,127,0.07);border:1px solid var(--card-border);font-size:12.5px;color:var(--muted);line-height:1.5;">
+              <strong style="color:var(--accent);display:block;margin-bottom:2px;">STEP 2 · DM 열면 자동 번역 &amp; Ctrl+Enter</strong>
+              수신 메시지는 바로 번역되고, 답장은 <code>Ctrl+Enter</code>로 변환 후 직접 확인하고 전송합니다.
+            </div>
+          </div>
+        </div>
+        <div>
+          <a href="./login.html" class="btn btn-primary" style="width:100%;padding:15px 24px;font-size:16px;">🚀 크롬 웹스토어 출시 알림 · 무료 체험 미리 시작하기</a>
+          <p class="dl-note" style="text-align:center;">
+            ※ Chrome Web Store 심사 패키지 준비 중 · PC 카카오톡·라인 전용 데스크탑 앱도 순차 확장 예정입니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="dl-card" style="max-width:860px;margin:16px auto 0;padding:18px 22px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-color:var(--accent);background:var(--accent-soft);">
+        <div style="flex:1;min-width:240px;">
+          <div style="font-size:15.5px;font-weight:900;color:var(--text);margin-bottom:4px;">🎁 무료 체험 + BYOK(내 API 키) 평생 지원</div>
+          <div style="font-size:13px;color:var(--muted);line-height:1.5;">카드 등록 없이 무료로 체험하거나, 내 OpenAI/Gemini API 키를 연결해 평생 0원 구독으로 자유롭게 사용해 보세요.</div>
+        </div>
+        <a href="./login.html" class="btn btn-primary" style="white-space:nowrap;">Google 1초 시작하기 →</a>
+      </div>
+    </section>
+
+    <!-- Why IOG DM (Differentiation) -->
+    <section id="why">
+      <h2 class="sec-title">남들은 창 2개 띄우고 복붙 6단계, 우리는 채팅창 안에서 1번</h2>
+      <p class="sec-sub">해외 팬·바이어·연인과 실시간으로 대화할 때 번역기 왔다 갔다 하는 순간 대화 흐름이 끊깁니다.</p>
+      <div class="diff-grid">
+        <div class="diff-card">
+          <div class="diff-head">
+            <h3>기존 방식 (번역기 창 전환 &amp; 복붙 반복)</h3>
+            <span class="diff-badge bad">대화 끊김 · 어색한 번역체</span>
+          </div>
+          <div class="flow-pills">
+            <span class="flow-pill">① 상대 DM 복사</span>
+            <span class="flow-pill">② 번역기 탭 전환</span>
+            <span class="flow-pill">③ 붙여넣기 확인</span>
+            <span class="flow-pill">④ 답장 한국어 입력</span>
+            <span class="flow-pill">⑤ 딱딱한 직역문 복사</span>
+            <span class="flow-pill">⑥ DM 복귀 후 붙여넣기</span>
+          </div>
+          <p class="diff-summary">태국어·일본어·영어 슬랭과 어미(남성/여성 화자)를 놓치기 쉽고, 자동 발송 봇을 쓰면 소중한 계정이 정지될 위험이 큽니다.</p>
+        </div>
+
+        <div class="diff-card win">
+          <div class="diff-head">
+            <h3>TalktoU (100% 수동 안전 모드)</h3>
+            <span class="diff-badge good">채팅창 인라인 · 0.5초 변환</span>
+          </div>
+          <div class="flow-pills">
+            <span class="flow-pill">💬 수신 DM 자동 번역</span>
+            <span class="flow-pill">⚡ Ctrl+Enter 원어민 변환</span>
+            <span class="flow-pill">🎭 성별·말투 3종 맞춤</span>
+            <span class="flow-pill">🧠 /? AI 답변 추천</span>
+            <span class="flow-pill">🖼 사진 1클릭 번역</span>
+            <span class="flow-pill">🛡️ 직접 확인 후 수동 전송</span>
+          </div>
+          <p class="diff-summary"><strong>채팅창을 단 한 번도 벗어나지 않고</strong> 원어민 감성으로 대화합니다. 자동 전송이 절대 없어 인스타·왓츠앱·X 계정이 100% 안전합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section id="free-value">
+      <h2 class="sec-title">복붙 번역기·위험한 자동 봇과 무엇이 다른가요?</h2>
+      <p class="sec-sub">원어민 뉘앙스 품질과 계정 안전성, 두 가지를 모두 타협 없이 설계했습니다.</p>
+      <div class="cmp-wrap">
+        <div class="cmp-scroll">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th style="width:34%;">핵심 비교 항목</th>
+                <th class="col-win" style="width:38%;">
+                  <div class="cmp-win-hdr">
+                    <span>TalktoU</span>
+                    <span class="cmp-win-pill">★ SAFE &amp; NATIVE</span>
+                  </div>
+                </th>
+                <th style="width:28%;">일반 번역기 / 자동화 봇</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="cmp-feat-row">
+                    <span class="cmp-feat-ico">🛡️</span>
+                    <div>
+                      <span class="cmp-feat-name">계정 안전성 (전송 방식)</span>
+                      <span class="cmp-feat-tags">인스타·왓츠앱·X·틱톡 정책 준수</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 100% 수동 전송 안전 모드</span>
+                  <div class="cmp-win-sub">자동 발송·매크로 0% · 사용자가 직접 Enter로 전송</div>
+                </td>
+                <td class="cmp-paid">
+                  자동 응답·매크로 봇 사용 시<br />
+                  <span class="cmp-price-bad">계정 잠금·영구 정지 위험</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cmp-feat-row">
+                    <span class="cmp-feat-ico">⚡</span>
+                    <div>
+                      <span class="cmp-feat-name">답장 입력 &amp; 언어 감지</span>
+                      <span class="cmp-feat-tags">한국어 입력 → 상대 언어 즉시 변환</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ Ctrl+Enter 0.5초 인라인 변환</span>
+                  <div class="cmp-win-sub">대화방 상대 언어 자동 감지 · 탭 전환 0회</div>
+                </td>
+                <td class="cmp-paid">
+                  매번 번역기 사이트 왕복<br />
+                  <span class="cmp-price-bad">복붙 6단계 · 대화 흐름 단절</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cmp-feat-row">
+                    <span class="cmp-feat-ico">🎭</span>
+                    <div>
+                      <span class="cmp-feat-name">원어민 어조 · 성별 맞춤</span>
+                      <span class="cmp-feat-tags">태국어 ครับ/ค่ะ · 일본어 반말/존댓말</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 성별(남/여) + 말투 3종</span>
+                  <div class="cmp-win-sub">내 말투 · 친근 반말 · 정중 존댓말 원클릭 전환</div>
+                </td>
+                <td class="cmp-paid">
+                  기계적인 직역체<br />
+                  <span class="cmp-price-bad">어색한 어미 · 뉘앙스 오해</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cmp-feat-row">
+                    <span class="cmp-feat-ico">🧠</span>
+                    <div>
+                      <span class="cmp-feat-name">AI 답변 추천 &amp; 사진 번역</span>
+                      <span class="cmp-feat-tags">/? 질문 · 채팅 이미지 OCR</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 채팅창 안에서 즉시 실행</span>
+                  <div class="cmp-win-sub">/?로 답장 초안 생성 · 이미지 1클릭 번역</div>
+                </td>
+                <td class="cmp-paid">
+                  ChatGPT·OCR 앱 별도 실행<br />
+                  <span class="cmp-price-bad">스크린샷 저장 후 재업로드</span>
+                </td>
+              </tr>
+              <tr class="cmp-total-row">
+                <td>요금 유연성 &amp; 보안</td>
+                <td class="cmp-win-cell">Free(체험·BYOK) + Pro 클라우드 · Zero-Log</td>
+                <td class="cmp-paid"><span class="cmp-price-bad">월 $15~30 고정 과금 · 서버 로그 저장</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cmp-note">
+          💡 <strong>계정 보호 원칙:</strong> TalktoU는 메신저의 전송 버튼을 절대 자동으로 누르지 않습니다.
+          오직 화면 텍스트 번역과 입력창 문장 변환만 도와드리며, 최종 확인과 전송은 100% 사용자가 직접 수행합니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Real-UI Showcase -->
+    <section id="features">
+      <h2 class="sec-title">실제 DM 채팅창 &amp; Liquid Glass 패널로 직접 체험하기</h2>
+      <p class="sec-sub">왼쪽 기능을 클릭하고, 오른쪽 실제 패널에서 직접 플랫폼 전환·말투 선택·Ctrl+Enter 변환·5색 테마를 눌러보세요!</p>
+
+      <div class="showcase">
+        <div class="feat-list" id="featList">
+          <button class="feat-tab active" data-feat="0" type="button"><span class="feat-ico">💬</span><div class="feat-meta"><h3>실시간 수신 DM 원어민 번역 <span class="badge-tag">5대 DM</span></h3><p>인스타·왓츠앱·X·페북·틱톡 수신 메시지 아래 원어민 번역 자동 표시</p></div></button>
+          <button class="feat-tab" data-feat="1" type="button"><span class="feat-ico">⚡</span><div class="feat-meta"><h3>Ctrl+Enter 답장 변환 &amp; 말투 선택 <span class="badge-tag">직접체험</span></h3><p>한국어 입력 → Ctrl+Enter로 성별·말투 맞춤 원어민 문장 즉시 변환</p></div></button>
+          <button class="feat-tab" data-feat="2" type="button"><span class="feat-ico">🛡️</span><div class="feat-meta"><h3>100% 수동 전송 안전 모드 <span class="badge-tag">계정안전</span></h3><p>자동 발송·매크로 0% · 민감 사이트 원천 제외 · 대화 미저장</p></div></button>
+          <button class="feat-tab" data-feat="3" type="button"><span class="feat-ico">🎨</span><div class="feat-meta"><h3>시그니처 5색 테마 &amp; 3단계 플로팅 바</h3><p>그레이·다크·블루·로즈·민트 · 전체 바 / 미니 캡슐 / 숨김(Ctrl+Alt+B)</p></div></button>
+          <button class="feat-tab" data-feat="4" type="button"><span class="feat-ico">🧠</span><div class="feat-meta"><h3>/? AI 원어민 답변 &amp; 사진 1클릭 번역</h3><p>채팅창에서 /?로 상황별 답장 추천 · 상대가 보낸 사진 글자 즉시 번역</p></div></button>
+          <button class="feat-tab" data-feat="5" type="button"><span class="feat-ico">🖥️</span><div class="feat-meta"><h3>PC 카카오톡 · 라인 데스크탑 확장 <span class="badge-tag pro">예정</span></h3><p>웹 DM에 이어 Windows PC 카카오톡·라인 실시간 오버레이 번역 지원</p></div></button>
+        </div>
+
+        <div class="stage-wrap">
+          <div class="stage-meta-top">
+            <span class="stage-pill" id="stagePill">실제 UI 프리뷰 · 5대 DM 실시간 오버레이</span>
+            <span class="try-hint">상단 5색 도트를 누르면 패널과 사이트 테마가 동기화됩니다</span>
+          </div>
+
+          <div class="oc-stage-bg">
+            <div class="oc-window" id="ocWindow">
+              <div class="oc-hdr">
+                <div class="oc-tints">
+                  <span class="oc-dot" style="background:#94a3b8" data-set-theme="gray" title="그레이 기본"></span>
+                  <span class="oc-dot" style="background:#111827" data-set-theme="dark" title="미드나잇 다크"></span>
+                  <span class="oc-dot" style="background:#3b82f6" data-set-theme="blue" title="오션 블루"></span>
+                  <span class="oc-dot" style="background:#ec4899" data-set-theme="rose" title="로즈 핑크"></span>
+                  <span class="oc-dot" style="background:#10b981" data-set-theme="mint" title="에메랄드 민트"></span>
+                </div>
+                <span class="oc-title"><span class="safe-dot"></span> TalktoU 실시간 번역</span>
+                <div class="oc-win-btns">
+                  <button class="oc-wbtn active" type="button" title="창 고정">📌</button>
+                  <button class="oc-wbtn" type="button" title="미니 캡슐">➖</button>
+                </div>
+              </div>
+
+              <div class="oc-body">
+                <!-- Scene 0: Live Incoming DM Translation across 5 platforms -->
+                <div class="demo-scene active" data-scene="0">
+                  <div class="dm-chat-box">
+                    <div class="dm-chat-hdr">
+                      <span id="dmPeerName">@mint_bkk (태국어 자동 감지)</span>
+                      <span class="dm-plat-tag" id="dmPlatBadge">Instagram DM</span>
+                    </div>
+                    <div class="dm-bubble-in">
+                      <div class="dm-orig" id="dmOrigMsg">"วันนี้ว่างไหมคะ อยากชวนไปกินคาเฟ่แถวอารีย์ด้วยกัน ☕️✨"</div>
+                      <div class="dm-trans" id="dmTransMsg"><span>🌐</span><span>"오늘 시간 괜찮으세요? 아리 근처 카페 같이 가고 싶어요 ☕️✨"</span></div>
+                    </div>
+                    <div class="dm-safe-banner">
+                      <span>✓ 실시간 수신 번역 ON · 원문 보존</span>
+                      <span>🛡️ 수동 전송</span>
+                    </div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-plat="ig">📸 인스타 (태국어)</button>
+                    <button class="oc-chip" type="button" data-plat="wa">🟢 왓츠앱 (영어)</button>
+                    <button class="oc-chip" type="button" data-plat="x">𝕏 X DM (일본어)</button>
+                    <button class="oc-chip" type="button" data-plat="fb">💙 페북 (스페인어)</button>
+                    <button class="oc-chip" type="button" data-plat="tt">🎵 틱톡 (영어)</button>
+                  </div>
+                </div>
+
+                <!-- Scene 1: Interactive Ctrl+Enter Native Reply & Tone Selector -->
+                <div class="demo-scene" data-scene="1">
+                  <div class="dm-chat-box">
+                    <div class="dm-chat-hdr">
+                      <span>⚡ 답장 변환 테스트 (직접 Ctrl+Enter 눌러보세요!)</span>
+                      <span class="dm-plat-tag" id="replyLangTag">→ 영어 (EN)</span>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px;">
+                      <button class="oc-chip active" type="button" data-rlang="en">🇺🇸 영어</button>
+                      <button class="oc-chip" type="button" data-rlang="ja">🇯🇵 일본어</button>
+                      <button class="oc-chip" type="button" data-rlang="th">🇹🇭 태국어</button>
+                      <span style="width:1px;background:var(--oc-border);margin:0 2px;"></span>
+                      <button class="oc-chip active" type="button" data-rtone="natural">내 말투</button>
+                      <button class="oc-chip" type="button" data-rtone="casual">친근 반말</button>
+                      <button class="oc-chip" type="button" data-rtone="polite">비즈니스·존댓말</button>
+                    </div>
+                    <div style="display:flex;gap:5px;margin-bottom:8px;align-items:center;font-size:11px;color:var(--oc-muted);">
+                      <span>화자 성별:</span>
+                      <button class="oc-chip active" type="button" data-rgender="male">남성</button>
+                      <button class="oc-chip" type="button" data-rgender="female">여성</button>
+                    </div>
+                    <div class="dm-input-wrap">
+                      <input id="dmReplyInput" class="dm-input" type="text" value="오늘 저녁 7시에 시간 괜찮아? 같이 밥 먹자!" aria-label="한국어 답장 입력" />
+                      <button id="btnCtrlEnter" class="dm-convert-btn" type="button">Ctrl+↵ 변환</button>
+                    </div>
+                    <div class="dm-safe-banner" id="replyStatusBanner">
+                      <span>💡 한국어 입력 후 [Ctrl+↵ 변환] 클릭 → 전송은 직접 확인 후 Enter!</span>
+                    </div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip" type="button" data-sample="dinner">예시1: 저녁 약속</button>
+                    <button class="oc-chip" type="button" data-sample="collab">예시2: 해외 협업 문의</button>
+                    <button class="oc-chip" type="button" data-sample="thanks">예시3: 팬 감사 답장</button>
+                  </div>
+                </div>
+
+                <!-- Scene 2: 100% Manual Send Safety Mode -->
+                <div class="demo-scene" data-scene="2">
+                  <div class="oc-card" style="border-color:rgba(5,150,105,0.4);background:rgba(5,150,105,0.08);">
+                    <div class="oc-row">
+                      <strong style="font-size:12.5px;color:var(--green);">🛡️ 100% 수동 전송 안전 모드 활성화됨</strong>
+                      <span class="safety-pill-ok">LOCKED ON</span>
+                    </div>
+                    <div style="font-size:11.5px;color:var(--oc-muted);margin-top:4px;">
+                      어떤 플랫폼에서도 메시지를 대신 전송하지 않습니다. 변환된 문장을 눈으로 확인한 뒤 사용자가 직접 Enter를 눌러 발송합니다.
+                    </div>
+                  </div>
+                  <div class="safety-item"><span>자동 발송 · 클릭 매크로</span><span class="safety-pill-ok">0% 원천 차단</span></div>
+                  <div class="safety-item"><span>은행 · 결제 · 인증 도메인</span><span class="safety-pill-ok">자동 제외</span></div>
+                  <div class="safety-item"><span>대화 내용 서버 DB 보관</span><span class="safety-pill-ok">Zero-Log 미저장</span></div>
+                  <div class="safety-item" style="margin-bottom:0;"><span>실행 범위 (최소 권한)</span><span class="safety-pill-ok">5대 DM 도메인 전용</span></div>
+                </div>
+
+                <!-- Scene 3: 5-Theme & 3-Mode Floating Bar -->
+                <div class="demo-scene" data-scene="3">
+                  <div class="oc-card" id="dmThemeStageBox">
+                    <div style="font-size:12.5px;font-weight:800;margin-bottom:5px;">🎨 시그니처 5색 Apple Liquid Glass</div>
+                    <div style="font-size:11.5px;color:var(--oc-muted);line-height:1.5;">
+                      상단 5색 도트(그레이·다크·블루·로즈·민트)를 눌러보세요. OneClip Studio와 동일한 글래스 디자인이 채팅창 위에 자연스럽게 녹아듭니다.
+                    </div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-barmode="full">전체 플로팅 바</button>
+                    <button class="oc-chip" type="button" data-barmode="mini">➖ 일자 미니 캡슐</button>
+                    <button class="oc-chip" type="button" data-barmode="hidden">👁️ 숨김 (Ctrl+Alt+B 복구)</button>
+                  </div>
+                </div>
+
+                <!-- Scene 4: /? AI Native Reply & Photo Translate -->
+                <div class="demo-scene" data-scene="4">
+                  <div class="dm-chat-box" id="aiHelperStage">
+                    <div class="dm-chat-hdr">
+                      <span>🧠 /? AI 원어민 답변 추천</span>
+                      <span class="dm-plat-tag">입력창에서 /?</span>
+                    </div>
+                    <div class="dm-bubble-in">
+                      <div class="dm-orig">입력: <code>/? 바빠서 내일 연락한다고 정중하게</code></div>
+                      <div class="dm-trans"><span>✨</span><span>"I'm a bit swamped today—would it be alright if I get back to you tomorrow? Thanks for understanding!"</span></div>
+                    </div>
+                    <div class="dm-safe-banner">
+                      <span>✓ 입력창에 자동 세팅 완료 · 확인 후 직접 전송하세요</span>
+                    </div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-ai="polite">/? 정중히 내일로 미루기</button>
+                    <button class="oc-chip" type="button" data-ai="biz">/? 협찬 단가 회신</button>
+                    <button class="oc-chip" type="button" data-ai="photo">🖼 채팅 사진 1클릭 번역</button>
+                  </div>
+                </div>
+
+                <!-- Scene 5: PC KakaoTalk & LINE Desktop Roadmap -->
+                <div class="demo-scene" data-scene="5">
+                  <div class="oc-card" style="border-color:var(--accent);">
+                    <div class="oc-row" style="margin-bottom:6px;">
+                      <strong style="font-size:12.5px;">🖥️ Windows PC 카카오톡 · 라인 실시간 번역 (확장 예정)</strong>
+                      <span class="dm-plat-tag">ROADMAP</span>
+                    </div>
+                    <div style="font-size:12px;color:var(--oc-muted);line-height:1.55;">
+                      웹 브라우저 5대 DM에 이어, PC 카카오톡과 LINE 데스크탑 창 옆에도 동일한 Apple Liquid Glass 오버레이 패널이 자동으로 따라붙어 실시간 번역과 <code>Ctrl+Enter</code> 답장 변환을 지원할 예정입니다.
+                    </div>
+                  </div>
+                  <div class="safety-item"><span>PC 카카오톡 실시간 채팅방 연동</span><span class="dm-plat-tag">개발 진행 중</span></div>
+                  <div class="safety-item" style="margin-bottom:0;"><span>PC LINE 데스크탑 + 동일 Pro 계정 통합</span><span class="dm-plat-tag">동시 지원 예정</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-info">
+            <h4 id="stageTitle">5대 글로벌 DM 실시간 수신 번역</h4>
+            <p class="desc" id="stageDesc">인스타그램·페이스북 메신저·X·왓츠앱·틱톡 DM 채팅방을 열면 상대방이 보낸 외국어 메시지 바로 아래에 원어민 감성의 한국어 번역이 실시간으로 표시됩니다.</p>
+            <div class="steps-row" id="stageSteps">
+              <div class="step-chip"><b>STEP 1</b>5대 DM 채팅방 열기</div>
+              <div class="step-chip"><b>STEP 2</b>상대 언어 자동 감지 &amp; 실시간 번역</div>
+              <div class="step-chip"><b>STEP 3</b>원문·번역 나란히 보며 즉시 이해</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security Fortress (4 Cards) -->
+    <section id="security">
+      <h2 class="sec-title">계정 정지 · 개인정보 유출 걱정 0% — 4중 안전 설계</h2>
+      <p class="sec-sub">SNS 운영자와 해외 바이어가 안심하고 매일 쓸 수 있도록 보안과 계정 보호를 최우선으로 만들었습니다.</p>
+      <div class="sec-grid">
+        <div class="sec-card"><h3>🛡️ 100% 수동 전송 안전 모드</h3><p>자동 응답, 자동 클릭, 대량 DM 발송 기능을 일절 넣지 않았습니다. 번역된 답장은 반드시 사용자가 직접 확인하고 전송합니다.</p></div>
+        <div class="sec-card"><h3>🔐 대화 내용 Zero-Log</h3><p>번역 요청 문장은 실시간 변환 직후 메모리에서 폐기되며, 운영자 데이터베이스에 사용자의 사적인 DM 대화 기록을 저장하지 않습니다.</p></div>
+        <div class="sec-card"><h3>🏦 민감 사이트 제외 &amp; 최소 권한</h3><p>오직 허용된 5대 메신저 도메인에서만 동작하며, 은행·홈택스·결제·일반 웹사이트에서는 스크립트가 전혀 실행되지 않습니다.</p></div>
+        <div class="sec-card"><h3>🔑 BYOK 지원 &amp; 엄격한 CSP</h3><p>원하면 개인 API 키를 내 브라우저 로컬 저장소에만 보관해 직접 호출할 수 있으며, 공식 사이트 역시 엄격한 CSP 헤더로 보호합니다.</p></div>
+      </div>
+    </section>
+
+    <!-- Pricing Section (Unified with OneClip Studio) -->
+    <section id="pricing">
+      <h2 class="sec-title">투명한 요금제 — Free(BYOK) vs Pro 클라우드</h2>
+      <p class="sec-sub">무료 체험과 개인 API 키(BYOK) 모드는 평생 0원 · 설정 없이 무제한 원어민 번역이 필요할 때만 Pro를 선택하세요.</p>
+
+      <div class="credit-rule-pill">
+        💬 <strong>선택은 자유롭게:</strong> 개인 API 키를 직접 연결하면 <strong>평생 ₩0 무료</strong>, 키 발급 없이 1초 만에 바로 쓰고 싶다면 <strong>Pro 클라우드 무제한</strong>을 이용하세요.
+      </div>
+
+      <div class="price-grid">
+        <!-- Free / BYOK Plan -->
+        <div class="price-card">
+          <div>
+            <div class="price-top-row">
+              <span class="price-name">Free (체험 · BYOK)</span>
+              <span class="price-badge">평생 무료</span>
+            </div>
+            <div class="price-amount">
+              <span class="price-num">₩0</span>
+              <span class="price-unit">/ 평생</span>
+            </div>
+            <p class="price-desc">무료 클라우드 체험으로 바로 시작하고, 내 API 키(BYOK)를 넣으면 추가 구독료 없이 평생 무제한 사용합니다.</p>
+            <ul class="price-list">
+              <li>5대 글로벌 DM 실시간 수신 번역 &amp; <strong>Ctrl+Enter 답장 변환</strong></li>
+              <li><strong>100% 수동 전송 안전 모드</strong> · 최소 권한 민감 사이트 보호</li>
+              <li>시그니처 <strong>5색 Apple Liquid Glass 테마</strong> &amp; 3단계 플로팅 바</li>
+              <li>화자 성별(남/여) &amp; 3종 말투(내 말투·친근 반말·정중 존댓말)</li>
+              <li><strong>BYOK(내 API 키) 연결 시</strong> 구독료 ₩0 평생 무제한</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-rollover">📌 신규 가입 시 <strong>클라우드 원어민 번역 무료 체험</strong> 즉시 제공 · BYOK 모드 평생 무료</div>
+            <a href="./login.html" class="btn btn-glass" style="width:100%;">무료로 지금 바로 시작하기</a>
+          </div>
+        </div>
+
+        <!-- Pro Cloud Plan -->
+        <div class="price-card pro">
+          <div>
+            <div class="price-top-row">
+              <span class="price-name">TalktoU Pro</span>
+              <span class="price-badge pro">★ 추천 · 키 설정 0초</span>
+            </div>
+            <div class="price-amount">
+              <span class="price-num">₩9,900</span>
+              <span class="price-unit">/ 월</span>
+            </div>
+            <p class="price-desc">복잡한 API 키 발급 없이 로그인만으로 초고속 Cloudflare 글로벌 엣지 원어민 번역을 무제한 이용합니다.</p>
+            <ul class="price-list">
+              <li><strong>Free 전체 기능 포함</strong> + 복잡한 API 키 설정 불필요</li>
+              <li><strong>⚡ 클라우드 초고속 원어민 번역 무제한</strong> <em>(전 세계 20+ 언어 자동 감지)</em></li>
+              <li><strong>🧠 /? AI 원어민 답장 추천</strong> &amp; <strong>🖼 채팅 이미지 1클릭 번역 무제한</strong></li>
+              <li><strong>🖥️ PC 카카오톡 · 라인 데스크탑 앱</strong> 출시 시 동일 계정 무료 연동</li>
+              <li>최신 프리미엄 언어 모델 자동 라우팅 &amp; 우선 속도 보장</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-rollover">💎 <strong>OneClip Studio Pro 회원</strong>은 패밀리 번들 할인 혜택이 자동 적용될 예정입니다.</div>
+            <a href="./login.html" class="btn btn-primary" style="width:100%;">Pro 오픈 알림 · Google 1초 시작</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cross-Promotion Pack Wrap -->
+      <div class="pack-wrap">
+        <div class="pack-hdr">
+          <h3>IOG 패밀리 스튜디오 크로스 프로모션 (예정)</h3>
+          <span>✓ 하나의 IOG 계정으로 패밀리 앱 통합 관리</span>
+        </div>
+        <div class="pack-grid">
+          <div class="pack-card">
+            <div class="pack-info">
+              <h4>OneClip Studio (자매 앱)</h4>
+              <p><strong>단 130KB 올인원 크리에이터 스튜디오</strong><br />캡처·스마트 PDF·팝업차단·8분할 고속 저장·AI 워터마크 제거</p>
+            </div>
+            <div class="pack-price">
+              <a href="https://tolog.kr/app/" class="oc-chip active" style="display:inline-block;padding:7px 12px;">공홈 보기 →</a>
+            </div>
+          </div>
+          <div class="pack-card best">
+            <div class="pack-info">
+              <h4>IOG Creator Bundle <span class="pack-save-tag">패밀리 할인 예정</span></h4>
+              <p><strong>OneClip Studio PRO + TalktoU Pro 통합</strong><br />해외 팬 소통부터 영상 제작·편집 준비까지 올인원 할인</p>
+            </div>
+            <div class="pack-price">
+              <strong>출시 예정</strong>
+              <span>사전 알림 신청 가능</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="price-footnote">
+        🚀 크롬 웹스토어 정식 심사 및 Pro 클라우드 결제 오픈 준비 중입니다. 사전 로그인 시 출시 즉시 무료 체험 혜택을 안내해 드립니다.
+      </p>
+    </section>
+
+    <!-- Accordion FAQ Section -->
+    <section id="faq">
+      <h2 class="sec-title">자주 묻는 질문 (FAQ)</h2>
+      <p class="sec-sub">계정 안전성부터 Ctrl+Enter 변환, 지원 플랫폼, 요금제까지 궁금한 점을 바로 확인하세요.</p>
+
+      <div class="faq-cats" role="tablist" aria-label="FAQ 카테고리">
+        <button class="faq-cat-btn active" type="button" data-faq-cat="all">전체 (8)</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="safe">안전·계정</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="use">번역·단축키</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="plat">플랫폼·PC앱</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="price">요금·보안</button>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open" data-cat="safe">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span class="faq-q-left"><span class="faq-q-badge">안전·계정</span><span>인스타그램이나 왓츠앱 계정이 정지될 위험은 없나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            <strong>없습니다.</strong> 계정 제재가 발생하는 원인은 대부분 '자동 발송·매크로 클릭·대량 DM 봇' 때문입니다. TalktoU는 <strong>100% 수동 전송 안전 모드</strong>로만 동작하며, 자동으로 메시지를 보내거나 버튼을 클릭하는 기능이 아예 없습니다. 사용자가 직접 문장을 확인하고 Enter를 눌러 전송합니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="use">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">번역·단축키</span><span>Ctrl+Enter 변환은 어떻게 작동하나요? 상대방 언어를 매번 골라야 하나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            상대 언어를 <strong>자동 감지</strong>에 두면 현재 열려 있는 채팅방의 최근 상대방 메시지를 분석해 영어·일본어·태국어·스페인어 등으로 자동 맞춰줍니다. 한국어로 편하게 입력한 뒤 <strong>Ctrl+Enter</strong>를 누르면 입력창 내용이 원어민 문장으로 즉시 바뀌며, 확인 후 Enter로 직접 보내면 됩니다. → <a href="./guide.html#sec-shortcuts">단축키 사용법 자세히 보기</a>
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="use">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">번역·말투</span><span>태국어나 일본어처럼 성별·말투 차이가 큰 언어도 자연스럽게 번역되나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            네! 패널에서 <strong>내 성별(남성/여성)</strong>과 <strong>기본 말투(내 말투·친근 반말·정중 존댓말)</strong>를 고를 수 있습니다. 태국어 남성/여성 어미(ครับ/ค่ะ)나 일본어 반말/경어, 영어 친근체/비즈니스체까지 실제 원어민이 DM에서 쓰는 자연스러운 뉘앙스로 변환합니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="use">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">AI 기능</span><span>/? 질문 기능과 사진 1클릭 번역은 어떻게 쓰나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            DM 입력창에 <code>/? 정중하게 내일 연락한다고 써줘</code>처럼 입력하고 <strong>Ctrl+Enter</strong>를 누르면 상대방 언어에 맞는 자연스러운 답장을 바로 작성해 줍니다. 또한 상대방이 보낸 이미지(메뉴판·캡처·안내문) 위의 번역 버튼을 누르면 사진 속 글자도 1클릭으로 번역됩니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="plat">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">플랫폼</span><span>현재 지원하는 DM 사이트와 PC 카카오톡·라인 지원 일정은?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            크롬 확장 v3.1 기준으로 <strong>인스타그램 DM, 페이스북 메신저, X(트위터) DM, 왓츠앱 웹, 틱톡 DM</strong> 5대 플랫폼을 지원합니다. 여기에 Windows용 <strong>PC 카카오톡 · 라인 데스크탑 오버레이 앱</strong>도 패밀리 확장으로 개발 중이며, Pro 계정은 웹과 PC 앱을 하나로 연동할 수 있습니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="plat">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">UI·테마</span><span>플로팅 번역 바가 채팅창을 가리면 어떻게 숨기나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            패널에서 <strong>전체 바 / 미니 아이콘 / 숨김</strong> 3단계 중 원하는 모드를 선택할 수 있으며, 패널 위치와 가로·세로 크기도 자유롭게 드래그 조절됩니다. 완전히 숨긴 뒤에는 단축키 <strong>Ctrl+Alt+B</strong>를 누르면 언제든 다시 복구됩니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="price">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">요금</span><span>Free(BYOK)와 TalktoU Pro의 가장 큰 차이는 무엇인가요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            <strong>Free(BYOK)</strong>는 무료 체험 후 본인의 API 키를 직접 입력하면 IOG 구독료 없이 평생 ₩0으로 사용할 수 있는 모드입니다. <strong>TalktoU Pro</strong>는 API 키 발급이나 관리 없이 Google 로그인 한 번으로 초고속 클라우드 원어민 번역·AI 답변·사진 번역·향후 PC 앱까지 무제한 이용하는 간편 요금제입니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="price">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">보안</span><span>내 DM 대화 내용이 서버에 저장되거나 학습에 쓰이나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            <strong>절대 저장하지 않습니다.</strong> 번역에 필요한 텍스트만 암호화(HTTPS) 전송되어 실시간 번역 결과를 돌려준 즉시 폐기됩니다. 대화 로그 DB 저장이나 광고·모델 학습에 일절 활용하지 않으며, 자세한 내용은 <a href="./privacy.html">개인정보처리방침</a>에서 투명하게 확인하실 수 있습니다.
+          </div></div></div>
+        </div>
+      </div>
+
+      <div class="faq-guide-banner">
+        <div>
+          <h3>버튼 하나하나, 성별·말투 설정부터 단축키까지 자세한 사용법이 궁금하다면?</h3>
+          <p>실제 TalktoU 패널 UI 그대로 버튼을 클릭하며 익히는 사용기능법 페이지를 준비했습니다.</p>
+        </div>
+        <a href="./guide.html" class="btn btn-primary">📖 실제 UI로 보는 사용기능법 →</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-inner">
+        <div>© 2026 IOG Media Studio. 100% 수동 전송 안전 모드 · 모든 플랫폼의 이용약관을 준수합니다.</div>
+        <div class="foot-links">
+          <a href="https://tolog.kr/apps/">IOG 앱 스튜디오</a>
+          <a href="https://tolog.kr/app/">OneClip Studio</a>
+          <a href="./guide.html">사용기능법</a>
+          <a href="./login.html">로그인 / 무료 시작</a>
+          <a href="./privacy.html">개인정보처리방침 (Privacy Policy)</a>
+          <a href="mailto:contact@tolog.kr">문의: contact@tolog.kr</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      // 1) Signature 5-Style Theme Switcher (persisted across site, unified key family)
+      const THEME_KEY = "talktou_site_theme";
+      function applyTheme(t) {
+        const valid = ["gray", "dark", "blue", "rose", "mint"].includes(t) ? t : "gray";
+        document.documentElement.setAttribute("data-theme", valid);
+        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        document.querySelectorAll(".t-dot").forEach((d) => {
+          d.classList.toggle("active", d.dataset.setTheme === valid);
+        });
+      }
+      try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
+      document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+        btn.addEventListener("click", () => applyTheme(btn.dataset.setTheme));
+      });
+
+      // 2) Interactive 6-Feature Showcase
+      const DATA = [
+        {
+          pill: "실제 UI 프리뷰 · 5대 DM 실시간 오버레이",
+          title: "5대 글로벌 DM 실시간 수신 번역",
+          desc: "인스타그램·페이스북 메신저·X·왓츠앱·틱톡 DM 채팅방을 열면 상대방이 보낸 외국어 메시지 바로 아래에 원어민 감성의 한국어 번역이 실시간으로 표시됩니다.",
+          steps: [["STEP 1", "5대 DM 채팅방 열기"], ["STEP 2", "상대 언어 자동 감지 & 실시간 번역"], ["STEP 3", "원문·번역 나란히 보며 즉시 이해"]]
+        },
+        {
+          pill: "실제 UI 프리뷰 · Ctrl+Enter 0.5초 원어민 변환",
+          title: "Ctrl+Enter 자동 언어 감지 & 성별·말투 맞춤 변환",
+          desc: "채팅 입력창에 한국어로 편하게 적은 뒤 Ctrl+Enter를 누르면 상대방 언어와 내가 고른 성별(남/여)·말투(내 말투·친근 반말·비즈니스)에 맞춰 원어민 문장으로 즉시 변환됩니다.",
+          steps: [["STEP 1", "DM 입력창에 한국어로 답장 작성"], ["STEP 2", "Ctrl+Enter로 원어민 문장 즉시 변환"], ["STEP 3", "문장 확인 후 직접 Enter로 안전 전송"]]
+        },
+        {
+          pill: "실제 UI 프리뷰 · 계정 정지 위험 0%",
+          title: "100% 수동 전송 안전 모드 & 최소 권한 보호",
+          desc: "자동 발송·매크로 클릭 기능을 완전히 배제했습니다. 5대 메신저 도메인에서만 동작하며 은행·결제·인증 사이트에서는 원천 비활성화되고 대화 내용은 저장하지 않습니다.",
+          steps: [["STEP 1", "자동 발송·매크로 0% 원천 차단"], ["STEP 2", "변환 문장 확인 후 사용자 직접 전송"], ["STEP 3", "민감 사이트 제외 · Zero-Log 보장"]]
+        },
+        {
+          pill: "실제 UI 프리뷰 · OneClip 패밀리 디자인",
+          title: "시그니처 5색 테마 & 3단계 플로팅 바",
+          desc: "OneClip Studio와 동일한 그레이·다크·블루·로즈·민트 5가지 Apple Liquid Glass 테마를 지원하며, 전체 바·일자 미니 캡슐·숨김(Ctrl+Alt+B 복구) 모드를 자유롭게 전환합니다.",
+          steps: [["STEP 1", "상단 5색 도트로 취향 맞춤 테마 적용"], ["STEP 2", "전체 바 / 미니 아이콘 / 숨김 전환"], ["STEP 3", "창 위치·크기 3방향 자유 리사이즈"]]
+        },
+        {
+          pill: "실제 UI 프리뷰 · AI 원어민 비서",
+          title: "/? AI 원어민 답변 추천 & 사진 1클릭 번역",
+          desc: "어떻게 답장할지 막힐 때는 입력창에 '/? 상황'을 입력해 원어민 초안을 바로 받고, 상대방이 보낸 이미지 속 외국어 글자도 버튼 한 번으로 즉시 번역합니다.",
+          steps: [["STEP 1", "입력창에 '/? 원하는 답변 의도' 입력"], ["STEP 2", "Ctrl+Enter로 자연스러운 원어민 초안 생성"], ["STEP 3", "채팅 이미지 위 [사진 번역] 1클릭"]]
+        },
+        {
+          pill: "패밀리 로드맵 · Windows 데스크탑 확장",
+          title: "PC 카카오톡 · 라인 데스크탑 실시간 번역 (예정)",
+          desc: "브라우저 5대 DM에서 검증된 동일한 Liquid Glass 패널과 Ctrl+Enter 워크플로우를 Windows PC 카카오톡과 LINE 데스크탑 앱까지 그대로 확장합니다.",
+          steps: [["STEP 1", "PC 카톡·라인 채팅창 자동 인식"], ["STEP 2", "실시간 오버레이 번역 & Ctrl+Enter"], ["STEP 3", "동일 IOG 계정으로 웹·PC 통합 연동"]]
+        }
+      ];
+
+      const tabs = Array.from(document.querySelectorAll(".feat-tab"));
+      const scenes = Array.from(document.querySelectorAll(".demo-scene"));
+      const pillEl = document.getElementById("stagePill");
+      const titleEl = document.getElementById("stageTitle");
+      const descEl = document.getElementById("stageDesc");
+      const stepsEl = document.getElementById("stageSteps");
+      let cur = 0;
+
+      function activate(idx) {
+        cur = idx;
+        tabs.forEach((t, i) => t.classList.toggle("active", i === idx));
+        scenes.forEach((s, i) => s.classList.toggle("active", i === idx));
+        const d = DATA[idx];
+        pillEl.textContent = d.pill;
+        titleEl.textContent = d.title;
+        descEl.textContent = d.desc;
+        stepsEl.innerHTML = d.steps.map(([k, v]) => `<div class="step-chip"><b>${k}</b>${v}</div>`).join("");
+      }
+
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener("click", () => activate(idx));
+      });
+
+      function setChipGroupActive(btn, selector) {
+        const parent = btn.parentElement;
+        if (parent) parent.querySelectorAll(selector).forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+      }
+
+      // Scene 0: Platform Switcher
+      const PLAT_DATA = {
+        ig: {
+          peer: "@mint_bkk (태국어 자동 감지)",
+          badge: "Instagram DM",
+          orig: '"วันนี้ว่างไหมคะ อยากชวนไปกินคาเฟ่แถวอารีย์ด้วยกัน ☕️✨"',
+          trans: '"오늘 시간 괜찮으세요? 아리 근처 카페 같이 가고 싶어요 ☕️✨"'
+        },
+        wa: {
+          peer: "Alex · Buyer (영어 자동 감지)",
+          badge: "WhatsApp Web",
+          orig: '"Hey! Could you send over the updated MOQ and shipping quote by Friday?"',
+          trans: '"안녕하세요! 금요일까지 업데이트된 최소주문수량(MOQ)과 배송 견적 보내주실 수 있을까요?"'
+        },
+        x: {
+          peer: "@yuki_tokyo (일본어 자동 감지)",
+          badge: "X (Twitter) DM",
+          orig: '"昨日の動画めちゃくちゃ良かったです！コラボとか興味ありますか？🙌"',
+          trans: '"어제 영상 진짜 너무 좋았어요! 혹시 콜라보 같은 것도 관심 있으신가요? 🙌"'
+        },
+        fb: {
+          peer: "Sofia M. (스페인어 자동 감지)",
+          badge: "Facebook Messenger",
+          orig: '"¡Hola! Me encantó tu producto, ¿hacen envíos internacionales a México?"',
+          trans: '"안녕하세요! 제품이 너무 마음에 드는데, 멕시코로 해외 배송도 되나요?"'
+        },
+        tt: {
+          peer: "@chris_edits (영어 자동 감지)",
+          badge: "TikTok DM",
+          orig: '"Bro this edit goes crazy 🔥 what software did you use for the captions?"',
+          trans: '"와 이 편집 미쳤다 🔥 자막은 어떤 프로그램으로 만든 거예요?"'
+        }
+      };
+      document.querySelectorAll("[data-plat]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setChipGroupActive(btn, "[data-plat]");
+          const d = PLAT_DATA[btn.dataset.plat];
+          if (!d) return;
+          document.getElementById("dmPeerName").textContent = d.peer;
+          document.getElementById("dmPlatBadge").textContent = d.badge;
+          document.getElementById("dmOrigMsg").textContent = d.orig;
+          document.getElementById("dmTransMsg").innerHTML = `<span>🌐</span><span>${d.trans}</span>`;
+        });
+      });
+
+      // Scene 1: Live Interactive Ctrl+Enter Reply Converter
+      let rLang = "en", rTone = "natural", rGender = "male", currentSample = "dinner";
+      const replyInput = document.getElementById("dmReplyInput");
+      const replyLangTag = document.getElementById("replyLangTag");
+      const replyBanner = document.getElementById("replyStatusBanner");
+
+      const SAMPLE_KO = {
+        dinner: "오늘 저녁 7시에 시간 괜찮아? 같이 밥 먹자!",
+        collab: "협업 제안 감사합니다! 조건 확인하고 내일 오전 중으로 회신드릴게요.",
+        thanks: "응원해 주셔서 정말 감사해요! 다음 영상도 기대해 주세요 😊"
+      };
+
+      const REPLY_DICT = {
+        dinner: {
+          en: {
+            natural: { male: "Are you free at 7 PM tonight? Let's grab dinner together!", female: "Are you free around 7 tonight? Would love to grab dinner together!" },
+            casual:  { male: "Free at 7 tonight? Let's go get some food!", female: "Hey, free at 7 tonight? Let's grab dinner together~" },
+            polite:  { male: "Would you happen to be available at 7:00 PM tonight? I'd love to treat you to dinner.", female: "Would you be available around 7:00 PM tonight? It would be lovely to have dinner together." }
+          },
+          ja: {
+            natural: { male: "今日の夜7時って空いてる？一緒にご飯食べよう！", female: "今日の夜7時って空いてる？一緒にご飯食べようね！" },
+            casual:  { male: "今日19時空いてる？飯行こうぜ！", female: "今日19時空いてる？一緒にご飯食べよ〜！" },
+            polite:  { male: "本日の19時頃はお時間よろしいでしょうか？よろしければ一緒にお食事しませんか。", female: "本日の19時頃はお時間ございますか？よろしければご一緒にお食事いかがですか。" }
+          },
+          th: {
+            natural: { male: "เย็นนี้ 1 ทุ่มว่างไหมครับ ไปกินข้าวด้วยกันนะ!", female: "เย็นนี้ 1 ทุ่มว่างไหมคะ ไปกินข้าวด้วยกันนะ!" },
+            casual:  { male: "เย็นนี้ทุ่มนึงว่างป่ะ ไปหาไรกินกัน!", female: "เย็นนี้ทุ่มนึงว่างมั้ย ไปกินข้าวกันนะ~" },
+            polite:  { male: "ไม่ทราบว่าเย็นนี้เวลา 19:00 น. สะดวกไหมครับ อยากชวนไปทานข้าวด้วยกันครับ", female: "ไม่ทราบว่าเย็นนี้เวลา 19:00 น. สะดวกไหมคะ อยากชวนไปทานข้าวด้วยกันค่ะ" }
+          }
+        },
+        collab: {
+          en: {
+            natural: { male: "Thanks for reaching out about the collab! I'll review the details and get back to you tomorrow morning.", female: "Thank you so much for the collab offer! I'll look over the details and reply tomorrow morning." },
+            casual:  { male: "Thanks for the collab invite! Let me check the details and hit you back tomorrow morning.", female: "Thanks for the collab offer! I'll check the details and message you tomorrow morning~" },
+            polite:  { male: "Thank you for your collaboration inquiry. I will review the terms carefully and follow up by tomorrow morning.", female: "Thank you kindly for the collaboration proposal. I will review the details and respond by tomorrow morning." }
+          },
+          ja: {
+            natural: { male: "コラボのご提案ありがとうございます！内容を確認して明日の午前中にご返信します。", female: "コラボのご提案ありがとうございます！詳細を確認して明日の午前中にお返事しますね。" },
+            casual:  { male: "コラボありがとう！条件見て明日の朝に連絡するね！", female: "コラボのお誘いありがとう！確認して明日の朝に連絡するね〜" },
+            polite:  { male: "この度はコラボレーションのご提案をいただき誠にありがとうございます。条件を確認の上、明日の午前中にご返信申し上げます。", female: "コラボレーションのご提案をいただき誠にありがとうございます。内容を確認し、明日の午前中に改めてご連絡いたします。" }
+          },
+          th: {
+            natural: { male: "ขอบคุณสำหรับข้อเสนอร่วมงานนะครับ เดี๋ยวผมเช็กรายละเอียดแล้วตอบกลับพรุ่งนี้ช่วงเช้าครับ", female: "ขอบคุณสำหรับข้อเสนอร่วมงานนะคะ เดี๋ยวเช็กรายละเอียดแล้วตอบกลับพรุ่งนี้ช่วงเช้าค่ะ" },
+            casual:  { male: "ขอบคุณที่ชวนคอลแลปนะ เดี๋ยวดูรายละเอียดแล้วพรุ่งนี้เช้าทักไป!", female: "ขอบคุณที่ชวนคอลแลปนะ เดี๋ยวดูรายละเอียดแล้วพรุ่งนี้เช้าทักไปนะ~" },
+            polite:  { male: "ขอบพระคุณสำหรับข้อเสนอความร่วมมือครับ ผมขออนุญาตตรวจสอบรายละเอียดและจะติดต่อกลับภายในเช้าวันพรุ่งนี้ครับ", female: "ขอบพระคุณสำหรับข้อเสนอความร่วมมือค่ะ ขออนุญาตตรวจสอบรายละเอียดและจะติดต่อกลับภายในเช้าวันพรุ่งนี้ค่ะ" }
+          }
+        },
+        thanks: {
+          en: {
+            natural: { male: "Thank you so much for all the support! Hope you look forward to the next video too 😊", female: "Thank you so much for supporting me! Stay tuned for the next video 😊" },
+            casual:  { male: "Appreciate the love so much! Next video's gonna be fire too 😊", female: "Thank youuu for all the love! Can't wait to share the next video 😊" },
+            polite:  { male: "Thank you sincerely for your warm support. Please look forward to our upcoming video as well 😊", female: "Thank you sincerely for your kind support. I hope you enjoy our next video as well 😊" }
+          },
+          ja: {
+            natural: { male: "応援してくれて本当にありがとう！次の動画も楽しみにしててね 😊", female: "応援してくれて本当にありがとうございます！次の動画も楽しみにしていてくださいね 😊" },
+            casual:  { male: "応援マジでありがとう！次の動画も期待しててね 😊", female: "応援ほんとにありがとう！次の動画も楽しみにしててね〜 😊" },
+            polite:  { male: "温かい応援をいただき誠にありがとうございます。次回の動画もぜひご期待ください 😊", female: "温かい応援をいただき心より感謝申し上げます。次回の動画も楽しみにお待ちいただけますと幸いです 😊" }
+          },
+          th: {
+            natural: { male: "ขอบคุณที่คอยสนับสนุนนะครับ รอติดตามคลิปหน้าด้วยนะ 😊", female: "ขอบคุณที่คอยสนับสนุนนะคะ รอติดตามคลิปหน้าด้วยน้า 😊" },
+            casual:  { male: "ขอบคุณมากๆ เลยนะที่เชียร์กัน คลิปหน้ารอชมเลย! 😊", female: "ขอบคุณมากๆ เลยนะที่ซัพพอร์ตกัน คลิปหน้ารอดูเลยน้า 😊" },
+            polite:  { male: "ขอขอบพระคุณสำหรับการสนับสนุนอย่างอบอุ่นครับ ฝากติดตามวิดีโอตอนต่อไปด้วยนะครับ 😊", female: "ขอขอบพระคุณสำหรับการสนับสนุนอย่างอบอุ่นค่ะ ฝากติดตามวิดีโอตอนต่อไปด้วยนะคะ 😊" }
+          }
+        }
+      };
+
+      const LANG_LABELS = { en: "→ 영어 (EN)", ja: "→ 일본어 (JA)", th: "→ 태국어 (TH)" };
+
+      function runReplyConvert() {
+        const val = (replyInput.value || "").trim();
+        let out = "";
+        const pack = REPLY_DICT[currentSample];
+        if (pack && (val === SAMPLE_KO[currentSample] || !/[가-힣]/.test(val))) {
+          out = pack[rLang][rTone][rGender];
+        } else {
+          // Custom Korean text entered by user -> show natural demo conversion
+          const suffix = rLang === "th" ? (rGender === "male" ? "ครับ" : "ค่ะ") : "";
+          if (rLang === "en") out = `[Native EN · ${rTone}] "${val}" → Naturally phrased for DM!`;
+          else if (rLang === "ja") out = `[Native JA · ${rTone}] 「${val}」→ 自然なネイティブ表現に変換完了！`;
+          else out = `[Native TH · ${rTone}] "${val}" → แปลเป็นภาษาไทยธรรมชาติ${suffix}!`;
+        }
+        replyInput.value = out;
+        replyBanner.innerHTML = '<span>✓ 변환 완료 · 자동 전송 안 됨! 내용 확인 후 직접 Enter로 보내세요</span><span>🛡️ 수동</span>';
+      }
+
+      document.querySelectorAll("[data-rlang]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setChipGroupActive(btn, "[data-rlang]");
+          rLang = btn.dataset.rlang;
+          replyLangTag.textContent = LANG_LABELS[rLang];
+          runReplyConvert();
+        });
+      });
+      document.querySelectorAll("[data-rtone]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setChipGroupActive(btn, "[data-rtone]");
+          rTone = btn.dataset.rtone;
+          runReplyConvert();
+        });
+      });
+      document.querySelectorAll("[data-rgender]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setChipGroupActive(btn, "[data-rgender]");
+          rGender = btn.dataset.rgender;
+          runReplyConvert();
+        });
+      });
+      document.querySelectorAll("[data-sample]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentSample = btn.dataset.sample;
+          replyInput.value = SAMPLE_KO[currentSample];
+          replyBanner.innerHTML = '<span>💡 한국어 예시 로드됨 · [Ctrl+↵ 변환]을 눌러 원어민 변환을 확인하세요!</span>';
+        });
+      });
+      document.getElementById("btnCtrlEnter").addEventListener("click", runReplyConvert);
+      replyInput.addEventListener("keydown", (e) => {
+        if (e.ctrlKey && e.key === "Enter") {
+          e.preventDefault();
+          runReplyConvert();
+        }
+      });
+
+      // Scene 3: Bar Mode switcher
+      document.querySelectorAll("[data-barmode]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setChipGroupActive(btn, "[data-barmode]");
+          const m = btn.dataset.barmode;
+          const box = document.getElementById("dmThemeStageBox");
+          if (m === "full") {
+            box.innerHTML = '<div style="font-size:12.5px;font-weight:800;margin-bottom:5px;">🎨 전체 플로팅 번역 바 (기본)</div><div style="font-size:11.5px;color:var(--oc-muted);">언어 선택·성별·말투·자동 번역 스위치를 한눈에 조작하는 Apple Liquid Glass 풀 패널입니다.</div>';
+          } else if (m === "mini") {
+            box.innerHTML = '<div style="font-size:11px;color:var(--oc-muted);margin-bottom:7px;">➖ 채팅창 방해 0% 초슬림 일자 유리 캡슐</div><div style="display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:999px;background:var(--card-bg);border:1px solid var(--oc-border);font-size:12px;font-weight:700;"><span>⋮⋮</span><span style="color:var(--accent);">🌐</span><span>DM 번역</span><span>⤢</span><span>✕</span></div>';
+          } else {
+            box.innerHTML = '<div style="font-size:12.5px;font-weight:800;margin-bottom:5px;">👁️ 완전 숨김 모드 (화면 100% 확보)</div><div style="font-size:11.5px;color:var(--oc-muted);">플로팅 바를 화면에서 완전히 숨겨도 Ctrl+Enter 번역은 계속 작동하며, <b>Ctrl+Alt+B</b>로 언제든 복구합니다.</div>';
+          }
+        });
+      });
+
+      // Scene 4: AI /? & Photo Translate
+      document.querySelectorAll("[data-ai]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setChipGroupActive(btn, "[data-ai]");
+          const m = btn.dataset.ai;
+          const st = document.getElementById("aiHelperStage");
+          if (m === "polite") {
+            st.innerHTML = '<div class="dm-chat-hdr"><span>🧠 /? AI 원어민 답변 추천</span><span class="dm-plat-tag">입력창에서 /?</span></div><div class="dm-bubble-in"><div class="dm-orig">입력: <code>/? 바빠서 내일 연락한다고 정중하게</code></div><div class="dm-trans"><span>✨</span><span>"I\'m a bit swamped today—would it be alright if I get back to you tomorrow? Thanks for understanding!"</span></div></div><div class="dm-safe-banner"><span>✓ 입력창에 자동 세팅 완료 · 확인 후 직접 전송하세요</span></div>';
+          } else if (m === "biz") {
+            st.innerHTML = '<div class="dm-chat-hdr"><span>🧠 /? AI 비즈니스 협찬 회신</span><span class="dm-plat-tag">영어 원어민</span></div><div class="dm-bubble-in"><div class="dm-orig">입력: <code>/? 미디어킷 링크 보내고 예산 물어보기</code></div><div class="dm-trans"><span>✨</span><span>"Thanks for reaching out! Here\'s our media kit—could you share your campaign timeline and budget range?"</span></div></div><div class="dm-safe-banner"><span>✓ 원어민 비즈니스 톤 적용 · 확인 후 직접 전송</span></div>';
+          } else {
+            st.innerHTML = '<div class="dm-chat-hdr"><span>🖼 채팅방 사진 1클릭 번역</span><span class="dm-plat-tag">OCR + 번역</span></div><div class="dm-bubble-in"><div class="dm-orig">📷 상대방 전송 이미지: <i>"本日18時より臨時休業いたします"</i></div><div class="dm-trans"><span>🌐</span><span>"오늘 18시부터 임시 휴업합니다" (이미지 속 일본어 자동 추출·번역)</span></div></div><div class="dm-safe-banner"><span>✓ 스크린샷·외부 앱 없이 채팅방 이미지 바로 번역</span></div>';
+          }
+        });
+      });
+
+      // 3) Accordion FAQ Toggle & Category Filter
+      const faqItems = Array.from(document.querySelectorAll("#faqList .faq-item"));
+      faqItems.forEach((item) => {
+        const btn = item.querySelector(".faq-q");
+        if (!btn) return;
+        btn.addEventListener("click", () => {
+          const isOpen = item.classList.contains("open");
+          faqItems.forEach((other) => {
+            other.classList.remove("open");
+            const ob = other.querySelector(".faq-q");
+            if (ob) ob.setAttribute("aria-expanded", "false");
+          });
+          if (!isOpen) {
+            item.classList.add("open");
+            btn.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-faq-cat]").forEach((catBtn) => {
+        catBtn.addEventListener("click", () => {
+          const cat = catBtn.dataset.faqCat;
+          document.querySelectorAll("[data-faq-cat]").forEach((b) => b.classList.toggle("active", b === catBtn));
+          let firstVisible = null;
+          faqItems.forEach((item) => {
+            const show = cat === "all" || item.dataset.cat === cat;
+            item.classList.toggle("hidden", !show);
+            item.classList.remove("open");
+            const ob = item.querySelector(".faq-q");
+            if (ob) ob.setAttribute("aria-expanded", "false");
+            if (show && !firstVisible) firstVisible = item;
+          });
+          if (firstVisible) {
+            firstVisible.classList.add("open");
+            const fb = firstVisible.querySelector(".faq-q");
+            if (fb) fb.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 (Privacy Policy) — TalktoU</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root { --bg: #070b14; --card: rgba(255,255,255,0.05); --border: rgba(255,255,255,0.12); --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7; padding: 40px 20px 80px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .back { display: inline-block; color: #60a5fa; text-decoration: none; font-size: 14px; font-weight: 600; margin-bottom: 24px; }
+    .back:hover { text-decoration: underline; }
+    .doc {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 36px 32px;
+    }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 18px; font-weight: 700; margin: 26px 0 10px; color: #e2e8f0; }
+    p, li { font-size: 14.5px; color: #cbd5e1; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    code { background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 6px; font-size: 13px; color: #93c5fd; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+  </style>
+  <script src="./i18n.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <a href="./" class="back">← TalktoU 홈으로 돌아가기</a>
+    <article class="doc">
+      <h1>개인정보처리방침 (Privacy Policy)</h1>
+      <div class="meta">
+        시행일: 2026년 12월 9일 · 운영자: IOG · 문의: contact@tolog.kr · 홈페이지: https://tolog.kr/talktou/
+      </div>
+
+      <h2>1. 개인정보 수집 및 대화 데이터 처리 원칙 (Zero-Log)</h2>
+      <p><strong>TalktoU</strong>는 사용자의 사적인 DM 대화 기록, 브라우저 쿠키, 메신저 계정 비밀번호 및 인증 토큰을 수집·저장·판매하지 않습니다.</p>
+      <ul>
+        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 내 언어, 상대 언어, 화자 성별, 기본 말투, 플로팅 바 모드, 테마 색상, 패널 위치/크기 및 선택형 개인 API 키(BYOK)는 사용자 브라우저 내부에만 저장됩니다.</li>
+        <li><strong>실시간 번역 처리 및 즉시 폐기</strong>: 사용자가 활성화된 메신저 화면에서 수신 번역 또는 <code>Ctrl+Enter</code> 변환을 실행할 때, 해당 텍스트만 암호화(HTTPS) 전송되어 번역 결과를 반환한 직후 메모리에서 폐기됩니다. 운영자 데이터베이스에 대화 원문이나 번역 로그를 저장하지 않습니다.</li>
+        <li><strong>BYOK(개인 API 키) 모드</strong>: 사용자가 본인 API 키를 등록한 경우 번역 요청은 사용자 브라우저에서 지정된 AI API 제공자로 직접 전송됩니다.</li>
+        <li><strong>웹 계정 및 Pro 클라우드 결제 (출시 예정)</strong>: 정식 오픈 시 로그인 이메일 및 구독 상태 확인에 필요한 최소 정보만 암호화 처리하며, 언제든 계정 삭제를 요청할 수 있습니다.</li>
+      </ul>
+
+      <h2>2. 브라우저 권한 및 호스트 접근 범위 소명</h2>
+      <ul>
+        <li><code>storage</code>: 언어·성별·말투·테마·패널 크기 등 사용자 설정을 브라우저 로컬에 저장하기 위해 사용합니다.</li>
+        <li><code>tabs</code> / <code>scripting</code>: 사용자가 아이콘을 클릭하거나 지원하는 5대 DM 탭에서 플로팅 번역 패널을 열고 닫기 위해 사용합니다.</li>
+        <li><strong>지원 메신저 도메인 전용 동작</strong>: 콘텐츠 스크립트는 오직 허용된 5대 메신저(<code>instagram.com</code>, <code>messenger.com</code>, <code>facebook.com</code>, <code>x.com</code>/<code>twitter.com</code>, <code>web.whatsapp.com</code>, <code>tiktok.com</code>)에서만 실행되며, 은행·결제·인증 등 민감 웹사이트에서는 동작하지 않습니다.</li>
+      </ul>
+
+      <h2>3. 100% 수동 전송 안전 모드 및 플랫폼 정책 준수</h2>
+      <ul>
+        <li>본 확장 프로그램은 자동 메시지 발송, 자동 클릭 매크로, 대량 DM 전송 기능을 일절 포함하지 않습니다.</li>
+        <li><code>Ctrl+Enter</code>는 입력창의 텍스트를 번역문으로 변환할 뿐이며, 최종 확인 및 전송은 100% 사용자가 직접 수행합니다.</li>
+      </ul>
+
+      <h2>4. 제3자 제공 및 문의</h2>
+      <p>사용자의 DM 대화 내용을 제3자에게 판매·공유하거나 광고·모델 학습 목적으로 사용하지 않습니다. 개인정보 관련 문의는 <strong>contact@tolog.kr</strong>로 연락해 주시기 바랍니다.</p>
+
+      <hr />
+
+      <h1>Privacy Policy (English Summary)</h1>
+      <p><strong>TalktoU (Real-Time Native DM Translator)</strong> does not store, sell, or log your private DM conversations, browsing history, cookies, or messenger credentials.</p>
+      <ul>
+        <li><strong>Zero-Log Translation</strong>: Text sent for real-time translation or <code>Ctrl+Enter</code> reply conversion is transmitted over HTTPS and discarded immediately after returning the translation.</li>
+        <li><strong>Local Preferences &amp; Optional BYOK</strong>: Language, tone, gender, theme, panel layout, and optional personal API keys (BYOK) are stored strictly in <code>chrome.storage.local</code> on your device.</li>
+        <li><strong>Minimal Permissions</strong>: Content scripts run exclusively on supported messaging domains (Instagram, Facebook Messenger, X/Twitter, WhatsApp Web, TikTok) and never execute on banking, payment, or authentication sites.</li>
+        <li><strong>100% Manual Send Safety</strong>: The extension never auto-sends messages or runs account automation macros. Users always review and send messages manually.</li>
+        <li>Contact: <strong>contact@tolog.kr</strong></li>
+      </ul>
+    </article>
+  </div>
+</body>
+</html>

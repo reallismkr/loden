@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="gray">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>TalktoU 사용기능법 — 실제 UI 가이드</title>
+  <meta name="description" content="실제 TalktoU 패널 UI 그대로 버튼과 아이콘을 클릭하며 배우는 공식 사용기능법. 5대 DM 자동 번역, Ctrl+Enter 변환, 성별·말투, /? AI 답변, 사진 번역, 100% 수동 전송 안전 모드까지." />
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root, html[data-theme="gray"] {
+      --bg-base: #eef1f5; --bg-grad1: rgba(148,163,184,0.28); --bg-grad2: rgba(203,213,225,0.45);
+      --nav-bg: rgba(242,244,248,0.82); --card-bg: rgba(255,255,255,0.72); --card-hover: rgba(255,255,255,0.92);
+      --card-border: rgba(15,23,42,0.10); --text: #111827; --muted: #4b5563;
+      --accent: #2563eb; --accent-soft: rgba(37,99,235,0.12); --accent-glow: rgba(37,99,235,0.28);
+      --green: #059669; --red: #dc2626; --shadow: 0 12px 34px rgba(15,23,42,0.08);
+    }
+    html[data-theme="dark"] {
+      --bg-base: #090d16; --bg-grad1: rgba(59,130,246,0.18); --bg-grad2: rgba(139,92,246,0.15);
+      --nav-bg: rgba(9,13,22,0.82); --card-bg: rgba(255,255,255,0.055); --card-hover: rgba(255,255,255,0.10);
+      --card-border: rgba(255,255,255,0.12); --text: #f8fafc; --muted: #94a3b8;
+      --accent: #3b82f6; --accent-soft: rgba(59,130,246,0.20); --accent-glow: rgba(59,130,246,0.36);
+      --green: #34d399; --red: #f87171; --shadow: 0 18px 44px rgba(0,0,0,0.45);
+    }
+    html[data-theme="blue"] {
+      --bg-base: #eaf2ff; --bg-grad1: rgba(59,130,246,0.24); --bg-grad2: rgba(56,189,248,0.22);
+      --nav-bg: rgba(236,244,255,0.84); --card-bg: rgba(255,255,255,0.76); --card-hover: rgba(255,255,255,0.94);
+      --card-border: rgba(37,99,235,0.16); --text: #0f172a; --muted: #475569;
+      --accent: #2563eb; --accent-soft: rgba(37,99,235,0.13); --accent-glow: rgba(37,99,235,0.32);
+      --green: #059669; --red: #dc2626; --shadow: 0 14px 36px rgba(37,99,235,0.10);
+    }
+    html[data-theme="rose"] {
+      --bg-base: #fdf2f6; --bg-grad1: rgba(244,114,182,0.22); --bg-grad2: rgba(192,132,252,0.18);
+      --nav-bg: rgba(253,242,246,0.84); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+      --card-border: rgba(219,39,119,0.15); --text: #1f1221; --muted: #6b4c63;
+      --accent: #db2777; --accent-soft: rgba(219,39,119,0.12); --accent-glow: rgba(219,39,119,0.28);
+      --green: #059669; --red: #dc2626; --shadow: 0 14px 36px rgba(219,39,119,0.09);
+    }
+    html[data-theme="mint"] {
+      --bg-base: #ecfdf5; --bg-grad1: rgba(16,185,129,0.20); --bg-grad2: rgba(45,212,191,0.20);
+      --nav-bg: rgba(236,253,245,0.84); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+      --card-border: rgba(5,150,105,0.16); --text: #06281e; --muted: #3b6356;
+      --accent: #059669; --accent-soft: rgba(5,150,105,0.12); --accent-glow: rgba(5,150,105,0.28);
+      --green: #059669; --red: #dc2626; --shadow: 0 14px 36px rgba(5,150,105,0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 14% 0%, var(--bg-grad1), transparent 46%),
+                  radial-gradient(circle at 86% 10%, var(--bg-grad2), transparent 44%),
+                  var(--bg-base);
+      color: var(--text); line-height: 1.6; min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+    nav.top-nav {
+      position: sticky; top: 0; z-index: 60;
+      backdrop-filter: blur(22px) saturate(165%); -webkit-backdrop-filter: blur(22px) saturate(165%);
+      background: var(--nav-bg); border-bottom: 1px solid var(--card-border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 62px; gap: 12px; flex-wrap: wrap; padding: 8px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16.5px; letter-spacing: -0.02em; }
+    .brand-badge { width: 30px; height: 30px; border-radius: 9px; }
+    .theme-bar { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px; border-radius: 999px; background: var(--card-bg); border: 1px solid var(--card-border); }
+    .theme-bar span { font-size: 11px; font-weight: 700; color: var(--muted); }
+    .t-dot { width: 14px; height: 14px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.15s ease; }
+    .t-dot:hover { transform: scale(1.2); }
+    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
+    .nav-links { display: flex; align-items: center; gap: 14px; font-size: 13.5px; color: var(--muted); font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-login { padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; background: var(--accent); color: #fff !important; box-shadow: 0 4px 14px var(--accent-glow); }
+
+    .guide-hero { text-align: center; padding: 40px 0 22px; }
+    .guide-hero h1 { font-size: clamp(28px, 4.2vw, 42px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.22; margin-bottom: 10px; }
+    .guide-hero p { max-width: 650px; margin: 0 auto 18px; color: var(--muted); font-size: 15.5px; }
+
+    .toc-strip {
+      position: sticky; top: 63px; z-index: 45;
+      margin: 8px 0 26px; padding: 8px 10px; border-radius: 15px;
+      background: var(--nav-bg); border: 1px solid var(--card-border);
+      backdrop-filter: blur(18px); display: flex; gap: 6px; overflow-x: auto;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    }
+    .toc-chip {
+      flex-shrink: 0; padding: 6px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700;
+      color: var(--muted); border: 1px solid transparent; transition: all 0.16s ease; white-space: nowrap;
+    }
+    .toc-chip:hover { color: var(--text); background: var(--card-bg); border-color: var(--card-border); }
+    .toc-chip.active { background: var(--accent); color: #fff; }
+
+    /* Interactive Panel Replica + Right Inspector */
+    .anatomy-grid { display: grid; grid-template-columns: 390px 1fr; gap: 24px; align-items: start; margin-bottom: 42px; }
+    @media (max-width: 920px) { .anatomy-grid { grid-template-columns: 1fr; } }
+
+    .dm-shell {
+      background: var(--card-bg); border: 1.5px solid var(--card-border);
+      border-radius: 22px; padding: 14px; backdrop-filter: blur(22px); box-shadow: var(--shadow);
+      position: sticky; top: 124px;
+    }
+    @media (max-width: 920px) { .dm-shell { position: static; } }
+
+    [data-help] { cursor: pointer; transition: outline-color 0.16s ease, box-shadow 0.16s ease; border-radius: 11px; }
+    [data-help]:hover { outline: 2px solid rgba(37,99,235,0.55); outline-offset: 2px; }
+    [data-help].hl-selected { outline: 2.5px solid var(--accent) !important; outline-offset: 2px; box-shadow: 0 0 0 5px var(--accent-soft); }
+
+    .p-hdr { display: flex; align-items: center; justify-content: space-between; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--card-border); }
+    .p-dots { display: flex; gap: 6px; padding: 3px; }
+    .p-dot { width: 15px; height: 15px; border-radius: 50%; }
+    .p-acts { display: flex; align-items: center; gap: 5px; font-size: 12px; }
+    .p-pill { padding: 3px 8px; border-radius: 999px; background: rgba(5,150,105,0.14); color: var(--green); font-weight: 800; font-size: 11px; }
+    .p-box { background: rgba(127,127,127,0.06); border: 1px solid var(--card-border); border-radius: 14px; padding: 11px 12px; margin-bottom: 10px; }
+    .p-sec-lbl { display: block; font-size: 11px; font-weight: 800; color: var(--muted); margin-bottom: 6px; }
+    .p-seg { display: grid; gap: 5px; }
+    .p-seg.c3 { grid-template-columns: repeat(3, 1fr); }
+    .p-seg.c2 { grid-template-columns: repeat(2, 1fr); }
+    .p-seg-btn { text-align: center; padding: 6px 4px; border-radius: 9px; font-size: 11.5px; font-weight: 700; background: var(--card-bg); border: 1px solid var(--card-border); }
+    .p-seg-btn.on { background: var(--accent); color: #fff; border-color: transparent; }
+    .p-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .p-chip { padding: 7px 9px; border-radius: 10px; background: var(--card-bg); border: 1px solid var(--card-border); font-size: 11px; font-weight: 700; display: flex; flex-direction: column; gap: 2px; }
+    .p-chip kbd { font-family: inherit; color: var(--accent); font-weight: 900; }
+
+    .inspector-card {
+      background: var(--card-bg); border: 1.5px solid var(--card-border);
+      border-radius: 24px; padding: 26px; backdrop-filter: blur(22px); box-shadow: var(--shadow);
+    }
+    .ins-badge { display: inline-block; padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; background: var(--accent-soft); color: var(--accent); margin-bottom: 10px; }
+    .ins-title { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .ins-desc { font-size: 14.5px; color: var(--muted); line-height: 1.7; margin-bottom: 18px; }
+    .ins-steps { display: flex; flex-direction: column; gap: 9px; margin-bottom: 16px; }
+    .ins-step { display: flex; gap: 10px; padding: 11px 13px; border-radius: 13px; background: rgba(127,127,127,0.07); border: 1px solid var(--card-border); font-size: 13.5px; }
+    .ins-step b { color: var(--accent); flex-shrink: 0; }
+    .ins-tip { padding: 12px 14px; border-radius: 13px; background: var(--accent-soft); border: 1px solid rgba(37,99,235,0.22); font-size: 13px; }
+
+    .guide-sec { margin-bottom: 30px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 22px; padding: 26px; backdrop-filter: blur(18px); box-shadow: var(--shadow); }
+    .guide-sec h2 { font-size: 21px; font-weight: 900; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .guide-sec p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+    .g-card { padding: 15px; border-radius: 15px; background: rgba(127,127,127,0.06); border: 1px solid var(--card-border); }
+    .g-card h3 { font-size: 14.5px; font-weight: 800; margin-bottom: 5px; }
+    .g-card p { font-size: 13px; margin: 0; }
+
+    footer { margin-top: 44px; padding: 26px 0 42px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
+    .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .foot-links { display: flex; gap: 16px; }
+    .foot-links a:hover { color: var(--text); text-decoration: underline; }
+  </style>
+  <script src="./i18n.js"></script>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <img class="brand-badge" src="./logo.svg" alt="TalktoU" />
+        <span>TalktoU · 사용기능법</span>
+      </a>
+      <div class="theme-bar" title="시그니처 5가지 스타일 전환">
+        <span>테마</span>
+        <button class="t-dot active" data-set-theme="gray" style="background:#94a3b8"></button>
+        <button class="t-dot" data-set-theme="dark" style="background:#111827"></button>
+        <button class="t-dot" data-set-theme="blue" style="background:#3b82f6"></button>
+        <button class="t-dot" data-set-theme="rose" style="background:#ec4899"></button>
+        <button class="t-dot" data-set-theme="mint" style="background:#10b981"></button>
+      </div>
+      <div class="nav-links">
+        <a href="./">홈으로</a>
+        <a href="./#pricing">요금제</a>
+        <a href="./privacy.html">개인정보처리방침</a>
+        <a href="./login.html" class="nav-login">Google 1초 로그인</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="guide-hero">
+      <h1>실제 패널 UI로 배우는 사용기능법</h1>
+      <p>왼쪽 TalktoU 패널의 원하는 영역을 클릭하면 오른쪽에 정확한 사용법과 단축키가 즉시 표시됩니다.</p>
+    </header>
+
+    <div class="toc-strip">
+      <a href="#sec-anatomy" class="toc-chip active">1. 실제 UI 클릭 가이드</a>
+      <a href="#sec-shortcuts" class="toc-chip">2. 핵심 단축키 4종</a>
+      <a href="#sec-safety" class="toc-chip">3. 100% 수동 전송 안전 수칙</a>
+      <a href="#sec-platforms" class="toc-chip">4. 지원 플랫폼 &amp; PC 앱</a>
+    </div>
+
+    <section id="sec-anatomy" class="anatomy-grid">
+      <div class="dm-shell">
+        <div class="p-hdr">
+          <div class="p-dots" data-help="tints">
+            <span class="p-dot" style="background:#cbd5e1"></span>
+            <span class="p-dot" style="background:#fb7185"></span>
+            <span class="p-dot" style="background:#34d399"></span>
+            <span class="p-dot" style="background:#38bdf8"></span>
+            <span class="p-dot" style="background:#a78bfa"></span>
+          </div>
+          <div class="p-acts" data-help="winacts">
+            <span class="p-pill">● 연동</span>
+            <span>☀️</span>
+            <span>📌</span>
+            <span>➖</span>
+            <span>✕</span>
+          </div>
+        </div>
+
+        <div class="p-box hl-selected" data-help="master">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div>
+              <div style="font-size:13px;font-weight:800;">🌐 TalktoU 실시간 번역</div>
+              <div style="font-size:10.5px;color:var(--muted);">인스타 · 페북 · X · 왓츠앱 · 틱톡</div>
+            </div>
+            <span class="p-pill">ON</span>
+          </div>
+          <span class="p-sec-lbl">플로팅 번역 바 표시</span>
+          <div class="p-seg c3">
+            <span class="p-seg-btn on">전체 바</span>
+            <span class="p-seg-btn">미니 아이콘</span>
+            <span class="p-seg-btn">숨김</span>
+          </div>
+        </div>
+
+        <div class="p-box" data-help="langs">
+          <span class="p-sec-lbl">내 언어 (국적) → 상대 언어</span>
+          <div class="p-seg c2">
+            <span class="p-seg-btn">🇰🇷 한국어</span>
+            <span class="p-seg-btn on">🌐 자동 감지</span>
+          </div>
+        </div>
+
+        <div class="p-box" data-help="persona">
+          <span class="p-sec-lbl">내 성별 (원어민 화자 말투)</span>
+          <div class="p-seg c2" style="margin-bottom:9px;">
+            <span class="p-seg-btn on">남성</span>
+            <span class="p-seg-btn">여성</span>
+          </div>
+          <span class="p-sec-lbl">기본 말투</span>
+          <div class="p-seg c3">
+            <span class="p-seg-btn on">내 말투</span>
+            <span class="p-seg-btn">친근 반말</span>
+            <span class="p-seg-btn">정중 존댓말</span>
+          </div>
+        </div>
+
+        <div class="p-box" style="margin-bottom:0;" data-help="shortcuts">
+          <div class="p-chips">
+            <div class="p-chip"><kbd>Ctrl+↵</kbd><span>입력 즉시 번역</span></div>
+            <div class="p-chip"><kbd>/? 질문</kbd><span>AI 원어민 답변</span></div>
+            <div class="p-chip"><kbd>Ctrl+Alt+B</kbd><span>숨긴 바 복구</span></div>
+            <div class="p-chip"><kbd>사진 번역</kbd><span>이미지 1클릭</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="inspector-card" id="inspectorCard">
+        <span class="ins-badge" id="insBadge">핵심 컨트롤</span>
+        <h2 class="ins-title" id="insTitle">자동 번역 스위치 &amp; 3단계 플로팅 바</h2>
+        <p class="ins-desc" id="insDesc">상단 마스터 토글로 실시간 수신 번역을 1클릭으로 켜고 끌 수 있으며, 채팅 화면 공간에 맞춰 플로팅 바를 전체 바 · 미니 아이콘 · 완전 숨김 3단계로 전환합니다.</p>
+        <div class="ins-steps" id="insSteps">
+          <div class="ins-step"><b>1</b><span>전체 바: 언어·말투·스위치를 바로 조작하는 기본 모드</span></div>
+          <div class="ins-step"><b>2</b><span>미니 아이콘: 채팅창을 가리지 않는 일자 유리 캡슐 모드</span></div>
+          <div class="ins-step"><b>3</b><span>숨김: 화면에서 완전히 숨겨도 Ctrl+Enter는 계속 작동 (Ctrl+Alt+B 복구)</span></div>
+        </div>
+        <div class="ins-tip" id="insTip">💡 <strong>꿀팁:</strong> 패널 왼쪽·아래쪽·좌측 하단 모서리를 드래그하면 원하는 크기로 자유롭게 조절할 수 있습니다.</div>
+      </div>
+    </section>
+
+    <section id="sec-shortcuts" class="guide-sec">
+      <h2>2. 실전 핵심 단축키 4종</h2>
+      <p>마우스 없이 키보드만으로 대화를 이어갈 수 있습니다.</p>
+      <div class="guide-grid">
+        <div class="g-card"><h3>⚡ Ctrl + Enter</h3><p>DM 입력창에 한국어를 적은 뒤 누르면 상대방 언어로 즉시 변환됩니다. (자동 전송되지 않으므로 확인 후 Enter로 직접 발송)</p></div>
+        <div class="g-card"><h3>🧠 /? 질문 + Ctrl + Enter</h3><p>예: <code>/? 정중하게 거절하기</code>처럼 입력하면 원어민 뉘앙스의 추천 답장을 입력창에 바로 채워줍니다.</p></div>
+        <div class="g-card"><h3>👁️ Ctrl + Alt + B</h3><p>플로팅 번역 바를 '숨김' 모드로 전환했을 때 언제든 다시 화면에 불러오는 복구 단축키입니다.</p></div>
+        <div class="g-card"><h3>🖼 사진 1클릭 번역</h3><p>상대방이 채팅방에 보낸 이미지 위에 마우스를 올리고 번역 버튼을 누르면 사진 속 글자를 추출해 번역합니다.</p></div>
+      </div>
+    </section>
+
+    <section id="sec-safety" class="guide-sec">
+      <h2>3. 100% 수동 전송 안전 수칙</h2>
+      <p>인스타그램·왓츠앱·X·틱톡 계정을 100% 안전하게 지키기 위해 설계 단계부터 자동 발송 기능을 배제했습니다.</p>
+      <div class="guide-grid">
+        <div class="g-card"><h3>🛡️ 자동 발송 0%</h3><p>번역된 문장이 입력창에 채워질 뿐, 전송 버튼은 절대 자동으로 클릭되지 않습니다.</p></div>
+        <div class="g-card"><h3>🔐 대화 내용 Zero-Log</h3><p>번역 요청 텍스트는 실시간 처리 후 즉시 폐기되며 서버 DB에 저장되지 않습니다.</p></div>
+        <div class="g-card"><h3>🏦 민감 사이트 원천 제외</h3><p>5대 메신저 도메인에서만 실행되어 은행·결제·인증 사이트에 간섭하지 않습니다.</p></div>
+      </div>
+    </section>
+
+    <section id="sec-platforms" class="guide-sec">
+      <h2>4. 지원 플랫폼 &amp; PC 데스크탑 로드맵</h2>
+      <p>현재 크롬 확장으로 5대 글로벌 웹 DM을 지원하며, PC 카카오톡과 LINE 데스크탑 앱으로 확장 중입니다.</p>
+      <div class="guide-grid">
+        <div class="g-card"><h3>📸 Instagram · 💙 Facebook</h3><p>인스타그램 웹 DM 및 페이스북 메신저 채팅방 실시간 수신 번역 + 답장 변환 지원.</p></div>
+        <div class="g-card"><h3>𝕏 X(Twitter) · 🟢 WhatsApp · 🎵 TikTok</h3><p>글로벌 팬·바이어 소통이 많은 X DM, 왓츠앱 웹, 틱톡 DM 완벽 대응.</p></div>
+        <div class="g-card"><h3>🖥️ PC 카카오톡 · 라인 (예정)</h3><p>Windows 데스크탑 메신저 창 옆에 붙는 동일한 Liquid Glass 오버레이 앱 출시 예정.</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-inner">
+        <div>© 2026 IOG Media Studio · TalktoU 공식 사용기능법</div>
+        <div class="foot-links">
+          <a href="./">홈</a>
+          <a href="./privacy.html">개인정보처리방침</a>
+          <a href="./login.html">로그인</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const THEME_KEY = "talktou_site_theme";
+      function applyTheme(t) {
+        const valid = ["gray", "dark", "blue", "rose", "mint"].includes(t) ? t : "gray";
+        document.documentElement.setAttribute("data-theme", valid);
+        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        document.querySelectorAll(".t-dot").forEach((d) => d.classList.toggle("active", d.dataset.setTheme === valid));
+      }
+      try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
+      document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+
+      const HELP = {
+        tints: {
+          badge: "디자인 · 테마",
+          title: "5가지 유리 틴트 컬러 변경",
+          desc: "기본 글래스·로즈골드·민트·오션·바이올렛 5색 유리 틴트를 1클릭으로 바꿀 수 있으며, 라이트/다크 모드와 조합해 나만의 패널 분위기를 만듭니다.",
+          steps: ["1. 헤더 왼쪽 5색 도트 중 원하는 컬러 클릭", "2. 현재 탭과 새 탭에 즉시 동기화 저장", "3. 우측 ☀️/🌙 아이콘으로 라이트·다크 전환"],
+          tip: "OneClip Studio와 동일한 Apple Liquid Glass 패밀리 디자인을 공유합니다."
+        },
+        winacts: {
+          badge: "창 제어 · 상태",
+          title: "연동 상태 · 핀 고정 · 최소화",
+          desc: "번역 엔진 연결 상태를 실시간으로 확인하고, 📌 핀 고정으로 채팅창 클릭 시에도 패널을 유지하거나 ➖ 버튼으로 일자 미니 캡슐로 접을 수 있습니다.",
+          steps: ["1. ● 연동 배지: 클라우드/BYOK 번역 엔진 연결 상태 확인", "2. 📌 핀 고정: 켜두면 다른 곳을 클릭해도 패널이 닫히지 않음", "3. ➖ 최소화: 초슬림 일자 캡슐로 축소해 채팅 화면 확보"],
+          tip: "헤더 빈 공간을 드래그하면 화면 어느 위치로든 패널을 이동할 수 있습니다."
+        },
+        master: {
+          badge: "핵심 컨트롤",
+          title: "자동 번역 스위치 & 3단계 플로팅 바",
+          desc: "상단 마스터 토글로 실시간 수신 번역을 1클릭으로 켜고 끌 수 있으며, 채팅 화면 공간에 맞춰 플로팅 바를 전체 바 · 미니 아이콘 · 완전 숨김 3단계로 전환합니다.",
+          steps: ["1. 전체 바: 언어·말투·스위치를 바로 조작하는 기본 모드", "2. 미니 아이콘: 채팅창을 가리지 않는 일자 유리 캡슐 모드", "3. 숨김: 화면에서 완전히 숨겨도 Ctrl+Enter는 계속 작동 (Ctrl+Alt+B 복구)"],
+          tip: "패널 왼쪽·아래쪽·좌측 하단 모서리를 드래그하면 원하는 크기로 자유롭게 조절할 수 있습니다."
+        },
+        langs: {
+          badge: "언어 설정",
+          title: "내 언어 & 상대 언어 (자동 감지)",
+          desc: "내 언어(기본 한국어)를 설정하고 상대 언어를 '자동 감지'로 두면, 여러 국가의 팬·바이어 채팅방을 오가도 매번 언어를 바꿀 필요 없이 자동으로 맞춰줍니다.",
+          steps: ["1. 내 언어: 내가 읽고 작성할 기본 언어 선택", "2. 상대 언어: '자동 감지' 권장 (특정 언어 고정도 가능)", "3. 채팅방 전환 시 최근 상대방 메시지 언어를 자동 인식"],
+          tip: "영어·일본어·태국어·중국어·스페인어 등 20개 이상의 글로벌 언어를 자연스럽게 처리합니다."
+        },
+        persona: {
+          badge: "원어민 뉘앙스",
+          title: "화자 성별(남/여) & 3종 기본 말투",
+          desc: "태국어 남성/여성 어미(ครับ/ค่ะ)나 일본어·영어의 어조 차이를 정확히 반영해 기계 번역 티가 전혀 나지 않는 원어민 DM 문장을 만듭니다.",
+          steps: ["1. 내 성별 선택: 남성 / 여성 화자 어조 자동 적용", "2. 내 말투: 내가 입력한 한국어 어감을 그대로 살려 번역", "3. 친근 반말 / 정중 존댓말: 상황에 맞춰 1클릭 전환"],
+          tip: "해외 비즈니스 바이어에게는 '정중 존댓말', 팬·친구에게는 '친근 반말'을 추천합니다."
+        },
+        shortcuts: {
+          badge: "빠른 단축키",
+          title: "Ctrl+Enter · /? AI 답변 · 사진 번역",
+          desc: "채팅창에서 손을 떼지 않고 답장 변환, AI 추천 답변 생성, 이미지 속 텍스트 번역까지 키보드 중심으로 빠르게 처리합니다.",
+          steps: ["1. Ctrl+Enter: 입력한 한국어를 상대 언어 원어민 문장으로 변환", "2. /? 질문 + Ctrl+Enter: 막히는 답장을 AI가 원어민 표현으로 작성", "3. 사진 번역: 채팅방 이미지 1클릭 OCR 번역"],
+          tip: "모든 변환은 100% 수동 전송 안전 모드로 동작해 자동 발송 실수가 절대 없습니다."
+        }
+      };
+
+      const targets = Array.from(document.querySelectorAll("[data-help]"));
+      targets.forEach((el) => {
+        el.addEventListener("click", (e) => {
+          e.stopPropagation();
+          targets.forEach((t) => t.classList.remove("hl-selected"));
+          el.classList.add("hl-selected");
+          const d = HELP[el.dataset.help];
+          if (!d) return;
+          document.getElementById("insBadge").textContent = d.badge;
+          document.getElementById("insTitle").textContent = d.title;
+          document.getElementById("insDesc").textContent = d.desc;
+          document.getElementById("insSteps").innerHTML = d.steps.map((s) => {
+            const idx = s.indexOf(". ");
+            const n = idx > 0 ? s.slice(0, idx) : "•";
+            const txt = idx > 0 ? s.slice(idx + 2) : s;
+            return `<div class="ins-step"><b>${n}</b><span>${txt}</span></div>`;
+          }).join("");
+          document.getElementById("insTip").innerHTML = `💡 <strong>꿀팁:</strong> ${d.tip}`;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
