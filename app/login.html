@@ -374,7 +374,7 @@
             return;
           }
           showBillingMsg("✓ 결제 승인 확인 중... (서버 자동 검증)", "info");
-          const vResp = await fetch(SUPABASE_URL + "/functions/v1/portone-verify", {
+          const vResp = await fetch(SUPABASE_URL + "/functions/v1/hyper-responder", { // portone-verify Edge Function
             method: "POST",
             headers: {
               "Content-Type": "application/json",
