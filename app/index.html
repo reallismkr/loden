@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OneClip Studio — 올인원 크리에이터 캡처 · 팝업차단 · 로컬 미디어 스튜디오</title>
+  <meta name="description" content="광고 0%, 스파이웨어 0%, 100% 로컬 처리. 원형/사각 영역 캡처, 전면 광고 팝업 차단, 플로팅 위젯, 1프레임 컷분할을 한 번에." />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-card: rgba(255, 255, 255, 0.055);
+      --bg-card-hover: rgba(255, 255, 255, 0.085);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-glow: rgba(59, 130, 246, 0.35);
+      --green: #34d399;
+      --purple: #a78bfa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(59,130,246,0.18), transparent 45%),
+                  radial-gradient(circle at 85% 15%, rgba(139,92,246,0.14), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      background: rgba(7, 11, 20, 0.72);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 800; font-size: 17px; letter-spacing: -0.02em;
+    }
+    .brand-badge {
+      width: 30px; height: 30px; border-radius: 9px;
+      background: linear-gradient(135deg, #2563eb, #60a5fa);
+      display: grid; place-items: center; font-size: 15px;
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero { text-align: center; padding: 84px 0 56px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(59,130,246,0.14); border: 1px solid rgba(96,165,250,0.32);
+      color: #93c5fd; font-size: 13px; font-weight: 600; margin-bottom: 22px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px); font-weight: 800;
+      letter-spacing: -0.03em; line-height: 1.18; margin-bottom: 18px;
+      background: linear-gradient(180deg, #ffffff 30%, #cbd5e1 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      max-width: 620px; margin: 0 auto 32px;
+      color: var(--muted); font-size: 16.5px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 24px; border-radius: 14px; font-weight: 700; font-size: 15px;
+      transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+      cursor: pointer; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: #fff; box-shadow: 0 8px 26px var(--accent-glow);
+    }
+    .btn-glass {
+      background: var(--bg-card); border-color: var(--border); color: var(--text);
+      backdrop-filter: blur(14px);
+    }
+    .btn-glass:hover { background: var(--bg-card-hover); }
+
+    /* Trust Strip */
+    .trust-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px; margin: 20px 0 64px;
+    }
+    .trust-item {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 16px 18px; text-align: center;
+      backdrop-filter: blur(16px);
+    }
+    .trust-item strong { display: block; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .trust-item span { font-size: 12.5px; color: var(--muted); }
+
+    /* Section */
+    section { padding: 36px 0; }
+    .sec-title {
+      font-size: 26px; font-weight: 800; letter-spacing: -0.02em;
+      margin-bottom: 8px; text-align: center;
+    }
+    .sec-sub { color: var(--muted); text-align: center; font-size: 15px; margin-bottom: 32px; }
+
+    /* Feature Grid */
+    .grid-3 {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 20px; padding: 24px;
+      backdrop-filter: blur(18px);
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+    .card:hover { background: var(--bg-card-hover); border-color: rgba(96,165,250,0.35); }
+    .card-ico {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: rgba(59,130,246,0.16); border: 1px solid rgba(96,165,250,0.28);
+      display: grid; place-items: center; font-size: 19px; margin-bottom: 14px;
+    }
+    .card h3 { font-size: 16.5px; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+    .badge-soon {
+      display: inline-block; font-size: 11px; font-weight: 700;
+      padding: 2px 8px; border-radius: 999px; margin-left: 6px;
+      background: rgba(167,139,250,0.18); color: #c4b5fd; border: 1px solid rgba(167,139,250,0.35);
+      vertical-align: middle;
+    }
+
+    /* Download Split */
+    .dl-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 18px;
+    }
+    .dl-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .dl-card.featured {
+      border-color: rgba(96,165,250,0.45);
+      background: linear-gradient(180deg, rgba(37,99,235,0.14), rgba(255,255,255,0.04));
+    }
+    .dl-tag {
+      display: inline-block; font-size: 12px; font-weight: 700; color: #93c5fd;
+      margin-bottom: 8px;
+    }
+    .dl-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    .dl-card ul { list-style: none; margin: 14px 0 22px; font-size: 13.5px; color: #cbd5e1; }
+    .dl-card li { padding: 4px 0; }
+    .dl-card li::before { content: "✓ "; color: var(--green); font-weight: 700; }
+    .dl-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+
+    /* Footer */
+    footer {
+      margin-top: 64px; padding: 32px 0 48px;
+      border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 13px;
+    }
+    .foot-inner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .foot-links { display: flex; gap: 18px; }
+    .foot-links a:hover { color: var(--text); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <span class="brand-badge">⚡</span>
+        <span>OneClip Studio</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">핵심 기능</a>
+        <a href="#download">설치하기</a>
+        <a href="./privacy.html">개인정보처리방침</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <div class="pill">v4.3 · 광고 0% · 스파이웨어 0% · 100% 로컬 처리</div>
+      <h1>크리에이터를 위한<br />초슬림 올인원 미디어 스튜디오</h1>
+      <p>
+        원형·사각 영역 캡처와 인라인 편집, 기사 덮는 전면 광고 팝업 차단, 플로팅 위젯부터
+        데스크탑 헬퍼 연동 고속 미디어 저장·1프레임 컷분할까지 단 하나의 유리 패널로 끝내세요.
+      </p>
+      <div class="cta-row">
+        <a href="#download" class="btn btn-primary">무료로 시작하기</a>
+        <a href="#features" class="btn btn-glass">기능 살펴보기</a>
+      </div>
+    </header>
+
+    <div class="trust-strip">
+      <div class="trust-item">
+        <strong>광고 0% (Zero Ads)</strong>
+        <span>무료 버전에도 배너·팝업 광고 없음</span>
+      </div>
+      <div class="trust-item">
+        <strong>100% 로컬 프라이버시</strong>
+        <span>쿠키 수집 없음 · 외부 서버 전송 0%</span>
+      </div>
+      <div class="trust-item">
+        <strong>OTT·금융 68개 자동 보호</strong>
+        <span>DRM 보호 사이트 및 은행·인증 자동 제외</span>
+      </div>
+      <div class="trust-item">
+        <strong>로컬 보안 강화</strong>
+        <span>127.0.0.1 전용 통신 · Origin 엄격 검증</span>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2 class="sec-title">브라우저 작업 속도를 바꾸는 6가지 핵심 기능</h2>
+      <p class="sec-sub">확장 단독으로도 즉시 작동하며, 무료 데스크탑 헬퍼를 켜면 고속 로컬 엔진이 자동 연결됩니다.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-ico">✂️</div>
+          <h3>원형·사각 영역 캡처 &amp; 인라인 편집</h3>
+          <p>Shift 키로 실시간 1:1 정원·정사각형 전환, 투명 배경 원형 PNG, 테두리·그림자·화살표·모자이크까지 즉시 편집합니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-ico">🛡️</div>
+          <h3>스마트 전면 광고 팝업 차단</h3>
+          <p>뉴스·블로그 기사를 덮는 전면 광고 모달과 스크롤 잠금을 자동 해제하고, 악성 새 탭 팝업을 원천 차단합니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-ico">🕰️</div>
+          <h3>초슬림 플로팅 위젯 &amp; 타임스탬프 메모</h3>
+          <p>아날로그/디지털 시계, 포모도로 타이머, 영상 재생 시간 1클릭 타임스탬프 메모와 할 일 목록을 화면 구석에 고정합니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-ico">⚡</div>
+          <h3>8분할 로컬 고속 저장 &amp; 구간 클립</h3>
+          <p>데스크탑 헬퍼 연동 시 100% PC 로컬 병렬 처리로 빠르게 저장하고, 편집기 호환 MP4(H.264/AAC)로 자동 변환합니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-ico">🎬</div>
+          <h3>1프레임 단위 자동 컷분할 &amp; QR 전송</h3>
+          <p>장면 전환을 정밀 분석해 잔프레임 없이 클립을 자동 분리하고, 같은 Wi-Fi 스마트폰으로 3초 만에 직접 전송합니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-ico">✨</div>
+          <h3>AI 글자·워터마크 제거 <span class="badge-soon">Coming Soon</span></h3>
+          <p>움직이는 워터마크·로고·번인 자막을 클라우드 GPU로 깔끔하게 복원하는 PRO 기능을 곧 무료 1회 체험과 함께 오픈합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <h2 class="sec-title">설치하기 (Windows · Chrome / Edge)</h2>
+      <p class="sec-sub">용도에 맞는 버전을 선택해 1분 안에 시작하세요.</p>
+      <div class="dl-grid">
+        <div class="dl-card featured">
+          <div>
+            <span class="dl-tag">RECOMMENDED · WINDOWS</span>
+            <h3>1. 데스크탑 헬퍼 (무료 로컬 엔진)</h3>
+            <ul>
+              <li>고속 8분할 저장 · H.264 자동 변환 · 1프레임 컷분할</li>
+              <li>제한 탭(새 탭·로컬 파일) 네이티브 화면 캡처 지원</li>
+              <li>127.0.0.1 로컬 전용 · 외부 데이터 전송 0%</li>
+              <li>모바일 QR 전송 시에만 임시 LAN 포트 자동 개방</li>
+            </ul>
+          </div>
+          <div>
+            <a href="./downloads/OneClip_Media_Helper_Setup.zip" class="btn btn-primary" style="width:100%;">Windows 헬퍼 다운로드 (.zip)</a>
+            <p class="dl-note">※ 초기 배포 버전은 Windows SmartScreen 경고가 뜰 수 있으며, [추가 정보 → 실행]으로 실행 가능합니다.</p>
+          </div>
+        </div>
+
+        <div class="dl-card">
+          <div>
+            <span class="dl-tag">CHROME EXTENSION · v4.3</span>
+            <h3>2. 크롬 확장 프로그램</h3>
+            <ul>
+              <li>원형/사각 영역 캡처 · 인라인 편집 · 팝업 차단 · 위젯</li>
+              <li>확장 단독으로도 캡처·편집·위젯 100% 즉시 사용</li>
+              <li>데스크탑 헬퍼 실행 시 자동으로 로컬 고속 엔진 연결</li>
+              <li>Chrome Web Store 심사 등록 진행 중</li>
+            </ul>
+          </div>
+          <div>
+            <a href="./downloads/OneClip_Extension_Direct_v4.3.zip" class="btn btn-glass" style="width:100%;">확장 프로그램 패키지 다운로드 (.zip)</a>
+            <p class="dl-note">압축 해제 후 <code>chrome://extensions</code> → 개발자 모드 ON → [압축해제된 확장 프로그램을 로드합니다]로 10초 설치.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-inner">
+        <div>© 2026 IOG Media Studio. 저작권자의 허락이 있는 콘텐츠 및 합법적 개인 편집 용도로만 사용해 주세요.</div>
+        <div class="foot-links">
+          <a href="./privacy.html">개인정보처리방침 (Privacy Policy)</a>
+          <a href="mailto:contact@tolog.kr">문의: contact@tolog.kr</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
