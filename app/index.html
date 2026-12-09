@@ -330,32 +330,38 @@
       background-image: linear-gradient(45deg, #cbd5e1 25%, transparent 25%), linear-gradient(-45deg, #cbd5e1 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #cbd5e1 75%), linear-gradient(-45deg, transparent 75%, #cbd5e1 75%);
       background-size: 14px 14px; background-position: 0 0, 0 7px, 7px -7px, -7px 0px; background-color: #f1f5f9;
     }
+    .cap-canvas {
+      min-height: 226px; height: auto; border-radius: 12px; position: relative; overflow: hidden;
+      border: 1px solid var(--oc-border); margin-bottom: 9px;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 12px 14px;
+    }
     .cap-canvas.bg-aurora { background: linear-gradient(135deg, #7c3aed, #ec4899, #f59e0b); }
     .cap-canvas.bg-ocean { background: linear-gradient(135deg, #38bdf8, #2563eb, #1e3a8a); }
     .cap-canvas.bg-mint { background: linear-gradient(135deg, #34d399, #14b8a6, #0ea5e9); }
     .cap-canvas.bg-sunset { background: linear-gradient(135deg, #f97316, #ec4899, #eab308); }
     .cap-canvas.bg-titanium { background: linear-gradient(135deg, #334155, #0f172a); }
     .cap-pill {
-      position: absolute; top: 8px; left: 10px; right: 10px; z-index: 4;
-      font-size: 10.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
-      background: rgba(15,23,42,0.88); color: #93c5fd; width: fit-content; max-width: calc(100% - 20px);
+      position: relative; z-index: 4; align-self: flex-start;
+      font-size: 10.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(15,23,42,0.88); color: #93c5fd; width: fit-content; max-width: 100%;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
     /* Authentic LIVE PREVIEW news capture card (matches real Capture Studio UI 100%) */
     .cap-preview-card {
       position: relative; background: #ffffff; color: #0f172a;
-      padding: 12px 16px; border-radius: 10px;
+      padding: 11px 15px; border-radius: 10px; flex-shrink: 0;
       border: 4px solid #0f172a; box-shadow: 0 10px 24px rgba(0,0,0,0.32);
-      width: 240px; text-align: left; transition: all 0.2s ease;
+      width: min(246px, 92%); text-align: left; transition: all 0.2s ease;
     }
     .cap-preview-card.circle-mode {
-      width: 110px; height: 110px; border-radius: 50%; padding: 0;
+      width: 96px; height: 96px; border-radius: 50%; padding: 0;
       display: grid; place-items: center; text-align: center;
       background: linear-gradient(135deg, #38bdf8, #6366f1); color: #fff;
     }
     .cap-preview-card.fullpage-mode {
-      width: 175px; height: 112px; padding: 8px 10px; overflow: hidden;
-      display: flex; flex-direction: column; justify-content: space-between; font-size: 10.5px;
+      width: min(226px, 92%); height: auto; padding: 8px 11px; overflow: hidden;
+      display: flex; flex-direction: column; gap: 4px; font-size: 10.5px;
     }
     .cap-preview-card.pinned-mode {
       transform: rotate(-1.5deg) scale(1.03);
@@ -372,13 +378,12 @@
     .cap-pin-tag { position: absolute; top: -11px; right: -8px; background: #2563eb; color: #fff; font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 999px; display: none; box-shadow: 0 3px 10px rgba(0,0,0,0.35); }
     .cap-pin-tag.show { display: inline-block; }
 
-    /* Authentic Dark Glass Inline Editor Toolbar (matches screenshot 4 100%) */
+    /* Authentic Dark Glass Inline Editor Toolbar (matches real UI 100%) */
     .inline-tb {
-      position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); z-index: 5;
-      display: inline-flex; align-items: center; gap: 4px; padding: 4px 6px;
+      position: relative; z-index: 5; max-width: 100%;
+      display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px; padding: 4px 6px;
       border-radius: 12px; background: rgba(17, 24, 39, 0.92);
       border: 1px solid rgba(255,255,255,0.16); box-shadow: 0 8px 22px rgba(0,0,0,0.45);
-      white-space: nowrap;
     }
     .itb-btn {
       border: none; border-radius: 7px; padding: 4px 7px; font-size: 10.5px; font-weight: 700;
@@ -417,11 +422,6 @@
     .oc-prog { height: 7px; border-radius: 999px; background: rgba(127,127,127,0.2); overflow: hidden; margin-top: 7px; }
     .oc-prog b { display: block; height: 100%; background: var(--accent); animation: progRun 3s infinite ease-in-out; }
     @keyframes progRun { 0% { width: 15%; } 75%, 95% { width: 100%; } 100% { width: 15%; } }
-
-    .cap-canvas { height: 175px; border-radius: 12px; position: relative; overflow: hidden; background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid var(--oc-border); margin-bottom: 9px; }
-    .cap-circle { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 112px; height: 112px; border-radius: 50%; background: linear-gradient(135deg, #38bdf8, #6366f1); border: 3px solid #fff; box-shadow: 0 10px 26px rgba(0,0,0,0.45); display: grid; place-items: center; font-size: 36px; animation: capPulse 3.6s infinite ease-in-out; }
-    @keyframes capPulse { 0%,100% { border-radius: 14px; width: 124px; height: 92px; } 45%,80% { border-radius: 50%; width: 112px; height: 112px; } }
-    .cap-pill { position: absolute; top: 10px; left: 10px; font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(15,23,42,0.86); color: #93c5fd; }
 
     .wid-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
     .wid-clock { height: 112px; border-radius: 13px; background: var(--oc-surface); border: 1px solid var(--oc-border); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
@@ -637,6 +637,8 @@
                       </span>
                       <button class="itb-btn" type="button" data-itb="blur">블러</button>
                       <button class="itb-btn" type="button" data-itb="arrow">화살표</button>
+                      <button class="itb-btn" type="button" data-itb="text">T 텍스트</button>
+                      <button class="itb-btn" type="button" data-itb="crop">✂ 자르기</button>
                       <button class="itb-btn" type="button" data-itb="pin">📌 핀고정</button>
                       <button class="itb-btn save" type="button" data-itb="save">✓ 저장</button>
                     </div>
@@ -647,7 +649,7 @@
                     <button class="oc-chip" type="button" data-cap="circle">○ 원형 (Shift 1:1)</button>
                     <button class="oc-chip" type="button" data-cap="bg">🎨 SNS 배경·카드</button>
                     <button class="oc-chip" type="button" data-cap="border">⚙ 테두리·그림자</button>
-                    <button class="oc-chip" type="button" data-cap="fullpage">📜 전체 스크롤 PNG</button>
+                    <button class="oc-chip" type="button" data-cap="fullpage">📜 풀페이지·스마트 PDF</button>
                     <button class="oc-chip" type="button" data-cap="delay">⏱ 3초 딜레이</button>
                   </div>
 
@@ -737,10 +739,10 @@
                     </div>
                   </div>
                   <div class="oc-btn-bar">
-                    <button class="oc-chip active" type="button" data-wid="clock">🕰 시계·달력</button>
-                    <button class="oc-chip" type="button" data-wid="timer">⏱ 포모도로 타이머</button>
+                    <button class="oc-chip active" type="button" data-wid="clock">🕰 시계 (아날로그/디지털)</button>
+                    <button class="oc-chip" type="button" data-wid="alarm">🔔 알람 (최대 5개)</button>
+                    <button class="oc-chip" type="button" data-wid="timer">⏱ 타이머</button>
                     <button class="oc-chip" type="button" data-wid="memo">📝 +시간찍기 메모</button>
-                    <button class="oc-chip" type="button" data-wid="todo">☑ 할일·공유하기</button>
                   </div>
                 </div>
 
@@ -918,12 +920,12 @@
 
       // 2) 11-Feature Interactive Showcase
       const DATA = [
-        { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "원형·사각 영역 캡처 & 인라인 편집", desc: "캡처 버튼에 마우스를 올리면 원형(○)·사각(□) 선택 캡슐이 열리고, 드래그 중 Shift를 누르면 1:1 정원·정사각형으로 고정됩니다. 새 탭·로컬 파일도 네이티브 캡처로 자동 지원합니다.", steps: [["STEP 1", "✂ 영역 캡처 호버 → ○/□ 선택"], ["STEP 2", "드래그 + Shift(1:1 정원 스냅)"], ["STEP 3", "테두리·그림자 적용 후 투명 PNG 저장"]] },
+        { pill: "실제 UI 프리뷰 · GoFullPage 유료 기능까지 100% 무료", title: "원형·사각 캡처 · 스마트 PDF · 인라인 편집", desc: "원형(○)·사각(□) 캡처, 형광펜·블러·화살표·T 텍스트·자르기·핀고정, URL·날짜 자동 각인, 글자 안 잘리는 스마트 PDF 분할까지 타사 연 $12 유료 기능을 모두 0원 무료로 제공합니다.", steps: [["STEP 1", "✂ 영역/풀페이지 캡처 · URL·날짜 각인"], ["STEP 2", "형광펜·블러·텍스트·자르기 즉시 편집"], ["STEP 3", "투명 PNG·글자 안 잘리는 스마트 PDF 저장"]] },
         { pill: "실제 UI 프리뷰 · AI OCR", title: "캡처 OCR 텍스트 추출 & 1클릭 번역", desc: "드래그로 캡처한 이미지 속 한국어·영어·중국어·일본어 글자를 즉시 텍스트로 추출하고, 버튼 한 번으로 자연스러운 한국어 번역까지 복사합니다.", steps: [["STEP 1", "글자가 있는 영역을 드래그 캡처"], ["STEP 2", "인라인 툴바에서 [🔤 OCR/번역] 클릭"], ["STEP 3", "추출 텍스트·번역문 즉시 클립보드 복사"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "네이티브 화면 녹화 (MP4)", desc: "별도 녹화 프로그램 없이 브라우저 패널에서 원하는 화면 영역을 고화질 MP4로 즉시 녹화하고 내 PC 저장 폴더에 자동 저장합니다.", steps: [["STEP 1", "패널에서 [🎥 화면 녹화] 클릭"], ["STEP 2", "녹화할 화면 영역 지정 후 시작"], ["STEP 3", "종료 시 H.264 MP4 자동 저장"]] },
         { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "스마트 전면 광고 팝업 차단", desc: "뉴스·블로그 기사를 덮는 Taboola·Google Vignette·Dable 전면 광고 모달과 스크롤 잠금을 0.1초 만에 자동 제거하고, 악성 새 탭 팝업도 차단합니다.", steps: [["STEP 1", "[팝업차단] 토글 ON (기본 활성)"], ["STEP 2", "전면 광고 모달·스크롤 잠금 자동 제거"], ["STEP 3", "은행·홈택스·OTT 68곳은 안전 제외"]] },
         { pill: "실제 UI 프리뷰 · 시그니처 5스타일", title: "시그니처 5가지 테마 & 초슬림 미니바", desc: "뉴트럴 그레이(기본)·미드나잇 다크·오션 블루·로즈 핑크·에메랄드 민트 5가지 스타일과 일자 미니 캡슐을 지원하며 모든 탭·창에 실시간 영구 동기화됩니다.", steps: [["STEP 1", "상단 5색 스타일 도트로 취향 맞춤"], ["STEP 2", "[➖] 클릭 시 방해 0% 일자 미니바 축소"], ["STEP 3", "모든 탭·창에서 동일한 위치·테마 유지"]] },
-        { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "플로팅 위젯 (시계·달력·타이머·알람·메모)", desc: "아날로그/디지털 시계, 달력, 포모도로 타이머(종료 시 맑은 '띵!' 차임벨), 예약 알람(+10/+30/+60분 원클릭), 타임스탬프 메모를 화면 구석에 고정합니다.", steps: [["STEP 1", "시계·디지털·타이머·알람 4모드 전환"], ["STEP 2", "타이머·알람 완료 시 맑은 띵! 소리 알림"], ["STEP 3", "영상 [+ 시간찍기] 메모 & 공유하기"]] },
+        { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "플로팅 위젯 (시계·5개 알람·타이머·메모)", desc: "시계(아날로그/디지털 드롭다운 전환), 달력, 최대 5개 멀티 알람(끄기 전까지 울리는 부드러운 하프 멜로디), 포모도로 타이머, 타임스탬프 메모를 화면 구석에 고정합니다.", steps: [["STEP 1", "시계 ▾(아날로그/디지털)·알람·타이머 3탭"], ["STEP 2", "알람 최대 5개 · 끄기 전까지 하프 멜로디"], ["STEP 3", "영상 [+ 시간찍기] 메모 & 공유하기"]] },
         { pill: "실제 UI 프리뷰 · 최대 ~100MB/s 초고속", title: "8분할 로컬 고속 저장 & 화질 선택", desc: "IDM급 8분할 Range 병렬 + HLS 16병렬 + 100% 로컬 처리(외부 서버 경유 0%)로 일반 웹 다운로더 대비 6~10배 빠릅니다. 쇼츠 30MB는 0.5~1초, 10분 1080p(300MB)는 3~5초면 끝납니다.", steps: [["STEP 1", "8분할 + HLS 16병렬 동시 다운로드"], ["STEP 2", "GPU 가속(NVENC/QSV) H.264 자동 호환"], ["STEP 3", "쇼츠 0.5~1초 · 10분 영상 3~5초 완료"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "캡컷식 구간 클립 트림 & 일괄 이어받기", desc: "긴 영상 전체를 받을 필요 없이 원하는 시작~끝 초 구간만 칼컷으로 저장하고, 여러 URL을 한 번에 큐에 넣어 일괄 저장·중단 시 이어받기까지 지원합니다.", steps: [["STEP 1", "구간 바에서 필요한 시작~끝 초 지정"], ["STEP 2", "구간만 고속 클립 저장 (용량 90% 절감)"], ["STEP 3", "일괄(Batch) 목록 저장 & 실패 건 이어받기"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "1프레임 컷분할 · 캡컷 · 모바일 QR 전송", desc: "장면 전환 프레임을 정밀 계산해 잔프레임 없는 클립 폴더(_scenes/)를 만들고, 캡컷 바로 열기·GIF/MP3 변환·같은 Wi-Fi 폰 QR 3초 전송까지 한 번에 끝냅니다.", steps: [["STEP 1", "완료 카드에서 [✂ 컷분할] 1클릭"], ["STEP 2", "[🎬 캡컷 열기]로 즉시 편집 타임라인 준비"], ["STEP 3", "[📱 QR 전송] 스캔 → 폰으로 3초 직전송"]] },
@@ -999,6 +1001,12 @@
             btn.classList.toggle("active");
             capArrowSvg.classList.toggle("show", btn.classList.contains("active"));
             capPill.textContent = "↗ 화살표 주석 추가 · 원하는 위치 강조";
+          } else if (act === "text") {
+            btn.classList.toggle("active");
+            capPill.textContent = btn.classList.contains("active") ? "T 텍스트 입력 ON · 클릭 후 4색 글자 즉시 입력" : "텍스트 입력 OFF";
+          } else if (act === "crop") {
+            btn.classList.toggle("active");
+            capPill.textContent = btn.classList.contains("active") ? "✂ 자르기 ON · 드래그로 남길 영역만 즉시 크롭" : "자르기 OFF";
           } else if (act === "pin") {
             btn.classList.toggle("active");
             const on = btn.classList.contains("active");
@@ -1032,8 +1040,8 @@
             capPill.textContent = "○ 원형 캡처 · 드래그 중 Shift 누르면 1:1 정원 스냅";
           } else if (m === "fullpage") {
             capCard.classList.add("fullpage-mode");
-            capCardInner.innerHTML = '<div style="font-weight:800;color:#2563eb;">상단 헤더</div><div style="color:#475569;">본문 자동 스크롤 촬영 ↓</div><div style="color:#64748b;">하단 푸터까지 1장 PNG 완성</div>';
-            capPill.textContent = "📜 전체 웹페이지 자동 스크롤 PNG 캡처";
+            capCardInner.innerHTML = '<div style="font-weight:800;color:#2563eb;">상단 헤더 · 스마트 PDF 자동 분할</div><div style="color:#475569;">빈 여백 줄 감지 → 글자 안 잘림 ↓</div><div style="font-size:9.5px;color:#64748b;border-top:1px solid #e2e8f0;padding-top:3px;display:flex;justify-content:space-between;"><span>tolog.kr/app</span><span>2026-12-09 16:30</span></div>';
+            capPill.textContent = "📜 풀페이지 PNG · 글자 안 잘리는 스마트 PDF + URL·날짜 각인 (무료)";
           } else if (m === "delay") {
             capCardInner.innerHTML = '<div style="text-align:center;"><div style="font-size:24px;font-weight:900;color:#2563eb;">3… 2… 1… 📸</div><div style="font-size:10.5px;color:#64748b;">호버 메뉴·드롭다운 펼쳐놓고 그대로 캡처!</div></div>';
             capPill.textContent = "⏱ 3초 딜레이 캡처 · 마우스 호버 메뉴 촬영용";
@@ -1121,10 +1129,10 @@
         btn.addEventListener("click", () => {
           setSubActive(btn);
           const m = btn.dataset.wid, st = document.getElementById("widStage");
-          if (m === "clock") st.innerHTML = '<div class="wid-grid"><div class="wid-clock"><div class="dial"><div class="dial-h"></div><div class="dial-s"></div></div><span style="font-size:10.5px;color:var(--oc-muted);">아날로그 시계</span></div><div class="cal-mini"><div style="font-weight:800;font-size:10.5px;">DECEMBER · 12월</div><div class="cal-days"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="cal-today">9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div></div></div>';
-          else if (m === "timer") st.innerHTML = '<div class="oc-card" style="text-align:center;padding:18px;"><div style="font-size:28px;font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums;">24:59</div><div style="font-size:11.5px;color:var(--oc-muted);">⏱ 포모도로 집중 타이머 · 5/15/25/50분 프리셋</div></div>';
-          else if (m === "memo") st.innerHTML = '<div class="oc-card"><div class="oc-row" style="margin-bottom:6px;"><strong style="font-size:11.5px;">📝 영상 타임스탬프 메모</strong><span class="oc-chip active" style="font-size:10px;padding:2px 7px;">+ 01:24 삽입됨</span></div><div style="font-size:12px;">[01:24] 인트로 훅 전환 장면 참고 (클릭 시 해당 초로 이동)</div></div>';
-          else st.innerHTML = '<div class="oc-card" style="font-size:12px;"><div>☑ 썸네일 원형 캡처 완료</div><div>☐ 1프레임 컷분할 후 캡컷 업로드</div><div style="margin-top:6px;color:var(--accent);font-weight:700;">↗ iOS 공유 시트로 메모·할일 1클릭 내보내기</div></div>';
+          if (m === "clock") st.innerHTML = '<div class="wid-grid"><div class="wid-clock"><div class="dial"><div class="dial-h"></div><div class="dial-s"></div></div><span style="font-size:10.5px;color:var(--oc-muted);">시계 ▾ (아날로그 / 디지털)</span></div><div class="cal-mini"><div style="font-weight:800;font-size:10.5px;">DECEMBER · 12월</div><div class="cal-days"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="cal-today">9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div></div></div>';
+          else if (m === "alarm") st.innerHTML = '<div class="oc-card" style="font-size:11.5px;display:flex;flex-direction:column;gap:5px;"><div style="display:flex;justify-content:space-between;font-weight:800;"><span>🔔 09:00 · 14:30 · 18:00 (최대 5개)</span><span style="color:var(--accent);">ON</span></div><div style="font-size:11px;color:var(--oc-muted);">부드러운 크리스탈 하프 멜로디 · 끄기 전까지 무한 반복</div></div>';
+          else if (m === "timer") st.innerHTML = '<div class="oc-card" style="text-align:center;padding:18px;"><div style="font-size:28px;font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums;">24:59</div><div style="font-size:11.5px;color:var(--oc-muted);">⏱ 포모도로 집중 타이머 · 종료 시 맑은 띵! 차임벨</div></div>';
+          else st.innerHTML = '<div class="oc-card"><div class="oc-row" style="margin-bottom:6px;"><strong style="font-size:11.5px;">📝 영상 타임스탬프 메모</strong><span class="oc-chip active" style="font-size:10px;padding:2px 7px;">+ 01:24 삽입됨</span></div><div style="font-size:12px;">[01:24] 인트로 훅 전환 장면 참고 (클릭 시 해당 초로 이동)</div></div>';
         });
       });
 
