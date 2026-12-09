@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdn.portone.io; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data: https://*.portone.io; connect-src 'self' https://*.supabase.co https://*.portone.io; frame-src 'self' https://*.portone.io https://*.tosspayments.com https://*.paypal.com; object-src 'none'; base-uri 'self'; form-action 'self';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>1초 시작하기 (로그인 · 가입) — OneClip Studio</title>
   <link rel="icon" type="image/png" href="./favicon.png" />
@@ -12,6 +12,7 @@
   <meta property="og:image" content="https://tolog.kr/app/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.portone.io/v2/browser-sdk.js"></script>
   <style>
     :root, html[data-theme="gray"] {
       --bg-base: #eef1f5; --g1: rgba(148,163,184,0.28); --g2: rgba(203,213,225,0.45);
@@ -178,9 +179,9 @@
       <div class="perks">
         <b>✓ 무료 플랜 포함 혜택</b><br />
         • 단 130KB 로컬 전체 기능(캡처·차단·위젯·1080p 저장) <b>평생 무제한</b><br />
-        • 클라우드 AI 워터마크 제거 <b>30초 1회 + AI 대본 3회</b> 무료 체험
+        • 클라우드 AI 자막·오버레이 클린업 <b>30초 1회 + AI 대본 3회</b> 무료 체험
       </div>
-      <div class="foot-note">계속 진행하면 <a href="./privacy.html">개인정보처리방침</a>에 동의하게 됩니다.</div>
+      <div class="foot-note">계속 진행하면 <a href="./terms.html">이용약관</a> 및 <a href="./privacy.html">개인정보처리방침</a>에 동의하게 됩니다.</div>
     </div>
 
     <div id="dashView" class="dash">
@@ -192,7 +193,7 @@
           <span id="planBadge" class="plan-pill">Free (무료)</span>
         </div>
         <div class="dash-row">
-          <span style="color:var(--muted);">AI 워터마크 제거 잔여 시간</span>
+          <span style="color:var(--muted);">AI 자막·오버레이 클린업 잔여</span>
           <span id="wmTimeLabel" class="credit-big">30초</span>
         </div>
         <div class="dash-row" style="margin-bottom:0;">
@@ -205,6 +206,10 @@
         <div class="upgrade-title">
           <span>🚀 Creator PRO · AI 시간 충전</span>
           <span style="font-size:11px;color:var(--muted);">미사용 시간 영구 이월</span>
+        </div>
+        <div style="display:flex;gap:6px;margin-bottom:8px;">
+          <button id="payModeKr" class="btn-pack" type="button" style="flex:1;border-color:var(--accent);color:var(--accent);">🇰🇷 국내 결제 (카드·토스·카카오)</button>
+          <button id="payModeGlobal" class="btn-pack" type="button" style="flex:1;">🌍 해외 (PayPal·카드)</button>
         </div>
         <button id="btnBuyPro" class="btn-pro" type="button">★ Creator PRO 시작하기 · ₩14,900/월</button>
         <div class="pack-btns">
@@ -234,12 +239,19 @@
       const SUPABASE_URL = "https://dunqivouthgwkosjgzzz.supabase.co";
       const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR1bnFpdm91dGhnd2tvc2pnenp6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4MTg0ODQsImV4cCI6MjExMjM5NDQ4NH0.TaLs5tAGGcCfpatMHF4r4ds92SIN6Kdb2euBAsPIfKw";
 
-      // Polar Checkout Links (filled once Polar products are created)
-      const POLAR_CHECKOUT = {
-        pro: "",
-        pack25: "",
-        pack125: ""
+      // PortOne V2 Config (TossPayments Domestic + PayPal/Global Channel Keys)
+      const PORTONE_CONFIG = {
+        storeId: "",
+        channelKeyDomestic: "", // 토스페이먼츠 (국내 카드·토스페이·카카오·네이버페이)
+        channelKeyGlobal: "",   // PayPal / 해외 Visa·Mastercard
       };
+
+      const PRODUCT_CATALOG = {
+        pro:     { name: "OneClip Studio Creator PRO (월 30분 영구이월)", krw: 14900, usd: 1090 },
+        pack25:  { name: "OneClip Studio AI 클린업 25분 팩 (영구보관)",   krw: 9900,  usd: 690 },
+        pack125: { name: "OneClip Studio AI 클린업 125분 팩 (영구보관)",  krw: 39000, usd: 2790 },
+      };
+      let payRegion = "KR";
 
       const authView = document.getElementById("authView");
       const dashView = document.getElementById("dashView");
@@ -321,21 +333,70 @@
         try { window.postMessage({ type: "ONECLIP_AUTH_LOGOUT" }, window.location.origin); } catch (_) {}
       }
 
-      function openPolarCheckout(key) {
-        const baseUrl = POLAR_CHECKOUT[key];
-        if (!baseUrl) {
-          showBillingMsg("🔧 Polar 결제 링크 연결 마무리 중입니다. 곧 바로 결제하실 수 있습니다!", "info");
+      const btnPayKr = document.getElementById("payModeKr");
+      const btnPayGlobal = document.getElementById("payModeGlobal");
+      function setPayRegion(region) {
+        payRegion = region === "GLOBAL" ? "GLOBAL" : "KR";
+        btnPayKr.style.borderColor = payRegion === "KR" ? "var(--accent)" : "var(--border)";
+        btnPayKr.style.color = payRegion === "KR" ? "var(--accent)" : "var(--text)";
+        btnPayGlobal.style.borderColor = payRegion === "GLOBAL" ? "var(--accent)" : "var(--border)";
+        btnPayGlobal.style.color = payRegion === "GLOBAL" ? "var(--accent)" : "var(--text)";
+      }
+      btnPayKr.addEventListener("click", () => setPayRegion("KR"));
+      btnPayGlobal.addEventListener("click", () => setPayRegion("GLOBAL"));
+
+      async function startPortOnePayment(productCode) {
+        const item = PRODUCT_CATALOG[productCode];
+        if (!item || !currentSession?.user) return;
+        const channelKey = payRegion === "GLOBAL" ? PORTONE_CONFIG.channelKeyGlobal : PORTONE_CONFIG.channelKeyDomestic;
+        if (!PORTONE_CONFIG.storeId || !channelKey || !window.PortOne) {
+          showBillingMsg("🔧 포트원(PortOne) 상점 키 연결 대기 중입니다. PG 심사·채널 키 입력 즉시 토스페이/카드/PayPal 결제가 열립니다!", "info");
           return;
         }
-        const url = new URL(baseUrl);
-        if (currentSession?.user?.email) url.searchParams.set("customer_email", currentSession.user.email);
-        if (currentSession?.user?.id) url.searchParams.set("metadata[user_id]", currentSession.user.id);
-        window.open(url.toString(), "_blank", "noopener,noreferrer");
+        const paymentId = "oc_" + productCode + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8);
+        try {
+          showBillingMsg("💳 안전 결제창을 여는 중입니다...", "info");
+          const resp = await window.PortOne.requestPayment({
+            storeId: PORTONE_CONFIG.storeId,
+            channelKey,
+            paymentId,
+            orderName: item.name,
+            totalAmount: payRegion === "GLOBAL" ? item.usd : item.krw,
+            currency: payRegion === "GLOBAL" ? "CURRENCY_USD" : "CURRENCY_KRW",
+            payMethod: payRegion === "GLOBAL" ? "PAYPAL" : "CARD",
+            customer: {
+              customerId: currentSession.user.id,
+              email: currentSession.user.email,
+            },
+          });
+          if (resp.code != null) {
+            showBillingMsg("결제가 취소되었거나 완료되지 않았습니다: " + (resp.message || resp.code), "info");
+            return;
+          }
+          showBillingMsg("✓ 결제 승인 확인 중... (서버 자동 검증)", "info");
+          const vResp = await fetch(SUPABASE_URL + "/functions/v1/portone-verify", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Authorization": "Bearer " + currentSession.access_token,
+            },
+            body: JSON.stringify({ paymentId, productCode }),
+          });
+          const vData = await vResp.json();
+          if (!vResp.ok || !vData.ok) {
+            showBillingMsg("서버 결제 검증 오류: " + (vData.error || vResp.status), "info");
+            return;
+          }
+          showBillingMsg("🎉 결제가 완료되어 플랜과 AI 시간이 즉시 반영되었습니다!", "ok");
+          await loadAndRenderProfile(currentSession);
+        } catch (err) {
+          showBillingMsg("결제창 오류: " + (err?.message || String(err)), "info");
+        }
       }
 
-      document.getElementById("btnBuyPro").addEventListener("click", () => openPolarCheckout("pro"));
-      document.getElementById("btnBuyPack25").addEventListener("click", () => openPolarCheckout("pack25"));
-      document.getElementById("btnBuyPack125").addEventListener("click", () => openPolarCheckout("pack125"));
+      document.getElementById("btnBuyPro").addEventListener("click", () => startPortOnePayment("pro"));
+      document.getElementById("btnBuyPack25").addEventListener("click", () => startPortOnePayment("pack25"));
+      document.getElementById("btnBuyPack125").addEventListener("click", () => startPortOnePayment("pack125"));
 
       if (sb) {
         sb.auth.getSession().then(({ data }) => { if (data?.session?.user) loadAndRenderProfile(data.session); });
