@@ -880,5 +880,13 @@ window.ONECLIP_LOCALES["de"] = {
   "⬇️ 지금 바로 다운로드": "⬇️ Jetzt herunterladen",
   "🎁 무료 회원가입만 해도 매일 무료 AI 크레딧이 충전됩니다!": "🎁 Kostenlos anmelden und täglich gratis AI-Credits erhalten!",
   "결제·카드 등록 없이 Google 1초 가입만으로 매일 클라우드 RTX 4090 AI 워터마크 제거 · AI 대본 크레딧을 무료로 받으세요.": "Ohne Zahlung oder Kreditkarte: In 1 Sekunde mit Google anmelden und täglich kostenlose Credits für Cloud-RTX-4090 AI-Wasserzeichenentfernung & AI-Skripte erhalten.",
-  "무료 가입하고 매일 크레딧 받기 →": "Kostenlos anmelden & tägliche Credits sichern →"
+  "무료 가입하고 매일 크레딧 받기 →": "Kostenlos anmelden & tägliche Credits sichern →",
+  "🎁 회원가입 시 무료 AI 체험 크레딧 즉시 지급": "🎁 Gratis AI-Test-Credits sofort bei Anmeldung",
+  "🎁 무료 회원가입 시 AI 체험 크레딧 5회 즉시 지급!": "🎁 5 kostenlose AI-Test-Credits sofort bei kostenloser Anmeldung!",
+  "결제·카드 등록 없이 Google 1초 가입만으로 클라우드 RTX 4090 AI 워터마크 제거 · AI 대본을 바로 무료 체험해 보세요.": "Ohne Zahlung oder Kreditkarte: In 1 Sekunde mit Google anmelden und Cloud-RTX-4090 AI-Wasserzeichenentfernung & AI-Skripte gratis testen.",
+  "무료 가입하고 체험 크레딧 받기 →": "Kostenlos anmelden & Test-Credits sichern →",
+  "가입 시 5 크레딧": "5 Credits bei Anmeldung",
+  "워터마크 없는 최고급 클라우드 AI 무료 체험": "Kostenloser Premium-Cloud-AI-Test ohne Wasserzeichen",
+  "(1회 지급 · 유효기간 없음)": "(einmalige Gutschrift · kein Ablauf)",
+  "📌 가입 무료 체험 크레딧은 1회 지급되며, 로컬 10대 기능은": "📌 Die kostenlosen Willkommens-Credits werden einmalig gewährt; alle 10 lokalen Funktionen sind"
 };
