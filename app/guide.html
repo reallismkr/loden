@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>OneClip Studio 완벽 사용기능법 (1~99 올인원 UI 가이드)</title>
-  <meta name="description" content="실제 OneClip Studio UI 그대로 버튼 하나하나 클릭하며 배우는 1~99 완벽 사용기능법. 모드 전환, 위젯, 알람, 타이머, 원형캡처, 스마트 PDF, 팝업차단, 지우개, 8분할 고속 저장, 구간 트림, 폰 QR 전송까지 전체 해설." />
+  <title>OneClip Studio 사용기능법 — 실제 UI 가이드</title>
+  <meta name="description" content="실제 OneClip Studio UI 그대로 버튼과 아이콘을 클릭하며 배우는 공식 사용기능법. 모드 전환, 위젯, 알람, 타이머, 원형캡처, 스마트 PDF, 팝업차단, 지우개, 8분할 고속 저장, 구간 트림, 폰 QR 전송까지 정확하게 정리했습니다." />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="apple-touch-icon" href="./favicon.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
@@ -117,7 +117,7 @@
     }
     a { color: inherit; text-decoration: none; }
     button, input, select { font-family: inherit; }
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
 
     /* Nav */
     nav.top-nav {
@@ -144,46 +144,39 @@
     .nav-login { padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; background: var(--accent); color: #fff !important; box-shadow: 0 4px 14px var(--accent-glow); }
 
     /* Hero + Search */
-    .guide-hero { text-align: center; padding: 44px 0 24px; }
-    .pill-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 14px; }
-    .pill {
-      display: inline-flex; align-items: center; gap: 6px; padding: 5px 13px; border-radius: 999px;
-      background: var(--card-bg); border: 1px solid var(--card-border);
-      font-size: 12px; font-weight: 700; backdrop-filter: blur(14px);
-    }
-    .pill.hl { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
-    .guide-hero h1 { font-size: clamp(28px, 4.4vw, 44px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 12px; }
-    .guide-hero p { max-width: 720px; margin: 0 auto 20px; color: var(--muted); font-size: 15.5px; }
+    .guide-hero { text-align: center; padding: 40px 0 20px; }
+    .guide-hero h1 { font-size: clamp(28px, 4.2vw, 42px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.22; margin-bottom: 10px; }
+    .guide-hero p { max-width: 660px; margin: 0 auto 18px; color: var(--muted); font-size: 15.5px; }
 
     .search-wrap {
-      max-width: 560px; margin: 0 auto 14px; position: relative;
+      max-width: 520px; margin: 0 auto 10px; position: relative;
       display: flex; align-items: center;
     }
     .search-ico { position: absolute; left: 16px; color: var(--muted); pointer-events: none; }
     .search-input {
-      width: 100%; padding: 13px 44px 13px 44px; border-radius: 16px;
+      width: 100%; padding: 12px 42px 12px 42px; border-radius: 15px;
       background: var(--card-bg); border: 1.5px solid var(--card-border);
-      color: var(--text); font-size: 14.5px; font-weight: 600; outline: none;
+      color: var(--text); font-size: 14px; font-weight: 600; outline: none;
       backdrop-filter: blur(18px); box-shadow: var(--shadow);
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
     .search-clear {
       position: absolute; right: 12px; border: none; background: rgba(127,127,127,0.16);
-      color: var(--text); width: 24px; height: 24px; border-radius: 50%; cursor: pointer;
-      display: none; place-items: center; font-size: 12px; font-weight: 800;
+      color: var(--text); width: 22px; height: 22px; border-radius: 50%; cursor: pointer;
+      display: none; place-items: center; font-size: 11px; font-weight: 800;
     }
     .search-clear.show { display: grid; }
-    .search-stat { font-size: 12.5px; color: var(--muted); min-height: 20px; }
+    .search-stat { font-size: 12.5px; color: var(--muted); min-height: 18px; }
 
     /* Sticky Quick Chapter Bar */
     .toc-strip {
       position: sticky; top: 63px; z-index: 45;
-      margin: 12px 0 28px; padding: 9px 12px; border-radius: 16px;
+      margin: 10px 0 26px; padding: 8px 10px; border-radius: 15px;
       background: var(--nav-bg); border: 1px solid var(--card-border);
       backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
     }
     .toc-strip::-webkit-scrollbar { display: none; }
     .toc-chip {
@@ -195,9 +188,9 @@
     .toc-chip.active { background: var(--accent); color: #fff; box-shadow: 0 3px 10px var(--accent-glow); }
 
     /* =====================================================================
-       ★ REAL ONECLIP STUDIO UI ANATOMY REPLICA (Matches Attached Screenshot!)
+       ★ REAL ONECLIP STUDIO UI REPLICA (Clean, Exact Match to Screenshot)
        ===================================================================== */
-    .anatomy-section { margin-bottom: 48px; }
+    .anatomy-section { margin-bottom: 44px; }
     .mode-switch-bar {
       display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 20px;
     }
@@ -214,19 +207,18 @@
     }
 
     .anatomy-grid {
-      display: grid; grid-template-columns: 440px 1fr; gap: 26px; align-items: start;
+      display: grid; grid-template-columns: 432px 1fr; gap: 26px; align-items: start;
     }
     @media (max-width: 960px) { .anatomy-grid { grid-template-columns: 1fr; } }
 
-    /* Exact Authentic OneClip Panel Shell */
     .oc-stage-frame {
-      display: flex; flex-direction: column; align-items: center; gap: 12px;
-      position: sticky; top: 126px;
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      position: sticky; top: 124px;
     }
     @media (max-width: 960px) { .oc-stage-frame { position: static; } }
 
     .oc-real-shell {
-      --p-bg: rgba(248, 250, 252, 0.95);
+      --p-bg: rgba(248, 250, 252, 0.96);
       --p-card: #ffffff;
       --p-card-soft: rgba(241, 245, 249, 0.85);
       --p-border: rgba(15, 23, 42, 0.08);
@@ -267,11 +259,11 @@
     .oc-real-shell.tint-ocean { --p-tint-overlay: rgba(56, 189, 248, 0.16); }
     .oc-real-shell.tint-violet { --p-tint-overlay: rgba(167, 139, 250, 0.16); }
 
-    /* Clickable hotspot styling */
+    /* Clean interactive highlight (no noisy number dots) */
     [data-help] {
       position: relative;
       cursor: pointer;
-      transition: transform 0.14s ease, box-shadow 0.18s ease, outline-color 0.18s ease;
+      transition: box-shadow 0.18s ease, outline-color 0.18s ease;
     }
     [data-help]:hover {
       outline: 2px solid rgba(59, 118, 246, 0.55);
@@ -280,19 +272,11 @@
     [data-help].hl-selected {
       outline: 2.5px solid #2563eb !important;
       outline-offset: 2px;
-      box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.20) !important;
+      box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.18) !important;
       z-index: 4;
     }
-    .pin-num {
-      position: absolute; top: -7px; right: -7px; z-index: 6;
-      min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px;
-      background: #2563eb; color: #fff; font-size: 9.5px; font-weight: 900;
-      display: grid; place-items: center; line-height: 1;
-      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.45);
-      pointer-events: none;
-    }
 
-    /* Top Header inside Replica (Exact match to screenshot) */
+    /* Top Header inside Replica */
     .p-hdr {
       display: flex; align-items: center; justify-content: space-between;
       gap: 6px; padding: 2px 2px 11px; margin-bottom: 8px;
@@ -315,12 +299,8 @@
       background: linear-gradient(135deg, #4b83ff, #2f6bff);
       color: #fff; box-shadow: 0 4px 12px rgba(59, 118, 246, 0.38);
     }
-    .p-wbtn.min-yellow {
-      background: rgba(250, 204, 21, 0.16); border-color: rgba(234, 179, 8, 0.35); color: #ca8a04;
-    }
-    .p-wbtn.close-red {
-      background: rgba(239, 68, 68, 0.12); border-color: rgba(239, 68, 68, 0.28); color: #dc2626;
-    }
+    .p-wbtn.min-yellow { background: rgba(250, 204, 21, 0.16); border-color: rgba(234, 179, 8, 0.35); color: #ca8a04; }
+    .p-wbtn.close-red { background: rgba(239, 68, 68, 0.12); border-color: rgba(239, 68, 68, 0.28); color: #dc2626; }
     .p-sep { width: 1px; height: 16px; background: var(--p-border); margin: 0 2px; }
 
     /* Cards inside Replica */
@@ -343,8 +323,6 @@
       background: var(--p-card-soft); border: 1px solid var(--p-border);
       display: grid; place-items: center; color: var(--p-text-1);
     }
-
-    /* 4 iOS Toggle Switches */
     .p-sw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px; }
     .p-sw {
       display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700;
@@ -362,7 +340,6 @@
     .p-sw.on .p-track { background: var(--p-accent); }
     .p-sw.on .p-track::after { transform: translateX(13px); }
 
-    /* Blocker Mini Bar */
     .p-blk-bar {
       display: flex; align-items: center; justify-content: space-between; gap: 6px;
       padding: 7px 10px; border-radius: 11px;
@@ -377,7 +354,6 @@
     }
     .p-blk-chip:hover { background: rgba(127,127,127,0.12); }
 
-    /* PRO & Auto Scene Cut Row */
     .p-pro-row {
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
       padding: 8px 10px; border-radius: 11px;
@@ -385,19 +361,15 @@
     }
     .p-pro-badge {
       font-size: 9.5px; font-weight: 900; padding: 2px 6px; border-radius: 6px;
-      background: linear-gradient(135deg, #f97316, #a855f7); color: #fff; letter-spacing: 0.03em;
+      background: linear-gradient(135deg, #f97316, #a855f7); color: #fff;
     }
-    .p-scene-modes {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 8px;
-    }
+    .p-scene-modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 8px; }
     .p-sm-btn {
       padding: 5px 4px; border-radius: 9px; font-size: 10.5px; font-weight: 700;
-      background: var(--p-card); border: 1px solid var(--p-border); color: var(--p-text-1);
-      text-align: center;
+      background: var(--p-card); border: 1px solid var(--p-border); color: var(--p-text-1); text-align: center;
     }
     .p-sm-btn.active { border-color: var(--p-accent); background: var(--p-accent-soft); color: var(--p-accent); }
 
-    /* Single Video Hero Card */
     .p-v-title { font-size: 13px; font-weight: 800; color: var(--p-text-1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 3px; }
     .p-v-sub { font-size: 11px; color: var(--p-text-3); margin-bottom: 10px; }
     .p-v-acts { display: flex; align-items: center; gap: 6px; }
@@ -420,55 +392,26 @@
     }
     .oc-real-shell.p-dark .p-btn-ai { color: #d8b4fe; }
 
-    /* Trim Box Preview inside Hero Card */
     .p-trim-box {
       margin-top: 10px; padding: 9px 10px; border-radius: 12px;
-      background: var(--p-card-soft); border: 1px solid var(--p-border);
-      display: none;
+      background: var(--p-card-soft); border: 1px solid var(--p-border); display: none;
     }
     .p-trim-box.show { display: block; }
-    .p-trim-bar {
-      height: 14px; border-radius: 7px; background: rgba(127,127,127,0.18);
-      position: relative; margin: 7px 0; overflow: hidden;
-    }
-    .p-trim-win {
-      position: absolute; left: 18%; right: 32%; top: 0; bottom: 0;
-      background: rgba(59, 118, 246, 0.32); border: 2px solid #3b76f6; border-radius: 6px;
-    }
+    .p-trim-bar { height: 14px; border-radius: 7px; background: rgba(127,127,127,0.18); position: relative; margin: 7px 0; overflow: hidden; }
+    .p-trim-win { position: absolute; left: 18%; right: 32%; top: 0; bottom: 0; background: rgba(59, 118, 246, 0.32); border: 2px solid #3b76f6; border-radius: 6px; }
 
-    /* Batch Scan Card */
     .p-batch-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 7px; }
-    .p-badge-gray {
-      font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
-      background: rgba(100, 116, 139, 0.16); color: var(--p-text-2);
-    }
+    .p-badge-gray { font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: rgba(100, 116, 139, 0.16); color: var(--p-text-2); }
     .p-batch-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 9px; }
-    .p-bb {
-      height: 33px; border-radius: 10px; border: 1px solid var(--p-border);
-      background: var(--p-card-soft); color: var(--p-text-2); font-size: 12px; font-weight: 800;
-    }
+    .p-bb { height: 33px; border-radius: 10px; border: 1px solid var(--p-border); background: var(--p-card-soft); color: var(--p-text-2); font-size: 12px; font-weight: 800; }
     .p-bb.strong { background: #8c939e; color: #fff; border-color: transparent; }
 
-    /* Recent & Streams */
-    .p-sec-hdr {
-      display: flex; align-items: center; justify-content: space-between;
-      font-size: 12px; font-weight: 800; color: var(--p-text-2); padding: 4px 2px 8px;
-    }
-    .p-empty {
-      text-align: center; padding: 14px 8px; font-size: 11.5px; color: var(--p-text-3);
-      background: var(--p-card-soft); border-radius: 12px; margin-bottom: 10px;
-    }
-    .p-adv-row {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 9px 10px; border-radius: 12px; background: var(--p-card);
-      border: 1px solid var(--p-border); font-size: 12px; font-weight: 700;
-    }
-    .p-grip {
-      position: absolute; left: 7px; bottom: 6px; width: 16px; height: 16px;
-      color: var(--p-text-3); opacity: 0.7;
-    }
+    .p-sec-hdr { display: flex; align-items: center; justify-content: space-between; font-size: 12px; font-weight: 800; color: var(--p-text-2); padding: 4px 2px 8px; }
+    .p-empty { text-align: center; padding: 14px 8px; font-size: 11.5px; color: var(--p-text-3); background: var(--p-card-soft); border-radius: 12px; margin-bottom: 10px; }
+    .p-adv-row { display: flex; align-items: center; justify-content: space-between; padding: 9px 10px; border-radius: 12px; background: var(--p-card); border: 1px solid var(--p-border); font-size: 12px; font-weight: 700; }
+    .p-grip { position: absolute; left: 7px; bottom: 6px; width: 16px; height: 16px; color: var(--p-text-3); opacity: 0.7; }
 
-    /* Capture Mode inside Replica */
+    /* Views */
     .p-view { display: none; }
     .p-view.active { display: block; }
     .p-cap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 8px; }
@@ -481,7 +424,6 @@
     .p-cap-btn.rec { background: rgba(239, 68, 68, 0.13); border-color: rgba(239, 68, 68, 0.35); color: #dc2626; }
     .p-hint-foot { font-size: 11px; color: var(--p-text-3); text-align: center; margin-top: 9px; }
 
-    /* Widget Mode inside Replica */
     .p-wid-top { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 9px; }
     .p-wid-tile {
       background: var(--p-card); border: 1px solid var(--p-border); border-radius: 16px;
@@ -500,63 +442,42 @@
     .p-seg { display: inline-flex; background: var(--p-card-soft); border-radius: 9px; padding: 2px; border: 1px solid var(--p-border); }
     .p-seg span { padding: 3px 10px; border-radius: 7px; font-size: 11px; font-weight: 800; }
     .p-seg span.active { background: var(--p-card); color: var(--p-accent); box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-    .p-memo-box {
-      min-height: 58px; border-radius: 10px; padding: 8px; font-size: 11.5px;
-      background: var(--p-card-soft); border: 1px solid var(--p-border); color: var(--p-text-2);
-    }
+    .p-memo-box { min-height: 58px; border-radius: 10px; padding: 8px; font-size: 11.5px; background: var(--p-card-soft); border: 1px solid var(--p-border); color: var(--p-text-2); }
     .p-share-bar {
       width: 100%; padding: 10px; border-radius: 14px; background: var(--p-card);
       border: 1px solid var(--p-border); color: var(--p-text-1); font-size: 12px; font-weight: 800;
       display: flex; align-items: center; justify-content: center; gap: 6px;
     }
 
-    /* Minibar Replica */
-    .p-minibar-wrap {
-      padding: 26px 8px; display: flex; flex-direction: column; align-items: center; gap: 14px;
-    }
+    .p-minibar-wrap { padding: 26px 8px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
     .p-minibar {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 7px 11px; border-radius: 999px;
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 999px;
       background: var(--p-card); border: 1.5px solid var(--p-border);
       box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
     }
     .p-mbtn {
       width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--p-border);
-      background: var(--p-card-soft); color: var(--p-text-1);
-      display: grid; place-items: center; font-size: 12px;
+      background: var(--p-card-soft); color: var(--p-text-1); display: grid; place-items: center; font-size: 12px;
     }
     .p-mbtn.primary { background: var(--p-accent); color: #fff; border-color: transparent; }
     .p-mbtn.rec { background: rgba(239,68,68,0.14); color: #dc2626; border-color: rgba(239,68,68,0.3); }
 
-    .click-tip {
-      font-size: 12.5px; font-weight: 700; color: var(--accent);
-      background: var(--accent-soft); padding: 6px 14px; border-radius: 999px;
-    }
+    .click-tip { font-size: 12.5px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 6px 14px; border-radius: 999px; }
 
     /* Right Inspector Panel */
     .inspector-card {
       background: var(--card-bg); border: 1.5px solid var(--card-border);
       border-radius: 24px; padding: 26px; backdrop-filter: blur(22px);
-      box-shadow: var(--shadow); min-height: 490px;
+      box-shadow: var(--shadow); min-height: 480px;
       display: flex; flex-direction: column; justify-content: space-between;
     }
     .ins-top-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
-    .ins-num {
-      padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 900;
-      background: var(--accent); color: #fff;
-    }
-    .ins-cat {
-      padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 800;
-      background: var(--accent-soft); color: var(--accent);
-    }
-    .ins-tier {
-      padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
-      background: rgba(5, 150, 105, 0.14); color: var(--green);
-    }
+    .ins-cat { padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; background: var(--accent-soft); color: var(--accent); }
+    .ins-tier { padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800; background: rgba(5, 150, 105, 0.14); color: var(--green); }
     .ins-tier.helper { background: rgba(37, 99, 235, 0.14); color: var(--accent); }
     .ins-tier.pro { background: rgba(124, 58, 237, 0.16); color: var(--purple); }
-    .ins-title { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 10px; line-height: 1.3; }
-    .ins-desc { font-size: 14.5px; color: var(--muted); line-height: 1.72; margin-bottom: 18px; }
+    .ins-title { font-size: 21px; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 10px; line-height: 1.3; }
+    .ins-desc { font-size: 14.5px; color: var(--muted); line-height: 1.7; margin-bottom: 18px; }
     .ins-steps { display: flex; flex-direction: column; gap: 9px; margin-bottom: 18px; }
     .ins-step {
       display: flex; align-items: flex-start; gap: 11px; padding: 11px 13px; border-radius: 13px;
@@ -583,28 +504,19 @@
     .ins-nav-btn:hover { background: var(--card-hover); border-color: var(--accent); }
 
     /* =====================================================================
-       ★ 1~99 EXHAUSTIVE CHAPTER MANUAL SECTIONS
+       ★ 6 ESSENTIAL PRACTICAL MANUAL CHAPTERS (Zero Fluff)
        ===================================================================== */
     .chapter {
-      margin-bottom: 34px; padding: 28px; border-radius: 24px;
+      margin-bottom: 28px; padding: 26px; border-radius: 22px;
       background: var(--card-bg); border: 1px solid var(--card-border);
       backdrop-filter: blur(20px); box-shadow: var(--shadow);
-      scroll-margin-top: 128px;
+      scroll-margin-top: 126px;
     }
     @media (max-width: 640px) { .chapter { padding: 20px 16px; } }
-    .ch-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
-    .ch-num {
-      display: inline-flex; align-items: center; gap: 7px;
-      font-size: 12px; font-weight: 900; padding: 4px 11px; border-radius: 999px;
-      background: var(--accent-soft); color: var(--accent);
-    }
-    .ch-range { font-size: 12px; font-weight: 700; color: var(--muted); }
-    .ch-title { font-size: 23px; font-weight: 900; letter-spacing: -0.025em; margin-bottom: 6px; }
-    .ch-sub { font-size: 14.5px; color: var(--muted); margin-bottom: 20px; }
+    .ch-title { font-size: 21px; font-weight: 900; letter-spacing: -0.025em; margin-bottom: 6px; }
+    .ch-sub { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
 
-    .manual-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 13px;
-    }
+    .manual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 13px; }
     .m-card {
       background: rgba(127, 127, 127, 0.05); border: 1px solid var(--card-border);
       border-radius: 16px; padding: 16px 17px; transition: border-color 0.18s ease, transform 0.16s ease;
@@ -612,11 +524,7 @@
     .m-card:hover { border-color: var(--accent); transform: translateY(-1px); }
     .m-card.search-hidden { display: none; }
     .m-card.search-hit { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-    .m-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
-    .m-id {
-      font-size: 11px; font-weight: 900; padding: 2px 8px; border-radius: 999px;
-      background: var(--accent); color: #fff; font-variant-numeric: tabular-nums;
-    }
+    .m-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
     .m-tag {
       font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
       background: rgba(5, 150, 105, 0.14); color: var(--green);
@@ -634,30 +542,19 @@
       box-shadow: 0 1px 2px rgba(0,0,0,0.08);
     }
 
-    /* Comparison Mini Table inside Ch01 */
-    .mini-tbl-wrap { overflow-x: auto; margin-top: 14px; border-radius: 14px; border: 1px solid var(--card-border); }
-    .mini-tbl { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 540px; }
-    .mini-tbl th, .mini-tbl td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--card-border); }
-    .mini-tbl th { background: rgba(127,127,127,0.08); font-weight: 800; }
-    .mini-tbl tr:last-child td { border-bottom: none; }
-
-    /* Bottom CTA */
     .end-cta {
-      text-align: center; padding: 34px 24px; border-radius: 24px;
+      text-align: center; padding: 32px 24px; border-radius: 22px;
       background: linear-gradient(135deg, var(--accent-soft), var(--card-bg));
-      border: 1.5px solid var(--accent); backdrop-filter: blur(18px); margin-top: 24px;
+      border: 1.5px solid var(--accent); backdrop-filter: blur(18px); margin-top: 20px;
     }
-    .end-cta h2 { font-size: 24px; font-weight: 900; margin-bottom: 8px; }
-    .end-cta p { font-size: 14.5px; color: var(--muted); margin-bottom: 20px; }
+    .end-cta h2 { font-size: 22px; font-weight: 900; margin-bottom: 8px; }
+    .end-cta p { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
     .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 22px; border-radius: 14px; font-weight: 800; font-size: 14.5px; cursor: pointer;
-    }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 14px; font-weight: 800; font-size: 14px; cursor: pointer; }
     .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 22px var(--accent-glow); }
     .btn-glass { background: var(--card-bg); border: 1px solid var(--card-border); color: var(--text); }
 
-    footer { margin-top: 48px; padding: 28px 0 44px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
+    footer { margin-top: 44px; padding: 26px 0 42px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
     .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
     .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
     .foot-links a:hover { color: var(--text); text-decoration: underline; }
@@ -691,59 +588,51 @@
 
   <main class="container">
     <header class="guide-hero">
-      <div class="pill-row">
-        <span class="pill hl">📖 OneClip Studio v4.3.0 공식 전체 매뉴얼</span>
-        <span class="pill">실제 앱 UI 그대로 클릭해 배우는 1~99 완벽 가이드</span>
-      </div>
-      <h1>버튼 하나까지 빠짐없이,<br />실제 UI로 배우는 OneClip 사용기능법</h1>
+      <h1>실제 UI 그대로 배우는<br />OneClip Studio 사용기능법</h1>
       <p>
-        아래 <strong>실제 OneClip Studio 화면</strong>에서 궁금한 아이콘·토글·버튼을 직접 클릭해 보세요.
-        상단 툴바 모드 전환부터 위젯·알람·원형 캡처·스마트 PDF·지우개·8분할 고속 저장·구간 트림·폰 QR 전송까지 1번부터 99번까지 모두 정리했습니다.
+        아래 실제 앱 화면에서 궁금한 버튼·아이콘을 클릭하면 정확한 사용법이 바로 표시됩니다.
+        모드 전환, 위젯, 캡처, 팝업 차단, 고속 저장까지 꼭 필요한 핵심 기능만 꼼꼼하게 담았습니다.
       </p>
 
       <div class="search-wrap">
-        <svg class="search-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input id="guideSearch" class="search-input" type="text" placeholder="궁금한 기능 검색 (예: 위젯, 알람, 모드전환, 원형, 지우개, QR, Shift, 캡컷)" />
+        <svg class="search-ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="guideSearch" class="search-input" type="text" placeholder="기능 검색 (예: 위젯, 알람, 모드전환, 원형, 지우개, 구간, QR, Shift)" />
         <button id="guideSearchClear" class="search-clear" type="button" title="검색어 지우기">✕</button>
       </div>
       <div id="searchStat" class="search-stat"></div>
     </header>
 
     <!-- Sticky Chapter Jump Bar -->
-    <div class="toc-strip" id="tocStrip">
-      <a class="toc-chip active" href="#sec-anatomy">🎛️ 실제 UI 해부도</a>
-      <a class="toc-chip" href="#sec-start">01. 설치·시작 (1~8)</a>
-      <a class="toc-chip" href="#sec-topbar">02. 상단바·모드전환 (9~22)</a>
-      <a class="toc-chip" href="#sec-minibar">03. 일자 미니바 (23~30)</a>
-      <a class="toc-chip" href="#sec-capture">04. 캡처·PDF·녹화·OCR (31~48)</a>
-      <a class="toc-chip" href="#sec-widget">05. 위젯·알람·타이머·메모 (49~64)</a>
-      <a class="toc-chip" href="#sec-blocker">06. 팝업차단·지우개 (65~72)</a>
-      <a class="toc-chip" href="#sec-download">07. 고속저장·트림·일괄·QR (73~88)</a>
-      <a class="toc-chip" href="#sec-ai">08. 컷분할·AI제거 (89~94)</a>
-      <a class="toc-chip" href="#sec-tips">09. 단축키·꿀팁 (95~99)</a>
+    <div class="toc-strip">
+      <a class="toc-chip active" href="#sec-anatomy">🎛️ 실제 UI 인터랙티브 가이드</a>
+      <a class="toc-chip" href="#sec-start">설치·시작</a>
+      <a class="toc-chip" href="#sec-topbar">모드 전환·창 제어</a>
+      <a class="toc-chip" href="#sec-capture">캡처·PDF·녹화·OCR</a>
+      <a class="toc-chip" href="#sec-widget">위젯·알람·타이머·메모</a>
+      <a class="toc-chip" href="#sec-blocker">팝업차단·지우개</a>
+      <a class="toc-chip" href="#sec-download">고속저장·트림·컷분할·단축키</a>
     </div>
 
     <!-- =================================================================
-         ★ INTERACTIVE ACTUAL ONECLIP UI ANATOMY (100% Real UI Replica!)
+         ★ INTERACTIVE ACTUAL ONECLIP UI (Clean, Exact Screenshot Match!)
          ================================================================= -->
     <section class="anatomy-section" id="sec-anatomy">
       <div class="mode-switch-bar" role="tablist" aria-label="실제 UI 모드 전환">
-        <button class="mode-pill-btn active" type="button" data-pview="download">⬇️ 다운로드 모드 (기본 UI)</button>
-        <button class="mode-pill-btn" type="button" data-pview="capture">📷 캡처 · PDF · 녹화 모드</button>
-        <button class="mode-pill-btn" type="button" data-pview="widget">⊞ 아이폰 스타일 위젯 모드</button>
+        <button class="mode-pill-btn active" type="button" data-pview="download">⬇️ 다운로드 모드 (기본)</button>
+        <button class="mode-pill-btn" type="button" data-pview="capture">📷 캡처 · PDF · 녹화</button>
+        <button class="mode-pill-btn" type="button" data-pview="widget">⊞ 아이폰 스타일 위젯</button>
         <button class="mode-pill-btn" type="button" data-pview="minibar">➖ 초슬림 일자 미니바</button>
       </div>
 
       <div class="anatomy-grid">
         <!-- LEFT: EXACT REAL ONECLIP STUDIO PANEL -->
         <div class="oc-stage-frame">
-          <div class="click-tip">👆 아래 실제 UI의 버튼·아이콘을 직접 눌러보세요!</div>
+          <div class="click-tip">👆 실제 앱처럼 버튼·아이콘을 직접 클릭해 보세요</div>
 
           <div class="oc-real-shell" id="realShell">
-            <!-- Top Header Bar (Exact Match to Attached Screenshot) -->
-            <div class="p-hdr" id="replicaHdr">
+            <!-- Top Header Bar -->
+            <div class="p-hdr">
               <div class="p-tints" data-help="tints">
-                <span class="pin-num">1</span>
                 <button class="p-tdot active" data-ptint="default" style="background:#cbd5e1;" type="button" title="기본 글래스"></button>
                 <button class="p-tdot" data-ptint="rosegold" style="background:#f87171;" type="button" title="로즈골드"></button>
                 <button class="p-tdot" data-ptint="mint" style="background:#4ade80;" type="button" title="민트"></button>
@@ -752,81 +641,69 @@
               </div>
               <div class="p-acts">
                 <button class="p-wbtn" id="rBtnCap" data-help="btn-cap" type="button" title="캡처 모드 전환">
-                  <span class="pin-num">2</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
                 </button>
                 <button class="p-wbtn" id="rBtnWid" data-help="btn-wid" type="button" title="위젯 모드 전환">
-                  <span class="pin-num">3</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
                 </button>
                 <button class="p-wbtn" data-help="btn-upd" type="button" title="엔진 최신화">
-                  <span class="pin-num">4</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
                 </button>
                 <button class="p-wbtn" data-help="btn-fld" type="button" title="저장 폴더 열기">
-                  <span class="pin-num">5</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>
                 </button>
                 <button class="p-wbtn" id="rBtnDark" data-help="btn-dark" type="button" title="라이트/다크 전환">
-                  <span class="pin-num">6</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
                 </button>
                 <span class="p-sep"></span>
                 <button class="p-wbtn active" id="rBtnPin" data-help="btn-pin" type="button" title="창 고정">
-                  <span class="pin-num">7</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg>
                 </button>
                 <button class="p-wbtn min-yellow" id="rBtnMin" data-help="btn-min" type="button" title="최소화 (일자 미니바)">
-                  <span class="pin-num">8</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="5" y1="12" x2="19" y2="12"/></svg>
                 </button>
                 <button class="p-wbtn close-red" data-help="btn-close" type="button" title="닫기">
-                  <span class="pin-num">9</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
                 </button>
               </div>
             </div>
 
-            <!-- VIEW 1: DOWNLOADER MODE (Exact Match to Attached Screenshot!) -->
+            <!-- VIEW 1: DOWNLOADER MODE -->
             <div class="p-view active" id="pViewDownload">
-              <!-- Card 1: Control Center Toolbar -->
               <div class="p-card">
                 <div class="p-tb-row">
                   <span class="p-lbl">저장</span>
                   <div class="p-sel" data-help="save-dir">
-                    <span class="pin-num">10</span>
                     <span>기본 미디어 폴더</span>
                     <span>⌄</span>
                   </div>
                   <div class="p-ico-sm" data-help="pick-dir" title="폴더 직접 선택">
-                    <span class="pin-num">11</span>
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 10v6"/><path d="M9 13h6"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>
                   </div>
                   <div class="p-sel q" data-help="quality">
-                    <span class="pin-num">12</span>
                     <span>최고화질</span>
                     <span>⌄</span>
                   </div>
                 </div>
 
                 <div class="p-sw-grid">
-                  <div class="p-sw on" data-help="sw-hover"><span class="pin-num">13</span><span class="p-track"></span><span>호버</span></div>
-                  <div class="p-sw on" data-help="sw-popup"><span class="pin-num">14</span><span class="p-track"></span><span>팝업차단</span></div>
-                  <div class="p-sw on" data-help="sw-subs"><span class="pin-num">15</span><span class="p-track"></span><span>자막</span></div>
-                  <div class="p-sw on" data-help="sw-thumb"><span class="pin-num">16</span><span class="p-track"></span><span>썸네일</span></div>
+                  <div class="p-sw on" data-help="sw-hover"><span class="p-track"></span><span>호버</span></div>
+                  <div class="p-sw on" data-help="sw-popup"><span class="p-track"></span><span>팝업차단</span></div>
+                  <div class="p-sw on" data-help="sw-subs"><span class="p-track"></span><span>자막</span></div>
+                  <div class="p-sw on" data-help="sw-thumb"><span class="p-track"></span><span>썸네일</span></div>
                 </div>
 
                 <div class="p-blk-bar">
-                  <span class="p-blk-stat" data-help="blk-stat"><span class="pin-num">17</span>🛡 오늘 4건 차단</span>
+                  <span class="p-blk-stat" data-help="blk-stat">🛡 오늘 4건 차단</span>
                   <div class="p-blk-acts">
-                    <button class="p-blk-chip" type="button" data-help="blk-zap"><span class="pin-num">18</span>🪄 지우개</button>
-                    <button class="p-blk-chip" type="button" data-help="blk-exc"><span class="pin-num">19</span>이 사이트 예외</button>
+                    <button class="p-blk-chip" type="button" data-help="blk-zap">🪄 지우개</button>
+                    <button class="p-blk-chip" type="button" data-help="blk-exc">이 사이트 예외</button>
                   </div>
                 </div>
 
                 <div class="p-pro-row">
-                  <div class="p-sw" data-help="sw-wm"><span class="pin-num">20</span><span class="p-track"></span><span>글자·워터마크 제거</span><span class="p-pro-badge">PRO</span></div>
-                  <div class="p-sw" id="rSwScene" data-help="sw-scene"><span class="pin-num">21</span><span class="p-track"></span><span>자동 컷분할</span></div>
+                  <div class="p-sw" data-help="sw-wm"><span class="p-track"></span><span>글자·워터마크 제거</span><span class="p-pro-badge">PRO</span></div>
+                  <div class="p-sw" id="rSwScene" data-help="sw-scene"><span class="p-track"></span><span>자동 컷분할</span></div>
                 </div>
                 <div class="p-scene-modes" id="rSceneModes" style="display:none;">
                   <div class="p-sm-btn active" data-help="sw-scene">쇼츠·주제별 (무료)</div>
@@ -835,15 +712,14 @@
                 </div>
               </div>
 
-              <!-- Card 2: Single Video Hero Card -->
               <div class="p-card">
-                <div class="p-v-title">현재 보고 있는 영상 제목 — OneClip 자동 감지</div>
-                <div class="p-v-sub">원본 최고화질 (영상+소리 자동 병합 · H.264 호환)</div>
+                <div class="p-v-title">현재 페이지 영상 자동 감지</div>
+                <div class="p-v-sub">원본 최고화질 (영상+소리 자동 병합)</div>
                 <div class="p-v-acts">
-                  <button class="p-btn-main" type="button" data-help="dl-best"><span class="pin-num">22</span>⬇ 최고화질 원본 저장</button>
-                  <button class="p-btn-sub" id="rBtnClip" type="button" data-help="dl-clip"><span class="pin-num">23</span>구간</button>
-                  <button class="p-btn-ai" type="button" data-help="dl-ai"><span class="pin-num">24</span>AI대본</button>
-                  <button class="p-btn-sub" type="button" data-help="dl-mp3"><span class="pin-num">25</span>MP3</button>
+                  <button class="p-btn-main" type="button" data-help="dl-best">⬇ 최고화질 원본 저장</button>
+                  <button class="p-btn-sub" id="rBtnClip" type="button" data-help="dl-clip">구간</button>
+                  <button class="p-btn-ai" type="button" data-help="dl-ai">AI대본</button>
+                  <button class="p-btn-sub" type="button" data-help="dl-mp3">MP3</button>
                 </div>
                 <div class="p-trim-box" id="rTrimBox">
                   <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:800;">
@@ -858,14 +734,12 @@
                 </div>
               </div>
 
-              <!-- Card 3: Scroll Batch Card -->
               <div class="p-card" data-help="batch-card">
-                <span class="pin-num">26</span>
                 <div class="p-batch-top">
                   <span class="p-badge-gray">스크롤 누적 일괄 저장</span>
                   <span style="font-size:11.5px;font-weight:800;">누적 전체 (10개씩) ⌄</span>
                 </div>
-                <div class="p-v-title">현재 페이지 · 누적 영상 12 · 사진 8</div>
+                <div class="p-v-title">현재 화면 · 누적 영상 12 · 사진 8</div>
                 <div class="p-v-sub">휠을 내려 썸네일을 불러오면 자동으로 누적 감지됩니다</div>
                 <div class="p-batch-btns">
                   <button class="p-bb strong" type="button">전체 (20)</button>
@@ -874,19 +748,15 @@
                 </div>
               </div>
 
-              <!-- Section 4: Recent Jobs -->
               <div data-help="recent-jobs" style="border-radius:12px;padding:2px;">
-                <span class="pin-num">27</span>
                 <div class="p-sec-hdr">
                   <span>최근 다운로드</span>
                   <span>🗑</span>
                 </div>
-                <div class="p-empty">진행 중이거나 완료된 다운로드가 표시됩니다 · 완료 시 [CapCut · QR · GIF · MP3] 6종 내보내기 지원</div>
+                <div class="p-empty">진행 중이거나 완료된 다운로드가 표시됩니다 (완료 시 CapCut·QR·GIF 6종 내보내기)</div>
               </div>
 
-              <!-- Section 5: Advanced Streams -->
               <div class="p-adv-row" data-help="adv-streams">
-                <span class="pin-num">28</span>
                 <span>감지된 스트림 직접 선택 <b style="color:var(--p-accent);">0</b></span>
                 <span style="color:var(--p-accent);font-size:11.5px;">비우기</span>
               </div>
@@ -897,21 +767,20 @@
               <div class="p-card">
                 <div class="p-batch-top">
                   <span class="p-badge-gray">캡처 · 풀페이지 · 녹화</span>
-                  <button class="p-blk-chip" type="button" data-help="cap-settings" style="border:1px solid var(--p-border);padding:4px 9px;"><span class="pin-num">29</span>⚙ 설정</button>
+                  <button class="p-blk-chip" type="button" data-help="cap-settings" style="border:1px solid var(--p-border);padding:4px 9px;">⚙ 설정</button>
                 </div>
                 <div class="p-cap-grid">
-                  <button class="p-cap-btn primary" type="button" data-help="cap-area"><span class="pin-num">30</span>✂ 영역 캡처 (○/□)</button>
-                  <button class="p-cap-btn rec" type="button" data-help="cap-rec"><span class="pin-num">31</span>● 화면 녹화 (음성)</button>
-                  <button class="p-cap-btn" type="button" data-help="cap-png"><span class="pin-num">32</span>전체페이지 PNG</button>
-                  <button class="p-cap-btn" type="button" data-help="cap-pdf"><span class="pin-num">33</span>전체페이지 PDF</button>
-                  <button class="p-cap-btn" type="button" data-help="cap-delay"><span class="pin-num">34</span>⏱ 3초 지연 캡처</button>
-                  <button class="p-cap-btn" type="button" data-help="cap-ocr"><span class="pin-num">35</span>🔤 OCR 글자복사</button>
+                  <button class="p-cap-btn primary" type="button" data-help="cap-area">✂ 영역 캡처</button>
+                  <button class="p-cap-btn rec" type="button" data-help="cap-rec">● 화면 녹화 (음성)</button>
+                  <button class="p-cap-btn" type="button" data-help="cap-png">전체페이지 PNG</button>
+                  <button class="p-cap-btn" type="button" data-help="cap-pdf">전체페이지 PDF</button>
+                  <button class="p-cap-btn" type="button" data-help="cap-delay">⏱ 3초 지연 캡처</button>
+                  <button class="p-cap-btn" type="button" data-help="cap-ocr">🔤 OCR 글자복사</button>
                 </div>
                 <div class="p-hint-foot">단축키 <b>Alt+Shift+S</b> · 드래그 중 <b>Shift</b> 정사각/정원 · 떼면 자유</div>
               </div>
               <div class="p-card" data-help="cap-toolbar" style="background:rgba(15,23,42,0.92);color:#fff;">
-                <span class="pin-num">36</span>
-                <div style="font-size:11px;font-weight:800;color:#93c5fd;margin-bottom:7px;">캡처 직후 자동 표시 · 인라인 편집 툴바 (클릭해 상세 보기)</div>
+                <div style="font-size:11px;font-weight:800;color:#93c5fd;margin-bottom:7px;">캡처 직후 자동 표시 · 인라인 편집 툴바</div>
                 <div style="display:flex;flex-wrap:wrap;gap:5px;font-size:11px;font-weight:700;">
                   <span style="padding:4px 8px;border-radius:7px;background:#3b82f6;">형광펜 3색</span>
                   <span style="padding:4px 8px;border-radius:7px;background:rgba(255,255,255,0.14);">블러</span>
@@ -928,7 +797,6 @@
             <div class="p-view" id="pViewWidget">
               <div class="p-wid-top">
                 <div class="p-wid-tile" data-help="wid-clock">
-                  <span class="pin-num">37</span>
                   <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;padding:4px 0;">
                     <svg width="86" height="86" viewBox="0 0 120 120">
                       <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-opacity="0.14" stroke-width="3"/>
@@ -949,7 +817,6 @@
                   </div>
                 </div>
                 <div class="p-wid-tile" data-help="wid-cal">
-                  <span class="pin-num">38</span>
                   <div style="font-size:11px;font-weight:900;color:var(--p-accent);letter-spacing:0.04em;">DECEMBER</div>
                   <div class="p-cal-days">
                     <span style="color:#ef4444;">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span style="color:#3b82f6;">토</span>
@@ -962,7 +829,6 @@
               </div>
 
               <div class="p-card" data-help="wid-memo">
-                <span class="pin-num">39</span>
                 <div class="p-seg-row">
                   <div class="p-seg"><span class="active">메모</span><span>할일</span></div>
                   <div style="display:flex;gap:5px;">
@@ -970,11 +836,10 @@
                     <span style="font-size:10.5px;font-weight:700;padding:3px 7px;color:var(--p-text-3);">비우기</span>
                   </div>
                 </div>
-                <div class="p-memo-box">[01:24] 인트로 훅 전환 장면 참고 (클릭 시 해당 재생 시간으로 점프 · 자동 저장)</div>
+                <div class="p-memo-box">[01:24] 인트로 훅 전환 장면 참고 (클릭 시 해당 재생 시간으로 이동 · 자동 저장)</div>
               </div>
 
               <button class="p-share-bar" type="button" data-help="wid-share">
-                <span class="pin-num">40</span>
                 <span>↗ 공유하기 (복사 · 폰 QR · TXT · 이메일 · 캘린더 · 마크다운)</span>
               </button>
             </div>
@@ -986,7 +851,6 @@
                   상단 <b>➖ 최소화</b> 클릭 시 화면 구석에 떠 있는 초슬림 일자 유리 캡슐
                 </div>
                 <div class="p-minibar" data-help="minibar-all">
-                  <span class="pin-num">41</span>
                   <span style="color:var(--p-text-3);font-size:13px;padding:0 2px;" title="드래그 이동">⋮⋮</span>
                   <span class="p-mbtn primary" title="원본 저장">⬇</span>
                   <span class="p-mbtn" title="영역 캡처 (호버 ○/□)">📷</span>
@@ -1005,7 +869,7 @@
               </div>
             </div>
 
-            <!-- Bottom-Left Diagonal Resize Grip (Matches Screenshot!) -->
+            <!-- Bottom-Left Diagonal Resize Grip -->
             <div class="p-grip" data-help="resize-grip" title="자유 크기 조절 그립">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="2" y1="6" x2="10" y2="14"/><line x1="2" y1="10" x2="6" y2="14"/></svg>
             </div>
@@ -1016,498 +880,257 @@
         <div class="inspector-card" id="inspectorCard">
           <div>
             <div class="ins-top-badges">
-              <span class="ins-num" id="insNum">UI #2</span>
               <span class="ins-cat" id="insCat">상단 툴바 · 모드 전환</span>
               <span class="ins-tier" id="insTier">확장 단독 100% 무료</span>
             </div>
-            <h2 class="ins-title" id="insTitle">왼쪽 실제 UI의 아이콘·버튼을 클릭해 보세요</h2>
-            <p class="ins-desc" id="insDesc">
-              OneClip Studio의 모든 기능은 상단 툴바의 5색 틴트·카메라(캡처)·4칸 그리드(위젯)·핀·미니바 버튼과 3개의 핵심 카드로 구성되어 있습니다.
-              왼쪽 패널에서 궁금한 버튼을 클릭하면 정확한 동작 원리, 단계별 사용법, 숨은 단축키까지 즉시 확인할 수 있습니다.
-            </p>
-            <div class="ins-steps" id="insSteps">
-              <div class="ins-step"><span class="ins-step-n">1</span><div><strong>모드 전환 체험:</strong> 상단 <b>📷 카메라</b> 또는 <b>⊞ 위젯</b> 또는 <b>➖ 최소화</b> 아이콘을 직접 눌러 화면이 어떻게 바뀌는지 확인하세요.</div></div>
-              <div class="ins-step"><span class="ins-step-n">2</span><div><strong>실시간 테마 체험:</strong> 왼쪽 위 <b>5색 동그라미</b>와 <b>🌙 달 아이콘</b>을 누르면 실제 앱과 똑같이 유리 틴트와 다크 모드가 바뀝니다.</div></div>
-              <div class="ins-step"><span class="ins-step-n">3</span><div><strong>기능별 1:1 해설:</strong> 아래 1~99 전체 매뉴얼에서 초보자부터 전문가까지의 모든 기능과 단축키를 순서대로 볼 수 있습니다.</div></div>
-            </div>
-            <div class="ins-tip-box" id="insTip">
-              💡 <strong>모드 전환 핵심 공식:</strong> 📷 캡처 아이콘을 누르면 캡처 모드, ⊞ 위젯 아이콘을 누르면 위젯 모드로 진입하며, <strong>현재 켜져 있는 아이콘을 한 번 더 누르면 기본 다운로드 모드</strong>로 즉시 돌아옵니다!
-            </div>
+            <h2 class="ins-title" id="insTitle">⊞ 아이폰 스타일 위젯 모드 전환</h2>
+            <p class="ins-desc" id="insDesc"></p>
+            <div class="ins-steps" id="insSteps"></div>
+            <div class="ins-tip-box" id="insTip"></div>
           </div>
           <div class="ins-nav">
-            <button class="ins-nav-btn" id="btnPrevHelp" type="button">← 이전 버튼</button>
-            <span id="insCounter" style="font-size:12.5px;font-weight:700;color:var(--muted);">가이드 1 / 32</span>
-            <button class="ins-nav-btn" id="btnNextHelp" type="button">다음 버튼 →</button>
+            <button class="ins-nav-btn" id="btnPrevHelp" type="button">← 이전 기능</button>
+            <span id="insCounter" style="font-size:12.5px;font-weight:700;color:var(--muted);">1 / 32</span>
+            <button class="ins-nav-btn" id="btnNextHelp" type="button">다음 기능 →</button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =================================================================
-         CHAPTER 01: 시작하기 & 설치 (01 ~ 08)
+         SECTION 1: 설치 & 시작하기
          ================================================================= -->
     <section class="chapter" id="sec-start">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 01</span>
-        <span class="ch-range">기능 01 ~ 08</span>
-      </div>
-      <h2 class="ch-title">시작하기 &amp; 10초 설치 가이드</h2>
-      <p class="ch-sub">확장 프로그램 단독으로 쓸 수 있는 기능과 Windows 데스크탑 헬퍼를 켰을 때 열리는 전체 기능을 정확히 구분해 드립니다.</p>
+      <h2 class="ch-title">설치 &amp; 시작하기</h2>
+      <p class="ch-sub">확장만 설치해도 캡처·차단·위젯이 바로 작동하며, 무료 Windows 헬퍼를 켜면 다운로드·녹화·캡컷 연동까지 전체 기능이 열립니다.</p>
 
       <div class="manual-grid">
-        <article class="m-card" data-kw="설치 크롬 확장 94kb 개발자모드 압축해제">
-          <div class="m-top"><span class="m-id">01</span><span class="m-tag">확장 단독</span></div>
-          <h3>크롬 확장 프로그램 10초 설치</h3>
-          <p>공식 홈페이지에서 <code>OneClip_Extension_Direct_v4.3.zip</code>(~100KB)을 내려받아 압축을 푼 뒤, 크롬 주소창에 <code>chrome://extensions</code>를 입력합니다. 우측 상단 <strong>[개발자 모드] ON</strong> → <strong>[압축해제된 확장 프로그램을 로드합니다]</strong>에서 압축 푼 폴더를 선택하면 즉시 설치됩니다.</p>
+        <article class="m-card" data-kw="설치 크롬 확장 94kb 개발자모드 압축해제 툴바 고정 핀">
+          <div class="m-top"><span class="m-tag">확장 단독 · ~100KB</span></div>
+          <h3>크롬 확장 10초 설치 &amp; 툴바 고정</h3>
+          <p><code>OneClip_Extension_Direct_v4.3.zip</code> 압축을 푼 뒤 크롬 주소창에 <code>chrome://extensions</code> 입력 → 우측 상단 <strong>[개발자 모드] ON</strong> → <strong>[압축해제된 확장 프로그램을 로드합니다]</strong>로 폴더를 선택하세요. 그다음 크롬 상단 <strong>퍼즐(🧩) → OneClip 압정(📌)</strong>을 고정하면 언제든 1클릭으로 열립니다.</p>
         </article>
-        <article class="m-card" data-kw="툴바 고정 핀 퍼즐 아이콘">
-          <div class="m-top"><span class="m-id">02</span><span class="m-tag">확장 단독</span></div>
-          <h3>크롬 툴바에 아이콘 고정하기</h3>
-          <p>크롬 우측 상단 <strong>퍼즐 조각(🧩) 아이콘</strong>을 클릭하고 <strong>OneClip Studio 옆 압정(📌)</strong>을 눌러 파랗게 켜두세요. 이제 어떤 웹사이트에서든 툴바의 OneClip 아이콘을 클릭하면 플로팅 패널이 즉시 열리고 닫힙니다.</p>
+        <article class="m-card" data-kw="헬퍼 windows 데스크탑 설치 smartscreen 자동 연결">
+          <div class="m-top"><span class="m-tag helper">Windows 헬퍼 · 무료</span></div>
+          <h3>Windows 데스크탑 헬퍼 설치 &amp; 자동 연결</h3>
+          <p><code>OneClip_Media_Helper_Setup.zip</code> 압축 해제 후 <code>IOG_Media_Helper.exe</code>를 실행하면 로컬 엔진(<code>127.0.0.1</code>)이 자동 연결됩니다. SmartScreen 파란 경고창이 뜨면 <strong>[추가 정보] → [실행]</strong>을 눌러주세요.</p>
         </article>
-        <article class="m-card" data-kw="최초 1회 동의 이용안내 약관">
-          <div class="m-top"><span class="m-id">03</span><span class="m-tag">확장 단독</span></div>
-          <h3>최초 1회 이용 안내 동의</h3>
-          <p>처음 패널을 열면 100% 로컬 처리 및 저작권 준수 안내 팝업이 1회 나타납니다. <strong>[동의하고 시작하기]</strong>를 누르면 이후 다시 뜨지 않습니다.</p>
-        </article>
-        <article class="m-card" data-kw="헬퍼 windows 데스크탑 설치 smartscreen 경고">
-          <div class="m-top"><span class="m-id">04</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>Windows 데스크탑 헬퍼 설치 &amp; SmartScreen</h3>
-          <p><code>OneClip_Media_Helper_Setup.zip</code>의 압축을 풀고 <code>IOG_Media_Helper.exe</code>를 실행하면 백그라운드 로컬 엔진(<code>127.0.0.1</code>)이 자동으로 켜집니다. Windows SmartScreen 파란 창이 뜨면 <strong>[추가 정보] → [실행]</strong>을 눌러주세요.</p>
-        </article>
-        <article class="m-card" data-kw="자동 연결 헬퍼 상태 확인">
-          <div class="m-top"><span class="m-id">05</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>확장 ↔ 헬퍼 자동 연결</h3>
-          <p>별도 포트 설정이나 로그인 없이, 헬퍼가 실행 중이면 크롬 확장이 0.1초 만에 자동 감지해 8분할 고속 저장·구간 트림·60fps 화면 녹화·캡컷 연동·폰 QR 전송을 즉시 활성화합니다.</p>
-        </article>
-        <article class="m-card" data-kw="확장 단독 헬퍼 차이 비교">
-          <div class="m-top"><span class="m-id">06~08</span><span class="m-tag">핵심 비교</span></div>
+        <article class="m-card" data-kw="확장 단독 헬퍼 차이 비교 무료">
+          <div class="m-top"><span class="m-tag">기능 범위 한눈에</span></div>
           <h3>확장 단독 vs 헬퍼 연결 기능 범위</h3>
           <ul>
-            <li><strong>확장 단독(100KB):</strong> 원형/사각 캡처 · 인라인 편집 · 스마트 PDF · 쿠키/팝업 차단 · 지우개 · 플로팅 위젯 · 5개 알람 · 타이머 · 메모/할일</li>
-            <li><strong>+ 무료 헬퍼:</strong> 8분할 고속 저장 · HLS 16병렬 · 구간 트림 · 1프레임 컷분할 · 60fps MP4 녹화 · 캡컷 열기 · 폰 QR · GIF/MP3/스틸샷 · AI 대본</li>
+            <li><strong>확장 단독:</strong> 원형/사각 캡처 · 인라인 편집 · 스마트 PDF · 쿠키/팝업 차단 · 1클릭 지우개 · 위젯(시계·5개 알람·타이머·달력·메모/할일)</li>
+            <li><strong>+ 무료 헬퍼:</strong> 8분할 고속 저장 · 구간 트림 · 1프레임 컷분할 · 60fps MP4 녹화 · 캡컷 바로 열기 · 폰 LAN QR · GIF/MP3/스틸샷 · AI대본</li>
           </ul>
         </article>
       </div>
     </section>
 
     <!-- =================================================================
-         CHAPTER 02: 상단 툴바 · 테마 · 모드 전환 · 창 제어 (09 ~ 22)
+         SECTION 2: 상단 툴바 · 4대 모드 전환 · 창 제어
          ================================================================= -->
     <section class="chapter" id="sec-topbar">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 02</span>
-        <span class="ch-range">기능 09 ~ 22</span>
-      </div>
-      <h2 class="ch-title">상단 툴바 · 4대 모드 전환 · 창 크기/위치 제어</h2>
-      <p class="ch-sub">첨부 UI의 맨 윗줄 10개 요소와 패널 이동·리사이즈·동기화 규칙을 완벽하게 익히세요.</p>
+      <h2 class="ch-title">상단 툴바 · 4대 모드 전환 · 창 제어</h2>
+      <p class="ch-sub">패널 맨 윗줄 아이콘으로 다운로드·캡처·위젯·미니바 4개 모드를 자유롭게 오가고, 창 크기·위치·테마를 내 작업 환경에 맞게 고정합니다.</p>
 
       <div class="manual-grid">
-        <article class="m-card" data-kw="유리 틴트 컬러 테마 5색 그레이 로즈골드 민트 오션 바이올렛">
-          <div class="m-top"><span class="m-id">09</span><span class="m-tag">확장 단독</span></div>
-          <h3>5가지 유리 틴트 컬러 (좌측 5색 도트)</h3>
-          <p><strong>기본 글래스 · 로즈골드 · 민트 · 오션 · 바이올렛</strong> 5가지 애플 Liquid Glass 틴트를 1클릭으로 바꿉니다. 라이트/다크 모드와 조합해 <strong>총 10가지 분위기</strong>로 꾸밀 수 있습니다.</p>
-        </article>
-        <article class="m-card" data-kw="라이트 다크 테마 해 달 전환">
-          <div class="m-top"><span class="m-id">10</span><span class="m-tag">확장 단독</span></div>
-          <h3>라이트 / 다크 글래스 전환 (☀/🌙)</h3>
-          <p>상단 달/해 아이콘을 누르면 밝은 라이트 글래스와 눈이 편안한 미드나잇 다크 글래스 사이를 부드럽게 전환합니다.</p>
-        </article>
-        <article class="m-card" data-kw="모드 전환 캡처 모드 카메라 아이콘">
-          <div class="m-top"><span class="m-id">11</span><span class="m-tag">확장 단독</span></div>
-          <h3>캡처 모드 진입 &amp; 복귀 (📷 카메라 아이콘)</h3>
-          <p><strong>📷 아이콘 클릭</strong> → 파란 불이 켜지며 <strong>캡처 · 풀페이지 · 녹화 스튜디오</strong>로 전환됩니다. <strong>한 번 더 클릭</strong>하면 기본 다운로드 모드로 돌아옵니다.</p>
-        </article>
-        <article class="m-card" data-kw="모드 전환 위젯 모드 그리드 아이콘 아이폰">
-          <div class="m-top"><span class="m-id">12</span><span class="m-tag">확장 단독</span></div>
-          <h3>위젯 모드 진입 &amp; 복귀 (⊞ 4칸 그리드 아이콘)</h3>
-          <p><strong>⊞ 아이콘 클릭</strong> → 파란 불이 켜지며 <strong>시계·알람·타이머·달력·메모/할일 위젯 모드</strong>로 전환됩니다. 캡처 모드에서 바로 ⊞를 눌러도 즉시 위젯으로 넘어가며, 켜진 ⊞를 다시 누르면 다운로드 모드로 복귀합니다.</p>
-        </article>
-        <article class="m-card" data-kw="엔진 최신화 업데이트 새로고침 yt-dlp">
-          <div class="m-top"><span class="m-id">13</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>다운로드 엔진 최신화 (↻ 새로고침 아이콘)</h3>
-          <p>유튜브·인스타·틱톡 등 플랫폼 구조가 바뀌어 다운로드가 안 될 때 <strong>↻ 아이콘</strong>을 한 번 누르면 로컬 다운로드 엔진을 자동으로 최신 버전으로 업데이트합니다.</p>
-        </article>
-        <article class="m-card" data-kw="저장 폴더 열기 탐색기 폴더 아이콘">
-          <div class="m-top"><span class="m-id">14</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>저장 폴더 바로 열기 (📁 폴더 아이콘)</h3>
-          <p>현재 지정된 다운로드·캡처 저장 폴더를 Windows 탐색기 최상단으로 즉시 띄워줍니다.</p>
-        </article>
-        <article class="m-card" data-kw="창 고정 핀 pin 닫힘 방지 항상위">
-          <div class="m-top"><span class="m-id">15</span><span class="m-tag">확장 단독</span></div>
-          <h3>창 고정 (📌 핀 아이콘)</h3>
-          <p>파랗게 켜두면 <strong>웹페이지의 다른 곳을 클릭하거나 스크롤해도 OneClip 패널이 닫히지 않고 항상 화면 위에 떠 있습니다.</strong> 위젯 시계·메모나 연속 다운로드를 쓸 때 필수 기능입니다.</p>
-        </article>
-        <article class="m-card" data-kw="최소화 일자 미니바 캡슐 노란 버튼">
-          <div class="m-top"><span class="m-id">16</span><span class="m-tag">확장 단독</span></div>
-          <h3>일자 미니바 축소 (➖ 노란 최소화 버튼)</h3>
-          <p>화면을 가리지 않도록 패널을 높이 46px의 <strong>초슬림 일자 유리 캡슐</strong>로 접어줍니다. 미니바의 펼치기(⤢)를 누르면 원래 크기로 복원됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="닫기 x 상태 유지 트림 보존">
-          <div class="m-top"><span class="m-id">17</span><span class="m-tag">확장 단독</span></div>
-          <h3>안전 닫기 (✕ 빨간 닫기 버튼)</h3>
-          <p>패널을 숨겨도 <strong>진행 중인 다운로드, 지정한 구간 트림, 메모·할일, 테마, 위치</strong>가 100% 그대로 유지됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="드래그 이동 위치 리사이즈 크기 조절 218px 컴팩트 동기화">
-          <div class="m-top"><span class="m-id">18~22</span><span class="m-tag">확장 단독</span></div>
-          <h3>드래그 이동 · 3방향 리사이즈 · 218px 컴팩트 · 전 탭 동기화</h3>
+        <article class="m-card" data-kw="모드 전환 캡처 모드 위젯 모드 다운로드 모드 카메라 그리드">
+          <div class="m-top"><span class="m-tag">핵심 조작</span></div>
+          <h3>4대 모드 전환 방법 (토글 원리)</h3>
           <ul>
-            <li><strong>자유 이동:</strong> 상단 툴바 빈 공간을 잡고 화면 어디든 드래그</li>
-            <li><strong>3방향 크기 조절:</strong> 왼쪽 테두리 / 하단 테두리 / 좌하단 대각선 그립(<code>///</code>) 드래그</li>
-            <li><strong>218px 초컴팩트:</strong> 세로를 218px까지 줄여도 3모드 모두 글자 잘림 0%</li>
-            <li><strong>전 탭 실시간 동기화:</strong> 위치·크기·테마·핀 고정 상태가 모든 탭과 새 창에 자동 반영</li>
+            <li><strong>📷 카메라 클릭:</strong> 캡처 · 풀페이지 · 화면 녹화 모드로 전환</li>
+            <li><strong>⊞ 4칸 그리드 클릭:</strong> 아이폰 스타일 위젯 모드로 전환</li>
+            <li><strong>다운로드 모드 복귀:</strong> 파란 불이 켜진 📷 또는 ⊞를 <strong>한 번 더 클릭</strong></li>
+            <li><strong>➖ 노란 버튼 클릭:</strong> 화면 가림 0% 초슬림 일자 미니바로 축소</li>
           </ul>
         </article>
-      </div>
-    </section>
-
-    <!-- =================================================================
-         CHAPTER 03: 초슬림 일자 미니바 (23 ~ 30)
-         ================================================================= -->
-    <section class="chapter" id="sec-minibar">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 03</span>
-        <span class="ch-range">기능 23 ~ 30</span>
-      </div>
-      <h2 class="ch-title">초슬림 일자 미니바 (최소화 캡슐) 100% 활용</h2>
-      <p class="ch-sub">웹서핑·영상 시청 중 화면을 전혀 가리지 않으면서 핵심 기능만 1클릭으로 쓰는 프로 모드입니다.</p>
-
-      <div class="manual-grid">
-        <article class="m-card" data-kw="미니바 드래그 핸들 이동">
-          <div class="m-top"><span class="m-id">23</span><span class="m-tag">확장 단독</span></div>
-          <h3>6점 드래그 핸들 (⋮⋮)</h3>
-          <p>미니바 맨 왼쪽 6점 핸들을 잡아 모니터 상단·구석 등 원하는 위치에 자유롭게 고정해 둘 수 있습니다.</p>
+        <article class="m-card" data-kw="유리 틴트 컬러 테마 5색 다크 라이트 로즈골드 민트 오션 바이올렛">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>5색 유리 틴트 + 라이트/다크 (총 10조합)</h3>
+          <p>좌측 <strong>5색 도트</strong>(기본 글래스 · 로즈골드 · 민트 · 오션 · 바이올렛)와 <strong>🌙/☀ 라이트·다크 버튼</strong>을 자유롭게 조합해 패널 분위기를 바꿉니다. 모든 탭과 새 창에 실시간 동기화됩니다.</p>
         </article>
-        <article class="m-card" data-kw="미니바 원본 저장 취소 파란 버튼">
-          <div class="m-top"><span class="m-id">24</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>원클릭 원본 저장 &amp; 진행 중 취소 (⬇ 파란 버튼)</h3>
-          <p>현재 보고 있는 영상을 즉시 최고화질로 저장합니다. 저장 중에는 상태 색상(진행/완료/오류)으로 바뀌며, <strong>진행 중 다시 클릭하면 즉시 취소</strong>됩니다.</p>
+        <article class="m-card" data-kw="창 고정 핀 닫기 상태 유지 드래그 이동 리사이즈 218px 컴팩트">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>📌 창 고정 · ✕ 안전 닫기 · 자유 이동 &amp; 리사이즈</h3>
+          <ul>
+            <li><strong>📌 창 고정:</strong> 켜두면 웹페이지를 클릭·스크롤해도 패널이 닫히지 않고 항상 위에 유지</li>
+            <li><strong>✕ 닫기:</strong> 닫아도 진행 중인 다운로드·구간 트림·메모·설정이 100% 그대로 보존</li>
+            <li><strong>이동 &amp; 크기 조절:</strong> 상단 헤더 드래그로 이동, 좌측·하단·좌하단 그립(<code>///</code>)으로 <strong>218px 초컴팩트</strong>까지 자유 리사이즈</li>
+          </ul>
         </article>
-        <article class="m-card" data-kw="미니바 영역 캡처 원형 사각 호버 피커">
-          <div class="m-top"><span class="m-id">25</span><span class="m-tag">확장 단독</span></div>
-          <h3>미니바 영역 캡처 (📷 호버 ○원형 / □사각)</h3>
-          <p>카메라 아이콘에 마우스를 올리면 <strong>○ 원형 / □ 사각 선택 캡슐</strong>이 바로 펼쳐져 패널을 열지 않고도 원하는 모양으로 즉시 캡처할 수 있습니다.</p>
-        </article>
-        <article class="m-card" data-kw="미니바 화면 녹화 빨간 버튼">
-          <div class="m-top"><span class="m-id">26</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>미니바 즉시 화면 녹화 (● 빨간 버튼)</h3>
-          <p>패널을 펼치지 않고 미니바에서 곧바로 60fps MP4 화면 녹화를 시작합니다.</p>
-        </article>
-        <article class="m-card" data-kw="미니바 위젯 열기 핀 펼치기 닫기">
-          <div class="m-top"><span class="m-id">27~30</span><span class="m-tag">확장 단독</span></div>
-          <h3>위젯 바로 열기(⊞) · 핀 고정(📌) · 전체 펼치기(⤢) · 닫기(✕)</h3>
-          <p><strong>⊞</strong>를 누르면 미니바에서 바로 위젯 모드로 펼쳐지고, <strong>📌</strong>으로 미니바를 모든 탭에 고정할 수 있으며, <strong>⤢</strong>를 누르면 직전 전체 창 크기로 복귀합니다.</p>
+        <article class="m-card" data-kw="미니바 일자 캡슐 호버 원형 사각 취소 펼치기">
+          <div class="m-top"><span class="m-tag">확장 단독 + 헬퍼</span></div>
+          <h3>초슬림 일자 미니바 활용법</h3>
+          <p>높이 46px 유리 캡슐 안에서 <strong>⬇ 원본 저장(진행 중 클릭 시 취소) · 📷 영역 캡처(호버로 ○원형/□사각 선택) · ● 화면 녹화 · ⊞ 위젯 열기 · 📌 핀 · ⤢ 전체 펼치기</strong>를 1클릭으로 실행합니다.</p>
         </article>
       </div>
     </section>
 
     <!-- =================================================================
-         CHAPTER 04: 캡처 · 풀페이지 · 스마트 PDF · 녹화 · OCR (31 ~ 48)
+         SECTION 3: 캡처 · 스마트 PDF · 화면 녹화 · OCR
          ================================================================= -->
     <section class="chapter" id="sec-capture">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 04</span>
-        <span class="ch-range">기능 31 ~ 48</span>
-      </div>
       <h2 class="ch-title">캡처 · 스마트 PDF · 화면 녹화 · OCR 스튜디오</h2>
-      <p class="ch-sub">타사 유료 캡처 확장(GoFullPage 등)의 기능을 모두 포함하고, Apple 스타일 SNS 카드·원형 캡처·인라인 편집까지 0원 무료로 제공합니다.</p>
+      <p class="ch-sub">상단 <strong>📷 아이콘</strong> 또는 전역 단축키 <kbd>Alt+Shift+S</kbd>로 시작합니다. 타사 유료 캡처 기능까지 모두 무료로 제공합니다.</p>
 
       <div class="manual-grid">
-        <article class="m-card" data-kw="영역 캡처 원형 사각 shift 정원 정사각형">
-          <div class="m-top"><span class="m-id">31</span><span class="m-tag">확장 단독</span></div>
-          <h3>✂ 영역 캡처 (원형 ○ · 사각 □ · Shift 1:1)</h3>
-          <p><strong>[✂ 영역 캡처]</strong> 버튼에 마우스를 올리면 <strong>원형 / 사각</strong> 선택 피커가 열립니다. 드래그 중 <kbd>Shift</kbd>를 누르면 1:1 정원·정사각형으로 고정되며, 떼면 자유 비율로 돌아옵니다. 원형 캡처는 투명 배경 PNG로 저장됩니다.</p>
+        <article class="m-card" data-kw="영역 캡처 원형 사각 shift 정원 정사각형 3초 지연 드롭다운">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>✂ 영역 캡처 (○원형/□사각) &amp; ⏱ 3초 지연 캡처</h3>
+          <p><strong>[✂ 영역 캡처]</strong> 위에 마우스를 올리면 <strong>원형 / 사각</strong> 선택 피커가 열립니다. 드래그 중 <kbd>Shift</kbd>를 누르면 1:1 정원·정사각형으로 고정됩니다. 마우스를 올려야 뜨는 드롭다운 메뉴는 <strong>[⏱ 3초 지연 캡처]</strong>로 3초 뒤 화면을 그대로 찍으세요.</p>
         </article>
-        <article class="m-card" data-kw="화면 녹화 음성 60fps mp4">
-          <div class="m-top"><span class="m-id">32</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>● 화면 녹화 (음성 포함 60fps MP4)</h3>
-          <p>원하는 화면 영역 또는 전체 모니터를 워터마크·시간 제한 없이 60fps H.264 MP4로 로컬 PC에 즉시 녹화합니다.</p>
+        <article class="m-card" data-kw="전체페이지 png 스마트 pdf 글자 안잘림 스크롤">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>전체페이지 PNG &amp; 글자 안 잘리는 스마트 PDF</h3>
+          <p>긴 웹페이지를 자동 스크롤해 한 장의 고해상도 PNG 또는 A4 PDF로 저장합니다. <strong>스마트 PDF</strong>는 빈 여백 줄을 자동 감지해 문장이나 표가 페이지 경계에서 잘리지 않게 분할하며, 끝나면 원래 스크롤 위치로 자동 복원됩니다.</p>
         </article>
-        <article class="m-card" data-kw="전체페이지 png 스크롤 풀페이지">
-          <div class="m-top"><span class="m-id">33</span><span class="m-tag">확장 단독</span></div>
-          <h3>전체페이지 PNG (자동 스크롤 이어붙이기)</h3>
-          <p>긴 웹페이지·기사·상세페이지를 자동으로 스크롤하며 한 장의 고해상도 PNG로 깔끔하게 이어 붙입니다. (캡처 중 탭 전환 시 안전 취소 및 원래 스크롤 위치 자동 복원)</p>
+        <article class="m-card" data-kw="화면 녹화 60fps mp4 ocr 글자복사 한국어 번역">
+          <div class="m-top"><span class="m-tag helper">헬퍼 · AI</span></div>
+          <h3>● 60fps 화면 녹화 &amp; 🔤 OCR 글자복사·번역</h3>
+          <p><strong>[● 화면 녹화 (음성)]</strong>으로 원하는 영역·화면을 워터마크 없이 60fps MP4로 녹화합니다. <strong>[🔤 OCR 글자복사]</strong>는 이미지·영상 속 한·영·중·일 글자를 1초 만에 텍스트로 복사하며, 설정에서 <strong>한국어 번역 포함</strong>을 켤 수 있습니다.</p>
         </article>
-        <article class="m-card" data-kw="전체페이지 pdf 스마트 pdf 글자 안잘림">
-          <div class="m-top"><span class="m-id">34</span><span class="m-tag">확장 단독</span></div>
-          <h3>전체페이지 스마트 PDF (글자 안 잘림)</h3>
-          <p>긴 문서를 A4 PDF로 나눌 때 <strong>빈 여백 줄을 자동 감지</strong>해 문장이나 표가 페이지 경계에서 반토막 나지 않도록 지능적으로 분할 저장합니다.</p>
-        </article>
-        <article class="m-card" data-kw="3초 지연 캡처 딜레이 드롭다운 호버 메뉴">
-          <div class="m-top"><span class="m-id">35</span><span class="m-tag">확장 단독</span></div>
-          <h3>⏱ 3초 지연 캡처 (드롭다운·호버 메뉴용)</h3>
-          <p>마우스를 올려야만 나타나는 드롭다운 메뉴나 툴팁을 찍을 때 사용합니다. 클릭 후 3초 카운트다운 동안 원하는 메뉴를 열어두면 그대로 캡처됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="ocr 글자복사 텍스트 추출 한국어 번역">
-          <div class="m-top"><span class="m-id">36</span><span class="m-tag">AI · BYOK</span></div>
-          <h3>🔤 OCR 글자복사 &amp; 외국어 1클릭 번역</h3>
-          <p>드래그로 이미지·PDF·영상 속 글자를 지정하면 한·영·중·일 텍스트를 1초 만에 추출해 클립보드에 복사합니다. ⚙ 설정에서 <strong>[한국어 번역 포함]</strong>을 켜면 원문과 한국어 번역본을 함께 복사합니다.</p>
-        </article>
-        <article class="m-card" data-kw="인라인 편집 툴바 형광펜 블러 화살표 텍스트 자르기 crop 핀고정">
-          <div class="m-top"><span class="m-id">37~43</span><span class="m-tag">확장 단독</span></div>
+        <article class="m-card" data-kw="인라인 편집 툴바 형광펜 블러 화살표 텍스트 자르기 crop ctrl z 핀고정">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
           <h3>캡처 직후 인라인 편집 툴바 8종</h3>
           <ul>
-            <li><strong>형광펜 (3색):</strong> 노랑 · 핑크 · 민트 반투명 강조</li>
-            <li><strong>블러:</strong> 계좌번호·전화번호·개인정보 드래그 가림</li>
-            <li><strong>화살표:</strong> 빨간 강조 화살표 그리기</li>
-            <li><strong>T 텍스트:</strong> 4색 텍스트 즉시 입력 (한글 IME 완벽 보호)</li>
-            <li><strong>✂ 자르기 (Crop):</strong> 남길 영역만 재단 (<kbd>Ctrl+Z</kbd> 시 원본 크기까지 100% 복구)</li>
-            <li><strong>📌 화면 핀고정:</strong> 캡처 이미지를 웹페이지 위에 스티커처럼 띄워 비교 작업</li>
-            <li><strong>✓ 저장 / 📋 복사:</strong> PNG 저장과 클립보드 복사를 동시에 처리</li>
+            <li><strong>형광펜(노랑/핑크/민트) · 블러(개인정보 가림) · 화살표 · T 텍스트(4색)</strong></li>
+            <li><strong>✂ 자르기(Crop):</strong> 남길 영역만 재단 (<kbd>Ctrl+Z</kbd>로 원본 크기까지 복구)</li>
+            <li><strong>📌 핀고정:</strong> 캡처 이미지를 화면 위 스티커처럼 띄워 비교 작업</li>
+            <li><strong>✓ 저장/복사:</strong> PNG 저장 + 클립보드 자동 복사 동시 완료</li>
           </ul>
         </article>
         <article class="m-card" data-kw="캡처 설정 테두리 그림자 sns 그라데이션 배경 url 날짜 각인">
-          <div class="m-top"><span class="m-id">44~48</span><span class="m-tag">확장 단독</span></div>
-          <h3>⚙ 캡처 스튜디오 설정 4탭 (macOS 스타일)</h3>
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>⚙ 캡처 설정 4탭 (테두리·SNS 배경·URL 각인)</h3>
           <ul>
-            <li><strong>① 테두리·그림자:</strong> LIVE PREVIEW를 보며 테두리 획(0~20px + RGB), 모서리 둥글기(0~32px), 그림자 강도·진하기 실시간 조절</li>
-            <li><strong>② 배경·카드:</strong> 없음·오로라·오션·민트·선셋·티타늄 <strong>SNS 감성 그라데이션 6종</strong> + 여백 패딩(0~64px)</li>
-            <li><strong>③ 편집·동작:</strong> 인라인 툴바 표시 ON/OFF, <strong>URL·날짜/시간 하단 자동 각인</strong>, 스마트 PDF 분할, OCR 한국어 번역 포함</li>
-            <li><strong>④ 저장·단축키:</strong> 캡처 전용 저장 폴더 변경 및 전역 단축키 <kbd>Alt+Shift+S</kbd> 안내</li>
+            <li><strong>테두리·그림자:</strong> LIVE PREVIEW로 획 두께·RGB·둥글기·그림자 실시간 조절</li>
+            <li><strong>배경·카드:</strong> 오로라·오션·민트·선셋·티타늄 <strong>SNS 그라데이션 6종</strong> + 패딩</li>
+            <li><strong>편집·동작:</strong> 툴바 표시 ON/OFF, <strong>URL·날짜/시간 하단 각인</strong>, 스마트 PDF, OCR 번역</li>
+            <li><strong>저장·단축키:</strong> 캡처 저장 폴더 변경 및 <kbd>Alt+Shift+S</kbd> 안내</li>
           </ul>
         </article>
       </div>
     </section>
 
     <!-- =================================================================
-         CHAPTER 05: 아이폰 스타일 플로팅 위젯 모드 (49 ~ 64)
+         SECTION 4: 아이폰 스타일 플로팅 위젯 모드
          ================================================================= -->
     <section class="chapter" id="sec-widget">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 05</span>
-        <span class="ch-range">기능 49 ~ 64</span>
-      </div>
-      <h2 class="ch-title">아이폰 스타일 플로팅 위젯 모드 (시계·알람·타이머·달력·메모)</h2>
-      <p class="ch-sub">상단 <strong>⊞ 4칸 그리드 아이콘</strong>을 눌러 진입합니다. 📌 핀을 켜두면 업무·공부·영상 시청 중 화면 구석의 나만의 StandBy 대시보드로 쓸 수 있습니다.</p>
+      <h2 class="ch-title">아이폰 스타일 플로팅 위젯 모드</h2>
+      <p class="ch-sub">상단 <strong>⊞ 4칸 그리드 아이콘</strong>을 눌러 진입합니다. 📌 핀을 켜고 하단을 218px까지 줄여두면 화면 구석의 깔끔한 미니 대시보드로 쓸 수 있습니다.</p>
 
       <div class="manual-grid">
-        <article class="m-card" data-kw="위젯 시계 아날로그 디지털 드롭다운 스타일 전환">
-          <div class="m-top"><span class="m-id">49~50</span><span class="m-tag">확장 단독</span></div>
-          <h3>시계 탭 (`시계 ▴`) — 아날로그 ↔ 디지털 전환</h3>
-          <p>시계 카드 하단의 <strong>[시계 ▴]</strong> 버튼을 클릭하면 버튼 위쪽 중앙에 <strong>24×24px 초소형 아날로그/디지털 SVG 캡슐</strong>이 뜹니다. Apple StandBy 아날로그 시계와 대형 잠금화면 디지털 시계를 1클릭으로 바꿀 수 있습니다.</p>
+        <article class="m-card" data-kw="위젯 시계 아날로그 디지털 드롭다운 달력">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>시계 (`시계 ▴` 아날로그↔디지털) &amp; 미니 달력</h3>
+          <p>시계 카드 하단의 <strong>[시계 ▴]</strong>을 누르면 버튼 위쪽 중앙에 아날로그/디지털 초소형 전환 캡슐이 떠서 1클릭으로 스타일을 바꿀 수 있습니다. 오른쪽 타일에는 오늘 날짜가 강조된 이번 달 미니 달력이 표시됩니다.</p>
         </article>
-        <article class="m-card" data-kw="멀티 알람 5개 오전 오후 시 분 드롭다운 10분 30분 1시간 하프 멜로디">
-          <div class="m-top"><span class="m-id">51~54</span><span class="m-tag">확장 단독</span></div>
-          <h3>알람 탭 — 최대 5개 멀티 알람 (Liquid Glass 피커)</h3>
+        <article class="m-card" data-kw="멀티 알람 5개 오전 오후 시 분 드롭다운 10분 30분 1시간 하프 멜로디 타이머 베젤">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>최대 5개 멀티 알람 &amp; 60분 로렉스 베젤 타이머</h3>
           <ul>
-            <li><strong>커스텀 시간 선택:</strong> 네이티브 입력창 대신 Apple Liquid Glass <strong>[오전/오후]</strong> 토글 + <strong>[시 / 분]</strong> 개별 드롭다운으로 깔끔하게 설정</li>
-            <li><strong>퀵 추가 버튼:</strong> <strong>+10분 / +30분 / +1시간</strong> 1클릭 즉시 등록</li>
-            <li><strong>부드러운 하프 멜로디:</strong> 지정 시각이 되면 상단에 알림 바가 뜨고 <strong>[🔕 알람 끄기]</strong>를 누를 때까지 은은한 멜로디가 반복됩니다.</li>
+            <li><strong>알람:</strong> Apple Liquid Glass <strong>오전/오후 + 시/분</strong> 드롭다운 또는 <strong>+10분/+30분/+1시간</strong> 퀵 버튼으로 최대 5개 등록. 끄기 전까지 부드러운 하프 멜로디 반복.</li>
+            <li><strong>타이머:</strong> 원형 테두리 노브를 시계처럼 드래그해 1~60분 설정(딸깍 사운드) + 0.1초 글로우 링 포모도로 카운트다운.</li>
           </ul>
         </article>
-        <article class="m-card" data-kw="타이머 로렉스 베젤 60분 드래그 포모도로 딸깍 사운드">
-          <div class="m-top"><span class="m-id">55~56</span><span class="m-tag">확장 단독</span></div>
-          <h3>타이머 탭 — 로렉스 베젤 60분 드래그 다이얼</h3>
-          <p>원형 테두리의 노브를 <strong>시계 베젤처럼 드래그</strong>해 1~60분을 맞추면 경쾌한 딸깍 사운드와 함께 분이 설정됩니다. <strong>[확정]</strong>을 누르면 0.1초 글로우 링이 줄어들며 포모도로 집중 타이머가 작동합니다.</p>
-        </article>
-        <article class="m-card" data-kw="달력 미니 캘린더 오늘 날짜">
-          <div class="m-top"><span class="m-id">57</span><span class="m-tag">확장 단독</span></div>
-          <h3>미니 달력 타일</h3>
-          <p>시계 오른쪽에 이번 달 달력이 항상 표시되며 오늘 날짜가 브랜드 블루 원형으로 강조됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="메모 자동 저장 시간찍기 타임스탬프 영상 링크">
-          <div class="m-top"><span class="m-id">58~60</span><span class="m-tag">확장 단독</span></div>
-          <h3>자동 저장 메모 &amp; [+ 시간찍기] 타임스탬프</h3>
-          <p><strong>[메모]</strong> 탭에 아이디어·대본·링크를 적으면 별도 저장 버튼 없이 실시간 자동 저장됩니다. 영상을 보며 <strong>[+ 시간찍기]</strong>를 누르면 <strong>현재 재생 시간(예: [01:24])과 영상 링크</strong>가 메모에 1클릭 삽입됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="할일 투두 체크리스트 엔터 비우기">
-          <div class="m-top"><span class="m-id">61~62</span><span class="m-tag">확장 단독</span></div>
-          <h3>할일(Todo) 체크리스트 &amp; 비우기</h3>
-          <p><strong>[할일]</strong> 탭에서 할 일을 적고 <kbd>Enter</kbd> 또는 <strong>[추가]</strong>를 누르면 체크리스트가 생성됩니다. 완료 체크·개별 삭제 및 우측 상단 <strong>[비우기]</strong>를 지원합니다.</p>
-        </article>
-        <article class="m-card" data-kw="공유하기 ios 공유 시트 복사 폰 qr txt 이메일 캘린더 마크다운">
-          <div class="m-top"><span class="m-id">63~64</span><span class="m-tag">확장 단독</span></div>
-          <h3>iOS 스타일 공유 시트 (`공유하기` 6종 내보내기)</h3>
-          <p>하단 <strong>[공유하기]</strong> 버튼을 누르면 아이폰 공유 시트가 열리며 현재 메모/할일을 <strong>① 클립보드 복사 · ② 폰 QR전송 · ③ TXT 파일 저장 · ④ 이메일 · ⑤ 캘린더(.ics) · ⑥ 마크다운(.md)</strong> 6가지 방식으로 즉시 내보냅니다.</p>
+        <article class="m-card" data-kw="메모 시간찍기 타임스탬프 할일 투두 공유하기 ios 공유 시트 qr txt 캘린더 마크다운">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>자동 저장 메모(`+ 시간찍기`) · 할일 &amp; 6종 공유 시트</h3>
+          <p><strong>[메모]</strong>는 실시간 자동 저장되며, 영상 시청 중 <strong>[+ 시간찍기]</strong>를 누르면 현재 재생 시간과 영상 링크가 1클릭 삽입됩니다. <strong>[할일]</strong>은 <kbd>Enter</kbd>로 체크리스트를 추가하며, 하단 <strong>[공유하기]</strong>로 <strong>복사 · 폰 QR · TXT · 이메일 · 캘린더 · 마크다운</strong> 6종 내보내기가 가능합니다.</p>
         </article>
       </div>
     </section>
 
     <!-- =================================================================
-         CHAPTER 06: 쿠키·전면 광고 팝업 차단 & 1클릭 요소 지우개 (65 ~ 72)
+         SECTION 5: 팝업·쿠키 차단 & 1클릭 요소 지우개
          ================================================================= -->
     <section class="chapter" id="sec-blocker">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 06</span>
-        <span class="ch-range">기능 65 ~ 72</span>
-      </div>
-      <h2 class="ch-title">스마트 팝업·쿠키 차단 &amp; 1클릭 요소 지우개 (Zapper)</h2>
-      <p class="ch-sub">기사 읽을 때 화면을 덮는 전면 광고·쿠키 배너·플로팅 영상을 0.1초 만에 지우고, 거슬리는 배너는 직접 콕 찍어 없앱니다.</p>
+      <h2 class="ch-title">팝업·쿠키 차단 &amp; 1클릭 요소 지우개 (Zapper)</h2>
+      <p class="ch-sub">별도 광고 차단 확장 없이 OneClip 하나로 쾌적한 웹서핑 환경을 유지합니다.</p>
 
       <div class="manual-grid">
-        <article class="m-card" data-kw="팝업차단 쿠키 배너 전면 모달 스크롤 잠금 해제">
-          <div class="m-top"><span class="m-id">65~66</span><span class="m-tag">확장 단독</span></div>
-          <h3>[팝업차단] 토글 (기본 ON)</h3>
-          <p>켜두면 해외 사이트 GDPR 쿠키 동의 배너(OneTrust·Cookiebot), 전면 광고 모달(Google Vignette·Taboola), 악성 새 탭, 우측 하단 플로팅 광고 영상, 뉴스레터 강요 팝업을 자동 제거하고 <strong>잠긴 스크롤을 즉시 풀어줍니다.</strong></p>
-        </article>
-        <article class="m-card" data-kw="오늘 차단 카운터 건수">
-          <div class="m-top"><span class="m-id">67</span><span class="m-tag">확장 단독</span></div>
-          <h3>🛡 오늘 N건 차단 카운터</h3>
-          <p>오늘 하루 OneClip이 자동으로 막아낸 광고 팝업·쿠키 배너 건수를 실시간으로 표시합니다.</p>
+        <article class="m-card" data-kw="팝업차단 쿠키 배너 전면 모달 플로팅 광고 스크롤 잠금 해제">
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
+          <h3>[팝업차단] 쿠키 배너·전면 모달·플로팅 광고 제거</h3>
+          <p>기본 ON 상태로 동작하며 해외 사이트 GDPR 쿠키 동의 배너, 기사 덮는 전면 광고 모달, 따라다니는 플로팅 광고 영상, 뉴스레터 팝업을 0.1초 만에 제거하고 잠긴 스크롤을 풀어줍니다. 실시간 차단 건수가 미니 바에 표시됩니다.</p>
         </article>
         <article class="m-card" data-kw="지우개 zapper 요소 삭제 영구 기억 복원">
-          <div class="m-top"><span class="m-id">68~69</span><span class="m-tag">확장 단독</span></div>
+          <div class="m-top"><span class="m-tag">확장 단독</span></div>
           <h3>🪄 1클릭 요소 지우개 (Zapper) &amp; ↺ 복원</h3>
-          <p><strong>[🪄 지우개]</strong>를 누르고 웹페이지의 거슬리는 배너·사이드바·플로팅 박스를 마우스로 클릭하면 <strong>1초 만에 사라지고 해당 사이트에 영구 기억</strong>됩니다. 실수로 지웠다면 바로 옆에 나타나는 <strong>[↺ 복원]</strong>을 눌러 인라인 숨김까지 100% 원복할 수 있습니다.</p>
+          <p><strong>[🪄 지우개]</strong>를 누른 뒤 웹페이지의 거슬리는 배너·사이드바를 클릭하면 1초 만에 사라지고 해당 사이트에 영구 기억됩니다. 되돌릴 때는 옆에 나타나는 <strong>[↺ 복원]</strong>을 누르세요 (<kbd>ESC</kbd>로 지우개 모드 종료).</p>
         </article>
-        <article class="m-card" data-kw="이 사이트 예외 화이트리스트 해제">
-          <div class="m-top"><span class="m-id">70</span><span class="m-tag">확장 단독</span></div>
-          <h3>[이 사이트 예외] 1클릭 화이트리스트</h3>
-          <p>특정 사이트에서 정상적인 로그인 팝업이나 결제창이 떠야 할 때 <strong>[이 사이트 예외]</strong>를 누르면 해당 도메인에서만 팝업 차단을 일시 해제합니다.</p>
-        </article>
-        <article class="m-card" data-kw="은행 금융 홈택스 유튜브 스튜디오 ott drm 자동 제외 보안">
-          <div class="m-top"><span class="m-id">71~72</span><span class="m-tag">철통보안</span></div>
-          <h3>은행·관공서·스튜디오·OTT 66+ 사이트 원천 제외</h3>
-          <p>국내 주요 은행·홈택스·구글 계정·유튜브 스튜디오·페이스북 비즈니스 및 넷플릭스/디즈니+/티빙/웨이브 등 53+ DRM/OTT 도메인은 <code>manifest.json</code>에서 자동 제외되어 보안 충돌과 저작권 위험을 원천 차단합니다.</p>
+        <article class="m-card" data-kw="이 사이트 예외 화이트리스트 은행 홈택스 유튜브 스튜디오 ott drm 보호">
+          <div class="m-top"><span class="m-tag">철통보안</span></div>
+          <h3>[이 사이트 예외] &amp; 66+ 보안·금융·OTT 자동 보호</h3>
+          <p>로그인·결제 팝업이 필요한 사이트는 <strong>[이 사이트 예외]</strong> 1클릭으로 차단을 해제할 수 있습니다. 은행·홈택스·구글 계정·유튜브 스튜디오 및 넷플릭스/디즈니+/티빙/웨이브 등 66+ 도메인은 처음부터 자동 제외되어 안전합니다.</p>
         </article>
       </div>
     </section>
 
     <!-- =================================================================
-         CHAPTER 07: 8분할 고속 저장 · 구간 트림 · 일괄 저장 · 내보내기 6종 (73 ~ 88)
+         SECTION 6: 고속 저장 · 구간 트림 · 일괄 저장 · 컷분할 · 단축키
          ================================================================= -->
     <section class="chapter" id="sec-download">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 07</span>
-        <span class="ch-range">기능 73 ~ 88</span>
-      </div>
-      <h2 class="ch-title">8분할 초고속 저장 · 구간 트림 · 스크롤 일괄 저장 · 6종 내보내기</h2>
-      <p class="ch-sub">Windows 데스크탑 헬퍼와 연결 시 최대 ~100MB/s 로컬 병렬 속도로 영상·오디오·자막·썸네일을 완벽하게 저장하고 편집까지 이어갑니다.</p>
+      <h2 class="ch-title">8분할 고속 저장 · 구간 트림 · 일괄 저장 · 컷분할 · 단축키</h2>
+      <p class="ch-sub">Windows 데스크탑 헬퍼와 함께 사용하면 최대 ~100MB/s 로컬 병렬 속도로 영상 저장부터 편집 준비·폰 전송까지 한 번에 끝납니다.</p>
 
       <div class="manual-grid">
-        <article class="m-card" data-kw="저장 폴더 선택 기본 보조 다운로드 커스텀 폴더 피커 새 폴더 생성">
-          <div class="m-top"><span class="m-id">73~74</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>저장 폴더 드롭다운 &amp; [📁+] 커스텀 폴더 피커</h3>
-          <p><strong>기본 미디어 폴더 / 보조 소스 폴더 / 내 다운로드 폴더</strong> 중 빠르게 고르거나, 옆의 <strong>[📁+]</strong> 버튼을 눌러 Liquid Glass 폴더 탐색기에서 원하는 드라이브(C:/D:/F:)로 이동하고 <strong>새 폴더 생성</strong>까지 바로 할 수 있습니다.</p>
-        </article>
-        <article class="m-card" data-kw="화질 선택 최고화질 4k 2160p 1080p 720p">
-          <div class="m-top"><span class="m-id">75</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>화질 4단계 선택</h3>
-          <p><strong>최고화질 / 4K(2160p) / 1080p 추천 / 720p 경량</strong> 중 선택하며, 모든 영상은 편집기(캡컷·프리미어)와 Windows 탐색기에서 바로 열리는 <strong>H.264 + AAC MP4</strong>로 자동 호환 저장됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="호버 자막 srt txt 썸네일 jpg 토글">
-          <div class="m-top"><span class="m-id">76~78</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>[호버] · [자막] · [썸네일] 3대 보조 토글</h3>
+        <article class="m-card" data-kw="저장 폴더 커스텀 피커 화질 4k 1080p 호버 자막 srt 썸네일 엔진 최신화">
+          <div class="m-top"><span class="m-tag helper">Windows 헬퍼</span></div>
+          <h3>저장 폴더([📁+]) · 화질 4단계 · 보조 토글 3종</h3>
           <ul>
-            <li><strong>호버:</strong> 웹페이지 영상 위 좌측 상단에 1클릭 다운로드 아이콘 표시</li>
-            <li><strong>자막:</strong> 영상 저장 시 자막(<code>.srt</code>)과 읽기용 대본(<code>.txt</code>) 동시 저장</li>
-            <li><strong>썸네일:</strong> 고화질 대표 썸네일(<code>.jpg</code>)을 영상과 함께 저장</li>
+            <li><strong>저장 폴더:</strong> 기본/보조/다운로드 선택 또는 <strong>[📁+]</strong> 유리 탐색기에서 드라이브 이동 &amp; 새 폴더 생성</li>
+            <li><strong>화질 4단계:</strong> 최고화질 / 4K / 1080p / 720p (모두 H.264+AAC MP4 자동 호환)</li>
+            <li><strong>호버 · 자막 · 썸네일:</strong> 영상 위 1클릭 아이콘, <code>.srt+.txt</code> 자막, <code>.jpg</code> 썸네일 동시 저장 (저장 오류 시 상단 <strong>↻ 엔진 최신화</strong> 클릭)</li>
           </ul>
         </article>
-        <article class="m-card" data-kw="최고화질 원본 저장 8분할 hls 16병렬 속도">
-          <div class="m-top"><span class="m-id">79</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>[⬇ 최고화질 원본 저장] (IDM급 8분할 + HLS 16병렬)</h3>
-          <p>외부 서버를 거치지 않고 내 PC에서 파일을 8~16조각으로 나눠 동시 다운로드합니다. 쇼츠(30MB)는 0.5~1초, 10분 1080p(300MB)도 3~5초면 완료됩니다.</p>
+        <article class="m-card" data-kw="최고화질 원본 저장 8분할 구간 클립 트림 미리보기 ai대본 mp3">
+          <div class="m-top"><span class="m-tag helper">Windows 헬퍼</span></div>
+          <h3>원본 저장 · [구간] 트림 · [AI대본] · [MP3]</h3>
+          <ul>
+            <li><strong>⬇ 최고화질 원본 저장:</strong> 8분할 Range + HLS 16병렬 로컬 초고속 저장</li>
+            <li><strong>[구간]:</strong> 양쪽 핸들 드래그 또는 <code>MM:SS</code> 입력 → <strong>미리보기</strong> → 필요한 초만 칼컷 저장</li>
+            <li><strong>[AI대본] / [MP3]:</strong> 3초 훅 분석 + 3종 리라이팅 대본(<code>_AI대본.txt</code>) 생성 / 고음질 MP3 추출</li>
+          </ul>
         </article>
-        <article class="m-card" data-kw="구간 클립 트림 핸들 드래그 미리보기 mm:ss">
-          <div class="m-top"><span class="m-id">80~81</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>[구간] 캡컷식 클립 트림 &amp; 미리보기</h3>
-          <p>긴 영상 전체를 받을 필요 없이 <strong>[구간]</strong>을 누르면 타임라인 트림 바가 펼쳐집니다. 양쪽 핸들을 드래그하거나 <code>MM:SS</code> 숫자를 직접 입력하고 <strong>[▶ 구간 미리보기]</strong>로 확인한 뒤 <strong>[이 구간만 저장]</strong>을 누르면 필요한 초만 칼컷 저장됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="ai대본 3초 훅 분석 3종 리라이팅 mp3 오디오">
-          <div class="m-top"><span class="m-id">82~83</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>[AI대본] 3초 훅 리라이팅 &amp; [MP3] 오디오 추출</h3>
-          <p><strong>[AI대본]</strong>을 누르면 영상 자막을 추출해 초반 3초 훅을 분석하고 정보형·반전형·스토리형 3종 쇼츠 대본을 모달로 보여준 뒤 <code>_AI대본.txt</code>로 저장합니다. <strong>[MP3]</strong>는 고음질 오디오만 즉시 뽑습니다.</p>
-        </article>
-        <article class="m-card" data-kw="스크롤 누적 일괄 저장 전체 영상 사진 상위 10개 20개 이어받기">
-          <div class="m-top"><span class="m-id">84~85</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>스크롤 누적 일괄 저장 &amp; 자동 이어받기</h3>
-          <p>피드·프로필 페이지에서 휠을 내리면 영상과 사진 썸네일이 자동으로 누적 카운트됩니다. <strong>누적 전체(10개씩) / 상위 10개 / 상위 20개</strong>를 고르고 <strong>[전체] · [영상] · [사진]</strong>을 누르면 창을 닫아도 백그라운드에서 순차 저장되며, 중단 시 실패 건만 이어받습니다.</p>
+        <article class="m-card" data-kw="스크롤 누적 일괄 저장 전체 영상 사진 상위 10개 20개 이어받기 스트림 직접 선택">
+          <div class="m-top"><span class="m-tag helper">Windows 헬퍼</span></div>
+          <h3>스크롤 누적 일괄 저장 &amp; 스트림 직접 선택</h3>
+          <p>피드에서 휠을 내리면 영상·사진이 자동 누적됩니다. <strong>누적 전체(10개씩) / 상위 10개 / 상위 20개</strong>를 고르고 <strong>[전체 / 영상 / 사진]</strong>을 누르면 창을 닫아도 백그라운드에서 순차 저장(실패 시 이어받기)됩니다. 특수 임베디드 영상은 하단 <strong>[감지된 스트림 직접 선택]</strong>에서 직접 고를 수 있습니다.</p>
         </article>
         <article class="m-card" data-kw="최근 다운로드 내보내기 6종 캡컷 capcut 폰 qr전송 스틸샷 4장 gif 구글 드라이브 탐색기">
-          <div class="m-top"><span class="m-id">86~87</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>최근 다운로드 &amp; 무료 6종 내보내기 시트</h3>
+          <div class="m-top"><span class="m-tag helper">무료 6종 내보내기</span></div>
+          <h3>최근 다운로드 → 6종 원클릭 내보내기</h3>
+          <p>완료된 작업 카드에서 <strong>CapCut 바로 열기 · 폰 QR전송(외부 서버 0% · 같은 Wi-Fi 3초 직송 · 30분 자동 만료) · 스틸샷 4장 · MP3 · GIF 짤(8초) · 구글 드라이브 · 탐색기 보기</strong>를 즉시 실행할 수 있습니다.</p>
+        </article>
+        <article class="m-card" data-kw="자동 컷분할 쇼츠 주제별 큰 장면 정밀 칼컷 글자 워터마크 제거 pro">
+          <div class="m-top"><span class="m-tag pro">무료 / PRO</span></div>
+          <h3>자동 컷분할 (3모드) &amp; AI 글자·워터마크 제거</h3>
           <ul>
-            <li><strong>CapCut:</strong> PC 캡컷 앱을 열고 영상/컷폴더를 즉시 편집 준비</li>
-            <li><strong>폰 QR전송:</strong> 오프라인 로컬 QR 생성 → 같은 Wi-Fi 폰으로 3초 직송 (외부 서버 0% · 30분 후 자동 만료)</li>
-            <li><strong>스틸샷 4장 / MP3 / GIF 짤(8초) / 구글 드라이브 / 탐색기 보기</strong></li>
+            <li><strong>자동 컷분할:</strong> 스위치 ON 시 <strong>쇼츠·주제별(무료)</strong> / <strong>큰 장면(PRO)</strong> / <strong>정밀 칼컷(PRO, 1프레임 잔프레임 0%)</strong> 선택 → <code>_scenes/</code> 폴더 자동 생성</li>
+            <li><strong>글자·워터마크 제거 (PRO):</strong> 다국어 자막·이동 로고 자동 추적 제거 → <code>_clean.mp4</code></li>
           </ul>
         </article>
-        <article class="m-card" data-kw="감지된 스트림 직접 선택 m3u8 mp4 수동">
-          <div class="m-top"><span class="m-id">88</span><span class="m-tag helper">Windows 헬퍼</span></div>
-          <h3>감지된 스트림 직접 선택 (고급)</h3>
-          <p>일반 버튼으로 잡히지 않는 임베디드 영상이나 특수 HLS(<code>.m3u8</code>)/MP4 스트림을 하단 아코디언에서 직접 골라 저장할 수 있습니다.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- =================================================================
-         CHAPTER 08: 자동 컷분할 & AI 글자·워터마크 제거 (89 ~ 94)
-         ================================================================= -->
-    <section class="chapter" id="sec-ai">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 08</span>
-        <span class="ch-range">기능 89 ~ 94</span>
-      </div>
-      <h2 class="ch-title">자동 컷분할 &amp; AI 글자·워터마크 제거</h2>
-      <p class="ch-sub">편집 준비 시간을 10분의 1로 줄여주는 크리에이터 핵심 자동화 기능입니다.</p>
-
-      <div class="manual-grid">
-        <article class="m-card" data-kw="자동 컷분할 쇼츠 주제별 무료 _scenes">
-          <div class="m-top"><span class="m-id">89~90</span><span class="m-tag helper">무료 · 헬퍼</span></div>
-          <h3>자동 컷분할 — 쇼츠·주제별 (무료)</h3>
-          <p><strong>[자동 컷분할]</strong> 스위치를 켜고 <strong>[쇼츠·주제별]</strong>을 선택하면, 다운로드 직후 자막 문맥과 오디오·장면 전환점을 분석해 쇼츠용 완결 구간 클립들을 <code>_scenes/</code> 폴더에 자동 분리합니다.</p>
-        </article>
-        <article class="m-card" data-kw="자동 컷분할 큰 장면 정밀 칼컷 1프레임 pro">
-          <div class="m-top"><span class="m-id">91~92</span><span class="m-tag pro">PRO</span></div>
-          <h3>자동 컷분할 — 큰 장면 / 정밀 칼컷 (1프레임 단위)</h3>
-          <p><strong>[큰 장면]</strong>은 잔컷을 병합해 큼직한 씬 단위로, <strong>[정밀 칼컷]</strong>은 1프레임 단위 정밀 계산으로 다음 장면 잔프레임(Bleed)이 0%인 완벽한 칼컷 클립을 생성합니다.</p>
-        </article>
-        <article class="m-card" data-kw="글자 워터마크 제거 pro ai 자막 로고 _clean.mp4">
-          <div class="m-top"><span class="m-id">93~94</span><span class="m-tag pro">PRO</span></div>
-          <h3>✨ AI 글자·워터마크 제거 (`_clean.mp4`)</h3>
-          <p><strong>[글자·워터마크 제거 PRO]</strong> 스위치를 켜고 저장하면 한·중·일·영 다줄 자막과 움직이는 워터마크·4모서리 고정 로고를 AI가 자동 추적해 배경 손상을 최소화한 <code>_clean.mp4</code>를 생성합니다.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- =================================================================
-         CHAPTER 09: 단축키 총정리 & 숨은 꿀팁 (95 ~ 99)
-         ================================================================= -->
-    <section class="chapter" id="sec-tips">
-      <div class="ch-head">
-        <span class="ch-num">CHAPTER 09</span>
-        <span class="ch-range">기능 95 ~ 99</span>
-      </div>
-      <h2 class="ch-title">단축키 총정리 &amp; 고수용 생산성 꿀팁</h2>
-      <p class="ch-sub">알아두면 매일 30분 이상 아껴주는 키보드 단축키와 실전 조합 레시피입니다.</p>
-
-      <div class="manual-grid">
-        <article class="m-card" data-kw="단축키 alt shift s 전역 캡처">
-          <div class="m-top"><span class="m-id">95</span><span class="m-tag">단축키</span></div>
-          <h3><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> 전역 영역 캡처</h3>
-          <p>포토샵·엑셀·카톡 등 다른 프로그램을 쓰고 있을 때도 누르면 크롬이 즉시 활성화되며 영역 캡처가 시작됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="단축키 shift 정사각형 정원 esc 취소">
-          <div class="m-top"><span class="m-id">96</span><span class="m-tag">단축키</span></div>
-          <h3>캡처 중 <kbd>Shift</kbd> (1:1 고정) · <kbd>ESC</kbd> (취소)</h3>
-          <p>드래그 중 <kbd>Shift</kbd>를 누르면 정원·정사각형으로 스냅되고, <kbd>ESC</kbd>를 누르면 즉시 캡처나 지우개 모드를 취소합니다.</p>
-        </article>
-        <article class="m-card" data-kw="단축키 ctrl z 실행 취소 자르기 복구">
-          <div class="m-top"><span class="m-id">97</span><span class="m-tag">단축키</span></div>
-          <h3>편집 중 <kbd>Ctrl</kbd> + <kbd>Z</kbd> (자르기 원본 크기까지 복구)</h3>
-          <p>인라인 편집에서 형광펜·블러·화살표·텍스트는 물론, <strong>✂ 자르기(Crop) 후에도 <kbd>Ctrl+Z</kbd></strong>를 누르면 자르기 전 원본 캔버스 크기 그대로 완벽 복구됩니다.</p>
-        </article>
-        <article class="m-card" data-kw="꿀팁 218px 컴팩트 위젯 고정 작업 레시피">
-          <div class="m-top"><span class="m-id">98</span><span class="m-tag">프로 꿀팁</span></div>
-          <h3>꿀팁 ①: 218px 초컴팩트 위젯 고정 레시피</h3>
-          <p><strong>⊞ 위젯 모드 → 📌 창 고정 → 하단 테두리를 218px까지 축소</strong>해 화면 우측 상단에 붙여두면, 시계·알람·달력만 깔끔하게 띄워둔 채로 하루 종일 집중 작업할 수 있습니다.</p>
-        </article>
-        <article class="m-card" data-kw="꿀팁 쇼츠 제작 원스톱 워크플로우 구간 컷분할 캡컷 qr">
-          <div class="m-top"><span class="m-id">99</span><span class="m-tag">프로 꿀팁</span></div>
-          <h3>꿀팁 ②: 쇼츠·릴스 10초 원스톱 제작 레시피</h3>
-          <p>영상 발견 → <strong>[구간]</strong>으로 필요한 15초만 지정 → <strong>[자동 컷분할]</strong> ON → <strong>[이 구간만 저장]</strong> → 완료 카드에서 <strong>[CapCut 바로 열기]</strong> 또는 <strong>[폰 QR전송]</strong> 1클릭이면 10초 만에 편집 준비 끝!</p>
+        <article class="m-card" data-kw="단축키 alt shift s shift ctrl z esc enter">
+          <div class="m-top"><span class="m-tag">핵심 단축키</span></div>
+          <h3>꼭 알아두면 좋은 키보드 단축키</h3>
+          <ul>
+            <li><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> — 다른 앱 작업 중에도 전역 영역 캡처 즉시 시작</li>
+            <li><kbd>Shift</kbd> (드래그 중) — 원형/사각 캡처 1:1 정원·정사각형 고정</li>
+            <li><kbd>Ctrl</kbd> + <kbd>Z</kbd> — 편집 실행 취소 (✂ 자르기 후에도 원본 크기 100% 복구)</li>
+            <li><kbd>ESC</kbd> — 캡처 · 지우개 모드 즉시 취소</li>
+          </ul>
         </article>
       </div>
     </section>
 
     <div class="end-cta">
-      <h2>이제 직접 써보실 차례입니다!</h2>
-      <p>단 94~100KB 초경량 확장 하나로 캡처·팝업차단·위젯·고속 저장까지 오늘 바로 시작해 보세요.</p>
+      <h2>지금 바로 OneClip Studio를 시작해 보세요</h2>
+      <p>단 ~100KB 초경량 확장 하나로 캡처·팝업차단·위젯·고속 저장까지 무료로 시작할 수 있습니다.</p>
       <div class="cta-row">
         <a href="./#download" class="btn btn-primary">⚡ OneClip Studio 무료 설치하기</a>
-        <a href="./#faq" class="btn btn-glass">자주 묻는 질문 (FAQ) 보기</a>
-        <a href="./" class="btn btn-glass">← 공식 홈으로 돌아가기</a>
+        <a href="./#faq" class="btn btn-glass">자주 묻는 질문 (FAQ)</a>
+        <a href="./" class="btn btn-glass">← 공식 홈으로</a>
       </div>
     </div>
 
@@ -1551,315 +1174,315 @@
         setInterval(tick, 1000);
       }
 
-      // 3) Interactive Real-UI Anatomy Database (All 32 Clickable Controls)
+      // 3) Interactive Real-UI Inspector Database
       const HELP = {
         "tints": {
-          num: "UI #1", cat: "상단 툴바 · 테마", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "5가지 시그니처 유리 틴트 컬러",
-          desc: "기본 글래스 · 로즈골드 · 민트 · 오션 · 바이올렛 5가지 애플 스타일 유리 색상을 1클릭으로 바꿉니다. 지금 왼쪽 5색 도트를 눌러 실제로 바뀌는 모습을 확인해 보세요!",
-          steps: ["원하는 색상 도트 클릭 → 패널 전체에 은은한 유리 틴트 즉시 적용", "오른쪽 🌙 다크 아이콘과 조합해 총 10가지 스타일 구성 가능", "선택한 색상은 모든 탭과 새 창에 영구 자동 동기화"],
-          tip: "💡 로즈골드·민트·오션·바이올렛 틴트는 다크 모드에서 더욱 고급스러운 네온 글래스 느낌을 줍니다."
+          cat: "상단 툴바 · 테마", tier: "확장 단독 무료", tierCls: "",
+          title: "5가지 유리 틴트 컬러",
+          desc: "기본 글래스 · 로즈골드 · 민트 · 오션 · 바이올렛 5가지 애플 스타일 유리 색상을 1클릭으로 바꿉니다. 왼쪽 5색 도트를 직접 눌러 확인해 보세요.",
+          steps: ["원하는 색상 도트 클릭 → 패널 전체 유리 틴트 즉시 적용", "오른쪽 🌙 다크 버튼과 조합해 총 10가지 스타일 구성", "모든 탭과 새 창에 실시간 자동 동기화"],
+          tip: "💡 로즈골드·민트·오션·바이올렛 틴트는 다크 모드에서 더욱 선명한 글래스 느낌을 줍니다."
         },
         "btn-cap": {
-          num: "UI #2", cat: "상단 툴바 · 모드 전환", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "상단 툴바 · 모드 전환", tier: "확장 단독 무료", tierCls: "",
           title: "📷 캡처 · 풀페이지 · 화면녹화 모드 전환",
-          desc: "클릭하면 파란 불이 켜지며 캡처 스튜디오로 즉시 전환됩니다. 영역 캡처(원형/사각)·전체페이지 PNG·스마트 PDF·3초 지연·OCR·화면 녹화를 한 곳에서 실행합니다.",
-          steps: ["📷 아이콘 1회 클릭 → 캡처 스튜디오 모드 진입", "원하는 캡처/녹화 기능 실행 또는 [⚙ 설정]에서 테두리·SNS 배경 커스텀", "📷 아이콘을 한 번 더 누르면 기본 다운로드 모드로 복귀"],
-          tip: "💡 어느 화면에서든 단축키 Alt+Shift+S를 누르면 패널을 열지 않아도 영역 캡처가 바로 시작됩니다!"
+          desc: "클릭하면 파란 불이 켜지며 캡처 스튜디오로 전환됩니다. 영역 캡처(원형/사각)·전체페이지 PNG·스마트 PDF·3초 지연·OCR·화면 녹화를 한 곳에서 실행합니다.",
+          steps: ["📷 아이콘 1회 클릭 → 캡처 스튜디오 진입", "원하는 캡처·녹화 실행 또는 [⚙ 설정]에서 테두리·SNS 배경 커스텀", "켜진 📷 아이콘을 한 번 더 누르면 기본 다운로드 모드로 복귀"],
+          tip: "💡 전역 단축키 Alt+Shift+S를 누르면 패널을 열지 않아도 영역 캡처가 바로 시작됩니다."
         },
         "btn-wid": {
-          num: "UI #3", cat: "상단 툴바 · 모드 전환", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "상단 툴바 · 모드 전환", tier: "확장 단독 무료", tierCls: "",
           title: "⊞ 아이폰 스타일 위젯 모드 전환",
           desc: "클릭하면 파란 불이 켜지며 Apple StandBy 스타일 플로팅 위젯 모드로 전환됩니다. 시계(아날로그/디지털)·최대 5개 멀티 알람·60분 베젤 타이머·달력·타임스탬프 메모·할일을 제공합니다.",
-          steps: ["⊞ 아이콘 1회 클릭 → 위젯 모드 진입", "📌 창 고정과 함께 쓰면 브라우저 구석의 상시 대시보드로 활용", "⊞ 아이콘을 한 번 더 누르면 기본 다운로드 모드로 복귀"],
-          tip: "💡 하단 테두리를 드래그해 218px까지 줄이면 시계와 달력만 초컴팩트하게 띄워둘 수 있습니다."
+          steps: ["⊞ 아이콘 1회 클릭 → 위젯 모드 진입", "📌 창 고정과 함께 쓰면 화면 구석의 상시 대시보드로 활용", "켜진 ⊞ 아이콘을 한 번 더 누르면 기본 다운로드 모드로 복귀"],
+          tip: "💡 하단 테두리를 드래그해 218px까지 줄이면 시계와 달력만 컴팩트하게 띄워둘 수 있습니다."
         },
         "btn-upd": {
-          num: "UI #4", cat: "상단 툴바 · 엔진", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "상단 툴바 · 엔진", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "↻ 다운로드 엔진 1클릭 최신화",
-          desc: "영상 플랫폼(유튜브·인스타·틱톡 등)의 내부 구조가 변경되어 다운로드가 실패할 때, 버튼 한 번으로 로컬 다운로드 엔진을 최신 버전으로 자동 업데이트합니다.",
-          steps: ["다운로드가 갑자기 막히면 ↻ 아이콘 클릭", "로컬 헬퍼가 최신 엔진 패키지를 자동 갱신 (약 5~10초)", "완료 알림 후 바로 다시 저장 시도"],
-          tip: "💡 평소에는 누를 필요 없으며, 특정 사이트 저장 오류가 날 때만 한 번씩 눌러주시면 됩니다."
+          desc: "유튜브·인스타·틱톡 등 플랫폼 구조가 바뀌어 다운로드가 안 될 때 버튼 한 번으로 로컬 다운로드 엔진을 최신 버전으로 자동 업데이트합니다.",
+          steps: ["다운로드 오류 발생 시 ↻ 아이콘 클릭", "로컬 헬퍼가 최신 엔진 자동 갱신 (약 5~10초)", "완료 알림 후 바로 다시 저장 시도"],
+          tip: "💡 평소에는 누를 필요 없으며, 특정 사이트 저장이 막힐 때만 눌러주시면 됩니다."
         },
         "btn-fld": {
-          num: "UI #5", cat: "상단 툴바 · 파일", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "상단 툴바 · 파일", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "📁 현재 저장 폴더 바로 열기",
-          desc: "현재 선택된 다운로드·캡처 저장 폴더를 Windows 파일 탐색기 최상단으로 즉시 열어줍니다.",
-          steps: ["📁 아이콘 클릭", "Windows 탐색기가 최상단 포커스로 즉시 열림", "방금 저장한 영상·캡처·컷분할(_scenes) 폴더 바로 확인"],
-          tip: "💡 저장 폴더를 바꾸고 싶다면 아래 [저장] 줄의 폴더 드롭다운이나 [📁+] 버튼을 사용하세요."
+          desc: "현재 지정된 다운로드·캡처 저장 폴더를 Windows 파일 탐색기 최상단으로 즉시 열어줍니다.",
+          steps: ["📁 아이콘 클릭 → Windows 탐색기 최상단 포커스로 열림", "방금 저장한 영상·캡처·컷분할(_scenes) 폴더 바로 확인"],
+          tip: "💡 저장 위치를 바꾸고 싶다면 아래 [저장] 줄의 폴더 드롭다운이나 [📁+] 버튼을 사용하세요."
         },
         "btn-dark": {
-          num: "UI #6", cat: "상단 툴바 · 테마", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "🌙 라이트 / 다크 글래스 테마 전환",
-          desc: "낮에는 맑은 라이트 글래스, 밤에는 눈부심 없는 미드나잇 다크 글래스로 부드럽게 전환합니다. 지금 왼쪽 🌙 아이콘을 직접 클릭해 체험해 보세요!",
-          steps: ["🌙 / ☀ 아이콘 클릭 → 0.5초 부드러운 모핑 전환", "5색 유리 틴트와 독립적으로 조합 가능", "모든 탭·새 창에 자동 영구 저장"],
-          tip: "💡 다크 모드에서도 텍스트 대비가 선명하도록 전용 화이트/글래스 토큰이 자동 적용됩니다."
+          cat: "상단 툴바 · 테마", tier: "확장 단독 무료", tierCls: "",
+          title: "🌙 라이트 / 다크 글래스 전환",
+          desc: "밝은 라이트 글래스와 눈이 편안한 미드나잇 다크 글래스 사이를 부드럽게 전환합니다. 왼쪽 🌙 아이콘을 직접 눌러보세요.",
+          steps: ["🌙 / ☀ 아이콘 클릭 → 즉시 전환", "5색 유리 틴트와 독립적으로 조합 가능", "모든 탭·새 창에 자동 영구 저장"],
+          tip: "💡 다크 모드에서도 텍스트 대비가 선명하도록 전용 글래스 컬러가 자동 적용됩니다."
         },
         "btn-pin": {
-          num: "UI #7", cat: "상단 툴바 · 창 제어", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "상단 툴바 · 창 제어", tier: "확장 단독 무료", tierCls: "",
           title: "📌 창 고정 (항상 위에 유지)",
           desc: "파랗게 켜두면 웹페이지 본문을 클릭하거나 스크롤해도 OneClip 패널이 닫히지 않고 화면 위에 계속 떠 있습니다.",
-          steps: ["📌 아이콘 클릭해 파란 불 ON", "영상을 재생하거나 스크롤하면서 동시에 일괄 저장·위젯 메모 활용", "핀을 끄면 패널 바깥을 클릭할 때 자동으로 깔끔하게 닫힘"],
-          tip: "💡 위젯 시계·알람을 켜두거나 피드를 스크롤하며 누적 일괄 저장할 때 📌 창 고정을 켜두면 최고입니다."
+          steps: ["📌 아이콘 클릭해 파란 불 ON", "영상을 보거나 스크롤하면서 일괄 저장·위젯 메모 동시 활용", "핀을 끄면 패널 바깥 클릭 시 깔끔하게 닫힘"],
+          tip: "💡 위젯 시계·알람이나 스크롤 누적 일괄 저장을 쓸 때 📌 창 고정을 켜두면 편리합니다."
         },
         "btn-min": {
-          num: "UI #8", cat: "상단 툴바 · 창 제어", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "상단 툴바 · 창 제어", tier: "확장 단독 무료", tierCls: "",
           title: "➖ 최소화 (초슬림 일자 미니바 축소)",
-          desc: "전체 패널을 높이 46px의 초슬림 일자 유리 캡슐로 접어 화면 가림을 0%로 만듭니다. 미니바에서도 원본 저장·원형/사각 캡처·화면 녹화·위젯 열기를 바로 실행할 수 있습니다.",
-          steps: ["노란 ➖ 버튼 클릭 → 일자 미니바로 즉시 축소", "미니바 왼쪽 ⋮⋮ 핸들을 잡아 화면 구석으로 이동", "미니바의 ⤢ 버튼을 누르면 원래 전체 창으로 복원"],
-          tip: "💡 지금 왼쪽 노란 ➖ 버튼을 클릭하면 실제 일자 미니바 모습으로 전환됩니다!"
+          desc: "전체 패널을 높이 46px의 초슬림 일자 유리 캡슐로 접어 화면 가림을 0%로 만듭니다. 미니바에서도 원본 저장·원형/사각 캡처·화면 녹화·위젯 열기가 가능합니다.",
+          steps: ["노란 ➖ 버튼 클릭 → 일자 미니바로 즉시 축소", "미니바 왼쪽 ⋮⋮ 핸들로 화면 구석에 배치", "미니바의 ⤢ 버튼을 누르면 원래 전체 창으로 복원"],
+          tip: "💡 왼쪽 노란 ➖ 버튼을 클릭하면 실제 일자 미니바 화면으로 전환됩니다."
         },
         "btn-close": {
-          num: "UI #9", cat: "상단 툴바 · 창 제어", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "✕ 닫기 (진행 작업·설정 100% 유지)",
-          desc: "패널을 화면에서 닫습니다. 닫더라도 진행 중인 다운로드 큐, 지정해 둔 구간 트림, 메모·할일, 테마, 창 크기는 100% 그대로 보존됩니다.",
-          steps: ["빨간 ✕ 버튼 클릭 → 패널 즉시 숨김", "진행 중인 백그라운드 다운로드는 중단 없이 계속 진행", "크롬 툴바 OneClip 아이콘을 다시 누르면 직전 상태 그대로 복원"],
-          tip: "💡 대량 일괄 다운로드를 걸어두고 ✕로 닫아두면 화면 방해 없이 백그라운드에서 완료됩니다."
+          cat: "상단 툴바 · 창 제어", tier: "확장 단독 무료", tierCls: "",
+          title: "✕ 닫기 (작업·설정 100% 유지)",
+          desc: "패널을 닫더라도 진행 중인 다운로드, 지정해 둔 구간 트림, 메모·할일, 테마, 창 크기는 100% 그대로 보존됩니다.",
+          steps: ["빨간 ✕ 버튼 클릭 → 패널 숨김", "진행 중인 다운로드는 백그라운드에서 계속 완료", "툴바 OneClip 아이콘 클릭 시 직전 상태 그대로 복원"],
+          tip: "💡 대량 일괄 다운로드를 걸어두고 ✕로 닫아두면 방해 없이 백그라운드에서 끝납니다."
         },
         "save-dir": {
-          num: "UI #10", cat: "제어 센터 · 저장 경로", tier: "Windows 헬퍼 무료", tierCls: "helper",
-          title: "저장 폴더 빠른 선택 드롭다운",
-          desc: "자주 쓰는 3가지 기본 경로(기본 미디어 폴더 / 보조 소스 폴더 / 내 다운로드 폴더)와 사용자가 직접 추가한 폴더를 1클릭으로 전환합니다.",
-          steps: ["드롭다운 클릭 → 원하는 저장 위치 선택", "이후 저장하는 영상·MP3·자막·썸네일이 해당 폴더에 저장됨"],
-          tip: "💡 프로젝트별 전용 폴더에 받고 싶다면 바로 옆 [📁+] 버튼으로 새 폴더를 만들 수 있습니다."
+          cat: "제어 센터 · 저장 경로", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          title: "저장 폴더 빠른 선택",
+          desc: "기본 미디어 폴더 / 보조 소스 폴더 / 내 다운로드 폴더 및 사용자가 직접 추가한 폴더를 1클릭으로 전환합니다.",
+          steps: ["드롭다운 클릭 → 원하는 저장 폴더 선택", "이후 저장하는 영상·MP3·자막·썸네일이 해당 폴더에 저장"],
+          tip: "💡 원하는 경로를 직접 고르거나 새 폴더를 만들려면 바로 옆 [📁+] 버튼을 누르세요."
         },
         "pick-dir": {
-          num: "UI #11", cat: "제어 센터 · 저장 경로", tier: "Windows 헬퍼 무료", tierCls: "helper",
-          title: "[📁+] 커스텀 Liquid Glass 폴더 선택 & 생성",
-          desc: "OneClip 전용 유리 탐색기 모달을 열어 내 PC의 모든 드라이브(C:/D:/F: 등)를 탐색하고, 그 자리에서 새 폴더를 만들어 저장 경로로 지정할 수 있습니다.",
-          steps: ["[📁+] 아이콘 클릭 → 전용 폴더 선택 모달 열림", "[내 PC] / [↑ 상위]로 원하는 드라이브·폴더 이동", "하단 입력창에서 [+ 생성]으로 새 폴더 생성 후 [이 폴더로 저장] 클릭"],
-          tip: "💡 브라우저 기본 파일 다이얼로그 없이 Apple Liquid Glass UI 안에서 쾌적하게 폴더를 고릅니다."
+          cat: "제어 센터 · 저장 경로", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          title: "[📁+] 커스텀 유리 폴더 선택 & 새 폴더 생성",
+          desc: "OneClip 전용 Liquid Glass 탐색기에서 내 PC의 모든 드라이브(C:/D:/F: 등)를 탐색하고, 새 폴더를 만들어 저장 경로로 지정합니다.",
+          steps: ["[📁+] 아이콘 클릭 → 전용 폴더 탐색기 열림", "[내 PC] / [↑ 상위]로 원하는 위치 이동", "[+ 생성]으로 새 폴더 생성 후 [이 폴더로 저장] 클릭"],
+          tip: "💡 프로젝트별 전용 폴더를 즉시 만들어 정리할 때 유용합니다."
         },
         "quality": {
-          num: "UI #12", cat: "제어 센터 · 화질", tier: "Windows 헬퍼 무료", tierCls: "helper",
-          title: "화질 4단계 선택 (최고화질 / 4K / 1080p / 720p)",
-          desc: "저장할 영상의 최대 해상도를 선택합니다. 원본이 VP9/AV1이라도 편집기와 탐색기에서 바로 열리도록 H.264+AAC MP4로 자동 호환 처리됩니다.",
-          steps: ["최고화질: 원본 최대 해상도 그대로 저장", "4K(2160p) / 1080p 추천 / 720p 경량 중 용도에 맞게 선택", "선택값은 미니바와 호버 버튼에도 실시간 동기화"],
+          cat: "제어 센터 · 화질", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          title: "화질 4단계 (최고화질 / 4K / 1080p / 720p)",
+          desc: "저장할 영상의 최대 해상도를 선택합니다. 모든 영상은 편집기와 탐색기에서 바로 열리도록 H.264+AAC MP4로 자동 호환 저장됩니다.",
+          steps: ["최고화질 / 4K(2160p) / 1080p 추천 / 720p 경량 중 선택", "선택값은 미니바와 영상 호버 버튼에도 실시간 동기화"],
           tip: "💡 쇼츠·릴스 편집용은 '1080p 추천'이 용량과 화질 균형이 가장 좋습니다."
         },
         "sw-hover": {
-          num: "UI #13", cat: "제어 센터 · 토글", tier: "Windows 헬퍼 무료", tierCls: "helper",
-          title: "[호버] 영상 위 1클릭 다운로드 아이콘",
-          desc: "켜두면 웹페이지에서 재생 중인 영상의 좌측 상단에 반투명 다운로드 아이콘이 나타나, 패널을 열지 않고도 1클릭으로 바로 저장할 수 있습니다.",
-          steps: ["[호버] 토글 ON 유지", "웹페이지 영상 위에 마우스를 올리면 좌측 상단에 저장 버튼 표시", "클릭 1번으로 현재 설정된 화질·폴더에 즉시 저장"],
-          tip: "💡 깔끔하게 영상만 보고 싶을 때는 [호버] 토글만 끄면 아이콘이 즉시 사라집니다."
+          cat: "제어 센터 · 토글", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          title: "[호버] 영상 위 1클릭 저장 아이콘",
+          desc: "켜두면 웹페이지 영상 좌측 상단에 반투명 다운로드 아이콘이 표시되어 패널을 열지 않고도 1클릭 저장이 가능합니다.",
+          steps: ["[호버] 토글 ON 유지", "영상 위 마우스 호버 → 좌측 상단 저장 아이콘 클릭", "현재 설정된 화질·폴더로 즉시 저장"],
+          tip: "💡 깔끔하게 영상만 감상할 때는 [호버] 토글만 끄면 아이콘이 즉시 숨겨집니다."
         },
         "sw-popup": {
-          num: "UI #14", cat: "제어 센터 · 보안/차단", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "제어 센터 · 보안/차단", tier: "확장 단독 무료", tierCls: "",
           title: "[팝업차단] 쿠키 배너 · 전면 광고 자동 차단",
-          desc: "기사를 가리는 전면 광고 모달, 해외 사이트 GDPR 쿠키 동의 배너, 따라다니는 플로팅 광고 영상, 뉴스레터 팝업을 0.1초 만에 자동 제거하고 잠긴 스크롤을 풀어줍니다.",
-          steps: ["기본값 ON — 별도 설정 없이 즉시 작동", "차단된 건수는 아래 [🛡 오늘 N건 차단]에 실시간 집계", "특정 사이트에서만 끄고 싶다면 [이 사이트 예외] 클릭"],
-          tip: "💡 은행·홈택스·구글 계정·유튜브 스튜디오·OTT 66+ 사이트는 기본 안전 보호 구역으로 자동 제외됩니다."
+          desc: "전면 광고 모달, 해외 GDPR 쿠키 동의 배너, 플로팅 광고 영상, 뉴스레터 팝업을 0.1초 만에 자동 제거하고 잠긴 스크롤을 풀어줍니다.",
+          steps: ["기본값 ON — 별도 설정 없이 즉시 작동", "오늘 차단 건수는 아래 [🛡 오늘 N건 차단]에 실시간 표시", "특정 사이트에서만 끄려면 [이 사이트 예외] 클릭"],
+          tip: "💡 은행·홈택스·구글 계정·유튜브 스튜디오·OTT 66+ 사이트는 자동 제외되어 안전합니다."
         },
         "sw-subs": {
-          num: "UI #15", cat: "제어 센터 · 토글", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "제어 센터 · 토글", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "[자막] 자막(.srt) + 읽기용 대본(.txt) 동시 저장",
-          desc: "켜두면 영상을 다운로드할 때 해당 영상의 자막 파일(.srt)과 타임코드가 정리된 읽기용 대본 텍스트(.txt)를 함께 저장합니다.",
-          steps: ["[자막] 토글 ON", "영상 다운로드 실행 → 영상 폴더에 .mp4 + .srt + .txt 동시 생성", "캡컷·프리미어에 .srt를 바로 드래그해 자막 자동 삽입"],
-          tip: "💡 외국어 영상 공부나 벤치마킹 대본 분석 시 켜두면 매우 유용합니다."
+          desc: "영상 저장 시 자막 파일(.srt)과 읽기용 대본 텍스트(.txt)를 같은 폴더에 자동으로 함께 저장합니다.",
+          steps: ["[자막] 토글 ON", "영상 다운로드 실행 → .mp4 + .srt + .txt 동시 생성"],
+          tip: "💡 캡컷·프리미어 타임라인에 .srt를 그대로 드래그해 자막을 바로 입힐 수 있습니다."
         },
         "sw-thumb": {
-          num: "UI #16", cat: "제어 센터 · 토글", tier: "Windows 헬퍼 무료", tierCls: "helper",
-          title: "[썸네일] 고화질 썸네일(.jpg) 동시 저장",
-          desc: "켜두면 영상을 저장할 때 원본 최고화질 대표 썸네일 이미지(.jpg)도 같은 폴더에 자동으로 함께 저장합니다.",
-          steps: ["[썸네일] 토글 ON", "영상 다운로드 완료 시 같은 파일명의 .jpg 썸네일 자동 생성"],
+          cat: "제어 센터 · 토글", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          title: "[썸네일] 고화질 대표 썸네일(.jpg) 동시 저장",
+          desc: "영상 저장 시 원본 최고화질 썸네일 이미지(.jpg)를 함께 저장합니다.",
+          steps: ["[썸네일] 토글 ON", "영상 다운로드 완료 시 같은 이름의 .jpg 자동 생성"],
           tip: "💡 레퍼런스 아카이빙이나 블로그 포스팅용 썸네일이 필요할 때 켜두세요."
         },
         "blk-stat": {
-          num: "UI #17", cat: "차단 바 · 카운터", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "🛡 오늘 N건 차단 (실시간 차단 카운터)",
-          desc: "오늘 하루 OneClip이 자동으로 막아낸 전면 광고·쿠키 배너·악성 새 탭·플로팅 광고 건수를 실시간으로 보여줍니다.",
+          cat: "차단 바 · 카운터", tier: "확장 단독 무료", tierCls: "",
+          title: "🛡 오늘 N건 차단",
+          desc: "오늘 하루 OneClip이 자동으로 막아낸 전면 광고·쿠키 배너·악성 새 탭·플로팅 광고 건수를 실시간으로 표시합니다.",
           steps: ["팝업차단이 작동할 때마다 숫자가 실시간 증가", "매일 자정 기준으로 오늘 차단 현황 집계"],
-          tip: "💡 타사에서는 월 구독 유료 기능인 쿠키 배너 제거와 차단 통계를 평생 0원 무료로 제공합니다."
+          tip: "💡 타사 유료 기능인 쿠키 배너 제거와 차단 카운터를 평생 무료로 제공합니다."
         },
         "blk-zap": {
-          num: "UI #18", cat: "차단 바 · 지우개", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "차단 바 · 지우개", tier: "확장 단독 무료", tierCls: "",
           title: "🪄 1클릭 요소 지우개 (Zapper)",
-          desc: "자동 차단을 피해 살아남은 거슬리는 배너·사이드바·플로팅 위젯을 마우스로 콕 찍어 1초 만에 영구 삭제합니다.",
-          steps: ["[🪄 지우개] 클릭 → 웹페이지 요소에 마우스를 올리면 빨간 테두리 표시", "지우고 싶은 배너 클릭 → 즉시 삭제 & 이 사이트에 영구 기억", "되돌리고 싶을 때는 옆에 나타나는 [↺ 복원] 클릭 (ESC로 지우개 종료)"],
-          tip: "💡 자주 가는 뉴스·커뮤니티 사이트의 광고 배너를 한 번만 지워두면 다음 방문부터 영구히 깨끗해집니다."
+          desc: "웹페이지의 거슬리는 배너·사이드바·플로팅 박스를 마우스로 콕 찍어 1초 만에 영구 삭제합니다.",
+          steps: ["[🪄 지우개] 클릭 → 웹페이지 요소에 빨간 선택 테두리 표시", "지울 배너 클릭 → 즉시 삭제 & 해당 사이트에 영구 기억", "되돌릴 때는 옆에 뜨는 [↺ 복원] 클릭 (ESC로 지우개 종료)"],
+          tip: "💡 자주 가는 뉴스·커뮤니티 사이트 배너를 한 번만 지워두면 다음 방문부터 영구히 깨끗해집니다."
         },
         "blk-exc": {
-          num: "UI #19", cat: "차단 바 · 예외", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "[이 사이트 예외] 1클릭 차단 일시 해제",
-          desc: "현재 보고 있는 사이트에서 정상적인 팝업창이나 결제/인증 모달이 필요할 때, 해당 도메인만 팝업차단에서 제외합니다.",
-          steps: ["[이 사이트 예외] 클릭 → 현재 도메인 예외 등록 완료", "필요 시 다시 클릭해 예외 해제 가능"],
+          cat: "차단 바 · 예외", tier: "확장 단독 무료", tierCls: "",
+          title: "[이 사이트 예외] 1클릭 차단 해제",
+          desc: "현재 보고 있는 사이트에서 정상적인 로그인·결제 팝업이 필요할 때 해당 도메인만 팝업차단에서 제외합니다.",
+          steps: ["[이 사이트 예외] 클릭 → 현재 도메인 예외 등록", "다시 클릭하면 예외 해제"],
           tip: "💡 전체 팝업차단을 끄지 않고 현재 사이트만 깔끔하게 예외 처리할 수 있습니다."
         },
         "sw-wm": {
-          num: "UI #20", cat: "AI 스튜디오 · PRO", tier: "PRO 크레딧 기능", tierCls: "pro",
+          cat: "AI 스튜디오 · PRO", tier: "PRO 크레딧 기능", tierCls: "pro",
           title: "✨ AI 글자·워터마크 제거 (PRO)",
-          desc: "켜고 영상을 저장하면 한·중·일·영 다줄 자막과 움직이는 워터마크·4모서리 고정 로고를 AI가 전 프레임 자동 추적해 제거하고 _clean.mp4를 생성합니다.",
-          steps: ["[글자·워터마크 제거 PRO] 토글 ON", "영상 다운로드 실행 → 저장 직후 보랏빛 AI 진행바가 표시되며 자동 복원", "완료 시 원본과 함께 _clean.mp4 파일 저장"],
-          tip: "💡 100% 무료 로컬 기능과 분리되어 있어, 필요할 때만 스위치를 켜서 선택적으로 사용합니다."
+          desc: "켜고 영상을 저장하면 한·중·일·영 다줄 자막과 움직이는 워터마크·고정 로고를 AI가 자동 추적해 제거하고 _clean.mp4를 생성합니다.",
+          steps: ["[글자·워터마크 제거 PRO] 토글 ON", "영상 다운로드 실행 → 보랏빛 AI 진행바와 함께 자동 복원", "완료 시 _clean.mp4 파일 저장"],
+          tip: "💡 필요할 때만 스위치를 켜서 선택적으로 사용하며, 나머지 10대 기능은 100% 무료입니다."
         },
         "sw-scene": {
-          num: "UI #21", cat: "편집 자동화 · 컷분할", tier: "쇼츠·주제별 무료 / 정밀 PRO", tierCls: "helper",
+          cat: "편집 자동화 · 컷분할", tier: "쇼츠·주제별 무료 / 정밀 PRO", tierCls: "helper",
           title: "🎬 자동 컷분할 (3가지 모드)",
-          desc: "스위치를 켜면 아래에 [쇼츠·주제별(무료)] · [큰 장면(PRO)] · [정밀 칼컷(PRO)] 3개 버튼이 펼쳐집니다. 다운로드 직후 장면 전환 프레임을 계산해 _scenes/ 폴더에 클립을 자동 분리합니다.",
-          steps: ["[자동 컷분할] 토글 ON → 3가지 분할 모드 중 선택", "쇼츠·주제별(무료): 자막 문맥+오디오·컷 스냅으로 완결 구간 자동 분할", "큰 장면 / 정밀 칼컷(PRO): 1프레임 단위 잔프레임(Bleed) 0% 칼컷"],
-          tip: "💡 지금 왼쪽 [자동 컷분할] 스위치를 눌러 3가지 모드 버튼이 펼쳐지는 것을 확인해 보세요!"
+          desc: "스위치를 켜면 [쇼츠·주제별(무료)] · [큰 장면(PRO)] · [정밀 칼컷(PRO)] 3개 버튼이 펼쳐집니다. 다운로드 직후 _scenes/ 폴더에 클립을 자동 분리합니다.",
+          steps: ["[자동 컷분할] 토글 ON → 3가지 분할 모드 선택", "쇼츠·주제별(무료): 자막 문맥+오디오·컷 스냅으로 완결 구간 자동 분할", "큰 장면 / 정밀 칼컷(PRO): 1프레임 단위 잔프레임(Bleed) 0% 칼컷"],
+          tip: "💡 왼쪽 [자동 컷분할] 스위치를 클릭하면 3가지 모드 버튼이 펼쳐집니다."
         },
         "dl-best": {
-          num: "UI #22", cat: "단일 영상 · 고속 저장", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "단일 영상 · 고속 저장", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "⬇ 최고화질 원본 저장 (8분할 + HLS 16병렬)",
-          desc: "현재 페이지의 메인 영상을 영상+소리 자동 병합 및 H.264 호환 MP4로 내 PC에 초고속 저장합니다. 최대 ~100MB/s 로컬 병렬 속도로 일반 웹 다운로더보다 6~10배 빠릅니다.",
-          steps: ["영상이 있는 페이지에서 [⬇ 최고화질 원본 저장] 클릭", "0→100% 단일 진행바로 실시간 속도·진행률 확인", "완료 시 [폴더 열기] 및 6종 무료 내보내기 즉시 사용"],
-          tip: "💡 저장 중 패널을 닫아도 백그라운드에서 안전하게 완료됩니다."
+          desc: "현재 페이지의 메인 영상을 영상+소리 병합 및 H.264 호환 MP4로 내 PC에 최대 ~100MB/s 속도로 초고속 저장합니다.",
+          steps: ["[⬇ 최고화질 원본 저장] 클릭", "0→100% 단일 진행바로 실시간 진행률 확인", "완료 시 폴더 열기 및 무료 6종 내보내기 즉시 사용"],
+          tip: "💡 저장 중 패널을 닫아도 백그라운드에서 중단 없이 완료됩니다."
         },
         "dl-clip": {
-          num: "UI #23", cat: "단일 영상 · 구간 트림", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "단일 영상 · 구간 트림", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "[구간] 캡컷식 구간 클립 트림",
-          desc: "1시간짜리 긴 영상 전체를 받을 필요 없이, 원하는 시작~종료 초 구간만 칼컷으로 잘라 저장해 시간과 용량을 90% 이상 절약합니다.",
-          steps: ["[구간] 버튼 클릭 → 타임라인 트림 바 펼침 (지금 눌러보세요!)", "양쪽 핸들을 드래그하거나 MM:SS 시간 직접 입력", "[▶ 구간 미리보기] 확인 후 [이 구간만 저장] 클릭"],
+          desc: "긴 영상 전체를 받지 않고 원하는 시작~종료 초 구간만 칼컷으로 잘라 저장해 시간과 용량을 90% 이상 절약합니다.",
+          steps: ["[구간] 클릭 → 타임라인 트림 바 펼침 (직접 눌러보세요)", "양쪽 핸들 드래그 또는 MM:SS 직접 입력", "[▶ 구간 미리보기] 확인 후 [이 구간만 저장] 클릭"],
           tip: "💡 URL별로 마지막 지정한 구간이 자동 기억되어 다시 열어도 이어서 작업할 수 있습니다."
         },
         "dl-ai": {
-          num: "UI #24", cat: "단일 영상 · AI 대본", tier: "Windows 헬퍼 · AI", tierCls: "helper",
+          cat: "단일 영상 · AI 대본", tier: "Windows 헬퍼 · AI", tierCls: "helper",
           title: "[AI대본] 3초 훅 분석 & 3종 대본 리라이팅",
-          desc: "영상의 자막을 자동 추출해 초반 3초 훅 구조를 분석하고, 정보형·반전형·스토리형 3가지 쇼츠/릴스 대본을 생성해 _AI대본.txt로 저장합니다.",
-          steps: ["[AI대본] 클릭 → 자막 자동 추출 및 훅 분석 진행", "완성된 3종 대본이 Liquid Glass 모달에 즉시 표시", "[대본 전체 복사] 또는 [파일 열기]로 바로 활용"],
-          tip: "💡 벤치마킹 영상의 구조만 뽑아 내 채널 스타일로 빠르게 리라이팅할 때 최고입니다."
+          desc: "영상 자막을 추출해 초반 3초 훅 구조를 분석하고, 정보형·반전형·스토리형 3가지 쇼츠/릴스 대본을 _AI대본.txt로 저장합니다.",
+          steps: ["[AI대본] 클릭 → 자막 추출 및 훅 분석 진행", "완성된 3종 대본이 모달에 즉시 표시", "[대본 전체 복사] 또는 [파일 열기]로 바로 활용"],
+          tip: "💡 벤치마킹 영상의 구조만 뽑아 빠르게 리라이팅할 때 유용합니다."
         },
         "dl-mp3": {
-          num: "UI #25", cat: "단일 영상 · 오디오", tier: "Windows 헬퍼 무료", tierCls: "helper",
-          title: "[MP3] 고음질 오디오만 즉시 추출",
-          desc: "영상 파일 없이 배경음악·인터뷰·강의 음성만 고음질 MP3 파일로 빠르게 추출해 저장합니다.",
-          steps: ["[MP3] 버튼 1클릭 → 오디오 스트림만 고속 추출", "지정된 저장 폴더에 .mp3 파일 자동 저장"],
-          tip: "💡 팟캐스트·BGM·강의 녹음본만 필요할 때 용량을 1/10로 줄여 저장할 수 있습니다."
+          cat: "단일 영상 · 오디오", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          title: "[MP3] 고음질 오디오만 추출",
+          desc: "영상 없이 배경음악·인터뷰·강의 음성만 고음질 MP3 파일로 빠르게 추출해 저장합니다.",
+          steps: ["[MP3] 1클릭 → 오디오 스트림만 고속 추출", "지정된 저장 폴더에 .mp3 자동 저장"],
+          tip: "💡 오디오 소스만 필요할 때 용량을 1/10로 줄여 저장할 수 있습니다."
         },
         "batch-card": {
-          num: "UI #26", cat: "일괄 저장 · Batch", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "일괄 저장 · Batch", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "스크롤 누적 일괄 저장 (전체 / 영상 / 사진)",
-          desc: "SNS 피드·갤러리·채널 목록에서 마우스 휠을 내리면 화면에 뜬 영상과 사진 썸네일이 자동으로 누적 감지됩니다. 개수(누적 전체/10개/20개)를 골라 한 번에 모두 저장합니다.",
-          steps: ["피드 페이지를 아래로 스크롤 → 누적 영상/사진 숫자가 실시간 증가", "우측 드롭다운에서 [누적 전체 (10개씩) / 상위 10개 / 상위 20개] 선택", "[전체] · [영상] · [사진] 버튼 클릭 → 백그라운드 순차 저장 & 실패 시 이어받기"],
-          tip: "💡 📌 창 고정을 켜둔 채로 스크롤하면 몇 개가 쌓였는지 실시간으로 보면서 일괄 저장할 수 있습니다."
+          desc: "피드·갤러리에서 휠을 내리면 영상과 사진 썸네일이 자동 누적 감지됩니다. 개수를 골라 한 번에 순차 저장하며 중단 시 실패 건만 이어받습니다.",
+          steps: ["피드를 아래로 스크롤 → 누적 영상/사진 개수 실시간 증가", "[누적 전체(10개씩) / 상위 10개 / 상위 20개] 선택", "[전체 · 영상 · 사진] 클릭 → 창 닫아도 백그라운드 진행"],
+          tip: "💡 📌 창 고정을 켜둔 채로 스크롤하면 누적 개수를 보면서 바로 일괄 저장할 수 있습니다."
         },
         "recent-jobs": {
-          num: "UI #27", cat: "완료 관리 · 6종 내보내기", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "완료 관리 · 6종 내보내기", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "최근 다운로드 & 무료 6종 내보내기 시트",
-          desc: "진행 중·완료된 모든 작업 목록이 표시됩니다. 완료된 카드를 누르면 [CapCut 바로 열기 · 폰 QR전송 · 스틸샷 4장 · MP3 · GIF 짤(8초) · 구글 드라이브 · 탐색기 보기] 6종 공유 시트가 열립니다.",
-          steps: ["완료된 작업 카드에서 [내보내기] 클릭", "CapCut으로 바로 편집하거나, 폰 카메라로 QR 스캔해 Wi-Fi 3초 직전송", "우측 🗑 아이콘으로 완료·취소된 기록 깔끔하게 비우기"],
-          tip: "💡 폰 QR전송은 외부 서버를 거치지 않고 100% 오프라인 QR + 로컬 Wi-Fi LAN으로 직송되며 30분 뒤 자동 만료됩니다."
+          desc: "완료된 카드를 누르면 [CapCut 바로 열기 · 폰 QR전송 · 스틸샷 4장 · MP3 · GIF 짤(8초) · 구글 드라이브 · 탐색기 보기] 공유 시트가 열립니다.",
+          steps: ["완료 카드에서 [내보내기] 클릭", "CapCut 바로 편집 또는 폰 카메라 QR 스캔으로 Wi-Fi 3초 직전송", "우측 🗑 아이콘으로 완료·취소 기록 비우기"],
+          tip: "💡 폰 QR전송은 외부 서버 전송 0%, 100% 오프라인 QR + 로컬 Wi-Fi 직송이며 30분 후 자동 만료됩니다."
         },
         "adv-streams": {
-          num: "UI #28", cat: "고급 기능 · 스트림", tier: "Windows 헬퍼 무료", tierCls: "helper",
-          title: "감지된 스트림 직접 선택 (고급)",
-          desc: "웹페이지 네트워크에서 감지된 개별 HLS(.m3u8)·MP4 미디어 스트림 목록을 직접 펼쳐 수동으로 골라 저장할 수 있는 전문가용 영역입니다.",
-          steps: ["[감지된 스트림 직접 선택] 줄을 클릭해 목록 펼치기", "원하는 해상도·스트림 항목을 직접 클릭해 저장", "우측 [비우기]로 이전 페이지 스트림 목록 초기화"],
+          cat: "고급 기능 · 스트림", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          title: "감지된 스트림 직접 선택",
+          desc: "웹페이지 네트워크에서 감지된 개별 HLS(.m3u8)·MP4 미디어 스트림 목록을 직접 펼쳐 수동 저장할 수 있습니다.",
+          steps: ["[감지된 스트림 직접 선택] 클릭해 목록 펼치기", "원하는 해상도·스트림을 직접 클릭해 저장", "[비우기]로 이전 페이지 스트림 목록 초기화"],
           tip: "💡 특수 웹 플레이어나 강의 임베디드 영상에서 개별 스트림을 직접 고를 때 유용합니다."
         },
         "cap-settings": {
-          num: "UI #29", cat: "캡처 스튜디오 · 설정", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "⚙ 캡처 스튜디오 설정 (4탭 커스터마이징)",
-          desc: "macOS 스타일 4탭 설정 모달에서 캡처의 모든 비주얼(테두리·그림자·SNS 그라데이션 배경 6종·URL/날짜 각인·스마트 PDF·OCR 번역·저장 폴더)을 실시간 미리보기로 설정합니다.",
-          steps: ["① 테두리·그림자: 획 두께·RGB·모서리 둥글기·그림자 실시간 조절", "② 배경·카드: 오로라·오션·민트·선셋·티타늄 6종 배경 + 여백 패딩", "③ 편집·동작: 인라인 툴바 ON/OFF, URL·날짜 자동 각인, 스마트 PDF, OCR 한국어 번역"],
-          tip: "💡 뉴스 기사나 코드 스니펫에 SNS 배경 + 테두리 + 그림자를 켜두면 별도 디자인 툴 없이 바로 인스타·블로그 카드가 완성됩니다!"
+          cat: "캡처 스튜디오 · 설정", tier: "확장 단독 무료", tierCls: "",
+          title: "⚙ 캡처 스튜디오 설정 (4탭)",
+          desc: "테두리·그림자, SNS 그라데이션 배경 6종, 인라인 편집 툴바 ON/OFF, URL·날짜 자동 각인, 스마트 PDF, OCR 한국어 번역, 저장 폴더를 실시간 미리보기로 설정합니다.",
+          steps: ["테두리·그림자: 획 두께·RGB·둥글기·그림자 실시간 조절", "배경·카드: 오로라·오션·민트·선셋·티타늄 6종 + 여백 패딩", "편집·동작: 툴바 표시, URL·날짜 각인, 스마트 PDF, OCR 번역"],
+          tip: "💡 SNS 배경 + 테두리 + 그림자를 켜두면 뉴스·코드 캡처가 바로 인스타·블로그 카드로 완성됩니다."
         },
         "cap-area": {
-          num: "UI #30", cat: "캡처 스튜디오 · 영역", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "✂ 영역 캡처 (호버 ○ 원형 / □ 사각 + Shift 1:1)",
-          desc: "버튼 위에 마우스를 올리면 원형(○)과 사각(□) 선택 캡슐이 열립니다. 드래그 중 Shift 키를 누르면 완벽한 1:1 정원·정사각형으로 고정됩니다.",
-          steps: ["[✂ 영역 캡처] 호버 → ○ 원형 또는 □ 사각 선택", "원하는 영역 드래그 (Shift 누르면 1:1 비율 고정)", "마우스를 떼면 인라인 편집 툴바가 즉시 표시됨"],
-          tip: "💡 원형 캡처는 바깥이 투명한 PNG로 저장되어 썸네일·프로필·강의 자료에 바로 얹기 좋습니다."
+          cat: "캡처 스튜디오 · 영역", tier: "확장 단독 무료", tierCls: "",
+          title: "✂ 영역 캡처 (○원형 / □사각 + Shift 1:1)",
+          desc: "버튼 위에 마우스를 올리면 원형(○)·사각(□) 선택 캡슐이 열립니다. 드래그 중 Shift를 누르면 1:1 정원·정사각형으로 고정됩니다.",
+          steps: ["[✂ 영역 캡처] 호버 → ○ 원형 또는 □ 사각 선택", "영역 드래그 (Shift 누르면 1:1 비율 고정)", "마우스를 떼면 인라인 편집 툴바 즉시 표시"],
+          tip: "💡 원형 캡처는 투명 배경 PNG로 저장되어 썸네일·강의 자료에 바로 얹기 좋습니다."
         },
         "cap-rec": {
-          num: "UI #31", cat: "캡처 스튜디오 · 녹화", tier: "Windows 헬퍼 무료", tierCls: "helper",
+          cat: "캡처 스튜디오 · 녹화", tier: "Windows 헬퍼 무료", tierCls: "helper",
           title: "● 화면 녹화 (음성 포함 60fps MP4)",
-          desc: "별도 무거운 녹화 프로그램 없이 원하는 화면 영역이나 전체 모니터를 워터마크·시간 제한 없이 60fps MP4로 녹화합니다.",
-          steps: ["[● 화면 녹화 (음성)] 클릭", "녹화할 화면·창·탭과 오디오 포함 여부 선택", "종료 시 H.264 MP4로 로컬 폴더에 자동 저장"],
+          desc: "별도 녹화 프로그램 없이 원하는 영역·화면을 워터마크와 시간 제한 없이 60fps H.264 MP4로 로컬 PC에 녹화합니다.",
+          steps: ["[● 화면 녹화 (음성)] 클릭", "녹화할 화면·창·탭과 오디오 포함 여부 선택", "종료 시 MP4로 자동 저장"],
           tip: "💡 튜토리얼·버그 리포트·강의 녹화에 최적화되어 있습니다."
         },
         "cap-png": {
-          num: "UI #32", cat: "캡처 스튜디오 · 풀페이지", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "전체페이지 PNG (스크롤 자동 캡처)",
-          desc: "긴 웹페이지의 맨 위부터 맨 아래까지 자동으로 스크롤하며 한 장의 선명한 PNG 이미지로 이어 붙여 저장합니다.",
-          steps: ["[전체페이지 PNG] 클릭 → 자동 스크롤 진행", "완료 후 원래 보고 있던 스크롤 위치로 자동 복원", "고해상도 전체 PNG 다운로드 완료"],
-          tip: "💡 캡처 도중 다른 탭으로 전환하면 오작동 방지를 위해 안전하게 자동 취소됩니다."
+          cat: "캡처 스튜디오 · 풀페이지", tier: "확장 단독 무료", tierCls: "",
+          title: "전체페이지 PNG",
+          desc: "긴 웹페이지를 맨 위부터 맨 아래까지 자동 스크롤하며 한 장의 고해상도 PNG로 이어 붙입니다.",
+          steps: ["[전체페이지 PNG] 클릭 → 자동 스크롤 진행", "완료 후 원래 스크롤 위치 자동 복원 및 PNG 저장"],
+          tip: "💡 캡처 중 탭을 전환하면 오작동 방지를 위해 안전하게 자동 취소됩니다."
         },
         "cap-pdf": {
-          num: "UI #33", cat: "캡처 스튜디오 · 스마트 PDF", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "캡처 스튜디오 · 스마트 PDF", tier: "확장 단독 무료", tierCls: "",
           title: "전체페이지 스마트 PDF (글자 안 잘림)",
-          desc: "긴 웹문서·영수증·리포트를 PDF로 저장할 때 빈 여백 줄을 자동 감지해 페이지 경계에서 문장이 반으로 잘리지 않게 깔끔하게 분할합니다.",
-          steps: ["[전체페이지 PDF] 클릭", "스마트 분할 알고리즘이 여백 기준으로 A4 페이지 자동 분할", "브라우저 다운로드 폴더에 즉시 PDF 저장"],
-          tip: "💡 GoFullPage 등 타사에서는 연 $12 유료인 스마트 PDF 분할을 100% 무료로 제공합니다."
+          desc: "긴 웹문서를 A4 PDF로 저장할 때 빈 여백 줄을 자동 감지해 문장이나 표가 페이지 경계에서 잘리지 않도록 지능적으로 분할합니다.",
+          steps: ["[전체페이지 PDF] 클릭", "빈 여백 기준 스마트 A4 분할 후 즉시 PDF 저장"],
+          tip: "💡 타사에서는 연 $12 유료인 스마트 PDF 분할을 100% 무료로 제공합니다."
         },
         "cap-delay": {
-          num: "UI #34", cat: "캡처 스튜디오 · 지연", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "⏱ 3초 지연 캡처 (드롭다운·호버 메뉴용)",
-          desc: "클릭 시 3초 카운트다운이 시작됩니다. 3초 안에 마우스를 올려야만 열리는 메뉴나 툴팁을 띄워두면 그 상태 그대로 정지해 캡처할 수 있습니다.",
-          steps: ["[⏱ 3초 지연 캡처] 클릭", "3초 동안 촬영할 드롭다운 메뉴나 호버 팝업 열기", "3초 후 화면이 고정되며 원하는 영역 드래그 캡처"],
-          tip: "💡 매뉴얼 작성이나 UI 디자인 레퍼런스 수집 시 필수 기능입니다."
+          cat: "캡처 스튜디오 · 지연", tier: "확장 단독 무료", tierCls: "",
+          title: "⏱ 3초 지연 캡처",
+          desc: "3초 카운트다운 동안 마우스를 올려야만 열리는 드롭다운 메뉴나 호버 툴팁을 띄워두면 그 상태 그대로 정지해 캡처합니다.",
+          steps: ["[⏱ 3초 지연 캡처] 클릭", "3초 안에 촬영할 메뉴·호버 팝업 열기", "3초 후 정지된 화면에서 영역 드래그 캡처"],
+          tip: "💡 매뉴얼 제작이나 UI 레퍼런스 수집 시 필수 기능입니다."
         },
         "cap-ocr": {
-          num: "UI #35", cat: "캡처 스튜디오 · OCR", tier: "AI · BYOK", tierCls: "helper",
-          title: "🔤 OCR 글자복사 (& 한국어 1클릭 번역)",
-          desc: "드래그 방지된 웹사이트, 이미지, 유튜브 영상 속 자막을 드래그하면 1초 만에 텍스트로 추출해 클립보드에 복사합니다.",
-          steps: ["[🔤 OCR 글자복사] 클릭 → 글자 영역 드래그", "한·영·중·일 텍스트 자동 인식 후 클립보드 즉시 복사", "⚙ 설정에서 [한국어 번역 포함]을 켜면 원문+번역문 동시 복사"],
-          tip: "💡 해외 레퍼런스(샤오홍슈·일본/영문 사이트) 번역할 때 타자 칠 필요 없이 1초 만에 끝납니다."
+          cat: "캡처 스튜디오 · OCR", tier: "AI · BYOK", tierCls: "helper",
+          title: "🔤 OCR 글자복사 (& 한국어 번역)",
+          desc: "드래그 방지된 사이트, 이미지, 영상 속 한·영·중·일 글자를 드래그 1번으로 텍스트 추출해 클립보드에 복사합니다.",
+          steps: ["[🔤 OCR 글자복사] 클릭 → 글자 영역 드래그", "텍스트 자동 인식 후 클립보드 즉시 복사", "⚙ 설정에서 [한국어 번역 포함] 켜면 원문+번역 동시 복사"],
+          tip: "💡 외국어 사이트나 이미지 텍스트를 타자 칠 필요 없이 1초 만에 번역·복사합니다."
         },
         "cap-toolbar": {
-          num: "UI #36", cat: "캡처 스튜디오 · 편집", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "인라인 편집 툴바 8종 (형광펜·블러·화살표·텍스트·자르기·핀고정)",
-          desc: "영역 캡처 직후 화면 위에 다크 글래스 편집 툴바가 떠서 별도 이미지 편집기 없이 3초 만에 주석을 달고 저장·복사할 수 있습니다.",
-          steps: ["형광펜(노랑/핑크/민트) · 블러(개인정보 가림) · 화살표 · T 텍스트(4색)로 강조", "✂ 자르기(Crop)로 재단 가능 (Ctrl+Z 시 원본 크기까지 100% 복구)", "📌 핀고정으로 화면 위 스티커 고정 또는 ✓ 저장/복사 완료"],
-          tip: "💡 바로 저장만 원한다면 [⚙ 설정 → 편집·동작]에서 '인라인 편집 툴바 표시'를 꺼둘 수 있습니다."
+          cat: "캡처 스튜디오 · 편집", tier: "확장 단독 무료", tierCls: "",
+          title: "인라인 편집 툴바 8종",
+          desc: "영역 캡처 직후 화면 위에 다크 글래스 편집 툴바가 떠서 형광펜(3색)·블러·화살표·텍스트(4색)·자르기·핀고정·저장/복사를 즉시 처리합니다.",
+          steps: ["형광펜·블러·화살표·T 텍스트로 즉시 주석 추가", "✂ 자르기(Crop) 후에도 Ctrl+Z로 원본 크기까지 복구", "📌 핀고정으로 화면 위 스티커 고정 또는 ✓ 저장/복사"],
+          tip: "💡 바로 저장만 원한다면 [⚙ 설정 → 편집·동작]에서 툴바 표시를 끌 수 있습니다."
         },
         "wid-clock": {
-          num: "UI #37", cat: "위젯 모드 · 시계/알람/타이머", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "시계 ▴ (아날로그/디지털) · 알람 · 타이머 3탭",
-          desc: "Apple StandBy 아날로그 시계와 디지털 잠금화면 시계를 [시계 ▴] 위쪽 24×24 초소형 캡슐에서 1클릭으로 전환하며, 옆 탭으로 알람·타이머를 바로 엽니다.",
-          steps: ["[시계 ▴] 클릭 → 버튼 위 초소형 아날로그/디지털 아이콘으로 스타일 전환", "[알람] 탭 → Liquid Glass 피커로 최대 5개 알람 등록", "[타이머] 탭 → 로렉스 베젤 60분 드래그 포모도로 타이머 실행"],
-          tip: "💡 위젯 모드 자체는 확장 단독(94KB)으로 헬퍼 없이도 100% 작동합니다."
+          cat: "위젯 모드 · 시계", tier: "확장 단독 무료", tierCls: "",
+          title: "시계 (`시계 ▴` 아날로그 / 디지털 전환)",
+          desc: "Apple StandBy 아날로그 시계와 디지털 잠금화면 시계를 [시계 ▴] 버튼 위쪽 초소형 캡슐에서 1클릭으로 전환합니다.",
+          steps: ["[시계 ▴] 클릭 → 버튼 위 아날로그/디지털 아이콘 선택", "옆 탭에서 [알람] · [타이머]로 즉시 전환"],
+          tip: "💡 위젯 모드는 헬퍼 없이 확장 단독(100KB)으로 100% 작동합니다."
         },
         "wid-alarm": {
-          num: "UI #37-B", cat: "위젯 모드 · 멀티 알람", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "🔔 최대 5개 멀티 알람 (Liquid Glass 피커 + 하프 멜로디)",
-          desc: "네이티브 시간 입력창 대신 Apple Liquid Glass 오전/오후 + 시/분 개별 드롭다운으로 깔끔하게 알람을 맞추며, +10분/+30분/+1시간 퀵 추가도 지원합니다.",
-          steps: ["오전/오후 · 시 · 분 선택 후 [+ 추가] (또는 +10분/+30분/+1시간 클릭)", "최대 5개까지 개별 ON/OFF 및 삭제 관리", "알람 시각이 되면 끄기 전까지 부드러운 크리스탈 하프 멜로디가 울림"],
-          tip: "💡 회의·업로드 예약·스트레칭 알람을 브라우저 안에서 한 번에 관리해 보세요."
+          cat: "위젯 모드 · 알람", tier: "확장 단독 무료", tierCls: "",
+          title: "🔔 최대 5개 멀티 알람 (Liquid Glass 피커)",
+          desc: "커스텀 Liquid Glass 오전/오후 + 시/분 드롭다운이나 +10분/+30분/+1시간 퀵 버튼으로 최대 5개 알람을 등록합니다.",
+          steps: ["오전/오후 · 시 · 분 선택 후 [+ 추가] (또는 퀵 버튼 클릭)", "최대 5개 개별 ON/OFF 및 삭제 관리", "지정 시각이 되면 끄기 전까지 부드러운 하프 멜로디 반복"],
+          tip: "💡 회의·업로드 예약·휴식 알람을 브라우저 안에서 깔끔하게 관리하세요."
         },
         "wid-timer": {
-          num: "UI #37-C", cat: "위젯 모드 · 타이머", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "위젯 모드 · 타이머", tier: "확장 단독 무료", tierCls: "",
           title: "⏱ 로렉스 베젤 60분 드래그 타이머",
-          desc: "시계 테두리 노브를 마우스로 돌려 1~60분을 설정하면 경쾌한 딸깍 사운드가 나며, 0.1초 글로우 링과 함께 포모도로 집중 타이머가 돌아갑니다.",
-          steps: ["원형 테두리 노브를 시계 방향으로 드래그해 분 설정", "[확정] 클릭 → 글로우 링 카운트다운 시작", "종료 시 맑은 차임벨 알림 (중간 [취소] 가능)"],
-          tip: "💡 25분 집중 + 5분 휴식 포모도로 루틴에 최적화되어 있습니다."
+          desc: "원형 테두리 노브를 시계처럼 돌려 1~60분을 맞추면 딸깍 사운드와 함께 설정되고, 0.1초 글로우 링 포모도로 타이머가 작동합니다.",
+          steps: ["원형 테두리 노브를 드래그해 분 설정", "[확정] 클릭 → 글로우 링 카운트다운 시작", "종료 시 맑은 차임벨 알림 (중간 [취소] 가능)"],
+          tip: "💡 25분 집중 포모도로 루틴에 최적화되어 있습니다."
         },
         "wid-cal": {
-          num: "UI #38", cat: "위젯 모드 · 달력", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "📅 미니 달력 타일",
-          desc: "시계 옆에 이번 달 달력이 항상 깔끔하게 표시되며, 오늘 날짜가 브랜드 블루 원형으로 강조됩니다.",
-          steps: ["일~토 한 달 일정을 작업 중 한눈에 확인", "5가지 테마·다크 모드와 자동 색상 조화"],
-          tip: "💡 일정 확인을 위해 매번 캘린더 탭을 왔다 갔다 할 필요가 없습니다."
+          cat: "위젯 모드 · 달력", tier: "확장 단독 무료", tierCls: "",
+          title: "📅 미니 달력",
+          desc: "시계 옆에 이번 달 달력이 항상 표시되며 오늘 날짜가 브랜드 블루 원형으로 강조됩니다.",
+          steps: ["작업 중 이번 달 요일과 날짜를 한눈에 확인", "5색 테마·다크 모드와 자동 조화"],
+          tip: "💡 날짜 확인을 위해 캘린더 탭을 열 필요가 없습니다."
         },
         "wid-memo": {
-          num: "UI #39", cat: "위젯 모드 · 메모 & 할일", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "📝 자동 저장 메모 · [+ 시간찍기] · 할일 체크리스트",
-          desc: "메모와 할일을 세그먼트 탭으로 전환하며, 모든 내용은 자동 저장됩니다. 영상을 보며 [+ 시간찍기]를 누르면 현재 재생 시간과 영상 링크가 메모에 1클릭 삽입됩니다.",
-          steps: ["[메모] 탭: 아이디어·대본 자유 입력 (자동 저장) + [+ 시간찍기] 1클릭", "[할일] 탭: 할 일 입력 후 Enter로 체크리스트 추가/완료", "우측 [비우기]로 현재 탭 내용 깔끔하게 초기화"],
-          tip: "💡 긴 영상에서 편집할 포인트 초(예: [01:24])를 메모해 둘 때 최고의 효율을 발휘합니다."
+          cat: "위젯 모드 · 메모 & 할일", tier: "확장 단독 무료", tierCls: "",
+          title: "📝 자동 저장 메모 · [+ 시간찍기] · 할일",
+          desc: "메모와 할일을 탭으로 전환하며 모든 내용은 자동 저장됩니다. [+ 시간찍기]를 누르면 현재 영상의 재생 시간과 링크가 1클릭 삽입됩니다.",
+          steps: ["[메모]: 아이디어·대본 자유 입력 + [+ 시간찍기] 1클릭", "[할일]: 할 일 입력 후 Enter로 체크리스트 추가/완료", "[비우기]: 현재 탭 내용 초기화"],
+          tip: "💡 긴 영상에서 편집 포인트 초(예: [01:24])를 기록할 때 매우 유용합니다."
         },
         "wid-share": {
-          num: "UI #40", cat: "위젯 모드 · 공유", tier: "확장 단독 100% 무료", tierCls: "",
+          cat: "위젯 모드 · 공유", tier: "확장 단독 무료", tierCls: "",
           title: "↗ iOS 스타일 공유 시트 (6종 내보내기)",
-          desc: "작성한 메모나 할일 체크리스트를 아이폰 스타일 공유 시트를 통해 6가지 방식으로 즉시 내보냅니다.",
-          steps: ["[공유하기] 클릭 → 6개 컬러 타일 공유 시트 열림", "복사 · 폰 QR전송 · TXT 저장 · 이메일 · 캘린더 · 마크다운 중 선택"],
-          tip: "💡 PC에서 정리한 장보기 목록·회의 메모를 [폰 QR전송]으로 3초 만에 스마트폰에 넘길 수 있습니다."
+          desc: "작성한 메모나 할일을 아이폰 스타일 공유 시트로 6가지 방식으로 즉시 내보냅니다.",
+          steps: ["[공유하기] 클릭 → 6종 컬러 타일 시트 열림", "복사 · 폰 QR전송 · TXT · 이메일 · 캘린더 · 마크다운 선택"],
+          tip: "💡 PC에서 적은 메모를 [폰 QR전송]으로 3초 만에 스마트폰으로 보낼 수 있습니다."
         },
         "minibar-all": {
-          num: "UI #41", cat: "미니바 · 초슬림 캡슐", tier: "확장 단독 + 헬퍼", tierCls: "",
-          title: "➖ 초슬림 일자 미니바 (8개 원클릭 아이콘)",
-          desc: "높이 46px의 일자 유리 캡슐 안에 드래그 핸들·원본저장·영역캡처(○/□ 호버)·화면녹화·위젯·핀·펼치기·닫기가 모두 들어가 화면 방해 없이 작업합니다.",
-          steps: ["상단 노란 [➖] 버튼으로 미니바 전환", "📷 카메라 호버로 원형/사각 캡처, ⬇ 파란 버튼으로 즉시 저장/취소", "[⤢] 버튼 클릭 시 원래 전체 패널로 복원"],
-          tip: "💡 듀얼 모니터가 아닌 노트북 단일 화면에서 특히 빛을 발하는 기능입니다."
+          cat: "미니바 · 초슬림 캡슐", tier: "확장 단독 + 헬퍼", tierCls: "",
+          title: "➖ 초슬림 일자 미니바",
+          desc: "높이 46px 일자 유리 캡슐 안에 드래그 핸들·원본저장·영역캡처(호버 ○/□)·화면녹화·위젯·핀·펼치기·닫기가 모두 들어 있습니다.",
+          steps: ["상단 노란 [➖] 버튼으로 미니바 전환", "📷 호버로 원형/사각 캡처, ⬇ 버튼으로 즉시 저장/취소", "[⤢] 버튼으로 원래 전체 패널 복원"],
+          tip: "💡 노트북 단일 화면에서 작업 공간을 넓게 쓰고 싶을 때 최고입니다."
         },
         "resize-grip": {
-          num: "UI #42", cat: "창 제어 · 리사이즈", tier: "확장 단독 100% 무료", tierCls: "",
-          title: "좌하단 대각선 그립 (가로·세로 자유 크기 조절)",
-          desc: "패널의 왼쪽 테두리, 하단 테두리, 좌하단 모서리 대각선 그립(///)을 드래그해 원하는 크기로 자유롭게 조절할 수 있으며, 218px 초컴팩트 높이까지 완벽 대응합니다.",
-          steps: ["좌하단 대각선 그립(///) 드래그 → 가로·세로 동시 조절", "조절한 크기는 모든 탭과 새 창에 자동 기억"],
-          tip: "💡 218px 높이까지 줄여도 다운로드·캡처·위젯 3모드 모두 글자 잘림 없이 깔끔하게 표시됩니다."
+          cat: "창 제어 · 리사이즈", tier: "확장 단독 무료", tierCls: "",
+          title: "좌하단 리사이즈 그립 (가로·세로 자유 크기 조절)",
+          desc: "패널의 왼쪽 테두리, 하단 테두리, 좌하단 대각선 그립(///)을 드래그해 원하는 크기로 조절하며 218px 초컴팩트 높이까지 완벽 대응합니다.",
+          steps: ["좌하단 대각선 그립 드래그 → 가로·세로 동시 조절", "조절한 크기는 모든 탭과 새 창에 자동 기억"],
+          tip: "💡 218px 높이에서도 다운로드·캡처·위젯 3모드 모두 글자 잘림 없이 표시됩니다."
         }
       };
 
@@ -1899,7 +1522,6 @@
           el.classList.toggle("hl-selected", el.dataset.help === key);
         });
 
-        document.getElementById("insNum").textContent = d.num;
         document.getElementById("insCat").textContent = d.cat;
         const tierEl = document.getElementById("insTier");
         tierEl.textContent = d.tier;
@@ -1910,10 +1532,9 @@
           .map((s, i) => `<div class="ins-step"><span class="ins-step-n">${i + 1}</span><div>${s}</div></div>`)
           .join("");
         document.getElementById("insTip").innerHTML = d.tip;
-        document.getElementById("insCounter").textContent = `가이드 ${currentKeyIdx + 1} / ${HELP_KEYS.length}`;
+        document.getElementById("insCounter").textContent = `${currentKeyIdx + 1} / ${HELP_KEYS.length}`;
       }
 
-      // Mode pill buttons above replica
       document.querySelectorAll("[data-pview]").forEach((btn) => {
         btn.addEventListener("click", () => {
           const m = btn.dataset.pview;
@@ -1925,7 +1546,6 @@
         });
       });
 
-      // Live interactive behaviors inside the replica panel!
       document.querySelectorAll("[data-ptint]").forEach((dot) => {
         dot.addEventListener("click", (e) => {
           e.stopPropagation();
@@ -1940,16 +1560,14 @@
       if (rBtnCap) {
         rBtnCap.addEventListener("click", (e) => {
           e.stopPropagation();
-          const next = views.capture.classList.contains("active") ? "download" : "capture";
-          switchPanelView(next);
+          switchPanelView(views.capture.classList.contains("active") ? "download" : "capture");
           showHelp("btn-cap");
         });
       }
       if (rBtnWid) {
         rBtnWid.addEventListener("click", (e) => {
           e.stopPropagation();
-          const next = views.widget.classList.contains("active") ? "download" : "widget";
-          switchPanelView(next);
+          switchPanelView(views.widget.classList.contains("active") ? "download" : "widget");
           showHelp("btn-wid");
         });
       }
@@ -1971,8 +1589,7 @@
       if (rBtnMin) {
         rBtnMin.addEventListener("click", (e) => {
           e.stopPropagation();
-          const next = views.minibar.classList.contains("active") ? "download" : "minibar";
-          switchPanelView(next);
+          switchPanelView(views.minibar.classList.contains("active") ? "download" : "minibar");
           showHelp("btn-min");
         });
       }
@@ -1993,30 +1610,13 @@
         });
       }
 
-      // Bind all clickable hotspots
       document.querySelectorAll("[data-help]").forEach((el) => {
         el.addEventListener("click", (e) => {
           e.stopPropagation();
           const k = el.dataset.help;
-          if (el.classList.contains("p-sw") && el !== rSwScene) {
-            el.classList.toggle("on");
-          }
+          if (el.classList.contains("p-sw") && el !== rSwScene) el.classList.toggle("on");
           showHelp(k);
         });
-      });
-
-      // Prev / Next inspector navigation
-      document.getElementById("btnPrevHelp").addEventListener("click", () => {
-        const nextIdx = (currentKeyIdx - 1 + HELP_KEYS.length) % HELP_KEYS.length;
-        const k = HELP_KEYS[nextIdx];
-        autoSwitchViewForKey(k);
-        showHelp(k);
-      });
-      document.getElementById("btnNextHelp").addEventListener("click", () => {
-        const nextIdx = (currentKeyIdx + 1) % HELP_KEYS.length;
-        const k = HELP_KEYS[nextIdx];
-        autoSwitchViewForKey(k);
-        showHelp(k);
       });
 
       function autoSwitchViewForKey(k) {
@@ -2026,7 +1626,17 @@
         else if (!k.startsWith("btn-") && k !== "tints" && k !== "resize-grip") switchPanelView("download");
       }
 
-      // Initial highlight
+      document.getElementById("btnPrevHelp").addEventListener("click", () => {
+        const k = HELP_KEYS[(currentKeyIdx - 1 + HELP_KEYS.length) % HELP_KEYS.length];
+        autoSwitchViewForKey(k);
+        showHelp(k);
+      });
+      document.getElementById("btnNextHelp").addEventListener("click", () => {
+        const k = HELP_KEYS[(currentKeyIdx + 1) % HELP_KEYS.length];
+        autoSwitchViewForKey(k);
+        showHelp(k);
+      });
+
       showHelp("btn-wid");
 
       // 4) Instant Guide Search
@@ -2039,7 +1649,7 @@
         const q = (searchInput.value || "").trim().toLowerCase();
         searchClear.classList.toggle("show", q.length > 0);
         if (!q) {
-          manualCards.forEach((c) => { c.classList.remove("search-hidden", "search-hit"); });
+          manualCards.forEach((c) => c.classList.remove("search-hidden", "search-hit"));
           searchStat.textContent = "";
           return;
         }
@@ -2052,18 +1662,13 @@
           if (ok) hits++;
         });
         searchStat.textContent = hits > 0
-          ? `🔍 "${searchInput.value.trim()}" 관련 매뉴얼 카드 ${hits}건을 찾았습니다.`
-          : `🔍 "${searchInput.value.trim()}"에 해당하는 항목이 없습니다. 다른 키워드(예: 위젯, 알람, 원형, 지우개, QR)를 입력해 보세요.`;
+          ? `🔍 "${searchInput.value.trim()}" 관련 안내 ${hits}건을 찾았습니다.`
+          : `🔍 "${searchInput.value.trim()}"에 해당하는 항목이 없습니다.`;
       }
 
       searchInput.addEventListener("input", runSearch);
-      searchClear.addEventListener("click", () => {
-        searchInput.value = "";
-        runSearch();
-        searchInput.focus();
-      });
+      searchClear.addEventListener("click", () => { searchInput.value = ""; runSearch(); searchInput.focus(); });
 
-      // 5) TOC Active Highlight on Click
       document.querySelectorAll(".toc-chip").forEach((chip) => {
         chip.addEventListener("click", () => {
           document.querySelectorAll(".toc-chip").forEach((c) => c.classList.toggle("active", c === chip));
