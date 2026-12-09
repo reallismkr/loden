@@ -634,6 +634,77 @@
     .dl-card li::before { content: "✓ "; color: var(--green); font-weight: 800; }
     .dl-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
 
+    /* === Accordion FAQ Section (Apple Liquid Glass) === */
+    .faq-cats {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 22px;
+    }
+    .faq-cat-btn {
+      padding: 7px 15px; border-radius: 999px; font-size: 13px; font-weight: 700;
+      background: var(--card-bg); border: 1px solid var(--card-border); color: var(--muted);
+      cursor: pointer; font-family: inherit; backdrop-filter: blur(14px);
+      transition: all 0.18s ease;
+    }
+    .faq-cat-btn:hover { background: var(--card-hover); color: var(--text); }
+    .faq-cat-btn.active {
+      background: var(--accent); color: #fff; border-color: transparent;
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
+    .faq-list {
+      max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 11px;
+    }
+    .faq-item {
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      border-radius: 18px; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow); overflow: hidden;
+      transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .faq-item.open {
+      background: var(--card-hover); border-color: var(--accent);
+      box-shadow: 0 12px 30px var(--accent-glow);
+    }
+    .faq-item.hidden { display: none; }
+    .faq-q {
+      width: 100%; border: none; background: transparent; color: var(--text);
+      padding: 18px 22px; text-align: left; cursor: pointer; font-family: inherit;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      font-size: 15.5px; font-weight: 800; line-height: 1.45; letter-spacing: -0.015em;
+    }
+    .faq-q-left { display: flex; align-items: center; gap: 11px; }
+    .faq-q-badge {
+      flex-shrink: 0; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+    }
+    .faq-chev {
+      flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+      background: rgba(127,127,127,0.10); border: 1px solid var(--card-border);
+      display: grid; place-items: center; color: var(--muted);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, color 0.2s ease;
+    }
+    .faq-item.open .faq-chev {
+      transform: rotate(180deg); background: var(--accent); color: #fff; border-color: transparent;
+    }
+    .faq-a-wrap {
+      display: grid; grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item.open .faq-a-wrap { grid-template-rows: 1fr; }
+    .faq-a-inner { overflow: hidden; }
+    .faq-a {
+      padding: 0 22px 19px 22px; font-size: 14px; color: var(--muted); line-height: 1.7;
+      border-top: 1px solid var(--card-border); padding-top: 14px;
+    }
+    .faq-a strong { color: var(--text); }
+    .faq-a a { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .faq-guide-banner {
+      max-width: 860px; margin: 24px auto 0;
+      background: linear-gradient(135deg, var(--accent-soft), var(--card-bg));
+      border: 1.5px solid var(--accent); border-radius: 22px; padding: 22px 26px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      backdrop-filter: blur(18px); box-shadow: var(--shadow);
+    }
+    .faq-guide-banner h3 { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+    .faq-guide-banner p { font-size: 13.5px; color: var(--muted); }
+
     footer { margin-top: 56px; padding: 30px 0 46px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
     .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
     .foot-links { display: flex; gap: 18px; }
@@ -661,7 +732,8 @@
       <div class="nav-links">
         <a href="#why">왜 OneClip인가</a>
         <a href="#features">11대 기능</a>
-        <a href="#security">철통보안</a>
+        <a href="./guide.html">사용기능법</a>
+        <a href="#faq">FAQ</a>
         <a href="#download">설치하기</a>
         <a href="./login.html" class="nav-login">Google 1초 로그인</a>
       </div>
@@ -682,6 +754,7 @@
       <div class="cta-row">
         <a href="./login.html" class="btn btn-primary">Google로 1초 시작하기 (무료)</a>
         <a href="#features" class="btn btn-glass">11대 기능 직접 체험</a>
+        <a href="./guide.html" class="btn btn-glass">📖 1~99 사용기능법 보기</a>
       </div>
     </header>
 
@@ -1183,10 +1256,136 @@
       </div>
     </section>
 
+    <!-- Accordion FAQ Section -->
+    <section id="faq">
+      <h2 class="sec-title">자주 묻는 질문 (FAQ)</h2>
+      <p class="sec-sub">설치부터 모드 전환, 무료 범위, 보안까지 궁금한 점을 클릭해 바로 확인하세요.</p>
+
+      <div class="faq-cats" role="tablist" aria-label="FAQ 카테고리">
+        <button class="faq-cat-btn active" type="button" data-faq-cat="all">전체 (10)</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="start">설치·용량</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="ui">모드·캡처·위젯</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="dl">다운로드·헬퍼</button>
+        <button class="faq-cat-btn" type="button" data-faq-cat="sec">보안·가격</button>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open" data-cat="start">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span class="faq-q-left"><span class="faq-q-badge">설치·용량</span><span>정말 설치 용량이 100KB 이하인가요? 크롬이 느려지지 않나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            네, 크롬 확장 프로그램 전체 패키지가 약 <strong>94~100KB</strong>(스마트폰 사진 1장의 1/30 크기)로 극한 경량화되어 있습니다. 무거운 외부 프레임워크나 광고 트래커를 일절 넣지 않았고, 필요한 순간에만 동작하므로 탭을 수십 개 띄워두어도 크롬 메모리 점유나 속도 저하가 거의 없습니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="ui">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">모드·위젯</span><span>다운로드 모드 · 캡처 모드 · 위젯 모드 · 미니바는 어떻게 전환하나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            패널 맨 위 툴바에서 <strong>📷 카메라 아이콘</strong>을 누르면 캡처 스튜디오로, <strong>⊞ 4칸 그리드 아이콘</strong>을 누르면 아이폰 스타일 위젯 모드로 즉시 전환됩니다. 활성화된 아이콘을 한 번 더 누르면 기본 다운로드 모드로 돌아옵니다. <strong>➖ 최소화</strong>를 누르면 초슬림 일자 미니바로 접히며, <strong>📌 핀</strong>을 켜면 웹페이지를 클릭해도 창이 닫히지 않고 항상 위에 떠 있습니다. → <a href="./guide.html#sec-topbar">실제 UI로 모드 전환 자세히 보기</a>
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="dl">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">다운로드·헬퍼</span><span>확장만 설치했을 때와 Windows 데스크탑 헬퍼를 함께 켰을 때 차이는?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            <strong>확장 단독(94KB)</strong>만으로도 원형/사각 캡처·인라인 편집·스마트 PDF·쿠키/전면광고 팝업 차단·1클릭 지우개(Zapper)·플로팅 위젯(시계·5개 알람·타이머·달력·메모/할일)이 100% 작동합니다.<br />
+            여기에 무료 <strong>Windows 데스크탑 헬퍼</strong>를 켜면 <strong>8분할 초고속 영상 저장(최대 ~100MB/s)·구간 트림·1프레임 자동 컷분할·60fps MP4 화면 녹화·캡컷 바로 열기·폰 LAN QR 3초 전송·AI 대본</strong>까지 11대 기능 전체가 열립니다. → <a href="./guide.html#sec-start">확장 단독 vs 헬퍼 비교표 보기</a>
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="sec">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">보안·가격</span><span>타사에서는 유료인 기능들이 정말 평생 무료인가요? 유료(PRO)는 뭔가요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            캡처·인라인 편집·스마트 PDF·쿠키/팝업 차단·요소 지우개·플로팅 위젯·화면 녹화·8분할 고속 저장·구간 트림·쇼츠 주제별 컷분할·폰 QR 전송·GIF/MP3 추출은 <strong>100% 사용자 PC 로컬에서 처리</strong>되어 서버 유지비가 0원이므로 평생 무료입니다. 클라우드 GPU 서버 비용이 실제로 발생하는 <strong>AI 글자·워터마크 대량 제거(PRO)</strong> 등 고부하 AI 기능만 선택적으로 크레딧을 사용합니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="ui">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">캡처·위젯</span><span>원형 캡처나 1:1 정사각형 캡처, 드롭다운 메뉴 캡처는 어떻게 하나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            캡처 모드의 <strong>[✂ 영역 캡처]</strong> 버튼(또는 미니바 카메라 아이콘) 위에 마우스를 올리면 <strong>○ 원형 / □ 사각</strong> 선택 캡슐이 펼쳐집니다. 드래그 중 키보드 <strong>Shift</strong>를 누르면 1:1 정원·정사각형으로 고정되고, 떼면 자유 비율로 돌아옵니다. 마우스를 올릴 때만 열리는 메뉴는 <strong>[⏱ 3초 지연 캡처]</strong>를 누르면 3초 뒤 화면을 그대로 포착합니다. → <a href="./guide.html#sec-capture">캡처 스튜디오 전체 가이드</a>
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="ui">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">모드·위젯</span><span>위젯 시계를 아날로그↔디지털로 바꾸거나, 알람을 여러 개 맞추는 방법은?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            위젯 모드 왼쪽 시계 카드 하단의 <strong>[시계 ▴]</strong> 버튼을 누르면 버튼 위쪽 중앙에 아날로그/디지털 초소형 전환 캡슐이 떠서 1클릭으로 스타일을 바꿀 수 있습니다. 옆의 <strong>[알람]</strong> 탭에서는 커스텀 Liquid Glass 피커로 오전/오후·시·분을 고르거나 <strong>+10분 / +30분 / +1시간</strong> 퀵 버튼으로 최대 5개까지 등록할 수 있습니다. → <a href="./guide.html#sec-widget">위젯 모드 완벽 가이드</a>
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="sec">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">보안</span><span>은행·홈택스·구글 계정·유튜브 스튜디오·넷플릭스에서도 안전한가요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            네. 국내 주요 은행·홈택스·구글/유튜브 스튜디오 및 넷플릭스·디즈니+·티빙·웨이브 등 <strong>66개 이상 보안·금융·DRM/OTT 도메인</strong>이 <code>manifest.json</code> 단계부터 원천 제외되어 있어, 해당 사이트에서는 확장 스크립트가 아예 실행되지 않습니다. 또한 일반 사이트에서도 원하면 <strong>[이 사이트 예외]</strong> 버튼으로 1클릭 차단 해제가 가능합니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="start">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">설치</span><span>Windows 헬퍼 실행 시 SmartScreen 파란 경고창이 뜨는데 괜찮나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            초기 독립 배포 버전은 유료 EV 코드서명 인증서 적용 전이라 Windows SmartScreen이 "인식할 수 없는 앱" 안내를 띄울 수 있습니다. 팝업에서 <strong>[추가 정보] → [실행]</strong>을 누르면 정상 실행되며, 헬퍼는 외부 인터넷 포트를 열지 않고 내 PC <strong>127.0.0.1 로컬 전용 + Host/Origin 이중 검증</strong>으로만 동작합니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="dl">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">다운로드</span><span>폰 QR 전송은 클라우드에 영상이 올라가나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            <strong>전혀 올라가지 않습니다.</strong> QR 코드 자체도 외부 API 없이 확장 내부 오프라인 인코더로 생성되며, PC와 스마트폰이 같은 Wi-Fi에 연결되어 있을 때 로컬 LAN으로 직접 전송됩니다. 임시 링크는 <strong>30분 후 자동 만료</strong>되어 보안과 프라이버시를 모두 지킵니다.
+          </div></div></div>
+        </div>
+
+        <div class="faq-item" data-cat="ui">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span class="faq-q-left"><span class="faq-q-badge">테마·동기화</span><span>5가지 테마·창 크기·위치·메모는 다른 탭이나 새 창을 열어도 유지되나요?</span></span>
+            <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
+            네! 선택한 5가지 유리 틴트·라이트/다크 모드·창 가로/세로 크기·위치·핀 고정·구간 트림·캡처 테두리/배경 설정·위젯 메모와 할일은 <strong>모든 탭과 새 창에 실시간 영구 동기화</strong>됩니다. ✕ 닫기를 눌러도 방금 작업하던 상태가 100% 그대로 보존됩니다.
+          </div></div></div>
+        </div>
+      </div>
+
+      <div class="faq-guide-banner">
+        <div>
+          <h3>버튼 하나하나, 단축키부터 숨은 꿀팁까지 1~99 전체 기능이 궁금하다면?</h3>
+          <p>실제 OneClip Studio UI 그대로 버튼·아이콘을 직접 클릭하며 배우는 완벽 사용기능법 페이지를 준비했습니다.</p>
+        </div>
+        <a href="./guide.html" class="btn btn-primary">📖 실제 UI로 보는 완벽 사용기능법 →</a>
+      </div>
+    </section>
+
     <footer>
       <div class="foot-inner">
         <div>© 2026 IOG Media Studio. 저작권자의 허락이 있는 콘텐츠 및 합법적 개인 편집 용도로만 사용해 주세요.</div>
         <div class="foot-links">
+          <a href="./guide.html">사용기능법 (1~99)</a>
           <a href="./login.html">로그인 / 무료 시작</a>
           <a href="./privacy.html">개인정보처리방침 (Privacy Policy)</a>
           <a href="mailto:contact@tolog.kr">문의: contact@tolog.kr</a>
@@ -1494,6 +1693,46 @@
       }
 
       setInterval(() => { if (!userPinned) activate((cur + 1) % DATA.length); }, 6000);
+
+      // 4) Accordion FAQ Toggle & Category Filter
+      const faqItems = Array.from(document.querySelectorAll("#faqList .faq-item"));
+      faqItems.forEach((item) => {
+        const btn = item.querySelector(".faq-q");
+        if (!btn) return;
+        btn.addEventListener("click", () => {
+          const isOpen = item.classList.contains("open");
+          faqItems.forEach((other) => {
+            other.classList.remove("open");
+            const ob = other.querySelector(".faq-q");
+            if (ob) ob.setAttribute("aria-expanded", "false");
+          });
+          if (!isOpen) {
+            item.classList.add("open");
+            btn.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-faq-cat]").forEach((catBtn) => {
+        catBtn.addEventListener("click", () => {
+          const cat = catBtn.dataset.faqCat;
+          document.querySelectorAll("[data-faq-cat]").forEach((b) => b.classList.toggle("active", b === catBtn));
+          let firstVisible = null;
+          faqItems.forEach((item) => {
+            const show = cat === "all" || item.dataset.cat === cat;
+            item.classList.toggle("hidden", !show);
+            item.classList.remove("open");
+            const ob = item.querySelector(".faq-q");
+            if (ob) ob.setAttribute("aria-expanded", "false");
+            if (show && !firstVisible) firstVisible = item;
+          });
+          if (firstVisible) {
+            firstVisible.classList.add("open");
+            const fb = firstVisible.querySelector(".faq-q");
+            if (fb) fb.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
     })();
   </script>
 </body>
