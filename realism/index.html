@@ -108,14 +108,61 @@
       padding: 6px 2px 18px; font-size: 13px; color: var(--steel);
     }
     .meta-bar b { color: var(--slate-deep); font-weight: 800; }
-    .mag-pill {
-      display: inline-flex; align-items: center; gap: 5px;
-      padding: 5px 13px; border-radius: 999px;
-      background: var(--surface); border: 1px solid var(--line-strong);
-      color: var(--slate); font-size: 12px; font-weight: 800;
-      transition: all 0.16s ease;
+
+    /* Integrated Realism Magazine Spotlight Banner */
+    .mag-banner {
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+      margin: 0 0 22px; padding: 16px 22px;
+      border-radius: 18px;
+      background: linear-gradient(125deg, #163022 0%, #1d3f2d 55%, #11241a 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 14px 30px -16px rgba(15, 23, 42, 0.45);
+      color: #f4f3ee;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, border-color 0.24s ease;
     }
-    .mag-pill:hover { background: var(--slate); border-color: var(--slate); color: #ffffff; }
+    .mag-banner:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 38px -14px rgba(15, 23, 42, 0.55);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+    .mag-banner-left {
+      display: flex; align-items: center; gap: 16px; min-width: 0;
+    }
+    .mag-banner-cover {
+      width: 54px; height: 72px; flex-shrink: 0;
+      border-radius: 6px; overflow: hidden;
+      box-shadow: 0 8px 18px -4px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(244, 243, 238, 0.24);
+      background: #0f2017;
+    }
+    .mag-banner-cover img { width: 100%; height: 100%; object-fit: cover; }
+    .mag-banner-info { min-width: 0; }
+    .mag-banner-kicker {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 10.5px; font-weight: 800; letter-spacing: 0.12em;
+      color: #f5d0d3; margin-bottom: 5px;
+    }
+    .mag-banner-badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      background: rgba(127, 29, 36, 0.95); color: #ffffff;
+      font-size: 10px; font-weight: 800; letter-spacing: 0.08em;
+    }
+    .mag-banner-title {
+      margin: 0 0 3px; font-size: 17px; font-weight: 900; color: #ffffff;
+      letter-spacing: -0.02em; line-height: 1.3;
+    }
+    .mag-banner-desc {
+      margin: 0; font-size: 13px; color: rgba(235, 241, 237, 0.82); line-height: 1.45;
+    }
+    .mag-banner-cta {
+      display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;
+      padding: 11px 18px; border-radius: 999px;
+      background: #ffffff; color: #163022;
+      font-size: 13px; font-weight: 800; white-space: nowrap;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .mag-banner:hover .mag-banner-cta { background: #f4f3ee; }
+    .mag-banner:hover .mag-banner-cta .arrow { transform: translateX(3px); }
+    .mag-banner-cta .arrow { transition: transform 0.2s ease; }
 
     /* 4-Col Precision Product Grid — Steel & Slate Inset Cards */
     .grid {
@@ -232,6 +279,10 @@
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .pbody { padding: 11px 6px 2px; }
       .ptitle { font-size: 13.5px; }
+      .mag-banner { flex-direction: column; align-items: stretch; gap: 14px; padding: 15px 16px; }
+      .mag-banner-cta { justify-content: center; width: 100%; }
+      .mag-banner-title { font-size: 15.5px; }
+      .mag-banner-desc { font-size: 12.5px; }
     }
   </style>
 </head>
@@ -259,9 +310,28 @@
   </section>
 
   <main class="container">
+    <a class="mag-banner" href="../mag/">
+      <div class="mag-banner-left">
+        <div class="mag-banner-cover">
+          <img src="../mag/vol01/assets/cover_vol01.jpg" alt="주간 REALISM MAGAZINE 표지" loading="lazy" />
+        </div>
+        <div class="mag-banner-info">
+          <div class="mag-banner-kicker">
+            <span class="mag-banner-badge">MEMBERS ONLY</span>
+            <span>WEEKLY DIGITAL MAGAZINE</span>
+          </div>
+          <h2 class="mag-banner-title">리얼리즘 매거진 (REALISM MAGAZINE)</h2>
+          <p class="mag-banner-desc">유튜브 멤버십 전용 · 주간 방산 · 무기 X-Ray · 19+ 금기 실록 혜택 안내</p>
+        </div>
+      </div>
+      <div class="mag-banner-cta">
+        <span>매거진 &amp; 혜택 보기</span>
+        <span class="arrow">→</span>
+      </div>
+    </a>
+
     <div class="meta-bar">
       <span>총 <b id="shownCnt">14</b>개 아이템 · 번호나 상품명으로 바로 찾아보세요</span>
-      <a class="mag-pill" href="../mag/">📖 주간 리얼리즘 매거진 →</a>
     </div>
     
     <div class="grid" id="grid">
