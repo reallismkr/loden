@@ -9,7 +9,7 @@
   <style>
     :root {
       --bg: #070b14;
-      --bg-card: rgba(255, 255, 255, 0.055);
+      --bg-card: rgba(255, 255, 255, 0.05);
       --bg-card-hover: rgba(255, 255, 255, 0.085);
       --border: rgba(255, 255, 255, 0.12);
       --text: #f8fafc;
@@ -31,24 +31,18 @@
       min-height: 100vh;
     }
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
 
     /* Nav */
     nav {
       position: sticky; top: 0; z-index: 50;
       backdrop-filter: blur(20px) saturate(160%);
       -webkit-backdrop-filter: blur(20px) saturate(160%);
-      background: rgba(7, 11, 20, 0.72);
+      background: rgba(7, 11, 20, 0.76);
       border-bottom: 1px solid var(--border);
     }
-    .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 64px;
-    }
-    .brand {
-      display: flex; align-items: center; gap: 10px;
-      font-weight: 800; font-size: 17px; letter-spacing: -0.02em;
-    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
     .brand-badge {
       width: 30px; height: 30px; border-radius: 9px;
       background: linear-gradient(135deg, #2563eb, #60a5fa);
@@ -59,23 +53,20 @@
     .nav-links a:hover { color: var(--text); }
 
     /* Hero */
-    .hero { text-align: center; padding: 84px 0 56px; }
+    .hero { text-align: center; padding: 78px 0 48px; }
     .pill {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 999px;
       background: rgba(59,130,246,0.14); border: 1px solid rgba(96,165,250,0.32);
-      color: #93c5fd; font-size: 13px; font-weight: 600; margin-bottom: 22px;
+      color: #93c5fd; font-size: 13px; font-weight: 600; margin-bottom: 20px;
     }
     .hero h1 {
       font-size: clamp(32px, 5vw, 52px); font-weight: 800;
-      letter-spacing: -0.03em; line-height: 1.18; margin-bottom: 18px;
+      letter-spacing: -0.03em; line-height: 1.18; margin-bottom: 16px;
       background: linear-gradient(180deg, #ffffff 30%, #cbd5e1 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero p {
-      max-width: 620px; margin: 0 auto 32px;
-      color: var(--muted); font-size: 16.5px;
-    }
+    .hero p { max-width: 630px; margin: 0 auto 30px; color: var(--muted); font-size: 16.5px; }
     .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -84,68 +75,322 @@
       cursor: pointer; border: 1px solid transparent;
     }
     .btn:hover { transform: translateY(-1px); }
-    .btn-primary {
-      background: linear-gradient(135deg, #2563eb, #3b82f6);
-      color: #fff; box-shadow: 0 8px 26px var(--accent-glow);
-    }
-    .btn-glass {
-      background: var(--bg-card); border-color: var(--border); color: var(--text);
-      backdrop-filter: blur(14px);
-    }
+    .btn-primary { background: linear-gradient(135deg, #2563eb, #3b82f6); color: #fff; box-shadow: 0 8px 26px var(--accent-glow); }
+    .btn-glass { background: var(--bg-card); border-color: var(--border); color: var(--text); backdrop-filter: blur(14px); }
     .btn-glass:hover { background: var(--bg-card-hover); }
 
     /* Trust Strip */
-    .trust-strip {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 12px; margin: 20px 0 64px;
-    }
+    .trust-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 16px 0 56px; }
     .trust-item {
       background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 16px 18px; text-align: center;
-      backdrop-filter: blur(16px);
+      border-radius: 16px; padding: 15px 16px; text-align: center; backdrop-filter: blur(16px);
     }
-    .trust-item strong { display: block; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .trust-item strong { display: block; font-size: 14.5px; margin-bottom: 3px; color: #fff; }
     .trust-item span { font-size: 12.5px; color: var(--muted); }
 
     /* Section */
     section { padding: 36px 0; }
-    .sec-title {
-      font-size: 26px; font-weight: 800; letter-spacing: -0.02em;
-      margin-bottom: 8px; text-align: center;
-    }
+    .sec-title { font-size: 28px; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 8px; text-align: center; }
     .sec-sub { color: var(--muted); text-align: center; font-size: 15px; margin-bottom: 32px; }
 
-    /* Feature Grid */
-    .grid-3 {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
+    /* Interactive Showcase (Hover / Click Live Stage) */
+    .showcase {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 20px;
+      align-items: stretch;
     }
-    .card {
+    @media (max-width: 880px) {
+      .showcase { grid-template-columns: 1fr; }
+    }
+    .feat-list { display: flex; flex-direction: column; gap: 10px; }
+    .feat-tab {
+      text-align: left; width: 100%;
       background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 20px; padding: 24px;
-      backdrop-filter: blur(18px);
-      transition: background 0.18s ease, border-color 0.18s ease;
+      border-radius: 16px; padding: 14px 16px; cursor: pointer;
+      transition: all 0.2s ease; color: var(--text);
+      display: flex; align-items: flex-start; gap: 12px;
+      font-family: inherit;
     }
-    .card:hover { background: var(--bg-card-hover); border-color: rgba(96,165,250,0.35); }
-    .card-ico {
-      width: 40px; height: 40px; border-radius: 12px;
-      background: rgba(59,130,246,0.16); border: 1px solid rgba(96,165,250,0.28);
-      display: grid; place-items: center; font-size: 19px; margin-bottom: 14px;
+    .feat-tab:hover { background: var(--bg-card-hover); border-color: rgba(96,165,250,0.35); }
+    .feat-tab.active {
+      background: linear-gradient(135deg, rgba(37,99,235,0.22), rgba(59,130,246,0.08));
+      border-color: rgba(96,165,250,0.7);
+      box-shadow: 0 8px 24px rgba(37,99,235,0.22);
     }
-    .card h3 { font-size: 16.5px; font-weight: 700; margin-bottom: 6px; }
-    .card p { font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+    .feat-ico {
+      width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+      display: grid; place-items: center; font-size: 17px;
+    }
+    .feat-tab.active .feat-ico { background: rgba(59,130,246,0.28); border-color: rgba(147,197,253,0.5); }
+    .feat-meta h3 { font-size: 14.5px; font-weight: 700; margin-bottom: 2px; display: flex; align-items: center; gap: 6px; }
+    .feat-meta p { font-size: 12.5px; color: var(--muted); line-height: 1.4; }
     .badge-soon {
-      display: inline-block; font-size: 11px; font-weight: 700;
-      padding: 2px 8px; border-radius: 999px; margin-left: 6px;
-      background: rgba(167,139,250,0.18); color: #c4b5fd; border: 1px solid rgba(167,139,250,0.35);
-      vertical-align: middle;
+      font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+      background: rgba(167,139,250,0.2); color: #c4b5fd; border: 1px solid rgba(167,139,250,0.4);
+    }
+
+    /* Right Preview Stage */
+    .stage-wrap {
+      background: linear-gradient(180deg, rgba(15,23,42,0.88), rgba(9,14,26,0.94));
+      border: 1px solid rgba(96,165,250,0.28);
+      border-radius: 24px; padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+      position: relative; overflow: hidden;
+    }
+    .stage-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: 14px;
+    }
+    .stage-dots { display: flex; gap: 6px; }
+    .stage-dots span { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.16); }
+    .stage-dots span:nth-child(1) { background: #ef4444; }
+    .stage-dots span:nth-child(2) { background: #f59e0b; }
+    .stage-dots span:nth-child(3) { background: #22c55e; }
+    .stage-pill {
+      font-size: 11.5px; font-weight: 700; color: #93c5fd;
+      background: rgba(59,130,246,0.16); border: 1px solid rgba(96,165,250,0.3);
+      padding: 4px 11px; border-radius: 999px;
+    }
+
+    .demo-viewport {
+      position: relative; height: 300px; border-radius: 16px;
+      background: radial-gradient(circle at 50% 25%, rgba(30,41,59,0.9), rgba(7,11,20,0.98));
+      border: 1px solid rgba(255,255,255,0.1);
+      overflow: hidden; margin-bottom: 18px;
+    }
+    .demo-scene {
+      position: absolute; inset: 0; padding: 20px;
+      display: none; align-items: center; justify-content: center;
+      animation: fadeIn 0.25s ease;
+    }
+    .demo-scene.active { display: flex; }
+    @keyframes fadeIn { from { opacity: 0; transform: scale(0.985); } to { opacity: 1; transform: scale(1); } }
+
+    .stage-info h4 { font-size: 18px; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.02em; }
+    .stage-info .desc { font-size: 13.5px; color: #cbd5e1; margin-bottom: 14px; }
+    .steps-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 600px) { .steps-row { grid-template-columns: 1fr; } }
+    .step-chip {
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 12px; padding: 10px 11px; font-size: 12px; color: #e2e8f0;
+    }
+    .step-chip b { display: block; color: #60a5fa; font-size: 11px; margin-bottom: 2px; }
+
+    /* === DEMO 1: Circle / Rect Capture === */
+    .d1-canvas {
+      width: 100%; height: 100%; position: relative; border-radius: 12px;
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      overflow: hidden;
+    }
+    .d1-bg-grid {
+      position: absolute; inset: 0; opacity: 0.22;
+      background-image: radial-gradient(#94a3b8 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    .d1-subject {
+      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      width: 140px; height: 140px; border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      display: grid; place-items: center; font-size: 48px;
+      box-shadow: 0 0 0 0 rgba(59,130,246,0);
+      animation: d1Capture 4s infinite ease-in-out;
+    }
+    .d1-ring {
+      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      border: 2.5px dashed #60a5fa; border-radius: 50%;
+      width: 158px; height: 158px;
+      box-shadow: 0 0 28px rgba(59,130,246,0.45);
+      animation: d1Ring 4s infinite ease-in-out;
+    }
+    .d1-badge {
+      position: absolute; top: 14px; left: 14px;
+      background: rgba(15,23,42,0.85); border: 1px solid rgba(96,165,250,0.5);
+      padding: 5px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700; color: #93c5fd;
+    }
+    .d1-toolbar {
+      position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+      display: flex; gap: 6px; padding: 6px 10px; border-radius: 999px;
+      background: rgba(15,23,42,0.9); border: 1px solid rgba(255,255,255,0.16);
+      font-size: 11px; color: #f8fafc; white-space: nowrap;
+      animation: d1Bar 4s infinite ease-in-out;
+    }
+    .d1-toolbar span { padding: 3px 8px; border-radius: 999px; background: rgba(255,255,255,0.08); }
+    .d1-toolbar .hl { background: #2563eb; font-weight: 700; }
+    @keyframes d1Ring {
+      0%, 15% { width: 40px; height: 28px; border-radius: 10px; opacity: 0.4; }
+      35%, 80% { width: 158px; height: 158px; border-radius: 50%; opacity: 1; }
+      100% { width: 158px; height: 158px; border-radius: 50%; opacity: 0.4; }
+    }
+    @keyframes d1Capture {
+      0%, 40% { box-shadow: 0 0 0 0 rgba(255,255,255,0); }
+      50%, 82% { box-shadow: 0 0 0 4px #ffffff, 0 14px 30px rgba(0,0,0,0.65); }
+      100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); }
+    }
+    @keyframes d1Bar {
+      0%, 42% { opacity: 0; transform: translate(-50%, 10px); }
+      52%, 85% { opacity: 1; transform: translate(-50%, 0); }
+      100% { opacity: 0; transform: translate(-50%, 10px); }
+    }
+
+    /* === DEMO 2: Ad Popup Guard === */
+    .d2-page {
+      width: 90%; height: 88%; border-radius: 12px; background: #0f172a;
+      border: 1px solid rgba(255,255,255,0.12); padding: 18px; position: relative; overflow: hidden;
+    }
+    .d2-line { height: 10px; border-radius: 6px; background: rgba(255,255,255,0.12); margin-bottom: 10px; }
+    .d2-line.w60 { width: 60%; height: 14px; background: rgba(255,255,255,0.24); }
+    .d2-line.w85 { width: 85%; }
+    .d2-ad {
+      position: absolute; inset: 16px; border-radius: 12px;
+      background: rgba(239,68,68,0.18); border: 1.5px solid rgba(248,113,113,0.65);
+      backdrop-filter: blur(8px);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+      animation: d2Block 3.8s infinite ease-in-out;
+    }
+    .d2-ad strong { color: #fca5a5; font-size: 14px; }
+    .d2-ad span { font-size: 11.5px; color: #fecaca; }
+    .d2-shield {
+      position: absolute; right: 16px; bottom: 14px;
+      background: rgba(16,185,129,0.2); border: 1px solid rgba(52,211,153,0.6);
+      color: #6ee7b7; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+      animation: d2Shield 3.8s infinite ease-in-out;
+    }
+    @keyframes d2Block {
+      0%, 28% { opacity: 1; transform: scale(1); }
+      38%, 88% { opacity: 0; transform: scale(0.86); pointer-events: none; }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes d2Shield {
+      0%, 26% { opacity: 0.35; transform: scale(0.95); }
+      38%, 88% { opacity: 1; transform: scale(1.04); }
+      100% { opacity: 0.35; transform: scale(0.95); }
+    }
+
+    /* === DEMO 3: Floating Widget === */
+    .d3-panel {
+      width: 290px; border-radius: 18px; padding: 14px;
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+      backdrop-filter: blur(18px); box-shadow: 0 14px 36px rgba(0,0,0,0.45);
+    }
+    .d3-top { display: flex; gap: 10px; margin-bottom: 10px; }
+    .d3-clock {
+      width: 82px; height: 82px; border-radius: 16px; background: rgba(15,23,42,0.8);
+      border: 1px solid rgba(255,255,255,0.14); position: relative; flex-shrink: 0;
+    }
+    .d3-hand-h { position: absolute; left: 50%; top: 22px; width: 2.5px; height: 19px; background: #fff; transform-origin: bottom center; transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
+    .d3-hand-s { position: absolute; left: 50%; top: 14px; width: 1.5px; height: 27px; background: #3b82f6; transform-origin: bottom center; animation: spinSec 6s linear infinite; }
+    @keyframes spinSec { from { transform: translateX(-50%) rotate(0deg); } to { transform: translateX(-50%) rotate(360deg); } }
+    .d3-timer {
+      flex: 1; border-radius: 16px; background: rgba(15,23,42,0.8);
+      border: 1px solid rgba(255,255,255,0.14); display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+    }
+    .d3-timer strong { font-size: 20px; font-variant-numeric: tabular-nums; color: #60a5fa; }
+    .d3-timer span { font-size: 10.5px; color: var(--muted); }
+    .d3-memo {
+      border-radius: 12px; background: rgba(15,23,42,0.75); border: 1px solid rgba(255,255,255,0.1);
+      padding: 10px; font-size: 11.5px; color: #e2e8f0;
+    }
+    .d3-ts {
+      display: inline-block; background: rgba(59,130,246,0.22); color: #93c5fd;
+      padding: 1px 6px; border-radius: 6px; font-weight: 700; margin-right: 4px;
+      animation: d3Pulse 2.8s infinite;
+    }
+    @keyframes d3Pulse { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; background: rgba(59,130,246,0.45); } }
+
+    /* === DEMO 4: 8-Thread Local Download === */
+    .d4-box { width: 88%; }
+    .d4-head { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 700; margin-bottom: 10px; }
+    .d4-speed { color: #34d399; }
+    .d4-lanes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 14px; }
+    .d4-lane { height: 10px; border-radius: 999px; background: rgba(255,255,255,0.1); overflow: hidden; }
+    .d4-lane i { display: block; height: 100%; background: linear-gradient(90deg, #2563eb, #38bdf8); animation: d4Fill 2.8s infinite ease-in-out; }
+    .d4-lane:nth-child(2n) i { animation-delay: 0.25s; }
+    .d4-lane:nth-child(3n) i { animation-delay: 0.45s; }
+    @keyframes d4Fill { 0% { width: 12%; } 75%, 95% { width: 100%; } 100% { width: 12%; } }
+    .d4-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .d4-tags span {
+      font-size: 11px; padding: 4px 9px; border-radius: 999px;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); color: #cbd5e1;
+    }
+
+    /* === DEMO 5: 1-Frame Scene Cut & QR === */
+    .d5-wrap { width: 90%; display: flex; flex-direction: column; gap: 14px; }
+    .d5-clips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .d5-clip {
+      border-radius: 12px; padding: 12px 10px; text-align: center;
+      background: rgba(59,130,246,0.14); border: 1px solid rgba(96,165,250,0.35);
+      animation: d5Pop 3.4s infinite ease-in-out;
+    }
+    .d5-clip:nth-child(2) { animation-delay: 0.35s; }
+    .d5-clip:nth-child(3) { animation-delay: 0.7s; }
+    .d5-clip strong { display: block; font-size: 12.5px; color: #fff; }
+    .d5-clip span { font-size: 11px; color: #93c5fd; }
+    @keyframes d5Pop { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); border-color: #60a5fa; } }
+    .d5-qr-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 10px 14px; border-radius: 14px; background: rgba(16,185,129,0.12);
+      border: 1px solid rgba(52,211,153,0.35); font-size: 12px; color: #a7f3d0;
+    }
+
+    /* === DEMO 6: Real Before/After Video Comparison === */
+    .d6-frame {
+      width: 96%; height: 92%; border-radius: 14px; position: relative; overflow: hidden;
+      background: #0b1120; border: 1px solid rgba(167,139,250,0.45);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .d6-vid {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      pointer-events: none;
+    }
+    .d6-after-wrap {
+      position: absolute; inset: 0; overflow: hidden;
+      clip-path: inset(0 0 0 var(--split, 50%));
+    }
+    .d6-frame.auto-scan .d6-after-wrap {
+      animation: d6Wipe 4.6s infinite ease-in-out;
+    }
+    .d6-frame.auto-scan .d6-beam {
+      animation: d6Beam 4.6s infinite ease-in-out;
+    }
+    .d6-tag {
+      position: absolute; top: 10px; z-index: 4;
+      font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
+    .d6-tag.before { left: 10px; background: rgba(239,68,68,0.75); color: #fff; }
+    .d6-tag.after { right: 10px; background: rgba(139,92,246,0.85); color: #fff; }
+    .d6-beam {
+      position: absolute; top: 0; bottom: 0; width: 3px; left: var(--split, 50%); z-index: 5;
+      background: linear-gradient(180deg, #c4b5fd, #38bdf8, #c4b5fd);
+      box-shadow: 0 0 18px 4px rgba(167,139,250,0.8);
+      pointer-events: none;
+    }
+    .d6-range {
+      position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6;
+    }
+    .d6-hint {
+      position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); z-index: 5;
+      font-size: 10.5px; font-weight: 700; color: #e2e8f0;
+      background: rgba(15,23,42,0.75); border: 1px solid rgba(255,255,255,0.16);
+      padding: 2px 10px; border-radius: 999px; pointer-events: none; white-space: nowrap;
+    }
+    @keyframes d6Wipe {
+      0%, 10% { clip-path: inset(0 0 0 92%); }
+      48%, 62% { clip-path: inset(0 0 0 8%); }
+      100% { clip-path: inset(0 0 0 92%); }
+    }
+    @keyframes d6Beam {
+      0%, 10% { left: 92%; }
+      48%, 62% { left: 8%; }
+      100% { left: 92%; }
     }
 
     /* Download Split */
-    .dl-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 18px;
-    }
+    .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
     .dl-card {
       background: var(--bg-card); border: 1px solid var(--border);
       border-radius: 22px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
@@ -154,10 +399,7 @@
       border-color: rgba(96,165,250,0.45);
       background: linear-gradient(180deg, rgba(37,99,235,0.14), rgba(255,255,255,0.04));
     }
-    .dl-tag {
-      display: inline-block; font-size: 12px; font-weight: 700; color: #93c5fd;
-      margin-bottom: 8px;
-    }
+    .dl-tag { display: inline-block; font-size: 12px; font-weight: 700; color: #93c5fd; margin-bottom: 8px; }
     .dl-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
     .dl-card ul { list-style: none; margin: 14px 0 22px; font-size: 13.5px; color: #cbd5e1; }
     .dl-card li { padding: 4px 0; }
@@ -165,14 +407,8 @@
     .dl-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
 
     /* Footer */
-    footer {
-      margin-top: 64px; padding: 32px 0 48px;
-      border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 13px;
-    }
-    .foot-inner {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
-    }
+    footer { margin-top: 64px; padding: 32px 0 48px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+    .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
     .foot-links { display: flex; gap: 18px; }
     .foot-links a:hover { color: var(--text); text-decoration: underline; }
   </style>
@@ -185,7 +421,7 @@
         <span>OneClip Studio</span>
       </a>
       <div class="nav-links">
-        <a href="#features">핵심 기능</a>
+        <a href="#features">기능 라이브 체험</a>
         <a href="#download">설치하기</a>
         <a href="./privacy.html">개인정보처리방침</a>
       </div>
@@ -202,62 +438,169 @@
       </p>
       <div class="cta-row">
         <a href="#download" class="btn btn-primary">무료로 시작하기</a>
-        <a href="#features" class="btn btn-glass">기능 살펴보기</a>
+        <a href="#features" class="btn btn-glass">기능 미리보기</a>
       </div>
     </header>
 
     <div class="trust-strip">
-      <div class="trust-item">
-        <strong>광고 0% (Zero Ads)</strong>
-        <span>무료 버전에도 배너·팝업 광고 없음</span>
-      </div>
-      <div class="trust-item">
-        <strong>100% 로컬 프라이버시</strong>
-        <span>쿠키 수집 없음 · 외부 서버 전송 0%</span>
-      </div>
-      <div class="trust-item">
-        <strong>OTT·금융 68개 자동 보호</strong>
-        <span>DRM 보호 사이트 및 은행·인증 자동 제외</span>
-      </div>
-      <div class="trust-item">
-        <strong>로컬 보안 강화</strong>
-        <span>127.0.0.1 전용 통신 · Origin 엄격 검증</span>
-      </div>
+      <div class="trust-item"><strong>광고 0% (Zero Ads)</strong><span>무료 버전에도 배너·팝업 광고 없음</span></div>
+      <div class="trust-item"><strong>100% 로컬 프라이버시</strong><span>쿠키 수집 없음 · 외부 서버 전송 0%</span></div>
+      <div class="trust-item"><strong>OTT·금융 68개 자동 보호</strong><span>DRM 보호 사이트 및 은행·인증 자동 제외</span></div>
+      <div class="trust-item"><strong>로컬 보안 강화</strong><span>127.0.0.1 전용 통신 · Origin 엄격 검증</span></div>
     </div>
 
     <section id="features">
-      <h2 class="sec-title">브라우저 작업 속도를 바꾸는 6가지 핵심 기능</h2>
-      <p class="sec-sub">확장 단독으로도 즉시 작동하며, 무료 데스크탑 헬퍼를 켜면 고속 로컬 엔진이 자동 연결됩니다.</p>
-      <div class="grid-3">
-        <div class="card">
-          <div class="card-ico">✂️</div>
-          <h3>원형·사각 영역 캡처 &amp; 인라인 편집</h3>
-          <p>Shift 키로 실시간 1:1 정원·정사각형 전환, 투명 배경 원형 PNG, 테두리·그림자·화살표·모자이크까지 즉시 편집합니다.</p>
+      <h2 class="sec-title">마우스를 올려 작동 화면을 바로 확인하세요</h2>
+      <p class="sec-sub">각 기능에 마우스를 올리거나 클릭하면 실제 사용 방법과 작동 효과가 오른쪽 화면에서 바로 재생됩니다.</p>
+
+      <div class="showcase">
+        <div class="feat-list" id="featList">
+          <button class="feat-tab active" data-feat="0" type="button">
+            <span class="feat-ico">✂️</span>
+            <div class="feat-meta">
+              <h3>원형·사각 영역 캡처 &amp; 인라인 편집</h3>
+              <p>Shift 1:1 정원 스냅 · 투명 PNG · 테두리/그림자 즉시 적용</p>
+            </div>
+          </button>
+          <button class="feat-tab" data-feat="1" type="button">
+            <span class="feat-ico">🛡️</span>
+            <div class="feat-meta">
+              <h3>스마트 전면 광고 팝업 차단</h3>
+              <p>기사 덮는 전면 광고 모달 제거 · 스크롤 잠금 즉시 해제</p>
+            </div>
+          </button>
+          <button class="feat-tab" data-feat="2" type="button">
+            <span class="feat-ico">🕰️</span>
+            <div class="feat-meta">
+              <h3>초슬림 플로팅 위젯 &amp; 타임스탬프 메모</h3>
+              <p>아날로그 시계 · 포모도로 타이머 · 영상 재생시간 1클릭 기록</p>
+            </div>
+          </button>
+          <button class="feat-tab" data-feat="3" type="button">
+            <span class="feat-ico">⚡</span>
+            <div class="feat-meta">
+              <h3>8분할 로컬 고속 저장 &amp; 구간 클립</h3>
+              <p>100% PC 로컬 병렬 저장 · 편집기 호환 H.264 자동 변환</p>
+            </div>
+          </button>
+          <button class="feat-tab" data-feat="4" type="button">
+            <span class="feat-ico">🎬</span>
+            <div class="feat-meta">
+              <h3>1프레임 자동 컷분할 &amp; QR 3초 전송</h3>
+              <p>잔프레임 0% 칼컷 클립 분리 · 같은 Wi-Fi 폰으로 즉시 전송</p>
+            </div>
+          </button>
+          <button class="feat-tab" data-feat="5" type="button">
+            <span class="feat-ico">✨</span>
+            <div class="feat-meta">
+              <h3>AI 글자·워터마크 제거 <span class="badge-soon">Coming Soon</span></h3>
+              <p>한·중·일·영 모든 언어 자막 &amp; 움직이는 로고 자동 복원</p>
+            </div>
+          </button>
         </div>
-        <div class="card">
-          <div class="card-ico">🛡️</div>
-          <h3>스마트 전면 광고 팝업 차단</h3>
-          <p>뉴스·블로그 기사를 덮는 전면 광고 모달과 스크롤 잠금을 자동 해제하고, 악성 새 탭 팝업을 원천 차단합니다.</p>
-        </div>
-        <div class="card">
-          <div class="card-ico">🕰️</div>
-          <h3>초슬림 플로팅 위젯 &amp; 타임스탬프 메모</h3>
-          <p>아날로그/디지털 시계, 포모도로 타이머, 영상 재생 시간 1클릭 타임스탬프 메모와 할 일 목록을 화면 구석에 고정합니다.</p>
-        </div>
-        <div class="card">
-          <div class="card-ico">⚡</div>
-          <h3>8분할 로컬 고속 저장 &amp; 구간 클립</h3>
-          <p>데스크탑 헬퍼 연동 시 100% PC 로컬 병렬 처리로 빠르게 저장하고, 편집기 호환 MP4(H.264/AAC)로 자동 변환합니다.</p>
-        </div>
-        <div class="card">
-          <div class="card-ico">🎬</div>
-          <h3>1프레임 단위 자동 컷분할 &amp; QR 전송</h3>
-          <p>장면 전환을 정밀 분석해 잔프레임 없이 클립을 자동 분리하고, 같은 Wi-Fi 스마트폰으로 3초 만에 직접 전송합니다.</p>
-        </div>
-        <div class="card">
-          <div class="card-ico">✨</div>
-          <h3>AI 글자·워터마크 제거 <span class="badge-soon">Coming Soon</span></h3>
-          <p>움직이는 워터마크·로고·번인 자막을 클라우드 GPU로 깔끔하게 복원하는 PRO 기능을 곧 무료 1회 체험과 함께 오픈합니다.</p>
+
+        <div class="stage-wrap">
+          <div class="stage-top">
+            <div class="stage-dots"><span></span><span></span><span></span></div>
+            <span class="stage-pill" id="stagePill">LIVE DEMO · 확장 단독 100% 작동</span>
+          </div>
+
+          <div class="demo-viewport">
+            <!-- Scene 0: Capture -->
+            <div class="demo-scene active" data-scene="0">
+              <div class="d1-canvas">
+                <div class="d1-bg-grid"></div>
+                <div class="d1-badge">Shift 누르면 1:1 정원 스냅 ○</div>
+                <div class="d1-subject">🎨</div>
+                <div class="d1-ring"></div>
+                <div class="d1-toolbar">
+                  <span>○ 원형</span><span>테두리 4px</span><span>그림자 ON</span><span class="hl">투명 PNG 복사</span>
+                </div>
+              </div>
+            </div>
+            <!-- Scene 1: Ad Guard -->
+            <div class="demo-scene" data-scene="1">
+              <div class="d2-page">
+                <div class="d2-line w60"></div>
+                <div class="d2-line w85"></div>
+                <div class="d2-line"></div>
+                <div class="d2-line w85"></div>
+                <div class="d2-line w60"></div>
+                <div class="d2-ad">
+                  <strong>⚠️ 전면 광고 팝업 감지</strong>
+                  <span>"계속 읽어보세요" · 스크롤 잠금 시도</span>
+                </div>
+                <div class="d2-shield">🛡️ 0.1초 자동 제거 &amp; 스크롤 복구 완료</div>
+              </div>
+            </div>
+            <!-- Scene 2: Widget -->
+            <div class="demo-scene" data-scene="2">
+              <div class="d3-panel">
+                <div class="d3-top">
+                  <div class="d3-clock"><div class="d3-hand-h"></div><div class="d3-hand-s"></div></div>
+                  <div class="d3-timer"><strong>24:59</strong><span>집중 타이머 작동 중</span></div>
+                </div>
+                <div class="d3-memo">
+                  <span class="d3-ts">+ 01:24</span> 인트로 훅 장면 참고 (자동 저장됨)
+                </div>
+              </div>
+            </div>
+            <!-- Scene 3: 8-thread Download -->
+            <div class="demo-scene" data-scene="3">
+              <div class="d4-box">
+                <div class="d4-head"><span>⚡ 8분할 로컬 병렬 엔진 가동</span><span class="d4-speed">84.2 MB/s · 서버 전송 0MB</span></div>
+                <div class="d4-lanes">
+                  <div class="d4-lane"><i></i></div><div class="d4-lane"><i></i></div>
+                  <div class="d4-lane"><i></i></div><div class="d4-lane"><i></i></div>
+                  <div class="d4-lane"><i></i></div><div class="d4-lane"><i></i></div>
+                  <div class="d4-lane"><i></i></div><div class="d4-lane"><i></i></div>
+                </div>
+                <div class="d4-tags">
+                  <span>✓ H.264 + AAC 자동 호환</span>
+                  <span>✓ 캡컷·프리미어 즉시 편집</span>
+                  <span>✓ 원하는 초 구간만 칼컷 저장</span>
+                </div>
+              </div>
+            </div>
+            <!-- Scene 4: Scene Cut + QR -->
+            <div class="demo-scene" data-scene="4">
+              <div class="d5-wrap">
+                <div class="d5-clips">
+                  <div class="d5-clip"><strong>Scene_01.mp4</strong><span>00:00 ~ 00:03.2</span></div>
+                  <div class="d5-clip"><strong>Scene_02.mp4</strong><span>00:03.2 ~ 00:06.8</span></div>
+                  <div class="d5-clip"><strong>Scene_03.mp4</strong><span>00:06.8 ~ 00:10.0</span></div>
+                </div>
+                <div class="d5-qr-row">
+                  <span>📱 같은 Wi-Fi 스마트폰으로 QR 스캔 → 3초 직접 전송</span>
+                  <b>외부 클라우드 경유 0%</b>
+                </div>
+              </div>
+            </div>
+            <!-- Scene 5: Real AI Watermark Remover Before/After Video -->
+            <div class="demo-scene" data-scene="5">
+              <div class="d6-frame auto-scan" id="wmCompareBox">
+                <video id="wmVidBefore" class="d6-vid" src="./media/demo_wm_before.mp4" autoplay loop muted playsinline></video>
+                <div class="d6-after-wrap">
+                  <video id="wmVidAfter" class="d6-vid" src="./media/demo_wm_after.mp4" autoplay loop muted playsinline></video>
+                </div>
+                <span class="d6-tag before">BEFORE · 다줄 자막 + 이동 워터마크</span>
+                <span class="d6-tag after">AFTER · 실제 AI 제거 결과</span>
+                <div class="d6-beam"></div>
+                <input id="wmSplitSlider" class="d6-range" type="range" min="0" max="100" value="50" aria-label="Before After 비교 슬라이더" />
+                <div class="d6-hint">↔ 좌우로 드래그해 실제 AI 제거 결과를 직접 비교해 보세요</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-info">
+            <h4 id="stageTitle">원형·사각 영역 캡처 &amp; 인라인 편집</h4>
+            <p class="desc" id="stageDesc">버튼에 마우스를 올리면 원형(○)·사각(□) 선택 캡슐이 열리고, 드래그 중 Shift를 누르면 실시간 1:1 정원·정사각형으로 고정됩니다.</p>
+            <div class="steps-row" id="stageSteps">
+              <div class="step-chip"><b>STEP 1</b>✂ 영역 캡처 호버 → ○/□ 선택</div>
+              <div class="step-chip"><b>STEP 2</b>드래그 + Shift(1:1 고정)</div>
+              <div class="step-chip"><b>STEP 3</b>테두리·그림자 적용 후 PNG 저장</div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -312,5 +655,124 @@
       </div>
     </footer>
   </main>
+
+  <script>
+    (function () {
+      const DATA = [
+        {
+          pill: "LIVE DEMO · 확장 단독 100% 작동",
+          title: "원형·사각 영역 캡처 & 인라인 편집",
+          desc: "캡처 버튼에 마우스를 올리면 원형(○)·사각(□) 선택 캡슐이 열리고, 드래그 중 Shift를 누르면 실시간 1:1 정원·정사각형으로 고정됩니다.",
+          steps: [
+            ["STEP 1", "✂ 영역 캡처 호버 → ○/□ 선택"],
+            ["STEP 2", "드래그 + Shift(1:1 정원 스냅)"],
+            ["STEP 3", "테두리·그림자 적용 후 투명 PNG 저장"]
+          ]
+        },
+        {
+          pill: "LIVE DEMO · 확장 단독 100% 작동",
+          title: "스마트 전면 광고 팝업 차단",
+          desc: "뉴스·블로그 기사를 통째로 덮는 전면 광고 모달과 스크롤 잠금을 자동 감지해 0.1초 만에 걷어내고, 악성 새 탭 팝업도 차단합니다.",
+          steps: [
+            ["STEP 1", "패널에서 [팝업차단] 토글 ON (기본)"],
+            ["STEP 2", "전면 광고·스크롤 잠금 자동 제거"],
+            ["STEP 3", "금융·인증·OTT 68곳은 안전 자동 제외"]
+          ]
+        },
+        {
+          pill: "LIVE DEMO · 확장 단독 100% 작동",
+          title: "초슬림 플로팅 위젯 & 타임스탬프 메모",
+          desc: "아날로그/디지털 시계, 포모도로 타이머, 할 일 체크리스트와 영상 재생 시간 1클릭 기록 메모를 화면 구석에 초슬림 유리 카드로 고정합니다.",
+          steps: [
+            ["STEP 1", "상단 위젯 버튼으로 시계·타이머 전환"],
+            ["STEP 2", "영상 보다가 [+ 시간찍기] 1클릭"],
+            ["STEP 3", "모든 설정·메모 브라우저 로컬 자동 저장"]
+          ]
+        },
+        {
+          pill: "LIVE DEMO · 데스크탑 헬퍼 연동",
+          title: "8분할 로컬 고속 저장 & 구간 클립",
+          desc: "외부 서버를 거치지 않고 내 PC에서 직접 8병렬 고속 저장하며, 편집기에서 바로 열리는 H.264 + AAC MP4로 자동 호환 처리합니다.",
+          steps: [
+            ["STEP 1", "무료 데스크탑 헬퍼 실행 (127.0.0.1)"],
+            ["STEP 2", "화질(4K/1080p) 및 필요 구간 초 선택"],
+            ["STEP 3", "1클릭 고속 저장 → 폴더 자동 열기"]
+          ]
+        },
+        {
+          pill: "LIVE DEMO · 데스크탑 헬퍼 연동",
+          title: "1프레임 자동 컷분할 & 모바일 QR 3초 전송",
+          desc: "장면 전환 프레임을 정밀 계산해 잔프레임(Bleed) 없는 컷 클립 폴더를 자동 생성하고, 스마트폰으로 QR 스캔 3초 만에 직접 보냅니다.",
+          steps: [
+            ["STEP 1", "완료된 영상 카드에서 [✂ 컷분할] 클릭"],
+            ["STEP 2", "장면별 클립(_scenes/) 자동 분리"],
+            ["STEP 3", "[📱 QR 전송] 스캔 → 내 폰 사진첩 저장"]
+          ]
+        },
+        {
+          pill: "COMING SOON · 무료 1회 체험 예정",
+          title: "AI 글자·워터마크 제거 (전 세계 언어 대응)",
+          desc: "한국어·중국어·일본어·영어 등 언어 제한 없이 번인 자막과 움직이는 로고를 자동 탐지해 원본 배경 질감을 살린 채 깔끔하게 복원합니다.",
+          steps: [
+            ["STEP 1", "영상에서 [✨ 글자·워터마크 제거] 클릭"],
+            ["STEP 2", "AI가 전 프레임 자막·로고 자동 추적"],
+            ["STEP 3", "배경 94% 원본 보존 _clean.mp4 완성"]
+          ]
+        }
+      ];
+
+      const tabs = Array.from(document.querySelectorAll(".feat-tab"));
+      const scenes = Array.from(document.querySelectorAll(".demo-scene"));
+      const pillEl = document.getElementById("stagePill");
+      const titleEl = document.getElementById("stageTitle");
+      const descEl = document.getElementById("stageDesc");
+      const stepsEl = document.getElementById("stageSteps");
+
+      let cur = 0;
+      let userPinned = false;
+
+      function activate(idx) {
+        cur = idx;
+        tabs.forEach((t, i) => t.classList.toggle("active", i === idx));
+        scenes.forEach((s, i) => s.classList.toggle("active", i === idx));
+        const d = DATA[idx];
+        pillEl.textContent = d.pill;
+        titleEl.textContent = d.title;
+        descEl.textContent = d.desc;
+        stepsEl.innerHTML = d.steps
+          .map(([k, v]) => `<div class="step-chip"><b>${k}</b>${v}</div>`)
+          .join("");
+      }
+
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener("mouseenter", () => { userPinned = true; activate(idx); });
+        tab.addEventListener("click", () => { userPinned = true; activate(idx); });
+      });
+
+      // Gentle auto-cycle until user hovers or clicks a feature
+      setInterval(() => {
+        if (!userPinned) activate((cur + 1) % DATA.length);
+      }, 5500);
+
+      // Sync Before/After real watermark demo videos & allow manual slider drag
+      const cmpBox = document.getElementById("wmCompareBox");
+      const slider = document.getElementById("wmSplitSlider");
+      const vBefore = document.getElementById("wmVidBefore");
+      const vAfter = document.getElementById("wmVidAfter");
+      if (slider && cmpBox) {
+        slider.addEventListener("input", () => {
+          cmpBox.classList.remove("auto-scan");
+          cmpBox.style.setProperty("--split", slider.value + "%");
+        });
+      }
+      if (vBefore && vAfter) {
+        setInterval(() => {
+          if (Math.abs(vBefore.currentTime - vAfter.currentTime) > 0.12) {
+            vAfter.currentTime = vBefore.currentTime;
+          }
+        }, 400);
+      }
+    })();
+  </script>
 </body>
 </html>
