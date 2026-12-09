@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 22:43 (파타야)",
+  "updated_at": "2026-12-09 23:29 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6390,6 +6390,100 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
         {
+          "episode_id": "EP07_Cheyenne_Mountain_1319_Springs",
+          "episode_title": "EP07 — Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs",
+          "updated_at": "2026-12-09",
+          "folder_url": "https://drive.google.com/drive/folders/1u4MWIhuk9o5H7OynIUKXmt0DgOPi00Yj",
+          "schedule_note": "[2026-12-10(목)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:38.5 (화강암 지하 동굴 강철 빌딩 하부 1,319개 거대 브론즈-골드 스프링 군집 + 상단 '1,319 SPRINGS' 골드 HUD) · 2순위: 00:03.5 (2,000ft 화강암 산맥 청록 레이저 반단면 절개 + '2,000 FT DEEP' 골드 HUD) · 3순위: 00:56.0 (붉은 지진파 속 고요히 떠 있는 지하 강철 도시 풀샷 + 'FLOATING CITY' 골드 HUD)",
+          "videos": [
+            {
+              "name": "EP07_ArmorCutaway_CheyenneSprings_720p.mp4",
+              "sizeMB": 71.78,
+              "viewUrl": "https://drive.google.com/file/d/1XUFJk0XHE589JPEwTDUULuo34D6MLoAp/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1XUFJk0XHE589JPEwTDUULuo34D6MLoAp&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "미국 최심부 핵벙커 건물 전체가 1,319개 거대 스프링 위에 떠 있는 이유",
+                  "text": "Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs"
+                },
+                {
+                  "label": "제목 2안 (공학 역설형)",
+                  "note": "왜 2,000ft 화강암 지하 요새를 바닥에 볼트로 고정하지 않았을까?",
+                  "text": "Why the U.S. Didn't Bolt Its Deepest Underground Bunker to the Floor"
+                },
+                {
+                  "label": "제목 3안 (스케일 충격형)",
+                  "note": "개당 1,000파운드 스프링 1,319개 위에 떠 있는 지하 강철 도시",
+                  "text": "Inside the Underground Steel City Floating on 1,000-Pound Springs"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Buried 2,000 feet inside solid Colorado granite behind 25-ton steel blast doors, the Cheyenne Mountain Complex isn't bolted to the rock—the entire underground city floats on 1,319 giant steel coil springs.\n\nWhy solid granite creates a hidden seismic trap:\n• 2,000 FT Granite + 25-Ton Blast Doors: blocks direct surface shockwaves and electromagnetic pulses\n• The Seismic Hammer Problem: solid rock transmits violent ground shockwaves that would snap steel beams and shred command systems inside bolted buildings\n• 1,319 Giant Springs (1,000 LBS Each): fifteen three-story steel buildings sit on colossal shock-isolation coils, swaying up to 12 inches in any direction\n• Flexible Armored Utility Joints: every water, air, and power conduit bends like an accordion so nothing rips apart while the granite mountain shakes\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme defense, aerospace, and structural physics.\n\n#engineering #cheyennemountain #bunker #structuralengineering #physics #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "25톤 강철 방폭문 vs 1,000파운드 거대 스프링 1,319개 중 더 미친 공학 선택 토론 유도",
+                  "text": "25-ton solid steel blast doors vs. 1,319 giant 1,000-pound springs floating an entire underground city—which engineering solution is crazier? 👇\n\nWhich underground fortress or armored machine should we cut open in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "Cheyenne Mountain Complex,nuclear bunker engineering,1319 giant springs,25 ton blast doors,NORAD underground base,seismic isolation springs,underground steel city,2000 feet granite,flexible armored joints,structural engineering,defense engineering,3D cutaway animation,Armor Cutaway,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why is America's toughest underground bunker—buried 2,000 feet inside solid granite—floating on 1,319 giant steel springs?\n\nEngineers carved deep into Cheyenne Mountain and sealed the tunnels behind 25-ton steel blast doors. But solid granite hides a fatal trap: a huge surface blast turns the mountain into a violent hammer, firing seismic shockwaves straight through the rock.\n\nIf the fifteen three-story steel buildings were bolted to the floor, that ground shock would snap structural beams in milliseconds. So engineers lifted the entire steel city onto 1,319 giant coil springs—each weighing 1,000 pounds—and fitted every water and power line with flexible armored joints so the buildings can safely sway 12 inches in any direction.\n\n25-ton blast doors or 1,319 giant springs—which piece of Cold War engineering blows your mind more? 👇\n\n#engineering #cheyennemountain #bunker #structuralengineering #physics #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: each of the 1,319 steel springs under Cheyenne Mountain weighs about 1,000 pounds—roughly the weight of a grand piano! What underground fortress should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why America's deepest nuclear bunker isn't bolted to the rock—it floats on 1,319 giant springs.\n\n• 2,000 FT Granite & 25-Ton Doors: built deep inside Cheyenne Mountain to block surface shockwaves and EMP\n• The Seismic Trap: solid granite transmits violent ground shockwaves that would snap bolted steel buildings\n• 1,319 Giant Springs: 15 three-story steel buildings float on 1,000-pound coil springs, swaying up to 12 inches in any direction\n• Flexible Armored Joints: every water and power pipe bends smoothly so nothing snaps when the mountain shakes\n\nSave this for your next extreme engineering breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "25-ton blast doors vs. 1,319 giant 1,000-pound springs floating a steel city—which feature is crazier? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why America's deepest nuclear bunker floats on 1,319 giant 1,000-pound steel springs inside a mountain 🏔️⚙️\n\n#engineering #cheyennemountain #bunker #physics #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "25-ton blast doors or 1,319 giant springs—which one is crazier? 👇"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "episode_id": "EP04_The_Beast_Armored_Door",
           "episode_title": "EP04 — Why the U.S. President's Car Doors Are 8 Inches Thick",
           "updated_at": "2026-12-06",
@@ -6783,6 +6877,5 @@
         }
       ]
     }
-  ],
-  "ct_synced_at": "2026-12-10 00:43:34 KST"
+  ]
 }
