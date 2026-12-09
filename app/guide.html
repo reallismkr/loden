@@ -822,7 +822,7 @@
                     <span style="color:#ef4444;">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span style="color:#3b82f6;">토</span>
                     <span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
                     <span>6</span><span>7</span><span>8</span><span class="p-cal-today">9</span><span>10</span><span>11</span><span>12</span>
-                    <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+                    <span>13</span><span>14</span><span style="background:rgba(255,149,0,0.26);color:#ea580c;border-radius:50%;font-weight:900;">15</span><span>16</span><span>17</span><span>18</span><span>19</span>
                     <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
                   </div>
                 </div>
@@ -830,13 +830,13 @@
 
               <div class="p-card" data-help="wid-memo">
                 <div class="p-seg-row">
-                  <div class="p-seg"><span class="active">메모</span><span>할일</span></div>
+                  <div class="p-seg"><span class="active">메모</span><span>할일</span><span>일정</span></div>
                   <div style="display:flex;gap:5px;">
                     <span style="font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:8px;background:var(--p-accent-soft);color:var(--p-accent);">+ 시간찍기</span>
                     <span style="font-size:10.5px;font-weight:700;padding:3px 7px;color:var(--p-text-3);">비우기</span>
                   </div>
                 </div>
-                <div class="p-memo-box">[01:24] 인트로 훅 전환 장면 참고 (클릭 시 해당 재생 시간으로 이동 · 자동 저장)</div>
+                <div class="p-memo-box">[01:24] 인트로 훅 전환 장면 참고 · [일정] 탭에서 월/일/시간 저장 시 달력 주황색 표시 &amp; 정각 무한 알람</div>
               </div>
 
               <button class="p-share-bar" type="button" data-help="wid-share">
@@ -1033,10 +1033,10 @@
             <li><strong>타이머:</strong> 원형 테두리 노브를 시계처럼 드래그해 1~60분 설정(딸깍 사운드) + 0.1초 글로우 링 포모도로 카운트다운.</li>
           </ul>
         </article>
-        <article class="m-card" data-kw="메모 시간찍기 타임스탬프 할일 투두 공유하기 ios 공유 시트 qr txt 캘린더 마크다운">
+        <article class="m-card" data-kw="메모 시간찍기 타임스탬프 할일 투두 일정 캘린더 주황색 알람 공유하기 ios 공유 시트 qr txt 캘린더 마크다운">
           <div class="m-top"><span class="m-tag">확장 단독</span></div>
-          <h3>자동 저장 메모(`+ 시간찍기`) · 할일 &amp; 6종 공유 시트</h3>
-          <p><strong>[메모]</strong>는 실시간 자동 저장되며, 영상 시청 중 <strong>[+ 시간찍기]</strong>를 누르면 현재 재생 시간과 영상 링크가 1클릭 삽입됩니다. <strong>[할일]</strong>은 <kbd>Enter</kbd>로 체크리스트를 추가하며, 하단 <strong>[공유하기]</strong>로 <strong>복사 · 폰 QR · TXT · 이메일 · 캘린더 · 마크다운</strong> 6종 내보내기가 가능합니다.</p>
+          <h3>메모(`+ 시간찍기`) · 할일 · 캘린더 연동 일정 &amp; 6종 공유</h3>
+          <p><strong>[메모]</strong>는 자동 저장 + 영상 <strong>[+ 시간찍기]</strong>를, <strong>[할일]</strong>은 체크리스트를 지원합니다. <strong>[일정]</strong> 탭에서 월·날짜·시간을 골라 저장하면 <strong>미니 달력에 주황색으로 표시</strong>되며, 달력 날짜를 클릭하면 아래에 저장한 일정이 바로 뜹니다. 지정 날짜·시간이 되면 <strong>해제하기 전까지 하프 멜로디 알람</strong>이 울립니다.</p>
         </article>
       </div>
     </section>
@@ -1457,11 +1457,11 @@
           tip: "💡 날짜 확인을 위해 캘린더 탭을 열 필요가 없습니다."
         },
         "wid-memo": {
-          cat: "위젯 모드 · 메모 & 할일", tier: "확장 단독 무료", tierCls: "",
-          title: "📝 자동 저장 메모 · [+ 시간찍기] · 할일",
-          desc: "메모와 할일을 탭으로 전환하며 모든 내용은 자동 저장됩니다. [+ 시간찍기]를 누르면 현재 영상의 재생 시간과 링크가 1클릭 삽입됩니다.",
-          steps: ["[메모]: 아이디어·대본 자유 입력 + [+ 시간찍기] 1클릭", "[할일]: 할 일 입력 후 Enter로 체크리스트 추가/완료", "[비우기]: 현재 탭 내용 초기화"],
-          tip: "💡 긴 영상에서 편집 포인트 초(예: [01:24])를 기록할 때 매우 유용합니다."
+          cat: "위젯 모드 · 메모 · 할일 · 일정", tier: "확장 단독 무료", tierCls: "",
+          title: "📝 메모 · 할일 · 📅 캘린더 연동 일정 (자동 알람)",
+          desc: "메모(+ 시간찍기)·할일 옆의 [일정] 탭에서 월·날짜·시간을 골라 저장하면 미니 달력 날짜에 주황색이 들어오고, 그 날짜를 클릭하면 저장한 일정을 바로 확인하며 지정 시각에 해제할 때까지 알람이 울립니다.",
+          steps: ["[일정] 탭에서 월·일·오전/오후·시:분 선택 후 내용 입력 → [저장]", "저장된 날짜는 위 미니 달력에 주황색으로 강조 표시됨", "달력 날짜 클릭 시 아래 목록에 해당 날짜 일정 표시 & 정각 도래 시 무한 알람 울림"],
+          tip: "💡 일정 항목의 🔔 버튼으로 개별 알람을 켜고 끌 수 있으며, [전체 보기]로 모든 일정을 한눈에 볼 수 있습니다."
         },
         "wid-share": {
           cat: "위젯 모드 · 공유", tier: "확장 단독 무료", tierCls: "",
