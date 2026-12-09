@@ -259,6 +259,93 @@
     .diff-summary { font-size: 13.5px; color: var(--muted); }
     .diff-card.win .diff-summary strong { color: var(--accent); }
 
+    /* Free vs Paid Competitor Comparison Table */
+    .cmp-wrap {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+    }
+    .cmp-scroll { overflow-x: auto; }
+    .cmp-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+      font-size: 13.5px;
+    }
+    .cmp-table th, .cmp-table td {
+      padding: 15px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--card-border);
+      vertical-align: middle;
+    }
+    .cmp-table thead th {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--muted);
+      background: rgba(127, 127, 127, 0.05);
+      letter-spacing: 0.02em;
+    }
+    .cmp-table thead th.col-win {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-feat-name { font-weight: 800; color: var(--text); display: block; margin-bottom: 2px; }
+    .cmp-feat-sub { font-size: 12px; color: var(--muted); }
+    .cmp-paid {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .cmp-price-bad {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      background: rgba(239, 68, 68, 0.12);
+      color: #dc2626;
+    }
+    html[data-theme="dark"] .cmp-price-bad { color: #f87171; }
+    .cmp-win-cell {
+      background: rgba(37, 99, 235, 0.045);
+      font-weight: 800;
+      color: var(--text);
+    }
+    .cmp-free-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 900;
+      background: rgba(34, 197, 94, 0.16);
+      color: #15803d;
+    }
+    html[data-theme="dark"] .cmp-free-badge { color: #4ade80; }
+    .cmp-total-row td {
+      background: rgba(127, 127, 127, 0.06);
+      font-weight: 900;
+      font-size: 14.5px;
+    }
+    .cmp-total-row td.cmp-win-cell {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .cmp-note {
+      padding: 13px 18px;
+      font-size: 12px;
+      color: var(--muted);
+      background: rgba(127, 127, 127, 0.03);
+      border-top: 1px solid var(--card-border);
+      line-height: 1.55;
+    }
+
     /* === Interactive Real-UI Showcase (11 Features) === */
     .showcase { display: grid; grid-template-columns: 390px 1fr; gap: 22px; align-items: start; }
     @media (max-width: 940px) { .showcase { grid-template-columns: 1fr; } }
@@ -579,6 +666,106 @@
             <span class="flow-pill">📱 폰 QR 3초 전송</span>
           </div>
           <p class="diff-summary"><strong>딱 100KB 확장 하나</strong>로 캡처부터 편집 준비·폰 전송까지 브라우저 안에서 한 번에 끝냅니다. 가볍고 깔끔합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paid Elsewhere, 100% Free Here Comparison -->
+    <section id="free-value">
+      <h2 class="sec-title">타사에서는 연 16만 원+ 유료, OneClip에서는 0원 무료</h2>
+      <p class="sec-sub">다른 인기 확장 프로그램들이 월 구독으로 잠가둔 핵심 유료 기능들을 모두 무료로 풀었습니다.</p>
+      <div class="cmp-wrap">
+        <div class="cmp-scroll">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th style="width:34%;">핵심 기능</th>
+                <th style="width:33%;">타사 인기 확장 (유료 플랜)</th>
+                <th class="col-win" style="width:33%;">OneClip Studio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <span class="cmp-feat-name">✂ 풀페이지 캡처 · 스마트 PDF · 인라인 편집</span>
+                  <span class="cmp-feat-sub">글자 안 잘리는 PDF 분할 · URL/날짜 각인 · 형광펜 · 블러 · T 텍스트 · 자르기</span>
+                </td>
+                <td class="cmp-paid">
+                  기본 캡처만 무료, 편집기·스마트 PDF·URL 각인 잠금<br />
+                  <span class="cmp-price-bad">연 $12 유료 구독</span>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 100% 무료 (0원)</span>
+                  <div class="cmp-feat-sub" style="margin-top:4px;">SNS 그라데이션 6종 · 테두리/그림자까지 무료</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="cmp-feat-name">🛡 쿠키 배너 제거 · 플로팅 광고 차단 · 지우개</span>
+                  <span class="cmp-feat-sub">해외 GDPR 쿠키 팝업 · 따라다니는 광고 영상 · 1클릭 요소 지우개 · 사이트 예외</span>
+                </td>
+                <td class="cmp-paid">
+                  기본 팝업만 무료, 쿠키 차단·방해요소 제거 잠금<br />
+                  <span class="cmp-price-bad">월 $4 · 연 $40 유료 구독</span>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 100% 무료 (0원)</span>
+                  <div class="cmp-feat-sub" style="margin-top:4px;">오늘 차단 카운터 · 도메인별 영구 기억</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="cmp-feat-name">🎥 화면 녹화(MP4) · 구간 트림 · 1프레임 컷분할</span>
+                  <span class="cmp-feat-sub">영역/전체 60fps MP4 녹화 · 원하는 초 구간만 칼컷 저장 · 자동 컷분할</span>
+                </td>
+                <td class="cmp-paid">
+                  워터마크 강제 삽입 · 5분 시간 제한 해제 잠금<br />
+                  <span class="cmp-price-bad">월 $8~15 (연 $96+) 유료</span>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 워터마크 0% 무료</span>
+                  <div class="cmp-feat-sub" style="margin-top:4px;">시간 제한 없음 · 100% 로컬 PC 고속 처리</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="cmp-feat-name">⚡ 8분할 초고속 저장 · 모바일 QR 3초 전송</span>
+                  <span class="cmp-feat-sub">IDM급 8~16병렬 다운로드 · 같은 Wi-Fi 폰으로 클라우드 없이 직전송</span>
+                </td>
+                <td class="cmp-paid">
+                  단일 스레드 속도 제한 · 고속 엔진 유료 라이선스<br />
+                  <span class="cmp-price-bad">$25~30 유료 결제</span>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 최대 ~100MB/s 무료</span>
+                  <div class="cmp-feat-sub" style="margin-top:4px;">H.264/AAC 자동 호환 · MP3/GIF 변환 포함</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="cmp-feat-name">🕰 플로팅 위젯 · 5개 멀티 알람 · 5가지 테마</span>
+                  <span class="cmp-feat-sub">아날로그/디지털 시계 · 달력 · 5개 알람(하프 멜로디) · 타이머 · 타임스탬프 메모</span>
+                </td>
+                <td class="cmp-paid">
+                  확장 여러 개 따로 설치 · 커스텀 테마 유료<br />
+                  <span class="cmp-price-bad">확장 중복 설치 · 램 폭증</span>
+                </td>
+                <td class="cmp-win-cell">
+                  <span class="cmp-free-badge">✓ 5가지 테마까지 무료</span>
+                  <div class="cmp-feat-sub" style="margin-top:4px;">모든 탭·새 창 위치/테마 100% 실시간 동기화</div>
+                </td>
+              </tr>
+              <tr class="cmp-total-row">
+                <td>합계 비용 &amp; 설치 용량</td>
+                <td>확장 5~6개 · <span style="color:#dc2626;">연 $120+ (약 16만 원/년)</span></td>
+                <td class="cmp-win-cell">단 100KB 확장 1개 · 0원 평생 무료</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cmp-note">
+          💡 <strong>투명한 운영 정책:</strong> 위 10대 로컬·브라우저 기능은 서버 비용이 0원이므로 <strong>평생 100% 무료</strong>로 제공합니다.
+          클라우드 GPU 서버 비용이 발생하는 <strong>AI 글자·워터마크 대량 제거</strong>만 필요할 때 선택적으로 크레딧을 사용합니다.
         </div>
       </div>
     </section>
