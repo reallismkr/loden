@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-09 21:42 (파타야)",
+  "updated_at": "2026-12-09 21:50 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4522,6 +4522,38 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1rkV6c5J9FGKISChgnm6nn9uqohJ9ZoHy",
       "episodes": [
         {
+          "episode_id": "BM_09",
+          "title": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=10Fv9JSM4CHfE0K-YHAQDvdw6jaWGfRCZ&export=download&confirm=t",
+          "driveFileId": "10Fv9JSM4CHfE0K-YHAQDvdw6jaWGfRCZ",
+          "youtube": {
+            "title": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽",
+            "description": "수송기 옆구리에 105mm 육군 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 '하늘의 사신' AC-130 건쉽🔥\n밤하늘에 거대한 천사의 날개 플레어를 펼치며 밤새 포탄 비를 퍼붓는 공중 요새의 실전 전설을 1분 안에 정리했습니다.\n\n#AC130 #건쉽 #하늘의사신 #105mm #밀리터리 #비스트모드 #Shorts",
+            "tags": [
+              "AC130",
+              "건쉽",
+              "하늘의사신",
+              "105mm",
+              "곡사포",
+              "미공군",
+              "밀리터리",
+              "화기",
+              "비스트모드",
+              "쇼츠"
+            ],
+            "pinned_comment": "콜오브듀티에서 AC-130 열화상 띄우고 105mm 쏴본 형님들 손? 😂 다음 편에 보고 싶은 괴물 화기 댓글로 추천해 주세요!"
+          },
+          "facebook": {
+            "caption": "형님들, 미 공군 특수작전사령부에서 가장 무서운 비행기가 전투기가 아니라 프로펠러 수송기라는 사실 알고 계십니까?\nC-130 수송기 왼쪽 옆구리에 105mm 곡사포와 30mm 기관포를 몽땅 쑤셔 넣은 '하늘의 사신(Angel of Death)' AC-130 건쉽입니다.\n\n✅ 무장: 105mm M102 곡사포 + 30mm GAU-23 기관포\n✅ 전술: 표적 상공을 좌선회(Pylon Turn)하며 밤새 정밀 포격\n✅ 시그니처: 플레어 대량 살포 시 밤하늘에 뜨는 거대한 '천사의 날개'\n✅ 실전: 2001년 아프가니스탄 야간전 포위된 미 특수부대 구출\n\n형님들은 A-10 썬더볼트와 AC-130 건쉽 중 야간에 아군 지원 와주면 더 든든한 쪽은 어느 쪽이라고 보십니까? 댓글로 의견 남겨주세요!"
+          },
+          "instagram": {
+            "caption": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새.\n\n수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 하늘의 사신, AC-130 건쉽입니다.\n\n적 머리 위를 왼쪽으로 기울여 빙빙 선회하며 밤새도록 안 지치고 포탄 비를 퍼붓는 미친 지구력.\n\n그래서!! 결론은, 건쉽은 밤새 쏜다는데... 요즘 난 한 발 쏘기도 힘들다는 거."
+          },
+          "tiktok": {
+            "caption": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥 #AC130 #건쉽 #105mm #밀리터리 #비스트모드"
+          }
+        },
+        {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
           "episode_title": "BM_07 — 세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 (HK MP5 9mm)",
           "updated_at": "2026-12-07",
@@ -6738,6 +6770,5 @@
         }
       ]
     }
-  ],
-  "ct_synced_at": "2026-12-09 23:42:59 KST"
+  ]
 }
