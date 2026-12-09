@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TOLOG · IOG 채널 링크 허브</title>
   <meta property="og:title" content="TOLOG · IOG 채널 링크 허브" />
-  <meta property="og:description" content="로덴스튜디오 · 리얼리즘 큐레이션 · 리얼리즘 매거진 · OneClip Studio 공식 바로가기" />
+  <meta property="og:description" content="로덴스튜디오 · 리얼리즘 큐레이션 & 매거진 · OneClip Studio 공식 바로가기" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+KR:wght@400;500;600;700;800;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet" />
@@ -45,7 +45,7 @@
 
     .container {
       width: 100%;
-      max-width: 1240px;
+      max-width: 1040px;
       margin: 0 auto;
       padding: 0 24px;
     }
@@ -113,14 +113,14 @@
       line-height: 1.65;
     }
 
-    /* 4-Column Gallery Poster Grid */
+    /* 3-Column Gallery Poster Grid */
     .gallery-section {
       padding: 4px 0 72px;
     }
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
       align-items: stretch;
     }
 
@@ -450,16 +450,10 @@
     }
 
     /* Responsive */
-    @media (max-width: 1060px) {
-      .gallery-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
-      }
-    }
-    @media (max-width: 640px) {
+    @media (max-width: 880px) {
       .gallery-grid {
         grid-template-columns: 1fr;
-        max-width: 460px;
+        max-width: 440px;
         margin: 0 auto;
         gap: 20px;
       }
@@ -521,17 +515,17 @@
             </div>
           </a>
 
-          <!-- Card 2: 리얼리즘 큐레이션 -->
+          <!-- Card 2: 리얼리즘 큐레이션 & 매거진 -->
           <a class="poster-card" href="./realism/">
             <div class="poster-media">
-              <img class="photo" src="./hub-assets/realism_card.jpg?v=3" alt="리얼리즘 큐레이션 밀리터리·테크 추천템" />
+              <img class="photo" src="./hub-assets/realism_card.jpg?v=3" alt="리얼리즘 큐레이션 밀리터리·테크 추천템 및 매거진" />
               <span class="media-pill dark">MILITARY · TECH</span>
             </div>
             <div class="poster-body">
               <div>
                 <div class="poster-meta">@realism_kr</div>
                 <h2 class="poster-title">리얼리즘 큐레이션</h2>
-                <p class="poster-desc">밀리터리 · 테크 · 피드와 영상 속 화제의 아이템 바로가기</p>
+                <p class="poster-desc">밀리터리 · 테크 영상 속 화제의 아이템 &amp; 멤버십 주간 매거진 바로가기</p>
               </div>
               <div class="poster-cta">
                 <span>바로가기</span>
@@ -540,34 +534,7 @@
             </div>
           </a>
 
-          <!-- Card 3: 리얼리즘 매거진 -->
-          <a class="poster-card mag-card" href="./mag/">
-            <div class="poster-media">
-              <div class="mag-stage">
-                <div class="mag-mini-book">
-                  <img src="./mag/vol01/assets/cover_vol01.jpg" alt="주간 REALISM MAGAZINE 표지" />
-                  <div class="mag-mini-overlay">
-                    <div class="mag-mini-title">REALISM</div>
-                    <div class="mag-mini-sub">WEEKLY EDITION</div>
-                  </div>
-                </div>
-              </div>
-              <span class="media-pill member">MEMBERS ONLY</span>
-            </div>
-            <div class="poster-body">
-              <div>
-                <div class="poster-meta">@realism_kr · 주간 디지털 매거진</div>
-                <h2 class="poster-title">리얼리즘 매거진</h2>
-                <p class="poster-desc">유튜브 멤버십 전용 · 주간 방산 · 무기 X-Ray · 19+ 금기 실록 혜택 안내</p>
-              </div>
-              <div class="poster-cta">
-                <span>매거진 &amp; 혜택 보기</span>
-                <span class="arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <!-- Card 4: OneClip Studio -->
+          <!-- Card 3: OneClip Studio -->
           <a class="poster-card app-card" href="./app/">
             <div class="poster-media">
               <div class="app-stage">
