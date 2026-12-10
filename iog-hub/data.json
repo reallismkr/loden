@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 08:13 (파타야)",
+  "updated_at": "2026-12-10 09:13 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1672,7 +1672,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1388
+          "yt_views": 1391
         },
         {
           "schema_version": "1.0",
@@ -2097,9 +2097,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 48시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 47시간 뒤 정시 발사 추천",
             "recommended_at": "모레(12일·토) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 0.2시간 경과 (최소 권장 간격 48시간까지 47.8시간 남음)."
+            "reason": "직전 영상 업로드 후 1.2시간 경과 (최소 권장 간격 48시간까지 46.8시간 남음)."
           }
         },
         {
@@ -6750,7 +6750,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 1206
+          "yt_views": 1216
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6946,10 +6946,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7696
+          "yt_views": 7255
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-10 10:13:01 KST"
+  "ct_synced_at": "2026-12-10 11:13:37 KST"
 }
