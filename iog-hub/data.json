@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 22:37 KST",
+  "updated_at": "2026-12-10 23:20 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6477,7 +6477,7 @@
           "episode_title": "EP05 — Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
           "updated_at": "2026-12-10",
           "folder_url": "https://drive.google.com/drive/folders/1TMkDLPEbzAReKct-CWoLazRDfXLxMqmM",
-          "schedule_note": "[2026-12-12(토)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-13(일)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:04.0 (전투기 캐노피 청록 레이저 반단면 절개 + 조종석 천장 지그재그 폭약선 노출 & 상단 'EXPLOSIVE CORD' 골드 HUD) · 2순위: 00:22.0 (15,000 MPH 초고속 폭굉 화염 파동이 아크릴 유리를 가르는 순간 + '15,000 MPH' 골드 HUD) · 3순위: 00:44.0 (상방 V자형 납 피복 성형작약 + 하부 실리콘 보호 실드 단면 분해 + 'UPWARD V-SHAPED' 골드 HUD)",
           "videos": [
             {
@@ -6564,7 +6564,19 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-13",
+            "date_label": "2026-12-13(일)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 1,
+            "emoji": "🔴",
+            "signal": "WAIT",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +90회)",
+            "recommended_at": "모레(13일·일) 17:00~19:00 EST (한국 07:00~09:00) 이후 추천",
+            "reason": "직전 영상 'Why the U.S. President's C...'이 시간당 +90회로 아직 강한 상승 기류입니다 (기준: 0회/h)."
+          }
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -6658,14 +6670,26 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-14",
+            "date_label": "2026-12-14(월)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 순번 #2",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP08_ERA_Explosive_Armor",
           "episode_title": "EP08 — Why Modern Tanks Strap Actual Explosives to the Outside of Their Own Armor",
           "updated_at": "2026-12-10",
           "folder_url": "https://drive.google.com/drive/folders/1wo-UMONyFlrbkriZC0J95K8svmO4qvx1",
-          "schedule_note": "[2026-12-16(수)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:30.5 (45도 경사 ERA 샌드위치 강철판 사이로 주황색 맞불 폭발이 터져 나오는 순간 + 상단 'COUNTER-BLAST' 골드 HUD) · 2순위: 00:12.5 (18,000 MPH 액체 구리 제트가 충격파 원뿔과 함께 강철판을 타격하는 순간 + '18,000 MPH JET' 골드 HUD) · 3순위: 00:38.5 (경사 강철 플라이어 플레이트가 구리 제트를 가위처럼 절단하는 불릿타임 + 'FLYER PLATES' 골드 HUD)",
           "videos": [
             {
@@ -6752,7 +6776,19 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-15",
+            "date_label": "2026-12-15(화)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 순번 #3",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP07_Cheyenne_Mountain_1319_Springs",
@@ -6948,7 +6984,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 22:00",
           "yt_video_id": "",
-          "yt_views": 876
+          "yt_views": 1092
         },
         {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
@@ -7246,5 +7282,6 @@
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-11 01:20:27 KST"
 }
