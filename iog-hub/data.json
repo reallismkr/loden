@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 01:15 (파타야)",
+  "updated_at": "2026-12-11 02:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 339762
+          "yt_views": 339911
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 16053
+          "yt_views": 16133
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -410,7 +410,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 16598
+          "yt_views": 16599
         }
       ]
     },
@@ -526,9 +526,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "오늘분 완료 — 약 11시간 뒤 내일 1편 정시 발사",
+            "headline": "오늘분 완료 — 약 10시간 뒤 내일 1편 정시 발사",
             "recommended_at": "오늘(11일·금) 18:00~18:30 한국시간",
-            "reason": "직전 쇼츠 업로드 후 9.3시간 경과 (1일 1편 최소 간격 20시간까지 10.7시간 남음)."
+            "reason": "직전 쇼츠 업로드 후 10.1시간 경과 (1일 1편 최소 간격 20시간까지 9.9시간 남음)."
           }
         },
         {
@@ -1098,7 +1098,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 18:00",
           "yt_video_id": "",
-          "yt_views": 1058
+          "yt_views": 1130
         },
         {
           "episode_id": "20261206_05_인천공항_재발사",
@@ -2397,9 +2397,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "오늘분 완료 — 약 3시간 뒤 내일 1편 정시 발사",
+            "headline": "오늘분 완료 — 약 2시간 뒤 내일 1편 정시 발사",
             "recommended_at": "오늘(11일·금) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 쇼츠 업로드 후 17.3시간 경과 (1일 1편 최소 간격 20시간까지 2.7시간 남음)."
+            "reason": "직전 쇼츠 업로드 후 18.1시간 경과 (1일 1편 최소 간격 20시간까지 1.9시간 남음)."
           }
         },
         {
@@ -2865,7 +2865,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 10:00",
           "yt_video_id": "",
-          "yt_views": 25
+          "yt_views": 31
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -4945,7 +4945,7 @@
             "signal": "GO",
             "headline": "1일 1쇼츠 정시 발사 OK",
             "recommended_at": "오늘(11일·금) / 내일(12일·토) 18:00~20:00 한국시간",
-            "reason": "직전 쇼츠 경과 33.2시간(1일 1편 기준 20h 충족 · 쇼츠 VPH 브레이크 해제)."
+            "reason": "직전 쇼츠 경과 34.1시간(1일 1편 기준 20h 충족 · 쇼츠 VPH 브레이크 해제)."
           },
           "schedule_note": "[2026-12-12(토)]"
         },
@@ -5428,7 +5428,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 3143
+          "yt_views": 3145
         }
       ]
     },
@@ -6873,9 +6873,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "오늘분 완료 — 약 15시간 뒤 내일 1편 정시 발사",
+            "headline": "오늘분 완료 — 약 14시간 뒤 내일 1편 정시 발사",
             "recommended_at": "오늘(11일·금) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 쇼츠 업로드 후 5.3시간 경과 (1일 1편 최소 간격 20시간까지 14.7시간 남음)."
+            "reason": "직전 쇼츠 업로드 후 6.1시간 경과 (1일 1편 최소 간격 20시간까지 13.9시간 남음)."
           }
         },
         {
@@ -7583,5 +7583,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 03:15:50 KST"
+  "ct_synced_at": "2026-12-11 04:05:51 KST"
 }
