@@ -348,8 +348,8 @@
     .clip-link-banner.err { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
 
     /* Top Page Switcher (Page 1: Upload Hub / Page 2: 1일 1쇼츠 일정표 / Page 3: 역주행 스튜디오) */
-    .wrap.wide { max-width: 1380px; }
-    .wrap.wider { max-width: 1380px; }
+    .wrap.wide { max-width: 1420px; }
+    .wrap.wider { max-width: 1420px; }
     .page-nav {
       display: flex; gap: 8px; margin-bottom: 14px;
       background: #e9edf5; padding: 5px; border-radius: 12px;
@@ -437,16 +437,105 @@
       border-radius: 8px; padding: 6px 7px; line-height: 1.3; border: 1.5px solid var(--border);
       background: #f9fafb; min-width: 0;
     }
-    .scard.keep { background: #f0fdf4; border-color: #bbf7d0; }
-    .scard.fill { background: #eff6ff; border-color: #93c5fd; }
+    .scard.keep { background: #f0fdf4; border-color: #bbf7d0; cursor: pointer; }
+    .scard.published { background: #ecfdf5; border-color: #34d399; cursor: pointer; }
+    .scard.fill { background: #eff6ff; border-color: #93c5fd; cursor: pointer; }
     .scard.fill.today { background: #fffbeb; border-color: #f59e0b; }
     .scard.fill.done { opacity: 0.52; background: #f0fdf4; border-color: #86efac; }
+    .scard.capcut { background: #f5f3ff; border-color: #a78bfa; cursor: pointer; }
     .scard.plan { background: #fff; border-style: dashed; color: var(--muted); }
+    .scard.selected { box-shadow: 0 0 0 2.5px #2563eb; border-color: #2563eb !important; }
+    .scard-stack { display: flex; flex-direction: column; gap: 4px; }
     .scard-top { display: flex; align-items: center; justify-content: space-between; gap: 3px; margin-bottom: 3px; }
-    .scard-tag { font-size: 10.5px; font-weight: 800; white-space: nowrap; }
+    .scard-tag { font-size: 10px; font-weight: 800; white-space: nowrap; }
     .scard-tag.keep { color: #15803d; }
+    .scard-tag.published { color: #047857; }
     .scard-tag.fill { color: #1d4ed8; }
     .scard-tag.today { color: #b45309; }
+    .scard-tag.capcut { color: #6d28d9; }
+    .scard-lf {
+      display: inline-block; font-size: 9.5px; font-weight: 900; padding: 0 4px; border-radius: 4px;
+      background: #ede9fe; color: #6d28d9; margin-right: 3px; vertical-align: middle;
+    }
+    .capcut-toggle {
+      display: inline-flex; align-items: center; gap: 4px; margin-top: 4px;
+      font-size: 10.5px; font-weight: 700; color: #6d28d9; cursor: pointer; user-select: none;
+    }
+    .capcut-toggle input { width: 12px; height: 12px; accent-color: #7c3aed; margin: 0; cursor: pointer; }
+    .scard-act.capcut { background: #7c3aed; }
+    .scard-act.capcut:hover { background: #6d28d9; }
+
+    /* Unified Action Dock */
+    .action-dock {
+      background: var(--card); border: 2px solid #93c5fd; border-radius: 16px;
+      padding: 15px 18px; margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.08);
+    }
+    .action-dock.capcut-mode { border-color: #a78bfa; box-shadow: 0 6px 20px rgba(124, 58, 237, 0.09); }
+    .dock-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding-bottom: 11px; border-bottom: 1.5px solid #e5e7eb; margin-bottom: 12px;
+    }
+    .dock-title-wrap { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .dock-av {
+      width: 34px; height: 34px; border-radius: 50%; overflow: hidden; flex-shrink: 0;
+      border: 1.5px solid #e2e8f0; display: grid; place-items: center; font-weight: 800; color: #fff; font-size: 12px;
+    }
+    .dock-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .dock-ep-title { font-size: 15.5px; font-weight: 900; color: var(--text); word-break: keep-all; }
+    .dock-ep-sub { font-size: 12px; color: var(--muted); font-weight: 700; margin-top: 2px; }
+    .dock-actions {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 12px;
+    }
+    .copy-matrix { display: flex; flex-direction: column; gap: 7px; }
+    .copy-plat-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 11px;
+    }
+    .copy-plat-name {
+      min-width: 112px; font-size: 12.5px; font-weight: 900; color: var(--text);
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .copy-btn-1 {
+      background: #ffffff; color: #111827; border: 1.5px solid #cbd5e1;
+      border-radius: 8px; padding: 6px 12px; font-family: inherit;
+      font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px;
+      transition: background .12s, border-color .12s, color .12s;
+    }
+    .copy-btn-1:hover { background: #eff6ff; border-color: #2563eb; color: #1d4ed8; }
+    .copy-btn-1.copied { background: #16a34a !important; border-color: #16a34a !important; color: #ffffff !important; }
+    .dock-preview { margin-top: 10px; }
+    .dock-preview summary {
+      font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; user-select: none;
+    }
+    .dock-preview-body {
+      margin-top: 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+    }
+    @media (max-width: 760px) { .dock-preview-body { grid-template-columns: 1fr; } }
+    .dock-preview-card {
+      background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 9px; padding: 9px 11px;
+    }
+    .dock-preview-card h4 { margin: 0 0 5px; font-size: 12px; font-weight: 800; color: #1e3a8a; }
+    .dock-preview-card pre { font-size: 12px; padding: 7px 9px; max-height: 150px; overflow-y: auto; }
+    .capcut-draft-grid {
+      display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px;
+    }
+    .capcut-draft-btn {
+      background: #f5f3ff; color: #5b21b6; border: 1.5px solid #c4b5fd;
+      border-radius: 8px; padding: 7px 11px; font-family: inherit; font-size: 12px; font-weight: 800;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .capcut-draft-btn:hover { background: #ede9fe; border-color: #7c3aed; }
+    .capcut-draft-btn.exported { opacity: 0.6; border-style: dashed; }
+    .archive-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    }
+    .archive-sel {
+      background: var(--card); color: var(--text); border: 1.5px solid var(--border);
+      border-radius: 8px; padding: 5px 9px; font-family: inherit; font-size: 12px; font-weight: 700;
+      min-width: 170px; max-width: 280px;
+    }
     .scard-title {
       font-size: 11.5px; font-weight: 800; color: var(--text);
       overflow-wrap: anywhere; word-break: break-word;
@@ -490,15 +579,11 @@
     <div id="pageNav" class="page-nav">
       <button id="ptab-1" class="page-tab active" onclick="setPage(1)">
         <span class="p-num">1</span>
-        <span>📤 업로드 허브</span>
+        <span>📅 전격 업로드 표</span>
+        <span id="ptab1-badge" class="p-badge" style="display:none"></span>
       </button>
       <button id="ptab-2" class="page-tab" onclick="setPage(2)">
         <span class="p-num">2</span>
-        <span>📅 1일 1쇼츠 일정표</span>
-        <span id="ptab2-badge" class="p-badge" style="display:none"></span>
-      </button>
-      <button id="ptab-3" class="page-tab" onclick="setPage(3)">
-        <span class="p-num">3</span>
         <span>🔥 역주행 스튜디오</span>
       </button>
     </div>
@@ -511,16 +596,22 @@
     let HUB = null, selCh = 0, selEp = 0, selPt = 0;
     let activePage = 1;
     let schedFilter = 'all';
+    let selectedSlot = null; // { mode: 'ep'|'ct'|'capcut', chId, epId, dayYmd, dayLabel, time, ctItem, rowLabel }
+    let CAPCUT_DRAFTS = null;
     const SCHED_CHECK_KEY = 'iog_hub_sched_checks_v1';
-    const SCHED_CHANNELS = [
-      { id: '02_kimdaehan', time: '18:00 KST (파타야 16:00)' },
-      { id: '04_why_engineers', time: '22:00 KST (파타야 20:00)' },
-      { id: '08_armor_cutaway', time: '22:00 KST (파타야 20:00)' },
-      { id: '03_danmen_jp', time: '19:00 JST (파타야 17:00)' },
-      { id: '06_beastmode', time: '20:30 KST (파타야 18:30)' }
+    const CAPCUT_PLAN_KEY = 'iog_hub_capcut_plans_v1';
+    const SCHED_ROWS = [
+      { key: '01_realism_shorts', id: '01_realism', track: 'shorts', label: '리얼리즘 · 쇼츠', time: '19:00 KST (파타야 17:00)' },
+      { key: '01_realism_long', id: '01_realism', track: 'longform', label: '리얼리즘 · 롱폼', time: '19:00 KST (파타야 17:00)' },
+      { key: '02_kimdaehan', id: '02_kimdaehan', track: 'all', label: '건축천재 김대한', time: '18:00 KST (파타야 16:00)' },
+      { key: '04_why_engineers', id: '04_why_engineers', track: 'all', label: 'Why Engineers', time: '22:00 KST (파타야 20:00)' },
+      { key: '08_armor_cutaway', id: '08_armor_cutaway', track: 'all', label: 'Armor Cutaway', time: '22:00 KST (파타야 20:00)' },
+      { key: '03_danmen_jp', id: '03_danmen_jp', track: 'all', label: '断面と理 (일본)', time: '19:00 JST (파타야 17:00)' },
+      { key: '06_beastmode', id: '06_beastmode', track: 'all', label: '비스트모드', time: '20:30 KST (파타야 18:30)' },
+      { key: '05_loden', id: '05_loden', track: 'all', label: '로덴스튜디오', time: '20:00 KST (파타야 18:00)' }
     ];
 
-    const SHOPPING_CH_IDS = ['05_loden', '07_imsua'];
+    const SHOPPING_CH_IDS = ['05_loden'];
     const PLATFORM_ORDER_MAIN = [
       { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt'] },
       { id: 'facebook', name: 'Facebook', aliases: ['facebook', 'fb'] },
@@ -602,22 +693,29 @@
         const qPage = params.get('page');
         if (!forceLive) {
           selCh = 0; selEp = 0; selPt = 0;
-          if (qPage === '2' || qPage === 'schedule') activePage = 2;
-          else if (qPage === '3' || qPage === 'resurgence') activePage = 3;
+          if (qPage === '2' || qPage === '3' || qPage === 'resurgence') activePage = 2;
+          else activePage = 1;
+        }
+
+        if (HUB.channels) {
+          HUB.channels = HUB.channels.filter(c => c.id !== '07_imsua');
         }
 
         if (!forceLive && qCh && HUB.channels) {
-          const ci = HUB.channels.findIndex(c => c.id === qCh);
-          if (ci >= 0) {
-            selCh = ci;
-            if (qEp && HUB.channels[ci].episodes) {
-              const ei = HUB.channels[ci].episodes.findIndex(e => e.episode_id === qEp);
-              if (ei >= 0) selEp = ei;
+          const chObj = HUB.channels.find(c => c.id === qCh);
+          if (chObj && chObj.episodes && chObj.episodes.length) {
+            const epObj = qEp ? chObj.episodes.find(e => e.episode_id === qEp) : chObj.episodes[0];
+            if (epObj) {
+              selectedSlot = {
+                mode: 'ep',
+                chId: chObj.id,
+                epId: epObj.episode_id,
+                dayYmd: (epObj.zack_rec && epObj.zack_rec.date) || String(epObj.published_at || '').slice(0, 10) || '',
+                dayLabel: (epObj.zack_rec && epObj.zack_rec.date_label) || '',
+                time: (epObj.zack_rec && epObj.zack_rec.time_pattaya) || ''
+              };
             }
           }
-        } else if (!forceLive && HUB.channels) {
-          const firstWithEp = HUB.channels.findIndex(c => c.episodes && c.episodes.length > 0);
-          if (firstWithEp >= 0) selCh = firstWithEp;
         }
         render();
       } catch (e) {
@@ -636,13 +734,11 @@
 
       updatePageNavUI();
       if (activePage === 2) {
-        renderScheduleBoard();
-        return;
-      }
-      if (activePage === 3) {
         renderResurgenceStudio();
         return;
       }
+      renderUnifiedBoard();
+      return;
 
       // Top Studio Switcher with Avatars
       let html = '<div class="studio-tabs">';
@@ -1532,7 +1628,7 @@
       '03_danmen_jp': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] }
     };
 
-    async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms) {
+    async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms, schedOverride) {
       const origHtml = btn.dataset.origHtml || btn.innerHTML;
       btn.dataset.origHtml = origHtml;
       btn.disabled = true;
@@ -1545,6 +1641,9 @@
         };
         if (Array.isArray(onlyPlatforms) && onlyPlatforms.length) {
           payload.platforms = onlyPlatforms;
+        }
+        if (schedOverride) {
+          payload.schedule_override = schedOverride;
         }
         const res = await fetch(YMT_BRIDGE_URL + '/api/launch-upload', {
           method: 'POST',
@@ -1644,47 +1743,189 @@
       render();
     }
 
-    function resetSchedChecks() {
-      try { localStorage.removeItem(SCHED_CHECK_KEY); } catch {}
+    function loadCapcutPlans() {
+      try { return JSON.parse(localStorage.getItem(CAPCUT_PLAN_KEY) || '{}'); } catch { return {}; }
+    }
+
+    function saveCapcutPlans(map) {
+      try { localStorage.setItem(CAPCUT_PLAN_KEY, JSON.stringify(map)); } catch {}
+    }
+
+    async function openCapcutApp(projName, btn) {
+      const orig = btn ? (btn.dataset.orig || btn.innerHTML) : '';
+      if (btn) {
+        btn.dataset.orig = orig;
+        btn.disabled = true;
+        btn.innerText = '⏳ 캡컷 실행 중...';
+      }
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/open-capcut', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ project: projName || '' })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || 'CapCut 실행 실패');
+        showToast(projName ? ('🎬 CapCut 실행됨: ' + projName) : '🎬 CapCut 실행 완료!');
+        if (btn) {
+          btn.innerText = '✅ 캡컷 열림!';
+          setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 2200);
+        }
+      } catch (e) {
+        if (btn) { btn.disabled = false; btn.innerHTML = orig; }
+        alert('PC 로컬 브리지(8899)에 연결할 수 없습니다.\n(' + e.message + ')');
+      }
+    }
+
+    async function fetchCapcutDrafts() {
+      if (CAPCUT_DRAFTS !== null) return;
+      if (/iPhone|iPad|Android/i.test(navigator.userAgent || '')) { CAPCUT_DRAFTS = []; return; }
+      try {
+        const ctrl = new AbortController();
+        const t = setTimeout(() => ctrl.abort(), 1500);
+        const res = await fetch(YMT_BRIDGE_URL + '/api/capcut-drafts', { signal: ctrl.signal });
+        clearTimeout(t);
+        if (res.ok) {
+          const j = await res.json();
+          CAPCUT_DRAFTS = (j && j.drafts) || [];
+          render();
+          return;
+        }
+      } catch {}
+      CAPCUT_DRAFTS = [];
+    }
+
+    function toggleCapcutPlan(chId, rowKey, dayYmd, dayLabel, time, checked) {
+      const map = loadCapcutPlans();
+      const key = rowKey + '::' + dayYmd;
+      if (checked) {
+        map[key] = true;
+        saveCapcutPlans(map);
+        selectedSlot = { mode: 'capcut', chId, rowKey, dayYmd, dayLabel, time };
+        fetchCapcutDrafts();
+        openCapcutApp('');
+      } else {
+        delete map[key];
+        saveCapcutPlans(map);
+        if (selectedSlot && selectedSlot.mode === 'capcut' && selectedSlot.rowKey === rowKey && selectedSlot.dayYmd === dayYmd) {
+          selectedSlot = null;
+        }
+      }
       render();
     }
 
+    function selectCapcutCell(chId, rowKey, dayYmd, dayLabel, time) {
+      selectedSlot = { mode: 'capcut', chId, rowKey, dayYmd, dayLabel, time };
+      fetchCapcutDrafts();
+      openCapcutApp('');
+      render();
+      scrollToDock();
+    }
+
+    function selectEpSlot(chId, epId, dayYmd, dayLabel, time) {
+      selectedSlot = { mode: 'ep', chId, epId, dayYmd: dayYmd || '', dayLabel: dayLabel || '', time: time || '' };
+      render();
+      scrollToDock();
+    }
+
+    function selectCtSlot(chId, videoId, dayYmd, dayLabel, time) {
+      const ch = (HUB && HUB.channels || []).find(c => c.id === chId);
+      const ctItem = ch && (ch.ct_schedule || []).find(x => x.video_id === videoId);
+      selectedSlot = { mode: 'ct', chId, videoId, ctItem: ctItem || null, dayYmd: dayYmd || '', dayLabel: dayLabel || '', time: time || '' };
+      render();
+      scrollToDock();
+    }
+
+    function pickArchiveEp(val) {
+      if (!val) return;
+      const [chId, epId] = val.split('::');
+      if (chId && epId) {
+        selectEpSlot(chId, epId, '', '', '');
+      }
+    }
+
+    function scrollToDock() {
+      setTimeout(() => {
+        const dock = document.getElementById('actionDock');
+        if (dock) dock.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 60);
+    }
+
+    function resetSchedChecks() {
+      try {
+        localStorage.removeItem(SCHED_CHECK_KEY);
+        localStorage.removeItem(CAPCUT_PLAN_KEY);
+      } catch {}
+      render();
+    }
+
+    function isLongformEp(ep) {
+      if (!ep) return false;
+      if (ep.track === 'longform' || ep.is_short === false) return true;
+      if (ep.track === 'shorts' || ep.is_short === true) return false;
+      const s = String(ep.episode_id || '') + ' ' + String(ep.episode_title || '');
+      return /(?:^|[\s_\[])LF\d+/i.test(s) || /롱폼/.test(s);
+    }
+
     function buildScheduleMatrix() {
-      const days = getKstYmdList(6);
+      const days = getKstYmdList(7);
+      const capcutPlans = loadCapcutPlans();
       const rows = [];
       const fills = [];
       let keepCount = 0;
+      let pubCount = 0;
       let todayFillCount = 0;
+      let capcutCount = 0;
 
-      SCHED_CHANNELS.forEach(spec => {
+      SCHED_ROWS.forEach(spec => {
         const ch = (HUB && HUB.channels || []).find(c => c.id === spec.id);
         if (!ch) return;
-        const eps = ch.episodes || [];
+
+        const allEps = (ch.episodes || []).filter(e => {
+          if (spec.track === 'longform') return isLongformEp(e);
+          if (spec.track === 'shorts') return !isLongformEp(e);
+          return true;
+        });
+
         const byDate = {};
+        const seenVidIds = new Set();
         const readyQueue = [];
 
-        eps.forEach(e => {
+        allEps.forEach(e => {
           const st = e.publish_status || 'ready';
           const ymd = String(e.published_at || '').slice(0, 10);
           if ((st === 'scheduled' || st === 'published') && ymd.length === 10) {
-            if (!byDate[ymd]) byDate[ymd] = e;
+            if (!byDate[ymd]) byDate[ymd] = [];
+            byDate[ymd].push({ kind: 'ep', status: st, ep: e, isLong: isLongformEp(e), timeStr: String(e.published_at || '').slice(11, 16) });
+            if (e.yt_video_id) seenVidIds.add(e.yt_video_id);
           } else if (st === 'ready' || st === 'unlisted') {
             readyQueue.push(e);
           }
         });
+
+        // Merge Control Tower published/scheduled videos not already matched in Hub episodes
+        (ch.ct_schedule || []).forEach(v => {
+          if (v.video_id && seenVidIds.has(v.video_id)) return;
+          const isLong = (v.track === 'longform' || v.is_short === false);
+          if (spec.track === 'longform' && !isLong) return;
+          if (spec.track === 'shorts' && isLong) return;
+          const ymd = String(v.published_at || '').slice(0, 10);
+          if (ymd.length !== 10) return;
+          if (!byDate[ymd]) byDate[ymd] = [];
+          byDate[ymd].push({ kind: 'ct', status: v.status || 'published', ct: v, isLong, timeStr: String(v.published_at || '').slice(11, 16) });
+        });
+
         readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
 
         let qIdx = 0;
         const cells = days.map(day => {
-          const existing = byDate[day.ymd];
-          if (existing) {
-            keepCount++;
-            return {
-              type: 'keep',
-              day,
-              ep: existing,
-              statusLabel: existing.publish_status === 'published' ? '✅ 발행 완료' : '✅ 예약 유지'
-            };
+          const existingList = byDate[day.ymd];
+          if (existingList && existingList.length) {
+            existingList.forEach(x => {
+              if (x.status === 'published') pubCount++;
+              else keepCount++;
+            });
+            return { type: 'existing', day, items: existingList };
           }
           if (qIdx < readyQueue.length) {
             const nextEp = readyQueue[qIdx++];
@@ -1693,36 +1934,41 @@
               type: 'fill',
               day,
               ch,
+              spec,
               time: spec.time,
               ep: nextEp,
+              isLong: isLongformEp(nextEp),
               checkKey
             };
             fills.push(item);
             if (day.isToday) todayFillCount++;
             return item;
           }
-          return { type: 'plan', day };
+          const ccKey = spec.key + '::' + day.ymd;
+          if (capcutPlans[ccKey]) {
+            capcutCount++;
+            return { type: 'capcut', day, ccKey };
+          }
+          return { type: 'plan', day, ccKey };
         });
 
-        rows.push({ ch, time: spec.time, cells });
+        rows.push({ ch, spec, time: spec.time, cells });
       });
 
-      return { days, rows, fills, keepCount, todayFillCount };
+      return { days, rows, fills, keepCount, pubCount, todayFillCount, capcutCount };
     }
 
     function updatePageNavUI() {
       const wrap = document.getElementById('mainWrap');
       const t1 = document.getElementById('ptab-1');
       const t2 = document.getElementById('ptab-2');
-      const t3 = document.getElementById('ptab-3');
-      const badge = document.getElementById('ptab2-badge');
+      const badge = document.getElementById('ptab1-badge');
       if (wrap) {
-        wrap.classList.toggle('wide', activePage === 2);
-        wrap.classList.toggle('wider', activePage === 3);
+        wrap.classList.toggle('wide', activePage === 1);
+        wrap.classList.toggle('wider', activePage === 2);
       }
       if (t1) t1.classList.toggle('active', activePage === 1);
       if (t2) t2.classList.toggle('active', activePage === 2);
-      if (t3) t3.classList.toggle('active', activePage === 3);
       if (badge && HUB) {
         const m = buildScheduleMatrix();
         if (m.fills.length > 0) {
@@ -1735,10 +1981,10 @@
     }
 
     function setPage(p) {
-      activePage = (p === 2 || p === 3) ? p : 1;
+      activePage = p === 2 ? 2 : 1;
       try {
         const u = new URL(window.location.href);
-        if (activePage === 2 || activePage === 3) u.searchParams.set('page', String(activePage));
+        if (activePage === 2) u.searchParams.set('page', '2');
         else u.searchParams.delete('page');
         window.history.replaceState({}, '', u.toString());
       } catch {}
@@ -1762,29 +2008,6 @@
       render();
     }
 
-    function jumpToEpisode(chId, epId) {
-      if (!HUB || !HUB.channels) return;
-      const ci = HUB.channels.findIndex(c => c.id === chId);
-      if (ci >= 0) {
-        selCh = ci;
-        const eps = HUB.channels[ci].episodes || [];
-        const ei = epId ? eps.findIndex(e => e.episode_id === epId) : 0;
-        selEp = ei >= 0 ? ei : 0;
-        selPt = 0;
-        try {
-          const u = new URL(window.location.href);
-          u.searchParams.set('ch', chId);
-          if (epId) u.searchParams.set('ep', epId);
-          else u.searchParams.delete('ep');
-          u.searchParams.delete('page');
-          window.history.replaceState({}, '', u.toString());
-        } catch {}
-      }
-      activePage = 1;
-      render();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
     function epShortLabel(e) {
       let s = epDisplayName(e);
       s = s.replace(/\.(mp4|mov|mkv)$/i, '')
@@ -1796,29 +2019,277 @@
       return s || epDisplayName(e);
     }
 
-    function renderScheduleBoard() {
+    let QUICK_COPY_MAP = {};
+
+    function pickFirstOption(rawText, label) {
+      const s = String(rawText || '').trim();
+      if (!s) return '';
+      const lbl = String(label || '').toLowerCase();
+      if (/제목|title|후보|옵션/.test(lbl)) {
+        const lines = s.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        if (lines.length > 1) {
+          const first = lines.find(l => /^(1[\.\)]|①|\[?1안\]?|추천|★)/.test(l)) || lines[0];
+          return first.replace(/^(?:1[\.\)]\s*|①\s*|\[?1안\]?\s*[:\-]?\s*|★?\s*추천\s*\d*\s*[:\-]?\s*)/, '').trim();
+        }
+        return s.replace(/^(?:1[\.\)]\s*|①\s*|\[?1안\]?\s*[:\-]?\s*)/, '').trim();
+      }
+      return s;
+    }
+
+    function classifyCopySlot(label) {
+      const l = String(label || '').toLowerCase();
+      if (/제목|title/.test(l)) return { key: 'title', name: '📋 제목' };
+      if (/고정\s*댓글|댓글|comment/.test(l)) return { key: 'comment', name: '💬 고정댓글' };
+      if (/태그|tag/.test(l)) return { key: 'tags', name: '🏷️ 태그' };
+      if (/설명|본문|캡션|caption|desc/.test(l)) return { key: 'body', name: '📝 본문/설명' };
+      if (/링크|쿠팡|dm/.test(l)) return { key: 'link', name: '🔗 ' + String(label || '링크').slice(0, 12) };
+      return { key: 'other_' + l.slice(0, 10), name: '📋 ' + String(label || '복사').slice(0, 14) };
+    }
+
+    function copyQuickText(mapKey, btn) {
+      const txt = QUICK_COPY_MAP[mapKey] || '';
+      if (!txt) return;
+      const orig = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = orig;
+      const ok = () => {
+        btn.innerText = '✅ 복사됨';
+        btn.classList.add('copied');
+        showToast('복사 완료 ✓');
+        setTimeout(() => { btn.innerText = orig; btn.classList.remove('copied'); }, 1200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(ok).catch(() => fb(txt, ok));
+      } else {
+        fb(txt, ok);
+      }
+    }
+
+    function buildActionDockHtml(matrix) {
+      QUICK_COPY_MAP = {};
+      // Auto-select first today-fill or first fill if nothing selected yet
+      if (!selectedSlot && matrix.fills.length > 0) {
+        const first = matrix.fills.find(f => f.day.isToday) || matrix.fills[0];
+        selectedSlot = {
+          mode: 'ep',
+          chId: first.ch.id,
+          epId: first.ep.episode_id,
+          dayYmd: first.day.ymd,
+          dayLabel: first.day.label,
+          time: first.time
+        };
+      }
+      if (!selectedSlot) {
+        return '<div id="actionDock" class="action-dock"><div style="font-size:13.5px;color:#64748b;font-weight:700;text-align:center;padding:8px;">위 7일 표에서 아무 영상이나 날짜 칸을 클릭하면 원클릭 업로드·복붙 패널이 여기 열립니다.</div></div>';
+      }
+
+      const ch = (HUB.channels || []).find(c => c.id === selectedSlot.chId);
+      if (!ch) return '';
+      const avHtml = ch.avatar
+        ? '<span class="dock-av"><img src="' + esc(ch.avatar) + '" alt=""></span>'
+        : '<span class="dock-av" style="background:' + esc(ch.color || '#2563eb') + '">' + esc(ch.mono || 'IO') + '</span>';
+
+      // Mode 1: CapCut Export Slot
+      if (selectedSlot.mode === 'capcut') {
+        const drafts = CAPCUT_DRAFTS || [];
+        let draftHtml = '';
+        if (CAPCUT_DRAFTS === null) {
+          draftHtml = '<div style="font-size:12px;color:#6d28d9;font-weight:700;">⏳ PC 캡컷 프로젝트 목록 불러오는 중...</div>';
+        } else if (!drafts.length) {
+          draftHtml = '<div style="font-size:12px;color:#64748b;">PC 로컬 브리지(8899)가 켜져 있으면 최근 캡컷 프로젝트가 여기 자동 표시됩니다.</div>';
+        } else {
+          draftHtml = '<div style="font-size:12px;font-weight:800;color:#5b21b6;margin-bottom:4px;">🎬 최근 캡컷 프로젝트 (클릭 시 목록 맨 앞으로 정렬 후 CapCut 즉시 실행)</div><div class="capcut-draft-grid">';
+          drafts.slice(0, 14).forEach(d => {
+            const cls = 'capcut-draft-btn' + (d.exported ? ' exported' : '');
+            const tag = d.exported ? '✅ ' : '🎬 ';
+            draftHtml += '<button class="' + cls + '" onclick="openCapcutApp(\'' + esc(d.name).replace(/'/g, "\\'") + '\', this)">' + tag + esc(d.name) + '</button>';
+          });
+          draftHtml += '</div>';
+        }
+        return '<div id="actionDock" class="action-dock capcut-mode">'
+          + '<div class="dock-head">'
+          + '<div class="dock-title-wrap">' + avHtml
+          + '<div><div class="dock-ep-title">🎬 캡컷 내보내기 예정 · ' + esc(ch.name) + ' (' + esc(selectedSlot.dayLabel || selectedSlot.dayYmd) + ')</div>'
+          + '<div class="dock-ep-sub">' + esc(selectedSlot.time || '') + ' · 내보내기 후 "영상 다 만들고 내보내기했어"라고 하시면 바로 허브 등록됩니다.</div></div></div>'
+          + '<button class="btn-ymt" style="background:#7c3aed" onclick="openCapcutApp(\'\', this)">🎬 캡컷 창 바로 띄우기</button>'
+          + '</div>'
+          + draftHtml
+          + '</div>';
+      }
+
+      // Mode 2: Control Tower Only Video (published/scheduled directly without Hub copy)
+      if (selectedSlot.mode === 'ct') {
+        const v = selectedSlot.ctItem || {};
+        const stBadge = v.status === 'published'
+          ? '<span style="background:#dcfce7;color:#166534;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">✅ 발행 완료' + (v.views ? ' · ' + Number(v.views).toLocaleString() + '회' : '') + '</span>'
+          : '<span style="background:#dbeafe;color:#1e40af;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">⏰ 예약 유지</span>';
+        const ytUrl = v.video_id ? ('https://studio.youtube.com/video/' + encodeURIComponent(v.video_id) + '/edit') : '';
+        const watchUrl = v.video_id ? ('https://youtu.be/' + encodeURIComponent(v.video_id)) : '';
+        return '<div id="actionDock" class="action-dock">'
+          + '<div class="dock-head">'
+          + '<div class="dock-title-wrap">' + avHtml
+          + '<div><div class="dock-ep-title">' + (v.is_short === false ? '<span class="scard-lf">🎬 롱폼</span>' : '') + esc(v.title || '유튜브 영상') + '</div>'
+          + '<div class="dock-ep-sub">' + esc(ch.name) + ' · ' + esc(v.published_at || selectedSlot.dayLabel) + '</div></div></div>'
+          + stBadge
+          + '</div>'
+          + '<div class="dock-actions">'
+          + (watchUrl ? '<a class="btn-video" href="' + watchUrl + '" target="_blank" rel="noopener">▶️ 유튜브에서 보기</a>' : '')
+          + (ytUrl ? '<a class="btn-dl" href="' + ytUrl + '" target="_blank" rel="noopener">⚙️ YouTube Studio 편집</a>' : '')
+          + '<button class="btn-dl" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>'
+          + '</div></div>';
+      }
+
+      // Mode 3: Full Upload Hub Episode
+      const ep = (ch.episodes || []).find(e => e.episode_id === selectedSlot.epId);
+      if (!ep) return '';
+      const isMobile = /iPhone|iPad|Android/i.test(navigator.userAgent || '');
+      const vidList = ep.videos || [];
+      const primaryVideoName = vidList.length ? String(vidList[0].filename || vidList[0].name || '').trim() : '';
+      const schedOverride = (selectedSlot.dayLabel ? (selectedSlot.dayLabel + ' ') : '') + (selectedSlot.time || '');
+
+      let stBadge = '';
+      if (ep.publish_status === 'published') {
+        stBadge = '<span style="background:#dcfce7;color:#166534;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">✅ 발행 완료' + (ep.yt_views ? ' · ' + ep.yt_views.toLocaleString() + '회' : '') + '</span>';
+      } else if (ep.publish_status === 'scheduled') {
+        stBadge = '<span style="background:#dbeafe;color:#1e40af;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">⏰ 예약 유지</span>';
+      } else {
+        stBadge = '<span style="background:#fef3c7;color:#b45309;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">🚀 업로드 대기</span>';
+      }
+
+      // 1) Action buttons row (Upload Helper + Thumb + CapCut + Video Download + Auto DM)
+      let actHtml = '<div class="dock-actions">';
+      const ymtCfg = YMT_CHANNELS[ch.id];
+      if (ymtCfg && !isMobile) {
+        const eCh = esc(ch.id), eEp = esc(ep.episode_id), eVn = esc(primaryVideoName), eSc = esc(schedOverride);
+        actHtml += '<button class="btn-ymt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', null, \'' + eSc + '\')">🚀 전체 열기</button>';
+        if (ymtCfg.platforms.includes('youtube')) {
+          actHtml += '<button class="btn-plat yt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'youtube\'], \'' + eSc + '\')">' + ICON_YT + '유튜브</button>';
+        }
+        if (ymtCfg.platforms.includes('meta_business')) {
+          actHtml += '<button class="btn-plat meta" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'meta_business\'], \'' + eSc + '\')">' + ICON_META + '메타</button>';
+        }
+        if (ymtCfg.platforms.includes('tiktok')) {
+          actHtml += '<button class="btn-plat tt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'tiktok\'], \'' + eSc + '\')">' + ICON_TT + '틱톡</button>';
+        }
+      }
+      if (!isMobile && ep.thumbnail_guide) {
+        actHtml += '<button class="btn-thumb-dl" style="margin-top:0" onclick="extractThumbTop1(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(primaryVideoName) + '\')">📸 1·2·3순위 썸네일 받기</button>';
+      }
+      if (!isMobile) {
+        actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>';
+      }
+
+      // Media save / download buttons
+      const allDirect = vidList.filter(v => v.directUrl);
+      if (vidList.length > 1 && allDirect.length === vidList.length) {
+        actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveAllMediaToPhotos(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">📱 전체 저장 (' + vidList.length + '개)</button>';
+      } else if (vidList.length > 0) {
+        const v0 = vidList[0];
+        if (v0.directUrl) {
+          actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveVideoToPhotos(this, \'' + esc(v0.directUrl) + '\', \'' + esc(primaryVideoName || 'video.mp4') + '\')">📱 사진첩 저장</button>';
+        }
+        if (v0.downloadUrl) {
+          actHtml += '<a class="btn-dl" style="padding:8px 11px;font-size:12.5px;" href="' + esc(toDirectDriveUrl(v0.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + esc(toDirectDriveUrl(v0.downloadUrl)) + '\', \'' + esc(primaryVideoName || 'video.mp4') + '\')">⬇ 영상 받기</a>';
+        }
+      }
+      if (ch.dm_tools && ch.dm_tools.length) {
+        const dmEng = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
+        actHtml += '<button class="btn-dm-run" style="padding:8px 12px;font-size:12.5px;" onclick="triggerAutoDm(\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', this)">🤖 ' + dmEng + ' 자동 DM</button>';
+      }
+      actHtml += '</div>';
+
+      // Thumbnail preview grid container
+      if (!isMobile && ep.thumbnail_guide) {
+        actHtml += '<div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;margin-bottom:10px;"></div>';
+      }
+      if (ch.dm_tools && ch.dm_tools.length) {
+        actHtml += '<div id="dmStatusBox" class="dm-status-line" style="margin-bottom:10px;">⏳ 자동 DM 상태 확인 중...</div>';
+        setTimeout(() => refreshDmStatus(ch.id, ep.episode_id), 80);
+      }
+
+      // 2) Platform 1-Option Instant Copy Matrix (No clutter!)
+      const platforms = normalizePlatforms(ch.id, ep.platforms || []);
+      const platIcons = { youtube: '▶️', facebook: '📘', instagram: '📸', tiktok: '♪', tiktok_clip: '♪', naver_clip: '🟢' };
+      let copyHtml = '<div class="copy-matrix">';
+      let previewCards = '';
+
+      platforms.forEach((p, pi) => {
+        const items = (p.items || []).filter(it => it && String(it.text || '').trim());
+        if (!items.length) return;
+        const usedSlots = new Set();
+        let btns = '';
+        items.forEach((it, ii) => {
+          const slot = classifyCopySlot(it.label);
+          if (usedSlots.has(slot.key)) return;
+          usedSlots.add(slot.key);
+          const cleanTxt = pickFirstOption(it.text, it.label);
+          const mKey = 'qc_' + pi + '_' + ii;
+          QUICK_COPY_MAP[mKey] = cleanTxt;
+          btns += '<button class="copy-btn-1" onclick="copyQuickText(\'' + mKey + '\', this)">' + esc(slot.name) + '</button>';
+          previewCards += '<div class="dock-preview-card"><h4>' + esc(p.name) + ' · ' + esc(slot.name) + '</h4><pre>' + esc(cleanTxt) + '</pre></div>';
+        });
+        if (btns) {
+          copyHtml += '<div class="copy-plat-row"><span class="copy-plat-name">' + (platIcons[p.id] || '📌') + ' ' + esc(p.name) + '</span>' + btns + '</div>';
+        }
+      });
+      copyHtml += '</div>';
+
+      if (previewCards) {
+        copyHtml += '<details class="dock-preview"><summary>👁 추천 1안 텍스트 미리보기 (필요할 때만 펼치기)</summary><div class="dock-preview-body">' + previewCards + '</div></details>';
+      }
+
+      return '<div id="actionDock" class="action-dock">'
+        + '<div class="dock-head">'
+        + '<div class="dock-title-wrap">' + avHtml
+        + '<div><div class="dock-ep-title">' + (isLongformEp(ep) ? '<span class="scard-lf">🎬 롱폼</span>' : '') + esc(epShortLabel(ep)) + '</div>'
+        + '<div class="dock-ep-sub">' + esc(ch.name) + (schedOverride ? (' · 📅 ' + esc(schedOverride)) : '') + '</div></div></div>'
+        + stBadge
+        + '</div>'
+        + actHtml
+        + copyHtml
+        + '</div>';
+    }
+
+    function renderUnifiedBoard() {
       const app = document.getElementById('app');
       const checks = loadSchedChecks();
-      const { days, rows, fills, keepCount, todayFillCount } = buildScheduleMatrix();
+      const matrix = buildScheduleMatrix();
+      const { days, rows, fills, keepCount, pubCount, todayFillCount, capcutCount } = matrix;
       const doneCount = fills.filter(f => checks[f.checkKey]).length;
 
       let html = '';
       html += '<div class="sched-kpis">'
-        + '<div class="sched-kpi"><div class="k-lbl">기존 예약 유지 (수정 0건)</div><div class="k-val" style="color:#16a34a">' + keepCount + '편</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">발행 완료 · 예약 유지</div><div class="k-val" style="color:#16a34a">' + pubCount + '완료 · ' + keepCount + '예약</div></div>'
         + '<div class="sched-kpi"><div class="k-lbl">빈칸 채우기 (대기 영상)</div><div class="k-val" style="color:#2563eb">' + fills.length + '편</div></div>'
         + '<div class="sched-kpi"><div class="k-lbl">오늘(' + days[0].label + ') 바로 채우기</div><div class="k-val" style="color:#d97706">' + todayFillCount + '편</div></div>'
-        + '<div class="sched-kpi"><div class="k-lbl">완료 체크 진행률</div><div class="k-val">' + doneCount + ' / ' + fills.length + '</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">완료 체크 · 캡컷 대기</div><div class="k-val">' + doneCount + '/' + fills.length + (capcutCount ? (' · 🎬' + capcutCount) : '') + '</div></div>'
         + '</div>';
+
+      // Build archive episode quick dropdown
+      let archOpts = '<option value="">📦 과거·전체 에피소드 불러오기...</option>';
+      (HUB.channels || []).forEach(c => {
+        if (!c.episodes || !c.episodes.length) return;
+        archOpts += '<optgroup label="' + esc(c.name) + ' (' + c.episodes.length + ')">';
+        c.episodes.forEach(e => {
+          const stIco = e.publish_status === 'published' ? '✅ ' : (e.publish_status === 'scheduled' ? '⏰ ' : '🚀 ');
+          archOpts += '<option value="' + esc(c.id + '::' + e.episode_id) + '">' + esc(stIco + epShortLabel(e)) + '</option>';
+        });
+        archOpts += '</optgroup>';
+      });
 
       html += '<div class="sched-toolbar">'
         + '<div class="sched-filters">'
-        + '<button class="sched-fbtn' + (schedFilter === 'all' ? ' active' : '') + '" onclick="setSchedFilter(\'all\')">전체 일정표</button>'
-        + '<button class="sched-fbtn' + (schedFilter === 'fill' ? ' active' : '') + '" onclick="setSchedFilter(\'fill\')">🚀 빈칸 채우기만 (' + fills.length + ')</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'all' ? ' active' : '') + '" onclick="setSchedFilter(\'all\')">전체 7일</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'fill' ? ' active' : '') + '" onclick="setSchedFilter(\'fill\')">🚀 빈칸 채우기 (' + fills.length + ')</button>'
         + '<button class="sched-fbtn' + (schedFilter === 'today' ? ' active' : '') + '" onclick="setSchedFilter(\'today\')">🔥 오늘만 (' + todayFillCount + ')</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'done_pub' ? ' active' : '') + '" onclick="setSchedFilter(\'done_pub\')">✅ 발행·예약</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'capcut' ? ' active' : '') + '" onclick="setSchedFilter(\'capcut\')">🎬 캡컷 내보내기 (' + capcutCount + ')</button>'
         + '</div>'
-        + '<button class="sched-fbtn" onclick="resetSchedChecks()">체크 초기화</button>'
-        + '</div>';
+        + '<div class="archive-bar">'
+        + '<select class="archive-sel" onchange="pickArchiveEp(this.value); this.value=\'\';">' + archOpts + '</select>'
+        + '<button class="sched-fbtn" onclick="resetSchedChecks()">초기화</button>'
+        + '</div></div>';
 
+      // 7-Day Unified Table
       html += '<div class="sched-table-wrap"><table class="sched-table"><thead><tr><th class="sched-ch-cell">채널 / 발행 시각</th>';
       days.forEach(d => {
         html += '<th>' + esc(d.label) + (d.isToday ? ' <span style="color:#d97706">오늘</span>' : '') + '</th>';
@@ -1827,67 +2298,83 @@
 
       rows.forEach(r => {
         const avHtml = r.ch.avatar
-          ? '<span style="width:22px;height:22px;border-radius:50%;overflow:hidden;flex-shrink:0;display:inline-block;border:1px solid #e2e8f0;"><img src="' + esc(r.ch.avatar) + '" style="width:100%;height:100%;object-fit:cover;display:block;" alt=""></span>'
-          : '';
+          ? '<span style="width:20px;height:20px;border-radius:50%;overflow:hidden;flex-shrink:0;display:inline-block;border:1px solid #e2e8f0;"><img src="' + esc(r.ch.avatar) + '" style="width:100%;height:100%;object-fit:cover;display:block;" alt=""></span>'
+          : '<span style="width:20px;height:20px;border-radius:50%;flex-shrink:0;display:inline-grid;place-items:center;font-size:9px;font-weight:900;color:#fff;background:' + esc(r.ch.color || '#2563eb') + '">' + esc(r.ch.mono || 'IO') + '</span>';
         html += '<tr><td class="sched-ch-cell">'
-          + '<button class="sched-ch-btn" onclick="jumpToEpisode(\'' + esc(r.ch.id) + '\', \'\')">' + avHtml + '<span>' + esc(r.ch.name) + '</span></button>'
+          + '<div class="sched-ch-btn" style="cursor:default;">' + avHtml + '<span>' + esc(r.spec.label) + '</span></div>'
           + '<div class="sched-ch-time">' + esc(r.time) + '</div>'
           + '</td>';
 
         r.cells.forEach(c => {
-          const muted = (schedFilter === 'fill' && c.type !== 'fill') || (schedFilter === 'today' && !(c.type === 'fill' && c.day.isToday));
+          const muted = (schedFilter === 'fill' && c.type !== 'fill')
+            || (schedFilter === 'today' && !(c.type === 'fill' && c.day.isToday))
+            || (schedFilter === 'done_pub' && c.type !== 'existing')
+            || (schedFilter === 'capcut' && c.type !== 'capcut');
           if (muted) {
-            html += '<td style="opacity:0.25"><div class="scard plan"><div class="scard-title">' + (c.ep ? esc(epShortLabel(c.ep)) : '예정') + '</div></div></td>';
+            html += '<td style="opacity:0.2"><div class="scard plan"><div class="scard-sub">—</div></div></td>';
             return;
           }
-          if (c.type === 'keep') {
-            html += '<td><div class="scard keep" title="' + esc(epDisplayName(c.ep)) + '">'
-              + '<div class="scard-top"><span class="scard-tag keep">' + c.statusLabel + '</span></div>'
-              + '<div class="scard-title">' + esc(epShortLabel(c.ep)) + '</div>'
-              + '<div class="scard-sub">' + esc(String(c.ep.published_at || '').slice(11, 16) || '예약됨') + '</div>'
-              + '</div></td>';
+
+          if (c.type === 'existing') {
+            html += '<td><div class="scard-stack">';
+            c.items.forEach(it => {
+              const isPub = it.status === 'published';
+              const clsBase = isPub ? 'published' : 'keep';
+              const tagTxt = isPub ? '✅ 발행 완료' : '✅ 예약 유지';
+              const lfBadge = (it.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
+              if (it.kind === 'ep') {
+                const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
+                const viewsTxt = (isPub && it.ep.yt_views) ? (' · ' + it.ep.yt_views.toLocaleString() + '회') : '';
+                html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(it.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
+                  + '<div class="scard-top"><span class="scard-tag ' + clsBase + '">' + tagTxt + '</span></div>'
+                  + '<div class="scard-title">' + lfBadge + esc(epShortLabel(it.ep)) + '</div>'
+                  + '<div class="scard-sub">' + esc(it.timeStr || '예약됨') + viewsTxt + '</div>'
+                  + '</div>';
+              } else {
+                const isSel = selectedSlot && selectedSlot.mode === 'ct' && selectedSlot.chId === r.ch.id && selectedSlot.videoId === it.ct.video_id;
+                const viewsTxt = (isPub && it.ct.views) ? (' · ' + Number(it.ct.views).toLocaleString() + '회') : '';
+                html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" title="' + esc(it.ct.title) + '" onclick="selectCtSlot(\'' + esc(r.ch.id) + '\', \'' + esc(it.ct.video_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
+                  + '<div class="scard-top"><span class="scard-tag ' + clsBase + '">' + tagTxt + '</span></div>'
+                  + '<div class="scard-title">' + lfBadge + esc(it.ct.title) + '</div>'
+                  + '<div class="scard-sub">' + esc(it.timeStr || '') + viewsTxt + '</div>'
+                  + '</div>';
+              }
+            });
+            html += '</div></td>';
           } else if (c.type === 'fill') {
             const isDone = !!checks[c.checkKey];
-            const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '');
+            const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === c.ep.episode_id;
+            const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '') + (isSel ? ' selected' : '');
             const tagCls = 'scard-tag ' + (c.day.isToday ? 'today' : 'fill');
             const tagTxt = isDone ? '☑️ 완료' : (c.day.isToday ? '🔥 오늘 채우기' : '🚀 빈칸 채우기');
-            html += '<td><div class="' + cls + '" title="' + esc(epDisplayName(c.ep)) + '">'
+            const lfBadge = (c.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
+            html += '<td><div class="' + cls + '" title="' + esc(epDisplayName(c.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
               + '<div class="scard-top"><span class="' + tagCls + '">' + tagTxt + '</span>'
-              + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onchange="toggleSchedCheck(\'' + esc(c.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
-              + '<div class="scard-title">' + esc(epShortLabel(c.ep)) + '</div>'
-              + '<button class="scard-act" onclick="jumpToEpisode(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\')">🚀 업로드 이동</button>'
+              + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onclick="event.stopPropagation()" onchange="toggleSchedCheck(\'' + esc(c.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
+              + '<div class="scard-title">' + lfBadge + esc(epShortLabel(c.ep)) + '</div>'
+              + '<button class="scard-act" onclick="event.stopPropagation(); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">⚡ 업로드·복붙</button>'
+              + '</div></td>';
+          } else if (c.type === 'capcut') {
+            const isSel = selectedSlot && selectedSlot.mode === 'capcut' && selectedSlot.rowKey === r.spec.key && selectedSlot.dayYmd === c.day.ymd;
+            html += '<td><div class="scard capcut' + (isSel ? ' selected' : '') + '" onclick="selectCapcutCell(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
+              + '<div class="scard-top"><span class="scard-tag capcut">🎬 캡컷 내보내기</span>'
+              + '<input type="checkbox" checked onclick="event.stopPropagation()" onchange="toggleCapcutPlan(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\', this.checked)" style="cursor:pointer;accent-color:#7c3aed;margin:0;" /></div>'
+              + '<div class="scard-sub" style="color:#5b21b6;font-weight:700;">내보내기 대기</div>'
+              + '<button class="scard-act capcut" onclick="event.stopPropagation(); selectCapcutCell(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">🎬 캡컷 열기</button>'
               + '</div></td>';
           } else {
-            html += '<td><div class="scard plan"><div>빈칸</div><div class="scard-sub">신작 제작 예정</div></div></td>';
+            html += '<td><div class="scard plan">'
+              + '<div style="font-size:11px;font-weight:700;">빈칸</div>'
+              + '<label class="capcut-toggle" title="체크하면 바로 CapCut 창이 열립니다"><input type="checkbox" onchange="toggleCapcutPlan(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\', this.checked)" /><span>🎬 캡컷 내보내기</span></label>'
+              + '</div></td>';
           }
         });
         html += '</tr>';
       });
       html += '</tbody></table></div>';
 
-      // Sequential Quick Action List
-      const sortedFills = fills.slice().sort((a, b) => a.day.ymd.localeCompare(b.day.ymd));
-      const visibleFills = schedFilter === 'today' ? sortedFills.filter(f => f.day.isToday) : sortedFills;
-      html += '<h3 class="sched-list-title">⚡ 순서대로 바로 채울 빈칸 목록 (클릭 시 해당 영상 업로드 화면 직행)</h3>';
-      if (!visibleFills.length) {
-        html += '<div class="empty-box"><strong>채울 빈칸이 없습니다 🎉</strong><p>현재 대기 중인 영상이 모두 예약되었거나 오늘 빈칸이 없습니다.</p></div>';
-      } else {
-        html += '<div class="sched-list">';
-        visibleFills.forEach(item => {
-          const isDone = !!checks[item.checkKey];
-          html += '<div class="srow' + (isDone ? ' done' : '') + '">'
-            + '<div style="display:flex;align-items:flex-start;gap:9px;min-width:0;">'
-            + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onchange="toggleSchedCheck(\'' + esc(item.checkKey) + '\')" style="margin-top:3px;cursor:pointer;accent-color:#16a34a;" />'
-            + '<div style="min-width:0;">'
-            + '<div style="font-size:12px;font-weight:800;color:' + (item.day.isToday ? '#d97706' : '#2563eb') + '">'
-            + esc(item.day.label) + ' · <span style="color:#111827">' + esc(item.ch.name) + '</span> <span style="color:#6b7280;font-weight:600">' + esc(item.time) + '</span></div>'
-            + '<div style="font-size:13.5px;font-weight:800;margin-top:2px;' + (isDone ? 'text-decoration:line-through;' : '') + '">' + esc(epDisplayName(item.ep)) + '</div>'
-            + '</div></div>'
-            + '<button class="scard-act" style="margin-top:0;padding:7px 11px;font-size:12px;flex-shrink:0;" onclick="jumpToEpisode(\'' + esc(item.ch.id) + '\', \'' + esc(item.ep.episode_id) + '\')">🚀 바로 업로드</button>'
-            + '</div>';
-        });
-        html += '</div>';
-      }
+      // Unified Action Dock (directly below the 7-day table!)
+      html += buildActionDockHtml(matrix);
 
       app.innerHTML = html;
     }
