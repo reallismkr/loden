@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 11:14 (파타야)",
+  "updated_at": "2026-12-10 12:15 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1672,7 +1672,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1391
+          "yt_views": 1399
         },
         {
           "schema_version": "1.0",
@@ -2097,9 +2097,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 45시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 44시간 뒤 정시 발사 추천",
             "recommended_at": "모레(12일·토) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 3.2시간 경과 (최소 권장 간격 48시간까지 44.8시간 남음)."
+            "reason": "직전 영상 업로드 후 4.2시간 경과 (최소 권장 간격 48시간까지 43.8시간 남음)."
           }
         },
         {
@@ -6946,10 +6946,10 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7255
+          "yt_views": 7256
         }
       ]
     }
   ],
-  "ct_synced_at": "2026-12-10 13:14:45 KST"
+  "ct_synced_at": "2026-12-10 14:15:17 KST"
 }
