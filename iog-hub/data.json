@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 00:21 (파타야)",
+  "updated_at": "2026-12-11 00:55 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6895,11 +6895,11 @@
             "date_label": "2026-12-13(일)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 1,
-            "emoji": "🔴",
-            "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +96회)",
-            "recommended_at": "모레(13일·일) 17:00~19:00 EST (한국 07:00~09:00) 이후 추천",
-            "reason": "직전 영상 'Why the U.S. President's C...'이 시간당 +96회로 아직 강한 상승 기류입니다 (기준: 0회/h)."
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "오늘분 완료 — 약 15시간 뒤 내일 1편 정시 발사",
+            "recommended_at": "오늘(11일·금) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 쇼츠 업로드 후 4.9시간 경과 (1일 1편 최소 간격 20시간까지 15.1시간 남음)."
           }
         },
         {
@@ -7607,5 +7607,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 02:21:51 KST"
+  "ct_synced_at": "2026-12-11 02:55:15 KST"
 }
