@@ -348,8 +348,8 @@
     .clip-link-banner.err { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
 
     /* Top Page Switcher (Page 1: Upload Hub / Page 2: 1일 1쇼츠 일정표 / Page 3: 역주행 스튜디오) */
-    .wrap.wide { max-width: 1140px; }
-    .wrap.wider { max-width: 1320px; }
+    .wrap.wide { max-width: 1380px; }
+    .wrap.wider { max-width: 1380px; }
     .page-nav {
       display: flex; gap: 8px; margin-bottom: 14px;
       background: #e9edf5; padding: 5px; border-radius: 12px;
@@ -413,43 +413,51 @@
       overflow-x: auto; background: var(--card); border: 1.5px solid var(--border);
       border-radius: 14px; margin-bottom: 16px;
     }
-    .sched-table { width: 100%; min-width: 820px; border-collapse: collapse; text-align: left; }
+    .sched-table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left; }
+    @media (max-width: 720px) { .sched-table { min-width: 680px; } }
     .sched-table th {
-      padding: 10px 10px; font-size: 12px; font-weight: 800; color: var(--sub);
+      padding: 8px 6px; font-size: 11.5px; font-weight: 800; color: var(--sub);
       border-bottom: 1.5px solid var(--border); background: #f8fafc;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
     .sched-table td {
-      padding: 8px; border-bottom: 1px solid #eef2f7; vertical-align: top; font-size: 12px;
+      padding: 6px 5px; border-bottom: 1px solid #eef2f7; vertical-align: top; font-size: 11.5px;
+      overflow: hidden;
     }
     .sched-table tr:last-child td { border-bottom: none; }
-    .sched-ch-cell { width: 165px; }
+    .sched-ch-cell { width: 136px; }
     .sched-ch-btn {
-      display: flex; align-items: center; gap: 7px; background: none; border: none; padding: 0;
-      font-family: inherit; font-size: 13px; font-weight: 800; color: var(--text); cursor: pointer; text-align: left;
+      display: flex; align-items: center; gap: 6px; background: none; border: none; padding: 0;
+      font-family: inherit; font-size: 12.5px; font-weight: 800; color: var(--text); cursor: pointer; text-align: left;
+      line-height: 1.25;
     }
     .sched-ch-btn:hover { color: #2563eb; }
-    .sched-ch-time { font-size: 11px; color: var(--muted); margin-top: 3px; font-weight: 600; }
+    .sched-ch-time { font-size: 10.5px; color: var(--muted); margin-top: 3px; font-weight: 600; line-height: 1.25; }
     .scard {
-      border-radius: 9px; padding: 8px 9px; line-height: 1.35; border: 1.5px solid var(--border);
-      background: #f9fafb;
+      border-radius: 8px; padding: 6px 7px; line-height: 1.3; border: 1.5px solid var(--border);
+      background: #f9fafb; min-width: 0;
     }
     .scard.keep { background: #f0fdf4; border-color: #bbf7d0; }
     .scard.fill { background: #eff6ff; border-color: #93c5fd; }
     .scard.fill.today { background: #fffbeb; border-color: #f59e0b; }
     .scard.fill.done { opacity: 0.52; background: #f0fdf4; border-color: #86efac; }
     .scard.plan { background: #fff; border-style: dashed; color: var(--muted); }
-    .scard-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-bottom: 3px; }
-    .scard-tag { font-size: 11px; font-weight: 800; }
+    .scard-top { display: flex; align-items: center; justify-content: space-between; gap: 3px; margin-bottom: 3px; }
+    .scard-tag { font-size: 10.5px; font-weight: 800; white-space: nowrap; }
     .scard-tag.keep { color: #15803d; }
     .scard-tag.fill { color: #1d4ed8; }
     .scard-tag.today { color: #b45309; }
-    .scard-title { font-weight: 800; color: var(--text); word-break: keep-all; }
+    .scard-title {
+      font-size: 11.5px; font-weight: 800; color: var(--text);
+      overflow-wrap: anywhere; word-break: break-word;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
     .scard.done .scard-title { text-decoration: line-through; }
-    .scard-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .scard-sub { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
     .scard-act {
-      margin-top: 6px; display: inline-flex; align-items: center; gap: 4px;
+      margin-top: 5px; display: inline-flex; align-items: center; gap: 3px;
       background: #2563eb; color: #fff; border: none; border-radius: 6px;
-      padding: 4px 8px; font-family: inherit; font-size: 11.5px; font-weight: 800; cursor: pointer;
+      padding: 3px 7px; font-family: inherit; font-size: 11px; font-weight: 800; cursor: pointer;
     }
     .scard-act:hover { background: #1d4ed8; }
     .scard.today .scard-act { background: #d97706; }
@@ -1774,6 +1782,17 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    function epShortLabel(e) {
+      let s = epDisplayName(e);
+      s = s.replace(/\.(mp4|mov|mkv)$/i, '')
+        .replace(/\(\d+\)\s*$/, '')
+        .replace(/_?(720p|1080p|4k|v\d+)$/gi, '')
+        .replace(/[_]+/g, ' ')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
+      return s || epDisplayName(e);
+    }
+
     function renderScheduleBoard() {
       const app = document.getElementById('app');
       const checks = loadSchedChecks();
@@ -1815,13 +1834,13 @@
         r.cells.forEach(c => {
           const muted = (schedFilter === 'fill' && c.type !== 'fill') || (schedFilter === 'today' && !(c.type === 'fill' && c.day.isToday));
           if (muted) {
-            html += '<td style="opacity:0.25"><div class="scard plan">' + (c.ep ? esc(epDisplayName(c.ep)) : '예정') + '</div></td>';
+            html += '<td style="opacity:0.25"><div class="scard plan"><div class="scard-title">' + (c.ep ? esc(epShortLabel(c.ep)) : '예정') + '</div></div></td>';
             return;
           }
           if (c.type === 'keep') {
-            html += '<td><div class="scard keep">'
+            html += '<td><div class="scard keep" title="' + esc(epDisplayName(c.ep)) + '">'
               + '<div class="scard-top"><span class="scard-tag keep">' + c.statusLabel + '</span></div>'
-              + '<div class="scard-title">' + esc(epDisplayName(c.ep)) + '</div>'
+              + '<div class="scard-title">' + esc(epShortLabel(c.ep)) + '</div>'
               + '<div class="scard-sub">' + esc(String(c.ep.published_at || '').slice(11, 16) || '예약됨') + '</div>'
               + '</div></td>';
           } else if (c.type === 'fill') {
@@ -1829,10 +1848,10 @@
             const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '');
             const tagCls = 'scard-tag ' + (c.day.isToday ? 'today' : 'fill');
             const tagTxt = isDone ? '☑️ 완료' : (c.day.isToday ? '🔥 오늘 채우기' : '🚀 빈칸 채우기');
-            html += '<td><div class="' + cls + '">'
+            html += '<td><div class="' + cls + '" title="' + esc(epDisplayName(c.ep)) + '">'
               + '<div class="scard-top"><span class="' + tagCls + '">' + tagTxt + '</span>'
               + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onchange="toggleSchedCheck(\'' + esc(c.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
-              + '<div class="scard-title">' + esc(epDisplayName(c.ep)) + '</div>'
+              + '<div class="scard-title">' + esc(epShortLabel(c.ep)) + '</div>'
               + '<button class="scard-act" onclick="jumpToEpisode(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\')">🚀 업로드 이동</button>'
               + '</div></td>';
           } else {
