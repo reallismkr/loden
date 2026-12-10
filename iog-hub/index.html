@@ -346,10 +346,114 @@
     }
     .clip-link-banner.show { display: block; }
     .clip-link-banner.err { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
+
+    /* Top Page Switcher (Page 1: Upload Hub / Page 2: 1일 1쇼츠 일정표) */
+    .wrap.wide { max-width: 1140px; }
+    .page-nav {
+      display: flex; gap: 8px; margin-bottom: 14px;
+      background: #e9edf5; padding: 5px; border-radius: 12px;
+    }
+    .page-tab {
+      flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      border: none; background: transparent; color: var(--sub);
+      border-radius: 9px; padding: 9px 12px; font-family: inherit;
+      font-size: 13.5px; font-weight: 800; cursor: pointer;
+      transition: background .14s, color .14s, box-shadow .14s;
+    }
+    .page-tab:hover { color: var(--text); }
+    .page-tab.active {
+      background: #ffffff; color: #1d4ed8;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+    .page-tab .p-num {
+      display: inline-grid; place-items: center; width: 20px; height: 20px;
+      border-radius: 6px; font-size: 11px; font-weight: 900;
+      background: #d1d5db; color: #374151;
+    }
+    .page-tab.active .p-num { background: #2563eb; color: #fff; }
+    .page-tab .p-badge {
+      font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 999px;
+      background: #fef3c7; color: #b45309;
+    }
+    .page-tab.active .p-badge { background: #dbeafe; color: #1d4ed8; }
+
+    /* Page 2: 1일 1쇼츠 일정표 */
+    .sched-kpis {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px;
+    }
+    @media (max-width: 640px) { .sched-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .sched-kpi {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 12px; padding: 11px 13px;
+    }
+    .sched-kpi .k-lbl { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+    .sched-kpi .k-val { font-size: 20px; font-weight: 900; margin-top: 2px; }
+    .sched-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 12px;
+    }
+    .sched-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+    .sched-fbtn {
+      background: var(--card); color: var(--sub); border: 1.5px solid var(--border);
+      border-radius: 8px; padding: 6px 11px; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .sched-fbtn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+    .sched-table-wrap {
+      overflow-x: auto; background: var(--card); border: 1.5px solid var(--border);
+      border-radius: 14px; margin-bottom: 16px;
+    }
+    .sched-table { width: 100%; min-width: 820px; border-collapse: collapse; text-align: left; }
+    .sched-table th {
+      padding: 10px 10px; font-size: 12px; font-weight: 800; color: var(--sub);
+      border-bottom: 1.5px solid var(--border); background: #f8fafc;
+    }
+    .sched-table td {
+      padding: 8px; border-bottom: 1px solid #eef2f7; vertical-align: top; font-size: 12px;
+    }
+    .sched-table tr:last-child td { border-bottom: none; }
+    .sched-ch-cell { width: 165px; }
+    .sched-ch-btn {
+      display: flex; align-items: center; gap: 7px; background: none; border: none; padding: 0;
+      font-family: inherit; font-size: 13px; font-weight: 800; color: var(--text); cursor: pointer; text-align: left;
+    }
+    .sched-ch-btn:hover { color: #2563eb; }
+    .sched-ch-time { font-size: 11px; color: var(--muted); margin-top: 3px; font-weight: 600; }
+    .scard {
+      border-radius: 9px; padding: 8px 9px; line-height: 1.35; border: 1.5px solid var(--border);
+      background: #f9fafb;
+    }
+    .scard.keep { background: #f0fdf4; border-color: #bbf7d0; }
+    .scard.fill { background: #eff6ff; border-color: #93c5fd; }
+    .scard.fill.today { background: #fffbeb; border-color: #f59e0b; }
+    .scard.fill.done { opacity: 0.52; background: #f0fdf4; border-color: #86efac; }
+    .scard.plan { background: #fff; border-style: dashed; color: var(--muted); }
+    .scard-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-bottom: 3px; }
+    .scard-tag { font-size: 11px; font-weight: 800; }
+    .scard-tag.keep { color: #15803d; }
+    .scard-tag.fill { color: #1d4ed8; }
+    .scard-tag.today { color: #b45309; }
+    .scard-title { font-weight: 800; color: var(--text); word-break: keep-all; }
+    .scard.done .scard-title { text-decoration: line-through; }
+    .scard-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .scard-act {
+      margin-top: 6px; display: inline-flex; align-items: center; gap: 4px;
+      background: #2563eb; color: #fff; border: none; border-radius: 6px;
+      padding: 4px 8px; font-family: inherit; font-size: 11.5px; font-weight: 800; cursor: pointer;
+    }
+    .scard-act:hover { background: #1d4ed8; }
+    .scard.today .scard-act { background: #d97706; }
+    .scard.today .scard-act:hover { background: #b45309; }
+    .sched-list-title { font-size: 14px; font-weight: 800; margin: 0 0 10px; }
+    .sched-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    @media (max-width: 700px) { .sched-list { grid-template-columns: 1fr; } }
+    .srow {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 11px 13px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .srow.done { opacity: 0.55; border-color: #86efac; }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <div class="wrap" id="mainWrap">
     <div class="header">
       <div class="brand-row">
         <div class="brand-badge">IOG</div>
@@ -363,6 +467,17 @@
         <button id="btn-refresh" class="btn-ghost" onclick="loadData(true)">🔄 새로고침</button>
       </div>
     </div>
+    <div id="pageNav" class="page-nav">
+      <button id="ptab-1" class="page-tab active" onclick="setPage(1)">
+        <span class="p-num">1</span>
+        <span>📤 업로드 허브</span>
+      </button>
+      <button id="ptab-2" class="page-tab" onclick="setPage(2)">
+        <span class="p-num">2</span>
+        <span>📅 1일 1쇼츠 일정표</span>
+        <span id="ptab2-badge" class="p-badge" style="display:none"></span>
+      </button>
+    </div>
     <div id="clip-link-banner" class="clip-link-banner"></div>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
   </div>
@@ -370,6 +485,16 @@
 
   <script>
     let HUB = null, selCh = 0, selEp = 0, selPt = 0;
+    let activePage = 1;
+    let schedFilter = 'all';
+    const SCHED_CHECK_KEY = 'iog_hub_sched_checks_v1';
+    const SCHED_CHANNELS = [
+      { id: '02_kimdaehan', time: '18:00 KST (파타야 16:00)' },
+      { id: '04_why_engineers', time: '22:00 KST (파타야 20:00)' },
+      { id: '08_armor_cutaway', time: '22:00 KST (파타야 20:00)' },
+      { id: '03_danmen_jp', time: '19:00 JST (파타야 17:00)' },
+      { id: '06_beastmode', time: '20:30 KST (파타야 18:30)' }
+    ];
 
     const SHOPPING_CH_IDS = ['05_loden', '07_imsua'];
     const PLATFORM_ORDER_MAIN = [
@@ -450,7 +575,11 @@
         const params = new URLSearchParams(window.location.search);
         const qCh = params.get('ch');
         const qEp = params.get('ep');
-        if (!forceLive) { selCh = 0; selEp = 0; selPt = 0; }
+        const qPage = params.get('page');
+        if (!forceLive) {
+          selCh = 0; selEp = 0; selPt = 0;
+          if (qPage === '2' || qPage === 'schedule') activePage = 2;
+        }
 
         if (!forceLive && qCh && HUB.channels) {
           const ci = HUB.channels.findIndex(c => c.id === qCh);
@@ -477,6 +606,12 @@
       const app = document.getElementById('app');
       if (!HUB || !HUB.channels || !HUB.channels.length) {
         app.innerHTML = '<div class="loading">등록된 스튜디오가 없습니다.</div>';
+        return;
+      }
+
+      updatePageNavUI();
+      if (activePage === 2) {
+        renderScheduleBoard();
         return;
       }
 
@@ -1439,6 +1574,262 @@
         btn.innerHTML = origHtml;
         alert('썸네일 추출 실패: ' + e.message + '\n(바탕화면 IOG_업로드브리지_켜기.vbs 실행 여부를 확인해 주세요)');
       }
+    }
+
+    function getKstYmdList(daysCount) {
+      const nowKst = new Date(Date.now() + 9 * 3600 * 1000);
+      const y0 = nowKst.getUTCFullYear(), m0 = nowKst.getUTCMonth(), d0 = nowKst.getUTCDate();
+      const dowKr = ['일', '월', '화', '수', '목', '금', '토'];
+      const list = [];
+      for (let i = 0; i < daysCount; i++) {
+        const dt = new Date(Date.UTC(y0, m0, d0 + i));
+        const y = dt.getUTCFullYear();
+        const m = String(dt.getUTCMonth() + 1).padStart(2, '0');
+        const d = String(dt.getUTCDate()).padStart(2, '0');
+        list.push({
+          ymd: `${y}-${m}-${d}`,
+          label: `${m}/${d} (${dowKr[dt.getUTCDay()]})`,
+          isToday: i === 0
+        });
+      }
+      return list;
+    }
+
+    function epNumOrder(ep) {
+      const s = String(ep.episode_id || '') + ' ' + String(ep.episode_title || '');
+      const m = s.match(/(?:EP|BM_|_0?|^0?)(\d{1,3})\b/i) || s.match(/(\d{1,3})\s*(?:호|번)/);
+      return m ? parseInt(m[1], 10) : 9999;
+    }
+
+    function loadSchedChecks() {
+      try { return JSON.parse(localStorage.getItem(SCHED_CHECK_KEY) || '{}'); } catch { return {}; }
+    }
+
+    function toggleSchedCheck(key) {
+      const map = loadSchedChecks();
+      map[key] = !map[key];
+      try { localStorage.setItem(SCHED_CHECK_KEY, JSON.stringify(map)); } catch {}
+      render();
+    }
+
+    function resetSchedChecks() {
+      try { localStorage.removeItem(SCHED_CHECK_KEY); } catch {}
+      render();
+    }
+
+    function buildScheduleMatrix() {
+      const days = getKstYmdList(6);
+      const rows = [];
+      const fills = [];
+      let keepCount = 0;
+      let todayFillCount = 0;
+
+      SCHED_CHANNELS.forEach(spec => {
+        const ch = (HUB && HUB.channels || []).find(c => c.id === spec.id);
+        if (!ch) return;
+        const eps = ch.episodes || [];
+        const byDate = {};
+        const readyQueue = [];
+
+        eps.forEach(e => {
+          const st = e.publish_status || 'ready';
+          const ymd = String(e.published_at || '').slice(0, 10);
+          if ((st === 'scheduled' || st === 'published') && ymd.length === 10) {
+            if (!byDate[ymd]) byDate[ymd] = e;
+          } else if (st === 'ready' || st === 'unlisted') {
+            readyQueue.push(e);
+          }
+        });
+        readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
+
+        let qIdx = 0;
+        const cells = days.map(day => {
+          const existing = byDate[day.ymd];
+          if (existing) {
+            keepCount++;
+            return {
+              type: 'keep',
+              day,
+              ep: existing,
+              statusLabel: existing.publish_status === 'published' ? '✅ 발행 완료' : '✅ 예약 유지'
+            };
+          }
+          if (qIdx < readyQueue.length) {
+            const nextEp = readyQueue[qIdx++];
+            const checkKey = ch.id + '::' + nextEp.episode_id + '::' + day.ymd;
+            const item = {
+              type: 'fill',
+              day,
+              ch,
+              time: spec.time,
+              ep: nextEp,
+              checkKey
+            };
+            fills.push(item);
+            if (day.isToday) todayFillCount++;
+            return item;
+          }
+          return { type: 'plan', day };
+        });
+
+        rows.push({ ch, time: spec.time, cells });
+      });
+
+      return { days, rows, fills, keepCount, todayFillCount };
+    }
+
+    function updatePageNavUI() {
+      const wrap = document.getElementById('mainWrap');
+      const t1 = document.getElementById('ptab-1');
+      const t2 = document.getElementById('ptab-2');
+      const badge = document.getElementById('ptab2-badge');
+      if (wrap) wrap.classList.toggle('wide', activePage === 2);
+      if (t1) t1.classList.toggle('active', activePage === 1);
+      if (t2) t2.classList.toggle('active', activePage === 2);
+      if (badge && HUB) {
+        const m = buildScheduleMatrix();
+        if (m.fills.length > 0) {
+          badge.style.display = 'inline-block';
+          badge.textContent = m.todayFillCount > 0 ? ('오늘 ' + m.todayFillCount + ' · 빈칸 ' + m.fills.length) : ('빈칸 ' + m.fills.length);
+        } else {
+          badge.style.display = 'none';
+        }
+      }
+    }
+
+    function setPage(p) {
+      activePage = p === 2 ? 2 : 1;
+      try {
+        const u = new URL(window.location.href);
+        if (activePage === 2) u.searchParams.set('page', '2');
+        else u.searchParams.delete('page');
+        window.history.replaceState({}, '', u.toString());
+      } catch {}
+      render();
+    }
+
+    function setSchedFilter(f) {
+      schedFilter = f;
+      render();
+    }
+
+    function jumpToEpisode(chId, epId) {
+      if (!HUB || !HUB.channels) return;
+      const ci = HUB.channels.findIndex(c => c.id === chId);
+      if (ci >= 0) {
+        selCh = ci;
+        const eps = HUB.channels[ci].episodes || [];
+        const ei = epId ? eps.findIndex(e => e.episode_id === epId) : 0;
+        selEp = ei >= 0 ? ei : 0;
+        selPt = 0;
+        try {
+          const u = new URL(window.location.href);
+          u.searchParams.set('ch', chId);
+          if (epId) u.searchParams.set('ep', epId);
+          else u.searchParams.delete('ep');
+          u.searchParams.delete('page');
+          window.history.replaceState({}, '', u.toString());
+        } catch {}
+      }
+      activePage = 1;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderScheduleBoard() {
+      const app = document.getElementById('app');
+      const checks = loadSchedChecks();
+      const { days, rows, fills, keepCount, todayFillCount } = buildScheduleMatrix();
+      const doneCount = fills.filter(f => checks[f.checkKey]).length;
+
+      let html = '';
+      html += '<div class="sched-kpis">'
+        + '<div class="sched-kpi"><div class="k-lbl">기존 예약 유지 (수정 0건)</div><div class="k-val" style="color:#16a34a">' + keepCount + '편</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">빈칸 채우기 (대기 영상)</div><div class="k-val" style="color:#2563eb">' + fills.length + '편</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">오늘(' + days[0].label + ') 바로 채우기</div><div class="k-val" style="color:#d97706">' + todayFillCount + '편</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">완료 체크 진행률</div><div class="k-val">' + doneCount + ' / ' + fills.length + '</div></div>'
+        + '</div>';
+
+      html += '<div class="sched-toolbar">'
+        + '<div class="sched-filters">'
+        + '<button class="sched-fbtn' + (schedFilter === 'all' ? ' active' : '') + '" onclick="setSchedFilter(\'all\')">전체 일정표</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'fill' ? ' active' : '') + '" onclick="setSchedFilter(\'fill\')">🚀 빈칸 채우기만 (' + fills.length + ')</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'today' ? ' active' : '') + '" onclick="setSchedFilter(\'today\')">🔥 오늘만 (' + todayFillCount + ')</button>'
+        + '</div>'
+        + '<button class="sched-fbtn" onclick="resetSchedChecks()">체크 초기화</button>'
+        + '</div>';
+
+      html += '<div class="sched-table-wrap"><table class="sched-table"><thead><tr><th class="sched-ch-cell">채널 / 발행 시각</th>';
+      days.forEach(d => {
+        html += '<th>' + esc(d.label) + (d.isToday ? ' <span style="color:#d97706">오늘</span>' : '') + '</th>';
+      });
+      html += '</tr></thead><tbody>';
+
+      rows.forEach(r => {
+        const avHtml = r.ch.avatar
+          ? '<span style="width:22px;height:22px;border-radius:50%;overflow:hidden;flex-shrink:0;display:inline-block;border:1px solid #e2e8f0;"><img src="' + esc(r.ch.avatar) + '" style="width:100%;height:100%;object-fit:cover;display:block;" alt=""></span>'
+          : '';
+        html += '<tr><td class="sched-ch-cell">'
+          + '<button class="sched-ch-btn" onclick="jumpToEpisode(\'' + esc(r.ch.id) + '\', \'\')">' + avHtml + '<span>' + esc(r.ch.name) + '</span></button>'
+          + '<div class="sched-ch-time">' + esc(r.time) + '</div>'
+          + '</td>';
+
+        r.cells.forEach(c => {
+          const muted = (schedFilter === 'fill' && c.type !== 'fill') || (schedFilter === 'today' && !(c.type === 'fill' && c.day.isToday));
+          if (muted) {
+            html += '<td style="opacity:0.25"><div class="scard plan">' + (c.ep ? esc(epDisplayName(c.ep)) : '예정') + '</div></td>';
+            return;
+          }
+          if (c.type === 'keep') {
+            html += '<td><div class="scard keep">'
+              + '<div class="scard-top"><span class="scard-tag keep">' + c.statusLabel + '</span></div>'
+              + '<div class="scard-title">' + esc(epDisplayName(c.ep)) + '</div>'
+              + '<div class="scard-sub">' + esc(String(c.ep.published_at || '').slice(11, 16) || '예약됨') + '</div>'
+              + '</div></td>';
+          } else if (c.type === 'fill') {
+            const isDone = !!checks[c.checkKey];
+            const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '');
+            const tagCls = 'scard-tag ' + (c.day.isToday ? 'today' : 'fill');
+            const tagTxt = isDone ? '☑️ 완료' : (c.day.isToday ? '🔥 오늘 채우기' : '🚀 빈칸 채우기');
+            html += '<td><div class="' + cls + '">'
+              + '<div class="scard-top"><span class="' + tagCls + '">' + tagTxt + '</span>'
+              + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onchange="toggleSchedCheck(\'' + esc(c.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
+              + '<div class="scard-title">' + esc(epDisplayName(c.ep)) + '</div>'
+              + '<button class="scard-act" onclick="jumpToEpisode(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\')">🚀 업로드 이동</button>'
+              + '</div></td>';
+          } else {
+            html += '<td><div class="scard plan"><div>빈칸</div><div class="scard-sub">신작 제작 예정</div></div></td>';
+          }
+        });
+        html += '</tr>';
+      });
+      html += '</tbody></table></div>';
+
+      // Sequential Quick Action List
+      const sortedFills = fills.slice().sort((a, b) => a.day.ymd.localeCompare(b.day.ymd));
+      const visibleFills = schedFilter === 'today' ? sortedFills.filter(f => f.day.isToday) : sortedFills;
+      html += '<h3 class="sched-list-title">⚡ 순서대로 바로 채울 빈칸 목록 (클릭 시 해당 영상 업로드 화면 직행)</h3>';
+      if (!visibleFills.length) {
+        html += '<div class="empty-box"><strong>채울 빈칸이 없습니다 🎉</strong><p>현재 대기 중인 영상이 모두 예약되었거나 오늘 빈칸이 없습니다.</p></div>';
+      } else {
+        html += '<div class="sched-list">';
+        visibleFills.forEach(item => {
+          const isDone = !!checks[item.checkKey];
+          html += '<div class="srow' + (isDone ? ' done' : '') + '">'
+            + '<div style="display:flex;align-items:flex-start;gap:9px;min-width:0;">'
+            + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onchange="toggleSchedCheck(\'' + esc(item.checkKey) + '\')" style="margin-top:3px;cursor:pointer;accent-color:#16a34a;" />'
+            + '<div style="min-width:0;">'
+            + '<div style="font-size:12px;font-weight:800;color:' + (item.day.isToday ? '#d97706' : '#2563eb') + '">'
+            + esc(item.day.label) + ' · <span style="color:#111827">' + esc(item.ch.name) + '</span> <span style="color:#6b7280;font-weight:600">' + esc(item.time) + '</span></div>'
+            + '<div style="font-size:13.5px;font-weight:800;margin-top:2px;' + (isDone ? 'text-decoration:line-through;' : '') + '">' + esc(epDisplayName(item.ep)) + '</div>'
+            + '</div></div>'
+            + '<button class="scard-act" style="margin-top:0;padding:7px 11px;font-size:12px;flex-shrink:0;" onclick="jumpToEpisode(\'' + esc(item.ch.id) + '\', \'' + esc(item.ep.episode_id) + '\')">🚀 바로 업로드</button>'
+            + '</div>';
+        });
+        html += '</div>';
+      }
+
+      app.innerHTML = html;
     }
 
     loadData();
