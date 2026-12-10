@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 19:18 (파타야)",
+  "updated_at": "2026-12-10 19:22 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2684,17 +2684,31 @@
         {
           "episode_id": "EP129_G_크레아틴_261209",
           "episode_title": "EP129_G_크레아틴_261209 (129번)",
-          "updated_at": "2026-12-09",
-          "schedule_note": "[2026-12-21(월)] 9:16 해외 과학 트레이너 더빙 릴스 (35.3초) · 직행 링크: https://tolog.kr/loden/129/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "updated_at": "2026-12-10",
+          "schedule_note": "[2026-12-21(월)] 4:5 영상캐러셀 2장(1번 4:5 표지 + 2번 4:5 본편 영상) + 9:16 릴스 원본 · 직행 링크: https://tolog.kr/loden/129/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
           "folder_url": "https://drive.google.com/drive/folders/1qM14uwlc4vpPq3kBXmVCxliEmlIUug1P",
           "videos": [
             {
-              "name": "EP129_G_크레아틴_261209.mp4 (9:16 최종 완성본)",
-              "filename": "EP129_G_크레아틴_261209_hub.mp4",
-              "sizeMB": 11.66,
-              "viewUrl": "https://drive.google.com/file/d/1HGS_Tar2PRNCgQvFpDbQ1SrUVNW6EIhG/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1HGS_Tar2PRNCgQvFpDbQ1SrUVNW6EIhG&export=download&confirm=t",
+              "name": "EP129_G_크레아틴_261209_01_thumb_4x5.jpg (1번 4:5 캐러셀 표지)",
+              "filename": "EP129_G_크레아틴_261209_02_video_4x5.mp4",
+              "sizeMB": 15.57,
+              "viewUrl": "https://drive.google.com/file/d/13h71JfCi11DBldtD8TgSXQgiXXv1IY6-/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=13h71JfCi11DBldtD8TgSXQgiXXv1IY6-&export=download&confirm=t",
               "directUrl": "./media/05_loden_EP129_G_크레아틴_261209.mp4"
+            },
+            {
+              "name": "EP129_G_크레아틴_261209_02_video_4x5.mp4 (2번 4:5 캐러셀 영상)",
+              "filename": "EP129_G_크레아틴_261209_02_video_4x5.mp4",
+              "sizeMB": 15.57,
+              "viewUrl": "https://drive.google.com/file/d/1U-vYbXlg6-E2JWGnxyhxYs4_bfT4pOsU/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1U-vYbXlg6-E2JWGnxyhxYs4_bfT4pOsU&export=download&confirm=t"
+            },
+            {
+              "name": "EP129_G_크레아틴_261209.mp4 (9:16 릴스 원본)",
+              "filename": "EP129_G_크레아틴_261209.mp4",
+              "sizeMB": 42.14,
+              "viewUrl": "https://drive.google.com/file/d/1HGS_Tar2PRNCgQvFpDbQ1SrUVNW6EIhG/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1HGS_Tar2PRNCgQvFpDbQ1SrUVNW6EIhG&export=download&confirm=t"
             }
           ],
           "music_picks": [
@@ -2788,8 +2802,7 @@
             "product_number": 129,
             "product_name": "근성장 33% 치트키 독일산 보충제",
             "tolog_url": "https://tolog.kr/loden/129/"
-          },
-          "publish_status": "published"
+          }
         },
         {
           "episode_id": "EP128_G_발렌시아가맛아디다스운동화_261209",
@@ -6950,6 +6963,5 @@
         }
       ]
     }
-  ],
-  "ct_synced_at": "2026-12-10 21:18:35 KST"
+  ]
 }
