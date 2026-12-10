@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 06:05 (파타야)",
+  "updated_at": "2026-12-11 06:09 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 340440
+          "yt_views": 340463
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 16181
+          "yt_views": 16185
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -2868,7 +2868,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 10:00",
           "yt_video_id": "",
-          "yt_views": 34
+          "yt_views": 31
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -7590,5 +7590,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 08:05:14 KST"
+  "ct_synced_at": "2026-12-11 08:09:00 KST"
 }
