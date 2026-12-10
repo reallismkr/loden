@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 00:08 KST",
+  "updated_at": "2026-12-11 00:20 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -429,7 +429,7 @@
           "episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1Kp5YrM0LhrkUWfALqQ6iNM7-6YW67VaS",
-          "schedule_note": "[2026-12-20(일)] 직전 영상 발행 후 48~72시간 격일 간격 충족 시 18:00~18:30 KST 권장 (리얼리즘 X 김대한 콜라보 3호 · 1어절 초고속 자막 최종본)",
+          "schedule_note": "[2026-12-18(금)] 직전 영상 발행 후 48~72시간 격일 간격 충족 시 18:00~18:30 KST 권장 (리얼리즘 X 김대한 콜라보 3호 · 1어절 초고속 자막 최종본)",
           "thumbnail_guide": "1순위 (최강 CTR · 물폭탄 충돌 + 태극기): 0:05.5 (5.5초 · 125m 평화의 댐 콘크리트 방패 물폭탄 충돌 물보라 + 상공 4괘 태극기 + '평화의 댐') · 2순위 (위기 훅): 0:17.5 (17.5초 · 북한 임남댐 꼭대기 붉은 균열 위성 스캔 + 서울 침수선) · 3순위 (공법 클라이맥스): 0:55.0 (55.0초 · 125m 증축 + 꼭대기·뒷면 전체 1.5m 콘크리트 갑옷 봉인) · 4순위 (엔딩 포스터): 1:10.0 (70.0초 · 황금 노을 평화의 댐 + 4괘 태극기 + '평화의 댐 X 대한민국')",
           "videos": [
             {
@@ -517,14 +517,26 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-18",
+            "date_label": "2026-12-18(금)",
+            "time_pattaya": "오후 4시 (파타야)",
+            "rank": 4,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 순번 #4",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
           "episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1E8z27GModJ_ewM2zQPTBQgIqMeRg34gQ",
-          "schedule_note": "[2026-12-18(금)] 직전 영상 발행 후 48~72시간 격일 간격 충족 시 18:00~18:30 KST 권장 (v2 리부트 73.5초 최종본)",
+          "schedule_note": "[2026-12-17(목)] 직전 영상 발행 후 48~72시간 격일 간격 충족 시 18:00~18:30 KST 권장 (v2 리부트 73.5초 최종본)",
           "thumbnail_guide": "1순위 (최강 CTR · 오프닝 임팩트): 0:06.5 (6.5초 · 서해 바닷물 돌파 + 시화호 조력발전소 전경) · 2순위 (공법 핵심): 0:34.0 (34.0초 · 지름 20m 강철 원형셀 가물막이 29개 원형 조립) · 3순위 (스케일 반전): 0:54.0 (54.0초 · 직경 7.5m 초대형 수차 발전기 10기 + 수문 돌파) · 4순위 (엔딩 포스터): 1:11.0 (71.0초 · 황금빛 도시 점등 + 시화호 조력발전소 X 대한민국 피날레)",
           "videos": [
             {
@@ -607,7 +619,19 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "date": "2026-12-17",
+            "date_label": "2026-12-17(목)",
+            "time_pattaya": "오후 4시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 순번 #3",
+            "recommended_at": "",
+            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -1393,10 +1417,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "published_at": "",
+          "publish_status": "published",
+          "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 108
         },
         {
           "schema_version": "1.0",
@@ -6873,9 +6897,9 @@
             "rank": 1,
             "emoji": "🔴",
             "signal": "WAIT",
-            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +90회)",
+            "headline": "추세 아주 좋습니다! 좀 더 기다리세요 (시간당 +96회)",
             "recommended_at": "모레(13일·일) 17:00~19:00 EST (한국 07:00~09:00) 이후 추천",
-            "reason": "직전 영상 'Why the U.S. President's C...'이 시간당 +90회로 아직 강한 상승 기류입니다 (기준: 0회/h)."
+            "reason": "직전 영상 'Why the U.S. President's C...'이 시간당 +96회로 아직 강한 상승 기류입니다 (기준: 0회/h)."
           }
         },
         {
@@ -7284,7 +7308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 22:00",
           "yt_video_id": "",
-          "yt_views": 1092
+          "yt_views": 1164
         },
         {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
@@ -7382,7 +7406,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 1225
+          "yt_views": 1229
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -7582,5 +7606,6 @@
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-11 02:20:54 KST"
 }
