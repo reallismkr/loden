@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 06:47 (파타야)",
+  "updated_at": "2026-12-10 08:13 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2097,9 +2097,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 13시간 뒤 정시 발사 추천",
-            "recommended_at": "오늘(10일·목) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 34.8시간 경과 (최소 권장 간격 48시간까지 13.2시간 남음)."
+            "headline": "간격 조정 중 — 약 48시간 뒤 정시 발사 추천",
+            "recommended_at": "모레(12일·토) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 영상 업로드 후 0.2시간 경과 (최소 권장 간격 48시간까지 47.8시간 남음)."
           }
         },
         {
@@ -2379,7 +2379,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 32
+          "yt_views": 33
         },
         {
           "episode_id": "EP02_Underwater_Cofferdam",
@@ -2562,7 +2562,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-10 10:00",
           "yt_video_id": "",
           "yt_views": 0
@@ -2923,7 +2923,7 @@
             "product_name": "발렌시아가맛 올블랙 키높이 아디다스",
             "tolog_url": "https://tolog.kr/loden/128/"
           },
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP127_G_삼겹살반값소고기수육_261209",
@@ -6750,7 +6750,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 1173
+          "yt_views": 1206
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6951,5 +6951,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-10 08:47:56 KST"
+  "ct_synced_at": "2026-12-10 10:13:01 KST"
 }
