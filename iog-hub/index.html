@@ -1766,10 +1766,18 @@
         });
         const data = await res.json();
         if (!res.ok || !data.ok) throw new Error((data && data.error) || 'CapCut 실행 실패');
-        showToast(projName ? ('🎬 CapCut 실행됨: ' + projName) : '🎬 CapCut 실행 완료!');
+        let toastMsg = '🎬 CapCut 실행 완료!';
+        if (projName && data.bumped) {
+          toastMsg = '🎬 CapCut 실행됨 — [' + projName + '] 1번 맨 앞으로 정렬 완료!';
+        } else if (projName && data.already_running) {
+          toastMsg = '🎬 CapCut 창 앞으로 띄움 (이미 실행 중 — [' + projName + '] 선택 / 닫았다 열면 1번 정렬)';
+        } else if (projName) {
+          toastMsg = '🎬 CapCut 실행됨: ' + projName;
+        }
+        showToast(toastMsg);
         if (btn) {
-          btn.innerText = '✅ 캡컷 열림!';
-          setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 2200);
+          btn.innerText = data.bumped ? '✅ 1번 정렬·열림!' : '✅ 캡컷 열림!';
+          setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 2600);
         }
       } catch (e) {
         if (btn) { btn.disabled = false; btn.innerHTML = orig; }
@@ -1911,13 +1919,24 @@
           if (spec.track === 'shorts' && isLong) return;
           const ymd = String(v.published_at || '').slice(0, 10);
           if (ymd.length !== 10) return;
+          // Deduplicate when Hub episode already covers this date + track
+          const alreadyHasEp = (byDate[ymd] || []).some(x => x.kind === 'ep' && x.isLong === isLong);
+          if (alreadyHasEp) return;
           if (!byDate[ymd]) byDate[ymd] = [];
           byDate[ymd].push({ kind: 'ct', status: v.status || 'published', ct: v, isLong, timeStr: String(v.published_at || '').slice(11, 16) });
         });
 
         readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
 
+        // Real CapCut projects built by staff (not yet exported/uploaded to Hub)
+        const capcutQueue = (ch.capcut_queue || []).filter(cd => {
+          if (spec.track === 'longform') return cd.track === 'longform';
+          if (spec.track === 'shorts') return cd.track !== 'longform';
+          return true;
+        });
+
         let qIdx = 0;
+        let ccIdx = 0;
         const cells = days.map(day => {
           const existingList = byDate[day.ymd];
           if (existingList && existingList.length) {
@@ -1944,12 +1963,17 @@
             if (day.isToday) todayFillCount++;
             return item;
           }
-          const ccKey = spec.key + '::' + day.ymd;
-          if (capcutPlans[ccKey]) {
+          if (ccIdx < capcutQueue.length) {
+            const draft = capcutQueue[ccIdx++];
             capcutCount++;
-            return { type: 'capcut', day, ccKey };
+            return {
+              type: 'capcut',
+              day,
+              draft,
+              isLong: draft.track === 'longform'
+            };
           }
-          return { type: 'plan', day, ccKey };
+          return { type: 'plan', day };
         });
 
         rows.push({ ch, spec, time: spec.time, cells });
@@ -2355,18 +2379,16 @@
               + '<button class="scard-act" onclick="event.stopPropagation(); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">⚡ 업로드·복붙</button>'
               + '</div></td>';
           } else if (c.type === 'capcut') {
-            const isSel = selectedSlot && selectedSlot.mode === 'capcut' && selectedSlot.rowKey === r.spec.key && selectedSlot.dayYmd === c.day.ymd;
-            html += '<td><div class="scard capcut' + (isSel ? ' selected' : '') + '" onclick="selectCapcutCell(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
-              + '<div class="scard-top"><span class="scard-tag capcut">🎬 캡컷 내보내기</span>'
-              + '<input type="checkbox" checked onclick="event.stopPropagation()" onchange="toggleCapcutPlan(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\', this.checked)" style="cursor:pointer;accent-color:#7c3aed;margin:0;" /></div>'
-              + '<div class="scard-sub" style="color:#5b21b6;font-weight:700;">내보내기 대기</div>'
-              + '<button class="scard-act capcut" onclick="event.stopPropagation(); selectCapcutCell(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">🎬 캡컷 열기</button>'
+            const dName = c.draft.draft_name;
+            const shortD = dName.replace(/_?(720p|1080p|4k)$/i, '').replace(/[_]+/g, ' ').trim();
+            const lfBadge = (c.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
+            html += '<td><div class="scard capcut" title="캡컷 프로젝트: ' + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
+              + '<div class="scard-top"><span class="scard-tag capcut">🎬 캡컷 대기</span></div>'
+              + '<div class="scard-title">' + lfBadge + esc(shortD) + '</div>'
+              + '<button class="scard-act capcut" onclick="event.stopPropagation(); openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', this)">🎬 캡컷 열기</button>'
               + '</div></td>';
           } else {
-            html += '<td><div class="scard plan">'
-              + '<div style="font-size:11px;font-weight:700;">빈칸</div>'
-              + '<label class="capcut-toggle" title="체크하면 바로 CapCut 창이 열립니다"><input type="checkbox" onchange="toggleCapcutPlan(\'' + esc(r.ch.id) + '\', \'' + esc(r.spec.key) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\', this.checked)" /><span>🎬 캡컷 내보내기</span></label>'
-              + '</div></td>';
+            html += '<td><div class="scard plan"><div style="font-size:11px;font-weight:700;">빈칸</div><div class="scard-sub">제작 예정</div></div></td>';
           }
         });
         html += '</tr>';

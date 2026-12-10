@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 06:24 (파타야)",
+  "updated_at": "2026-12-11 06:46 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -638,6 +638,13 @@
           "is_short": true,
           "track": "shorts",
           "views": 37166
+        }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "SF09_KF21_AI무인편대_카일럿_V2",
+          "ep_num": 9,
+          "track": "shorts"
         }
       ]
     },
@@ -1663,7 +1670,8 @@
           "track": "shorts",
           "views": 2481
         }
-      ]
+      ],
+      "capcut_queue": []
     },
     {
       "id": "03_danmen_jp",
@@ -2644,7 +2652,8 @@
           "track": "shorts",
           "views": 1425
         }
-      ]
+      ],
+      "capcut_queue": []
     },
     {
       "id": "04_why_engineers",
@@ -3474,6 +3483,13 @@
           "is_short": true,
           "track": "shorts",
           "views": 404
+        }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "EP09_Hoover_Dam_Cooling_720p",
+          "ep_num": 9,
+          "track": "shorts"
         }
       ]
     },
@@ -5407,6 +5423,28 @@
           ],
           "publish_status": "published"
         }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "EP119_로덴_차량_태양광_성에제거기",
+          "ep_num": 119,
+          "track": "shorts"
+        },
+        {
+          "draft_name": "EP121_로덴_차량_조수석_후크",
+          "ep_num": 121,
+          "track": "shorts"
+        },
+        {
+          "draft_name": "EP127_G_크레아틴_261209",
+          "ep_num": 127,
+          "track": "shorts"
+        },
+        {
+          "draft_name": "EP130_G_수면마그네슘_261209",
+          "ep_num": 130,
+          "track": "shorts"
+        }
       ]
     },
     {
@@ -6100,6 +6138,13 @@
           "is_short": true,
           "track": "shorts",
           "views": 4751
+        }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "EP08_BM_08_A_10_썬더볼트_GAU_8_30mm",
+          "ep_num": 8,
+          "track": "shorts"
         }
       ]
     },
@@ -6970,6 +7015,13 @@
           "is_short": true,
           "track": "shorts",
           "views": 7264
+        }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "EP09_ArmorCutaway_SR71_720p",
+          "ep_num": 9,
+          "track": "shorts"
         }
       ]
     }
