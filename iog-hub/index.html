@@ -347,8 +347,9 @@
     .clip-link-banner.show { display: block; }
     .clip-link-banner.err { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
 
-    /* Top Page Switcher (Page 1: Upload Hub / Page 2: 1일 1쇼츠 일정표) */
+    /* Top Page Switcher (Page 1: Upload Hub / Page 2: 1일 1쇼츠 일정표 / Page 3: 역주행 스튜디오) */
     .wrap.wide { max-width: 1140px; }
+    .wrap.wider { max-width: 1320px; }
     .page-nav {
       display: flex; gap: 8px; margin-bottom: 14px;
       background: #e9edf5; padding: 5px; border-radius: 12px;
@@ -359,6 +360,17 @@
       border-radius: 9px; padding: 9px 12px; font-family: inherit;
       font-size: 13.5px; font-weight: 800; cursor: pointer;
       transition: background .14s, color .14s, box-shadow .14s;
+      white-space: nowrap;
+    }
+    @media (max-width: 600px) {
+      .page-nav { gap: 4px; padding: 4px; }
+      .page-tab { font-size: 12px; padding: 8px 6px; gap: 4px; }
+      .page-tab .p-num { width: 17px; height: 17px; font-size: 10px; }
+      .page-tab .p-badge { display: none !important; }
+    }
+    .resurg-frame {
+      width: 100%; min-height: 82vh; border: none; border-radius: 14px;
+      background: transparent; display: block;
     }
     .page-tab:hover { color: var(--text); }
     .page-tab.active {
@@ -477,6 +489,10 @@
         <span>📅 1일 1쇼츠 일정표</span>
         <span id="ptab2-badge" class="p-badge" style="display:none"></span>
       </button>
+      <button id="ptab-3" class="page-tab" onclick="setPage(3)">
+        <span class="p-num">3</span>
+        <span>🔥 역주행 스튜디오</span>
+      </button>
     </div>
     <div id="clip-link-banner" class="clip-link-banner"></div>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
@@ -579,6 +595,7 @@
         if (!forceLive) {
           selCh = 0; selEp = 0; selPt = 0;
           if (qPage === '2' || qPage === 'schedule') activePage = 2;
+          else if (qPage === '3' || qPage === 'resurgence') activePage = 3;
         }
 
         if (!forceLive && qCh && HUB.channels) {
@@ -612,6 +629,10 @@
       updatePageNavUI();
       if (activePage === 2) {
         renderScheduleBoard();
+        return;
+      }
+      if (activePage === 3) {
+        renderResurgenceStudio();
         return;
       }
 
@@ -1682,10 +1703,15 @@
       const wrap = document.getElementById('mainWrap');
       const t1 = document.getElementById('ptab-1');
       const t2 = document.getElementById('ptab-2');
+      const t3 = document.getElementById('ptab-3');
       const badge = document.getElementById('ptab2-badge');
-      if (wrap) wrap.classList.toggle('wide', activePage === 2);
+      if (wrap) {
+        wrap.classList.toggle('wide', activePage === 2);
+        wrap.classList.toggle('wider', activePage === 3);
+      }
       if (t1) t1.classList.toggle('active', activePage === 1);
       if (t2) t2.classList.toggle('active', activePage === 2);
+      if (t3) t3.classList.toggle('active', activePage === 3);
       if (badge && HUB) {
         const m = buildScheduleMatrix();
         if (m.fills.length > 0) {
@@ -1698,15 +1724,27 @@
     }
 
     function setPage(p) {
-      activePage = p === 2 ? 2 : 1;
+      activePage = (p === 2 || p === 3) ? p : 1;
       try {
         const u = new URL(window.location.href);
-        if (activePage === 2) u.searchParams.set('page', '2');
+        if (activePage === 2 || activePage === 3) u.searchParams.set('page', String(activePage));
         else u.searchParams.delete('page');
         window.history.replaceState({}, '', u.toString());
       } catch {}
       render();
     }
+
+    function renderResurgenceStudio() {
+      const app = document.getElementById('app');
+      app.innerHTML = '<iframe id="resurgenceFrame" class="resurg-frame" src="./resurgence.html?v=' + Date.now() + '" title="리얼리즘 역주행 스튜디오" loading="eager"></iframe>';
+    }
+
+    window.addEventListener('message', (ev) => {
+      if (ev && ev.data && ev.data.type === 'iog-resurgence-height' && Number(ev.data.height) > 200) {
+        const fr = document.getElementById('resurgenceFrame');
+        if (fr) fr.style.height = Math.ceil(Number(ev.data.height) + 24) + 'px';
+      }
+    });
 
     function setSchedFilter(f) {
       schedFilter = f;
