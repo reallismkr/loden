@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 00:55 (파타야)",
+  "updated_at": "2026-12-11 01:15 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 93774
+          "yt_views": 339762
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -204,9 +204,9 @@
             }
           ],
           "publish_status": "published",
-          "published_at": "2026-12-07 16:03",
+          "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 93774
+          "yt_views": 16053
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -308,7 +308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 19052
+          "yt_views": 21806
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -410,7 +410,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 13761
+          "yt_views": 16598
         }
       ]
     },
@@ -429,7 +429,7 @@
           "episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1Kp5YrM0LhrkUWfALqQ6iNM7-6YW67VaS",
-          "schedule_note": "[2026-12-18(금)] 직전 영상 발행 후 48~72시간 격일 간격 충족 시 18:00~18:30 KST 권장 (리얼리즘 X 김대한 콜라보 3호 · 1어절 초고속 자막 최종본)",
+          "schedule_note": "[2026-12-16(수)] 직전 영상 발행 후 48~72시간 격일 간격 충족 시 18:00~18:30 KST 권장 (리얼리즘 X 김대한 콜라보 3호 · 1어절 초고속 자막 최종본)",
           "thumbnail_guide": "1순위 (최강 CTR · 물폭탄 충돌 + 태극기): 0:05.5 (5.5초 · 125m 평화의 댐 콘크리트 방패 물폭탄 충돌 물보라 + 상공 4괘 태극기 + '평화의 댐') · 2순위 (위기 훅): 0:17.5 (17.5초 · 북한 임남댐 꼭대기 붉은 균열 위성 스캔 + 서울 침수선) · 3순위 (공법 클라이맥스): 0:55.0 (55.0초 · 125m 증축 + 꼭대기·뒷면 전체 1.5m 콘크리트 갑옷 봉인) · 4순위 (엔딩 포스터): 1:10.0 (70.0초 · 황금 노을 평화의 댐 + 4괘 태극기 + '평화의 댐 X 대한민국')",
           "videos": [
             {
@@ -520,15 +520,15 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
+            "date": "2026-12-16",
+            "date_label": "2026-12-16(수)",
             "time_pattaya": "오후 4시 (파타야)",
-            "rank": 4,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 순번 #4",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+            "rank": 1,
+            "emoji": "🟡",
+            "signal": "WATCH",
+            "headline": "오늘분 완료 — 약 11시간 뒤 내일 1편 정시 발사",
+            "recommended_at": "오늘(11일·금) 18:00~18:30 한국시간",
+            "reason": "직전 쇼츠 업로드 후 9.3시간 경과 (1일 1편 최소 간격 20시간까지 10.7시간 남음)."
           }
         },
         {
@@ -620,18 +620,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-17",
-            "date_label": "2026-12-17(목)",
-            "time_pattaya": "오후 4시 (파타야)",
-            "rank": 3,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 순번 #3",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-15 18:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -722,18 +714,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-15",
-            "date_label": "2026-12-15(화)",
-            "time_pattaya": "오후 4시 (파타야)",
-            "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 2시간 뒤 정시 발사 추천",
-            "recommended_at": "오늘(8일·화) 18:00~18:30 한국시간",
-            "reason": "직전 영상 업로드 후 46.3시간 경과 (최소 권장 간격 48시간까지 1.7시간 남음)."
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-11 18:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "20261207_11_평택_캠프_험프리스",
@@ -829,18 +813,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "date": "2026-12-16",
-            "date_label": "2026-12-16(수)",
-            "time_pattaya": "오후 4시 (파타야)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-13 18:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "20261206_09_두바이_아틀란티스_더_로열",
@@ -1119,10 +1095,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-10 18:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 1058
         },
         {
           "episode_id": "20261206_05_인천공항_재발사",
@@ -1207,7 +1183,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 9054
+          "yt_views": 9032
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1290,10 +1266,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-08 18:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 1052
         }
       ]
     },
@@ -1420,7 +1396,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 108
+          "yt_views": 138
         },
         {
           "schema_version": "1.0",
@@ -1881,7 +1857,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 108
+          "yt_views": 138
         },
         {
           "schema_version": "1.0",
@@ -1996,7 +1972,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1404
+          "yt_views": 1443
         },
         {
           "schema_version": "1.0",
@@ -2209,7 +2185,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 21:00",
           "yt_video_id": "",
-          "yt_views": 1422
+          "yt_views": 1425
         }
       ]
     },
@@ -2421,9 +2397,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 42시간 뒤 정시 발사 추천",
-            "recommended_at": "모레(12일·토) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 6.3시간 경과 (최소 권장 간격 48시간까지 41.7시간 남음)."
+            "headline": "오늘분 완료 — 약 3시간 뒤 내일 1편 정시 발사",
+            "recommended_at": "오늘(11일·금) 17:00~19:00 EST (한국 07:00~09:00)",
+            "reason": "직전 쇼츠 업로드 후 17.3시간 경과 (1일 1편 최소 간격 20시간까지 2.7시간 남음)."
           }
         },
         {
@@ -2889,7 +2865,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 10:00",
           "yt_video_id": "",
-          "yt_views": 8
+          "yt_views": 25
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -4965,11 +4941,11 @@
             "date_label": "2026-12-12(토)",
             "time_pattaya": "오후 6시 30분 (파타야)",
             "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 16시간 뒤 정시 발사 추천",
-            "recommended_at": "오늘(8일·화) 18:00~20:00 한국시간",
-            "reason": "직전 영상 업로드 후 32.3시간 경과 (최소 권장 간격 48시간까지 15.7시간 남음)."
+            "emoji": "🟢",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 정시 발사 OK",
+            "recommended_at": "오늘(11일·금) / 내일(12일·토) 18:00~20:00 한국시간",
+            "reason": "직전 쇼츠 경과 33.2시간(1일 1편 기준 20h 충족 · 쇼츠 VPH 브레이크 해제)."
           },
           "schedule_note": "[2026-12-12(토)]"
         },
@@ -5161,10 +5137,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-09 18:00",
           "yt_video_id": "",
-          "yt_views": 1
+          "yt_views": 1432
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
@@ -5257,10 +5233,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-08 20:30",
           "yt_video_id": "",
-          "yt_views": 1
+          "yt_views": 1770
         },
         {
           "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
@@ -5356,7 +5332,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 20:00",
           "yt_video_id": "",
-          "yt_views": 1989
+          "yt_views": 2011
         },
         {
           "episode_id": "BM_03_데저트_이글_50구경_괴물권총",
@@ -5452,7 +5428,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 2935
+          "yt_views": 3143
         }
       ]
     },
@@ -6899,7 +6875,7 @@
             "signal": "WATCH",
             "headline": "오늘분 완료 — 약 15시간 뒤 내일 1편 정시 발사",
             "recommended_at": "오늘(11일·금) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 쇼츠 업로드 후 4.9시간 경과 (1일 1편 최소 간격 20시간까지 15.1시간 남음)."
+            "reason": "직전 쇼츠 업로드 후 5.3시간 경과 (1일 1편 최소 간격 20시간까지 14.7시간 남음)."
           }
         },
         {
@@ -7607,5 +7583,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 02:55:15 KST"
+  "ct_synced_at": "2026-12-11 03:15:50 KST"
 }
