@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 22:22 (파타야)",
+  "updated_at": "2026-12-10 22:37 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6473,6 +6473,288 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
         {
+          "episode_id": "EP05_Canopy_Explosive_Cord_MDC",
+          "episode_title": "EP05 — Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
+          "updated_at": "2026-12-10",
+          "folder_url": "https://drive.google.com/drive/folders/1TMkDLPEbzAReKct-CWoLazRDfXLxMqmM",
+          "schedule_note": "[2026-12-12(토)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:04.0 (전투기 캐노피 청록 레이저 반단면 절개 + 조종석 천장 지그재그 폭약선 노출 & 상단 'EXPLOSIVE CORD' 골드 HUD) · 2순위: 00:22.0 (15,000 MPH 초고속 폭굉 화염 파동이 아크릴 유리를 가르는 순간 + '15,000 MPH' 골드 HUD) · 3순위: 00:44.0 (상방 V자형 납 피복 성형작약 + 하부 실리콘 보호 실드 단면 분해 + 'UPWARD V-SHAPED' 골드 HUD)",
+          "videos": [
+            {
+              "name": "EP05_ArmorCutaway_CanopyMDC_720p(1).mp4",
+              "sizeMB": 67.55,
+              "viewUrl": "https://drive.google.com/file/d/14QHHKvkOUuO62wzvTGQeyMw03nNRDqlm/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=14QHHKvkOUuO62wzvTGQeyMw03nNRDqlm&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "전투기가 조종사 머리 바로 위 유리에 진짜 폭약을 붙여놓는 이유",
+                  "text": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head"
+                },
+                {
+                  "label": "제목 2안 (속도·시간 충격형)",
+                  "note": "단 2밀리초 만에 1인치 방탄 캐노피를 모래알로 부수는 15,000 MPH 폭약선",
+                  "text": "How a 15,000 MPH Explosive Cord Shatters a Jet Canopy in 2 Milliseconds"
+                },
+                {
+                  "label": "제목 3안 (공학 역설형)",
+                  "note": "조종사 얼굴 바로 위에서 폭약이 터지는데 왜 조종사는 멀쩡할까?",
+                  "text": "Why Detonating Explosives Inches Above a Fighter Pilot Saves Their Life"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Look closely at the cockpit glass of an F-35B or Harrier fighter jet and you'll spot a gray zigzag line glued inches above the pilot's helmet—that's a live Miniature Detonating Cord (MDC).\n\nWhy aerospace engineers put real explosives right over a pilot's head:\n• 1-Inch Armored Acrylic Trap: built to survive 600 MPH bird strikes, a jammed canopy hinge turns the cockpit into a cage during an emergency ejection\n• 15,000 MPH Blast Wave: pull the ejection handle and a detonation wave races through the zigzag cord, shattering solid acrylic into tiny dull crumbs in just 2 milliseconds\n• Upward V-Shaped Shielding: folding the cord into an upward-facing V inside a lead sheath backed by a silicone shield focuses every ounce of blast upward like a blade—protecting the pilot's helmet inches below\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme aerospace, naval, and defense physics.\n\n#engineering #fighterjet #f35 #aerospace #physics #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "캐노피 전체 분리(Jettison) vs 2밀리초 폭약 파쇄(MDC) 중 어느 방식이 더 안전할까 토론 유도",
+                  "text": "Detonating a 15,000 MPH explosive cord 2 milliseconds before ejection vs. blowing off the entire canopy—which fighter jet escape system would you trust more? 👇\n\nWhich fighter jet secret should we dissect in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "fighter jet canopy explosive cord,miniature detonating cord,MDC F-35 canopy,ejection seat physics,15000 mph detonation wave,2 milliseconds canopy shatter,upward V shaped charge,aerospace safety engineering,Martin Baker ejection,3D cutaway animation,Armor Cutaway,aviation engineering,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why do fighter jets like the F-35B glue live explosives right above the pilot's head?\n\nA jet canopy is nearly one inch of armored acrylic engineered to survive 600 MPH impacts. If the hinges jam during an emergency ejection, the canopy becomes a trap. So engineers bond a zigzag Miniature Detonating Cord straight onto the glass.\n\nPull the handle, and a 15,000 MPH blast wave shatters the solid canopy into tiny dull crumbs in 2 milliseconds—clearing an instant escape tunnel before the seat rockets even fire. And by folding the cord into an upward-facing V inside a lead sheath with a silicone shield, every ounce of blast fires upward like a blade—keeping the pilot inches below safe.\n\nWould you trust a 15,000 MPH explosive cord inches above your helmet? 👇\n\n#engineering #fighterjet #f35 #aerospace #physics #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: the F-35B uses an explosive canopy cord specifically because during vertical hover landings, there's zero forward airflow to blow a jettisoned canopy clear of the pilot! What jet engineering secret should we cut open next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why fighter jets glue live explosives inches above the pilot's helmet.\n\n• 1-Inch Armored Acrylic: built for 600 MPH impacts, jammed hinges turn the canopy into a trap during ejection\n• 15,000 MPH Zigzag Cord: shatters solid glass into tiny dull crumbs in just 2 milliseconds before the seat rockets fire\n• Upward V-Shaped Sheath: folded inside lead with a silicone shield underneath, focusing every ounce of blast upward like a blade\n• Zero Lost Milliseconds: turns armored glass into open sky instantly\n\nSave this for your next aerospace engineering breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "15,000 MPH explosive cord inches above your helmet—terrifying or pure genius? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why fighter jets glue live explosives right above the pilot's head ✈️⚡\n\n#engineering #fighterjet #f35 #physics #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Would you trust a 15,000 MPH explosive cord inches above your helmet? 👇"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
+          "episode_title": "EP06 — The Underwater Missile That Flies Inside a Bubble at 230 MPH",
+          "updated_at": "2026-12-10",
+          "folder_url": "https://drive.google.com/drive/folders/1eR6ajV27eKJnlCsbIoa2zvb6oPJsODTF",
+          "schedule_note": "[2026-12-14(월)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:04.5 (심해 속 은빛 초공동 거품에 싸여 230 MPH로 질주하는 수중 로켓 반단면 + 상단 '230 MPH' 골드 HUD) · 2순위: 00:18.5 (평평한 금속 원판 캐비테이터가 물을 찢으며 거대 은빛 기포를 팽창시키는 순간 + 'SUPERCAVITY' 골드 HUD) · 3순위: 00:41.5 (기포 내벽을 스치며 조향하는 4개 하이드로 스키 핀 노출 + 'HYDRO-SKID FINS' 골드 HUD)",
+          "videos": [
+            {
+              "name": "EP06_ArmorCutaway_Supercavitation_720p(1).mp4",
+              "sizeMB": 64.21,
+              "viewUrl": "https://drive.google.com/file/d/1b1gd5ROTc84aVgnd9QYUL3Ou1WyMi9Pz/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1b1gd5ROTc84aVgnd9QYUL3Ou1WyMi9Pz&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "거품 터널 속을 시속 230 MPH로 날아가는 수중 미사일의 비밀",
+                  "text": "The Underwater Missile That Flies Inside a Bubble at 230 MPH"
+                },
+                {
+                  "label": "제목 2안 (공학 역설형)",
+                  "note": "왜 세계에서 가장 빠른 수중 어뢰는 날카로운 코 대신 평평한 원판을 달았을까?",
+                  "text": "Why the Fastest Underwater Torpedo Has a Completely Flat Nose"
+                },
+                {
+                  "label": "제목 3안 (속도 비교형)",
+                  "note": "일반 어뢰보다 4배 빠른 시속 230 MPH 초공동 물리 해부",
+                  "text": "How Supercavitation Turns Deep Ocean Into Open Air at 230 MPH"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "This underwater rocket missile flies inside a man-made silver bubble at 230 MPH—four times faster than any standard propeller torpedo on Earth.\n\nHow naval engineers beat water's crushing 800x density wall:\n• The 60 MPH Drag Wall: water is 800 times denser than air, stopping normal propeller torpedoes cold past 60 MPH\n• Flat Nose Cavitator + Rocket Gas: replacing a sharp nose with a flat metal disk rips water outward while forward vents inflate one giant silver supercavity bubble\n• Zero Skin Friction: wrapped inside an air tunnel, the hull barely touches a single drop—letting a solid-fuel rocket scream underwater\n• Steering Inside Air: normal rudders fail inside a gas pocket, so a tilting nose disk and four tiny hydro-skid fins gently skim the bubble's inner edge\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme naval, aerospace, and defense physics.\n\n#engineering #supercavitation #torpedo #navalengineering #physics #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "시속 230 MPH 초공동 로켓 어뢰 vs 소음 0dB 스텔스 펌프젯 잠수함 대결 토론 유도",
+                  "text": "A 230 MPH rocket torpedo flying inside an air bubble vs. an ultra-quiet stealth submarine—which naval physics is crazier? 👇\n\nWhat naval or aerospace machine should we dissect in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "supercavitation torpedo,230 mph underwater missile,VA-111 Shkval physics,flat nose cavitator,supercavity bubble,hydro skid fins,naval hydrodynamics,water 800x denser than air,underwater rocket engineering,3D cutaway animation,Armor Cutaway,defense engineering,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "How does an underwater missile fly at 230 MPH—four times faster than any normal torpedo on Earth?\n\nWater is 800 times denser than air. Push a standard torpedo past 60 MPH and crushing drag stops it cold. So naval engineers threw out the sharp nose and bolted on a flat metal disk that rips water outward, while rocket gas inflates one giant silver bubble around the entire hull.\n\nWrapped inside that supercavity, the body touches almost zero water—turning deep ocean into open air. And since normal rudders fail inside an air pocket, a tilting nose disk and four tiny hydro-skid fins gently skim the bubble's inner wall to steer smoothly at highway speeds underwater.\n\nFlat nose faster than a sharp nose—have you ever seen a wilder fluid-dynamics paradox? 👇\n\n#engineering #supercavitation #torpedo #navalengineering #physics #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: because a supercavitating torpedo is powered by a solid-fuel rocket inside a gas bubble, it's loud—trading stealth for sheer 230 MPH speed! What extreme naval tech should we cut open in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "The underwater missile that flies inside a silver bubble at 230 MPH.\n\n• The 800x Drag Wall: water is 800 times denser than air, capping standard torpedoes near 60 MPH\n• Flat Metal Cavitator: a flat nose disk rips water outward while rocket gas inflates one giant supercavity bubble\n• Zero Hull Friction: wrapped in an air tunnel, a solid-fuel rocket screams through deep ocean without touching water\n• Hydro-Skid Steering: a tilting nose disk and four tiny skid fins gently skim the bubble's inner edge to steer\n\nSave this for your next fluid-dynamics engineering breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "A flat nose going 4x faster underwater than a sharp nose—wildest physics paradox ever? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "This underwater missile flies inside a giant silver bubble at 230 MPH 🌊🚀\n\n#engineering #supercavitation #torpedo #physics #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "A flat nose going 4x faster underwater than a sharp nose—how crazy is supercavitation? 👇"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "EP08_ERA_Explosive_Armor",
+          "episode_title": "EP08 — Why Modern Tanks Strap Actual Explosives to the Outside of Their Own Armor",
+          "updated_at": "2026-12-10",
+          "folder_url": "https://drive.google.com/drive/folders/1wo-UMONyFlrbkriZC0J95K8svmO4qvx1",
+          "schedule_note": "[2026-12-16(수)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:30.5 (45도 경사 ERA 샌드위치 강철판 사이로 주황색 맞불 폭발이 터져 나오는 순간 + 상단 'COUNTER-BLAST' 골드 HUD) · 2순위: 00:12.5 (18,000 MPH 액체 구리 제트가 충격파 원뿔과 함께 강철판을 타격하는 순간 + '18,000 MPH JET' 골드 HUD) · 3순위: 00:38.5 (경사 강철 플라이어 플레이트가 구리 제트를 가위처럼 절단하는 불릿타임 + 'FLYER PLATES' 골드 HUD)",
+          "videos": [
+            {
+              "name": "EP08_ArmorCutaway_ERA_720p.mp4",
+              "sizeMB": 72.29,
+              "viewUrl": "https://drive.google.com/file/d/1dLsk_x-A8J6RPGTx_4E3W58c-DCC1Shv/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1dLsk_x-A8J6RPGTx_4E3W58c-DCC1Shv&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
+                  "note": "최신 전차가 자기 장갑 바깥에 진짜 폭약을 덕지덕지 붙이는 이유",
+                  "text": "Why Modern Tanks Strap Actual Explosives to the Outside of Their Own Armor"
+                },
+                {
+                  "label": "제목 2안 (물리 대결형)",
+                  "note": "폭발로 시속 18,000 MPH 구리 제트를 가위처럼 베어버리는 장갑 물리",
+                  "text": "How Exploding Tank Armor Slices an 18,000 MPH Copper Jet in Half"
+                },
+                {
+                  "label": "제목 3안 (공학 역설형)",
+                  "note": "강철이 버터처럼 뚫릴 때 엔지니어들이 선택한 '맞불 폭발' 장갑",
+                  "text": "Why Solid Steel Fails—So Tanks Fight Explosions With Explosions"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "Why would defense engineers bolt bricks of live explosive onto the outside of a tank—when getting hit is the entire problem?\n\nInside the physics of Explosive Reactive Armor (ERA):\n• The 18,000 MPH Threat: a shaped charge collapses a copper cone into a razor-thin hypervelocity jet that turns solid steel into soft butter via hydrodynamic penetration\n• The Outward Counter-Blast: angled metal-explosive-metal bricks detonate outward the exact microsecond the jet pierces the front plate\n• Moving Steel Scissors: two heavy angled steel flyer plates rocket across the jet's path, continuously feeding fresh moving steel sideways to shear and shatter the stream\n• Zero Chain Reaction: insensitive explosive cores ignore bullets and fire, triggering only under hypervelocity jet impact while leaving neighboring tiles intact\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme defense, aerospace, and materials science.\n\n#engineering #tankarmor #reactivearmor #physics #materialscience #3danimation #armorcutaway #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
+                  "note": "폭발반응장갑(ERA) vs 다층 세라믹 복합장갑(Chobham) 중 최강 방호 기술 토론 유도",
+                  "text": "Explosive Reactive Armor (ERA) that slices jets mid-air vs. thick multi-layer ceramic composite armor—which defense physics is more impressive? 👇\n\nWhat armored system should we cut open in 3D next?"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "explosive reactive armor,ERA tank armor,shaped charge copper jet,18000 mph copper jet,flyer plates physics,hydrodynamic penetration,tank armor engineering,insensitive explosive,modern tank defense,material science,3D cutaway animation,Armor Cutaway,defense engineering,physics"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why do modern tanks bolt actual explosives onto the outside of their own steel armor?\n\nA shaped charge crushes a copper cone into a razor-thin jet screaming at 18,000 MPH. At that extreme speed, solid steel behaves like soft butter—so stacking thicker steel would make a tank too heavy to move.\n\nSo engineers created Explosive Reactive Armor (ERA): angled steel bricks packed with insensitive explosive. The exact microsecond a copper jet hits, the brick triggers an outward counter-blast that rockets two heavy steel flyer plates across the jet's path—feeding fresh moving metal sideways like giant scissors to slice the stream into harmless droplets before it reaches the main hull.\n\nExplosive Reactive Armor or multi-layer ceramic composite armor—which engineering breakthrough blows your mind more? 👇\n\n#engineering #tankarmor #reactivearmor #physics #materialscience #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: ERA explosives are specially formulated to be so insensitive that rifle bullets and open fire won't set them off—only the extreme shock pressure of a hypervelocity jet triggers the tile! What should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why modern tanks strap live explosives to the outside of their own steel armor.\n\n• 18,000 MPH Copper Jet: at hypervelocity speeds, solid steel yields like soft butter under hydrodynamic pressure\n• Angled Counter-Blast: ERA bricks sandwich insensitive explosive between two angled steel plates\n• Steel Flyer Plates: outward detonation launches both plates sideways across the jet's path like giant scissors, shearing the stream into harmless droplets\n• Zero Chain Blast: bullets and fire won't trigger the tiles, keeping neighboring armor intact\n\nSave this for your next extreme materials science breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Fighting a 18,000 MPH jet with an outward explosion—genius or crazy? Drop your take below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why modern tanks strap actual explosives to the outside of their own steel armor 🛡️💥\n\n#engineering #tankarmor #reactivearmor #physics #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Explosive Reactive Armor or thick ceramic composite armor—which is smarter? 👇"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "episode_id": "EP07_Cheyenne_Mountain_1319_Springs",
           "episode_title": "EP07 — Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs",
           "updated_at": "2026-12-09",
@@ -6964,6 +7246,5 @@
         }
       ]
     }
-  ],
-  "ct_synced_at": "2026-12-11 00:22:25 KST"
+  ]
 }
