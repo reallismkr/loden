@@ -1494,7 +1494,10 @@
       const tmHtml = z.time_pattaya ? ' <strong>' + esc(z.time_pattaya) + '</strong>' : '';
       const head = z.headline ? ' · ' + esc(z.headline) : '';
       const rsn = z.reason ? '<div style="font-size:12px;color:#475569;margin-top:2px;">└ ' + esc(z.reason) + '</div>' : '';
-      return '<div class="zack-line"><span class="z-tag">ZACK #' + esc(z.rank || 1) + '</span>' + esc(z.emoji || '📅') + ' 추천일: ' + dtHtml + tmHtml + head + rsn + '</div>';
+      const isDaily = z.mode === 'daily_shorts' || /1일\s*1쇼츠/.test(String(z.headline || ''));
+      const tagLabel = isDaily ? ('1일 1쇼츠 #' + esc(z.rank || 1)) : ('ZACK #' + esc(z.rank || 1));
+      const tagStyle = (isDaily && z.emoji === '🔥') ? ' style="background:#d97706"' : (isDaily ? ' style="background:#2563eb"' : '');
+      return '<div class="zack-line"><span class="z-tag"' + tagStyle + '>' + tagLabel + '</span>' + esc(z.emoji || '📅') + ' 추천일: ' + dtHtml + tmHtml + head + rsn + '</div>';
     }
 
     function buildHubNextHtml(eps, curIdx) {

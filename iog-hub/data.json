@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 05:08 (파타야)",
+  "updated_at": "2026-12-11 06:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 340254
+          "yt_views": 340440
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 16109
+          "yt_views": 16181
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -308,7 +308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 21912
+          "yt_views": 21918
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -410,7 +410,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 16622
+          "yt_views": 16623
         }
       ]
     },
@@ -429,7 +429,7 @@
           "episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1Kp5YrM0LhrkUWfALqQ6iNM7-6YW67VaS",
-          "schedule_note": "[2026-12-16(수)] 직전 영상 발행 후 48~72시간 격일 간격 충족 시 18:00~18:30 KST 권장 (리얼리즘 X 김대한 콜라보 3호 · 1어절 초고속 자막 최종본)",
+          "schedule_note": "[2026-12-16(수)] 1일 1쇼츠 정시 · 18:00~18:30 KST 권장 (리얼리즘 X 김대한 콜라보 3호 · 1어절 초고속 자막 최종본)",
           "thumbnail_guide": "1순위 (최강 CTR · 물폭탄 충돌 + 태극기): 0:05.5 (5.5초 · 125m 평화의 댐 콘크리트 방패 물폭탄 충돌 물보라 + 상공 4괘 태극기 + '평화의 댐') · 2순위 (위기 훅): 0:17.5 (17.5초 · 북한 임남댐 꼭대기 붉은 균열 위성 스캔 + 서울 침수선) · 3순위 (공법 클라이맥스): 0:55.0 (55.0초 · 125m 증축 + 꼭대기·뒷면 전체 1.5m 콘크리트 갑옷 봉인) · 4순위 (엔딩 포스터): 1:10.0 (70.0초 · 황금 노을 평화의 댐 + 4괘 태극기 + '평화의 댐 X 대한민국')",
           "videos": [
             {
@@ -520,15 +520,16 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
+            "mode": "daily_shorts",
             "date": "2026-12-16",
             "date_label": "2026-12-16(수)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "오늘분 완료 — 약 7시간 뒤 내일 1편 정시 발사",
-            "recommended_at": "오늘(11일·금) 18:00~18:30 한국시간",
-            "reason": "직전 쇼츠 업로드 후 13.1시간 경과 (1일 1편 최소 간격 20시간까지 6.9시간 남음)."
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 4시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
         },
         {
@@ -2204,7 +2205,7 @@
           "episode_title": "EP08 — Why Does This 550-Foot New York Skyscraper Have Zero Windows? (33 Thomas St)",
           "updated_at": "2026-12-09",
           "folder_url": "https://drive.google.com/drive/folders/1FevMZYQ-p-6nagG2DPHJh-gGAwcahOMf",
-          "schedule_note": "[2026-12-16(수)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-13(일)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:08.5 (핵충격파를 막아내는 무창 화강암 요새 + 빨간 3D 타이틀 'NUCLEAR FORTRESS') · 2순위: 00:01.8 (맑은 낮 맨해튼 도심 속 550피트 무창 거인 + 골드 3D 타이틀 '550 FT · 0 WINDOWS') · 3순위: 00:39.5 (상부 대형 팬 & 방폭 필터로 청색 냉기가 적색 발열을 진압하는 X-Ray 단면 + 'BLAST FILTERS')",
           "videos": [
             {
@@ -2289,15 +2290,16 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-16",
-            "date_label": "2026-12-16(수)",
+            "mode": "daily_shorts",
+            "date": "2026-12-13",
+            "date_label": "2026-12-13(일)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
         },
         {
@@ -2305,7 +2307,7 @@
           "episode_title": "EP07 — How a 1,000-Ton Tunnel Machine Digs Under Skyscrapers (And Gets Buried Forever)",
           "updated_at": "2026-12-08",
           "folder_url": "https://drive.google.com/drive/folders/1LARxUr0CVOyBYDL-J-4sKzGbo0m2KEpS",
-          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-11(금)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:46.8 (지하에 영구 매립되는 거대 강철 TBM 단면 + 빨간 3D 타이틀 'BURIED FOREVER') · 2순위: 00:17.2 (거대 회전 커터헤드 불꽃 암반 굴착 + 'CUTTERHEAD') · 3순위: 00:50.5 (맑은 낮 도심 보도블록 위 마네킹 2명 발밑에 묻힌 거대 TBM 단면 엔딩)",
           "videos": [
             {
@@ -2391,15 +2393,16 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-15",
-            "date_label": "2026-12-15(화)",
+            "mode": "daily_shorts",
+            "date": "2026-12-11",
+            "date_label": "2026-12-11(금)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 1,
-            "emoji": "🟢",
+            "emoji": "🔥",
             "signal": "GO",
-            "headline": "1일 1쇼츠 정시 발사 OK",
-            "recommended_at": "오늘(11일·금) / 내일(12일·토) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 쇼츠 경과 21.1시간(1일 1편 기준 20h 충족 · 쇼츠 VPH 브레이크 해제)."
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
           }
         },
         {
@@ -2865,7 +2868,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 10:00",
           "yt_video_id": "",
-          "yt_views": 33
+          "yt_views": 34
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -4937,15 +4940,16 @@
           },
           "publish_status": "ready",
           "zack_rec": {
+            "mode": "daily_shorts",
             "date": "2026-12-12",
             "date_label": "2026-12-12(토)",
             "time_pattaya": "오후 6시 30분 (파타야)",
             "rank": 1,
-            "emoji": "🟢",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 정시 발사 OK",
-            "recommended_at": "오늘(11일·금) / 내일(12일·토) 18:00~20:00 한국시간",
-            "reason": "직전 쇼츠 경과 37.1시간(1일 1편 기준 20h 충족 · 쇼츠 VPH 브레이크 해제)."
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 6시 30분 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
           "schedule_note": "[2026-12-12(토)]"
         },
@@ -6777,7 +6781,7 @@
           "episode_title": "EP05 — Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
           "updated_at": "2026-12-10",
           "folder_url": "https://drive.google.com/drive/folders/1TMkDLPEbzAReKct-CWoLazRDfXLxMqmM",
-          "schedule_note": "[2026-12-13(일)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-11(금)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:04.0 (전투기 캐노피 청록 레이저 반단면 절개 + 조종석 천장 지그재그 폭약선 노출 & 상단 'EXPLOSIVE CORD' 골드 HUD) · 2순위: 00:22.0 (15,000 MPH 초고속 폭굉 화염 파동이 아크릴 유리를 가르는 순간 + '15,000 MPH' 골드 HUD) · 3순위: 00:44.0 (상방 V자형 납 피복 성형작약 + 하부 실리콘 보호 실드 단면 분해 + 'UPWARD V-SHAPED' 골드 HUD)",
           "videos": [
             {
@@ -6867,15 +6871,16 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-13",
-            "date_label": "2026-12-13(일)",
+            "mode": "daily_shorts",
+            "date": "2026-12-11",
+            "date_label": "2026-12-11(금)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 1,
-            "emoji": "🟡",
-            "signal": "WATCH",
-            "headline": "오늘분 완료 — 약 11시간 뒤 내일 1편 정시 발사",
-            "recommended_at": "오늘(11일·금) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 쇼츠 업로드 후 9.1시간 경과 (1일 1편 최소 간격 20시간까지 10.9시간 남음)."
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
           }
         },
         {
@@ -6883,7 +6888,7 @@
           "episode_title": "EP06 — The Underwater Missile That Flies Inside a Bubble at 230 MPH",
           "updated_at": "2026-12-10",
           "folder_url": "https://drive.google.com/drive/folders/1eR6ajV27eKJnlCsbIoa2zvb6oPJsODTF",
-          "schedule_note": "[2026-12-14(월)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-13(일)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:04.5 (심해 속 은빛 초공동 거품에 싸여 230 MPH로 질주하는 수중 로켓 반단면 + 상단 '230 MPH' 골드 HUD) · 2순위: 00:18.5 (평평한 금속 원판 캐비테이터가 물을 찢으며 거대 은빛 기포를 팽창시키는 순간 + 'SUPERCAVITY' 골드 HUD) · 3순위: 00:41.5 (기포 내벽을 스치며 조향하는 4개 하이드로 스키 핀 노출 + 'HYDRO-SKID FINS' 골드 HUD)",
           "videos": [
             {
@@ -6973,15 +6978,16 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-14",
-            "date_label": "2026-12-14(월)",
+            "mode": "daily_shorts",
+            "date": "2026-12-13",
+            "date_label": "2026-12-13(일)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 순번 #2",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
         },
         {
@@ -6989,7 +6995,7 @@
           "episode_title": "EP08 — Why Modern Tanks Strap Actual Explosives to the Outside of Their Own Armor",
           "updated_at": "2026-12-10",
           "folder_url": "https://drive.google.com/drive/folders/1wo-UMONyFlrbkriZC0J95K8svmO4qvx1",
-          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-14(월)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:30.5 (45도 경사 ERA 샌드위치 강철판 사이로 주황색 맞불 폭발이 터져 나오는 순간 + 상단 'COUNTER-BLAST' 골드 HUD) · 2순위: 00:12.5 (18,000 MPH 액체 구리 제트가 충격파 원뿔과 함께 강철판을 타격하는 순간 + '18,000 MPH JET' 골드 HUD) · 3순위: 00:38.5 (경사 강철 플라이어 플레이트가 구리 제트를 가위처럼 절단하는 불릿타임 + 'FLYER PLATES' 골드 HUD)",
           "videos": [
             {
@@ -7079,15 +7085,16 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-15",
-            "date_label": "2026-12-15(화)",
+            "mode": "daily_shorts",
+            "date": "2026-12-14",
+            "date_label": "2026-12-14(월)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 3,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 순번 #3",
-            "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
         },
         {
@@ -7583,5 +7590,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 07:08:12 KST"
+  "ct_synced_at": "2026-12-11 08:05:14 KST"
 }
