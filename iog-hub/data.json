@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 22:19 (파타야)",
+  "updated_at": "2026-12-10 22:20 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -429,7 +429,7 @@
           "episode_title": "10호 — 보츠와나·잠비아 카중굴라 대교 (중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리)",
           "updated_at": "2026-12-09",
           "folder_url": "https://drive.google.com/drive/folders/1D8J4XtqxV1SYQBiEaU3OtXzH0Px5D6XN",
-          "schedule_note": "[2026-12-16(수)] 권장 예약: 2026-12-16(수) 오후 6시 (v3 리부트 73.2초 최종본 · 12/14 9호 두바이 아틀란티스 더 로열 발행 후 48시간 격일 황금 슬롯)",
+          "schedule_note": "[2026-12-15(화)] 권장 예약: 2026-12-16(수) 오후 6시 (v3 리부트 73.2초 최종본 · 12/14 9호 두바이 아틀란티스 더 로열 발행 후 48시간 격일 황금 슬롯)",
           "thumbnail_guide": "1순위 (최강 CTR · 곡선 대교 + 태극기): 0:05.0 (5.0초 · 활처럼 휘어진 카중굴라 대교 + 4괘 태극기 + '한국 단독 수주') · 2순위 (직관적 훅): 0:15.0 (15.0초 · 4개국 국경선 사이 '국경 135m' 곡선 돌파) · 3순위 (황금 노을 임팩트): 1:05.0 (65.0초 · 황금 노을 잠베지강 곡선 대교 위 황금 물류 궤적 + 4괘 태극기) · 4순위 (엔딩 포스터): 1:10.0 (70.0초 · '카중굴라 대교 X 대한민국' + 4괘 태극기)",
           "videos": [
             {
@@ -515,8 +515,8 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-16",
-            "date_label": "2026-12-16(수)",
+            "date": "2026-12-15",
+            "date_label": "2026-12-15(화)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 1,
             "emoji": "🟡",
@@ -531,7 +531,7 @@
           "episode_title": "11호(콜라보 2호) — 평택 캠프 험프리스 (평택 논밭에 여의도 5배 미국 도시를 세운 한국)",
           "updated_at": "2026-12-07",
           "folder_url": "https://drive.google.com/drive/folders/1GkE6IQaHp84vrtpcrFu3FsfUBDpChkB0",
-          "schedule_note": "[2026-12-18(금)] 권장 예약: 2026-12-18(금) 오후 6시 (12/16 10호 카중굴라 대교 발행 후 48시간 격일 황금 슬롯)",
+          "schedule_note": "[2026-12-16(수)] 권장 예약: 2026-12-18(금) 오후 6시 (12/16 10호 카중굴라 대교 발행 후 48시간 격일 황금 슬롯)",
           "thumbnail_guide": "1순위 (최강 CTR · 표피 박피 훅): 0:02.1 (2.1초 · 평택 초록 논밭이 지퍼처럼 갈라지며 아래 거대 기지가 드러나는 표피 박피 훅) · 2순위 (거인 스케일 이동): 0:13.0 (13.0초 · 용산 기지가 지반째 뜯겨 공중 부양해 청록 궤적선 타고 이동) · 3순위 (방폭 X-Ray): 0:32.0 (32.0초 · 1층 기둥이 날아가도 청록 철골 X-Ray로 버티는 '방폭 513동' 스트레스 테스트) · 4순위 (엔딩 피날레): 0:50.0 (50.0초 · 황금 노을 속 태극기·성조기 + X-Ray 기초 + '캠프 험프리스')",
           "videos": [
             {
@@ -622,15 +622,15 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
+            "date": "2026-12-16",
+            "date_label": "2026-12-16(수)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #2",
+            "headline": "1일 1쇼츠 순번 #2",
             "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
           }
         },
         {
@@ -1904,7 +1904,7 @@
           "episode_title": "EP08 — Why Does This 550-Foot New York Skyscraper Have Zero Windows? (33 Thomas St)",
           "updated_at": "2026-12-09",
           "folder_url": "https://drive.google.com/drive/folders/1FevMZYQ-p-6nagG2DPHJh-gGAwcahOMf",
-          "schedule_note": "[2026-12-18(금)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-16(수)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:08.5 (핵충격파를 막아내는 무창 화강암 요새 + 빨간 3D 타이틀 'NUCLEAR FORTRESS') · 2순위: 00:01.8 (맑은 낮 맨해튼 도심 속 550피트 무창 거인 + 골드 3D 타이틀 '550 FT · 0 WINDOWS') · 3순위: 00:39.5 (상부 대형 팬 & 방폭 필터로 청색 냉기가 적색 발열을 진압하는 X-Ray 단면 + 'BLAST FILTERS')",
           "videos": [
             {
@@ -1989,15 +1989,15 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
+            "date": "2026-12-16",
+            "date_label": "2026-12-16(수)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "잭 방식 48시간 격일 순번 #2",
+            "headline": "1일 1쇼츠 순번 #2",
             "recommended_at": "",
-            "reason": "앞선 대기편 발행 후 +2일 쿨타임"
+            "reason": "앞선 대기편 발행 후 +1일 (1일 1쇼츠)"
           }
         },
         {
@@ -2005,7 +2005,7 @@
           "episode_title": "EP07 — How a 1,000-Ton Tunnel Machine Digs Under Skyscrapers (And Gets Buried Forever)",
           "updated_at": "2026-12-08",
           "folder_url": "https://drive.google.com/drive/folders/1LARxUr0CVOyBYDL-J-4sKzGbo0m2KEpS",
-          "schedule_note": "[2026-12-16(수)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:46.8 (지하에 영구 매립되는 거대 강철 TBM 단면 + 빨간 3D 타이틀 'BURIED FOREVER') · 2순위: 00:17.2 (거대 회전 커터헤드 불꽃 암반 굴착 + 'CUTTERHEAD') · 3순위: 00:50.5 (맑은 낮 도심 보도블록 위 마네킹 2명 발밑에 묻힌 거대 TBM 단면 엔딩)",
           "videos": [
             {
@@ -2091,8 +2091,8 @@
           ],
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-16",
-            "date_label": "2026-12-16(수)",
+            "date": "2026-12-15",
+            "date_label": "2026-12-15(화)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
             "rank": 1,
             "emoji": "🟡",
@@ -4637,8 +4637,8 @@
           },
           "publish_status": "ready",
           "zack_rec": {
-            "date": "2026-12-13",
-            "date_label": "2026-12-13(일)",
+            "date": "2026-12-12",
+            "date_label": "2026-12-12(토)",
             "time_pattaya": "오후 6시 30분 (파타야)",
             "rank": 1,
             "emoji": "🟡",
@@ -4647,7 +4647,7 @@
             "recommended_at": "오늘(8일·화) 18:00~20:00 한국시간",
             "reason": "직전 영상 업로드 후 32.3시간 경과 (최소 권장 간격 48시간까지 15.7시간 남음)."
           },
-          "schedule_note": "[2026-12-13(일)]"
+          "schedule_note": "[2026-12-12(토)]"
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -6965,5 +6965,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 00:19:58 KST"
+  "ct_synced_at": "2026-12-11 00:20:37 KST"
 }
