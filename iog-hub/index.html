@@ -601,14 +601,14 @@
     const SCHED_CHECK_KEY = 'iog_hub_sched_checks_v1';
     const CAPCUT_PLAN_KEY = 'iog_hub_capcut_plans_v1';
     const SCHED_ROWS = [
-      { key: '01_realism_shorts', id: '01_realism', track: 'shorts', label: '리얼리즘 · 쇼츠', time: '19:00 KST (파타야 17:00)' },
-      { key: '01_realism_long', id: '01_realism', track: 'longform', label: '리얼리즘 · 롱폼', time: '19:00 KST (파타야 17:00)' },
-      { key: '02_kimdaehan', id: '02_kimdaehan', track: 'all', label: '건축천재 김대한', time: '18:00 KST (파타야 16:00)' },
-      { key: '04_why_engineers', id: '04_why_engineers', track: 'all', label: 'Why Engineers', time: '22:00 KST (파타야 20:00)' },
-      { key: '08_armor_cutaway', id: '08_armor_cutaway', track: 'all', label: 'Armor Cutaway', time: '22:00 KST (파타야 20:00)' },
-      { key: '03_danmen_jp', id: '03_danmen_jp', track: 'all', label: '断面と理 (일본)', time: '19:00 JST (파타야 17:00)' },
-      { key: '06_beastmode', id: '06_beastmode', track: 'all', label: '비스트모드', time: '20:30 KST (파타야 18:30)' },
-      { key: '05_loden', id: '05_loden', track: 'all', label: '로덴스튜디오', time: '20:00 KST (파타야 18:00)' }
+      { key: '01_realism_shorts', id: '01_realism', track: 'shorts', label: '리얼리즘 · 쇼츠', time: '오후 5시 (파타야)' },
+      { key: '01_realism_long', id: '01_realism', track: 'longform', label: '리얼리즘 · 롱폼', time: '오후 5시 (파타야)' },
+      { key: '02_kimdaehan', id: '02_kimdaehan', track: 'all', label: '건축천재 김대한', time: '오후 4시 (파타야)' },
+      { key: '04_why_engineers', id: '04_why_engineers', track: 'all', label: 'Why Engineers', time: '오후 8시 (파타야)' },
+      { key: '08_armor_cutaway', id: '08_armor_cutaway', track: 'all', label: 'Armor Cutaway', time: '오후 8시 (파타야)' },
+      { key: '03_danmen_jp', id: '03_danmen_jp', track: 'all', label: '断面と理 (일본)', time: '오후 5시 (파타야)' },
+      { key: '06_beastmode', id: '06_beastmode', track: 'all', label: '비스트모드', time: '오후 6시 30분 (파타야)' },
+      { key: '05_loden', id: '05_loden', track: 'all', label: '로덴스튜디오', time: '오후 6시 (파타야)' }
     ];
 
     const SHOPPING_CH_IDS = ['05_loden'];
@@ -1867,6 +1867,12 @@
       render();
     }
 
+    function kstHmToPattayaKr(hhmm) {
+      const m = String(hhmm || '').match(/(\d{1,2}):(\d{2})/);
+      if (!m) return hhmm || '';
+      return fmt12hKr(parseInt(m[1], 10) - 2, parseInt(m[2], 10)) + ' (파타야)';
+    }
+
     function isLongformEp(ep) {
       if (!ep) return false;
       if (ep.track === 'longform' || ep.is_short === false) return true;
@@ -1904,7 +1910,7 @@
           const ymd = String(e.published_at || '').slice(0, 10);
           if ((st === 'scheduled' || st === 'published') && ymd.length === 10) {
             if (!byDate[ymd]) byDate[ymd] = [];
-            byDate[ymd].push({ kind: 'ep', status: st, ep: e, isLong: isLongformEp(e), timeStr: String(e.published_at || '').slice(11, 16) });
+            byDate[ymd].push({ kind: 'ep', status: st, ep: e, isLong: isLongformEp(e), timeStr: kstHmToPattayaKr(String(e.published_at || '').slice(11, 16)) });
             if (e.yt_video_id) seenVidIds.add(e.yt_video_id);
           } else if (st === 'ready' || st === 'unlisted') {
             readyQueue.push(e);
@@ -1923,7 +1929,7 @@
           const alreadyHasEp = (byDate[ymd] || []).some(x => x.kind === 'ep' && x.isLong === isLong);
           if (alreadyHasEp) return;
           if (!byDate[ymd]) byDate[ymd] = [];
-          byDate[ymd].push({ kind: 'ct', status: v.status || 'published', ct: v, isLong, timeStr: String(v.published_at || '').slice(11, 16) });
+          byDate[ymd].push({ kind: 'ct', status: v.status || 'published', ct: v, isLong, timeStr: kstHmToPattayaKr(String(v.published_at || '').slice(11, 16)) });
         });
 
         readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
