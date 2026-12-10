@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 09:13 (파타야)",
+  "updated_at": "2026-12-10 10:14 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1557,7 +1557,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 70
+          "yt_views": 93
         },
         {
           "schema_version": "1.0",
@@ -1885,7 +1885,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 21:00",
           "yt_video_id": "",
-          "yt_views": 1420
+          "yt_views": 1421
         }
       ]
     },
@@ -2097,9 +2097,9 @@
             "rank": 1,
             "emoji": "🟡",
             "signal": "WATCH",
-            "headline": "간격 조정 중 — 약 47시간 뒤 정시 발사 추천",
+            "headline": "간격 조정 중 — 약 46시간 뒤 정시 발사 추천",
             "recommended_at": "모레(12일·토) 17:00~19:00 EST (한국 07:00~09:00)",
-            "reason": "직전 영상 업로드 후 1.2시간 경과 (최소 권장 간격 48시간까지 46.8시간 남음)."
+            "reason": "직전 영상 업로드 후 2.2시간 경과 (최소 권장 간격 48시간까지 45.8시간 남음)."
           }
         },
         {
@@ -2565,7 +2565,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 10:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 8
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -6951,5 +6951,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-10 11:13:37 KST"
+  "ct_synced_at": "2026-12-10 12:14:10 KST"
 }
