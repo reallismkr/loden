@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-10 19:22 KST",
+  "updated_at": "2026-12-10 20:19 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2802,7 +2802,8 @@
             "product_number": 129,
             "product_name": "근성장 33% 치트키 독일산 보충제",
             "tolog_url": "https://tolog.kr/loden/129/"
-          }
+          },
+          "publish_status": "published"
         },
         {
           "episode_id": "EP128_G_발렌시아가맛아디다스운동화_261209",
@@ -6662,10 +6663,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-10 22:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 161
         },
         {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
@@ -6763,7 +6764,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 1223
+          "yt_views": 1225
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6963,5 +6964,6 @@
         }
       ]
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-10 22:19:02 KST"
 }
