@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 15:48 KST",
+  "updated_at": "2026-12-11 16:21 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2200,6 +2200,95 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1qrYBmmLKfbzx3XofltvYklXgbf6mnAJq",
       "episodes": [
+        {
+          "episode_id": "EP09_Hoover_Dam_Cooling",
+          "episode_title": "EP09 — Why Engineers Had to Freeze Hoover Dam From the Inside (125-Year Heat Trap)",
+          "updated_at": "2026-12-11",
+          "folder_url": "https://drive.google.com/drive/folders/1qb99IudYjsVM8J-HR34X3Y9SGzvxPu-K",
+          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "thumbnail_guide": "1순위: 00:03.2 (거대 댐 레이저 절개 내부에서 펄펄 끓는 붉은 수화열 코어 + '125 YEARS HOT') · 2순위: 00:15.5 (불릿타임으로 댐 벽체가 쪼개지며 강물이 폭발하는 단면 + 'STRUCTURAL FAILURE') · 3순위: 00:28.2 (강철 냉각 파이프 내부로 청색 얼음물이 질주하며 적색 열균열을 급냉시키는 FPV 컷 + 'ICE-WATER COOLING')",
+          "videos": [
+            {
+              "name": "EP09_Hoover_Dam_Cooling_720p.mp4",
+              "sizeMB": 68.75,
+              "viewUrl": "https://drive.google.com/file/d/1WkDM91YEBpWxljFjC5lmgESHfZwgQAWP/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1WkDM91YEBpWxljFjC5lmgESHfZwgQAWP&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 125년 물리 미스터리 + 호기심 극대화)",
+                  "note": "한 덩어리로 부으면 125년간 끓다가 자폭하는 거대 댐을 얼려버린 비밀",
+                  "text": "Why Engineers Had to Freeze Hoover Dam From the Inside"
+                },
+                {
+                  "label": "제목 2안 (극한 가정 0초 훅 직결형)",
+                  "note": "한 번에 콘크리트를 부으면 왜 댐이 스스로 쪼개져 터져버릴까?",
+                  "text": "If You Pour This Dam in One Piece, It Cracks Itself Apart"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 해시태그 포함)",
+                  "text": "If you poured Hoover Dam as a single solid block of concrete, its own curing reaction would keep the core boiling hot for 125 years—ripping deadly shrinkage cracks straight through the wall until the river blew it apart.\n\nHow engineers solved the 125-year heat trap—and its deadly second crisis:\n• Instead of pouring it solid, crews stacked separate interlocking concrete columns and buried 582 miles of steel cooling pipes inside\n• Giant refrigeration plants pumped ice water nonstop through every pipe, curing a century of concrete in under two years\n• The brutal catch: cooling caused every block to shrink, opening thin vertical gaps where 10 trillion gallons of water could slice straight through\n• The final lock: crews blasted liquid cement grout under extreme pressure into every seam, fusing all blocks into one solid rock-hard arch\n\nSubscribe to Why Engineers for 3D structural breakdowns of the world's most extreme engineering.\n\n#engineering #civilengineering #hooverdam #concrete #architecture #3danimation #whyengineers #shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (엔딩 질문 연동 · 댓글 폭발 유도)",
+                  "note": "10조 갤런 강물을 버티는 댐 바닥 바로 아래에 서 있을 수 있는지 토론 + 다음 해부 소재 유도",
+                  "text": "582 miles of steel cooling pipes are still permanently sealed inside that concrete wall. Would you stand right at the base holding back 10 trillion gallons? 👇\n\nDrop the next extreme megastructure you want us to dissect in 3D!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "Hoover Dam,Hoover Dam cooling pipes,concrete heat of hydration,why concrete cracks,civil engineering,structural engineering,dam engineering,pressure grouting,582 miles of pipes,3D engineering animation,architecture explained,Why Engineers,megastructures"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "If you poured this giant dam in one piece, it would stay boiling hot for 125 years—and crack itself apart.\n\nWet concrete cooks its own core as it cures. So engineers poured Hoover Dam as separate interlocking columns, buried 582 miles of steel pipes inside, and pumped freezing ice water nonstop to cure a century of concrete in 2 years.\n\nThen came the second crisis: every cooled block shrank, leaving thin gaps where 10 trillion gallons of water could slice through—until crews blasted pressurized liquid cement grout into every seam to fuse it into one solid arch.\n\nWould you stand at the base of this dam? 👇\n\n#engineering #civilengineering #hooverdam #concrete #megastructures #whyengineers"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: once the ice water finished curing Hoover Dam, crews pumped cement grout straight through those 582 miles of cooling pipes too—so the entire network is still locked inside today. What megastructure should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 깔끔한 공학 요약)",
+                  "text": "Why engineers had to freeze Hoover Dam from the inside:\n\n• Pouring the dam in one piece would trap curing heat for 125 years, causing brutal shrinkage cracks and total collapse\n• Engineers poured separate interlocking concrete columns and buried 582 miles of steel pipes inside\n• Giant refrigeration plants pumped ice water nonstop through the pipes, curing a century of concrete in just 2 years\n• When the cooled blocks shrank and opened thin gaps, crews blasted high-pressure cement grout into every seam to fuse the dam into one solid arch\n\nSave this for your next engineering deep dive."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Would you stand right at the base of a dam holding back 10 trillion gallons? Drop your answer below 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why engineers had to freeze Hoover Dam from the inside 🥶\n\n#engineering #civilengineering #hooverdam #concrete #whyengineers"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Would you stand right at the base of this dam? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP08_Windowless_Skyscraper",
           "episode_title": "EP08 — Why Does This 550-Foot New York Skyscraper Have Zero Windows? (33 Thomas St)",
