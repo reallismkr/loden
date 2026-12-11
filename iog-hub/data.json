@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 23:33 KST",
+  "updated_at": "2026-12-11 23:35 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -22,7 +22,16 @@
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
           "episode_title": "SF09 (2M_09) — “고작 4.5세대” 비웃던 한국, KF-21에 AI 무인기 12대+국산 AI 반도체까지 × 양면 55도 조약돌 손난로",
           "updated_at": "2026-12-11",
+          "folder_url": "https://drive.google.com/drive/folders/1vrGhr64y6aYzC0gLKJxxzQoKOzm4FNLL",
           "schedule_note": "[2026-12-13(일)] 권장 예약: 오늘 20:00 KST (트랙 C 2분 다큐 역주행+커머스 정규 슬롯) · 쿠팡 인플루언서 (리얼9) · Tolog 순번: 9 (https://tolog.kr/realism/9)",
+          "videos": [
+            {
+              "name": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4",
+              "sizeMB": 142.2,
+              "viewUrl": "https://drive.google.com/file/d/1qhathsqrB_TFtDkA77mQNxcilU3nTBI7/view",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1qhathsqrB_TFtDkA77mQNxcilU3nTBI7"
+            }
+          ],
           "platforms": [
             {
               "id": "youtube",
