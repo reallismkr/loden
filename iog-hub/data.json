@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 16:47 (파타야)",
+  "updated_at": "2026-12-11 17:48 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 342839
+          "yt_views": 343070
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 17111
+          "yt_views": 17242
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -308,7 +308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 22192
+          "yt_views": 22233
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -421,7 +421,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 17111
+          "views": 17242
         },
         {
           "video_id": "",
@@ -430,7 +430,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 342839
+          "views": 343070
         },
         {
           "video_id": "",
@@ -439,7 +439,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 11704
+          "views": 11740
         },
         {
           "video_id": "",
@@ -448,7 +448,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 64340
+          "views": 64526
         },
         {
           "video_id": "",
@@ -457,7 +457,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 22192
+          "views": 22233
         },
         {
           "video_id": "",
@@ -475,7 +475,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14053
+          "views": 14060
         },
         {
           "video_id": "",
@@ -493,7 +493,7 @@
           "published_at": "2026-12-01 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 82736
+          "views": 82778
         },
         {
           "video_id": "",
@@ -502,7 +502,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57620
+          "views": 57628
         },
         {
           "video_id": "",
@@ -511,7 +511,7 @@
           "published_at": "2026-11-28 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 120257
+          "views": 120261
         },
         {
           "video_id": "",
@@ -547,7 +547,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40047
+          "views": 40049
         },
         {
           "video_id": "",
@@ -556,7 +556,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74266
+          "views": 74282
         },
         {
           "video_id": "",
@@ -592,7 +592,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 210328
+          "views": 210351
         },
         {
           "video_id": "",
@@ -619,7 +619,7 @@
           "published_at": "2026-11-22 21:35",
           "is_short": false,
           "track": "longform",
-          "views": 226187
+          "views": 226216
         },
         {
           "video_id": "",
@@ -628,7 +628,7 @@
           "published_at": "2026-11-20 20:28",
           "is_short": true,
           "track": "shorts",
-          "views": 35542
+          "views": 35548
         },
         {
           "video_id": "",
@@ -642,8 +642,18 @@
       ],
       "capcut_queue": [
         {
+          "draft_name": "LF04_K9_탄도수정신관_슈퍼포탄",
+          "ep_num": 4,
+          "track": "longform"
+        },
+        {
           "draft_name": "SF09_KF21_AI무인편대_카일럿_V2",
           "ep_num": 9,
+          "track": "shorts"
+        },
+        {
+          "draft_name": "SF10_KF21EJ_전자전기",
+          "ep_num": 10,
           "track": "shorts"
         }
       ]
@@ -952,7 +962,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 53
         },
         {
           "episode_id": "20261207_11_평택_캠프_험프리스",
@@ -1418,7 +1428,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 9031
+          "yt_views": 9032
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1515,7 +1525,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 53
         },
         {
           "video_id": "",
@@ -1569,7 +1579,7 @@
           "published_at": "2026-12-06 06:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9031
+          "views": 9032
         },
         {
           "video_id": "",
@@ -2139,7 +2149,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-11 19:00",
           "yt_video_id": "",
           "yt_views": 0
@@ -2591,6 +2601,15 @@
       "ct_schedule": [
         {
           "video_id": "",
+          "title": "数万トンの高層ビルを、なぜ柔らかいゴムの上に乗せるのか",
+          "status": "published",
+          "published_at": "2026-12-11 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
           "title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
           "status": "scheduled",
           "published_at": "2026-12-15 19:00",
@@ -2603,15 +2622,6 @@
           "title": "釘ゼロで、2本の木を何百年も外れなくする日本の最強木組み「金輪継ぎ」",
           "status": "scheduled",
           "published_at": "2026-12-13 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
-        },
-        {
-          "video_id": "",
-          "title": "数万トンの高層ビルを、なぜ柔らかいゴムの上に乗せるのか",
-          "status": "scheduled",
-          "published_at": "2026-12-11 19:00",
           "is_short": true,
           "track": "shorts",
           "views": 0
@@ -5836,7 +5846,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 18:00",
           "yt_video_id": "",
-          "yt_views": 1448
+          "yt_views": 1460
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
@@ -6124,7 +6134,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 3150
+          "yt_views": 3152
         }
       ],
       "ct_schedule": [
@@ -6135,7 +6145,7 @@
           "published_at": "2026-12-09 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1448
+          "views": 1460
         },
         {
           "video_id": "",
@@ -6171,7 +6181,7 @@
           "published_at": "2026-12-04 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3150
+          "views": 3152
         },
         {
           "video_id": "",
@@ -6207,7 +6217,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472177
+          "views": 472179
         },
         {
           "video_id": "",
@@ -7168,5 +7178,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 18:47:20 KST"
+  "ct_synced_at": "2026-12-11 19:48:02 KST"
 }
