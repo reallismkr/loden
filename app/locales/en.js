@@ -1624,5 +1624,6 @@ window.ONECLIP_LOCALES["en"] = {
   "대표자:": "CEO:",
   "박남주 |": "Namju Park |",
   "고객센터 이메일:": "Support Email:",
-  "서비스 URL:": "Service URL:"
+  "서비스 URL:": "Service URL:",
+  "문의:": "Contact:"
 };

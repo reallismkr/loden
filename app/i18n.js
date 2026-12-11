@@ -260,7 +260,7 @@
 
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.3.0`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {
@@ -549,8 +549,8 @@
       rightGroup.style.alignItems = "center";
       rightGroup.style.gap = "8px";
       const themeBar = topbar.querySelector(".theme-bar");
-      if (themeBar) {
-        topbar.insertBefore(rightGroup, themeBar);
+      if (themeBar && themeBar.parentNode) {
+        themeBar.parentNode.insertBefore(rightGroup, themeBar);
         rightGroup.appendChild(switcher);
         rightGroup.appendChild(themeBar);
       } else {
