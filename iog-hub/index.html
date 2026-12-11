@@ -494,17 +494,50 @@
     }
     .copy-plat-name {
       min-width: 112px; font-size: 12.5px; font-weight: 900; color: var(--text);
-      display: inline-flex; align-items: center; gap: 5px;
+      display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0;
+    }
+    .copy-plat-btns {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px; flex: 1; min-width: 0;
     }
     .copy-btn-1 {
       background: #ffffff; color: #111827; border: 1.5px solid #cbd5e1;
       border-radius: 8px; padding: 6px 12px; font-family: inherit;
       font-size: 12.5px; font-weight: 800; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 5px;
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      white-space: nowrap;
       transition: background .12s, border-color .12s, color .12s;
     }
     .copy-btn-1:hover { background: #eff6ff; border-color: #2563eb; color: #1d4ed8; }
     .copy-btn-1.copied { background: #16a34a !important; border-color: #16a34a !important; color: #ffffff !important; }
+    @media (max-width: 600px) {
+      .action-dock { padding: 12px 10px !important; }
+      .dock-actions { gap: 6px; }
+      .dock-actions > .btn, .dock-actions > button { flex: 1 1 auto; justify-content: center; font-size: 12.5px; padding: 8px 10px; }
+      .copy-matrix { gap: 6px; }
+      .copy-plat-row {
+        flex-wrap: nowrap; align-items: center; gap: 6px;
+        padding: 7px 8px; border-radius: 10px;
+      }
+      .copy-plat-name {
+        width: 86px; min-width: 86px; font-size: 11.5px; gap: 4px;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .copy-plat-btns {
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px; flex: 1; min-width: 0;
+      }
+      .copy-plat-btns.cnt-1 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .copy-btn-1 {
+        width: 100%; padding: 7px 6px; font-size: 11.5px; gap: 3px;
+        overflow: hidden; text-overflow: ellipsis;
+      }
+      .music-pick-btn {
+        max-width: 100%; width: auto !important; overflow: hidden; text-overflow: ellipsis;
+        padding: 5px 9px !important; font-size: 11.5px !important;
+      }
+    }
     .dock-preview { margin-top: 10px; }
     .dock-preview summary {
       font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; user-select: none;
@@ -2318,7 +2351,7 @@
           const title = typeof m === 'string' ? m : ((m.title || m.song || '') + (m.artist ? ' - ' + m.artist : ''));
           const qk = 'mp_' + mi;
           QUICK_COPY_MAP[qk] = title.trim();
-          actHtml += '<button class="copy-btn-1" style="padding:4px 9px;font-size:11.5px;" onclick="copyQuickText(\'' + qk + '\', this)">🎵 ' + esc(title.slice(0, 26)) + '</button>';
+          actHtml += '<button class="copy-btn-1 music-pick-btn" style="padding:4px 9px;font-size:11.5px;" onclick="copyQuickText(\'' + qk + '\', this)">🎵 ' + esc(title) + '</button>';
         });
         actHtml += '</div>';
       }
@@ -2354,7 +2387,8 @@
           previewCards += '<div class="dock-preview-card"><h4>' + esc(p.name) + ' · ' + esc(slot.name) + '</h4><pre>' + esc(cleanTxt) + '</pre></div>';
         });
         if (btns) {
-          copyHtml += '<div class="copy-plat-row"><span class="copy-plat-name">' + (platIcons[p.id] || '📌') + ' ' + esc(p.name) + '</span>' + btns + '</div>';
+          const cntCls = usedSlots.size === 1 ? ' cnt-1' : '';
+          copyHtml += '<div class="copy-plat-row"><span class="copy-plat-name">' + (platIcons[p.id] || '📌') + ' ' + esc(p.name) + '</span><div class="copy-plat-btns' + cntCls + '">' + btns + '</div></div>';
         }
       });
       copyHtml += '</div>';
