@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 22:46 (파타야)",
+  "updated_at": "2026-12-11 22:49 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -103,7 +103,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "",
-          "yt_views": 261
+          "yt_views": 290
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 344712
+          "yt_views": 344734
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -293,7 +293,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 344712
+          "yt_views": 344734
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -508,7 +508,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 261
+          "views": 290
         },
         {
           "video_id": "",
@@ -517,7 +517,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 17879
+          "views": 17889
         },
         {
           "video_id": "",
@@ -526,7 +526,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 344712
+          "views": 344734
         },
         {
           "video_id": "",
@@ -544,7 +544,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 65540
+          "views": 65552
         },
         {
           "video_id": "",
@@ -598,7 +598,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57795
+          "views": 57797
         },
         {
           "video_id": "",
@@ -652,7 +652,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74298
+          "views": 74299
         },
         {
           "video_id": "",
@@ -2560,7 +2560,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 19:00",
           "yt_video_id": "",
-          "yt_views": 743
+          "yt_views": 748
         },
         {
           "schema_version": "1.0",
@@ -3014,7 +3014,7 @@
           "published_at": "2026-12-11 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 743
+          "views": 748
         },
         {
           "video_id": "",
@@ -6616,7 +6616,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1477
+          "views": 1481
         },
         {
           "video_id": "",
@@ -6921,7 +6921,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 36
+          "yt_views": 37
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -7627,7 +7627,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 36
+          "views": 37
         },
         {
           "video_id": "",
@@ -7687,5 +7687,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 00:46:09 KST"
+  "ct_synced_at": "2026-12-12 00:49:30 KST"
 }
