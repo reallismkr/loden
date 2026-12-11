@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 06:46 (파타야)",
+  "updated_at": "2026-12-11 07:09 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 340463
+          "yt_views": 340629
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 16188
+          "yt_views": 16255
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -308,7 +308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 21921
+          "yt_views": 21918
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -410,7 +410,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 16622
+          "yt_views": 16623
         }
       ],
       "ct_schedule": [
@@ -421,7 +421,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 16188
+          "views": 16255
         },
         {
           "video_id": "",
@@ -430,7 +430,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 340463
+          "views": 340629
         },
         {
           "video_id": "",
@@ -448,7 +448,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 62464
+          "views": 62584
         },
         {
           "video_id": "",
@@ -457,7 +457,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 21921
+          "views": 21918
         },
         {
           "video_id": "",
@@ -466,7 +466,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 16622
+          "views": 16623
         },
         {
           "video_id": "",
@@ -475,7 +475,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14025
+          "views": 14028
         },
         {
           "video_id": "",
@@ -493,7 +493,7 @@
           "published_at": "2026-12-01 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 82510
+          "views": 82545
         },
         {
           "video_id": "",
@@ -502,7 +502,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57276
+          "views": 57295
         },
         {
           "video_id": "",
@@ -592,7 +592,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 209798
+          "views": 209850
         },
         {
           "video_id": "",
@@ -2759,10 +2759,10 @@
             "date": "2026-12-13",
             "date_label": "2026-12-13(일)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 8시~오전 12시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -2856,19 +2856,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-11",
-            "date_label": "2026-12-11(금)",
-            "time_pattaya": "오후 8시~오전 12시 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오후 8시~오전 12시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-11 22:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "EP06_Burj_Khalifa_Wind",
@@ -3430,6 +3421,15 @@
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever",
+          "status": "scheduled",
+          "published_at": "2026-12-11 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
         {
           "video_id": "",
           "title": "Why Engineers Sit Entire Skyscrapers on Giant Rubber Pads",
@@ -5694,7 +5694,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 18:00",
           "yt_video_id": "",
-          "yt_views": 1433
+          "yt_views": 1437
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
@@ -5993,7 +5993,7 @@
           "published_at": "2026-12-09 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1433
+          "views": 1437
         },
         {
           "video_id": "",
@@ -7026,5 +7026,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 08:12:24 KST"
+  "ct_synced_at": "2026-12-11 09:09:50 KST"
 }
