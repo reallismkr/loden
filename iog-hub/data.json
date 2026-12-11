@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 19:48 (파타야)",
+  "updated_at": "2026-12-11 20:48 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 343531
+          "yt_views": 344154
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -204,9 +204,9 @@
             }
           ],
           "publish_status": "published",
-          "published_at": "2026-12-09 19:00",
+          "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 17432
+          "yt_views": 344154
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -308,7 +308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 22303
+          "yt_views": 22304
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -410,18 +410,18 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 16735
+          "yt_views": 16766
         }
       ],
       "ct_schedule": [
         {
           "video_id": "",
-          "title": "유럽 “티타늄 못줘” KF-21 초비상(?)인데, 한국이 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 전세계 경악",
+          "title": "“보잉도 3년 줄 서는데 한국은 5개월?” 사천 공장 26대 동시 조립 포착되자 에어버스 CEO 충격 실토! 비웃던 中 입 꾹 닫은 ‘1,100도 괴물 소재’",
           "status": "published",
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 17432
+          "views": 17548
         },
         {
           "video_id": "",
@@ -430,7 +430,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 343531
+          "views": 344154
         },
         {
           "video_id": "",
@@ -448,7 +448,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 64920
+          "views": 65091
         },
         {
           "video_id": "",
@@ -457,7 +457,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 22303
+          "views": 22304
         },
         {
           "video_id": "",
@@ -466,7 +466,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 16735
+          "views": 16766
         },
         {
           "video_id": "",
@@ -475,7 +475,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14060
+          "views": 14069
         },
         {
           "video_id": "",
@@ -502,7 +502,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57698
+          "views": 57716
         },
         {
           "video_id": "",
@@ -520,7 +520,7 @@
           "published_at": "2026-11-27 21:43",
           "is_short": true,
           "track": "shorts",
-          "views": 10289
+          "views": 10291
         },
         {
           "video_id": "",
@@ -547,7 +547,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40049
+          "views": 40053
         },
         {
           "video_id": "",
@@ -556,7 +556,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74285
+          "views": 74283
         },
         {
           "video_id": "",
@@ -574,7 +574,7 @@
           "published_at": "2026-11-26 08:37",
           "is_short": true,
           "track": "shorts",
-          "views": 11397
+          "views": 11402
         },
         {
           "video_id": "",
@@ -583,7 +583,7 @@
           "published_at": "2026-11-25 05:30",
           "is_short": true,
           "track": "shorts",
-          "views": 6449
+          "views": 6452
         },
         {
           "video_id": "",
@@ -610,7 +610,7 @@
           "published_at": "2026-11-23 12:37",
           "is_short": true,
           "track": "shorts",
-          "views": 5390
+          "views": 5391
         },
         {
           "video_id": "",
@@ -628,7 +628,7 @@
           "published_at": "2026-11-20 20:28",
           "is_short": true,
           "track": "shorts",
-          "views": 35548
+          "views": 35550
         },
         {
           "video_id": "",
@@ -637,7 +637,7 @@
           "published_at": "2026-11-19 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 37226
+          "views": 37256
         }
       ],
       "capcut_queue": [
@@ -760,7 +760,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 612
+          "yt_views": 723
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1164,7 +1164,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 612
+          "yt_views": 723
         },
         {
           "episode_id": "20261207_11_평택_캠프_험프리스",
@@ -1727,7 +1727,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 612
+          "views": 723
         },
         {
           "video_id": "",
@@ -2478,7 +2478,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 19:00",
           "yt_video_id": "",
-          "yt_views": 318
+          "yt_views": 433
         },
         {
           "schema_version": "1.0",
@@ -2932,7 +2932,7 @@
           "published_at": "2026-12-11 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 318
+          "views": 433
         },
         {
           "video_id": "",
@@ -3285,10 +3285,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-11 22:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 6
         },
         {
           "episode_id": "EP06_Burj_Khalifa_Wind",
@@ -3852,18 +3852,18 @@
       "ct_schedule": [
         {
           "video_id": "",
-          "title": "Why This 550-Foot New York Skyscraper Has ZERO Windows",
-          "status": "scheduled",
-          "published_at": "2026-12-13 22:00",
+          "title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever",
+          "status": "published",
+          "published_at": "2026-12-11 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 6
         },
         {
           "video_id": "",
-          "title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever",
+          "title": "Why This 550-Foot New York Skyscraper Has ZERO Windows",
           "status": "scheduled",
-          "published_at": "2026-12-11 22:00",
+          "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
           "views": 0
@@ -6076,7 +6076,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 20:30",
           "yt_video_id": "",
-          "yt_views": 2
+          "yt_views": 4
         },
         {
           "episode_id": "BM_06_MG42_히틀러의_전기톱",
@@ -6460,7 +6460,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 3152
+          "yt_views": 3153
         }
       ],
       "ct_schedule": [
@@ -6471,7 +6471,7 @@
           "published_at": "2026-12-11 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2
+          "views": 4
         },
         {
           "video_id": "",
@@ -6507,7 +6507,7 @@
           "published_at": "2026-12-04 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3152
+          "views": 3153
         },
         {
           "video_id": "",
@@ -6836,7 +6836,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
           "yt_views": 1
@@ -7338,7 +7338,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 1233
+          "yt_views": 1234
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -7436,7 +7436,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "",
-          "yt_views": 1296
+          "yt_views": 1297
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -7534,10 +7534,19 @@
           "publish_status": "published",
           "published_at": "2026-12-05 22:00",
           "yt_video_id": "",
-          "yt_views": 7266
+          "yt_views": 7267
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
+          "status": "published",
+          "published_at": "2026-12-11 22:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1
+        },
         {
           "video_id": "",
           "title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH",
@@ -7546,15 +7555,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 0
-        },
-        {
-          "video_id": "",
-          "title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
-          "status": "scheduled",
-          "published_at": "2026-12-11 22:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1
         },
         {
           "video_id": "",
@@ -7581,7 +7581,7 @@
           "published_at": "2026-12-08 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1233
+          "views": 1234
         },
         {
           "video_id": "",
@@ -7590,7 +7590,7 @@
           "published_at": "2026-12-06 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1296
+          "views": 1297
         },
         {
           "video_id": "",
@@ -7599,11 +7599,11 @@
           "published_at": "2026-12-05 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7266
+          "views": 7267
         }
       ],
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-11 21:48:37 KST"
+  "ct_synced_at": "2026-12-11 22:48:54 KST"
 }
