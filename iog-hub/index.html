@@ -184,7 +184,8 @@
     .music-info small { display: block; font-size: 12px; color: var(--muted); font-weight: 500; }
     .btn-mini-copy {
       flex-shrink: 0; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
-      border-radius: 7px; padding: 6px 11px; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+      border-radius: 7px; padding: 6px 10px; font-family: inherit; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; min-width: 72px; text-align: center; white-space: nowrap;
     }
     .btn-mini-copy:hover { background: #dbeafe; }
 
@@ -281,8 +282,9 @@
     .card-note { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
     .btn-copy {
       flex-shrink: 0; background: #16a34a; color: #ffffff; border: none;
-      border-radius: 9px; padding: 10px 20px; font-family: inherit;
-      font-size: 14px; font-weight: 800; cursor: pointer; min-width: 82px;
+      border-radius: 9px; padding: 10px 16px; font-family: inherit;
+      font-size: 14px; font-weight: 800; cursor: pointer; min-width: 84px;
+      text-align: center; white-space: nowrap;
     }
     .btn-copy:hover { background: #15803d; }
     .btn-copy.copied { background: #059669; }
@@ -592,6 +594,72 @@
       padding: 11px 13px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .srow.done { opacity: 0.55; border-color: #86efac; }
+
+    /* Global Mobile Optimization (iPhone 375~430px — zero overflow / zero click-jump) */
+    @media (max-width: 600px) {
+      html, body { overflow-x: hidden; }
+      body { padding: 10px 10px 64px; }
+      .header { flex-wrap: wrap; gap: 8px; padding-bottom: 10px; }
+      .brand { font-size: 16px; }
+      .btn-ghost, .btn-clip-link { padding: 6px 9px; font-size: 12px; white-space: nowrap; }
+      .btn-clip-link { min-width: 84px; text-align: center; }
+
+      /* Studio tabs: smooth horizontal scroll instead of tall messy wrapping */
+      .studio-tabs {
+        flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px; gap: 6px; scrollbar-width: none;
+      }
+      .studio-tabs::-webkit-scrollbar { display: none; }
+      .studio-tab { flex-shrink: 0; padding: 5px 10px 5px 6px; font-size: 12.5px; gap: 6px; }
+      .studio-tab .av { width: 22px; height: 22px; }
+
+      /* Selects: prevent iOS Safari horizontal blowout */
+      .ep-bar { flex-wrap: nowrap; }
+      select { min-width: 0; width: 100%; max-width: 100%; font-size: 13.5px; padding: 9px 10px; }
+
+      /* Meta / Check pills / Action buttons */
+      .meta-box, .card, .music-box { padding: 12px 11px; border-radius: 12px; }
+      .check-bar { gap: 5px; }
+      .chk-pill { padding: 5px 9px; font-size: 11.5px; gap: 4px; white-space: nowrap; }
+      .chk-pill input { width: 13px; height: 13px; }
+      .dock-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .dock-actions > .btn, .dock-actions > button {
+        width: 100%; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        padding: 9px 8px; font-size: 12px;
+      }
+      .dock-actions > *:only-child { grid-column: 1 / -1; }
+      .dm-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .dm-bar > .btn-dm-run, .dm-bar > .dm-status-line { grid-column: 1 / -1; justify-content: center; }
+      .dm-bar > a, .dm-bar > button { width: 100%; justify-content: center; font-size: 12px; padding: 8px 8px; white-space: nowrap; }
+      .video-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .video-row > *:only-child { grid-column: 1 / -1; }
+      .video-row > a, .video-row > button { width: 100%; justify-content: center; font-size: 12.5px; padding: 9px 8px; white-space: nowrap; }
+
+      /* Platform tabs (Page 1) */
+      .ptabs { gap: 5px; }
+      .ptab { min-width: 68px; padding: 8px 5px; font-size: 12px; white-space: nowrap; }
+
+      /* Copy cards & music rows */
+      .music-info { min-width: 0; overflow-wrap: anywhere; font-size: 12.5px; }
+      .card-head { gap: 8px; }
+      .card-title { font-size: 13.5px; }
+      .btn-copy { padding: 8px 12px; font-size: 12.5px; min-width: 74px; }
+      pre { font-size: 13px; padding: 10px 11px; }
+
+      /* Schedule toolbar & sticky channel column */
+      .sched-toolbar { gap: 6px; }
+      .sched-filters { width: 100%; gap: 4px; }
+      .sched-fbtn { padding: 5px 8px; font-size: 11.5px; white-space: nowrap; }
+      .archive-bar { width: 100%; flex-wrap: nowrap; }
+      .archive-sel { flex: 1; min-width: 0; max-width: none; font-size: 11.5px; }
+      .sched-ch-cell {
+        position: sticky; left: 0; z-index: 2; background: #ffffff;
+        width: 114px; box-shadow: 2px 0 6px rgba(15, 23, 42, 0.06);
+      }
+      .sched-table thead .sched-ch-cell { z-index: 3; background: #f8fafc; }
+      .sched-ch-btn { font-size: 11.5px; }
+      .sched-ch-time { font-size: 9.5px; }
+    }
   </style>
 </head>
 <body>
