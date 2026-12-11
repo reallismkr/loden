@@ -169,6 +169,43 @@
     .search-clear.show { display: grid; }
     .search-stat { font-size: 12.5px; color: var(--muted); min-height: 18px; }
 
+    /* Top Install Guard Banner (SmartScreen 3s + Store Duplicate Prevention) */
+    .install-guard-grid {
+      display: grid; grid-template-columns: 1.25fr 1fr; gap: 12px;
+      margin: 4px 0 18px;
+    }
+    @media (max-width: 820px) { .install-guard-grid { grid-template-columns: 1fr; } }
+    .guard-card {
+      background: var(--card-bg); border: 1.5px solid var(--card-border);
+      border-radius: 18px; padding: 15px 18px; backdrop-filter: blur(18px);
+      box-shadow: var(--shadow); display: flex; align-items: flex-start; gap: 12px;
+    }
+    .guard-card.smartscreen {
+      border-color: rgba(37, 99, 235, 0.42);
+      background: linear-gradient(135deg, var(--accent-soft), var(--card-bg));
+    }
+    .guard-card.dup-warn {
+      border-color: rgba(245, 158, 11, 0.48);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.10), var(--card-bg));
+    }
+    .guard-ico {
+      width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0;
+      display: grid; place-items: center; font-size: 18px;
+      background: var(--accent-soft);
+    }
+    .guard-card.dup-warn .guard-ico { background: rgba(245, 158, 11, 0.16); }
+    .guard-body h2 { font-size: 14.5px; font-weight: 850; margin-bottom: 4px; color: var(--text); }
+    .guard-body p { font-size: 13px; color: var(--muted); line-height: 1.55; }
+    .guard-body strong { color: var(--text); }
+    .guard-steps {
+      display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 7px;
+      font-size: 12px; font-weight: 800; color: var(--accent);
+    }
+    .guard-step-pill {
+      padding: 3px 9px; border-radius: 8px; background: var(--card-hover);
+      border: 1px solid var(--card-border); color: var(--text);
+    }
+
     /* Sticky Quick Chapter Bar */
     .toc-strip {
       position: sticky; top: 63px; z-index: 45;
@@ -603,6 +640,31 @@
       <div id="searchStat" class="search-stat"></div>
     </header>
 
+    <!-- Top Install Guard Banner (SmartScreen 3s + Chrome Web Store Duplicate Prevention) -->
+    <section class="install-guard-grid" aria-label="설치 전 필독 안내">
+      <div class="guard-card smartscreen">
+        <div class="guard-ico">🛡️</div>
+        <div class="guard-body">
+          <h2>Windows SmartScreen 파란 경고창 3초 해결 가이드</h2>
+          <p><code>OneClip_Media_Helper.exe</code> 실행 시 "Windows의 PC 보호" 파란 창이 뜨면 정상입니다. 아래 순서대로 클릭하면 3초 만에 실행됩니다. <em>(127.0.0.1 로컬 전용 · 외부 포트 미개방)</em></p>
+          <div class="guard-steps">
+            <span class="guard-step-pill">1. 파란 창 좌측 [추가 정보] 클릭</span>
+            <span>→</span>
+            <span class="guard-step-pill">2. 하단 [실행] 버튼 클릭</span>
+            <span>→</span>
+            <span class="guard-step-pill">3. 자동 연결 완료!</span>
+          </div>
+        </div>
+      </div>
+      <div class="guard-card dup-warn">
+        <div class="guard-ico">⚠️</div>
+        <div class="guard-body">
+          <h2>크롬 웹스토어판 기존 사용자 필독</h2>
+          <p><strong>이미 크롬 웹스토어판이 설치되어 있다면 중복 실행 방지를 위해 기존 스토어판을 제거한 뒤 PC 풀버전을 설치해 주세요.</strong></p>
+        </div>
+      </div>
+    </section>
+
     <!-- Sticky Chapter Jump Bar -->
     <div class="toc-strip">
       <a class="toc-chip active" href="#sec-anatomy">🎛️ 실제 UI 인터랙티브 가이드</a>
@@ -906,15 +968,15 @@
       <p class="ch-sub">확장만 설치해도 캡처·차단·위젯이 바로 작동하며, 무료 Windows 헬퍼를 켜면 다운로드·녹화·캡컷 연동까지 전체 기능이 열립니다.</p>
 
       <div class="manual-grid">
-        <article class="m-card" data-kw="설치 크롬 확장 94kb 개발자모드 압축해제 툴바 고정 핀">
+        <article class="m-card" data-kw="설치 크롬 확장 94kb 개발자모드 압축해제 툴바 고정 핀 웹스토어 중복 제거">
           <div class="m-top"><span class="m-tag">확장 단독 · 130KB</span></div>
           <h3>크롬 확장 10초 설치 &amp; 툴바 고정</h3>
-          <p><code>OneClip_Extension_Direct_v4.3.zip</code> 압축을 푼 뒤 크롬 주소창에 <code>chrome://extensions</code> 입력 → 우측 상단 <strong>[개발자 모드] ON</strong> → <strong>[압축해제된 확장 프로그램을 로드합니다]</strong>로 폴더를 선택하세요. 그다음 크롬 상단 <strong>퍼즐(🧩) → OneClip 압정(📌)</strong>을 고정하면 언제든 1클릭으로 열립니다.</p>
+          <p><code>OneClip_Studio_PC_Full_v4.3.zip</code> 압축을 푼 뒤 크롬 주소창에 <code>chrome://extensions</code> 입력 → 우측 상단 <strong>[개발자 모드] ON</strong> → <strong>[압축해제된 확장 프로그램을 로드합니다]</strong>로 <code>OneClip_Extension</code> 폴더를 선택하세요. 그다음 크롬 상단 <strong>퍼즐(🧩) → OneClip 압정(📌)</strong>을 고정하면 언제든 1클릭으로 열립니다. <strong>이미 크롬 웹스토어판이 설치되어 있다면 중복 실행 방지를 위해 기존 스토어판을 제거한 뒤 PC 풀버전을 설치해 주세요.</strong></p>
         </article>
-        <article class="m-card" data-kw="헬퍼 windows 데스크탑 설치 smartscreen 자동 연결">
+        <article class="m-card" data-kw="헬퍼 windows 데스크탑 설치 smartscreen 자동 연결 추가정보 실행">
           <div class="m-top"><span class="m-tag helper">Windows 헬퍼 · 무료</span></div>
           <h3>Windows 데스크탑 헬퍼 설치 &amp; 자동 연결</h3>
-          <p><code>OneClip_Media_Helper_Setup.zip</code> 압축 해제 후 <code>IOG_Media_Helper.exe</code>를 실행하면 로컬 엔진(<code>127.0.0.1</code>)이 자동 연결됩니다. SmartScreen 파란 경고창이 뜨면 <strong>[추가 정보] → [실행]</strong>을 눌러주세요.</p>
+          <p><code>OneClip_Studio_PC_Full_v4.3.zip</code> 압축 해제 후 <code>OneClip_Media_Helper.exe</code>를 실행하면 로컬 엔진(<code>127.0.0.1</code>)이 자동 연결됩니다. SmartScreen 파란 경고창이 뜨면 <strong>[추가 정보] → [실행]</strong>을 눌러주세요.</p>
         </article>
         <article class="m-card" data-kw="확장 단독 헬퍼 차이 비교 무료">
           <div class="m-top"><span class="m-tag">기능 범위 한눈에</span></div>
