@@ -2375,6 +2375,35 @@
         + '</div>';
     }
 
+    async function openChannelStudio(chId, track, label) {
+      const STUDIO_FALLBACK = {
+        '01_realism': 'https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
+        '02_kimdaehan': 'https://studio.youtube.com/channel/UCckcSh-0oYvusGHA-c14d0Q/videos/short',
+        '04_why_engineers': 'https://studio.youtube.com/channel/UC_3Ru1srjRfXcoJQzUgMfwg/videos/short',
+        '08_armor_cutaway': 'https://studio.youtube.com/channel/UC5kJiVgrWj-qaHwkbT2GKcw/videos/short',
+        '03_danmen_jp': 'https://studio.youtube.com/channel/UC48XyOSlXhkPvC8uqed6PiA/videos/short',
+        '06_beastmode': 'https://studio.youtube.com/channel/UC07A7W6QpC_7sxZZQnBn5WA/videos/short',
+        '05_loden': 'https://www.instagram.com/loden.studios/'
+      };
+      try {
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 3000);
+        const res = await fetch(
+          YMT_BRIDGE_URL + '/api/open-studio?channel=' + encodeURIComponent(chId) + '&track=' + encodeURIComponent(track || 'all'),
+          { signal: ctrl.signal }
+        );
+        clearTimeout(tid);
+        const data = await res.json();
+        if (data && data.ok) {
+          showToast('🚀 ' + (label || chId) + ' 스튜디오 열었습니다!');
+          return;
+        }
+      } catch (e) {}
+      const fb = STUDIO_FALLBACK[chId] || 'https://studio.youtube.com/';
+      window.open(fb, '_blank', 'noopener');
+      showToast('🔗 ' + (label || chId) + ' 새 탭으로 열었습니다');
+    }
+
     function renderUnifiedBoard() {
       const app = document.getElementById('app');
       const checks = loadSchedChecks();
@@ -2427,7 +2456,7 @@
           ? '<span style="width:20px;height:20px;border-radius:50%;overflow:hidden;flex-shrink:0;display:inline-block;border:1px solid #e2e8f0;"><img src="' + esc(r.ch.avatar) + '" style="width:100%;height:100%;object-fit:cover;display:block;" alt=""></span>'
           : '<span style="width:20px;height:20px;border-radius:50%;flex-shrink:0;display:inline-grid;place-items:center;font-size:9px;font-weight:900;color:#fff;background:' + esc(r.ch.color || '#2563eb') + '">' + esc(r.ch.mono || 'IO') + '</span>';
         html += '<tr><td class="sched-ch-cell">'
-          + '<div class="sched-ch-btn" style="cursor:default;">' + avHtml + '<span>' + esc(r.spec.label) + '</span></div>'
+          + '<div class="sched-ch-btn" style="cursor:pointer;" title="클릭하면 로그인된 스튜디오로 바로 이동" onclick="openChannelStudio(\'' + esc(r.spec.id) + '\', \'' + esc(r.spec.track || 'all') + '\', \'' + esc(r.spec.label) + '\')">' + avHtml + '<span>' + esc(r.spec.label) + '</span><span style="margin-left:auto;font-size:10px;opacity:0.45;">↗</span></div>'
           + '<div class="sched-ch-time">' + esc(r.time) + '</div>'
           + '</td>';
 
