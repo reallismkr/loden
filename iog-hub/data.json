@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 14:25 (파타야)",
+  "updated_at": "2026-12-11 14:26 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5424,28 +5424,7 @@
           "publish_status": "published"
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP119_로덴_차량_태양광_성에제거기",
-          "ep_num": 119,
-          "track": "shorts"
-        },
-        {
-          "draft_name": "EP121_로덴_차량_조수석_후크",
-          "ep_num": 121,
-          "track": "shorts"
-        },
-        {
-          "draft_name": "EP127_G_크레아틴_261209",
-          "ep_num": 127,
-          "track": "shorts"
-        },
-        {
-          "draft_name": "EP130_G_수면마그네슘_261209",
-          "ep_num": 130,
-          "track": "shorts"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "06_beastmode",
