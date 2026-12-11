@@ -608,7 +608,7 @@
       { key: '08_armor_cutaway', id: '08_armor_cutaway', track: 'all', label: 'Armor Cutaway', time: '오후 8시 (파타야)' },
       { key: '03_danmen_jp', id: '03_danmen_jp', track: 'all', label: '断面と理 (일본)', time: '오후 5시 (파타야)' },
       { key: '06_beastmode', id: '06_beastmode', track: 'all', label: '비스트모드', time: '오후 6시 30분 (파타야)' },
-      { key: '05_loden', id: '05_loden', track: 'all', label: '로덴스튜디오', time: '오후 6시 (파타야)' }
+      { key: '05_loden', id: '05_loden', track: 'all', perDay: 3, slots: ['오전 10시', '오후 3시', '오후 6시'], label: '로덴스튜디오 (1일 3편)', time: '오전 10시 · 오후 3시 · 오후 6시 (파타야)' }
     ];
 
     const SHOPPING_CH_IDS = ['05_loden'];
@@ -1943,9 +1943,47 @@
 
         let qIdx = 0;
         let ccIdx = 0;
+        const perDay = spec.perDay || 1;
+        const slotLabels = spec.slots || [];
         const cells = days.map(day => {
-          const existingList = byDate[day.ymd];
-          if (existingList && existingList.length) {
+          const existingList = byDate[day.ymd] || [];
+          if (perDay > 1) {
+            // Multi-post-per-day channel (e.g. Loden 3/day): stack existing + fills + capcut up to perDay
+            const stack = [];
+            existingList.forEach(x => {
+              if (x.status === 'published') pubCount++;
+              else keepCount++;
+              stack.push({ type: 'existing_one', item: x });
+            });
+            while (stack.length < perDay && qIdx < readyQueue.length) {
+              const nextEp = readyQueue[qIdx++];
+              const slotIdx = stack.length;
+              const slotTm = (slotLabels[slotIdx] ? (slotLabels[slotIdx] + ' (파타야)') : spec.time);
+              const checkKey = ch.id + '::' + nextEp.episode_id + '::' + day.ymd;
+              const fillItem = {
+                type: 'fill',
+                day,
+                ch,
+                spec,
+                slotIdx,
+                time: slotTm,
+                ep: nextEp,
+                isLong: isLongformEp(nextEp),
+                checkKey
+              };
+              fills.push(fillItem);
+              if (day.isToday) todayFillCount++;
+              stack.push(fillItem);
+            }
+            while (stack.length < perDay && ccIdx < capcutQueue.length) {
+              const draft = capcutQueue[ccIdx++];
+              capcutCount++;
+              stack.push({ type: 'capcut', day, draft, isLong: draft.track === 'longform' });
+            }
+            return { type: 'multi', day, perDay, slotLabels, stack };
+          }
+
+          if (existingList.length) {
             existingList.forEach(x => {
               if (x.status === 'published') pubCount++;
               else keepCount++;
@@ -2068,12 +2106,38 @@
 
     function classifyCopySlot(label) {
       const l = String(label || '').toLowerCase();
-      if (/제목|title/.test(l)) return { key: 'title', name: '📋 제목' };
-      if (/고정\s*댓글|댓글|comment/.test(l)) return { key: 'comment', name: '💬 고정댓글' };
-      if (/태그|tag/.test(l)) return { key: 'tags', name: '🏷️ 태그' };
+      if (/고정\s*댓글|첫\s*번째\s*댓글|댓글|comment/.test(l)) return { key: 'comment', name: '💬 고정댓글' };
+      if (/dm\s*문구|자동\s*dm/.test(l)) return { key: 'dm_text', name: '🤖 자동 DM 문구' };
+      if (/제품\s*태그|상품\s*id/.test(l)) return { key: 'prod_id', name: '🛒 제품 ID' };
       if (/설명|본문|캡션|caption|desc/.test(l)) return { key: 'body', name: '📝 본문/설명' };
-      if (/링크|쿠팡|dm/.test(l)) return { key: 'link', name: '🔗 ' + String(label || '링크').slice(0, 12) };
+      if (/제목|title/.test(l)) return { key: 'title', name: '📋 제목' };
+      if (/태그|tag/.test(l)) return { key: 'tags', name: '🏷️ 태그' };
+      if (/링크|쿠팡/.test(l)) return { key: 'link', name: '🔗 ' + String(label || '링크').slice(0, 12) };
       return { key: 'other_' + l.slice(0, 10), name: '📋 ' + String(label || '복사').slice(0, 14) };
+    }
+
+    async function markEpisodePublished(chId, epId, btn) {
+      const orig = btn.innerText;
+      btn.disabled = true;
+      btn.innerText = '⏳ 처리 중...';
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/mark-published', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ channel_id: chId, episode_id: epId })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || '저장 실패');
+        const ch = (HUB.channels || []).find(c => c.id === chId);
+        const ep = ch && (ch.episodes || []).find(e => e.episode_id === epId);
+        if (ep) ep.publish_status = 'published';
+        showToast('✅ 발행 완료로 동기화되었습니다!');
+        render();
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = orig;
+        alert('발행완료 동기화 실패 (PC 브리지 8899 확인): ' + e.message);
+      }
     }
 
     function copyQuickText(mapKey, btn) {
@@ -2225,7 +2289,39 @@
         const dmEng = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
         actHtml += '<button class="btn-dm-run" style="padding:8px 12px;font-size:12.5px;" onclick="triggerAutoDm(\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', this)">🤖 ' + dmEng + ' 자동 DM</button>';
       }
+      if (!isMobile && ch.id === '05_loden' && ep.publish_status !== 'published') {
+        actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#ecfdf5;border-color:#86efac;color:#166534;" onclick="markEpisodePublished(\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', this)">✅ 발행완료 처리</button>';
+      }
       actHtml += '</div>';
+
+      // Feed / Story / TikTok upload checkboxes for DM channels (Realism / Loden)
+      if (ch.dm_tools && ch.dm_tools.length) {
+        const stChk = getChecks(ch.id, ep.episode_id);
+        const chkItems = [
+          { k: 'ig_feed', lbl: '📸 인스타 피드' },
+          { k: 'ig_story', lbl: '⭕ 인스타 스토리' },
+          { k: 'tiktok', lbl: '♪ 틱톡' }
+        ];
+        actHtml += '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">';
+        chkItems.forEach(ci => {
+          const isC = !!stChk[ci.k];
+          actHtml += '<label class="chk-pill' + (isC ? ' checked' : '') + '" style="padding:4px 10px;font-size:12px;"><input type="checkbox" ' + (isC ? 'checked' : '') + ' onchange="toggleCheck(\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + ci.k + '\', this.checked)" />' + ci.lbl + '</label>';
+        });
+        actHtml += '</div>';
+      }
+
+      // Music picks (compact 1-click copy pills for Loden)
+      if (Array.isArray(ep.music_picks) && ep.music_picks.length) {
+        actHtml += '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:9px;padding:7px 10px;background:#fefce8;border:1px solid #fde68a;border-radius:9px;">'
+          + '<span style="font-size:12px;font-weight:800;color:#854d0e;">🎵 추천 노래:</span>';
+        ep.music_picks.slice(0, 5).forEach((m, mi) => {
+          const title = typeof m === 'string' ? m : ((m.title || m.song || '') + (m.artist ? ' - ' + m.artist : ''));
+          const qk = 'mp_' + mi;
+          QUICK_COPY_MAP[qk] = title.trim();
+          actHtml += '<button class="copy-btn-1" style="padding:4px 9px;font-size:11.5px;" onclick="copyQuickText(\'' + qk + '\', this)">🎵 ' + esc(title.slice(0, 26)) + '</button>';
+        });
+        actHtml += '</div>';
+      }
 
       // Thumbnail preview grid container
       if (!isMobile && ep.thumbnail_guide) {
@@ -2336,12 +2432,50 @@
           + '</td>';
 
         r.cells.forEach(c => {
-          const muted = (schedFilter === 'fill' && c.type !== 'fill')
-            || (schedFilter === 'today' && !(c.type === 'fill' && c.day.isToday))
-            || (schedFilter === 'done_pub' && c.type !== 'existing')
-            || (schedFilter === 'capcut' && c.type !== 'capcut');
+          const hasTypeInMulti = (t) => c.type === 'multi' && c.stack.some(s => (t === 'existing' ? s.type === 'existing_one' : s.type === t));
+          const muted = (schedFilter === 'fill' && c.type !== 'fill' && !hasTypeInMulti('fill'))
+            || (schedFilter === 'today' && !((c.type === 'fill' || hasTypeInMulti('fill')) && c.day.isToday))
+            || (schedFilter === 'done_pub' && c.type !== 'existing' && !hasTypeInMulti('existing'))
+            || (schedFilter === 'capcut' && c.type !== 'capcut' && !hasTypeInMulti('capcut'));
           if (muted) {
             html += '<td style="opacity:0.2"><div class="scard plan"><div class="scard-sub">—</div></div></td>';
+            return;
+          }
+
+          if (c.type === 'multi') {
+            html += '<td><div class="scard-stack">';
+            c.stack.forEach((s, si) => {
+              const slotNum = ['①', '②', '③'][si] || (si + 1);
+              if (s.type === 'existing_one') {
+                const it = s.item;
+                const isPub = it.status === 'published';
+                const clsBase = isPub ? 'published' : 'keep';
+                const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
+                html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" style="padding:4px 6px;" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(it.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
+                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(epShortLabel(it.ep)) + '</div>'
+                  + '</div>';
+              } else if (s.type === 'fill') {
+                const isDone = !!checks[s.checkKey];
+                const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === s.ep.episode_id;
+                const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '') + (isSel ? ' selected' : '');
+                html += '<div class="' + cls + '" style="padding:4px 6px;" title="' + esc(epDisplayName(s.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(s.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(s.time) + '\')">'
+                  + '<div class="scard-top" style="margin-bottom:1px;"><span class="scard-tag ' + (c.day.isToday ? 'today' : 'fill') + '">' + slotNum + ' ' + (c.slotLabels[si] || '') + '</span>'
+                  + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onclick="event.stopPropagation()" onchange="toggleSchedCheck(\'' + esc(s.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
+                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + esc(epShortLabel(s.ep)) + '</div>'
+                  + '</div>';
+              } else if (s.type === 'capcut') {
+                const dName = s.draft.draft_name;
+                const shortD = dName.replace(/_?(720p|1080p|4k)$/i, '').replace(/[_]+/g, ' ').trim();
+                html += '<div class="scard capcut" style="padding:4px 6px;" title="캡컷: ' + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
+                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' 🎬 ' + esc(shortD) + '</div>'
+                  + '</div>';
+              }
+            });
+            const rem = c.perDay - c.stack.length;
+            if (rem > 0) {
+              html += '<div class="scard plan" style="padding:4px 6px;"><div class="scard-sub" style="margin:0;">' + c.stack.length + '/' + c.perDay + ' · 빈칸 ' + rem + '개</div></div>';
+            }
+            html += '</div></td>';
             return;
           }
 
