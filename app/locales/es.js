@@ -1625,5 +1625,6 @@ window.ONECLIP_LOCALES["es"] = {
   "박남주 |": "Namju Park |",
   "고객센터 이메일:": "Correo de soporte:",
   "서비스 URL:": "URL del servicio:",
-  "문의:": "Contacto:"
+  "문의:": "Contacto:",
+  "© 2026 IOG (대표: 박남주) · 문의:": "© 2026 IOG (CEO: Namju Park) · Contacto:"
 };
