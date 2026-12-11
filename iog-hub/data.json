@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 14:26 (파타야)",
+  "updated_at": "2026-12-11 14:30 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 342095
+          "yt_views": 342113
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 16870
+          "yt_views": 16877
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -421,7 +421,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 16870
+          "views": 16877
         },
         {
           "video_id": "",
@@ -430,7 +430,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 342095
+          "views": 342113
         },
         {
           "video_id": "",
@@ -448,7 +448,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 63871
+          "views": 63900
         },
         {
           "video_id": "",
@@ -502,7 +502,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57564
+          "views": 57565
         },
         {
           "video_id": "",
@@ -538,7 +538,7 @@
           "published_at": "2026-11-27 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17311
+          "views": 17315
         },
         {
           "video_id": "",
@@ -556,7 +556,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74251
+          "views": 74266
         },
         {
           "video_id": "",
@@ -592,7 +592,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 210282
+          "views": 210285
         },
         {
           "video_id": "",
@@ -601,7 +601,7 @@
           "published_at": "2026-11-24 00:55",
           "is_short": true,
           "track": "shorts",
-          "views": 39572
+          "views": 39577
         },
         {
           "video_id": "",
@@ -1333,7 +1333,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 18:00",
           "yt_video_id": "",
-          "yt_views": 1716
+          "yt_views": 1621
         },
         {
           "episode_id": "20261206_05_인천공항_재발사",
@@ -1524,7 +1524,7 @@
           "published_at": "2026-12-10 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1716
+          "views": 1621
         },
         {
           "video_id": "",
@@ -1796,7 +1796,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 170
+          "yt_views": 171
         },
         {
           "schema_version": "1.0",
@@ -2257,7 +2257,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 170
+          "yt_views": 171
         },
         {
           "schema_version": "1.0",
@@ -2623,7 +2623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 170
+          "views": 171
         },
         {
           "video_id": "",
@@ -5673,7 +5673,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 18:00",
           "yt_video_id": "",
-          "yt_views": 1442
+          "yt_views": 1448
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
@@ -5972,7 +5972,7 @@
           "published_at": "2026-12-09 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1442
+          "views": 1448
         },
         {
           "video_id": "",
@@ -6053,7 +6053,7 @@
           "published_at": "2026-06-18 14:15",
           "is_short": true,
           "track": "shorts",
-          "views": 586541
+          "views": 586550
         },
         {
           "video_id": "",
@@ -7005,5 +7005,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 16:23:01 KST"
+  "ct_synced_at": "2026-12-11 16:30:06 KST"
 }
