@@ -756,7 +756,7 @@
       try {
         let liveHub = null;
         if (forceLive) {
-          statusEl.innerText = '유튜브 API 추적 & 잭방식 동기화 중...';
+          statusEl.innerText = '유튜브 실시간 추적 중...';
           try {
             const ctrl = new AbortController();
             const timer = setTimeout(() => ctrl.abort(), 35000);
@@ -771,7 +771,7 @@
               const j = await r.json();
               if (j && j.ok && j.hub) {
                 liveHub = j.hub;
-                showToast('유튜브 API 발행완료 & 잭방식 동기화 완료 ✓');
+                showToast('유튜브 실시간 동기화 완료 ✓');
               }
             }
           } catch (e) {
@@ -1076,7 +1076,18 @@
     }
 
     const DM_API_URL = 'https://iog-upload-hub.netlify.app/.netlify/functions/dm-queue';
-    const DM_API_KEY = 'iog-hub-dm-2026-secret-v1';
+    function getDmApiKey(promptIfMissing) {
+      let k = '';
+      try { k = (localStorage.getItem('iog_dm_api_key') || '').trim(); } catch (_) {}
+      if (!k && promptIfMissing) {
+        const entered = window.prompt('🔐 IOG 대표님 전용 원격 키를 입력하세요 (이 기기에 1회 저장):');
+        if (entered && entered.trim()) {
+          k = entered.trim();
+          try { localStorage.setItem('iog_dm_api_key', k); } catch (_) {}
+        }
+      }
+      return k;
+    }
     let DM_POLL_TIMER = null;
     let CLIP_POLL_TIMER = null;
 
@@ -1084,7 +1095,7 @@
       const banner = document.getElementById('clip-link-banner');
       if (!banner) return;
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY) + '&t=' + Date.now(), {
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(false)) + '&t=' + Date.now(), {
           cache: 'no-store'
         });
         if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -1120,7 +1131,7 @@
       btn.disabled = true;
       btn.innerText = '⏳ 전송중...';
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY), {
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(true)), {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
           body: JSON.stringify({
@@ -1152,7 +1163,7 @@
       const box = document.getElementById('dmStatusBox');
       if (!box) return;
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY) + '&t=' + Date.now(), {
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(false)) + '&t=' + Date.now(), {
           cache: 'no-store'
         });
         if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -1198,7 +1209,7 @@
       btn.disabled = true;
       btn.innerText = '⏳ ' + engineName + ' 요청 전송 중...';
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(DM_API_KEY), {
+        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(true)), {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
           body: JSON.stringify({
