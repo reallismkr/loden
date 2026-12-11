@@ -1405,5 +1405,12 @@ window.ONECLIP_LOCALES["es"] = {
   "📦 여러 URL을 한 번에 붙여넣으면 백그라운드에서 순차 고속 저장되며, 실패 시 자동 대기 후 이어받기를 실행합니다.": "📦 Pega varias URLs a la vez para guardarlas en segundo plano con reanudación automática si falla.",
   "✨ 영구 이월": "✨ Acumulable",
   "AI 자막 지우기": "Borrador IA",
-  "월 30분": "30m/mes"
+  "월 30분": "30m/mes",
+  "Fast 1× · 고화질(HQ) 2× (초 단위)": "Fast 1× · HQ 2× (por segundo)",
+  "🎯 자동 추적 감지": "🎯 Detección Auto",
+  "고정 자막·배너는 물론 움직이는 워터마크·반투명 로고까지 영역 지정 없이 자동 인식": "Detecta automáticamente subtítulos fijos, banners, marcas en movimiento y logos semitransparentes sin marcar áreas.",
+  "✨ 원본 픽셀 복원": "✨ Restauración Real",
+  "블러로 뭉개지 않고 앞뒤 프레임의 깨끗한 배경을 정밀 재구성해 울렁임 최소화": "Reconstruye el fondo limpio desde fotogramas vecinos sin desenfocar, minimizando parpadeos.",
+  "⚡ 원본 화질 보존": "⚡ Calidad Original",
+  "자막 외 배경 100% 무손실 유지 · 전용 클라우드 GPU로 Fast(1×)·HQ(2×) 고속 처리": "Mantiene el fondo fuera del texto 100% intacto · Procesamiento rápido Fast (1×) y HQ (2×) en GPU en la nube."
 };

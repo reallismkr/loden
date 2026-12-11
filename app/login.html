@@ -179,6 +179,7 @@
       font-size: 11.5px; color: var(--muted); line-height: 1.55;
       margin-bottom: 10px; padding: 9px 10px; border-radius: 11px;
       background: var(--inp-bg); border: 1px solid var(--border);
+      word-break: keep-all;
     }
     .rate-notice strong { color: var(--text); }
     .rate-notice a { color: var(--accent); text-decoration: underline; font-weight: 700; }
@@ -281,6 +282,23 @@
     .d6-caption-out {
       margin-top: 7px; text-align: center; font-size: 11.5px; font-weight: 700;
       color: var(--muted); line-height: 1.4;
+    }
+    .cleanup-highlights {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px;
+      margin-top: 9px; word-break: keep-all;
+    }
+    @media (max-width: 600px) { .cleanup-highlights { grid-template-columns: 1fr; } }
+    .ch-item {
+      background: var(--inp-bg); border: 1px solid var(--border);
+      border-radius: 12px; padding: 9px 10px;
+      display: flex; flex-direction: column; gap: 3px;
+    }
+    .ch-item strong {
+      font-size: 11.5px; font-weight: 850; color: var(--text);
+      display: flex; align-items: center; gap: 4px; white-space: nowrap;
+    }
+    .ch-item p {
+      font-size: 10.8px; color: var(--muted); line-height: 1.42; margin: 0;
     }
     @keyframes d6Wipe { 0%,10% { clip-path: inset(0 0 0 88%); } 48%,62% { clip-path: inset(0 0 0 12%); } 100% { clip-path: inset(0 0 0 88%); } }
     @keyframes d6Beam { 0%,10% { left: 88%; } 48%,62% { left: 12%; } 100% { left: 88%; } }
@@ -450,12 +468,9 @@
             <span style="color:var(--muted);">현재 플랜</span>
             <span id="planBadge" class="plan-pill">Free (무료)</span>
           </div>
-          <div class="dash-row" style="margin-bottom:4px;">
+          <div class="dash-row">
             <span style="color:var(--muted);">AI 영상 자막·글자 지우기 잔여</span>
             <span id="wmTimeLabel" class="credit-big">30초</span>
-          </div>
-          <div style="font-size:11px;color:var(--muted);text-align:right;margin-bottom:10px;">
-            일반(Fast) 1× 차감 / 고화질(HQ) 2× 차감 (초 단위 잔액 기준)
           </div>
           <div class="dash-row" style="margin-bottom:0;">
             <span style="color:var(--muted);">AI 대본 잔여 횟수</span>
@@ -473,7 +488,7 @@
             <button id="payModeGlobal" class="btn-pay-tab" type="button">🌏 해외 (PayPal·카드)</button>
           </div>
           <div class="rate-notice">
-            <div>⚡ <strong>차감 기준:</strong> 일반(Fast) 1× 차감 / 고화질(HQ) 2× 차감 (초 단위 잔액 기준)</div>
+            <div>⚡ <strong>차감 기준:</strong> Fast 1× · 고화질(HQ) 2× (초 단위)</div>
             <div style="margin-top:3px;">ℹ️ 무료 30초 체험 후 결제 · 디지털 크레딧 사용 개시 후 환불 불가(미사용 7일 전액 환불) · <a href="./terms.html">이용약관·환불정책</a></div>
           </div>
           <button id="btnBuyPro" class="btn-pro" type="button">★ Creator PRO 시작하기 · ₩14,900/월</button>
@@ -518,6 +533,20 @@
             <input id="wmSplitSlider" class="d6-range" type="range" min="0" max="100" value="50" aria-label="Before After 비교 슬라이더" />
           </div>
           <div class="d6-caption-out">↔ 좌우로 드래그해 AI 자막·글자 지우기 결과를 직접 확인해 보세요</div>
+          <div class="cleanup-highlights">
+            <div class="ch-item">
+              <strong>🎯 자동 추적 감지</strong>
+              <p>고정 자막·배너는 물론 움직이는 워터마크·반투명 로고까지 영역 지정 없이 자동 인식</p>
+            </div>
+            <div class="ch-item">
+              <strong>✨ 원본 픽셀 복원</strong>
+              <p>블러로 뭉개지 않고 앞뒤 프레임의 깨끗한 배경을 정밀 재구성해 울렁임 최소화</p>
+            </div>
+            <div class="ch-item">
+              <strong>⚡ 원본 화질 보존</strong>
+              <p>자막 외 배경 100% 무손실 유지 · 전용 클라우드 GPU로 Fast(1×)·HQ(2×) 고속 처리</p>
+            </div>
+          </div>
         </div>
 
         <!-- Tab 2: 4K / 8K UHD -->
