@@ -230,22 +230,41 @@
       background: var(--accent-soft); color: var(--accent); white-space: nowrap;
     }
 
-    /* Before/After Interactive Video Slider (Ported from index.html) */
+    /* Before/After Interactive Video Slider + 5-Tab PRO Showcase */
+    .pro-tabs {
+      display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px;
+    }
+    .pro-tab {
+      padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--inp-bg); color: var(--muted);
+      font-size: 11.5px; font-weight: 750; cursor: pointer; font-family: inherit;
+      white-space: nowrap; flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+    .pro-tab:hover { color: var(--text); border-color: var(--accent); }
+    .pro-tab.active {
+      background: var(--accent); color: #fff; border-color: transparent;
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+    .pro-panel { display: none; min-height: 244px; animation: proFade 0.2s ease; }
+    .pro-panel.active { display: flex; flex-direction: column; justify-content: center; }
+    @keyframes proFade { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+
     .d6-frame {
-      width: 100%; height: 232px; border-radius: 16px; position: relative; overflow: hidden;
+      width: 100%; height: 214px; border-radius: 15px; position: relative; overflow: hidden;
       background: #0b1120; border: 1.5px solid var(--accent);
-      box-shadow: 0 12px 30px rgba(15,23,42,0.18);
+      box-shadow: 0 10px 26px rgba(15,23,42,0.16);
     }
     .d6-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
     .d6-after-wrap { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 0 0 var(--split, 50%)); }
     .d6-frame.auto-scan .d6-after-wrap { animation: d6Wipe 4.8s infinite ease-in-out; }
     .d6-frame.auto-scan .d6-beam { animation: d6Beam 4.8s infinite ease-in-out; }
     .d6-tag {
-      position: absolute; top: 10px; z-index: 4; font-size: 10.5px; font-weight: 800;
-      padding: 3px 9px; border-radius: 999px; backdrop-filter: blur(8px);
+      position: absolute; top: 9px; z-index: 4; font-size: 10.5px; font-weight: 800;
+      padding: 3px 9px; border-radius: 999px; backdrop-filter: blur(8px); white-space: nowrap;
     }
-    .d6-tag.before { left: 10px; background: rgba(239,68,68,0.86); color: #fff; }
-    .d6-tag.after { right: 10px; background: rgba(124,58,237,0.9); color: #fff; }
+    .d6-tag.before { left: 9px; background: rgba(239,68,68,0.86); color: #fff; }
+    .d6-tag.after { right: 9px; background: rgba(124,58,237,0.9); color: #fff; }
     .d6-beam {
       position: absolute; top: 0; bottom: 0; width: 3px; left: var(--split, 50%); z-index: 5;
       background: linear-gradient(180deg, #c4b5fd, #38bdf8, #c4b5fd);
@@ -259,20 +278,73 @@
       box-shadow: 0 4px 12px rgba(0,0,0,0.45);
     }
     .d6-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; }
-    .d6-hint {
-      position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); z-index: 5;
-      font-size: 10.5px; font-weight: 700; color: #fff; background: rgba(15,23,42,0.82);
-      padding: 3px 11px; border-radius: 999px; pointer-events: none; white-space: nowrap;
+    .d6-caption-out {
+      margin-top: 7px; text-align: center; font-size: 11.5px; font-weight: 700;
+      color: var(--muted); line-height: 1.4;
     }
     @keyframes d6Wipe { 0%,10% { clip-path: inset(0 0 0 88%); } 48%,62% { clip-path: inset(0 0 0 12%); } 100% { clip-path: inset(0 0 0 88%); } }
     @keyframes d6Beam { 0%,10% { left: 88%; } 48%,62% { left: 12%; } 100% { left: 88%; } }
+
+    /* Visual Preview Cards for Tabs 2~5 */
+    .pv-card {
+      background: var(--inp-bg); border: 1px solid var(--border);
+      border-radius: 15px; padding: 15px 16px; min-height: 244px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    .pv-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .pv-top strong { font-size: 13.5px; font-weight: 850; color: var(--text); }
+    .pv-badge {
+      font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); white-space: nowrap; flex-shrink: 0;
+    }
+    .pv-uhd-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 10px; }
+    .pv-uhd-box {
+      background: var(--card-strong); border: 1px solid var(--border);
+      border-radius: 12px; padding: 11px 12px; font-size: 12px; color: var(--muted);
+    }
+    .pv-uhd-box.pro { border: 1.5px solid var(--accent); background: linear-gradient(145deg, var(--accent-soft), var(--card-strong)); }
+    .pv-uhd-res { font-size: 20px; font-weight: 900; color: var(--text); margin: 3px 0; letter-spacing: -0.02em; }
+    .pv-uhd-box.pro .pv-uhd-res { color: var(--accent); }
+    .pv-timeline {
+      height: 16px; border-radius: 8px; overflow: hidden; display: flex; gap: 3px;
+      background: rgba(127,127,127,0.14); padding: 2px;
+    }
+    .pv-tl-seg { flex: 1; border-radius: 5px; background: linear-gradient(135deg, #3b82f6, #6366f1); }
+    .pv-tl-seg:nth-child(2) { flex: 1.3; background: linear-gradient(135deg, #0ea5e9, #3b82f6); }
+    .pv-tl-seg:nth-child(3) { flex: 0.9; background: linear-gradient(135deg, #8b5cf6, #6366f1); }
+    .pv-tl-seg:nth-child(4) { flex: 1.1; background: linear-gradient(135deg, #10b981, #0ea5e9); }
+    .pv-clips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+    .pv-clip {
+      background: var(--card-strong); border: 1px solid var(--border); border-radius: 10px;
+      padding: 8px 6px; text-align: center; font-size: 11px; font-weight: 800; color: var(--text);
+    }
+    .pv-clip span { display: block; font-size: 10px; font-weight: 600; color: var(--muted); margin-top: 2px; }
+    .pv-script-list { display: flex; flex-direction: column; gap: 6px; }
+    .pv-script-item {
+      background: var(--card-strong); border: 1px solid var(--border); border-radius: 10px;
+      padding: 8px 10px; font-size: 11.8px; color: var(--text); line-height: 1.45;
+    }
+    .pv-script-tag {
+      display: inline-block; font-size: 10px; font-weight: 800; padding: 1px 6px; border-radius: 6px;
+      background: var(--accent-soft); color: var(--accent); margin-right: 6px; white-space: nowrap;
+    }
+    .pv-queue { display: flex; flex-direction: column; gap: 6px; }
+    .pv-qrow {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: var(--card-strong); border: 1px solid var(--border); border-radius: 10px;
+      padding: 7px 10px; font-size: 11.5px;
+    }
+    .pv-qurl { color: var(--text); font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .pv-qstat { font-size: 10.5px; font-weight: 800; color: var(--green); white-space: nowrap; flex-shrink: 0; }
+    .pv-qstat.run { color: var(--accent); }
+    .pv-foot { font-size: 11.5px; color: var(--muted); line-height: 1.45; }
 
     /* Free vs Creator PRO Comparison Grid */
     .cmp-title {
       font-size: 14px; font-weight: 850; margin-bottom: 10px;
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
-    .cmp-grid { display: grid; grid-template-columns: 1fr 1.12fr; gap: 11px; }
+    .cmp-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 11px; }
     @media (max-width: 560px) { .cmp-grid { grid-template-columns: 1fr; } }
     .plan-box {
       background: var(--inp-bg); border: 1px solid var(--border);
@@ -284,19 +356,31 @@
       box-shadow: 0 10px 26px var(--accent-glow);
     }
     .plan-hdr { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-    .plan-hdr strong { font-size: 14.5px; font-weight: 900; }
+    .plan-hdr strong { font-size: 14.5px; font-weight: 900; white-space: nowrap; }
     .plan-price-tag {
-      font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
-      background: rgba(16,185,129,0.14); color: var(--green); white-space: nowrap;
+      font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+      background: rgba(16,185,129,0.14); color: var(--green);
+      white-space: nowrap; flex-shrink: 0;
     }
     .plan-box.pro .plan-price-tag {
       background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff;
     }
-    .plan-ul { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 12.2px; color: var(--muted); line-height: 1.48; }
+    .plan-ul { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 12.2px; color: var(--muted); line-height: 1.5; }
     .plan-ul li { display: flex; align-items: flex-start; gap: 6px; }
     .plan-ul li::before { content: "✓"; color: var(--green); font-weight: 900; flex-shrink: 0; }
     .plan-box.pro .plan-ul li::before { color: var(--accent); }
     .plan-ul strong { color: var(--text); }
+    .nowrap-keep { white-space: nowrap; flex-shrink: 0; }
+    .rollover-pill {
+      display: inline-flex; align-items: center; gap: 3px;
+      padding: 1px 7px; border-radius: 999px; font-size: 10.5px;
+      background: #fff1f2; color: #e11d48; border: 1px solid #fecdd3;
+      font-weight: 800; white-space: nowrap; flex-shrink: 0;
+      vertical-align: middle; margin-left: 3px;
+    }
+    html[data-theme="dark"] .rollover-pill {
+      background: rgba(244,63,94,0.18); color: #fda4af; border-color: rgba(244,63,94,0.42);
+    }
 
     .pack-strip {
       background: var(--inp-bg); border: 1px solid var(--border);
@@ -403,30 +487,120 @@
       </div>
     </section>
 
-    <!-- RIGHT COLUMN: Interactive Before/After Demo + Free vs Creator PRO Comparison -->
-    <aside class="showcase-card" aria-label="AI 영상 자막·글자 지우기 데모 및 요금제 혜택 비교">
+    <!-- RIGHT COLUMN: 5-Tab Creator PRO Showcase + Free vs Creator PRO Comparison -->
+    <aside class="showcase-card" aria-label="Creator PRO 5대 핵심 기능 쇼케이스 및 요금제 비교">
       <div>
         <div class="sc-head">
-          <h2>✨ AI 영상 자막·글자 지우기 (클린업) 실시간 비교</h2>
+          <h2>🚀 Creator PRO 핵심 유료 기능 미리보기</h2>
           <span class="sc-pill">Fast 1× · 고화질 HQ 2×</span>
         </div>
-        <div class="d6-frame auto-scan" id="wmCompareBox">
-          <video id="wmVidBefore" class="d6-vid" src="./media/demo_wm_before.mp4" autoplay loop muted playsinline></video>
-          <div class="d6-after-wrap">
-            <video id="wmVidAfter" class="d6-vid" src="./media/demo_wm_after.mp4" autoplay loop muted playsinline></video>
+
+        <div class="pro-tabs" role="tablist" aria-label="Creator PRO 유료 기능 탭">
+          <button class="pro-tab active" type="button" role="tab" aria-selected="true" data-protab="cleanup">✨ AI 자막 지우기</button>
+          <button class="pro-tab" type="button" role="tab" aria-selected="false" data-protab="uhd">🎬 4K·8K 초고화질</button>
+          <button class="pro-tab" type="button" role="tab" aria-selected="false" data-protab="scenecut">✂️ 1프레임 칼컷</button>
+          <button class="pro-tab" type="button" role="tab" aria-selected="false" data-protab="script">🧠 AI 훅·대본</button>
+          <button class="pro-tab" type="button" role="tab" aria-selected="false" data-protab="batch">🔗 URL 일괄 저장</button>
+        </div>
+
+        <!-- Tab 1: AI Subtitle & Text Cleanup Before/After -->
+        <div class="pro-panel active" data-propanel="cleanup">
+          <div class="d6-frame auto-scan" id="wmCompareBox">
+            <video id="wmVidBefore" class="d6-vid" src="./media/demo_wm_before.mp4" autoplay loop muted playsinline></video>
+            <div class="d6-after-wrap">
+              <video id="wmVidAfter" class="d6-vid" src="./media/demo_wm_after.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <span class="d6-tag before">BEFORE · 2줄 자막 + 오버레이</span>
+            <span class="d6-tag after">AFTER · AI 인페인팅 복원</span>
+            <div class="d6-beam"><div class="d6-knob">↔</div></div>
+            <input id="wmSplitSlider" class="d6-range" type="range" min="0" max="100" value="50" aria-label="Before After 비교 슬라이더" />
           </div>
-          <span class="d6-tag before">BEFORE · 2줄 자막 + 오버레이</span>
-          <span class="d6-tag after">AFTER · AI 인페인팅 복원</span>
-          <div class="d6-beam"><div class="d6-knob">↔</div></div>
-          <input id="wmSplitSlider" class="d6-range" type="range" min="0" max="100" value="50" aria-label="Before After 비교 슬라이더" />
-          <div class="d6-hint">↔ 좌우로 드래그해 AI 자막·글자 지우기 결과를 직접 확인해 보세요</div>
+          <div class="d6-caption-out">↔ 좌우로 드래그해 AI 자막·글자 지우기 결과를 직접 확인해 보세요</div>
+        </div>
+
+        <!-- Tab 2: 4K / 8K UHD -->
+        <div class="pro-panel" data-propanel="uhd">
+          <div class="pv-card">
+            <div class="pv-top">
+              <strong>🎬 4K·8K 초고화질 원본 + 캡컷 자동 호환</strong>
+              <span class="pv-badge">무제한 저장</span>
+            </div>
+            <div class="pv-uhd-grid">
+              <div class="pv-uhd-box">
+                <div style="font-weight:800;">Free 플랜</div>
+                <div class="pv-uhd-res">1080p</div>
+                <div>Full HD · 일반 편집용<br />최대 1920×1080</div>
+              </div>
+              <div class="pv-uhd-box pro">
+                <div style="font-weight:800;color:var(--accent);">★ Creator PRO</div>
+                <div class="pv-uhd-res">4K · 8K 60fps</div>
+                <div>원본 화질 100% 보존 · <strong>4배~16배 선명</strong><br />캡컷·프리미어 H.264/AAC 자동 호환</div>
+              </div>
+            </div>
+            <div class="pv-foot">⚡ 8분할 병렬 Range + HLS 16병렬 로컬 엔진으로 초고화질 원본도 외부 서버 대기 없이 빠르게 저장됩니다.</div>
+          </div>
+        </div>
+
+        <!-- Tab 3: 1-Frame Precision Scene Cut -->
+        <div class="pro-panel" data-propanel="scenecut">
+          <div class="pv-card">
+            <div class="pv-top">
+              <strong>✂️ 잔프레임 0% 1프레임 정밀 자동 컷분할</strong>
+              <span class="pv-badge">_scenes/ 자동 생성</span>
+            </div>
+            <div>
+              <div style="font-size:11px;color:var(--muted);margin-bottom:5px;font-weight:700;">원본 영상 1개 → 장면 전환 프레임 정밀 감지</div>
+              <div class="pv-timeline">
+                <div class="pv-tl-seg"></div><div class="pv-tl-seg"></div><div class="pv-tl-seg"></div><div class="pv-tl-seg"></div>
+              </div>
+            </div>
+            <div class="pv-clips">
+              <div class="pv-clip">Scene_01<span>00:00~00:04</span></div>
+              <div class="pv-clip">Scene_02<span>00:04~00:11</span></div>
+              <div class="pv-clip">Scene_03<span>00:11~00:16</span></div>
+              <div class="pv-clip">Scene_04<span>00:16~00:22</span></div>
+            </div>
+            <div class="pv-foot">🎬 앞뒤 1프레임 잔상 없이 칼컷 분할 후 <strong>[캡컷 바로 열기]</strong> 1클릭으로 편집 타임라인에 즉시 투입합니다.</div>
+          </div>
+        </div>
+
+        <!-- Tab 4: AI 3s Hook & 3-Style Script -->
+        <div class="pro-panel" data-propanel="script">
+          <div class="pv-card">
+            <div class="pv-top">
+              <strong>🧠 3초 훅 분석 + 3종 쇼츠·릴스 대본 리라이팅</strong>
+              <span class="pv-badge">_AI대본.txt 저장</span>
+            </div>
+            <div class="pv-script-list">
+              <div class="pv-script-item"><span class="pv-script-tag">정보형</span>"확장 6개 깔던 시간, 단 130KB 올인원 스튜디오 하나로 끝내는 방법 알려드립니다."</div>
+              <div class="pv-script-item"><span class="pv-script-tag">반전형</span>"크롬이 느려진 진짜 이유, PC 탓이 아니었습니다. 무거운 확장부터 정리해 보세요."</div>
+              <div class="pv-script-item"><span class="pv-script-tag">스토리형</span>"매일 자막 지우고 컷 따다 2시간 날리던 제가, 이제는 10초 만에 편집을 끝냅니다."</div>
+            </div>
+            <div class="pv-foot">✨ Free는 3회 체험, Creator PRO는 모든 영상의 자막 추출·훅 분석·3종 대본 생성을 무제한으로 제공합니다.</div>
+          </div>
+        </div>
+
+        <!-- Tab 5: Batch URL & Channel Save -->
+        <div class="pro-panel" data-propanel="batch">
+          <div class="pv-card">
+            <div class="pv-top">
+              <strong>🔗 재생목록 · 채널 다중 URL 무제한 일괄 저장</strong>
+              <span class="pv-badge">자동 이어받기</span>
+            </div>
+            <div class="pv-queue">
+              <div class="pv-qrow"><span class="pv-qurl">1. https://.../reel/C9xK2mP01 (4K · 24.8MB)</span><span class="pv-qstat">✓ 완료 · 0.9s</span></div>
+              <div class="pv-qrow"><span class="pv-qurl">2. https://.../video/741928310 (4K · 38.2MB)</span><span class="pv-qstat">✓ 완료 · 1.4s</span></div>
+              <div class="pv-qrow"><span class="pv-qurl">3. https://.../explore/66d91a0f (1080p · 19.1MB)</span><span class="pv-qstat run">⬇ 84% · 42MB/s</span></div>
+            </div>
+            <div class="pv-foot">📦 여러 URL을 한 번에 붙여넣으면 백그라운드에서 순차 고속 저장되며, 실패 시 자동 대기 후 이어받기를 실행합니다.</div>
+          </div>
         </div>
       </div>
 
       <div>
         <div class="cmp-title">
           <span>📋 한눈에 보는 Free vs Creator PRO 핵심 비교</span>
-          <span style="font-size:11.5px;color:var(--muted);font-weight:700;">타사 대비 1/3 가격</span>
+          <span style="font-size:11.5px;color:var(--muted);font-weight:700;white-space:nowrap;">타사 대비 1/3 가격</span>
         </div>
         <div class="cmp-grid">
           <div class="plan-box">
@@ -435,10 +609,10 @@
               <span class="plan-price-tag">평생 무료</span>
             </div>
             <ul class="plan-ul">
-              <li><strong>1080p 고속 저장</strong> 무제한</li>
-              <li>캡처 · 녹화 · OCR · 팝업차단 · 위젯 <strong>평생 무제한</strong></li>
-              <li>AI 자막·글자 지우기 <strong>30초 체험</strong></li>
-              <li>AI 3초 훅·대본 <strong>3회 체험</strong></li>
+              <li><span><strong>1080p 고속 저장</strong> <span class="nowrap-keep">무제한</span></span></li>
+              <li><span>캡처 · 녹화 · OCR · 팝업차단 · 위젯 <strong class="nowrap-keep">평생 무제한</strong></span></li>
+              <li><span>AI 자막·글자 지우기 <strong class="nowrap-keep">30초 체험</strong></span></li>
+              <li><span>AI 3초 훅·대본 <strong class="nowrap-keep">3회 체험</strong></span></li>
             </ul>
           </div>
 
@@ -448,11 +622,11 @@
               <span class="plan-price-tag">★ ₩14,900/월</span>
             </div>
             <ul class="plan-ul">
-              <li><strong>4K·8K 초고화질 저장</strong> 무제한</li>
-              <li><strong>URL·채널 일괄 저장</strong> 무제한</li>
-              <li><strong>AI 영상 자막·글자 지우기 매월 30분</strong> (미사용 영구 이월)</li>
-              <li><strong>1프레임 정밀 컷분할</strong> 무제한</li>
-              <li><strong>AI 3초 훅·대본</strong> 무제한</li>
+              <li><span><strong>4K·8K 초고화질 저장</strong> <span class="nowrap-keep">무제한</span></span></li>
+              <li><span><strong>URL·채널 일괄 저장</strong> <span class="nowrap-keep">무제한</span></span></li>
+              <li><span><strong>AI 영상 자막·글자 지우기 매월 30분</strong><span class="rollover-pill">✨ 영구 이월</span></span></li>
+              <li><span><strong>1프레임 정밀 컷분할</strong> <span class="nowrap-keep">무제한</span></span></li>
+              <li><span><strong>AI 3초 훅·대본</strong> <span class="nowrap-keep">무제한</span></span></li>
             </ul>
           </div>
         </div>
@@ -479,6 +653,21 @@
       }
       try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
       document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+
+      // 5-Tab Creator PRO Feature Showcase Switcher
+      const proTabs = document.querySelectorAll("[data-protab]");
+      const proPanels = document.querySelectorAll("[data-propanel]");
+      proTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const key = tab.dataset.protab;
+          proTabs.forEach((t) => {
+            const on = t.dataset.protab === key;
+            t.classList.toggle("active", on);
+            t.setAttribute("aria-selected", on ? "true" : "false");
+          });
+          proPanels.forEach((p) => p.classList.toggle("active", p.dataset.propanel === key));
+        });
+      });
 
       // Interactive Before/After Drag Slider + Video Sync
       const cmpBox = document.getElementById("wmCompareBox");
