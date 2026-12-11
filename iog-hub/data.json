@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 16:29 (파타야)",
+  "updated_at": "2026-12-11 16:47 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 342740
+          "yt_views": 342839
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -206,7 +206,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "",
-          "yt_views": 17085
+          "yt_views": 17111
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -308,7 +308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 22187
+          "yt_views": 22192
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -421,7 +421,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 17085
+          "views": 17111
         },
         {
           "video_id": "",
@@ -430,7 +430,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 342740
+          "views": 342839
         },
         {
           "video_id": "",
@@ -448,7 +448,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 64293
+          "views": 64340
         },
         {
           "video_id": "",
@@ -457,7 +457,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 22187
+          "views": 22192
         },
         {
           "video_id": "",
@@ -493,7 +493,7 @@
           "published_at": "2026-12-01 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 82715
+          "views": 82736
         },
         {
           "video_id": "",
@@ -502,7 +502,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57573
+          "views": 57620
         },
         {
           "video_id": "",
@@ -574,7 +574,7 @@
           "published_at": "2026-11-26 08:37",
           "is_short": true,
           "track": "shorts",
-          "views": 11394
+          "views": 11397
         },
         {
           "video_id": "",
@@ -592,7 +592,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 210285
+          "views": 210328
         },
         {
           "video_id": "",
@@ -637,7 +637,7 @@
           "published_at": "2026-11-19 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 37209
+          "views": 37226
         }
       ],
       "capcut_queue": [
@@ -2759,10 +2759,10 @@
             "date": "2026-12-15",
             "date_label": "2026-12-15(화)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 8시~오전 12시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -2855,19 +2855,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-13",
-            "date_label": "2026-12-13(일)",
-            "time_pattaya": "오후 8시~오전 12시 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 8시~오전 12시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-13 22:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "EP07_Tunnel_Boring_Machine",
@@ -3523,6 +3514,15 @@
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "Why This 550-Foot New York Skyscraper Has ZERO Windows",
+          "status": "scheduled",
+          "published_at": "2026-12-13 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
         {
           "video_id": "",
           "title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever",
@@ -6491,19 +6491,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-13",
-            "date_label": "2026-12-13(일)",
-            "time_pattaya": "오후 8시~오전 12시 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 8시~오전 12시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-13 22:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "EP08_ERA_Explosive_Armor",
@@ -6604,10 +6595,10 @@
             "date": "2026-12-14",
             "date_label": "2026-12-14(월)",
             "time_pattaya": "오후 8시~오전 12시 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 8시~오전 12시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -7106,6 +7097,15 @@
       "ct_schedule": [
         {
           "video_id": "",
+          "title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH",
+          "status": "scheduled",
+          "published_at": "2026-12-13 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
           "title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
           "status": "scheduled",
           "published_at": "2026-12-11 22:30",
@@ -7168,5 +7168,5 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-11 18:29:54 KST"
+  "ct_synced_at": "2026-12-11 18:47:20 KST"
 }
