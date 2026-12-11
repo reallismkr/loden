@@ -1076,11 +1076,41 @@
     }
 
     const DM_API_URL = 'https://iog-dm-queue.iog-dm-translator-api.workers.dev';
-    function getDmApiKey(promptIfMissing) {
+    let _DM_BRIDGE_KEY_PROMISE = null;
+    async function fetchDmKeyFromBridge() {
+      if (_DM_BRIDGE_KEY_PROMISE) return _DM_BRIDGE_KEY_PROMISE;
+      _DM_BRIDGE_KEY_PROMISE = (async () => {
+        try {
+          const ctrl = new AbortController();
+          const tid = setTimeout(() => ctrl.abort(), 700);
+          const r = await fetch('http://127.0.0.1:8899/api/dm-key', { signal: ctrl.signal, cache: 'no-store' });
+          clearTimeout(tid);
+          if (!r.ok) return '';
+          const j = await r.json();
+          const k = (j && j.ok && j.key) ? String(j.key).trim() : '';
+          if (k) {
+            try { localStorage.setItem('iog_dm_api_key', k); } catch (_) {}
+          }
+          return k;
+        } catch (_) {
+          return '';
+        } finally {
+          setTimeout(() => { _DM_BRIDGE_KEY_PROMISE = null; }, 5000);
+        }
+      })();
+      return _DM_BRIDGE_KEY_PROMISE;
+    }
+
+    async function ensureDmApiKey(promptIfMissing, forceRefresh) {
       let k = '';
-      try { k = (localStorage.getItem('iog_dm_api_key') || '').trim(); } catch (_) {}
+      if (!forceRefresh) {
+        try { k = (localStorage.getItem('iog_dm_api_key') || '').trim(); } catch (_) {}
+      }
+      if (!k) {
+        k = await fetchDmKeyFromBridge();
+      }
       if (!k && promptIfMissing) {
-        const entered = window.prompt('🔐 IOG 대표님 전용 원격 키를 입력하세요 (이 기기에 1회 저장):');
+        const entered = window.prompt('🔐 IOG 대표님 전용 원격 키(또는 허브 패스코드)를 입력하세요 (이 기기에 1회 저장):');
         if (entered && entered.trim()) {
           k = entered.trim();
           try { localStorage.setItem('iog_dm_api_key', k); } catch (_) {}
@@ -1088,6 +1118,41 @@
       }
       return k;
     }
+
+    async function dmApiFetch(method, payload, promptIfMissing) {
+      let key = await ensureDmApiKey(promptIfMissing, false);
+      const doReq = async (k) => {
+        const url = DM_API_URL + '?key=' + encodeURIComponent(k || '') + (method === 'GET' ? ('&t=' + Date.now()) : '');
+        const opts = method === 'GET'
+          ? { cache: 'no-store' }
+          : { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(payload || {}) };
+        return await fetch(url, opts);
+      };
+      let res = await doReq(key);
+      if (res.status === 401) {
+        // 1) Try refreshing automatically from local PC bridge (:8899)
+        const bridgeKey = await fetchDmKeyFromBridge();
+        if (bridgeKey && bridgeKey !== key) {
+          res = await doReq(bridgeKey);
+        }
+        // 2) If still 401, clear bad stored key and prompt once (when interactive)
+        if (res.status === 401) {
+          try { localStorage.removeItem('iog_dm_api_key'); } catch (_) {}
+          if (promptIfMissing) {
+            const newKey = await ensureDmApiKey(true, true);
+            if (newKey) res = await doReq(newKey);
+          }
+        }
+      }
+      return res;
+    }
+
+    async function promptAndRefreshDmKey(chId, epId) {
+      try { localStorage.removeItem('iog_dm_api_key'); } catch (_) {}
+      const k = await ensureDmApiKey(true, true);
+      if (k) refreshDmStatus(chId, epId);
+    }
+
     let DM_POLL_TIMER = null;
     let CLIP_POLL_TIMER = null;
 
@@ -1095,9 +1160,7 @@
       const banner = document.getElementById('clip-link-banner');
       if (!banner) return;
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(false)) + '&t=' + Date.now(), {
-          cache: 'no-store'
-        });
+        const res = await dmApiFetch('GET', null, false);
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
         const pcBadge = data.worker_online ? '🟢 PC 워커 연결됨' : '⚪ PC 워커 오프라인 (PC 켜면 자동 실행)';
@@ -1131,18 +1194,14 @@
       btn.disabled = true;
       btn.innerText = '⏳ 전송중...';
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(true)), {
-          method: 'POST',
-          headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
-          body: JSON.stringify({
-            action: 'enqueue',
-            channel_id: 'naver_blog_clip',
-            channel_name: '네이버 3형제 클립연동',
-            episode_id: 'clip_sync_' + Date.now(),
-            episode_title: '공개된 미연동 글 전체 클립↔블로그 연동',
-            include_feed: false
-          })
-        });
+        const res = await dmApiFetch('POST', {
+          action: 'enqueue',
+          channel_id: 'naver_blog_clip',
+          channel_name: '네이버 3형제 클립연동',
+          episode_id: 'clip_sync_' + Date.now(),
+          episode_title: '공개된 미연동 글 전체 클립↔블로그 연동',
+          include_feed: false
+        }, true);
         const data = await res.json();
         if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
         showToast('🔗 네이버 클립 연동 요청 전송 완료!');
@@ -1163,9 +1222,13 @@
       const box = document.getElementById('dmStatusBox');
       if (!box) return;
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(false)) + '&t=' + Date.now(), {
-          cache: 'no-store'
-        });
+        const res = await dmApiFetch('GET', null, false);
+        if (res.status === 401) {
+          box.classList.remove('ok');
+          box.classList.add('err');
+          box.innerHTML = '🔐 원격 DM 인증 필요 · <button style="padding:2px 8px;border:1px solid #fca5a5;border-radius:6px;background:#fff;color:#991b1b;font-weight:700;cursor:pointer;font-size:11.5px;" onclick="promptAndRefreshDmKey(\'' + esc(chId) + '\',\'' + esc(epId) + '\')">🔑 패스코드 입력</button>';
+          return;
+        }
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
         const pcBadge = data.worker_online ? '🟢 PC 자동워커 연결됨' : '⚪ PC 워커 오프라인 (PC 켜면 자동 처리)';
@@ -1209,22 +1272,18 @@
       btn.disabled = true;
       btn.innerText = '⏳ ' + engineName + ' 요청 전송 중...';
       try {
-        const res = await fetch(DM_API_URL + '?key=' + encodeURIComponent(getDmApiKey(true)), {
-          method: 'POST',
-          headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
-          body: JSON.stringify({
-            action: 'enqueue',
-            channel_id: chId,
-            channel_name: ch.name || chId,
-            episode_id: epId,
-            episode_title: ep.episode_title || epId,
-            product_number: prodNum,
-            product_name: prodName,
-            include_feed: incFeed,
-            include_story: incStory,
-            include_tiktok: incTiktok
-          })
-        });
+        const res = await dmApiFetch('POST', {
+          action: 'enqueue',
+          channel_id: chId,
+          channel_name: ch.name || chId,
+          episode_id: epId,
+          episode_title: ep.episode_title || epId,
+          product_number: prodNum,
+          product_name: prodName,
+          include_feed: incFeed,
+          include_story: incStory,
+          include_tiktok: incTiktok
+        }, true);
         const data = await res.json();
         if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
         showToast(engineName + ' 자동 DM 발행 요청 완료!');
