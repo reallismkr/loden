@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 23:55 (파타야)",
+  "updated_at": "2026-12-11 23:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6095,18 +6095,7 @@
           "publish_status": "published"
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP132_G_유식키188성장비결_261211",
-          "ep_num": 132,
-          "track": "shorts"
-        },
-        {
-          "draft_name": "EP133_G_이현중키성장식단_261211",
-          "ep_num": 133,
-          "track": "shorts"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "06_beastmode",
