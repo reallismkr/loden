@@ -1403,5 +1403,7 @@ window.ONECLIP_LOCALES["pt"] = {
   "✓ 완료 · 0.9s": "✓ Pronto · 0.9s",
   "✓ 완료 · 1.4s": "✓ Pronto · 1.4s",
   "📦 여러 URL을 한 번에 붙여넣으면 백그라운드에서 순차 고속 저장되며, 실패 시 자동 대기 후 이어받기를 실행합니다.": "📦 Cole várias URLs de uma vez para salvar em segundo plano com retomada automática.",
-  "✨ 영구 이월": "✨ Acumulável"
+  "✨ 영구 이월": "✨ Acumulável",
+  "AI 자막 지우기": "Removedor IA",
+  "월 30분": "30m/mês"
 };

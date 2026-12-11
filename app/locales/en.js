@@ -1403,5 +1403,7 @@ window.ONECLIP_LOCALES["en"] = {
   "✓ 완료 · 0.9s": "✓ Done · 0.9s",
   "✓ 완료 · 1.4s": "✓ Done · 1.4s",
   "📦 여러 URL을 한 번에 붙여넣으면 백그라운드에서 순차 고속 저장되며, 실패 시 자동 대기 후 이어받기를 실행합니다.": "📦 Paste multiple URLs at once for sequential high-speed background saving with automatic retry & resume.",
-  "✨ 영구 이월": "✨ Rolls Over"
+  "✨ 영구 이월": "✨ Rolls Over",
+  "AI 자막 지우기": "AI Subtitle Eraser",
+  "월 30분": "30m/mo"
 };
