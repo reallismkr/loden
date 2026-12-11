@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 23:35 KST",
+  "updated_at": "2026-12-11 23:49 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -109,7 +109,20 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-13",
+            "date_label": "2026-12-13(일)",
+            "time_pattaya": "오후 6시 (파타야)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -196,7 +209,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "",
-          "yt_views": 454
+          "yt_views": 1146
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -293,7 +306,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 344772
+          "yt_views": 345572
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -386,7 +399,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 344772
+          "yt_views": 345572
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -488,7 +501,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 22304
+          "yt_views": 22386
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -591,6 +604,240 @@
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
           "yt_views": 16766
+        }
+      ],
+      "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "美만 만든다던 괴물 전자전기, 한국이 직접 개발하자 전세계가 경악한 진짜 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-12 00:26",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1146
+        },
+        {
+          "video_id": "",
+          "title": "“보잉도 3년 줄 서는데 한국은 5개월?” 사천 공장 26대 동시 조립 포착되자 에어버스 CEO 충격 실토! 비웃던 中 입 꾹 닫은 ‘1,100도 괴물 소재’",
+          "status": "published",
+          "published_at": "2026-12-09 19:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 18080
+        },
+        {
+          "video_id": "",
+          "title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
+          "status": "published",
+          "published_at": "2026-12-07 16:03",
+          "is_short": true,
+          "track": "shorts",
+          "views": 345572
+        },
+        {
+          "video_id": "",
+          "title": "“오직 美 그리고 韓” 마하 6 괴물엔진에 中 초비상사태!! 28조 핵잠까지 터지자 생방송 방송중단위기 EU 의원 “한국의 모든것을 우리는 보고 배워야한다”",
+          "status": "published",
+          "published_at": "2026-12-07 15:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 11829
+        },
+        {
+          "video_id": "",
+          "title": "美 “KF21 부품 못줘”, 韓 “오히려좋아” 120년 항공역사중 최초로 한국 선정 에中 ·日  “완전히 생각조차 못했다” 경악",
+          "status": "published",
+          "published_at": "2026-12-07 14:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 65818
+        },
+        {
+          "video_id": "",
+          "title": "중동, 천궁 또 실전 대박… “세계최고” 대놓고 극찬하자 사우디가 한국에 매달린 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-04 19:39",
+          "is_short": true,
+          "track": "shorts",
+          "views": 22386
+        },
+        {
+          "video_id": "",
+          "title": "외신 '마하 15, TNT 2.4톤' 경악…한국 극초음속 미사일이 현무-5 결합하면 벌어지는 일ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-03 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 16766
+        },
+        {
+          "video_id": "",
+          "title": "겨우 1톤짜리 극초음속이라 무시했다가 북·중·러 초비상 걸린 이유",
+          "status": "published",
+          "published_at": "2026-12-02 19:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 14081
+        },
+        {
+          "video_id": "",
+          "title": "미국 \"이건 포기..\" 한국 \"개발 쉽던데?\" K9 괴물 신기술에 전세계 발칵ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-01 22:01",
+          "is_short": true,
+          "track": "shorts",
+          "views": 8909
+        },
+        {
+          "video_id": "",
+          "title": "“한국이 마하 6 벽을 뚫었습니다” 발칵, 中 공영방송 비판 36일만에 韓 충격발표하자 전세계 외신 ‘오직 美 그리고 韓’ 유일 괴물엔진 탄생",
+          "status": "published",
+          "published_at": "2026-12-01 14:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 82883
+        },
+        {
+          "video_id": "",
+          "title": "중국 실컷 비웃더니…한국 마하 10 괴물 엔진에 초비상ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-11-29 00:25",
+          "is_short": true,
+          "track": "shorts",
+          "views": 57797
+        },
+        {
+          "video_id": "",
+          "title": "中 \"전차 회사라며!\" 현대로템 마하6 비밀시설 공개에 전세계 경악한 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-11-28 08:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 120271
+        },
+        {
+          "video_id": "",
+          "title": "미국은 9년걸릴 AI 군함을 한국에 맡겼더니 생기는일ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-11-27 21:43",
+          "is_short": true,
+          "track": "shorts",
+          "views": 10294
+        },
+        {
+          "video_id": "",
+          "title": "아폴로 13호 폭발 직후 조종사들을 살려낸 의문의 '물건'",
+          "status": "published",
+          "published_at": "2026-11-27 13:19",
+          "is_short": true,
+          "track": "shorts",
+          "views": 3723
+        },
+        {
+          "video_id": "",
+          "title": "\"딱 1년만에\" 정신나간 한국 조선사가 AI 괴물 무인함 만들자 美이 경악한 진짜이유",
+          "status": "published",
+          "published_at": "2026-11-27 08:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 17318
+        },
+        {
+          "video_id": "",
+          "title": "독일 도면 '빌려'봤던 한국이 각잡고 국산화하면 생기는 정신나간 일;",
+          "status": "published",
+          "published_at": "2026-11-26 20:46",
+          "is_short": true,
+          "track": "shorts",
+          "views": 40056
+        },
+        {
+          "video_id": "",
+          "title": "“한국 핵잠수함 막아라” 中 생방송 폭발   IAEA 사상 첫 ‘만족’에 중국만 역관광 ‘28조 9천억’ 8,999톤에 美 마저 당혹",
+          "status": "published",
+          "published_at": "2026-11-26 12:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 74299
+        },
+        {
+          "video_id": "",
+          "title": "군인 총 뜯던 군용 칼이 지갑속 카드로 바뀐 충격 이유",
+          "status": "published",
+          "published_at": "2026-11-26 12:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2915
+        },
+        {
+          "video_id": "",
+          "title": "도면 '빌려준' 독일도 당황하게 만든 정신나간 한국 기갑부대 근황;",
+          "status": "published",
+          "published_at": "2026-11-26 08:37",
+          "is_short": true,
+          "track": "shorts",
+          "views": 11406
+        },
+        {
+          "video_id": "",
+          "title": "2차 세계대전 美 B-17 폭격기에서 쓰던 물통에 전세계 난리난 이유",
+          "status": "published",
+          "published_at": "2026-11-25 05:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 6453
+        },
+        {
+          "video_id": "",
+          "title": "中 \"그래봤자 한국산 핵잠\" 무시하더니, 괴물스펙 공개에 중국 역풍맞은 이유",
+          "status": "published",
+          "published_at": "2026-11-24 20:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 210479
+        },
+        {
+          "video_id": "",
+          "title": "한국 핵잠수함에 기겁한 中, IAEA \"제발..막아줘\" 했다가 오히려 역관광;",
+          "status": "published",
+          "published_at": "2026-11-24 00:55",
+          "is_short": true,
+          "track": "shorts",
+          "views": 39580
+        },
+        {
+          "video_id": "",
+          "title": "미군 핵미사일을 닦던 기름이 지금은 집집마다 들어온 이유",
+          "status": "published",
+          "published_at": "2026-11-23 12:37",
+          "is_short": true,
+          "track": "shorts",
+          "views": 5393
+        },
+        {
+          "video_id": "",
+          "title": "美 “엔진 부품 못준다” KF21 초비상(?)인데, 오히려 한국 기술진 웃고있는 충격 이유! 韓 엔진업체가 ‘120년 항공역사상 처음’으로 성공해내자 中 혼절한 이유",
+          "status": "published",
+          "published_at": "2026-11-22 21:35",
+          "is_short": false,
+          "track": "longform",
+          "views": 226301
+        },
+        {
+          "video_id": "",
+          "title": "美 “KF-21 엔진 부품 한국에는 안줘” 사상초유의 사태에 한국이 선보인 “신의한수”",
+          "status": "published",
+          "published_at": "2026-11-20 20:28",
+          "is_short": true,
+          "track": "shorts",
+          "views": 35556
+        }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "LF04_K9_탄도수정신관_슈퍼포탄",
+          "ep_num": 4,
+          "track": "longform"
         }
       ]
     },
@@ -1654,7 +1901,172 @@
           "yt_video_id": "",
           "yt_views": 1052
         }
-      ]
+      ],
+      "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리",
+          "status": "published",
+          "published_at": "2026-12-11 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1059
+        },
+        {
+          "video_id": "",
+          "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
+          "status": "scheduled",
+          "published_at": "2026-12-15 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "철벽 없이 '물'로 바닷속 130m에 기름 900만 배럴 가둔 한국 공법",
+          "status": "published",
+          "published_at": "2026-12-10 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2018
+        },
+        {
+          "video_id": "",
+          "title": "논밭에 여의도 5배 세계최고 기지를 세운 한국",
+          "status": "scheduled",
+          "published_at": "2026-12-13 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "프랑스는 17년에 1기, 한국이 3년만에 끝냈던 이유",
+          "status": "published",
+          "published_at": "2026-12-08 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1052
+        },
+        {
+          "video_id": "",
+          "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
+          "status": "scheduled",
+          "published_at": "2026-12-14 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "일본 공항 11m 가라앉는데 인천공항만 멀쩡한 이유",
+          "status": "published",
+          "published_at": "2026-12-06 06:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 9032
+        },
+        {
+          "video_id": "",
+          "title": "1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국",
+          "status": "scheduled",
+          "published_at": "2026-12-12 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "프랑스 거장도 도면 못 그린 건물, 한국이 지은 방법",
+          "status": "published",
+          "published_at": "2026-12-04 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 3057
+        },
+        {
+          "video_id": "",
+          "title": "산속 610m에 강철 빌딩 15채를 숨긴 이유",
+          "status": "published",
+          "published_at": "2026-11-28 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 3977
+        },
+        {
+          "video_id": "",
+          "title": "한국이 하필 7.5 지진대에 해저도로를 뚫은 이유",
+          "status": "published",
+          "published_at": "2026-11-27 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2523
+        },
+        {
+          "video_id": "",
+          "title": "50도 사막에 콘크리트를 얼려서 건물 올린 정신나간 한국",
+          "status": "published",
+          "published_at": "2026-11-26 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 7740
+        },
+        {
+          "video_id": "",
+          "title": "미국·유럽이 망한다던 1조 공사를 한국이 해낸 이유",
+          "status": "published",
+          "published_at": "2026-11-24 18:51",
+          "is_short": true,
+          "track": "shorts",
+          "views": 4517
+        },
+        {
+          "video_id": "",
+          "title": "일본과 같이 건설했지만, 한국이 더 빨리 완공했던 이유",
+          "status": "published",
+          "published_at": "2026-11-23 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 42237
+        },
+        {
+          "video_id": "",
+          "title": "한국이 180m 터널 18개를 바다에 빠뜨린 이유",
+          "status": "published",
+          "published_at": "2026-11-21 12:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1594
+        },
+        {
+          "video_id": "",
+          "title": "한국이 사하라 사막 밑에 거대한 강을 만든 이유",
+          "status": "published",
+          "published_at": "2026-11-19 12:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2032
+        },
+        {
+          "video_id": "",
+          "title": "한국이 초고층 빌딩 첨탑을 안에서 뽑아 올린 이유",
+          "status": "published",
+          "published_at": "2026-11-18 12:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2500
+        },
+        {
+          "video_id": "",
+          "title": "한국이 기둥 없이 2km 바다를 다리로 이은 이유",
+          "status": "published",
+          "published_at": "2026-11-16 20:39",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2482
+        }
+      ],
+      "capcut_queue": []
     },
     {
       "id": "03_danmen_jp",
@@ -2249,7 +2661,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 19:00",
           "yt_video_id": "",
-          "yt_views": 767
+          "yt_views": 888
         },
         {
           "schema_version": "1.0",
@@ -2694,7 +3106,73 @@
           "yt_video_id": "",
           "yt_views": 1434
         }
-      ]
+      ],
+      "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "数万トンの高層ビルを、なぜ柔らかいゴムの上に乗せるのか",
+          "status": "published",
+          "published_at": "2026-12-11 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 888
+        },
+        {
+          "video_id": "",
+          "title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
+          "status": "scheduled",
+          "published_at": "2026-12-15 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "釘ゼロで、2本の木を何百年も外れなくする日本の最強木組み「金輪継ぎ」",
+          "status": "scheduled",
+          "published_at": "2026-12-13 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "エアコンも扇風機もないのに、真夏の京都で家に風を生んだ「2つの穴」の正体",
+          "status": "published",
+          "published_at": "2026-12-09 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 171
+        },
+        {
+          "video_id": "",
+          "title": "新幹線のトンネル入口にある「穴だらけの箱」が防いでいる“爆発”の正体",
+          "status": "published",
+          "published_at": "2026-12-07 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1448
+        },
+        {
+          "video_id": "",
+          "title": "東京の地下50mに隠された、500トンの柱59本「地下神殿」の正体",
+          "status": "published",
+          "published_at": "2026-12-05 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1370
+        },
+        {
+          "video_id": "",
+          "title": "1,300年間、大地震で一度も倒れていない木造の塔の秘密",
+          "status": "published",
+          "published_at": "2026-12-03 21:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1434
+        }
+      ],
+      "capcut_queue": []
     },
     {
       "id": "04_why_engineers",
@@ -3553,7 +4031,82 @@
           "yt_video_id": "",
           "yt_views": 404
         }
-      ]
+      ],
+      "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever",
+          "status": "published",
+          "published_at": "2026-12-11 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 62
+        },
+        {
+          "video_id": "",
+          "title": "Why This 550-Foot New York Skyscraper Has ZERO Windows",
+          "status": "scheduled",
+          "published_at": "2026-12-13 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "Why Engineers Sit Entire Skyscrapers on Giant Rubber Pads",
+          "status": "published",
+          "published_at": "2026-12-10 10:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 53
+        },
+        {
+          "video_id": "",
+          "title": "How the Burj Khalifa Confuses the Wind at 2,700 Feet",
+          "status": "scheduled",
+          "published_at": "2026-12-14 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "How This London Skyscraper Accidentally Melted a Parked Jaguar",
+          "status": "published",
+          "published_at": "2026-12-08 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 33
+        },
+        {
+          "video_id": "",
+          "title": "Why 2,000-Year-Old Roman Concrete Outlasts Modern Concrete",
+          "status": "scheduled",
+          "published_at": "2026-12-12 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "How Engineers Pour Concrete Underwater Without It Washing Away",
+          "status": "published",
+          "published_at": "2026-12-05 23:37",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1273
+        },
+        {
+          "video_id": "",
+          "title": "Why Is There a 660-Ton Golden Ball Inside This Skyscraper?",
+          "status": "published",
+          "published_at": "2026-12-04 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 404
+        }
+      ],
+      "capcut_queue": []
     },
     {
       "id": "05_loden",
@@ -5541,6 +6094,18 @@
           },
           "publish_status": "published"
         }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "EP132_G_유식키188성장비결_261211",
+          "ep_num": 132,
+          "track": "shorts"
+        },
+        {
+          "draft_name": "EP133_G_이현중키성장식단_261211",
+          "ep_num": 133,
+          "track": "shorts"
+        }
       ]
     },
     {
@@ -6080,6 +6645,168 @@
           "yt_video_id": "",
           "yt_views": 3153
         }
+      ],
+      "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 #MP5 #기관단총",
+          "status": "published",
+          "published_at": "2026-12-11 20:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 12
+        },
+        {
+          "video_id": "",
+          "title": "히틀러가 가장 사랑했던 총 #MG42",
+          "status": "published",
+          "published_at": "2026-12-09 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1465
+        },
+        {
+          "video_id": "",
+          "title": "여자들이 보면 좋아 죽는다는 1초 7발 괴물 샷건 #베넬리M4 #샷건",
+          "status": "published",
+          "published_at": "2026-12-08 20:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1816
+        },
+        {
+          "video_id": "",
+          "title": "1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물 #CIWS #CRAM",
+          "status": "published",
+          "published_at": "2026-12-06 20:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2017
+        },
+        {
+          "video_id": "",
+          "title": "웬만한 여성은 반동 때문에 제대로 쏘지도 못하는 50구경 괴물 권총 #데저트이글 #50구경",
+          "status": "published",
+          "published_at": "2026-12-04 20:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 3153
+        },
+        {
+          "video_id": "",
+          "title": "굵직한 수류탄을 분당 350발을 쑤셔박는 괴물 #MK19",
+          "status": "published",
+          "published_at": "2026-12-01 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1891
+        },
+        {
+          "video_id": "",
+          "title": "100년째 묵직하게 박아주는 대물 #M2",
+          "status": "published",
+          "published_at": "2026-11-28 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 17716
+        },
+        {
+          "video_id": "",
+          "title": "반동을 통째로 삼켜버리는 상남자 연사 샷건 #AA12",
+          "status": "published",
+          "published_at": "2026-09-27 20:18",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1481
+        },
+        {
+          "video_id": "",
+          "title": "지구상에서 가장 발기력 좋은 총 #M134 미니건",
+          "status": "published",
+          "published_at": "2026-07-02 18:54",
+          "is_short": true,
+          "track": "shorts",
+          "views": 472193
+        },
+        {
+          "video_id": "",
+          "title": "미 육군이 가장 사랑하는 #m240",
+          "status": "published",
+          "published_at": "2026-06-18 14:15",
+          "is_short": true,
+          "track": "shorts",
+          "views": 586551
+        },
+        {
+          "video_id": "",
+          "title": "미 특수부대의 입벌어지는 대물 저격총 #M107",
+          "status": "published",
+          "published_at": "2026-06-17 18:56",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1923079
+        },
+        {
+          "video_id": "",
+          "title": "달리는 잠수함 뚜껑을 맨손으로 딴 미 특수부대",
+          "status": "published",
+          "published_at": "2026-06-16 21:29",
+          "is_short": true,
+          "track": "shorts",
+          "views": 3761
+        },
+        {
+          "video_id": "",
+          "title": "마약선 보면 돌변하는 미 해안경비대",
+          "status": "published",
+          "published_at": "2026-06-15 14:37",
+          "is_short": true,
+          "track": "shorts",
+          "views": 3023
+        },
+        {
+          "video_id": "",
+          "title": "실수하면 0.1초 만에 증발하는 미군 최강 보직 #EOD",
+          "status": "published",
+          "published_at": "2026-06-14 17:50",
+          "is_short": true,
+          "track": "shorts",
+          "views": 4331
+        },
+        {
+          "video_id": "",
+          "title": "집채만한 파도에 헬기에서 뛰어내리는 미군 #구조대",
+          "status": "published",
+          "published_at": "2026-06-14 17:13",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2326
+        },
+        {
+          "video_id": "",
+          "title": "발사순간 홍콩가버리는 #소총 #XM7",
+          "status": "published",
+          "published_at": "2026-06-13 21:54",
+          "is_short": true,
+          "track": "shorts",
+          "views": 145531
+        },
+        {
+          "video_id": "",
+          "title": "물속에 쳐박아도 바로 갈겨버리는 괴물 무기 #ACV",
+          "status": "published",
+          "published_at": "2026-06-13 10:42",
+          "is_short": true,
+          "track": "shorts",
+          "views": 4751
+        }
+      ],
+      "capcut_queue": [
+        {
+          "draft_name": "EP08_BM_08_A_10_썬더볼트_GAU_8_30mm",
+          "ep_num": 8,
+          "track": "shorts"
+        }
       ]
     },
     {
@@ -6295,7 +7022,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 40
+          "yt_views": 76
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -6794,7 +7521,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "",
-          "yt_views": 1234
+          "yt_views": 1236
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -6992,7 +7719,74 @@
           "yt_video_id": "",
           "yt_views": 7267
         }
-      ]
+      ],
+      "ct_schedule": [
+        {
+          "video_id": "",
+          "title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
+          "status": "published",
+          "published_at": "2026-12-11 22:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 76
+        },
+        {
+          "video_id": "",
+          "title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH",
+          "status": "scheduled",
+          "published_at": "2026-12-13 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
+          "title": "Why the U.S. President's Car Doors Are 8 Inches Thick",
+          "status": "published",
+          "published_at": "2026-12-10 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1179
+        },
+        {
+          "video_id": "",
+          "title": "Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs",
+          "status": "scheduled",
+          "published_at": "2026-12-12 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1
+        },
+        {
+          "video_id": "",
+          "title": "Why an F-35 Jet Engine Doesn't Melt at 3,600°F",
+          "status": "published",
+          "published_at": "2026-12-08 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1236
+        },
+        {
+          "video_id": "",
+          "title": "Why Fighter Pilots Shrink 2 Inches When They Eject",
+          "status": "published",
+          "published_at": "2026-12-06 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1297
+        },
+        {
+          "video_id": "",
+          "title": "Why the U.S. Navy Hides Submarine Propellers Under Black Tarps",
+          "status": "published",
+          "published_at": "2026-12-05 22:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 7267
+        }
+      ],
+      "capcut_queue": []
     }
-  ]
+  ],
+  "ct_synced_at": "2026-12-12 01:49:48 KST"
 }
