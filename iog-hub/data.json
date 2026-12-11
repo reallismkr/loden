@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-11 18:32 KST",
+  "updated_at": "2026-12-11 18:34 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1385,6 +1385,7 @@
           "episode_id": "EP09_Kamaishi_Tsunami_Breakwater",
           "episode_title": "EP09 — 카마이시 만구 쓰나미 방파제 수심 63m · 16,000t 사다리꼴 케이슨 · 수심 19m 잠제와 2018 복부공",
           "updated_at": "2026-12-11",
+          "folder_url": "https://drive.google.com/drive/folders/1AThzUm4TlkMxKCnmQS3CP4V3HzYBnD7u",
           "schedule_note": "[2026-12-18(금)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 32.5초 (월류 폭포 수류 배후 세굴 & 거대 방파제 활락 단면)",
           "thumbnail_guide": [
             {
@@ -1401,6 +1402,14 @@
               "rank": "3순위",
               "time": "19.0초",
               "reason": "수심 63m 해저 사석 마운드 위 16,000톤 사다리꼴 케이슨을 청록 레이저로 절개해 내부 3×3 격자 모래·자갈 충진 구조가 드러나는 X-Ray 컷"
+            }
+          ],
+          "videos": [
+            {
+              "name": "EP09_JP_Kamaishi_Breakwater_720p.mp4",
+              "sizeMB": 70.71,
+              "viewUrl": "https://drive.google.com/file/d/1q13g4GWhl97raYsKsUjGtkYLqJQMnwmf/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1q13g4GWhl97raYsKsUjGtkYLqJQMnwmf&export=download&confirm=t"
             }
           ],
           "platforms": [
