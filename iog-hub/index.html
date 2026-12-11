@@ -1075,7 +1075,7 @@
       refreshDmStatus(ch.id, ep.episode_id);
     }
 
-    const DM_API_URL = 'https://iog-upload-hub.netlify.app/.netlify/functions/dm-queue';
+    const DM_API_URL = 'https://iog-dm-queue.iog-dm-translator-api.workers.dev';
     function getDmApiKey(promptIfMissing) {
       let k = '';
       try { k = (localStorage.getItem('iog_dm_api_key') || '').trim(); } catch (_) {}
