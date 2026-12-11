@@ -17,16 +17,16 @@
   const KO_RE = /[가-힣₩]/;
   const ATTRS = ["placeholder", "title", "aria-label", "alt"];
 
-  // Localized SaaS pricing map (keeps ~21% savings ratio on 500-pack across all 9 locales)
+  // Localized SaaS pricing map (synced with PortOne V2 catalog: $10.90 / $6.90 / $27.90)
   const PRICE_MAP = {
-    en:      { "₩0": "$0",      "₩14,900": "$9.99",    "₩9,900": "$6.99",    "₩39,000": "$27.49" },
+    en:      { "₩0": "$0",      "₩14,900": "$10.90",   "₩9,900": "$6.90",    "₩39,000": "$27.90" },
     ja:      { "₩0": "¥0",      "₩14,900": "¥1,580",   "₩9,900": "¥1,080",   "₩39,000": "¥4,280" },
-    es:      { "₩0": "$0",      "₩14,900": "$9.99",    "₩9,900": "$6.99",    "₩39,000": "$27.49" },
+    es:      { "₩0": "$0",      "₩14,900": "$10.90",   "₩9,900": "$6.90",    "₩39,000": "$27.90" },
     "zh-TW": { "₩0": "NT$0",    "₩14,900": "NT$349",   "₩9,900": "NT$229",   "₩39,000": "NT$899" },
     pt:      { "₩0": "R$ 0",    "₩14,900": "R$ 49,90", "₩9,900": "R$ 34,90", "₩39,000": "R$ 137,90" },
     de:      { "₩0": "0 €",     "₩14,900": "9,99 €",   "₩9,900": "6,99 €",   "₩39,000": "27,49 €" },
     th:      { "₩0": "฿0",      "₩14,900": "฿349",     "₩9,900": "฿249",     "₩39,000": "฿980" },
-    ar:      { "₩0": "$0",      "₩14,900": "$9.99",    "₩9,900": "$6.99",    "₩39,000": "$27.49" },
+    ar:      { "₩0": "$0",      "₩14,900": "$10.90",   "₩9,900": "$6.90",    "₩39,000": "$27.90" },
   };
 
   // Dynamic template translations for guide.html search status
@@ -135,6 +135,22 @@
         const em = key.match(SEARCH_PATTERNS.empty.re);
         if (em && SEARCH_PATTERNS.empty.tpl[lang]) {
           translated = SEARCH_PATTERNS.empty.tpl[lang].replace("{q}", em[1]);
+        }
+      }
+      // Dynamic balance / expiry patterns (login.html)
+      if (!translated) {
+        let m;
+        if ((m = key.match(/^(\d+)분\s+(\d+)초$/))) {
+          translated = lang === "ja" ? `${m[1]}分${m[2]}秒` : `${m[1]}m ${m[2]}s`;
+        } else if ((m = key.match(/^(\d+)분$/))) {
+          translated = lang === "ja" ? `${m[1]}分` : `${m[1]} min`;
+        } else if ((m = key.match(/^(\d+)초$/))) {
+          translated = lang === "ja" ? `${m[1]}秒` : `${m[1]}s`;
+        } else if ((m = key.match(/^(\d+)회$/))) {
+          translated = lang === "ja" ? `${m[1]}回` : (lang === "es" ? `${m[1]} usos` : `${m[1]} left`);
+        } else if ((m = key.match(/^★ Creator PRO \(~([^)]+)\)$/))) {
+          translated = lang === "ja" ? `★ Creator PRO (〜${m[1]})`
+            : (lang === "es" ? `★ Creator PRO (hasta ${m[1]})` : `★ Creator PRO (until ${m[1]})`);
         }
       }
     }
