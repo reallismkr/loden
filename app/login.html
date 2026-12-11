@@ -492,7 +492,7 @@
             <div>⚡ <strong>차감 기준:</strong> Fast 1× · 고화질(HQ) 2× (초 단위)</div>
             <div style="margin-top:3px;">ℹ️ 무료 30초 체험 후 결제 · 디지털 크레딧 사용 개시 후 환불 불가(미사용 7일 전액 환불) · <a href="./terms.html">이용약관·환불정책</a></div>
           </div>
-          <button id="btnBuyPro" class="btn-pro" type="button">★ Creator PRO 시작하기 · ₩14,900/월</button>
+          <button id="btnBuyPro" class="btn-pro" type="button">★ Creator PRO 30일 패스 · ₩14,900</button>
           <div class="pack-btns">
             <button id="btnBuyPack25" class="btn-pack" type="button">⚡ 25분 팩<br /><small style="color:var(--accent);">₩9,900</small></button>
             <button id="btnBuyPack125" class="btn-pack" type="button">💎 125분 팩<br /><small style="color:var(--accent);">₩39,000</small></button>
@@ -651,12 +651,12 @@
           <div class="plan-box pro">
             <div class="plan-hdr">
               <strong>Creator PRO</strong>
-              <span class="plan-price-tag">★ ₩14,900/월</span>
+              <span class="plan-price-tag">★ ₩14,900 / 30일 패스</span>
             </div>
             <ul class="plan-ul">
               <li><span><strong>4K·8K 초고화질 저장</strong> <span class="nowrap-keep">무제한</span></span></li>
               <li><span><strong>URL·채널 일괄 저장</strong> <span class="nowrap-keep">무제한</span></span></li>
-              <li><span class="pro-one-line"><strong>AI 자막 지우기</strong> 월 30분 <span class="rollover-pill">✨ 영구 이월</span></span></li>
+              <li><span class="pro-one-line"><strong>AI 자막 지우기</strong> 30분 지급 <span class="rollover-pill">✨ 영구 이월</span></span></li>
               <li><span><strong>1프레임 정밀 컷분할</strong> <span class="nowrap-keep">무제한</span></span></li>
               <li><span><strong>AI 3초 훅·대본</strong> <span class="nowrap-keep">무제한</span></span></li>
             </ul>
@@ -667,7 +667,7 @@
       <div class="pack-strip">
         <div>
           <strong>⚡ 평생 보관 충전팩 (25분 ₩9,900 / 125분 ₩39,000)</strong><br />
-          <span>구독 없이 필요할 때만 충전 · 구독 해지해도 유효기간 없이 평생 보관</span>
+          <span>패스 없이 필요할 때만 충전 · 30일 패스 만료 후에도 유효기간 없이 평생 보관</span>
         </div>
         <span class="pack-badge">영구 보관</span>
       </div>
@@ -762,14 +762,35 @@
         return r > 0 ? (m + "분 " + r + "초") : (m + "분");
       }
 
-      function syncExtensionAuth(session, profile) {
+      function getEffectivePlan(profile) {
+        const expiresRaw = profile?.pro_expires_at || profile?.current_period_end || null;
+        const expiresMs = expiresRaw ? Date.parse(expiresRaw) : NaN;
+        const isActivePro = profile?.plan === "pro" && Number.isFinite(expiresMs) && expiresMs > Date.now();
+        return {
+          effectivePlan: isActivePro ? "pro" : "free",
+          expiresRaw,
+          expiresMs,
+        };
+      }
+
+      function formatExpiryDate(ms) {
+        if (!Number.isFinite(ms)) return "";
+        const d = new Date(ms);
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, "0");
+        const day = String(d.getDate()).padStart(2, "0");
+        return `${y}.${m}.${day}`;
+      }
+
+      function syncExtensionAuth(session, profile, effectivePlan, expiresRaw) {
         // Minimize token exposure: short-lived access_token + expires_at only (no long-lived refresh_token)
         const payload = {
           access_token: session?.access_token || "",
           expires_at: Number(session?.expires_at || 0),
           user_id: session?.user?.id || "",
           email: session?.user?.email || "",
-          oc_plan: profile?.plan || "free",
+          oc_plan: effectivePlan || "free",
+          pro_expires_at: expiresRaw || null,
           wm_seconds_left: Number(profile?.wm_seconds_left ?? 30),
           script_credits_left: Number(profile?.script_credits_left ?? 3),
           updated_at: Date.now()
@@ -806,18 +827,22 @@
         dashView.style.display = "block";
         userEmailLabel.textContent = session?.user?.email || "creator@tolog.kr";
 
-        let profile = { plan: "free", wm_seconds_left: 30, script_credits_left: 3, subscription_status: "none" };
+        let profile = { plan: "free", wm_seconds_left: 30, script_credits_left: 3, subscription_status: "none", pro_expires_at: null, current_period_end: null };
         if (sb && session?.user?.id) {
           const { data } = await sb
             .from("profiles")
-            .select("plan, wm_seconds_left, script_credits_left, subscription_status, current_period_end")
+            .select("plan, wm_seconds_left, script_credits_left, subscription_status, current_period_end, pro_expires_at")
             .eq("id", session.user.id)
             .maybeSingle();
           if (data) profile = data;
         }
 
-        const isPro = profile.plan === "pro";
-        planBadge.textContent = isPro ? "★ Creator PRO" : "Free (무료)";
+        const { effectivePlan, expiresRaw, expiresMs } = getEffectivePlan(profile);
+        const isPro = effectivePlan === "pro";
+        const expStr = isPro ? formatExpiryDate(expiresMs) : "";
+        planBadge.textContent = isPro
+          ? (expStr ? ("★ Creator PRO (~" + expStr + ")") : "★ Creator PRO (30일 패스)")
+          : "Free (무료)";
         planBadge.className = "plan-pill" + (isPro ? " pro" : "");
         wmTimeLabel.textContent = formatSeconds(profile.wm_seconds_left);
         scriptCreditLabel.textContent = isPro ? "무제한 (PRO)" : (Number(profile.script_credits_left ?? 3) + "회");
@@ -825,7 +850,7 @@
           ? "✓ Creator PRO 이용 중 (30일 연장 · 추가 충전 가능)"
           : "★ Creator PRO 30일 패스 · ₩14,900";
 
-        syncExtensionAuth(session, profile);
+        syncExtensionAuth(session, profile, effectivePlan, expiresRaw);
         if (!skipRecover) recoverPendingOrders(session);
       }
 

@@ -1412,5 +1412,15 @@ window.ONECLIP_LOCALES["de"] = {
   "✨ 원본 픽셀 복원": "✨ Pixel-Rekonstruktion",
   "블러로 뭉개지 않고 앞뒤 프레임의 깨끗한 배경을 정밀 재구성해 울렁임 최소화": "Rekonstruiert saubere Hintergründe aus Nachbarframes statt zu verwischen – für minimale Artefakte.",
   "⚡ 원본 화질 보존": "⚡ Originalqualität",
-  "자막 외 배경 100% 무손실 유지 · 전용 클라우드 GPU로 Fast(1×)·HQ(2×) 고속 처리": "Hintergrund außerhalb des Textes bleibt 100 % verlustfrei · Schnelle Cloud-GPU-Verarbeitung in Fast (1×) & HQ (2×)."
+  "자막 외 배경 100% 무손실 유지 · 전용 클라우드 GPU로 Fast(1×)·HQ(2×) 고속 처리": "Hintergrund außerhalb des Textes bleibt 100 % verlustfrei · Schnelle Cloud-GPU-Verarbeitung in Fast (1×) & HQ (2×).",
+  "/ 30일 패스 (단건)": "/ 30-Tage-Pass (Einmalzahlung)",
+  "4K·8K 초고화질 무제한 · 재생목록/채널 무제한 일괄 저장 · AI 자막·오버레이 클린업 30분 포함 30일 단건 패스(자동결제 없음).": "Unbegrenztes 4K/8K, Playlist/Kanal-Stapeldownload & 30 Min. KI-Bereinigung — 30-Tage-Einmalpass (kein Abo).",
+  "(30일 패스 단건 지급 · 일반 Fast 1× · 고화질 HQ 2× 차감 · 미사용 영구 이월)": "(30-Tage-Einmalpass · Fast 1× · HQ 2× · ungenutzte Zeit verfällt nie)",
+  "자동결제 없는 30일 단건 패스 · 미사용 시간 영구 이월": "30-Tage-Einmalpass ohne automatische Verlängerung · Zeit verfällt nie",
+  "패스 없이 필요할 때만 — 평생 보관 AI 시간 충전팩": "Ohne Pass — Lebenslange KI-Minutenpakete",
+  "✓ 30일 패스 만료 후에도 유효기간 없이 평생 영구 보관": "✓ Verfällt nie — auch nach Ablauf des 30-Tage-Passes",
+  "★ ₩14,900 / 30일 패스": "★ $10.90 / 30-Tage-Pass",
+  "30분 지급": "30 Min.",
+  "패스 없이 필요할 때만 충전 · 30일 패스 만료 후에도 유효기간 없이 평생 보관": "Nur bei Bedarf aufladen · Verfällt auch nach dem 30-Tage-Pass nie",
+  "★ Creator PRO 30일 패스 · ₩14,900": "★ Creator PRO 30-Tage-Pass · $10.90"
 };
