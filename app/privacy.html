@@ -52,23 +52,29 @@
       <p><strong>OneClip Studio</strong> 크롬 확장 프로그램은 사용자의 브라우징 기록, 방문 사이트 목록, 타 사이트 쿠키, 개인 인증 정보를 무단 수집하거나 제3자에게 판매하지 않습니다.</p>
       <ol>
         <li>
-          <strong>100% 로컬 처리 (비로그인 기본 기능)</strong>
+          <strong>100% 로컬 기기 전용 저장 및 처리 (비로그인 기본 기능)</strong>
           <ul>
             <li>영역/원형 캡처, 스마트 멀티페이지 PDF 생성, 화면 녹화, 1클릭 요소 지우개, 팝업/쿠키 차단, 오프라인 QR 코드 생성, 로컬 미디어 저장은 모두 사용자 기기(브라우저 내부)에서 처리됩니다.</li>
-            <li>UI 테마, 언어, 패널 위치, 지우개 규칙, 메모·할 일, 알람 설정은 <code>chrome.storage.local</code>에만 저장됩니다.</li>
+            <li>UI 테마, 언어, 패널 위치, 지우개 규칙, 메모·할 일, 알람 설정과 함께 사용자가 재생한 페이지/영상 메타데이터를 보관하는 <strong>「조회한 영상 기록」(최대 120개)</strong>은 오직 사용자 기기의 <code>chrome.storage.local</code>에만 저장되며 외부 서버로 전송되지 않습니다. 사용자는 패널 내 원클릭 버튼으로 기록을 언제든 전체 삭제할 수 있습니다.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>원본 사이트 직접 요청 (사용자 명시 실행 시)</strong>
+          <ul>
+            <li>사용자가 특정 URL 또는 프로필 미디어 저장을 직접 클릭한 경우에 한해, 확장 프로그램이 사용자의 브라우저 세션(<code>credentials: "include"</code>)을 통해 Instagram 등 원본 웹사이트로 직접 미디어 정보를 조회합니다. 이 과정은 운영자 서버를 전혀 경유하지 않으며 쿠키나 인증 정보가 운영자에게 전송되지 않습니다.</li>
           </ul>
         </li>
         <li>
           <strong>선택형 계정 로그인 (Supabase Auth)</strong>
           <ul>
-            <li>사용자가 선택적으로 공식 웹사이트(<a class="lnk" href="https://tolog.kr/app/login.html">https://tolog.kr/app/login.html</a>)에서 Google 로그인 또는 이메일 OTP로 로그인하는 경우, 계정 식별 및 플랜·크레딧 조회를 위해 이메일 주소와 인증 세션 토큰만 처리됩니다.</li>
+            <li>사용자가 선택적으로 공식 웹사이트(<a class="lnk" href="https://tolog.kr/app/login.html">https://tolog.kr/app/login.html</a>)에서 Google 로그인 또는 이메일 OTP로 로그인하는 경우, 계정 식별 및 플랜·크레딧 조회를 위해 이메일 주소와 단기 인증 액세스 토큰만 처리됩니다.</li>
           </ul>
         </li>
         <li>
-          <strong>선택형 클라우드 AI 자막·텍스트·오버레이 클린업 (Cloud GPU)</strong>
+          <strong>선택형 클라우드 AI 처리 (Modal 클라우드 서버)</strong>
           <ul>
-            <li>사용자가 직접 영상 파일 또는 미디어 URL을 지정하여 AI 클린업 작업을 실행한 경우에 한해 해당 파일이 암호화된 HTTPS 구간을 통해 GPU 서버로 전송됩니다.</li>
-            <li>처리된 결과 파일은 다운로드 완료 시 즉시 삭제 요청되며, 미삭제 시에도 완료 후 <strong>최대 1시간(3,600초) 이내 자동 영구 삭제</strong>됩니다. 업로드 파일은 AI 모델 학습에 절대 사용되지 않습니다.</li>
+            <li>사용자가 AI 자막·글자·워터마크 클린업 작업을 명시적으로 실행한 경우에 한해 해당 영상 파일 또는 미디어 URL이 암호화된 HTTPS 구간을 통해 <strong>Modal 클라우드 GPU 서버</strong>로 전송됩니다.</li>
+            <li>결과 파일은 다운로드 완료 시 즉시 삭제 요청(<code>DELETE</code>)되며, 미삭제 시에도 생성 후 <strong>1시간(3,600초) 경과 시 접근이 만료(<code>410 Gone</code>)되고 매시간 실행되는 자동 정리 작업에 의해 최대 2시간 이내 서버에서 물리적으로 영구 삭제</strong>됩니다. 업로드된 파일은 AI 모델 학습에 절대 사용되지 않습니다.</li>
           </ul>
         </li>
         <li>
@@ -120,23 +126,29 @@
         <p><strong>OneClip Studio</strong> does not collect, track, or sell your browsing history, visited URLs, third-party cookies, or personal credentials.</p>
         <ol>
           <li>
-            <strong>100% Local Processing (Core Features)</strong>
+            <strong>100% Local Device Storage &amp; Processing (Core Features)</strong>
             <ul>
               <li>Area/circle screenshots, smart multi-page PDF generation, screen recording, 1-click element zapping, popup/cookie banner blocking, offline QR code generation, and local media saving are processed entirely on your device.</li>
-              <li>Preferences (theme, language, panel layout, zapper rules, notes, timers) are stored exclusively in <code>chrome.storage.local</code>.</li>
+              <li>Preferences (theme, language, panel layout, zapper rules, notes, timers) as well as <strong>Viewed Video History</strong> (metadata for up to 120 played pages/videos, clearable in 1 click by the user) are stored exclusively in <code>chrome.storage.local</code> on your device and are never transmitted to external servers.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Direct Requests to Origin Websites (User-Initiated Only)</strong>
+            <ul>
+              <li>Only when you explicitly click to save a URL or profile media does the extension query the origin website (such as Instagram) directly from your browser using your existing browser session (<code>credentials: "include"</code>). These requests never pass through OneClip Studio operator servers, and cookies are never collected.</li>
             </ul>
           </li>
           <li>
             <strong>Optional Account Sign-In (Supabase Auth)</strong>
             <ul>
-              <li>If you optionally sign in at <a class="lnk" href="https://tolog.kr/app/login.html">https://tolog.kr/app/login.html</a> via Google OAuth or Email OTP, only your email address and authentication token are used to verify your subscription plan and credit balance.</li>
+              <li>If you optionally sign in at <a class="lnk" href="https://tolog.kr/app/login.html">https://tolog.kr/app/login.html</a> via Google OAuth or Email OTP, only your email address and short-lived authentication access token are used to verify your plan and credit balance.</li>
             </ul>
           </li>
           <li>
-            <strong>Optional Cloud AI Subtitle, Text &amp; Overlay Cleanup</strong>
+            <strong>Optional Cloud AI Processing (Modal Cloud Servers)</strong>
             <ul>
-              <li>Only when you explicitly submit a video clip for AI cleanup is the media transmitted over encrypted HTTPS to our serverless GPU worker.</li>
-              <li>Processed files are deleted immediately upon download completion or automatically purged within <strong>1 hour (3,600 seconds)</strong>. User files are never used for AI model training.</li>
+              <li>Only when you explicitly submit a video clip for AI subtitle, text, or watermark cleanup is the media transmitted over encrypted HTTPS to our serverless GPU worker hosted on <strong>Modal Cloud</strong>.</li>
+              <li>Processed files are requested for immediate deletion (<code>DELETE</code>) upon download completion; otherwise, access expires after <strong>1 hour (3,600 seconds, <code>410 Gone</code>)</strong> and expired job folders are physically purged by our hourly automated cleanup schedule within a <strong>maximum of 2 hours</strong>. User files are never used for AI model training.</li>
             </ul>
           </li>
           <li>
