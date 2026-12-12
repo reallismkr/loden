@@ -3,15 +3,10 @@
 
   const STORAGE_KEY = "oneclip_lang";
   const LANGS = [
-    { code: "ko",    label: "한국어",   short: "KO",   dir: "ltr" },
-    { code: "en",    label: "English",  short: "EN",   dir: "ltr" },
-    { code: "ja",    label: "日本語",   short: "JA",   dir: "ltr" },
-    { code: "es",    label: "Español",  short: "ES",   dir: "ltr" },
-    { code: "zh-TW", label: "繁體中文", short: "繁中", dir: "ltr" },
-    { code: "pt",    label: "Português",short: "PT",   dir: "ltr" },
-    { code: "de",    label: "Deutsch",  short: "DE",   dir: "ltr" },
-    { code: "th",    label: "ไทย",      short: "TH",   dir: "ltr" },
-    { code: "ar",    label: "العربية",  short: "AR",   dir: "rtl" },
+    { code: "ko", label: "한국어",  short: "KO", dir: "ltr" },
+    { code: "en", label: "English", short: "EN", dir: "ltr" },
+    { code: "ja", label: "日本語",  short: "JA", dir: "ltr" },
+    { code: "es", label: "Español", short: "ES", dir: "ltr" },
   ];
   const LANG_MAP = Object.fromEntries(LANGS.map((l) => [l.code, l]));
   const KO_RE = /[가-힣₩]/;
@@ -76,9 +71,6 @@
     if (!raw || typeof raw !== "string") return null;
     const tag = raw.trim().toLowerCase().replace(/_/g, "-");
     if (!tag) return null;
-    if (tag === "zh-tw" || tag === "zh-hk" || tag === "zh-mo" || tag.startsWith("zh-hant")) {
-      return "zh-TW";
-    }
     const base = tag.split("-")[0];
     if (LANG_MAP[base]) return base;
     return null;
