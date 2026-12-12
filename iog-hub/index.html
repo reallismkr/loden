@@ -755,7 +755,7 @@
       if (refreshBtn) refreshBtn.disabled = true;
       try {
         let liveHub = null;
-        if (forceLive) {
+        if (forceLive && !IS_MOBILE_UA) {
           statusEl.innerText = '유튜브 실시간 추적 중...';
           try {
             const ctrl = new AbortController();
@@ -1124,6 +1124,9 @@
 
     async function dmApiFetch(method, payload, promptIfMissing) {
       let key = await ensureDmApiKey(promptIfMissing, false);
+      if (promptIfMissing && !key) {
+        return new Response(JSON.stringify({ ok: false, error: '패스코드 입력이 취소되었습니다.' }), { status: 401, headers: { 'Content-Type': 'application/json' } });
+      }
       const doReq = async (k) => {
         const url = DM_API_URL + '?key=' + encodeURIComponent(k || '') + (method === 'GET' ? ('&t=' + Date.now()) : '');
         const opts = method === 'GET'
@@ -1138,10 +1141,10 @@
         if (bridgeKey && bridgeKey !== key) {
           res = await doReq(bridgeKey);
         }
-        // 2) If still 401, clear bad stored key and prompt once (when interactive)
+        // 2) If still 401, clear bad stored key (only prompt synchronously on desktop; mobile uses the 🔑 button)
         if (res.status === 401) {
           try { localStorage.removeItem('iog_dm_api_key'); } catch (_) {}
-          if (promptIfMissing) {
+          if (promptIfMissing && !IS_MOBILE_UA) {
             const newKey = await ensureDmApiKey(true, true);
             if (newKey) res = await doReq(newKey);
           }
@@ -1222,39 +1225,44 @@
     }
 
     async function refreshDmStatus(chId, epId) {
+      if (DM_POLL_TIMER) { clearTimeout(DM_POLL_TIMER); DM_POLL_TIMER = null; }
       const box = document.getElementById('dmStatusBox');
       if (!box) return;
       try {
         const res = await dmApiFetch('GET', null, false);
+        // Abort write if user switched to another episode while fetch was in-flight
+        if (selectedSlot && selectedSlot.mode === 'ep' && (selectedSlot.chId !== chId || selectedSlot.epId !== epId)) return;
+        const liveBox = document.getElementById('dmStatusBox');
+        if (!liveBox) return;
         if (res.status === 401) {
-          box.classList.remove('ok');
-          box.classList.add('err');
-          box.innerHTML = '🔐 원격 DM 인증 필요 · <button style="padding:2px 8px;border:1px solid #fca5a5;border-radius:6px;background:#fff;color:#991b1b;font-weight:700;cursor:pointer;font-size:11.5px;" onclick="promptAndRefreshDmKey(\'' + esc(chId) + '\',\'' + esc(epId) + '\')">🔑 패스코드 입력</button>';
+          liveBox.classList.remove('ok');
+          liveBox.classList.add('err');
+          liveBox.innerHTML = '🔐 원격 DM 인증 필요 · <button style="padding:2px 8px;border:1px solid #fca5a5;border-radius:6px;background:#fff;color:#991b1b;font-weight:700;cursor:pointer;font-size:11.5px;" onclick="promptAndRefreshDmKey(\'' + escJs(chId) + '\',\'' + escJs(epId) + '\')">🔑 패스코드 입력</button>';
           return;
         }
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
+        if (selectedSlot && selectedSlot.mode === 'ep' && (selectedSlot.chId !== chId || selectedSlot.epId !== epId)) return;
         const pcBadge = data.worker_online ? '🟢 PC 자동워커 연결됨' : '⚪ PC 워커 오프라인 (PC 켜면 자동 처리)';
         const latest = (data.jobs || []).find(j => j.channel_id === chId && j.episode_id === epId);
-        box.classList.remove('ok', 'err');
+        liveBox.classList.remove('ok', 'err');
         if (latest) {
           if (latest.status === 'done') {
-            box.classList.add('ok');
-            box.innerText = pcBadge + ' · ✅ ' + latest.message;
+            liveBox.classList.add('ok');
+            liveBox.innerText = pcBadge + ' · ✅ ' + latest.message;
           } else if (latest.status === 'failed') {
-            box.classList.add('err');
-            box.innerText = pcBadge + ' · ⚠️ ' + latest.message;
+            liveBox.classList.add('err');
+            liveBox.innerText = pcBadge + ' · ⚠️ ' + latest.message;
           } else {
-            box.innerText = pcBadge + ' · ⏳ ' + latest.message;
-            if (!DM_POLL_TIMER) {
-              DM_POLL_TIMER = setTimeout(() => { DM_POLL_TIMER = null; refreshDmStatus(chId, epId); }, 4000);
-            }
+            liveBox.innerText = pcBadge + ' · ⏳ ' + latest.message;
+            DM_POLL_TIMER = setTimeout(() => { DM_POLL_TIMER = null; refreshDmStatus(chId, epId); }, 4000);
           }
         } else {
-          box.innerText = pcBadge + ' · 인스타 업로드 후 [🚀 자동 DM 지금 발행]을 누르세요.';
+          liveBox.innerText = pcBadge + ' · 인스타 업로드 후 [🚀 자동 DM 지금 발행]을 누르세요.';
         }
       } catch (e) {
-        box.innerText = '⚪ 자동 DM 서버 대기 중 (' + e.message + ')';
+        const liveBox = document.getElementById('dmStatusBox');
+        if (liveBox) liveBox.innerText = '⚪ 자동 DM 서버 대기 중 (' + e.message + ')';
       }
     }
 
@@ -1263,9 +1271,24 @@
       const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
       const st = getChecks(chId, epId);
       const engineName = chId === '05_loden' ? 'InstantDM' : 'Zorcha';
-      const numMatch = String(ep.episode_id || ep.episode_title || '').match(/(\d+)/);
-      const prodNum = numMatch ? numMatch[1] : '';
-      const prodName = String(ep.episode_title || epId).replace(/^\d+번?\s*[—\-:]\s*/, '').trim();
+      const dmMeta = ep.dm_automation || {};
+      let prodNum = dmMeta.product_number ? String(dmMeta.product_number).replace(/\D/g, '') : '';
+      if (!prodNum) {
+        const tologSrc = String(dmMeta.tolog_url || ep.schedule_note || '');
+        const tm = tologSrc.match(/tolog\.kr\/[a-z0-9_-]+\/(\d+)/i);
+        if (tm) prodNum = tm[1];
+      }
+      if (!prodNum) {
+        const eidStr = String(ep.episode_id || '');
+        const titleStr = String(ep.episode_title || '');
+        const em = eidStr.match(/(?:EP|SF|LF)(\d+)/i)
+          || eidStr.match(/^\d+M_0*(\d+)/i)
+          || titleStr.match(/(?:EP|SF|LF)(\d+)/i)
+          || eidStr.match(/^(\d+)/);
+        if (em) prodNum = em[1];
+      }
+      const prodName = (dmMeta.product_name && String(dmMeta.product_name).trim())
+        || String(ep.episode_title || epId).replace(/^\d+번?\s*[—\-:]\s*/, '').trim();
 
       const hasAny = !!(st.ig_feed || st.ig_story || st.tiktok);
       const incFeed = hasAny ? !!st.ig_feed : true;
@@ -1287,7 +1310,8 @@
           include_story: incStory,
           include_tiktok: incTiktok
         }, true);
-        const data = await res.json();
+        let data = {};
+        try { data = await res.json(); } catch (_) {}
         if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
         showToast(engineName + ' 자동 DM 발행 요청 완료!');
         btn.innerText = '✅ 요청 전송됨';
@@ -1315,10 +1339,15 @@
     function getChecks(chId, epId) {
       try { return JSON.parse(localStorage.getItem(chkKey(chId, epId)) || '{}'); } catch (e) { return {}; }
     }
-    function toggleCheck(chId, epId, field, val) {
+    function toggleCheck(chId, epId, field, val, inputEl) {
       const st = getChecks(chId, epId);
       st[field] = !!val;
       try { localStorage.setItem(chkKey(chId, epId), JSON.stringify(st)); } catch (e) {}
+      if (inputEl && inputEl.closest) {
+        const lbl = inputEl.closest('.chk-pill');
+        if (lbl) lbl.classList.toggle('checked', !!val);
+        return;
+      }
       render();
     }
     function copyDmOrder(chId, epId, btn) {
@@ -1357,11 +1386,13 @@
       document.body.appendChild(ta); ta.select();
       try { document.execCommand('copy'); ok(); } finally { document.body.removeChild(ta); }
     }
+    let TOAST_TIMER = null;
     function showToast(msg) {
       const t = document.getElementById('toast');
       if (msg) t.innerText = msg; else t.innerText = '복사 완료';
       t.classList.add('show');
-      setTimeout(() => { t.classList.remove('show'); }, 1500);
+      if (TOAST_TIMER) clearTimeout(TOAST_TIMER);
+      TOAST_TIMER = setTimeout(() => { t.classList.remove('show'); TOAST_TIMER = null; }, 1500);
     }
 
     function toDirectDriveUrl(url) {
@@ -1480,11 +1511,11 @@
     }
 
     function guessMimeType(nameOrUrl) {
-      const s = String(nameOrUrl || '').toLowerCase();
-      if (/\.png(\?|$)/.test(s)) return 'image/png';
-      if (/\.webp(\?|$)/.test(s)) return 'image/webp';
-      if (/\.gif(\?|$)/.test(s)) return 'image/gif';
-      if (/\.jpe?g(\?|$)/.test(s)) return 'image/jpeg';
+      const s = String(nameOrUrl || '').toLowerCase().replace(/\s*\([^)]*\)\s*$/, '').trim();
+      if (/\.png(\?|$|\b)/.test(s)) return 'image/png';
+      if (/\.webp(\?|$|\b)/.test(s)) return 'image/webp';
+      if (/\.gif(\?|$|\b)/.test(s)) return 'image/gif';
+      if (/\.jpe?g(\?|$|\b)/.test(s)) return 'image/jpeg';
       return 'video/mp4';
     }
 
@@ -1496,11 +1527,12 @@
 
       const origLabel = btn.dataset.orig || btn.innerText;
       btn.dataset.orig = origLabel;
-      const isImgBatch = items.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test(v.filename || v.name || v.directUrl || ''));
+      const isImgBatch = items.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test(v.directUrl || v.filename || v.name || ''));
       const saveHint = isImgBatch ? (items.length + '개의 이미지 저장') : '사진첩 저장';
+      const isTouchMobile = /iPhone|iPad|Android/i.test(navigator.userAgent || '') || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent || ''));
 
       // PC(데스크탑)에서는 8899 브리지로 Downloads 폴더 일괄 저장 우선 시도
-      if (!/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+      if (!isTouchMobile) {
         try {
           const ctrl = new AbortController();
           const t = setTimeout(() => ctrl.abort(), 600);
@@ -1523,8 +1555,13 @@
                 return;
               }
             }
+            btn.disabled = false;
+            btn.innerText = origLabel;
           }
-        } catch (_) {}
+        } catch (_) {
+          btn.disabled = false;
+          btn.innerText = origLabel;
+        }
       }
 
       async function triggerMultiShareOrDownload(files) {
@@ -1537,6 +1574,7 @@
             return true;
           } catch (err) {
             if (err && err.name === 'AbortError') {
+              btn.classList.remove('ready');
               btn.innerText = origLabel;
               return true;
             }
@@ -1583,7 +1621,7 @@
           const res = await fetch(v.directUrl);
           if (!res.ok) throw new Error('HTTP ' + res.status);
           const rawBlob = await res.blob();
-          const mime = guessMimeType(v.filename || v.directUrl);
+          const mime = guessMimeType(v.directUrl || v.filename);
           const fname = (v.filename || v.name || ('slide_' + String(i + 1).padStart(2, '0') + '.jpg')).replace(/\s*\(.*?\)\s*$/, '').trim();
           const file = new File([rawBlob], fname, { type: mime });
           VIDEO_CACHE[v.directUrl] = file;
@@ -1601,7 +1639,7 @@
     async function saveVideoToPhotos(btn, url, filename) {
       const origLabel = btn.dataset.orig || btn.innerText;
       btn.dataset.orig = origLabel;
-      const mime = guessMimeType(filename || url);
+      const mime = guessMimeType(url || filename);
       const isImg = mime.startsWith('image/');
       const saveHint = isImg ? '이미지 저장' : '비디오 저장';
 
@@ -1615,6 +1653,7 @@
             return true;
           } catch (err) {
             if (err && err.name === 'AbortError') {
+              btn.classList.remove('ready');
               btn.innerText = origLabel;
               return true;
             }
@@ -1679,6 +1718,9 @@
     }
     function esc(s) {
       return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    function escJs(s) {
+      return esc(String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\r?\n/g, ' '));
     }
     function fmt12hKr(h, min) {
       h = ((h % 24) + 24) % 24;
@@ -2081,7 +2123,12 @@
 
         allEps.forEach(e => {
           const st = e.publish_status || 'ready';
-          const ymd = String(e.published_at || '').slice(0, 10);
+          let ymd = String(e.published_at || '').slice(0, 10);
+          if ((st === 'scheduled' || st === 'published') && ymd.length !== 10) {
+            const snM = String(e.schedule_note || '').match(/(20\d{2}-\d{2}-\d{2})/);
+            const upd = String(e.updated_at || '').slice(0, 10);
+            ymd = (upd.length === 10 ? upd : (snM ? snM[1] : ''));
+          }
           if ((st === 'scheduled' || st === 'published') && ymd.length === 10) {
             if (!byDate[ymd]) byDate[ymd] = [];
             byDate[ymd].push({ kind: 'ep', status: st, ep: e, isLong: isLongformEp(e), timeStr: kstHmToPattayaKr(String(e.published_at || '').slice(11, 16)) });
@@ -2283,6 +2330,7 @@
       if (/고정\s*댓글|첫\s*번째\s*댓글|댓글|comment/.test(l)) return { key: 'comment', name: '💬 고정댓글' };
       if (/dm\s*문구|자동\s*dm/.test(l)) return { key: 'dm_text', name: '🤖 자동 DM 문구' };
       if (/제품\s*태그|상품\s*id/.test(l)) return { key: 'prod_id', name: '🛒 제품 ID' };
+      if (/네이버\s*클립|클립\s*본문/.test(l)) return { key: 'clip_body', name: '🟢 클립 본문' };
       if (/설명|본문|캡션|caption|desc/.test(l)) return { key: 'body', name: '📝 본문/설명' };
       if (/제목|title/.test(l)) return { key: 'title', name: '📋 제목' };
       if (/태그|tag/.test(l)) return { key: 'tags', name: '🏷️ 태그' };
@@ -2300,11 +2348,18 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ channel_id: chId, episode_id: epId })
         });
-        const data = await res.json();
+        let data = {};
+        try { data = await res.json(); } catch (_) {}
         if (!res.ok || !data.ok) throw new Error((data && data.error) || '저장 실패');
         const ch = (HUB.channels || []).find(c => c.id === chId);
         const ep = ch && (ch.episodes || []).find(e => e.episode_id === epId);
-        if (ep) ep.publish_status = 'published';
+        if (ep) {
+          ep.publish_status = 'published';
+          if (!ep.published_at) {
+            const nowKst = new Date(Date.now() + 9 * 3600 * 1000);
+            ep.published_at = nowKst.toISOString().slice(0, 16).replace('T', ' ');
+          }
+        }
         showToast('✅ 발행 완료로 동기화되었습니다!');
         render();
       } catch (e) {
@@ -2440,31 +2495,41 @@
         }
       }
       if (!isMobile && ep.thumbnail_guide) {
-        actHtml += '<button class="btn-thumb-dl" style="margin-top:0" onclick="extractThumbTop1(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(primaryVideoName) + '\')">📸 1·2·3순위 썸네일 받기</button>';
+        actHtml += '<button class="btn-thumb-dl" style="margin-top:0" onclick="extractThumbTop1(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(primaryVideoName) + '\')">📸 1·2·3순위 썸네일 받기</button>';
       }
       if (!isMobile) {
         actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>';
       }
 
-      // Media save / download buttons
+      // Media save / download buttons (supports single, full-direct multi, AND partial-direct multi without hiding files 2..N)
       const allDirect = vidList.filter(v => v.directUrl);
       if (vidList.length > 1 && allDirect.length === vidList.length) {
-        actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveAllMediaToPhotos(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">📱 전체 저장 (' + vidList.length + '개)</button>';
-      } else if (vidList.length > 0) {
+        actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveAllMediaToPhotos(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\')">📱 전체 저장 (' + vidList.length + '개)</button>';
+      } else if (vidList.length > 1) {
+        vidList.forEach((vItem, vi) => {
+          const vFn = (vItem.filename || vItem.name || ('file_' + (vi + 1))).replace(/\s*\([^)]*\)\s*$/, '').trim();
+          const numLbl = (vi + 1) + '번';
+          if (vItem.directUrl) {
+            actHtml += '<button class="btn-save-photo" style="padding:8px 11px;font-size:12px;" onclick="saveVideoToPhotos(this, \'' + escJs(vItem.directUrl) + '\', \'' + escJs(vFn) + '\')">📱 ' + numLbl + ' 저장</button>';
+          } else if (vItem.downloadUrl) {
+            actHtml += '<a class="btn-dl" style="padding:8px 10px;font-size:12px;" href="' + esc(toDirectDriveUrl(vItem.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + escJs(toDirectDriveUrl(vItem.downloadUrl)) + '\', \'' + escJs(vFn) + '\')">⬇ ' + numLbl + ' 받기</a>';
+          }
+        });
+      } else if (vidList.length === 1) {
         const v0 = vidList[0];
         if (v0.directUrl) {
-          actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveVideoToPhotos(this, \'' + esc(v0.directUrl) + '\', \'' + esc(primaryVideoName || 'video.mp4') + '\')">📱 사진첩 저장</button>';
+          actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveVideoToPhotos(this, \'' + escJs(v0.directUrl) + '\', \'' + escJs(primaryVideoName || 'video.mp4') + '\')">📱 사진첩 저장</button>';
         }
         if (v0.downloadUrl) {
-          actHtml += '<a class="btn-dl" style="padding:8px 11px;font-size:12.5px;" href="' + esc(toDirectDriveUrl(v0.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + esc(toDirectDriveUrl(v0.downloadUrl)) + '\', \'' + esc(primaryVideoName || 'video.mp4') + '\')">⬇ 영상 받기</a>';
+          actHtml += '<a class="btn-dl" style="padding:8px 11px;font-size:12.5px;" href="' + esc(toDirectDriveUrl(v0.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + escJs(toDirectDriveUrl(v0.downloadUrl)) + '\', \'' + escJs(primaryVideoName || 'video.mp4') + '\')">⬇ 영상 받기</a>';
         }
       }
       if (ch.dm_tools && ch.dm_tools.length) {
         const dmEng = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
-        actHtml += '<button class="btn-dm-run" style="padding:8px 12px;font-size:12.5px;" onclick="triggerAutoDm(\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', this)">🤖 ' + dmEng + ' 자동 DM</button>';
+        actHtml += '<button class="btn-dm-run" style="padding:8px 12px;font-size:12.5px;" onclick="triggerAutoDm(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">🤖 ' + dmEng + ' 자동 DM</button>';
       }
       if (!isMobile && ch.id === '05_loden' && ep.publish_status !== 'published') {
-        actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#ecfdf5;border-color:#86efac;color:#166534;" onclick="markEpisodePublished(\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', this)">✅ 발행완료 처리</button>';
+        actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#ecfdf5;border-color:#86efac;color:#166534;" onclick="markEpisodePublished(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">✅ 발행완료 처리</button>';
       }
       actHtml += '</div>';
 
@@ -2479,7 +2544,7 @@
         actHtml += '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">';
         chkItems.forEach(ci => {
           const isC = !!stChk[ci.k];
-          actHtml += '<label class="chk-pill' + (isC ? ' checked' : '') + '" style="padding:4px 10px;font-size:12px;"><input type="checkbox" ' + (isC ? 'checked' : '') + ' onchange="toggleCheck(\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + ci.k + '\', this.checked)" />' + ci.lbl + '</label>';
+          actHtml += '<label class="chk-pill' + (isC ? ' checked' : '') + '" style="padding:4px 10px;font-size:12px;"><input type="checkbox" ' + (isC ? 'checked' : '') + ' onchange="toggleCheck(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + ci.k + '\', this.checked, this)" />' + ci.lbl + '</label>';
         });
         actHtml += '</div>';
       }
@@ -2654,10 +2719,16 @@
                 const it = s.item;
                 const isPub = it.status === 'published';
                 const clsBase = isPub ? 'published' : 'keep';
-                const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
-                html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" style="padding:4px 6px;" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(it.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
-                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(epShortLabel(it.ep)) + '</div>'
-                  + '</div>';
+                if (it.kind === 'ep' && it.ep) {
+                  const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
+                  html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" style="padding:4px 6px;" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + escJs(r.ch.id) + '\', \'' + escJs(it.ep.episode_id) + '\', \'' + escJs(c.day.ymd) + '\', \'' + escJs(c.day.label) + '\', \'' + escJs(r.time) + '\')">'
+                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(epShortLabel(it.ep)) + '</div>'
+                    + '</div>';
+                } else if (it.ct) {
+                  html += '<div class="scard ' + clsBase + '" style="padding:4px 6px;" title="' + esc(it.ct.title || '') + '">'
+                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(it.ct.title || '') + '</div>'
+                    + '</div>';
+                }
               } else if (s.type === 'fill') {
                 const isDone = !!checks[s.checkKey];
                 const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === s.ep.episode_id;

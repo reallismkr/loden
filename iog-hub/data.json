@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 11:53 (파타야)",
+  "updated_at": "2026-12-12 12:30 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -29,7 +29,7 @@
               "name": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4",
               "sizeMB": 142.2,
               "viewUrl": "https://drive.google.com/file/d/1qhathsqrB_TFtDkA77mQNxcilU3nTBI7/view",
-              "downloadUrl": "https://drive.google.com/uc?export=download&id=1qhathsqrB_TFtDkA77mQNxcilU3nTBI7"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1qhathsqrB_TFtDkA77mQNxcilU3nTBI7&export=download&confirm=t"
             }
           ],
           "platforms": [
@@ -197,10 +197,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
-          "published_at": "2026-12-13 19:00",
+          "publish_status": "published",
+          "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 348569
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -1259,7 +1259,7 @@
               "filename": "EP10_김대한_카중굴라_대교.mp4",
               "sizeMB": 85.4,
               "viewUrl": "https://drive.google.com/file/d/1lkdN-wcR2EHxYEipJaiiLfzf1fWuLQP0/view",
-              "downloadUrl": "https://drive.google.com/uc?export=download&id=1lkdN-wcR2EHxYEipJaiiLfzf1fWuLQP0"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1lkdN-wcR2EHxYEipJaiiLfzf1fWuLQP0&export=download&confirm=t"
             }
           ],
           "platforms": [
@@ -1888,9 +1888,9 @@
             }
           ],
           "publish_status": "published",
-          "published_at": "2026-12-08 18:00",
+          "published_at": "2026-11-26 18:00",
           "yt_video_id": "",
-          "yt_views": 1052
+          "yt_views": 7740
         }
       ],
       "ct_schedule": [
@@ -2295,9 +2295,9 @@
             }
           ],
           "publish_status": "published",
-          "published_at": "2026-12-09 19:00",
+          "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 172
+          "yt_views": 1450
         },
         {
           "schema_version": "1.0",
@@ -3382,7 +3382,7 @@
               "name": "EP07_Tunnel_Boring_Machine_720p.mp4",
               "sizeMB": 62.3,
               "viewUrl": "https://drive.google.com/file/d/1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy/view",
-              "downloadUrl": "https://drive.google.com/uc?export=download&id=1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1097r_-FKZR0d5WOlAe3hai6Uf9qjE2oy&export=download&confirm=t",
               "filename": "EP07_Tunnel_Boring_Machine_720p.mp4"
             }
           ],
@@ -3476,7 +3476,7 @@
               "name": "EP06_Burj_Khalifa_Wind_720p.mp4",
               "sizeMB": 68.42,
               "viewUrl": "https://drive.google.com/file/d/1LRUcGzDpRJMiWC1q8qFOdmHb3tdV1WFb/view",
-              "downloadUrl": "https://drive.google.com/uc?export=download&id=1LRUcGzDpRJMiWC1q8qFOdmHb3tdV1WFb"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1LRUcGzDpRJMiWC1q8qFOdmHb3tdV1WFb&export=download&confirm=t"
             }
           ],
           "platforms": [
@@ -6333,9 +6333,9 @@
             }
           ],
           "publish_status": "published",
-          "published_at": "2026-12-09 18:00",
+          "published_at": "2026-06-14 17:50",
           "yt_video_id": "",
-          "yt_views": 1495
+          "yt_views": 4333
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
