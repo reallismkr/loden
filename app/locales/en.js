@@ -1668,5 +1668,12 @@ window.ONECLIP_LOCALES["en"] = {
   "⬇ PC 풀버전 무료 다운로드": "⬇ Download PC Full Edition Free",
   "196KB 확장 + 데스크톱 헬퍼 통합 · Windows": "196KB Extension + Desktop Helper Bundle · Windows",
   "📖 3초 설치 가이드 ↗": "📖 3-Sec Install Guide ↗",
-  "📖 설치 가이드 보기": "📖 View Install Guide"
+  "📖 설치 가이드 보기": "📖 View Install Guide",
+  "🎉 다운로드가 시작되었습니다!": "🎉 Your download has started!",
+  "Windows 파란 경고창('Windows의 PC 보호')이 떠도 놀라지 마세요!": "Don't worry if a blue Windows warning ('Windows protected your PC') pops up!",
+  "① 파란 창 좌측 [추가 정보] 클릭": "① Click [More info] on the left of the blue window",
+  "② 하단 [실행] 버튼 클릭": "② Click the [Run anyway] button at the bottom",
+  "초기 독립 배포 버전이라 코드서명 등록 전 기본 안내가 뜰 뿐, 외부 포트 미개방(127.0.0.1 로컬 전용) · 광고 0% 안전 프로그램입니다.": "This standard notice appears only because this early standalone build is awaiting code-signing; it opens zero external ports (127.0.0.1 local-only) and is 100% ad-free and safe.",
+  "확인 · 닫기": "Got it · Close",
+  "전체 설치 가이드 보기": "View Full Install Guide"
 };

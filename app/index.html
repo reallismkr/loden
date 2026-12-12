@@ -782,8 +782,76 @@
     .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
     .foot-links { display: flex; gap: 18px; }
     .foot-links a:hover { color: var(--text); text-decoration: underline; }
+
+    /* === SmartScreen Safe Guide Modal (Apple Liquid Glass) === */
+    .ss-modal-backdrop {
+      position: fixed; inset: 0; z-index: 2000;
+      display: none; align-items: center; justify-content: center; padding: 20px;
+      background: rgba(15, 23, 42, 0.56);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      animation: fadeIn 0.18s ease;
+    }
+    .ss-modal-backdrop.open { display: flex; }
+    .ss-modal {
+      width: 100%; max-width: 490px;
+      background: var(--oc-bg); border: 1.5px solid var(--accent);
+      border-radius: 26px; padding: 26px 26px 22px;
+      box-shadow: 0 28px 70px rgba(15, 23, 42, 0.36);
+      backdrop-filter: blur(26px) saturate(165%); -webkit-backdrop-filter: blur(26px) saturate(165%);
+      color: var(--text); position: relative;
+      word-break: keep-all;
+    }
+    .ss-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: 14px;
+    }
+    .ss-head h3 { font-size: 19px; font-weight: 900; letter-spacing: -0.02em; }
+    .ss-close {
+      width: 32px; height: 32px; border-radius: 50%;
+      border: 1px solid var(--card-border); background: var(--oc-surface);
+      color: var(--muted); font-size: 15px; font-weight: 800; cursor: pointer;
+      display: grid; place-items: center; flex-shrink: 0;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .ss-close:hover { background: var(--accent-soft); color: var(--accent); }
+    .ss-alert-box {
+      display: flex; align-items: center; gap: 12px;
+      padding: 13px 15px; border-radius: 16px; margin-bottom: 14px;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(14, 165, 233, 0.11));
+      border: 1.5px solid rgba(37, 99, 235, 0.35);
+    }
+    .ss-shield {
+      width: 40px; height: 40px; border-radius: 12px; flex-shrink: 0;
+      background: linear-gradient(135deg, #2563eb, #0ea5e9); color: #ffffff;
+      display: grid; place-items: center; font-size: 20px;
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.32);
+    }
+    .ss-alert-text { font-size: 14px; font-weight: 850; line-height: 1.45; color: var(--text); }
+    .ss-steps {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px;
+    }
+    @media (max-width: 520px) { .ss-steps { grid-template-columns: 1fr; } }
+    .ss-step {
+      padding: 12px 13px; border-radius: 14px;
+      background: var(--oc-surface); border: 1px solid var(--card-border);
+      font-size: 13px; font-weight: 750; line-height: 1.45; color: var(--text);
+    }
+    .ss-step-num {
+      display: inline-block; font-size: 11px; font-weight: 900;
+      color: var(--accent); margin-bottom: 4px;
+    }
+    .ss-safe-note {
+      padding: 11px 13px; border-radius: 13px; margin-bottom: 18px;
+      background: rgba(16, 185, 129, 0.10); border: 1px solid rgba(16, 185, 129, 0.28);
+      font-size: 12.2px; line-height: 1.55; color: var(--muted);
+    }
+    .ss-actions {
+      display: grid; grid-template-columns: 1fr 1.2fr; gap: 10px;
+    }
+    @media (max-width: 480px) { .ss-actions { grid-template-columns: 1fr; } }
+    .ss-actions .btn { padding: 11px 14px; font-size: 13.5px; border-radius: 13px; width: 100%; }
   </style>
-  <script src="./i18n.js?v=4.3.1"></script>
+  <script src="./i18n.js?v=4.3.2"></script>
 </head>
 <body>
   <nav>
@@ -1588,6 +1656,35 @@
     </footer>
   </main>
 
+  <!-- SmartScreen Safe Guide Modal -->
+  <div id="smartscreenModal" class="ss-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ssModalTitle" aria-hidden="true">
+    <div class="ss-modal">
+      <div class="ss-head">
+        <h3 id="ssModalTitle">🎉 다운로드가 시작되었습니다!</h3>
+        <button id="ssCloseX" class="ss-close" type="button" aria-label="닫기">✕</button>
+      </div>
+      <div class="ss-alert-box">
+        <div class="ss-shield" aria-hidden="true">🛡️</div>
+        <div class="ss-alert-text">Windows 파란 경고창('Windows의 PC 보호')이 떠도 놀라지 마세요!</div>
+      </div>
+      <div class="ss-steps">
+        <div class="ss-step">
+          <span class="ss-step-num">STEP 1</span><br />
+          <span>① 파란 창 좌측 [추가 정보] 클릭</span>
+        </div>
+        <div class="ss-step">
+          <span class="ss-step-num">STEP 2</span><br />
+          <span>② 하단 [실행] 버튼 클릭</span>
+        </div>
+      </div>
+      <div class="ss-safe-note">초기 독립 배포 버전이라 코드서명 등록 전 기본 안내가 뜰 뿐, 외부 포트 미개방(127.0.0.1 로컬 전용) · 광고 0% 안전 프로그램입니다.</div>
+      <div class="ss-actions">
+        <button id="ssCloseBtn" class="btn btn-glass" type="button">확인 · 닫기</button>
+        <a href="./guide.html" class="btn btn-primary">전체 설치 가이드 보기</a>
+      </div>
+    </div>
+  </div>
+
   <script>
     (function () {
       // 1) Signature 5-Style Theme Switcher (persisted across site)
@@ -1927,6 +2024,36 @@
             if (fb) fb.setAttribute("aria-expanded", "true");
           }
         });
+      });
+
+      // 5) SmartScreen Safe Guide Modal on PC Full ZIP Download Click
+      const ssModal = document.getElementById("smartscreenModal");
+      const ssCloseX = document.getElementById("ssCloseX");
+      const ssCloseBtn = document.getElementById("ssCloseBtn");
+      function openSsModal() {
+        if (!ssModal) return;
+        ssModal.classList.add("open");
+        ssModal.setAttribute("aria-hidden", "false");
+      }
+      function closeSsModal() {
+        if (!ssModal) return;
+        ssModal.classList.remove("open");
+        ssModal.setAttribute("aria-hidden", "true");
+      }
+      document.querySelectorAll('a[href*="OneClip_Studio_PC_Full_v4.3.zip"]').forEach((link) => {
+        link.addEventListener("click", () => {
+          openSsModal();
+        });
+      });
+      if (ssCloseX) ssCloseX.addEventListener("click", closeSsModal);
+      if (ssCloseBtn) ssCloseBtn.addEventListener("click", closeSsModal);
+      if (ssModal) {
+        ssModal.addEventListener("click", (e) => {
+          if (e.target === ssModal) closeSsModal();
+        });
+      }
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && ssModal && ssModal.classList.contains("open")) closeSsModal();
       });
     })();
   </script>
