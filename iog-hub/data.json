@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 12:30 (파타야)",
+  "updated_at": "2026-12-12 12:53 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348569
+          "yt_views": 348792
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348569
+          "yt_views": 348792
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348569
+          "yt_views": 348792
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -492,7 +492,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 22495
+          "yt_views": 22528
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -594,7 +594,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 16834
+          "yt_views": 16847
         }
       ],
       "ct_schedule": [
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 12461
+          "views": 13259
         },
         {
           "video_id": "",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 19170
+          "views": 19268
         },
         {
           "video_id": "",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 348569
+          "views": 348792
         },
         {
           "video_id": "",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 68220
+          "views": 68410
         },
         {
           "video_id": "",
@@ -659,7 +659,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 22495
+          "views": 22528
         },
         {
           "video_id": "",
@@ -668,7 +668,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 16834
+          "views": 16847
         },
         {
           "video_id": "",
@@ -704,7 +704,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57969
+          "views": 58017
         },
         {
           "video_id": "",
@@ -758,7 +758,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74322
+          "views": 74344
         },
         {
           "video_id": "",
@@ -821,7 +821,7 @@
           "published_at": "2026-11-22 21:35",
           "is_short": false,
           "track": "longform",
-          "views": 226396
+          "views": 226435
         }
       ],
       "capcut_queue": [
@@ -934,7 +934,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 1830
+          "yt_views": 1868
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1338,7 +1338,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 1830
+          "yt_views": 1868
         },
         {
           "episode_id": "20261207_11_평택_캠프_험프리스",
@@ -1804,7 +1804,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "",
-          "yt_views": 9031
+          "yt_views": 9033
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -1901,7 +1901,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1830
+          "views": 1868
         },
         {
           "video_id": "",
@@ -1955,7 +1955,7 @@
           "published_at": "2026-12-06 06:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9031
+          "views": 9033
         },
         {
           "video_id": "",
@@ -3163,7 +3163,13 @@
           "views": 1434
         }
       ],
-      "capcut_queue": []
+      "capcut_queue": [
+        {
+          "draft_name": "EP10_JP_Kansai_Airport_720p",
+          "ep_num": 10,
+          "track": "shorts"
+        }
+      ]
     },
     {
       "id": "04_why_engineers",
@@ -6086,7 +6092,13 @@
           "publish_status": "published"
         }
       ],
-      "capcut_queue": []
+      "capcut_queue": [
+        {
+          "draft_name": "EP134_G_초소형택티컬라이트_261212",
+          "ep_num": 134,
+          "track": "shorts"
+        }
+      ]
     },
     {
       "id": "06_beastmode",
@@ -6431,7 +6443,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 20:30",
           "yt_video_id": "",
-          "yt_views": 1832
+          "yt_views": 1839
         },
         {
           "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
@@ -6652,7 +6664,7 @@
           "published_at": "2026-12-08 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1832
+          "views": 1839
         },
         {
           "video_id": "",
@@ -7002,7 +7014,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 613
+          "yt_views": 685
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -7708,7 +7720,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 613
+          "views": 685
         },
         {
           "video_id": "",
@@ -7768,5 +7780,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 13:53:18 KST"
+  "ct_synced_at": "2026-12-12 14:53:35 KST"
 }
