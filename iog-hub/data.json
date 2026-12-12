@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 19:08 KST",
+  "updated_at": "2026-12-12 19:13 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4341,6 +4341,148 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP134_G_단백질폭탄두부볶음밥_261212",
+          "episode_title": "5분 단백질 폭탄 두부 계란 볶음밥",
+          "updated_at": "2026-12-12",
+          "schedule_note": "[2026-12-29(화)] 4:5 5장 S급 레시피 카드뉴스 (1번 완성 표지 → 2번 지글지글 불맛 조리 → 3번 재료·단백질 30g → 4번 두부 수분 비법 → 5번 한 입 CTA) · 레시피+핵심소스 직행: https://tolog.kr/loden/r3/ · 핵심소스 단독: https://tolog.kr/loden/135/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "music_picks": [
+            {
+              "title": "Mimi Chill Music - A Good Day Humming",
+              "note": "집밥·다이어트 레시피 카드뉴스 체류시간을 끌어올리는 따뜻한 어쿠스틱 톤"
+            },
+            {
+              "title": "Chef's Table Lo-Fi - Warm Kitchen Groove",
+              "note": "고슬고슬한 볶음밥 조리 컷과 잘 어울리는 포근한 로파이 비트"
+            },
+            {
+              "title": "momo's - Sunday Morning Coffee",
+              "note": "주말 점심·간편 한 끼 레시피 저장률을 높여주는 밝은 감성곡"
+            },
+            {
+              "title": "Charlie Puth - Left and Right (Instrumental)",
+              "note": "5분 초간단 조리 템포에 경쾌한 리듬감을 더하는 트렌딩 팝"
+            },
+            {
+              "title": "grgr_playlist - Cozy Home Cooking",
+              "note": "식단 관리·자취 요리 피드에 부담 없이 어울리는 잔잔한 배경음"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 정확한 계량 레시피 + 저당 불맛 핵심 소스 정보 바로 보내드려요!\n\n닭가슴살 퍽퍽해서 매번 식단 포기하셨다면 이 조합 한 번만 해드셔보세요 😳\n\n밥 한 톨 없이 두부 한 모 + 계란 2알 + 저당 불맛 소스 딱 한 스푼이면 한 그릇에 단백질 30g 이상 뚝딱 채우는데, 진짜 중국집 볶음밥처럼 고슬고슬 중독성 폭발하는 거 있죠? 🔥\n\n두부 수분 쫙 빼는 3분 핵심 팁부터 당류 걱정 없는 저당 불맛 소스 최저가까지 깔끔하게 정리해뒀으니 궁금하신 분은 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "밥 없이 두부로 만든 건데 한 입 먹어보면 진짜 볶음밥 식감 그대로라 깜짝 놀라실 거예요…😋\n댓글에 \"나도\" 남기시면 계량표 + 저당 불맛 소스 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "833만 명이 저장한 5분 단백질 폭탄 두부볶음밥 🔥 밥 없이 한 그릇 단백질 30g+ 채우는 초간단 식단!\n계량 레시피 + 저당 불맛 소스는 프로필 링크 135번 ✨\n\n#두부볶음밥 #다이어트식단 #고단백레시피 #초간단요리 #식단관리"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "저당 불맛 핵심 소스 정보는 프로필 링크 '135번'에서 바로 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "833만 명이 저장한 5분 초간단 단백질 폭탄 두부 계란 볶음밥! 🔥🍳\n\n준비물은 두부 1모 + 계란 2알 + 대파 + 저당 불맛 핵심 소스 딱 한 스푼! 두부 수분만 3분 먼저 날려주면 밥 없이도 고슬고슬한 볶음밥 식감이 그대로 살아나고 한 그릇에 단백질 30g 이상 챙길 수 있습니다.\n\n👇 정확한 계량 레시피 & 저당 불맛 소스 최저가는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "🍳 5분 단백질 폭탄 두부볶음밥 레시피 + 저당 불맛 소스\n🔗 https://tolog.kr/loden/r3/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "밥 없이 한 그릇 단백질 30g! 833만 명이 저장한 5분 초간단 불맛 두부볶음밥 레시피 🔥\n#두부볶음밥 #다이어트레시피 #고단백식단 #초간단요리 #저당소스"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티/쇼츠 본문",
+                  "text": "밥 없이도 배 터지는 5분 단백질 폭탄 두부볶음밥 (한 그릇 단백질 30g+) 🔥\n✨ 계량 레시피 & 저당 불맛 소스: https://tolog.kr/loden/r3/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "product_number": 135,
+            "product_name": "5분 단백질 폭탄 두부볶음밥 레시피 · 저당 불맛 소스",
+            "tolog_url": "https://tolog.kr/loden/r3/"
+          },
+          "drive_folder_url": "https://drive.google.com/drive/folders/121dCQb8khij3s4ALT_xhr8skfyCjiBWe",
+          "folder_url": "https://drive.google.com/drive/folders/121dCQb8khij3s4ALT_xhr8skfyCjiBWe",
+          "videos": [
+            {
+              "name": "EP134_G_단백질폭탄두부볶음밥_261212_01.jpg (1번 표지 · 완성 컷)",
+              "filename": "EP134_G_단백질폭탄두부볶음밥_261212_01.jpg",
+              "sizeMB": 0.39,
+              "viewUrl": "https://drive.google.com/file/d/1FLqfrmQqAv4J5BGY0rTHmpEPu8Luwg-m/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1FLqfrmQqAv4J5BGY0rTHmpEPu8Luwg-m&export=download&confirm=t",
+              "directUrl": "./media/05_loden_EP134_G_단백질폭탄두부볶음밥_261212_01.jpg"
+            },
+            {
+              "name": "EP134_G_단백질폭탄두부볶음밥_261212_02.jpg (2번 지글지글 불맛 조리)",
+              "filename": "EP134_G_단백질폭탄두부볶음밥_261212_02.jpg",
+              "sizeMB": 0.43,
+              "viewUrl": "https://drive.google.com/file/d/1unacJThf_-7YPoR3dBR7rG8bbtBbbn-c/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1unacJThf_-7YPoR3dBR7rG8bbtBbbn-c&export=download&confirm=t",
+              "directUrl": "./media/05_loden_EP134_G_단백질폭탄두부볶음밥_261212_02.jpg"
+            },
+            {
+              "name": "EP134_G_단백질폭탄두부볶음밥_261212_03.jpg (3번 재료·단백질 30g 공식)",
+              "filename": "EP134_G_단백질폭탄두부볶음밥_261212_03.jpg",
+              "sizeMB": 0.43,
+              "viewUrl": "https://drive.google.com/file/d/1KF8hHT_4qwU73bEEg6vWQQtS_reTsZ08/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1KF8hHT_4qwU73bEEg6vWQQtS_reTsZ08&export=download&confirm=t",
+              "directUrl": "./media/05_loden_EP134_G_단백질폭탄두부볶음밥_261212_03.jpg"
+            },
+            {
+              "name": "EP134_G_단백질폭탄두부볶음밥_261212_04.jpg (4번 두부 수분 쫙 빼기 비법)",
+              "filename": "EP134_G_단백질폭탄두부볶음밥_261212_04.jpg",
+              "sizeMB": 0.39,
+              "viewUrl": "https://drive.google.com/file/d/1hmDCbLdOqEmUyDlw6uIJkBOYLrYVAw9o/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1hmDCbLdOqEmUyDlw6uIJkBOYLrYVAw9o&export=download&confirm=t",
+              "directUrl": "./media/05_loden_EP134_G_단백질폭탄두부볶음밥_261212_04.jpg"
+            },
+            {
+              "name": "EP134_G_단백질폭탄두부볶음밥_261212_05.jpg (5번 한 입 클로즈업 + CTA)",
+              "filename": "EP134_G_단백질폭탄두부볶음밥_261212_05.jpg",
+              "sizeMB": 0.39,
+              "viewUrl": "https://drive.google.com/file/d/17cCAgEAjCn97rugaI_gQ1hoSrH5r-0H1/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=17cCAgEAjCn97rugaI_gQ1hoSrH5r-0H1&export=download&confirm=t",
+              "directUrl": "./media/05_loden_EP134_G_단백질폭탄두부볶음밥_261212_05.jpg"
+            }
+          ]
+        },
+        {
           "episode_id": "EP133_G_고약사원픽단백질_261212",
           "episode_title": "고약사 원픽 순도 90% 단백질 보충제",
           "updated_at": "2026-12-12",
@@ -6135,121 +6277,6 @@
             "tolog_url": "https://tolog.kr/loden/122/"
           },
           "folder_url": "https://drive.google.com/drive/folders/1vpusQBYPnuAIYJouhAtPs3034OejTAd0",
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "119_solar_car_defroster",
-          "episode_title": "119번 — 대시보드 태양광 차량 성에제거기",
-          "updated_at": "2026-12-06",
-          "folder_url": "https://drive.google.com/drive/folders/10gqvdpj4j_AEYDBwiqY6Pcr8mH7fOx6M",
-          "schedule_note": "[2026-12-11(금)] 저녁 22:00(KST) 업로드 예정 · 연결 링크: https://tolog.kr/loden/119/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "videos": [
-            {
-              "name": "EP119_로덴_차량_태양광_성에제거기.mp4",
-              "sizeMB": 25.86,
-              "viewUrl": "https://drive.google.com/file/d/1pTXD8prJp1YQRmwFWj2YC4an6R1Z-9Ab/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1pTXD8prJp1YQRmwFWj2YC4an6R1Z-9Ab&export=download&confirm=t",
-              "directUrl": "./media/05_loden_119_solar_car_defroster.mp4",
-              "filename": "EP119_로덴_차량_태양광_성에제거기.mp4"
-            }
-          ],
-          "music_picks": [
-            {
-              "title": "Daft Punk - Veridis Quo",
-              "note": "겨울 아침 차가운 앞유리에서 성에가 스르륵 녹아내리는 장면에 세련된 테크 무드를 더하는 신스 비트 (Mix 12~15%)"
-            },
-            {
-              "title": "Parcels - Overnight (Instrumental)",
-              "note": "대시보드 설치·태양광 자동 충전 컷 전환에서 경쾌한 속도감을 유지해 주는 펑키 그루브"
-            },
-            {
-              "title": "Jungle - Back on 74 (Instrumental)",
-              "note": "차량용 겨울 꿀템·생활 발명품 릴스에서 완주율과 댓글 전환이 높은 리드미컬 비트"
-            },
-            {
-              "title": "Tycho - Awake",
-              "note": "눈 내리는 겨울 출근길 주행 컷과 깔끔하게 어우러지는 몽환적인 일렉트로닉 사운드"
-            },
-            {
-              "title": "HONNE - Day 1 (Instrumental)",
-              "note": "30대 기혼 남성 친근한 구어체 나레이션과 자연스럽게 섞이는 따뜻한 칠 팝 비트"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n겨울 아침 출근길마다 꽁꽁 언 앞유리 성에 때문에 히터 틀고 한참 떨었던 적 많으시잖아요.\n\n대시보드에 올려두기만 하면 손으로 긁을 필요 없이 성에가 스르륵 녹고, 태양광으로 자동 충전돼서 따로 관리할 필요도 없는 거 있죠? ✨\n\n유리창 흠집 걱정까지 덜어주는 겨울 차량 필수템 정보 필요하시면 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "아침마다 신용카드로 앞유리 긁다가 손가락 감각 잃어본 사람만 아는 이 녀석의 소중함…😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "히터 없이 대시보드에 올려두기만 하면 앞유리 성에가 스르륵 녹는 차량용 성에제거기 🚗❄️\n태양광 자동 충전이라 따로 관리할 필요도 없어요 ✨\n\n#차량용품 #성에제거기 #겨울운전 #자동차꿀템 #출근길필수템"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "정보 궁금하신 분들은 프로필 링크에서 '119번' 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "겨울 아침마다 히터 틀고 기다릴 필요 없이, 대시보드에 올려두면 앞유리 성에를 녹여주는 태양광 차량 성에제거기 🚗❄️\n\n손으로 긁다가 유리창 흠집 날 걱정도 없고, 태양광 자동 충전이라 따로 충전선 꽂을 필요 없이 겨울 내내 편하게 쓸 수 있어요 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 바로 확인하세요!"
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 대시보드 태양광 차량 성에제거기 (119번)\n🔗 https://tolog.kr/loden/119/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "겨울 아침 출근길 앞유리 성에 걱정 끝! 대시보드에 올려두는 태양광 자동 충전 차량 성에제거기 🚗❄️\n#차량용품 #성에제거기 #겨울차량관리 #자동차필수템 #출근길꿀템"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "유튜브 쇼츠 제목",
-                  "text": "겨울 아침마다 히터 틀고 기다리세요? 대시보드에 올려두면 끝나는 차량 필수템"
-                },
-                {
-                  "label": "유튜브 쇼츠 설명",
-                  "text": "겨울 아침 출근길 앞유리 성에 때문에 스트레스 받으셨다면 대시보드에 올려두는 태양광 차량 성에제거기 확인해 보세요!\n\n✨ 제품 최저가 정보: https://tolog.kr/loden/119/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": "119",
-            "product_label": "대시보드 태양광 차량 성에제거기",
-            "tolog_url": "https://tolog.kr/loden/119/",
-            "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 대시보드 태양광 차량 성에제거기\n🔗 https://tolog.kr/loden/119/"
-          },
           "publish_status": "published"
         }
       ],
