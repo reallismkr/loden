@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 13:35 KST",
+  "updated_at": "2026-12-12 13:38 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4329,6 +4329,110 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP134_G_초소형택티컬라이트_261212",
+          "episode_title": "라이터 크기 초강력 미니 택티컬 라이트",
+          "updated_at": "2026-12-12",
+          "schedule_note": "[2026-12-12(토) 15:00 발행] 9:16 AI 오리지널 직관 릴스 (13.1초 · 1.5x · ASMR 중심) · 자동 DM: InstantDM (All comments + 스토리 동시 발행) · ※ 쿠팡 상품 링크 연결 후 tolog 번호 발급 예정",
+          "videos": [
+            {
+              "filename": "EP134_G_초소형택티컬라이트_261212.mp4",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1l1JiOHMxrddRYHLHYC4-A9MAv1KisrXr&export=download&confirm=t",
+              "sizeMB": 16.3,
+              "directUrl": "./media/05_loden_EP134_G_초소형택티컬라이트_261212.mp4"
+            }
+          ],
+          "music_picks": [
+            {
+              "title": "※ 영상 원본 ASMR 유지 권장 (인스타 음악 Mix 8~12% 이하)",
+              "note": "스위치 딸깍 소리와 밤 숲 현장음이 핵심 도파민이므로, 음악을 넣더라도 볼륨 10% 안팎으로 아주 은은하게만 보조하세요!"
+            },
+            {
+              "title": "Travis Scott - FE!N (Instrumental Slowed)",
+              "note": "칠흑 어둠에서 대낮으로 터지는 0.5초 반전 컷에 압도적 긴장감과 임팩트를 주는 숏폼 바이럴 비트"
+            },
+            {
+              "title": "INTERWORLD - METAMORPHOSIS (Instrumental)",
+              "note": "EDC·택티컬 기어·남성 취향 직관템 릴스에서 조회수 전환율이 높은 다크 펑크 톤"
+            },
+            {
+              "title": "The Weeknd - Blinding Lights (Instrumental)",
+              "note": "어둠→강렬한 빛 폭발 시각 대비와 제목·분위기가 직관적으로 맞아떨어지는 업템포 신스"
+            },
+            {
+              "title": "Kaytranada - 10% (Instrumental)",
+              "note": "캠핑·차박·아웃도어 감성 릴스에 부담 없이 세련되게 깔리는 그루비한 비트"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n캠핑이나 밤산책 갈 때 크고 무거운 손전등 챙기기 귀찮아서 그냥 폰 플래시로 버티다가 앞이 하나도 안 보이더라고요.\n\n근데 딱 라이터만한 크기라 주머니에 쏙 들어가는데, 버튼 한 번 누르니까 칠흑 같은 밤 숲이 진짜 대낮처럼 환해지는 거 있죠? ✨\n\n차에 하나, 캠핑 가방에 하나 넣어두면 밤길 걱정 끝이라 궁금하신 분은 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "어두운 밤에 켰다가 앞산 고라니랑 눈 마주칠 뻔했습니다 😅\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "라이터 크기인데 켜자마자 밤 숲이 대낮 됨 🔦🔥 미국 아빠들이 차에 무조건 챙겨둔다는 초소형 미니 라이트!\n최저가 정보는 프로필 링크에서 확인하세요 ✨\n\n#캠핑장비 #미니손전등 #차박필수템 #남자아이템 #생활꿀템"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "라이터 크기 초강력 미니 라이트 최저가 정보는 프로필 링크에서 바로 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "라이터만한 크기인데 버튼 한 번 누르니까 칠흑 같은 밤 숲이 대낮처럼 환해집니다 🔦🔥\n\n크고 무거운 손전등 들고 다닐 필요 없이 주머니나 차 글로브박스에 쏙 넣어두면 캠핑, 밤산책, 비상용으로 끝장납니다.\n\n👇 초소형 미니 택티컬 라이트 최저가 정보는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 라이터 크기 초강력 미니 택티컬 라이트\n🔗 (쿠팡/tolog 링크 발급 후 교체)"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "라이터 크기인데 켜자마자 밤 숲이 대낮 되는 초소형 미니 라이트 🔦✨ 캠핑·차박·밤산책 비상용으로 주머니에 쏙 넣고 다니기 딱 좋아요!"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목",
+                  "text": "라이터 크기인데 켜자마자 밤 숲이 대낮 되는 미니 라이트 🔦"
+                },
+                {
+                  "label": "유튜브 쇼츠 설명",
+                  "text": "크고 무거운 손전등 대신 주머니에 쏙 들어가는 라이터 크기 초소형 미니 라이트입니다.\n어두운 밤 숲길, 캠핑장, 차량 비상용으로 하나쯤 챙겨두면 정말 든든해요!\n\n*이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+                }
+              ]
+            }
+          ]
+        },
+        {
           "episode_id": "EP132_G_유식키188성장비결_261211",
           "episode_title": "188cm 한 달 35cm 성장 비결 식재료",
           "updated_at": "2026-12-11",
@@ -6149,149 +6253,6 @@
             "product_label": "아크테릭스 200g 초경량 백팩",
             "tolog_url": "https://tolog.kr/loden/120/",
             "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 아크테릭스 200g 초경량 백팩\n🔗 https://tolog.kr/loden/120/"
-          },
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "118_asics_gel_trail",
-          "episode_title": "118번 — 아식스 초코브라운 젤 트레일화 (카드뉴스 5장)",
-          "updated_at": "2026-12-05",
-          "folder_url": "https://drive.google.com/drive/folders/1hBjR543sXkT9E1LR_a_a_8VyZyWbsyqq",
-          "schedule_note": "[2026-12-09(수)] 4:5 카드뉴스 5장 · 연결 링크: https://tolog.kr/loden/118/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "videos": [
-            {
-              "name": "118_slide_01.jpg (1번 표지)",
-              "sizeMB": 0.32,
-              "viewUrl": "https://drive.google.com/file/d/1fIrL4fTqT5ZVIpg7UfObbpNN5zimjHOl/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1fIrL4fTqT5ZVIpg7UfObbpNN5zimjHOl&export=download&confirm=t",
-              "directUrl": "./media/05_loden_118_asics_gel_trail_01.jpg",
-              "filename": "118_slide_01.jpg"
-            },
-            {
-              "name": "118_slide_02.jpg",
-              "sizeMB": 0.46,
-              "viewUrl": "https://drive.google.com/file/d/1COSCOim3PtW53H8eWkBLShDtI-W34vTd/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1COSCOim3PtW53H8eWkBLShDtI-W34vTd&export=download&confirm=t",
-              "directUrl": "./media/05_loden_118_asics_gel_trail_02.jpg",
-              "filename": "118_slide_02.jpg"
-            },
-            {
-              "name": "118_slide_03.jpg",
-              "sizeMB": 0.25,
-              "viewUrl": "https://drive.google.com/file/d/1m-J_cootuWmEMqKag9GjxR79rywAG8v6/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1m-J_cootuWmEMqKag9GjxR79rywAG8v6&export=download&confirm=t",
-              "directUrl": "./media/05_loden_118_asics_gel_trail_03.jpg",
-              "filename": "118_slide_03.jpg"
-            },
-            {
-              "name": "118_slide_04.jpg",
-              "sizeMB": 0.36,
-              "viewUrl": "https://drive.google.com/file/d/1IRpr9IfUuvn1SASh-6nOU7VhOYon1v7N/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1IRpr9IfUuvn1SASh-6nOU7VhOYon1v7N&export=download&confirm=t",
-              "directUrl": "./media/05_loden_118_asics_gel_trail_04.jpg",
-              "filename": "118_slide_04.jpg"
-            },
-            {
-              "name": "118_slide_05.jpg (CTA)",
-              "sizeMB": 0.33,
-              "viewUrl": "https://drive.google.com/file/d/15FyTg9jlfonN0jOf5E29iCJsR3r6d1XY/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=15FyTg9jlfonN0jOf5E29iCJsR3r6d1XY&export=download&confirm=t",
-              "directUrl": "./media/05_loden_118_asics_gel_trail_05.jpg",
-              "filename": "118_slide_05.jpg"
-            }
-          ],
-          "music_picks": [
-            {
-              "title": "NewJeans - Supernatural (Instrumental)",
-              "note": "Y2K 2000년대 트레일화·스트릿 패션 캐러셀에 찰떡인 레트로 뉴잭스윙 비트"
-            },
-            {
-              "title": "Nujabes - Feather",
-              "note": "초코브라운·카키 톤 데일리 코디 카드뉴스에 감성을 더하는 재즈 힙합 명곡"
-            },
-            {
-              "title": "Tame Impala - Borderline",
-              "note": "패션 매거진 피드 넘길 때 힙한 리듬감을 유지해 주는 인디 그루브"
-            },
-            {
-              "title": "Men I Trust - Show Me How",
-              "note": "부드러운 무드의 스니커즈 착샷 캐러셀에서 체류 시간을 높이는 드림팝"
-            },
-            {
-              "title": "KAYTRANADA - 10% (Instrumental)",
-              "note": "트렌디한 스트릿·고프코어 룩북 피드에서 반응 좋은 세련된 하우스 비트"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Feed",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n하루 종일 걸어야 하는 날엔 예쁜 것보다 발 편한 신발부터 찾게 되더라고요.\n\n2000년대 트레일화 감성에 아식스 젤 쿠셔닝이 들어가서 발바닥 충격은 싹 잡아주고, 끈 대신 토글로 슥 조이면 끝이라 출퇴근할 때 진짜 편한 거 있죠? ✨\n\n11만원대 최저가 찾느라 좀 걸렸는데 정보 필요하신 분은 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "출근길에 신발끈 묶다가 버스 놓쳐본 사람만 아는 토글 스트링의 소중함…😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "족저근막염 커뮤니티에서도 난리 난 11만원대 아식스 트레일화 🤎\n젤 쿠셔닝에 끈 없는 토글 스트링이라 신고 벗기 1초 컷 ✨\n\n#아식스운동화 #남자운동화 #데일리신발 #고프코어 #신발추천"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "정보 궁금하신 분들은 프로필 링크에서 '118번' 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "예쁜데 11만원대라 난리 난 아식스 초코브라운 젤 트레일화 🤎\n\n2000년대 트레일화 감성에 아식스 젤 쿠셔닝이 들어가 하루 종일 걸어도 발이 진짜 편하고, 끈 묶을 필요 없는 토글 스트링이라 신고 벗기까지 1초 컷이에요 ✨\n\n👇 제품 최저가 정보는 첫 번째 댓글에서 바로 확인하세요!"
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 아식스 초코브라운 젤 트레일화 (118번)\n🔗 https://tolog.kr/loden/118/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "하루 종일 걸어도 편한 11만원대 아식스 초코브라운 젤 트레일화 🤎 끈 없는 토글 스트링이라 신고 벗기도 너무 편해요!\n#아식스운동화 #트레일화 #편한운동화 #데일리코디 #남자신발추천"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 커뮤니티/쇼츠 본문",
-                  "text": "족저근막염도 반한 11만원대 아식스 초코브라운 젤 트레일화 🤎\n✨ 최저가 정보: https://tolog.kr/loden/118/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": "118",
-            "product_label": "아식스 초코브라운 젤 트레일화",
-            "tolog_url": "https://tolog.kr/loden/118/",
-            "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 아식스 초코브라운 젤 트레일화\n🔗 https://tolog.kr/loden/118/"
           },
           "publish_status": "published"
         }
