@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 11:16 (파타야)",
+  "updated_at": "2026-12-12 11:53 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348471
+          "yt_views": 348569
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348471
+          "yt_views": 348569
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 12073
+          "views": 12461
         },
         {
           "video_id": "",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 19103
+          "views": 19170
         },
         {
           "video_id": "",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 348471
+          "views": 348569
         },
         {
           "video_id": "",
@@ -641,7 +641,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 12015
+          "views": 12019
         },
         {
           "video_id": "",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 68125
+          "views": 68220
         },
         {
           "video_id": "",
@@ -740,7 +740,7 @@
           "published_at": "2026-11-27 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17323
+          "views": 17324
         },
         {
           "video_id": "",
@@ -934,7 +934,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 1586
+          "yt_views": 1830
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1338,7 +1338,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 1586
+          "yt_views": 1830
         },
         {
           "episode_id": "20261207_11_평택_캠프_험프리스",
@@ -1901,7 +1901,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1586
+          "views": 1830
         },
         {
           "video_id": "",
@@ -2643,7 +2643,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 19:00",
           "yt_video_id": "",
-          "yt_views": 1165
+          "yt_views": 1163
         },
         {
           "schema_version": "1.0",
@@ -3106,7 +3106,7 @@
           "published_at": "2026-12-11 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1165
+          "views": 1163
         },
         {
           "video_id": "",
@@ -4235,7 +4235,7 @@
               "directUrl": "./media/05_loden_EP132_G_유식키188성장비결_261211_02.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP131_G_이현중키성장식단_261211",
@@ -6335,7 +6335,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 18:00",
           "yt_video_id": "",
-          "yt_views": 1488
+          "yt_views": 1495
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
@@ -6643,7 +6643,7 @@
           "published_at": "2026-12-09 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1488
+          "views": 1495
         },
         {
           "video_id": "",
@@ -7002,7 +7002,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 584
+          "yt_views": 613
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -7708,7 +7708,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 584
+          "views": 613
         },
         {
           "video_id": "",
@@ -7768,5 +7768,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 13:16:05 KST"
+  "ct_synced_at": "2026-12-12 13:53:18 KST"
 }
