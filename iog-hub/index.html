@@ -1076,7 +1076,8 @@
     }
 
     const DM_API_URL = 'https://iog-dm-queue.iog-dm-translator-api.workers.dev';
-    const IS_MOBILE_UA = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent || '');
+    const IS_MOBILE_UA = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent || '')
+      || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent || ''));
     let _DM_BRIDGE_KEY_PROMISE = null;
     async function fetchDmKeyFromBridge() {
       if (IS_MOBILE_UA) return '';
@@ -1418,7 +1419,7 @@
       btn.innerText = '⏳ ' + files.length + '개 일괄 다운로드 중...';
 
       // 1) PC 브리지 서버(8899)로 Downloads 폴더에 일괄 저장 + 탐색기 자동 열기
-      if (!/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+      if (!IS_MOBILE_UA) {
         try {
           const res = await fetch(YMT_BRIDGE_URL + '/api/batch-download', {
             method: 'POST',
@@ -1462,7 +1463,7 @@
 
     function smartDownloadVideo(e, el, url, filename) {
       // 모바일(아이폰·아이패드·안드로이드)은 기존 브라우저 다운로드 그대로 유지
-      if (/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+      if (IS_MOBILE_UA) {
         return true;
       }
       e.preventDefault();
@@ -1529,7 +1530,7 @@
       btn.dataset.orig = origLabel;
       const isImgBatch = items.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test(v.directUrl || v.filename || v.name || ''));
       const saveHint = isImgBatch ? (items.length + '개의 이미지 저장') : '사진첩 저장';
-      const isTouchMobile = /iPhone|iPad|Android/i.test(navigator.userAgent || '') || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent || ''));
+      const isTouchMobile = IS_MOBILE_UA;
 
       // PC(데스크탑)에서는 8899 브리지로 Downloads 폴더 일괄 저장 우선 시도
       if (!isTouchMobile) {
@@ -1845,6 +1846,10 @@
     };
 
     async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms, schedOverride) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 PC 전용 기능입니다 (집 PC에서 실행하세요)');
+        return;
+      }
       const origHtml = btn.dataset.origHtml || btn.innerHTML;
       btn.dataset.origHtml = origHtml;
       btn.disabled = true;
@@ -1884,6 +1889,10 @@
     }
 
     async function extractThumbTop1(btn, chId, epId, videoFilename) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 PC 전용 기능입니다 (집 PC에서 실행하세요)');
+        return;
+      }
       const origHtml = btn.dataset.origHtml || btn.innerHTML;
       btn.dataset.origHtml = origHtml;
       btn.disabled = true;
@@ -1944,7 +1953,7 @@
 
     function epNumOrder(ep) {
       const s = String(ep.episode_id || '') + ' ' + String(ep.episode_title || '');
-      const m = s.match(/(?:EP|BM_|_0?|^0?)(\d{1,3})\b/i) || s.match(/(\d{1,3})\s*(?:호|번)/);
+      const m = s.match(/(?:EP|SF|LF|BM_|2M_|_0?|^0?)(\d{1,3})(?=\D|$)/i) || s.match(/(\d{1,3})\s*(?:호|번)/);
       return m ? parseInt(m[1], 10) : 9999;
     }
 
@@ -1968,6 +1977,10 @@
     }
 
     async function openCapcutApp(projName, btn) {
+      if (IS_MOBILE_UA) {
+        showToast(projName ? ('🎬 캡컷 프로젝트: ' + projName + ' (PC에서 열기)') : '📱 캡컷 열기는 PC 전용입니다');
+        return;
+      }
       const orig = btn ? (btn.dataset.orig || btn.innerHTML) : '';
       if (btn) {
         btn.dataset.orig = orig;
@@ -2003,7 +2016,7 @@
 
     async function fetchCapcutDrafts() {
       if (CAPCUT_DRAFTS !== null) return;
-      if (/iPhone|iPad|Android/i.test(navigator.userAgent || '')) { CAPCUT_DRAFTS = []; return; }
+      if (IS_MOBILE_UA) { CAPCUT_DRAFTS = []; return; }
       try {
         const ctrl = new AbortController();
         const t = setTimeout(() => ctrl.abort(), 1500);
@@ -2339,6 +2352,10 @@
     }
 
     async function markEpisodePublished(chId, epId, btn) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 발행완료 동기화는 PC에서 실행하세요');
+        return;
+      }
       const orig = btn.innerText;
       btn.disabled = true;
       btn.innerText = '⏳ 처리 중...';
@@ -2457,14 +2474,14 @@
           + '<div class="dock-actions">'
           + (watchUrl ? '<a class="btn-video" href="' + watchUrl + '" target="_blank" rel="noopener">▶️ 유튜브에서 보기</a>' : '')
           + (ytUrl ? '<a class="btn-dl" href="' + ytUrl + '" target="_blank" rel="noopener">⚙️ YouTube Studio 편집</a>' : '')
-          + '<button class="btn-dl" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>'
+          + (!IS_MOBILE_UA ? '<button class="btn-dl" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>' : '')
           + '</div></div>';
       }
 
       // Mode 3: Full Upload Hub Episode
       const ep = (ch.episodes || []).find(e => e.episode_id === selectedSlot.epId);
       if (!ep) return '';
-      const isMobile = /iPhone|iPad|Android/i.test(navigator.userAgent || '');
+      const isMobile = IS_MOBILE_UA;
       const vidList = ep.videos || [];
       const primaryVideoName = vidList.length ? String(vidList[0].filename || vidList[0].name || '').trim() : '';
       const schedOverride = (selectedSlot.dayLabel ? (selectedSlot.dayLabel + ' ') : '') + (selectedSlot.time || '');
@@ -2800,7 +2817,7 @@
             html += '<td><div class="scard capcut" title="캡컷 프로젝트: ' + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
               + '<div class="scard-top"><span class="scard-tag capcut">🎬 캡컷 대기</span></div>'
               + '<div class="scard-title">' + lfBadge + esc(shortD) + '</div>'
-              + '<button class="scard-act capcut" onclick="event.stopPropagation(); openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', this)">🎬 캡컷 열기</button>'
+              + (!IS_MOBILE_UA ? '<button class="scard-act capcut" onclick="event.stopPropagation(); openCapcutApp(\'' + escJs(dName) + '\', this)">🎬 캡컷 열기</button>' : '')
               + '</div></td>';
           } else {
             html += '<td><div class="scard plan"><div style="font-size:11px;font-weight:700;">빈칸</div><div class="scard-sub">제작 예정</div></div></td>';
