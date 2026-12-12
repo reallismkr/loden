@@ -36,22 +36,29 @@
     <article class="doc">
       <h1>개인정보처리방침 (Privacy Policy)</h1>
       <div class="meta">
-        시행일: 2026년 12월 9일 · 운영자: IOG · 문의: contact@tolog.kr · 홈페이지: https://tolog.kr/talktou/
+        시행일: 2026년 12월 9일 · 최종 개정일: 2026년 12월 12일 · 운영자: IOG · 문의: contact@tolog.kr · 홈페이지: https://tolog.kr/talktou/
       </div>
 
-      <h2>1. 개인정보 수집 및 대화 데이터 처리 원칙 (Zero-Log)</h2>
-      <p><strong>TalktoU</strong>는 사용자의 사적인 DM 대화 기록, 브라우저 쿠키, 메신저 계정 비밀번호 및 인증 토큰을 수집·저장·판매하지 않습니다.</p>
+      <h2>1. 개인정보 수집 및 대화 데이터 처리 원칙</h2>
+      <p><strong>TalktoU</strong>는 사용자의 사적인 DM 대화 원문, 브라우저 쿠키, 메신저 계정 비밀번호 및 인증 토큰을 영구 저장·수집·판매하지 않습니다.</p>
       <ul>
-        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 내 언어, 상대 언어, 화자 성별, 기본 말투, 플로팅 바 모드, 테마 색상, 패널 위치/크기 및 Pro 라이선스 키는 사용자 브라우저 내부에만 저장됩니다.</li>
-        <li><strong>실시간 번역 처리 및 즉시 폐기</strong>: 사용자가 활성화된 메신저 화면에서 수신 번역 또는 <code>Ctrl+Enter</code> 변환을 실행할 때, 해당 텍스트만 암호화(HTTPS) 전송되어 번역 결과를 반환한 직후 메모리에서 폐기됩니다. 운영자 데이터베이스에 대화 원문이나 번역 로그를 저장하지 않습니다.</li>
-        <li><strong>Pro 라이선스 및 일일 무료 쿼터</strong>: 무료 일일 한도(번역 100회 · AI 5회) 관리 및 Pro 구독 확인을 위해 익명 기기 ID(<code>X-Client-Id</code>)와 라이선스 상태만 최소한으로 처리하며, 언제든 삭제를 요청할 수 있습니다.</li>
+        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 내 언어, 상대 언어, 화자 성별, 기본 말투, 플로팅 바 모드, 테마 색상, 패널 위치/크기, 단어장·템플릿 및 Pro 라이선스 키 상태는 사용자 브라우저 내부에 저장됩니다.</li>
+        <li><strong>실시간 번역·TTS 처리 및 단문 익명 캐시 (최대 7일)</strong>: 사용자가 활성화된 웹 화면에서 수신 번역, <code>Ctrl+Enter</code> 변환 또는 원어민 음성(TTS)을 실행할 때 해당 텍스트만 암호화(HTTPS) 전송됩니다. 장문 대화나 개인 DM 원문은 서버에 영구 저장하지 않습니다. 단, 번역·음성 응답 속도 향상과 비용 절감을 위해 <strong>48자 이하의 짧은 일반 표현 번역·TTS 결과만 개인 식별 정보(사용자 ID·채팅방 정보) 없이 익명 해시 키로 최대 7일간 임시 캐싱(<code>TTL 7일</code>)</strong> 후 자동 만료·삭제됩니다.</li>
+        <li><strong>일일 무료 쿼터 및 Pro 라이선스 기기 인증</strong>: 무료 일일 한도(번역 100회 · AI 5종 5회 · 원어민 보이스 5회) 관리 및 Pro 구독 기기 슬롯(최대 3대) 인증을 위해 익명 기기 ID(<code>X-Client-Id</code>), 라이선스 상태 및 기기 슬롯 정보가 서버(Cloudflare D1)에 최소한으로 보관됩니다.</li>
+        <li><strong>사용자 선택 기능 데이터 보관 (Cloudflare D1)</strong>: 아래 기능은 사용자가 직접 선택하여 이용하는 경우에만 최소한의 데이터를 서버(Cloudflare D1)에 보관하며, 삭제 요청 시 즉시 파기합니다.
+          <ul>
+            <li><strong>3초 간편 로그인 &amp; 암기 게임 주간 랭킹</strong>: 사용자가 직접 입력한 이메일 주소, 닉네임, 언어별 게임 최고 점수 및 주간 보상 기록</li>
+            <li><strong>인앱 버그·기능 제보</strong>: 사용자가 직접 제출한 제보 내용, 선택 입력 이메일, 오류 진단을 위한 앱 버전·환경 메타데이터</li>
+            <li><strong>Pro 라이선스 키 인증</strong>: 결제 연동(Polar.sh)을 통해 발급된 라이선스 상태 및 등록 기기 ID(기기 해제 시 슬롯 반환)</li>
+          </ul>
+        </li>
       </ul>
 
       <h2>2. 브라우저 권한 및 호스트 접근 범위 소명</h2>
       <ul>
-        <li><code>storage</code>: 언어·성별·말투·테마·패널 크기 등 사용자 설정을 브라우저 로컬에 저장하기 위해 사용합니다.</li>
-        <li><code>tabs</code> / <code>scripting</code>: 사용자가 아이콘을 클릭하거나 지원하는 5대 DM 탭에서 플로팅 번역 패널을 열고 닫기 위해 사용합니다.</li>
-        <li><strong>지원 메신저 도메인 전용 동작</strong>: 콘텐츠 스크립트는 오직 허용된 5대 메신저(<code>instagram.com</code>, <code>messenger.com</code>, <code>facebook.com</code>, <code>x.com</code>/<code>twitter.com</code>, <code>web.whatsapp.com</code>, <code>tiktok.com</code>)에서만 실행되며, 은행·결제·인증 등 민감 웹사이트에서는 동작하지 않습니다.</li>
+        <li><code>storage</code>: 언어·성별·말투·테마·패널 크기·단어장 등 사용자 설정을 브라우저 로컬에 저장하기 위해 사용합니다.</li>
+        <li><code>activeTab</code> / <code>scripting</code>: 사용자가 확장 아이콘을 클릭하거나 현재 열려 있는 탭에서 플로팅 번역 패널 및 <code>Ctrl+Enter</code> 단축키를 열고 동기화하기 위해 사용합니다.</li>
+        <li><strong>실행 범위 (<code>https://*/*</code>) 및 민감 보안 사이트 자동 차단</strong>: 인스타그램·왓츠앱·페이스북·X·틱톡·쇼피·타오바오·1688 및 전 세계 웹사이트의 DM·채팅 입력창(<code>https://*/*</code>)에서 실시간 번역을 지원합니다. 단, 금융·결제·세무·계정 인증 등 민감 보안 사이트(국내 주요 은행, 홈택스, Google 계정, YouTube Studio, Facebook Business, 로컬호스트 등)에서는 <code>exclude_matches</code> 및 수동 주입 차단 로직으로 자동 실행이 원천 차단됩니다.</li>
       </ul>
 
       <h2>3. 100% 수동 전송 안전 모드 및 플랫폼 정책 준수</h2>
@@ -60,19 +67,20 @@
         <li><code>Ctrl+Enter</code>는 입력창의 텍스트를 번역문으로 변환할 뿐이며, 최종 확인 및 전송은 100% 사용자가 직접 수행합니다.</li>
       </ul>
 
-      <h2>4. 제3자 제공 및 문의</h2>
-      <p>사용자의 DM 대화 내용을 제3자에게 판매·공유하거나 광고·모델 학습 목적으로 사용하지 않습니다. 개인정보 관련 문의는 <strong>contact@tolog.kr</strong>로 연락해 주시기 바랍니다.</p>
+      <h2>4. 제3자 제공, 데이터 삭제 요청 및 문의</h2>
+      <p>사용자의 DM 대화 내용 및 선택 제공 정보를 제3자에게 판매하거나 광고·모델 학습 목적으로 사용하지 않습니다. 계정·랭킹·제보 데이터 삭제 요청 및 개인정보 관련 문의는 <strong>contact@tolog.kr</strong>로 연락해 주시기 바랍니다.</p>
 
       <hr />
 
       <h1>Privacy Policy (English Summary)</h1>
-      <p><strong>TalktoU (Real-Time Native DM Translator)</strong> does not store, sell, or log your private DM conversations, browsing history, cookies, or messenger credentials.</p>
+      <p><strong>TalktoU (Real-Time Native DM Translator)</strong> does not permanently store, sell, or log your private DM conversations, browsing history, cookies, or messenger credentials.</p>
       <ul>
-        <li><strong>Zero-Log Translation</strong>: Text sent for real-time translation or <code>Ctrl+Enter</code> reply conversion is transmitted over HTTPS and discarded immediately after returning the translation.</li>
-        <li><strong>Local Preferences</strong>: Language, tone, gender, theme, panel layout, and Pro license key status are stored strictly in <code>chrome.storage.local</code> on your device.</li>
-        <li><strong>Minimal Permissions</strong>: Content scripts run exclusively on supported messaging domains (Instagram, Facebook Messenger, X/Twitter, WhatsApp Web, TikTok) and never execute on banking, payment, or authentication sites.</li>
-        <li><strong>100% Manual Send Safety</strong>: The extension never auto-sends messages or runs account automation macros. Users always review and send messages manually.</li>
-        <li>Contact: <strong>contact@tolog.kr</strong></li>
+        <li><strong>Real-Time Translation &amp; 7-Day Short-Phrase Cache</strong>: Text sent for real-time translation, <code>Ctrl+Enter</code> reply conversion, or TTS is transmitted over HTTPS. Long conversations and personal DM threads are never permanently stored on our servers. To improve speed and reduce latency, <strong>only short common phrases (48 characters or fewer) and their TTS outputs are temporarily cached for up to 7 days (<code>TTL 7 days</code>) using anonymous hash keys without any user ID or chat room metadata</strong>, then automatically expired.</li>
+        <li><strong>Optional User-Initiated Features (Cloudflare D1)</strong>: Minimal account/service data is stored on Cloudflare D1 only when you explicitly opt in—specifically: (1) 3-second sign-in &amp; weekly vocabulary game leaderboard (email, nickname, scores), (2) in-app bug/feature reports (submitted message, optional email, app environment metadata), and (3) Pro license key verification &amp; device slots (up to 3 devices via <code>X-Client-Id</code>).</li>
+        <li><strong>Local Preferences</strong>: Language, tone, gender, theme, panel layout, vocabulary book, and Pro license key status are stored locally in <code>chrome.storage.local</code> on your device.</li>
+        <li><strong>Execution Scope &amp; Sensitive Site Blocking</strong>: TalktoU supports real-time translation across Instagram, WhatsApp, Facebook, X, TikTok, Shopee, Taobao, 1688, and DM/chat inputs on websites worldwide (<code>https://*/*</code>), while automatically blocking execution and manual injection on sensitive financial, payment, tax, and account-authentication sites (banks, Hometax, Google Account, YouTube Studio, Facebook Business, localhost).</li>
+        <li><strong>Minimal Permissions &amp; 100% Manual Send Safety</strong>: Uses only <code>storage</code>, <code>activeTab</code>, and <code>scripting</code>. The extension never auto-sends messages or runs account automation macros. Users always review and send messages manually.</li>
+        <li>Contact &amp; Data Deletion Requests: <strong>contact@tolog.kr</strong></li>
       </ul>
     </article>
   </div>
