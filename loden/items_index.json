@@ -1661,6 +1661,18 @@
   {
     "kind": "recipe",
     "group": "recipe",
+    "slug": "r3",
+    "code": "레시피3",
+    "title": "5분 단백질 폭탄 두부볶음밥",
+    "subtitle": "밥 없이 한 그릇 단백질 30g + ⭐핵심재료⭐ 1큰술",
+    "badge": "🍳 단백질레시피",
+    "href": "./r3/",
+    "thumb": "./assets/p_r3.jpg",
+    "updated_at": "2026-12-12 19:13"
+  },
+  {
+    "kind": "recipe",
+    "group": "recipe",
     "slug": "r2",
     "code": "레시피2",
     "title": "5분 폭신 야채 계란빵",
