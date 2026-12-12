@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 15:58 (파타야)",
+  "updated_at": "2026-12-12 16:54 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 349421
+          "yt_views": 349885
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 349421
+          "yt_views": 349885
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 349421
+          "yt_views": 349885
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 14277
+          "views": 14555
         },
         {
           "video_id": "",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 19508
+          "views": 19607
         },
         {
           "video_id": "",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 349421
+          "views": 349885
         },
         {
           "video_id": "",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 68871
+          "views": 68997
         },
         {
           "video_id": "",
@@ -677,7 +677,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14099
+          "views": 14109
         },
         {
           "video_id": "",
@@ -686,7 +686,7 @@
           "published_at": "2026-12-01 22:01",
           "is_short": true,
           "track": "shorts",
-          "views": 8918
+          "views": 8919
         },
         {
           "video_id": "",
@@ -704,7 +704,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 58051
+          "views": 58066
         },
         {
           "video_id": "",
@@ -758,7 +758,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74344
+          "views": 74356
         },
         {
           "video_id": "",
@@ -794,7 +794,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 210733
+          "views": 210756
         },
         {
           "video_id": "",
@@ -934,7 +934,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 1955
+          "yt_views": 2015
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1338,7 +1338,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "",
-          "yt_views": 1955
+          "yt_views": 2015
         },
         {
           "episode_id": "20261207_11_평택_캠프_험프리스",
@@ -1622,10 +1622,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-12 18:00",
           "yt_video_id": "",
-          "yt_views": 0
+          "yt_views": 2
         },
         {
           "episode_id": "20261204_07_주롱_해저_유류비축기지",
@@ -1719,7 +1719,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 18:00",
           "yt_video_id": "",
-          "yt_views": 2109
+          "yt_views": 2112
         },
         {
           "episode_id": "20261206_05_인천공항_재발사",
@@ -1896,12 +1896,21 @@
       "ct_schedule": [
         {
           "video_id": "",
+          "title": "1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국",
+          "status": "published",
+          "published_at": "2026-12-12 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2
+        },
+        {
+          "video_id": "",
           "title": "중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리",
           "status": "published",
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1955
+          "views": 2015
         },
         {
           "video_id": "",
@@ -1919,7 +1928,7 @@
           "published_at": "2026-12-10 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2109
+          "views": 2112
         },
         {
           "video_id": "",
@@ -1956,15 +1965,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 9033
-        },
-        {
-          "video_id": "",
-          "title": "1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국",
-          "status": "scheduled",
-          "published_at": "2026-12-12 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
         },
         {
           "video_id": "",
@@ -3679,7 +3679,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:00",
           "yt_video_id": "",
-          "yt_views": 99
+          "yt_views": 101
         },
         {
           "episode_id": "EP06_Burj_Khalifa_Wind",
@@ -4248,7 +4248,7 @@
           "published_at": "2026-12-11 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 99
+          "views": 101
         },
         {
           "video_id": "",
@@ -7021,7 +7021,7 @@
           "published_at": "2026-06-17 18:56",
           "is_short": true,
           "track": "shorts",
-          "views": 1923086
+          "views": 1923089
         },
         {
           "video_id": "",
@@ -7066,7 +7066,7 @@
           "published_at": "2026-06-13 21:54",
           "is_short": true,
           "track": "shorts",
-          "views": 145538
+          "views": 145541
         },
         {
           "video_id": "",
@@ -7400,7 +7400,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 934
+          "yt_views": 1040
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -8106,7 +8106,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 934
+          "views": 1040
         },
         {
           "video_id": "",
@@ -8166,5 +8166,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 17:58:50 KST"
+  "ct_synced_at": "2026-12-12 18:54:43 KST"
 }
