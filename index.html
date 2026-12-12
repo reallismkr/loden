@@ -1,339 +1,680 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TOLOG · IOG 채널 링크 허브</title>
-  <meta property="og:title" content="TOLOG · IOG 채널 링크 허브" />
-  <meta property="og:description" content="로덴스튜디오 · 리얼리즘 큐레이션 · IOG 앱 스튜디오 공식 바로가기" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+KR:wght@400;500;600;700;800;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>IOG App Studio — OneClip Studio · TalktoU</title>
+  <meta name="description" content="Simpler tools, better creation. Official portal for IOG App Studio — OneClip Studio and TalktoU." />
+  <link rel="icon" type="image/svg+xml" href="./app/logo.svg" />
+  <link rel="canonical" href="https://tolog.kr/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IOG App Studio" />
+  <meta property="og:url" content="https://tolog.kr/" />
+  <meta property="og:title" content="IOG App Studio — OneClip Studio · TalktoU" />
+  <meta property="og:description" content="도구가 간편해지면, 창작이 달라집니다. OneClip Studio & TalktoU 공식 앱 스튜디오." />
+  <meta property="og:image" content="https://tolog.kr/app/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IOG App Studio — OneClip Studio · TalktoU" />
+  <meta name="twitter:description" content="Simpler tools, better creation. OneClip Studio & TalktoU." />
+  <meta name="twitter:image" content="https://tolog.kr/app/og-cover.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
-    :root {
-      --bg: #fbfbfa;
-      --surface: #ffffff;
-      --surface-soft: #f3f2ee;
-      --ink: #141517;
-      --ink-soft: #4e535b;
-      --ink-muted: #7d838c;
-      --line: #e7e5df;
-      --line-strong: #d5d2c9;
-      --forest: #1f4230;
-      --forest-deep: #152e21;
-      --burgundy: #7f1d24;
-      --ocean: #2563eb;
-      --shadow-card: 0 10px 30px -14px rgba(20, 21, 23, 0.12);
-      --shadow-hover: 0 22px 46px -16px rgba(20, 21, 23, 0.2);
-    }
-
-    * { box-sizing: border-box; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
-      margin: 0; padding: 0; min-height: 100%;
-      background: var(--bg); color: var(--ink);
-      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-      word-break: keep-all; letter-spacing: -0.015em; -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      word-break: keep-all;
+      background: #080c18;
+      color: #f8fafc;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    html[lang="ja"] body {
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", -apple-system, sans-serif;
+      font-feature-settings: "palt" 1;
+    }
+    html[lang="zh-TW"] body {
+      font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", -apple-system, sans-serif;
+      font-feature-settings: "palt" 1;
+    }
+    html[lang="th"] body {
+      font-family: "Sukhumvit Set", "Noto Sans Thai", "Leelawadee UI", "Tahoma", -apple-system, sans-serif;
+    }
+    html[lang="ar"] body {
+      font-family: "Geeza Pro", "Noto Sans Arabic", "Segoe UI", "Tahoma", sans-serif;
     }
     a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; }
-    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+    img { display: block; }
 
-    .topbar {
-      border-bottom: 1px solid var(--line);
-      background: rgba(251, 251, 250, 0.92);
-      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-      position: sticky; top: 0; z-index: 20;
+    @keyframes auroraFloat {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      33% { transform: translate3d(2.5%, -3.5%, 0) scale(1.05); }
+      66% { transform: translate3d(-2.5%, 2.5%, 0) scale(0.97); }
     }
-    .topbar-inner { height: 64px; display: flex; align-items: center; justify-content: space-between; }
-    .logo { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 700; letter-spacing: 0.14em; color: var(--ink); line-height: 1; }
-    .studio-tag { font-size: 11.5px; font-weight: 700; letter-spacing: 0.16em; color: var(--ink-muted); text-transform: uppercase; }
-
-    .hero { text-align: center; padding: 58px 0 42px; }
-    .hero-kicker { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: 0.2em; color: var(--ink-muted); text-transform: uppercase; margin-bottom: 12px; }
-    .hero h1 { margin: 0 0 12px; font-family: 'Cormorant Garamond', 'Noto Serif KR', Georgia, serif; font-size: clamp(32px, 4.4vw, 48px); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; color: var(--ink); }
-    .hero p { margin: 0 auto; font-size: 15.5px; color: var(--ink-soft); max-width: 480px; line-height: 1.65; }
-
-    .gallery-section { padding: 4px 0 72px; }
-    .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
-
-    .poster-card {
-      position: relative; background: var(--surface); border: 1px solid var(--line);
-      border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
-      box-shadow: var(--shadow-card); transform-style: preserve-3d; will-change: transform, box-shadow;
-      --mx: 50%; --my: 50%; --sx: 0; --sy: 0;
-      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease;
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translate3d(0, 16px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
-    .poster-card::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 4; opacity: 0;
-      background: radial-gradient(420px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.46) 0%, rgba(255, 255, 255, 0.14) 32%, transparent 64%);
-      transition: opacity 0.28s ease;
-    }
-    .poster-card::after {
-      content: ""; position: absolute; inset: 0; border-radius: 16px; pointer-events: none; z-index: 5; opacity: 0;
-      box-shadow: inset 0 0 0 1.5px rgba(20, 21, 23, 0.14); transition: opacity 0.28s ease;
-    }
-    .poster-card.mag-card::after { box-shadow: inset 0 0 0 1.5px rgba(31, 66, 48, 0.28); }
-    .poster-card.app-card::after { box-shadow: inset 0 0 0 1.5px rgba(37, 99, 235, 0.28); }
-    .poster-card.is-tilting {
-      transition: transform 0.08s linear, box-shadow 0.12s linear, border-color 0.2s ease;
-      border-color: var(--line-strong);
-      box-shadow: calc(var(--sx) * 1px) calc(24px + var(--sy) * 1px) 48px -12px rgba(20, 21, 23, 0.24), 0 8px 18px -6px rgba(20, 21, 23, 0.12);
-    }
-    .poster-card.is-tilting::before, .poster-card.is-tilting::after, .poster-card:hover::before, .poster-card:hover::after { opacity: 1; }
-    .poster-card:hover {
-      border-color: var(--line-strong);
-      box-shadow: calc(var(--sx) * 1px) calc(24px + var(--sy) * 1px) 48px -12px rgba(20, 21, 23, 0.24), 0 8px 18px -6px rgba(20, 21, 23, 0.12);
-    }
-    @media (hover: hover) and (pointer: fine) {
-      .poster-card:hover:not(.is-tilting) { transform: perspective(1000px) translateY(-10px) scale(1.022); }
+    @keyframes shimmerText {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
     }
 
-    .poster-media { position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface-soft); }
-    .poster-media img.photo { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
-    .poster-card:hover .poster-media img.photo { transform: scale(1.045); }
-
-    .media-pill {
-      position: absolute; top: 14px; left: 14px; padding: 5px 11px; border-radius: 999px;
-      font-size: 11px; font-weight: 800; letter-spacing: 0.1em; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    .page-wrap {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      z-index: 1;
     }
-    .media-pill.light { background: rgba(255, 255, 255, 0.86); color: var(--ink); border: 1px solid rgba(20, 21, 23, 0.08); }
-    .media-pill.dark { background: rgba(18, 22, 26, 0.78); color: #f3f4f6; border: 1px solid rgba(255, 255, 255, 0.14); }
-    .media-pill.member { background: rgba(127, 29, 36, 0.92); color: #ffffff; }
-    .media-pill.app { background: rgba(37, 99, 235, 0.92); color: #ffffff; }
 
-    .mag-stage {
-      width: 100%; height: 100%;
-      background: radial-gradient(circle at 50% 35%, #27523c 0%, #163022 72%, #102319 100%);
-      display: flex; align-items: center; justify-content: center; padding: 20px; position: relative;
+    /* Ambient Aurora Wallpaper */
+    .wallpaper {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
     }
-    .mag-mini-book {
-      position: relative; height: 100%; aspect-ratio: 3 / 4; border-radius: 4px; overflow: hidden;
-      box-shadow: 0 18px 34px -8px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(244, 243, 238, 0.22);
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    .blob-1 {
+      position: absolute;
+      width: 70vw; height: 70vw; max-width: 880px; max-height: 880px;
+      top: -24%; left: -12%; border-radius: 50%;
+      background: radial-gradient(circle, rgba(56,189,248,0.32) 0%, rgba(37,99,235,0.15) 46%, transparent 72%);
+      filter: blur(62px);
+      animation: auroraFloat 16s ease-in-out infinite;
     }
-    .poster-card:hover .mag-mini-book { transform: translateY(-3px) scale(1.03); }
-    .mag-mini-book img { width: 100%; height: 100%; object-fit: cover; }
-    .mag-mini-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(16, 30, 23, 0.62) 0%, rgba(16, 30, 23, 0.08) 46%, rgba(16, 30, 23, 0.82) 100%);
-      display: flex; flex-direction: column; justify-content: space-between; padding: 11px 12px; color: #f4f3ee;
+    .blob-2 {
+      position: absolute;
+      width: 66vw; height: 66vw; max-width: 820px; max-height: 820px;
+      bottom: -24%; right: -10%; border-radius: 50%;
+      background: radial-gradient(circle, rgba(236,72,153,0.30) 0%, rgba(124,58,237,0.18) 46%, transparent 72%);
+      filter: blur(66px);
+      animation: auroraFloat 18s ease-in-out infinite reverse;
     }
-    .mag-mini-title { font-family: 'Noto Serif KR', Georgia, serif; font-size: 16px; font-weight: 900; letter-spacing: 0.08em; line-height: 1; }
-    .mag-mini-sub { font-size: 9.5px; font-weight: 700; letter-spacing: 0.08em; color: #dce4de; }
+    .blob-3 {
+      position: absolute;
+      width: 44vw; height: 44vw; max-width: 580px; max-height: 580px;
+      top: 24%; left: 34%; border-radius: 50%;
+      background: radial-gradient(circle, rgba(251,146,60,0.11) 0%, transparent 68%);
+      filter: blur(72px);
+      animation: auroraFloat 20s ease-in-out infinite;
+    }
 
-    /* Special Apple Glass Visual for Card 4: IOG App Studio */
-    .app-stage {
-      width: 100%; height: 100%;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.36), transparent 55%),
-        radial-gradient(circle at 82% 80%, rgba(99, 102, 241, 0.34), transparent 55%),
-        linear-gradient(145deg, #eef2f8 0%, #e2e8f0 100%);
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      gap: 10px; padding: 20px; position: relative;
+    /* macOS Menu Bar */
+    .menubar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      height: 38px;
+      padding: 0 20px;
+      background: rgba(11, 16, 30, 0.50);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: rgba(255,255,255,0.88);
     }
-    .app-glass-tile {
-      display: flex; flex-direction: column; align-items: center; gap: 9px;
-      padding: 15px 18px; border-radius: 18px;
-      background: rgba(255, 255, 255, 0.80); border: 1px solid rgba(255, 255, 255, 0.94);
-      box-shadow: 0 14px 32px -10px rgba(37, 99, 235, 0.28);
-      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    .menubar-left, .menubar-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
     }
-    .poster-card:hover .app-glass-tile { transform: translateY(-3px) scale(1.04); }
-    .app-icon-dock { display: flex; align-items: center; gap: 10px; }
-    .app-icon-dock img {
-      width: 46px; height: 46px; border-radius: 12px;
-      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.28);
+    .brand-link {
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
-    .app-icon-more {
-      width: 46px; height: 46px; border-radius: 12px;
-      background: rgba(37, 99, 235, 0.10); border: 1.5px dashed rgba(37, 99, 235, 0.38);
-      color: #2563eb; font-size: 16px; font-weight: 900;
-      display: grid; place-items: center;
+    .brand-star { color: #38bdf8; }
+    .nav-item { opacity: 0.76; transition: opacity 0.16s ease; }
+    .nav-item:hover { opacity: 1; }
+    .lang-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background: rgba(255,255,255,0.09);
+      color: #f8fafc;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 8px;
+      padding: 3px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      outline: none;
     }
-    .app-glass-name { font-size: 13px; font-weight: 900; color: #0f172a; letter-spacing: -0.02em; }
-    .app-glass-sub { font-size: 10px; font-weight: 800; color: #2563eb; background: rgba(37, 99, 235, 0.10); padding: 2px 9px; border-radius: 999px; }
-
-    .poster-body { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
-    .poster-meta { font-size: 12px; font-weight: 700; color: var(--ink-muted); margin-bottom: 6px; letter-spacing: 0.01em; }
-    .poster-title { margin: 0 0 10px; font-size: 20px; font-weight: 900; color: var(--ink); letter-spacing: -0.025em; line-height: 1.3; }
-    .poster-desc { margin: 0 0 22px; font-size: 14px; line-height: 1.65; color: var(--ink-soft); }
-
-    .poster-cta {
-      display: inline-flex; align-items: center; justify-content: space-between; width: 100%;
-      padding: 13px 18px; border-radius: 999px; background: var(--surface-soft); border: 1px solid var(--line);
-      font-size: 13.5px; font-weight: 800; color: var(--ink); transition: all 0.2s ease;
+    .lang-select option {
+      background: #0f172a;
+      color: #f8fafc;
     }
-    .poster-cta .arrow { font-size: 16px; transition: transform 0.2s ease; }
-    .poster-card:hover .poster-cta { background: var(--ink); border-color: var(--ink); color: #ffffff; }
-    .poster-card:hover .poster-cta .arrow { transform: translateX(4px); }
-
-    .poster-card.mag-card .poster-cta { background: #eef3ef; border-color: #cfe0d4; color: var(--forest); }
-    .poster-card.mag-card:hover .poster-cta { background: var(--forest); border-color: var(--forest); color: #ffffff; }
-
-    .poster-card.app-card .poster-cta { background: #eff6ff; border-color: #bfdbfe; color: var(--ocean); }
-    .poster-card.app-card:hover .poster-cta { background: var(--ocean); border-color: var(--ocean); color: #ffffff; }
-
-    footer { border-top: 1px solid var(--line); padding: 28px 0 42px; text-align: center; font-size: 12px; color: var(--ink-muted); line-height: 1.7; }
-    footer strong { color: var(--ink-soft); font-weight: 700; }
-
-    @media (max-width: 1060px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+    .clock {
+      font-size: 11.5px;
+      font-weight: 600;
+      opacity: 0.8;
+      font-variant-numeric: tabular-nums;
+    }
     @media (max-width: 640px) {
-      .gallery-grid { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; gap: 20px; }
-      .hero { padding: 40px 0 30px; }
-      .gallery-section { padding-bottom: 52px; }
+      .nav-item, .clock { display: none; }
     }
-    @media (max-width: 520px) {
-      .container { padding: 0 18px; }
-      .topbar-inner { height: 56px; }
-      .logo { font-size: 22px; }
-      .studio-tag { font-size: 10.5px; letter-spacing: 0.12em; }
-      .poster-body { padding: 20px 20px 22px; }
-      .poster-title { font-size: 19px; }
+
+    /* Main Center Stage */
+    .stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px 36px;
     }
+    .studio-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: #e2e8f0;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      margin-bottom: 22px;
+      animation: fadeUp 0.65s cubic-bezier(.16,1,.3,1) both;
+    }
+    .studio-dot {
+      width: 6px; height: 6px; border-radius: 999px;
+      background: #34d399;
+      box-shadow: 0 0 10px rgba(52,211,153,0.7);
+    }
+
+    .hero-title {
+      font-size: clamp(40px, 7.2vw, 88px);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+      max-width: 1020px;
+      margin: 0 auto 16px;
+      text-align: center;
+      background: linear-gradient(110deg, #ffffff 0%, #e0f2fe 36%, #fbcfe8 70%, #ffffff 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: fadeUp 0.7s cubic-bezier(.16,1,.3,1) 0.08s both, shimmerText 9s ease infinite;
+    }
+    html[lang="ja"] .hero-title,
+    html[lang="zh-TW"] .hero-title {
+      letter-spacing: -0.02em;
+      line-height: 1.16;
+    }
+    html[lang="th"] .hero-title {
+      letter-spacing: 0;
+      line-height: 1.24;
+    }
+    html[lang="ar"] .hero-title {
+      letter-spacing: 0;
+      line-height: 1.26;
+    }
+
+    .hero-sub {
+      font-size: clamp(14px, 1.5vw, 17px);
+      color: rgba(203, 213, 225, 0.88);
+      font-weight: 500;
+      max-width: 480px;
+      margin: 0 auto 44px;
+      animation: fadeUp 0.7s cubic-bezier(.16,1,.3,1) 0.16s both;
+    }
+
+    /* Compact Glass Box Dock (Single-Icon Spring Pop · Zero Jitter) */
+    .dock-wrap {
+      animation: fadeUp 0.7s cubic-bezier(.16,1,.3,1) 0.24s both;
+    }
+    .dock-shell {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 16px;
+      padding: 12px 20px 10px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(26px) saturate(190%);
+      -webkit-backdrop-filter: blur(26px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255,255,255,0.28);
+    }
+    @media (max-width: 480px) {
+      .dock-shell { gap: 12px; padding: 12px 14px 10px; border-radius: 22px; }
+    }
+
+    .dock-slot {
+      position: relative;
+      width: 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    @media (max-width: 480px) {
+      .dock-slot { width: 52px; }
+    }
+
+    .dock-visual {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-origin: bottom center;
+      transform: translate3d(0, 0, 0) scale(1);
+      transition: transform 0.26s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease, box-shadow 0.24s ease;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.36);
+      will-change: transform;
+    }
+    .dock-visual img {
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+    }
+    .dock-slot:hover .dock-visual,
+    .dock-slot:focus-visible .dock-visual {
+      transform: translate3d(0, -11px, 0) scale(1.28);
+      filter: brightness(1.07);
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.52);
+    }
+    .dock-slot:focus-visible { outline: none; }
+
+    .dock-tip {
+      position: absolute;
+      bottom: calc(100% + 22px);
+      left: 50%;
+      transform: translate3d(-50%, 6px, 0);
+      opacity: 0;
+      pointer-events: none;
+      white-space: nowrap;
+      padding: 5px 11px;
+      border-radius: 9px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #fff;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.38);
+      transition: opacity 0.16s ease, transform 0.18s ease;
+    }
+    .dock-slot:hover .dock-tip,
+    .dock-slot:focus-visible .dock-tip {
+      opacity: 1;
+      transform: translate3d(-50%, 0, 0);
+    }
+
+    .dock-label {
+      margin-top: 7px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: rgba(241, 245, 249, 0.84);
+      white-space: nowrap;
+      transition: color 0.16s ease;
+    }
+    .dock-slot:hover .dock-label { color: #ffffff; }
+    .dock-label.muted { opacity: 0.70; }
+
+    .dock-dot {
+      width: 3.5px; height: 3.5px;
+      border-radius: 999px;
+      margin-top: 3px;
+      background: rgba(255,255,255,0.88);
+    }
+    .dock-dot.dim { opacity: 0.25; }
+    .dock-dot.off { opacity: 0; }
+
+    .dock-sep {
+      width: 1px;
+      height: 42px;
+      margin: 0 2px 15px;
+      background: rgba(255, 255, 255, 0.20);
+    }
+    .dock-icon-desk {
+      background: linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.05));
+      border: 1px solid rgba(255,255,255,0.26);
+      font-size: 22px;
+    }
+    .dock-icon-labs {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid rgba(255,255,255,0.22);
+      font-size: 20px;
+      color: #60a5fa;
+    }
+
+    /* Official Review-Ready Footer */
+    footer {
+      padding: 18px 20px 22px;
+      text-align: center;
+      font-size: 11.5px;
+      color: rgba(148, 163, 184, 0.90);
+    }
+    .foot-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 16px;
+    }
+    .foot-brand {
+      font-weight: 700;
+      color: rgba(226, 232, 240, 0.92);
+    }
+    .foot-sep { opacity: 0.35; }
+    footer a { transition: color 0.16s ease; }
+    footer a:hover { color: #ffffff; text-decoration: underline; }
   </style>
 </head>
 <body>
+  <div class="wallpaper" aria-hidden="true">
+    <div class="blob-1"></div>
+    <div class="blob-2"></div>
+    <div class="blob-3"></div>
+  </div>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="logo">TOLOG</div>
-      <div class="studio-tag">IOG MEDIA STUDIO</div>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero-kicker">OFFICIAL CHANNEL HUB</div>
-        <h1>Select Your Channel</h1>
-        <p>원하시는 채널을 선택해 바로 이동하세요</p>
+  <div class="page-wrap">
+    <!-- macOS Menu Bar -->
+    <header class="menubar">
+      <div class="menubar-left">
+        <a href="./" class="brand-link"><span class="brand-star">✦</span> IOG</a>
+        <a href="./app/" class="nav-item">OneClip Studio</a>
+        <a href="./talktou/" class="nav-item">TalktoU</a>
+        <a href="mailto:contact@tolog.kr" class="nav-item" data-i18n="support">고객지원</a>
       </div>
-    </section>
-
-    <section class="gallery-section">
-      <div class="container">
-        <div class="gallery-grid">
-
-          <!-- Card 1: 로덴스튜디오 -->
-          <a class="poster-card" href="./loden/">
-            <div class="poster-media">
-              <img class="photo" src="./hub-assets/loden_card.jpg?v=3" alt="로덴스튜디오 감성 테크·라이프스타일 큐레이션" />
-              <span class="media-pill light">TECH · LIFESTYLE</span>
-            </div>
-            <div class="poster-body">
-              <div>
-                <div class="poster-meta">@loden.studios</div>
-                <h2 class="poster-title">로덴스튜디오</h2>
-                <p class="poster-desc">테크에 감성을 더한 IT · 시계 · 자동차 · 캠핑 · 스타일 아이템 큐레이션</p>
-              </div>
-              <div class="poster-cta">
-                <span>바로가기</span>
-                <span class="arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <!-- Card 2: 리얼리즘 큐레이션 & 매거진 -->
-          <a class="poster-card" href="./realism/">
-            <div class="poster-media">
-              <img class="photo" src="./hub-assets/realism_card.jpg?v=3" alt="리얼리즘 큐레이션 밀리터리·테크 추천템 및 매거진" />
-              <span class="media-pill dark">MILITARY · TECH</span>
-            </div>
-            <div class="poster-body">
-              <div>
-                <div class="poster-meta">@realism_kr</div>
-                <h2 class="poster-title">리얼리즘 큐레이션</h2>
-                <p class="poster-desc">밀리터리 · 테크 영상 속 화제의 아이템 &amp; 멤버십 주간 매거진 바로가기</p>
-              </div>
-              <div class="poster-cta">
-                <span>바로가기</span>
-                <span class="arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <!-- Card 3: IOG 앱 스튜디오 -->
-          <a class="poster-card app-card" href="./apps/">
-            <div class="poster-media">
-              <div class="app-stage">
-                <div class="app-glass-tile">
-                  <div class="app-icon-dock">
-                    <img src="./app/logo.svg" alt="OneClip Studio" />
-                    <img src="./talktou/logo.svg" alt="TalktoU" />
-                    <div class="app-icon-more">+</div>
-                  </div>
-                  <div class="app-glass-name">IOG App Studio</div>
-                  <div class="app-glass-sub">OneClip · TalktoU · More</div>
-                </div>
-              </div>
-              <span class="media-pill app">APP STUDIO</span>
-            </div>
-            <div class="poster-body">
-              <div>
-                <div class="poster-meta">OneClip · TalktoU · 차기 앱 라인업</div>
-                <h2 class="poster-title">IOG 앱 스튜디오</h2>
-                <p class="poster-desc">원클립 스튜디오 · TalktoU 실시간 DM 번역기 등 IOG 공식 크리에이터 앱 모음</p>
-              </div>
-              <div class="poster-cta">
-                <span>앱 스튜디오 보기</span>
-                <span class="arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-        </div>
+      <div class="menubar-right">
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="ko">🇰🇷 한국어</option>
+          <option value="en">🇺🇸 English</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="es">🇪🇸 Español</option>
+          <option value="zh-TW">🇹🇼 繁體中文</option>
+          <option value="pt">🇧🇷 Português</option>
+          <option value="de">🇩🇪 Deutsch</option>
+          <option value="th">🇹🇭 ภาษาไทย</option>
+          <option value="ar">🇸🇦 العربية</option>
+        </select>
+        <span id="clock" class="clock"></span>
       </div>
-    </section>
-  </main>
+    </header>
 
-  <footer>
-    <div class="container">
-      <strong>IOG MEDIA STUDIO</strong> · tolog.kr<br />
-      쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
-    </div>
-  </footer>
+    <!-- Main Center Stage -->
+    <main class="stage">
+      <div class="studio-pill">
+        <span class="studio-dot"></span>
+        <span>IOG APP STUDIO</span>
+      </div>
+
+      <h1 id="hero-title" class="hero-title">
+        도구가 간편해지면,<br />창작이 달라집니다.
+      </h1>
+
+      <p id="hero-sub" class="hero-sub">
+        원하는 IOG 앱을 선택해 바로 시작하세요.
+      </p>
+
+      <div class="dock-wrap">
+        <nav class="dock-shell" aria-label="IOG Apps">
+          <a href="./app/" class="dock-slot">
+            <span class="dock-tip" data-i18n="tipOc">OneClip Studio · 올인원 미디어 스튜디오</span>
+            <div class="dock-visual">
+              <img src="./app/logo.svg" alt="OneClip Studio" width="50" height="50" />
+            </div>
+            <span class="dock-label">OneClip</span>
+            <span class="dock-dot"></span>
+          </a>
+
+          <a href="./talktou/" class="dock-slot">
+            <span class="dock-tip" data-i18n="tipTt">TalktoU · 실시간 원어민 DM 번역기</span>
+            <div class="dock-visual">
+              <img src="./talktou/logo.svg" alt="TalktoU" width="50" height="50" />
+            </div>
+            <span class="dock-label">TalktoU</span>
+            <span class="dock-dot"></span>
+          </a>
+
+          <div class="dock-sep" aria-hidden="true"></div>
+
+          <a href="./talktou/" class="dock-slot">
+            <span class="dock-tip" data-i18n="tipDesk">TalktoU Desktop · 출시 예정</span>
+            <div class="dock-visual dock-icon-desk" aria-hidden="true">🖥️</div>
+            <span class="dock-label muted">Desktop</span>
+            <span class="dock-dot dim"></span>
+          </a>
+
+          <a href="mailto:contact@tolog.kr" class="dock-slot">
+            <span class="dock-tip" data-i18n="tipLabs">IOG Labs · 차기 앱 &amp; 문의</span>
+            <div class="dock-visual dock-icon-labs" aria-hidden="true">✦</div>
+            <span class="dock-label muted">Labs</span>
+            <span class="dock-dot off"></span>
+          </a>
+        </nav>
+      </div>
+    </main>
+
+    <!-- Official Footer (Chrome Web Store & PG Review Ready) -->
+    <footer>
+      <div class="foot-row">
+        <span class="foot-brand">© 2026 IOG App Studio</span>
+        <span class="foot-sep">·</span>
+        <a href="./app/privacy.html" data-i18n="p1">OneClip 개인정보처리방침</a>
+        <a href="./app/terms.html" data-i18n="t1">이용약관</a>
+        <a href="./talktou/privacy.html" data-i18n="p2">TalktoU 개인정보처리방침</a>
+        <a href="mailto:contact@tolog.kr">contact@tolog.kr</a>
+      </div>
+    </footer>
+  </div>
 
   <script>
-    (() => {
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      const cards = document.querySelectorAll('.poster-card');
-      const MAX_TILT = 6.5;
+    (function () {
+      const STORAGE_KEY = "iog_portal_lang";
+      const LOCALES = {
+        ko: {
+          title: "도구가 간편해지면,<br />창작이 달라집니다.",
+          sub: "원하는 IOG 앱을 선택해 바로 시작하세요.",
+          support: "고객지원",
+          tipOc: "OneClip Studio · 올인원 미디어 스튜디오",
+          tipTt: "TalktoU · 실시간 원어민 DM 번역기",
+          tipDesk: "TalktoU Desktop · 출시 예정",
+          tipLabs: "IOG Labs · 차기 앱 & 문의",
+          p1: "OneClip 개인정보처리방침",
+          t1: "이용약관",
+          p2: "TalktoU 개인정보처리방침"
+        },
+        en: {
+          title: "Simpler tools.<br />Better creation.",
+          sub: "Choose an IOG app below to launch.",
+          support: "Support",
+          tipOc: "OneClip Studio · All-in-One Media Studio",
+          tipTt: "TalktoU · Real-Time DM Translator",
+          tipDesk: "TalktoU Desktop · Coming Soon",
+          tipLabs: "IOG Labs · Next App & Contact",
+          p1: "OneClip Privacy Policy",
+          t1: "Terms of Service",
+          p2: "TalktoU Privacy Policy"
+        },
+        ja: {
+          title: "ツールがシンプルになれば<br />創作が変わる",
+          sub: "下のIOGアプリを選んで今すぐ始めましょう",
+          support: "サポート",
+          tipOc: "OneClip Studio · オールインワンメディア",
+          tipTt: "TalktoU · リアルタイムDM翻訳",
+          tipDesk: "TalktoU Desktop · 近日公開",
+          tipLabs: "IOG Labs · 次期アプリ・お問い合わせ",
+          p1: "OneClip プライバシー",
+          t1: "利用規約",
+          p2: "TalktoU プライバシー"
+        },
+        es: {
+          title: "Herramientas simples.<br />Mejor creación.",
+          sub: "Elige una app de IOG para comenzar.",
+          support: "Soporte",
+          tipOc: "OneClip Studio · Estudio Multimedia",
+          tipTt: "TalktoU · Traductor DM en Tiempo Real",
+          tipDesk: "TalktoU Desktop · Próximamente",
+          tipLabs: "IOG Labs · Próximas Apps",
+          p1: "Privacidad OneClip",
+          t1: "Términos",
+          p2: "Privacidad TalktoU"
+        },
+        "zh-TW": {
+          title: "工具更簡單<br />創作更出眾",
+          sub: "點選下方 IOG 應用程式立即開始",
+          support: "客服支援",
+          tipOc: "OneClip Studio · 全能媒體工作室",
+          tipTt: "TalktoU · 即時母語 DM 翻譯",
+          tipDesk: "TalktoU Desktop · 即將推出",
+          tipLabs: "IOG Labs · 下一款應用",
+          p1: "OneClip 隱私權",
+          t1: "服務條款",
+          p2: "TalktoU 隱私權"
+        },
+        pt: {
+          title: "Ferramentas simples.<br />Criação melhor.",
+          sub: "Escolha um app IOG abaixo para começar.",
+          support: "Suporte",
+          tipOc: "OneClip Studio · Estúdio de Mídia",
+          tipTt: "TalktoU · Tradutor de DM em Tempo Real",
+          tipDesk: "TalktoU Desktop · Em breve",
+          tipLabs: "IOG Labs · Próximos Apps",
+          p1: "Privacidade OneClip",
+          t1: "Termos",
+          p2: "Privacidade TalktoU"
+        },
+        de: {
+          title: "Einfachere Tools.<br />Bessere Kreation.",
+          sub: "Wähle eine IOG App und starte sofort.",
+          support: "Support",
+          tipOc: "OneClip Studio · Medien-Studio",
+          tipTt: "TalktoU · Echtzeit-DM-Übersetzer",
+          tipDesk: "TalktoU Desktop · Demnächst",
+          tipLabs: "IOG Labs · Nächste App",
+          p1: "OneClip Datenschutz",
+          t1: "AGB",
+          p2: "TalktoU Datenschutz"
+        },
+        th: {
+          title: "เครื่องมือที่ง่ายขึ้น<br />เปลี่ยนการสร้างสรรค์",
+          sub: "เลือกแอป IOG ด้านล่างเพื่อเริ่มต้นทันที",
+          support: "ช่วยเหลือ",
+          tipOc: "OneClip Studio · สตูดิโอมีเดียครบวงจร",
+          tipTt: "TalktoU · แปลแชท DM เรียลไทม์",
+          tipDesk: "TalktoU Desktop · เร็วๆ นี้",
+          tipLabs: "IOG Labs · แอปถัดไป",
+          p1: "ความเป็นส่วนตัว OneClip",
+          t1: "ข้อกำหนด",
+          p2: "ความเป็นส่วนตัว TalktoU"
+        },
+        ar: {
+          title: "أدوات أبسط.<br />إبداع أفضل.",
+          sub: "اختر تطبيق IOG أدناه للبدء فوراً.",
+          support: "الدعم",
+          tipOc: "OneClip Studio · استوديو الوسائط",
+          tipTt: "TalktoU · مترجم الرسائل الفوري",
+          tipDesk: "TalktoU Desktop · قريباً",
+          tipLabs: "IOG Labs · التطبيق القادم",
+          p1: "خصوصية OneClip",
+          t1: "الشروط",
+          p2: "خصوصية TalktoU"
+        }
+      };
 
-      cards.forEach((card) => {
-        card.addEventListener('pointerenter', (e) => {
-          if (e.pointerType !== 'mouse') return;
-          card.classList.add('is-tilting');
+      const COUNTRY_TO_LANG = {
+        KR: "ko",
+        JP: "ja",
+        TW: "zh-TW", HK: "zh-TW", MO: "zh-TW",
+        ES: "es", MX: "es", AR: "es", CO: "es", CL: "es", PE: "es",
+        BR: "pt", PT: "pt",
+        DE: "de", AT: "de", CH: "de",
+        TH: "th",
+        SA: "ar", AE: "ar", EG: "ar", QA: "ar", KW: "ar"
+      };
+
+      const sel = document.getElementById("lang-select");
+
+      function applyLang(code, save) {
+        const lang = LOCALES[code] ? code : "en";
+        const loc = LOCALES[lang];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+        document.getElementById("hero-title").innerHTML = loc.title;
+        document.getElementById("hero-sub").textContent = loc.sub;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const k = el.getAttribute("data-i18n");
+          if (loc[k]) el.textContent = loc[k];
         });
+        if (sel) sel.value = lang;
+        if (save) {
+          try {
+            localStorage.setItem(STORAGE_KEY, lang);
+            localStorage.setItem("oneclip_lang", lang);
+          } catch (_) {}
+        }
+      }
 
-        card.addEventListener('pointermove', (e) => {
-          if (e.pointerType !== 'mouse') return;
-          const rect = card.getBoundingClientRect();
-          const x = e.clientX - rect.left;
-          const y = e.clientY - rect.top;
-          const px = (x / rect.width) - 0.5;
-          const py = (y / rect.height) - 0.5;
+      function detectBrowserLang() {
+        const raw = (navigator.language || "en").toLowerCase();
+        if (raw.startsWith("ko")) return "ko";
+        if (raw.startsWith("ja")) return "ja";
+        if (raw.startsWith("zh")) return "zh-TW";
+        if (raw.startsWith("es")) return "es";
+        if (raw.startsWith("pt")) return "pt";
+        if (raw.startsWith("de")) return "de";
+        if (raw.startsWith("th")) return "th";
+        if (raw.startsWith("ar")) return "ar";
+        return "en";
+      }
 
-          const rotY = px * MAX_TILT * 2;
-          const rotX = -py * MAX_TILT * 2;
+      // 1. Immediate render (saved preference or browser language)
+      let saved = "";
+      try { saved = localStorage.getItem(STORAGE_KEY) || ""; } catch (_) {}
+      applyLang(saved || detectBrowserLang(), false);
 
-          card.style.setProperty('--mx', `${x.toFixed(1)}px`);
-          card.style.setProperty('--my', `${y.toFixed(1)}px`);
-          card.style.setProperty('--sx', `${(-px * 22).toFixed(1)}`);
-          card.style.setProperty('--sy', `${(-py * 14).toFixed(1)}`);
-          card.style.transform =
-            `perspective(1000px) translateY(-10px) scale(1.024) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
-        });
+      // 2. Auto IP Geolocation via Cloudflare /cdn-cgi/trace (zero external API, ~50ms)
+      if (!saved) {
+        fetch("/cdn-cgi/trace", { cache: "no-store" })
+          .then((r) => (r.ok ? r.text() : ""))
+          .then((txt) => {
+            const m = txt.match(/^loc=([A-Z]{2})$/m);
+            if (!m) return;
+            const mapped = COUNTRY_TO_LANG[m[1]] || "en";
+            applyLang(mapped, false);
+          })
+          .catch(() => {});
+      }
 
-        card.addEventListener('pointerleave', () => {
-          card.classList.remove('is-tilting');
-          card.style.transform = '';
-          card.style.setProperty('--sx', '0');
-          card.style.setProperty('--sy', '0');
-        });
-      });
+      if (sel) {
+        sel.addEventListener("change", (e) => applyLang(e.target.value, true));
+      }
+
+      // Live Menu Bar Clock
+      function updateClock() {
+        const now = new Date();
+        const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+        const el = document.getElementById("clock");
+        if (el) {
+          el.textContent =
+            days[now.getDay()] + " " +
+            String(now.getHours()).padStart(2, "0") + ":" +
+            String(now.getMinutes()).padStart(2, "0");
+        }
+      }
+      updateClock();
+      setInterval(updateClock, 30000);
     })();
   </script>
-
 </body>
 </html>
