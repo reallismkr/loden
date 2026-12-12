@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 13:38 KST",
+  "updated_at": "2026-12-12 13:53 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348792
+          "yt_views": 348976
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348792
+          "yt_views": 348976
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348792
+          "yt_views": 348976
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 13259
+          "views": 13691
         },
         {
           "video_id": "",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 19268
+          "views": 19345
         },
         {
           "video_id": "",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 348792
+          "views": 348976
         },
         {
           "video_id": "",
@@ -641,7 +641,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 12019
+          "views": 12053
         },
         {
           "video_id": "",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 68410
+          "views": 68564
         },
         {
           "video_id": "",
@@ -677,7 +677,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14094
+          "views": 14099
         },
         {
           "video_id": "",
@@ -686,7 +686,7 @@
           "published_at": "2026-12-01 22:01",
           "is_short": true,
           "track": "shorts",
-          "views": 8915
+          "views": 8918
         },
         {
           "video_id": "",
@@ -713,7 +713,7 @@
           "published_at": "2026-11-28 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 120311
+          "views": 120322
         },
         {
           "video_id": "",
@@ -794,7 +794,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 210673
+          "views": 210733
         },
         {
           "video_id": "",
@@ -1719,7 +1719,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 18:00",
           "yt_video_id": "",
-          "yt_views": 2103
+          "yt_views": 2109
         },
         {
           "episode_id": "20261206_05_인천공항_재발사",
@@ -1919,7 +1919,7 @@
           "published_at": "2026-12-10 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2103
+          "views": 2109
         },
         {
           "video_id": "",
@@ -1982,7 +1982,7 @@
           "published_at": "2026-11-28 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3987
+          "views": 3988
         },
         {
           "video_id": "",
@@ -2076,7 +2076,7 @@
           "episode_title": "EP10 — 간사이 국제공항 14m 침하 · 220만 본 샌드드레인 · 지하 900개 기둥 유압 잭업",
           "updated_at": "2026-12-12",
           "folder_url": "https://drive.google.com/drive/folders/1VpZlMznr8Tb0Cxi5OY3eDqji-Mb2fIyS",
-          "schedule_note": "[2026-12-18(금)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 41.5초 (지하 900개 기둥 유압 잭업 & 강철 스페이서 판 삽입 매크로 컷)",
+          "schedule_note": "[2026-12-14(월)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 41.5초 (지하 900개 기둥 유압 잭업 & 강철 스페이서 판 삽입 매크로 컷)",
           "thumbnail_guide": [
             {
               "rank": "1순위 (강력 추천)",
@@ -2180,9 +2180,18 @@
             }
           ],
           "publish_status": "ready",
-          "published_at": "",
-          "yt_video_id": "",
-          "yt_views": 0
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-14",
+            "date_label": "2026-12-14(월)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -2412,7 +2421,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1450
+          "yt_views": 1451
         },
         {
           "schema_version": "1.0",
@@ -2988,7 +2997,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1450
+          "yt_views": 1451
         },
         {
           "schema_version": "1.0",
@@ -3257,7 +3266,7 @@
           "published_at": "2026-12-07 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1450
+          "views": 1451
         },
         {
           "video_id": "",
@@ -3278,13 +3287,7 @@
           "views": 1434
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP10_JP_Kansai_Airport_720p",
-          "ep_num": 10,
-          "track": "shorts"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "04_why_engineers",
@@ -3383,7 +3386,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "scheduled",
+          "published_at": "2026-12-13 22:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "EP09_Hoover_Dam_Cooling",
@@ -3672,7 +3679,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:00",
           "yt_video_id": "",
-          "yt_views": 91
+          "yt_views": 99
         },
         {
           "episode_id": "EP06_Burj_Khalifa_Wind",
@@ -4241,7 +4248,7 @@
           "published_at": "2026-12-11 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 91
+          "views": 99
         },
         {
           "video_id": "",
@@ -4430,7 +4437,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "EP132_G_유식키188성장비결_261211",
@@ -6257,13 +6265,7 @@
           "publish_status": "published"
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP134_G_초소형택티컬라이트_261212",
-          "ep_num": 134,
-          "track": "shorts"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "06_beastmode",
@@ -6800,7 +6802,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 20:00",
           "yt_video_id": "",
-          "yt_views": 3155
+          "yt_views": 3156
         }
       ],
       "ct_schedule": [
@@ -6820,7 +6822,7 @@
           "published_at": "2026-12-09 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1495
+          "views": 1500
         },
         {
           "video_id": "",
@@ -6847,7 +6849,7 @@
           "published_at": "2026-12-04 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3155
+          "views": 3156
         },
         {
           "video_id": "",
@@ -7179,7 +7181,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 685
+          "yt_views": 778
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -7580,7 +7582,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 22:00",
           "yt_video_id": "",
-          "yt_views": 1177
+          "yt_views": 1278
         },
         {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
@@ -7885,7 +7887,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 685
+          "views": 778
         },
         {
           "video_id": "",
@@ -7903,7 +7905,7 @@
           "published_at": "2026-12-10 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1177
+          "views": 1278
         },
         {
           "video_id": "",
@@ -7945,5 +7947,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 14:53:35 KST"
+  "ct_synced_at": "2026-12-12 15:53:52 KST"
 }
