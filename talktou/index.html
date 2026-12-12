@@ -452,6 +452,183 @@
       background: rgba(5, 150, 105, 0.14); color: var(--green);
     }
 
+    /* === Live Interactive UI Components (v4.0 Showcase) === */
+    .feat-tab.coach-cta {
+      background: linear-gradient(135deg, rgba(251, 146, 60, 0.14), rgba(236, 72, 153, 0.12), rgba(124, 58, 237, 0.14));
+      border-color: rgba(236, 72, 153, 0.34);
+    }
+    .feat-tab.coach-cta.active {
+      border-color: #ec4899;
+      box-shadow: 0 8px 22px rgba(236, 72, 153, 0.24);
+    }
+    .live-switch {
+      display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px 4px 6px;
+      border-radius: 999px; border: 1px solid var(--oc-border); background: var(--oc-surface);
+      font-size: 11px; font-weight: 800; color: var(--oc-text); cursor: pointer; font-family: inherit;
+    }
+    .live-switch-track {
+      width: 28px; height: 16px; border-radius: 999px; background: rgba(148,163,184,0.45);
+      position: relative; transition: background 0.18s ease;
+    }
+    .live-switch-track::after {
+      content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px;
+      border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+      transition: transform 0.18s ease;
+    }
+    .live-switch.on .live-switch-track { background: var(--green); }
+    .live-switch.on .live-switch-track::after { transform: translateX(12px); }
+
+    .fbar-stage {
+      min-height: 46px; display: flex; align-items: center; justify-content: center;
+      margin-bottom: 10px; padding: 6px; border-radius: 13px;
+      background: rgba(127,127,127,0.06); border: 1px dashed var(--oc-border);
+    }
+    .fbar-full {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap;
+      padding: 6px 10px; border-radius: 12px; background: var(--oc-bg); border: 1px solid var(--oc-border);
+      box-shadow: 0 6px 16px rgba(15,23,42,0.08); font-size: 11px; font-weight: 700;
+    }
+    .fbar-mini {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px;
+      border-radius: 999px; background: var(--oc-bg); border: 1px solid var(--accent);
+      box-shadow: 0 6px 18px var(--accent-glow); font-size: 11.5px; font-weight: 800;
+    }
+    .fbar-hidden {
+      display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--oc-muted); font-weight: 700;
+    }
+    .kbd-cap {
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+      padding: 4px 9px; border-radius: 8px; font-size: 11px; font-weight: 800; font-family: inherit;
+      background: var(--oc-bg); color: var(--oc-text); border: 1px solid var(--oc-border);
+      box-shadow: 0 2px 0 var(--oc-border); cursor: pointer; transition: transform 0.1s ease;
+    }
+    .kbd-cap:active { transform: translateY(1px); box-shadow: none; }
+    .kbd-cap.primary { background: var(--accent); color: #fff; border-color: transparent; box-shadow: 0 3px 0 rgba(29,78,216,0.55); }
+
+    .fx-badge {
+      display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px;
+      background: linear-gradient(135deg, rgba(16,185,129,0.18), rgba(37,99,235,0.16));
+      border: 1px solid rgba(16,185,129,0.42); color: var(--green);
+      font-size: 11px; font-weight: 900; vertical-align: middle; margin-left: 4px;
+    }
+    .flag-dd-wrap { position: relative; display: inline-block; }
+    .flag-dd-menu {
+      position: absolute; top: calc(100% + 5px); left: 0; z-index: 30; min-width: 158px;
+      padding: 5px; border-radius: 12px; background: var(--oc-bg); border: 1px solid var(--oc-border);
+      box-shadow: 0 12px 28px rgba(15,23,42,0.22); display: none; flex-direction: column; gap: 2px;
+    }
+    .flag-dd-wrap.open .flag-dd-menu { display: flex; }
+    .flag-dd-item {
+      border: none; background: transparent; color: var(--oc-text); font-family: inherit;
+      font-size: 11.5px; font-weight: 700; padding: 6px 8px; border-radius: 8px;
+      text-align: left; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+    }
+    .flag-dd-item:hover, .flag-dd-item.active { background: var(--accent-soft); color: var(--accent); }
+
+    /* Audio Waveform */
+    .voice-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      padding: 8px 10px; border-radius: 12px; background: var(--oc-surface); border: 1px solid var(--oc-border);
+      margin-top: 8px;
+    }
+    .wave-bars { display: inline-flex; align-items: center; gap: 3px; height: 18px; }
+    .wave-bars i {
+      display: block; width: 3px; height: 6px; border-radius: 3px; background: var(--accent);
+      transition: height 0.2s ease;
+    }
+    .wave-bars.playing i { animation: wavePulse 0.72s ease-in-out infinite alternate; }
+    .wave-bars.playing.slow i { animation-duration: 1.15s; }
+    .wave-bars.playing i:nth-child(2) { animation-delay: 0.12s; }
+    .wave-bars.playing i:nth-child(3) { animation-delay: 0.24s; }
+    .wave-bars.playing i:nth-child(4) { animation-delay: 0.36s; }
+    .wave-bars.playing i:nth-child(5) { animation-delay: 0.48s; }
+    @keyframes wavePulse { from { height: 4px; opacity: 0.5; } to { height: 18px; opacity: 1; } }
+
+    .ending-hl {
+      display: inline-block; padding: 0 5px; border-radius: 6px;
+      background: var(--accent-soft); color: var(--accent); font-weight: 900;
+    }
+    .dm-input.converting {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+      transition: all 0.2s ease;
+    }
+
+    /* AI Suggestion Cards */
+    .ai-reply-opt {
+      padding: 9px 10px; border-radius: 11px; background: var(--oc-surface);
+      border: 1px solid var(--oc-border); margin-bottom: 6px; transition: border-color 0.15s ease;
+    }
+    .ai-reply-opt:hover { border-color: var(--accent); }
+    .ai-reply-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 4px; font-size: 10.5px; font-weight: 800; color: var(--accent); }
+    .ai-reply-txt { font-size: 12px; font-weight: 700; color: var(--oc-text); line-height: 1.4; }
+    .ai-reply-ko { font-size: 11px; color: var(--oc-muted); margin-top: 2px; }
+
+    /* Photo OCR Interactive Mockup */
+    .ocr-photo-box {
+      position: relative; border-radius: 14px; overflow: hidden; cursor: crosshair;
+      padding: 16px 14px; min-height: 158px;
+      background: linear-gradient(135deg, #1e293b 0%, #334155 55%, #0f172a 100%);
+      color: #f8fafc; border: 1px solid var(--oc-border); margin-bottom: 8px;
+    }
+    .ocr-photo-badge {
+      position: absolute; top: 8px; right: 8px; font-size: 10px; font-weight: 800;
+      padding: 2px 8px; border-radius: 999px; background: rgba(15,23,42,0.72); color: #cbd5e1;
+      border: 1px solid rgba(255,255,255,0.16);
+    }
+    .ocr-menu-title { font-size: 11px; letter-spacing: 0.08em; color: #fbbf24; font-weight: 800; margin-bottom: 6px; }
+    .ocr-menu-line { font-size: 15px; font-weight: 900; line-height: 1.45; }
+    .ocr-menu-sub { font-size: 11.5px; color: #cbd5e1; margin-top: 3px; }
+    .ocr-drag-box {
+      position: absolute; left: 10px; top: 34px; width: 0; height: 64px;
+      border: 2px dashed #60a5fa; border-radius: 10px; background: rgba(59,130,246,0.16);
+      opacity: 0; pointer-events: none; transition: width 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.2s ease;
+    }
+    .ocr-photo-box.scanned .ocr-drag-box { width: calc(100% - 20px); opacity: 1; }
+    .ocr-overlay-card {
+      margin-top: 10px; padding: 9px 11px; border-radius: 11px;
+      background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(12px);
+      border: 1px solid rgba(96, 165, 250, 0.55);
+      opacity: 0; transform: translateY(6px); transition: all 0.28s ease;
+    }
+    .ocr-photo-box.scanned .ocr-overlay-card { opacity: 1; transform: translateY(0); }
+
+    /* 3-Tab Coach / Study / Assistant Panel */
+    .coach-tabs {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-bottom: 9px;
+      padding: 4px; border-radius: 12px; background: var(--oc-surface); border: 1px solid var(--oc-border);
+    }
+    .coach-tab-btn {
+      border: none; background: transparent; color: var(--oc-muted); font-family: inherit;
+      font-size: 11.5px; font-weight: 800; padding: 6px 4px; border-radius: 9px; cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .coach-tab-btn.active { background: var(--accent); color: #fff; box-shadow: 0 3px 10px var(--accent-glow); }
+    .coach-sub { display: none; animation: fadeIn 0.2s ease; }
+    .coach-sub.active { display: block; }
+    .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+    .match-card {
+      padding: 8px 9px; border-radius: 10px; border: 1.5px solid var(--oc-border);
+      background: var(--oc-surface); color: var(--oc-text); font-family: inherit;
+      font-size: 11.5px; font-weight: 800; cursor: pointer; text-align: center; transition: all 0.15s ease;
+    }
+    .match-card:hover { border-color: var(--accent); }
+    .match-card.selected { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+    .match-card.matched { border-color: var(--green); background: rgba(5,150,105,0.14); color: var(--green); opacity: 0.72; cursor: default; }
+    .match-card.wrong { border-color: var(--red); background: rgba(220,38,38,0.12); }
+    .mini-toast {
+      margin-top: 7px; padding: 6px 10px; border-radius: 9px; font-size: 11px; font-weight: 800;
+      text-align: center; background: var(--accent); color: #fff; display: none;
+    }
+    .mini-toast.show { display: block; animation: fadeIn 0.18s ease; }
+
+    @media (max-width: 600px) {
+      .oc-stage-bg { padding: 10px; min-height: 360px; }
+      .oc-body { padding: 10px; }
+      .fbar-full { font-size: 10.5px; }
+      .coach-tab-btn { font-size: 10.5px; }
+    }
+
     .stage-info h4 { font-size: 17.5px; font-weight: 800; margin-bottom: 5px; }
     .stage-info .desc { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; }
     .steps-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -887,25 +1064,26 @@
       </div>
     </section>
 
-    <!-- Interactive Real-UI Showcase -->
+    <!-- Interactive Real-UI Showcase (7 Live Interactive Previews) -->
     <section id="features">
-      <h2 class="sec-title">실제 DM 채팅창 &amp; Liquid Glass 패널로 직접 체험하기</h2>
-      <p class="sec-sub">왼쪽 기능을 클릭하고, 오른쪽 실제 패널에서 직접 플랫폼 전환·말투 선택·Ctrl+Enter 변환·5색 테마를 눌러보세요!</p>
+      <h2 class="sec-title">실제 TalktoU 패널 &amp; 채팅창 라이브 UI 미리보기</h2>
+      <p class="sec-sub">왼쪽 기능을 클릭하면 오른쪽에 실제 작동하는 TalktoU UI가 열립니다. 스위치·국기·성별·Ctrl+Enter·드래그 OCR·단어 짝맞추기까지 직접 눌러보세요!</p>
 
       <div class="showcase">
         <div class="feat-list" id="featList">
-          <button class="feat-tab active" data-feat="0" type="button"><span class="feat-ico">💬</span><div class="feat-meta"><h3>실시간 수신 DM 원어민 번역 <span class="badge-tag">5대 DM</span></h3><p>인스타·왓츠앱·X·페북·틱톡 수신 메시지 아래 원어민 번역 자동 표시</p></div></button>
-          <button class="feat-tab" data-feat="1" type="button"><span class="feat-ico">⚡</span><div class="feat-meta"><h3>Ctrl+Enter 답장 변환 &amp; 말투 선택 <span class="badge-tag">직접체험</span></h3><p>한국어 입력 → Ctrl+Enter로 성별·말투 맞춤 원어민 문장 즉시 변환</p></div></button>
-          <button class="feat-tab" data-feat="2" type="button"><span class="feat-ico">🛡️</span><div class="feat-meta"><h3>100% 수동 전송 안전 모드 <span class="badge-tag">계정안전</span></h3><p>자동 발송·매크로 0% · 민감 사이트 원천 제외 · 대화 미저장</p></div></button>
-          <button class="feat-tab" data-feat="3" type="button"><span class="feat-ico">🎨</span><div class="feat-meta"><h3>시그니처 5색 테마 &amp; 3단계 플로팅 바</h3><p>그레이·다크·블루·로즈·민트 · 전체 바 / 미니 캡슐 / 숨김(Ctrl+Alt+B)</p></div></button>
-          <button class="feat-tab" data-feat="4" type="button"><span class="feat-ico">🧠</span><div class="feat-meta"><h3>🔊 자동 음성 &amp; AI 코치·비서 <span class="badge-tag pro">v4.0</span></h3><p>발음·뉘앙스·단어장 학습 + 1688·쇼피 화폐 환산·노션/구글시트 원클릭 정리</p></div></button>
-          <button class="feat-tab" data-feat="5" type="button"><span class="feat-ico">🖥️</span><div class="feat-meta"><h3>PC 카카오톡 · 라인 데스크탑 확장 <span class="badge-tag pro">예정</span></h3><p>웹 DM에 이어 Windows PC 카카오톡·라인 실시간 오버레이 번역 지원</p></div></button>
+          <button class="feat-tab active" data-feat="0" type="button"><span class="feat-ico">💬</span><div class="feat-meta"><h3>자동 번역 스위치 &amp; 3단계 플로팅 바 <span class="badge-tag">3모드</span></h3><p>전체 바 · 초슬림 미니 캡슐 · 숨김(Ctrl+Alt+B) + 인스타·카톡 실시간 번역 카드</p></div></button>
+          <button class="feat-tab" data-feat="1" type="button"><span class="feat-ico">🌐</span><div class="feat-meta"><h3>내 언어(24개국 UI) → 상대 언어(100+ 감지) <span class="badge-tag">화폐환산</span></h3><p>국기 드롭다운 · 태국어 555 뉘앙스 · 1688 위안화(¥120 → ₩23,400) 자동 환산</p></div></button>
+          <button class="feat-tab" data-feat="2" type="button"><span class="feat-ico">🔊</span><div class="feat-meta"><h3>내 성별·말투 맞춤 + 🔊 자동 음성 <span class="badge-tag">원어민</span></h3><p>남성/여성(ครับ·ค่ะ) · 반말/존댓말 즉시 전환 + 0.8x/1.0x 원어민 보이스 파형</p></div></button>
+          <button class="feat-tab" data-feat="3" type="button"><span class="feat-ico">⚡</span><div class="feat-meta"><h3>Ctrl+Enter 입력 즉시 원어민 번역 <span class="badge-tag">0.5초치환</span></h3><p>한국어 입력 후 Ctrl+Enter 키캡 클릭 시 입력창 문장 즉시 원어민 치환</p></div></button>
+          <button class="feat-tab" data-feat="4" type="button"><span class="feat-ico">✨</span><div class="feat-meta"><h3>/? 질문 AI 원어민 답변 <span class="badge-tag">네고·답장</span></h3><p>/? 20% 네고 요청 입력 → 현지 원어민 추천 답장 카드 즉시 생성·적용</p></div></button>
+          <button class="feat-tab" data-feat="5" type="button"><span class="feat-ico">🖼️</span><div class="feat-meta"><h3>사진 번역 (클릭 &amp; 드래그 영역 OCR) <span class="badge-tag">이미지OCR</span></h3><p>외국어 메뉴판·1688 상품 사진 드래그 선택 → 한국어 번역 + 원화 환산 오버레이</p></div></button>
+          <button class="feat-tab coach-cta" data-feat="6" type="button"><span class="feat-ico">🧠</span><div class="feat-meta"><h3>🧠 AI 코치 · 공부방 · AI 비서 <span class="badge-tag pro">3탭 슬라이드</span></h3><p>발음·뉘앙스 코칭 · 10초 단어 짝맞추기 · 스마트 요약 노션/구글시트 원클릭 복사</p></div></button>
         </div>
 
         <div class="stage-wrap">
           <div class="stage-meta-top">
-            <span class="stage-pill" id="stagePill">실제 UI 프리뷰 · 5대 DM 실시간 오버레이</span>
-            <span class="try-hint">상단 5색 도트를 누르면 패널과 사이트 테마가 동기화됩니다</span>
+            <span class="stage-pill" id="stagePill">라이브 UI · 자동 번역 스위치 &amp; 3단계 플로팅 바</span>
+            <span class="try-hint">상단 5색 도트로 5가지 Apple Liquid Glass 테마를 전환해 보세요</span>
           </div>
 
           <div class="oc-stage-bg">
@@ -918,154 +1096,283 @@
                   <span class="oc-dot" style="background:#ec4899" data-set-theme="rose" title="로즈 핑크"></span>
                   <span class="oc-dot" style="background:#10b981" data-set-theme="mint" title="에메랄드 민트"></span>
                 </div>
-                <span class="oc-title"><span class="safe-dot"></span> TalktoU 실시간 번역</span>
+                <span class="oc-title"><span class="safe-dot"></span> TalktoU Live</span>
                 <div class="oc-win-btns">
+                  <button class="oc-wbtn" id="hdrCoachBtn" type="button" title="🧠 AI 코치 · 비서 3탭 열기">🧠</button>
                   <button class="oc-wbtn active" type="button" title="창 고정">📌</button>
-                  <button class="oc-wbtn" type="button" title="미니 캡슐">➖</button>
                 </div>
               </div>
 
               <div class="oc-body">
-                <!-- Scene 0: Live Incoming DM Translation across 5 platforms -->
+                <!-- Scene 0: Auto Translate Switch & 3-Mode Floating Bar -->
                 <div class="demo-scene active" data-scene="0">
+                  <div class="oc-row" style="margin-bottom:8px;flex-wrap:wrap;">
+                    <button id="liveAutoSwitch" class="live-switch on" type="button" aria-pressed="true">
+                      <span class="live-switch-track"></span>
+                      <span id="liveAutoSwitchLabel">자동 번역 ON</span>
+                    </button>
+                    <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                      <button class="oc-chip active" type="button" data-fbar="full">전체 바</button>
+                      <button class="oc-chip" type="button" data-fbar="mini">미니 캡슐</button>
+                      <button class="oc-chip" type="button" data-fbar="hidden">숨김</button>
+                    </div>
+                  </div>
+                  <div class="fbar-stage" id="fbarStage">
+                    <div class="fbar-full">
+                      <span>🌐 🇰🇷 한국어 ↔ 자동감지</span>
+                      <span style="color:var(--green);">● 번역 ON</span>
+                      <span>👨 친근 · 🧠</span>
+                    </div>
+                  </div>
                   <div class="dm-chat-box">
                     <div class="dm-chat-hdr">
-                      <span id="dmPeerName">@mint_bkk (태국어 자동 감지)</span>
-                      <span class="dm-plat-tag" id="dmPlatBadge">Instagram DM</span>
+                      <span id="s0Peer">@mint_bkk (Instagram DM)</span>
+                      <div style="display:flex;gap:4px;">
+                        <button class="oc-chip active" type="button" data-s0chat="ig" style="padding:2px 7px;font-size:10px;">📸 인스타</button>
+                        <button class="oc-chip" type="button" data-s0chat="kakao" style="padding:2px 7px;font-size:10px;">💬 PC 카톡</button>
+                      </div>
                     </div>
                     <div class="dm-bubble-in">
-                      <div class="dm-orig" id="dmOrigMsg">"วันนี้ว่างไหมคะ อยากชวนไปกินคาเฟ่แถวอารีย์ด้วยกัน ☕️✨"</div>
-                      <div class="dm-trans" id="dmTransMsg"><span>🌐</span><span>"오늘 시간 괜찮으세요? 아리 근처 카페 같이 가고 싶어요 ☕️✨"</span></div>
+                      <div class="dm-orig" id="s0Orig">"วันนี้ว่างไหมคะ อยากชวนไปกินคาเฟ่แถวอารีย์ด้วยกัน ☕️✨"</div>
+                      <div class="dm-trans" id="s0Trans"><span>🌐</span><span>"오늘 시간 괜찮으세요? 아리 근처 카페 같이 가고 싶어요 ☕️✨"</span></div>
                     </div>
                     <div class="dm-safe-banner">
-                      <span>✓ 실시간 수신 번역 ON · 원문 보존</span>
+                      <span id="s0Banner">✓ 말풍선 바로 아래 원어민 번역 카드 자동 부착</span>
                       <span>🛡️ 수동 전송</span>
                     </div>
                   </div>
-                  <div class="oc-btn-bar">
-                    <button class="oc-chip active" type="button" data-plat="ig">📸 인스타 (태국어)</button>
-                    <button class="oc-chip" type="button" data-plat="wa">🟢 왓츠앱 (영어)</button>
-                    <button class="oc-chip" type="button" data-plat="x">𝕏 X DM (일본어)</button>
-                    <button class="oc-chip" type="button" data-plat="fb">💙 페북 (스페인어)</button>
-                    <button class="oc-chip" type="button" data-plat="tt">🎵 틱톡 (영어)</button>
-                  </div>
                 </div>
 
-                <!-- Scene 1: Interactive Ctrl+Enter Native Reply & Tone Selector -->
+                <!-- Scene 1: 24-Lang UI Flag Dropdown + 100+ Auto-Detect + Currency -->
                 <div class="demo-scene" data-scene="1">
+                  <div class="oc-row" style="margin-bottom:9px;flex-wrap:wrap;">
+                    <div class="flag-dd-wrap" id="flagDdWrap">
+                      <button id="flagDdBtn" class="oc-chip active" type="button">🇰🇷 내 언어: 한국어 (24개국 UI) ▾</button>
+                      <div class="flag-dd-menu" id="flagDdMenu">
+                        <button class="flag-dd-item active" type="button" data-mylang="ko"><span>🇰🇷 한국어</span><span>KO</span></button>
+                        <button class="flag-dd-item" type="button" data-mylang="en"><span>🇺🇸 English</span><span>EN</span></button>
+                        <button class="flag-dd-item" type="button" data-mylang="ja"><span>🇯🇵 日本語</span><span>JA</span></button>
+                        <button class="flag-dd-item" type="button" data-mylang="th"><span>🇹🇭 ไทย</span><span>TH</span></button>
+                        <button class="flag-dd-item" type="button" data-mylang="ar"><span>🇸🇦 العربية (RTL)</span><span>AR</span></button>
+                      </div>
+                    </div>
+                    <span class="dm-plat-tag">→ 100+ 자동 감지</span>
+                  </div>
                   <div class="dm-chat-box">
                     <div class="dm-chat-hdr">
-                      <span>⚡ 답장 변환 테스트 (직접 Ctrl+Enter 눌러보세요!)</span>
-                      <span class="dm-plat-tag" id="replyLangTag">→ 영어 (EN)</span>
-                    </div>
-                    <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px;">
-                      <button class="oc-chip active" type="button" data-rlang="en">🇺🇸 영어</button>
-                      <button class="oc-chip" type="button" data-rlang="ja">🇯🇵 일본어</button>
-                      <button class="oc-chip" type="button" data-rlang="th">🇹🇭 태국어</button>
-                      <span style="width:1px;background:var(--oc-border);margin:0 2px;"></span>
-                      <button class="oc-chip active" type="button" data-rtone="natural">내 말투</button>
-                      <button class="oc-chip" type="button" data-rtone="casual">친근 반말</button>
-                      <button class="oc-chip" type="button" data-rtone="polite">비즈니스·존댓말</button>
-                    </div>
-                    <div style="display:flex;gap:5px;margin-bottom:8px;align-items:center;font-size:11px;color:var(--oc-muted);">
-                      <span>화자 성별:</span>
-                      <button class="oc-chip active" type="button" data-rgender="male">남성</button>
-                      <button class="oc-chip" type="button" data-rgender="female">여성</button>
-                    </div>
-                    <div class="dm-input-wrap">
-                      <input id="dmReplyInput" class="dm-input" type="text" value="오늘 저녁 7시에 시간 괜찮아? 같이 밥 먹자!" aria-label="한국어 답장 입력" />
-                      <button id="btnCtrlEnter" class="dm-convert-btn" type="button">Ctrl+↵ 변환</button>
-                    </div>
-                    <div class="dm-safe-banner" id="replyStatusBanner">
-                      <span>💡 한국어 입력 후 [Ctrl+↵ 변환] 클릭 → 전송은 직접 확인 후 Enter!</span>
-                    </div>
-                  </div>
-                  <div class="oc-btn-bar">
-                    <button class="oc-chip" type="button" data-sample="dinner">예시1: 저녁 약속</button>
-                    <button class="oc-chip" type="button" data-sample="collab">예시2: 해외 협업 문의</button>
-                    <button class="oc-chip" type="button" data-sample="thanks">예시3: 팬 감사 답장</button>
-                  </div>
-                </div>
-
-                <!-- Scene 2: 100% Manual Send Safety Mode -->
-                <div class="demo-scene" data-scene="2">
-                  <div class="oc-card" style="border-color:rgba(5,150,105,0.4);background:rgba(5,150,105,0.08);">
-                    <div class="oc-row">
-                      <strong style="font-size:12.5px;color:var(--green);">🛡️ 100% 수동 전송 안전 모드 활성화됨</strong>
-                      <span class="safety-pill-ok">LOCKED ON</span>
-                    </div>
-                    <div style="font-size:11.5px;color:var(--oc-muted);margin-top:4px;">
-                      어떤 플랫폼에서도 메시지를 대신 전송하지 않습니다. 변환된 문장을 눈으로 확인한 뒤 사용자가 직접 Enter를 눌러 발송합니다.
-                    </div>
-                  </div>
-                  <div class="safety-item"><span>자동 발송 · 클릭 매크로</span><span class="safety-pill-ok">0% 원천 차단</span></div>
-                  <div class="safety-item"><span>은행 · 결제 · 인증 도메인</span><span class="safety-pill-ok">자동 제외</span></div>
-                  <div class="safety-item"><span>대화 내용 서버 DB 보관</span><span class="safety-pill-ok">Zero-Log 미저장</span></div>
-                  <div class="safety-item" style="margin-bottom:0;"><span>실행 범위 (최소 권한)</span><span class="safety-pill-ok">5대 DM 도메인 전용</span></div>
-                </div>
-
-                <!-- Scene 3: 5-Theme & 3-Mode Floating Bar -->
-                <div class="demo-scene" data-scene="3">
-                  <div class="oc-card" id="dmThemeStageBox">
-                    <div style="font-size:12.5px;font-weight:800;margin-bottom:5px;">🎨 시그니처 5색 Apple Liquid Glass</div>
-                    <div style="font-size:11.5px;color:var(--oc-muted);line-height:1.5;">
-                      상단 5색 도트(그레이·다크·블루·로즈·민트)를 눌러보세요. OneClip Studio와 동일한 글래스 디자인이 채팅창 위에 자연스럽게 녹아듭니다.
-                    </div>
-                  </div>
-                  <div class="oc-btn-bar">
-                    <button class="oc-chip active" type="button" data-barmode="full">전체 플로팅 바</button>
-                    <button class="oc-chip" type="button" data-barmode="mini">➖ 일자 미니 캡슐</button>
-                    <button class="oc-chip" type="button" data-barmode="hidden">👁️ 숨김 (Ctrl+Alt+B 복구)</button>
-                  </div>
-                </div>
-
-                <!-- Scene 4: v4.0 Auto Voice + AI Coach & Business Assistant -->
-                <div class="demo-scene" data-scene="4">
-                  <div class="dm-chat-box" id="aiHelperStage">
-                    <div class="dm-chat-hdr">
-                      <span>🔊 자동 음성 + AI 코치 (연인·학습 모드)</span>
-                      <span class="dm-plat-tag">0.8x · 발음·단어장</span>
+                      <span id="s1Peer">🇨🇳 1688 공장 도매상 (중국어 자동 감지)</span>
+                      <span class="dm-plat-tag" id="s1Tag">사입 · 화폐 환산</span>
                     </div>
                     <div class="dm-bubble-in">
-                      <div class="dm-orig">🔊 원어민 보이스 자동 재생 (0.8x): <i>"วันนี้ว่างไหมคะ"</i></div>
-                      <div class="dm-trans"><span>🧠</span><span><b>AI 코치 발음·뉘앙스:</b> 완니 왕 마이 카? ("오늘 시간 괜찮으세요?" · 부드러운 여성 존댓말 <b>ค่ะ</b>) · 단어장 저장 완료</span></div>
+                      <div class="dm-orig" id="s1Orig">"这款MOQ 100件，单价 ¥120，3天内发货。"</div>
+                      <div class="dm-trans" id="s1Trans"><span>🌐</span><span>"이 상품 MOQ 100개, 단가 ¥120 <span class="fx-badge">💱 ₩23,400</span>, 3일 내 출고됩니다."</span></div>
                     </div>
                     <div class="dm-safe-banner">
-                      <span>✓ 채팅하면서 귀가 트이는 🔊 자동 음성 + 발음·단어장 자동 기록</span>
+                      <span id="s1Hint">✓ 위안화·엔화·달러·바트 감지 즉시 실시간 원화 환산 뱃지 표시</span>
                     </div>
                   </div>
                   <div class="oc-btn-bar">
-                    <button class="oc-chip active" type="button" data-ai="coach">🔊 자동 음성 + AI 코치</button>
-                    <button class="oc-chip" type="button" data-ai="seller">📊 1688·쇼피 AI 비서</button>
-                    <button class="oc-chip" type="button" data-ai="photo">🖼 /? 답장 &amp; 사진 번역</button>
+                    <button class="oc-chip active" type="button" data-s1msg="cn1688">🇨🇳 1688 (¥120 → ₩23,400)</button>
+                    <button class="oc-chip" type="button" data-s1msg="th555">🇹🇭 태국어 (ไปกินข้าวกันไหม555)</button>
+                    <button class="oc-chip" type="button" data-s1msg="jp">🇯🇵 일본어 (¥8,500 환산)</button>
+                    <button class="oc-chip" type="button" data-s1msg="es">🇪🇸 스페인어 ($45 환산)</button>
                   </div>
                 </div>
 
-                <!-- Scene 5: PC KakaoTalk & LINE Desktop Roadmap -->
-                <div class="demo-scene" data-scene="5">
-                  <div class="oc-card" style="border-color:var(--accent);">
-                    <div class="oc-row" style="margin-bottom:6px;">
-                      <strong style="font-size:12.5px;">🖥️ Windows PC 카카오톡 · 라인 실시간 번역 (확장 예정)</strong>
-                      <span class="dm-plat-tag">ROADMAP</span>
+                <!-- Scene 2: Speaker Gender + Tone + Auto-Voice Waveform -->
+                <div class="demo-scene" data-scene="2">
+                  <div class="dm-chat-box">
+                    <div class="dm-chat-hdr">
+                      <span>한국어 원문: <strong>"오늘 저녁 같이 먹을래?"</strong></span>
+                      <span class="dm-plat-tag" id="s2Badge">🇹🇭 태국어 · 남성 · 반말</span>
                     </div>
-                    <div style="font-size:12px;color:var(--oc-muted);line-height:1.55;">
-                      웹 브라우저 5대 DM에 이어, PC 카카오톡과 LINE 데스크탑 창 옆에도 동일한 Apple Liquid Glass 오버레이 패널이 자동으로 따라붙어 실시간 번역과 <code>Ctrl+Enter</code> 답장 변환을 지원할 예정입니다.
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px;">
+                      <button class="oc-chip active" type="button" data-s2gender="male">👨 남성 화자</button>
+                      <button class="oc-chip" type="button" data-s2gender="female">👩 여성 화자</button>
+                      <span style="width:1px;background:var(--oc-border);margin:0 2px;"></span>
+                      <button class="oc-chip active" type="button" data-s2tone="casual">💬 친근 반말</button>
+                      <button class="oc-chip" type="button" data-s2tone="polite">🙏 정중 존댓말</button>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:9px;">
+                      <button class="oc-chip active" type="button" data-s2lang="th">🇹🇭 태국어 (ครับ/ค่ะ)</button>
+                      <button class="oc-chip" type="button" data-s2lang="ja">🇯🇵 일본어 (僕/私)</button>
+                      <button class="oc-chip" type="button" data-s2lang="en">🇺🇸 영어</button>
+                    </div>
+                    <div class="dm-bubble-in" style="margin-bottom:6px;">
+                      <div class="dm-orig" id="s2Out" style="font-size:13.5px;">"เย็นนี้ไปกินข้าวด้วยกันไหม<span class="ending-hl">ครับ</span>"</div>
+                      <div class="dm-trans" id="s2Pron" style="font-size:11.5px;"><span>🗣️</span><span>발음: 옌니 빠이 낀 카오 두어이 깐 마이 <b>크랍</b>? (남성 친근 어미 적용)</span></div>
+                    </div>
+                    <div class="voice-bar">
+                      <div style="display:flex;align-items:center;gap:8px;">
+                        <button id="s2VoicePlay" class="oc-chip active" type="button">🔊 자동 음성 재생</button>
+                        <div class="wave-bars playing" id="s2Wave"><i></i><i></i><i></i><i></i><i></i></div>
+                      </div>
+                      <div style="display:flex;align-items:center;gap:4px;">
+                        <button class="oc-chip" type="button" data-s2speed="0.8">0.8x</button>
+                        <button class="oc-chip active" type="button" data-s2speed="1.0">1.0x</button>
+                      </div>
                     </div>
                   </div>
-                  <div class="safety-item"><span>PC 카카오톡 실시간 채팅방 연동</span><span class="dm-plat-tag">개발 진행 중</span></div>
-                  <div class="safety-item" style="margin-bottom:0;"><span>PC LINE 데스크탑 + 동일 Pro 계정 통합</span><span class="dm-plat-tag">동시 지원 예정</span></div>
+                </div>
+
+                <!-- Scene 3: Ctrl+Enter Instant Native Replacement -->
+                <div class="demo-scene" data-scene="3">
+                  <div class="dm-chat-box">
+                    <div class="dm-chat-hdr">
+                      <span>⚡ 실제 메신저 입력창 치환 테스트</span>
+                      <span class="dm-plat-tag" id="s3LangTag">→ 영어 (EN)</span>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px;align-items:center;justify-content:space-between;">
+                      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                        <button class="oc-chip active" type="button" data-s3lang="en">🇺🇸 영어</button>
+                        <button class="oc-chip" type="button" data-s3lang="th">🇹🇭 태국어</button>
+                        <button class="oc-chip" type="button" data-s3lang="ja">🇯🇵 일본어</button>
+                      </div>
+                      <button id="s3AutoDemo" class="oc-chip" type="button">▶ 자동 시연</button>
+                    </div>
+                    <div class="dm-bubble-in" style="margin-bottom:8px;">
+                      <div class="dm-orig" style="font-size:11.5px;color:var(--oc-muted);">상대방: "Are you free tonight? Let me know!"</div>
+                    </div>
+                    <div class="dm-input-wrap">
+                      <input id="s3Input" class="dm-input" type="text" value="오늘 저녁 7시에 시간 괜찮아? 같이 밥 먹자!" aria-label="한국어 답장 입력창" />
+                      <button id="s3CtrlBtn" class="kbd-cap primary" type="button">Ctrl + ↵</button>
+                    </div>
+                    <div class="dm-safe-banner" id="s3Status">
+                      <span>💡 한국어 입력 후 [Ctrl + ↵] 클릭 → 0.5초 만에 원어민 문장으로 즉시 치환!</span>
+                      <span>🛡️ 수동</span>
+                    </div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip" type="button" data-s3sample="dinner">예시1: 저녁 약속</button>
+                    <button class="oc-chip" type="button" data-s3sample="nego">예시2: 1688 단가 문의</button>
+                    <button class="oc-chip" type="button" data-s3sample="thanks">예시3: 팬 감사 답장</button>
+                  </div>
+                </div>
+
+                <!-- Scene 4: /? AI Native Reply & Nego Cards -->
+                <div class="demo-scene" data-scene="4">
+                  <div class="dm-chat-box">
+                    <div class="dm-chat-hdr">
+                      <span>✨ /? AI 원어민 네고·답장 추천</span>
+                      <span class="dm-plat-tag" id="s4Tag">1688 · 비즈니스 네고</span>
+                    </div>
+                    <div class="dm-input-wrap" style="margin-top:0;margin-bottom:9px;">
+                      <input id="s4Input" class="dm-input" type="text" value="/? 이거 20% 깎아달라고 정중하게 말해줘" readonly aria-label="/? AI 명령 입력" />
+                      <button id="s4GenBtn" class="dm-convert-btn" type="button">✨ 생성</button>
+                    </div>
+                    <div id="s4Cards"></div>
+                    <div class="mini-toast" id="s4Toast"></div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-s4preset="nego">💰 20% 네고 요청</button>
+                    <button class="oc-chip" type="button" data-s4preset="collab">🤝 협찬 단가 회신</button>
+                    <button class="oc-chip" type="button" data-s4preset="delay">☕️ 내일로 정중히 미루기</button>
+                  </div>
+                </div>
+
+                <!-- Scene 5: Photo Click & Drag Area OCR -->
+                <div class="demo-scene" data-scene="5">
+                  <div class="ocr-photo-box scanned" id="ocrPhotoBox" title="클릭해서 영역 OCR 다시 스캔">
+                    <span class="ocr-photo-badge" id="ocrBadge">📷 일본 라멘 메뉴판 · 클릭하여 스캔</span>
+                    <div class="ocr-menu-title" id="ocrMenuTitle">TOKYO RAMEN HOUSE · MENU</div>
+                    <div class="ocr-menu-line" id="ocrMenuLine">特製濃厚豚骨ラーメン · ¥1,180</div>
+                    <div class="ocr-menu-sub" id="ocrMenuSub">半熟味玉トッピング +¥150 / 替え玉無料</div>
+                    <div class="ocr-drag-box"></div>
+                    <div class="ocr-overlay-card" id="ocrOverlayCard">
+                      <div style="font-size:11px;color:#93c5fd;font-weight:800;margin-bottom:2px;">✂️ 드래그 영역 OCR 번역 완료</div>
+                      <div style="font-size:12.5px;font-weight:800;color:#fff;" id="ocrResMain">특제 진한 돈코츠 라멘 · ¥1,180 <span class="fx-badge">💱 ₩11,100</span></div>
+                      <div style="font-size:11px;color:#cbd5e1;margin-top:2px;" id="ocrResSub">반숙 맛계란 추가 +¥150(₩1,410) / 면 사리 추가 무료</div>
+                    </div>
+                  </div>
+                  <div class="oc-btn-bar">
+                    <button class="oc-chip active" type="button" data-ocr="ramen">🍜 일본 메뉴판 OCR</button>
+                    <button class="oc-chip" type="button" data-ocr="wholesale">📦 1688 도매 견적표 OCR</button>
+                    <button id="btnRescanOcr" class="oc-chip" type="button">✂️ 드래그 영역 다시 스캔</button>
+                  </div>
+                </div>
+
+                <!-- Scene 6: 🧠 AI Coach · Study Room · AI Assistant (3-Tab Slide) -->
+                <div class="demo-scene" data-scene="6">
+                  <div class="coach-tabs" role="tablist">
+                    <button class="coach-tab-btn active" type="button" data-ctab="coach">🎓 AI 코치</button>
+                    <button class="coach-tab-btn" type="button" data-ctab="study">📚 공부방</button>
+                    <button class="coach-tab-btn" type="button" data-ctab="assist">📋 AI 비서</button>
+                  </div>
+
+                  <!-- Sub 1: AI Coach -->
+                  <div class="coach-sub active" data-csub="coach">
+                    <div class="dm-chat-box" style="margin-bottom:0;">
+                      <div class="dm-chat-hdr">
+                        <span>🎓 최근 문장 발음 · 뉘앙스 코칭</span>
+                        <button id="btnCoachStar" class="oc-chip" type="button" style="padding:3px 8px;font-size:10.5px;">⭐ 단어장 저장</button>
+                      </div>
+                      <div class="dm-bubble-in" style="margin-bottom:7px;">
+                        <div class="dm-orig">"วันนี้ว่างไหมคะ" <span style="color:var(--oc-muted);font-weight:600;">(완니 왕 마이 카?)</span></div>
+                        <div class="dm-trans"><span>🌐</span><span>"오늘 시간 괜찮으세요?"</span></div>
+                      </div>
+                      <div class="oc-card" style="margin-bottom:0;border-color:rgba(245,158,11,0.4);background:rgba(245,158,11,0.08);">
+                        <div style="font-size:11.5px;font-weight:800;color:#d97706;margin-bottom:2px;">⚠️ 원어민 뉘앙스 포인트</div>
+                        <div style="font-size:11.5px;color:var(--oc-text);line-height:1.45;">
+                          여성 화자가 부드럽게 물어보는 정중 표현(<b>ค่ะ</b>)입니다. 남성으로 답할 땐 <b>ว่างครับ(왕 크랍)</b>으로 받으면 완벽해요!
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sub 2: Study Room (Playable 10s Match Madness!) -->
+                  <div class="coach-sub" data-csub="study">
+                    <div class="dm-chat-box" style="margin-bottom:0;">
+                      <div class="dm-chat-hdr">
+                        <span>🎮 10초 컷 단어 짝맞추기 (직접 눌러보세요!)</span>
+                        <span class="dm-plat-tag" id="matchScoreBadge">0 / 3 매칭</span>
+                      </div>
+                      <div class="match-grid" id="matchGrid">
+                        <button class="match-card" type="button" data-mleft="1">ว่างไหม</button>
+                        <button class="match-card" type="button" data-mright="2">진짜 맛있어</button>
+                        <button class="match-card" type="button" data-mleft="2">อร่อยมาก</button>
+                        <button class="match-card" type="button" data-mright="3">얼마예요?</button>
+                        <button class="match-card" type="button" data-mleft="3">เท่าไหร่</button>
+                        <button class="match-card" type="button" data-mright="1">시간 있어?</button>
+                      </div>
+                      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;">
+                        <span id="matchHint" style="font-size:11px;color:var(--oc-muted);font-weight:700;">왼쪽 외국어와 오른쪽 한국어 뜻을 짝지어 보세요!</span>
+                        <button id="btnMatchReset" class="oc-chip" type="button" style="padding:3px 8px;font-size:10.5px;">↻ 리셋</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sub 3: AI Assistant (Summary & 1-Click Export) -->
+                  <div class="coach-sub" data-csub="assist">
+                    <div class="dm-chat-box" style="margin-bottom:0;">
+                      <div class="dm-chat-hdr">
+                        <span>📋 1688·쇼피 거래 스마트 요약</span>
+                        <span class="dm-plat-tag">원클릭 내보내기</span>
+                      </div>
+                      <div class="oc-card" style="margin-bottom:8px;font-size:11.5px;line-height:1.55;">
+                        <div><strong>• 품목:</strong> 스테인리스 텀블러 500ml (로고 각인)</div>
+                        <div><strong>• 조건:</strong> MOQ 300개 · 단가 ¥28.5 <span class="fx-badge">💱 ₩5,560</span></div>
+                        <div><strong>• 납기:</strong> 결제 후 7일 출고 (해운 특송 가능)</div>
+                      </div>
+                      <div class="oc-btn-bar" style="margin-top:0;">
+                        <button class="oc-chip active" type="button" data-export="notion">📝 노션 MD 복사</button>
+                        <button class="oc-chip" type="button" data-export="sheet">📊 구글시트 TSV 복사</button>
+                        <button class="oc-chip" type="button" data-export="csv">💾 CSV 저장</button>
+                      </div>
+                      <div class="mini-toast" id="assistToast"></div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
           <div class="stage-info">
-            <h4 id="stageTitle">5대 글로벌 DM 실시간 수신 번역</h4>
-            <p class="desc" id="stageDesc">인스타그램·페이스북 메신저·X·왓츠앱·틱톡 DM 채팅방을 열면 상대방이 보낸 외국어 메시지 바로 아래에 원어민 감성의 한국어 번역이 실시간으로 표시됩니다.</p>
+            <h4 id="stageTitle">자동 번역 스위치 &amp; 3단계 플로팅 바</h4>
+            <p class="desc" id="stageDesc">전체 바·초슬림 일자 미니 캡슐·완전 숨김(Ctrl+Alt+B 복구) 3단계로 화면 방해 없이 쓰고, 인스타·PC 카톡 말풍선 아래에 원어민 번역 카드가 자연스럽게 붙습니다.</p>
             <div class="steps-row" id="stageSteps">
-              <div class="step-chip"><b>STEP 1</b>5대 DM 채팅방 열기</div>
-              <div class="step-chip"><b>STEP 2</b>상대 언어 자동 감지 &amp; 실시간 번역</div>
-              <div class="step-chip"><b>STEP 3</b>원문·번역 나란히 보며 즉시 이해</div>
+              <div class="step-chip"><b>STEP 1</b>자동 번역 스위치 ON/OFF 전환</div>
+              <div class="step-chip"><b>STEP 2</b>전체 바 · 미니 캡슐 · 숨김 선택</div>
+              <div class="step-chip"><b>STEP 3</b>수신 DM 말풍선 아래 즉시 번역</div>
             </div>
           </div>
         </div>
@@ -1327,43 +1634,49 @@
         btn.addEventListener("click", () => applyTheme(btn.dataset.setTheme));
       });
 
-      // 2) Interactive 6-Feature Showcase
+      // 2) Interactive 7-Feature Live UI Showcase
       const DATA = [
         {
-          pill: "실제 UI 프리뷰 · 5대 DM 실시간 오버레이",
-          title: "5대 글로벌 DM 실시간 수신 번역",
-          desc: "인스타그램·페이스북 메신저·X·왓츠앱·틱톡 DM 채팅방을 열면 상대방이 보낸 외국어 메시지 바로 아래에 원어민 감성의 한국어 번역이 실시간으로 표시됩니다.",
-          steps: [["STEP 1", "5대 DM 채팅방 열기"], ["STEP 2", "상대 언어 자동 감지 & 실시간 번역"], ["STEP 3", "원문·번역 나란히 보며 즉시 이해"]]
+          pill: "라이브 UI · 자동 번역 스위치 & 3단계 플로팅 바",
+          title: "자동 번역 스위치 & 3단계 플로팅 바",
+          desc: "전체 바·초슬림 일자 미니 캡슐·완전 숨김(Ctrl+Alt+B 복구) 3단계로 화면 방해 없이 쓰고, 인스타·PC 카톡 말풍선 아래에 원어민 번역 카드가 자연스럽게 붙습니다.",
+          steps: [["STEP 1", "자동 번역 스위치 ON/OFF 전환"], ["STEP 2", "전체 바 · 미니 캡슐 · 숨김 선택"], ["STEP 3", "수신 DM 말풍선 아래 즉시 번역"]]
         },
         {
-          pill: "실제 UI 프리뷰 · Ctrl+Enter 0.5초 원어민 변환",
-          title: "Ctrl+Enter 자동 언어 감지 & 성별·말투 맞춤 변환",
-          desc: "채팅 입력창에 한국어로 편하게 적은 뒤 Ctrl+Enter를 누르면 상대방 언어와 내가 고른 성별(남/여)·말투(내 말투·친근 반말·비즈니스)에 맞춰 원어민 문장으로 즉시 변환됩니다.",
-          steps: [["STEP 1", "DM 입력창에 한국어로 답장 작성"], ["STEP 2", "Ctrl+Enter로 원어민 문장 즉시 변환"], ["STEP 3", "문장 확인 후 직접 Enter로 안전 전송"]]
+          pill: "라이브 UI · 24개국 UI & 100+ 자동 감지 · 화폐 환산",
+          title: "내 언어(24개국 UI) → 상대 언어(100+ 자동 감지)",
+          desc: "전 세계 65억 명이 쓰는 24개 언어 UI와 100+ 자동 감지를 지원합니다. 태국어 555 뉘앙스부터 1688 위안화(¥120 → ₩23,400) 실시간 환산 뱃지까지 즉시 표시됩니다.",
+          steps: [["STEP 1", "국기 드롭다운으로 24개국 UI 전환"], ["STEP 2", "상대 언어 100+ 자동 감지"], ["STEP 3", "현지 화폐(¥·$·฿) 원화 자동 환산"]]
         },
         {
-          pill: "실제 UI 프리뷰 · 계정 정지 위험 0%",
-          title: "100% 수동 전송 안전 모드 & 최소 권한 보호",
-          desc: "자동 발송·매크로 클릭 기능을 완전히 배제했습니다. 5대 메신저 도메인에서만 동작하며 은행·결제·인증 사이트에서는 원천 비활성화되고 대화 내용은 저장하지 않습니다.",
-          steps: [["STEP 1", "자동 발송·매크로 0% 원천 차단"], ["STEP 2", "변환 문장 확인 후 사용자 직접 전송"], ["STEP 3", "민감 사이트 제외 · Zero-Log 보장"]]
+          pill: "라이브 UI · 원어민 성별·말투 + 🔊 자동 음성 보이스",
+          title: "내 성별(원어민 화자) & 기본 말투 + 🔊 자동 음성",
+          desc: "남성/여성 화자와 반말/존댓말을 고르면 같은 문장도 태국어 ครับ/ค่ะ·일본어 僕/私처럼 원어민 어미로 즉시 바뀌며, 0.8x/1.0x 자동 음성으로 귀가 트입니다.",
+          steps: [["STEP 1", "남성/여성 · 반말/존댓말 선택"], ["STEP 2", "현지 성별 어미 원어민 변환"], ["STEP 3", "🔊 0.8x / 1.0x 자동 음성 공부"]]
         },
         {
-          pill: "실제 UI 프리뷰 · OneClip 패밀리 디자인",
-          title: "시그니처 5색 테마 & 3단계 플로팅 바",
-          desc: "OneClip Studio와 동일한 그레이·다크·블루·로즈·민트 5가지 Apple Liquid Glass 테마를 지원하며, 전체 바·일자 미니 캡슐·숨김(Ctrl+Alt+B 복구) 모드를 자유롭게 전환합니다.",
-          steps: [["STEP 1", "상단 5색 도트로 취향 맞춤 테마 적용"], ["STEP 2", "전체 바 / 미니 아이콘 / 숨김 전환"], ["STEP 3", "창 위치·크기 3방향 자유 리사이즈"]]
+          pill: "라이브 UI · Ctrl+Enter 0.5초 입력창 즉시 치환",
+          title: "Ctrl+Enter 입력 즉시 원어민 번역",
+          desc: "메신저 입력창에 한국어로 편하게 적고 Ctrl+Enter를 누르면 번역기 창을 열지 않고도 입력창 내용이 원어민 문장으로 즉시 치환됩니다. 전송은 100% 수동 확인!",
+          steps: [["STEP 1", "입력창에 한국어로 편하게 작성"], ["STEP 2", "Ctrl+Enter로 0.5초 원어민 치환"], ["STEP 3", "문장 확인 후 직접 Enter 안전 전송"]]
         },
         {
-          pill: "실제 UI 프리뷰 · 🔊 자동 음성 + 🧠 AI 코치·비서 (v4.0)",
-          title: "채팅하면서 귀가 트이는 🔊 자동 음성 + AI 코치·비서",
-          desc: "연인·학습 유저는 원어민 남/여 AI 보이스·0.8x·자동 음성과 발음·뉘앙스·단어장 코칭으로 실력을 키우고, 비즈니스·셀러 유저는 1688·쇼피 상담부터 현지 화폐 환산·노션/구글시트 원클릭 정리까지 AI 비서로 끝낼 수 있습니다.",
-          steps: [["STEP 1", "🔊 자동 음성 공부 모드 (0.8x·남/여 보이스)"], ["STEP 2", "🧠 AI 코치 발음·뉘앙스·단어장 저장"], ["STEP 3", "📊 현지 화폐 환산 · 노션/구글시트 내보내기"]]
+          pill: "라이브 UI · /? 질문 AI 원어민 네고·답장 추천",
+          title: "/? 질문 AI 원어민 답변",
+          desc: "어떻게 말해야 할지 막힐 때 채팅창에 '/? 20% 깎아달라고 정중하게 말해줘'처럼 적으면 현지 원어민 네고·회신 카드가 바로 뜨고 1클릭으로 입력창에 적용됩니다.",
+          steps: [["STEP 1", "채팅창에 '/? 원하는 의도' 입력"], ["STEP 2", "AI 원어민 추천 카드 2종 생성"], ["STEP 3", "[입력창에 적용] 1클릭 완료"]]
         },
         {
-          pill: "패밀리 로드맵 · Windows 데스크탑 확장",
-          title: "PC 카카오톡 · 라인 데스크탑 실시간 번역 (예정)",
-          desc: "브라우저 5대 DM에서 검증된 동일한 Liquid Glass 패널과 Ctrl+Enter 워크플로우를 Windows PC 카카오톡과 LINE 데스크탑 앱까지 그대로 확장합니다.",
-          steps: [["STEP 1", "PC 카톡·라인 채팅창 자동 인식"], ["STEP 2", "실시간 오버레이 번역 & Ctrl+Enter"], ["STEP 3", "동일 IOG 계정으로 웹·PC 통합 연동"]]
+          pill: "라이브 UI · 클릭 & 드래그 영역 이미지 OCR",
+          title: "사진 번역 (클릭 & 드래그 영역 OCR)",
+          desc: "외국어 메뉴판이나 1688 도매 견적 이미지를 드래그해 선택하면 스크린샷 앱 없이도 사진 위에 한국어 번역과 실시간 원화 환산 말풍선이 바로 뜹니다.",
+          steps: [["STEP 1", "채팅 이미지 클릭 또는 영역 드래그"], ["STEP 2", "외국어 텍스트 자동 OCR 인식"], ["STEP 3", "한국어 번역 + 원화 환산 오버레이"]]
+        },
+        {
+          pill: "라이브 UI · 🧠 AI 코치 · 공부방 · AI 비서 (3탭 슬라이드)",
+          title: "🧠 AI 코치 · 공부방 · AI 비서 (우측 슬라이드 3탭)",
+          desc: "본창 옆으로 부드럽게 열리는 3탭 슬라이드 패널에서 발음·뉘앙스 코칭, 10초 단어 짝맞추기 게임, 1688·쇼피 스마트 요약 노션/구글시트 원클릭 복사를 모두 끝내세요.",
+          steps: [["STEP 1", "🎓 AI 코치 발음·뉘앙스·단어장"], ["STEP 2", "📚 공부방 10초 컷 단어 짝맞추기"], ["STEP 3", "📋 AI 비서 노션·시트 1클릭 복사"]]
         }
       ];
 
@@ -1373,13 +1686,12 @@
       const titleEl = document.getElementById("stageTitle");
       const descEl = document.getElementById("stageDesc");
       const stepsEl = document.getElementById("stageSteps");
-      let cur = 0;
 
       function activate(idx) {
-        cur = idx;
         tabs.forEach((t, i) => t.classList.toggle("active", i === idx));
         scenes.forEach((s, i) => s.classList.toggle("active", i === idx));
         const d = DATA[idx];
+        if (!d) return;
         pillEl.textContent = d.pill;
         titleEl.textContent = d.title;
         descEl.textContent = d.desc;
@@ -1389,6 +1701,8 @@
       tabs.forEach((tab, idx) => {
         tab.addEventListener("click", () => activate(idx));
       });
+      const hdrCoachBtn = document.getElementById("hdrCoachBtn");
+      if (hdrCoachBtn) hdrCoachBtn.addEventListener("click", () => activate(6));
 
       function setChipGroupActive(btn, selector) {
         const parent = btn.parentElement;
@@ -1396,202 +1710,393 @@
         btn.classList.add("active");
       }
 
-      // Scene 0: Platform Switcher
-      const PLAT_DATA = {
+      // Scene 0: Auto-Translate Switch + 3-Mode Floating Bar + IG/Kakao
+      let s0On = true;
+      let s0Bar = "full";
+      let s0Chat = "ig";
+      const S0_CHATS = {
         ig: {
-          peer: "@mint_bkk (태국어 자동 감지)",
-          badge: "Instagram DM",
+          peer: "@mint_bkk (Instagram DM)",
           orig: '"วันนี้ว่างไหมคะ อยากชวนไปกินคาเฟ่แถวอารีย์ด้วยกัน ☕️✨"',
           trans: '"오늘 시간 괜찮으세요? 아리 근처 카페 같이 가고 싶어요 ☕️✨"'
         },
-        wa: {
-          peer: "Alex · Buyer (영어 자동 감지)",
-          badge: "WhatsApp Web",
-          orig: '"Hey! Could you send over the updated MOQ and shipping quote by Friday?"',
-          trans: '"안녕하세요! 금요일까지 업데이트된 최소주문수량(MOQ)과 배송 견적 보내주실 수 있을까요?"'
-        },
-        x: {
-          peer: "@yuki_tokyo (일본어 자동 감지)",
-          badge: "X (Twitter) DM",
-          orig: '"昨日の動画めちゃくちゃ良かったです！コラボとか興味ありますか？🙌"',
-          trans: '"어제 영상 진짜 너무 좋았어요! 혹시 콜라보 같은 것도 관심 있으신가요? 🙌"'
-        },
-        fb: {
-          peer: "Sofia M. (스페인어 자동 감지)",
-          badge: "Facebook Messenger",
-          orig: '"¡Hola! Me encantó tu producto, ¿hacen envíos internacionales a México?"',
-          trans: '"안녕하세요! 제품이 너무 마음에 드는데, 멕시코로 해외 배송도 되나요?"'
-        },
-        tt: {
-          peer: "@chris_edits (영어 자동 감지)",
-          badge: "TikTok DM",
-          orig: '"Bro this edit goes crazy 🔥 what software did you use for the captions?"',
-          trans: '"와 이 편집 미쳤다 🔥 자막은 어떤 프로그램으로 만든 거예요?"'
+        kakao: {
+          peer: "Kenji · Tokyo (PC 카카오톡)",
+          orig: '"明日の14時にサンプル発送します！追跡番号あとで送りますね📦"',
+          trans: '"내일 오후 2시에 샘플 발송합니다! 운송장 번호는 나중에 보내드릴게요 📦"'
         }
       };
-      document.querySelectorAll("[data-plat]").forEach((btn) => {
+      function renderScene0() {
+        const sw = document.getElementById("liveAutoSwitch");
+        const swLbl = document.getElementById("liveAutoSwitchLabel");
+        const fbarStage = document.getElementById("fbarStage");
+        const c = S0_CHATS[s0Chat];
+        if (sw) {
+          sw.classList.toggle("on", s0On);
+          sw.setAttribute("aria-pressed", s0On ? "true" : "false");
+        }
+        if (swLbl) swLbl.textContent = s0On ? "자동 번역 ON" : "자동 번역 OFF";
+        if (fbarStage) {
+          if (s0Bar === "full") {
+            fbarStage.innerHTML = `<div class="fbar-full"><span>🌐 🇰🇷 한국어 ↔ 자동감지</span><span style="color:${s0On ? "var(--green)" : "var(--muted)"};">● ${s0On ? "번역 ON" : "일시 정지"}</span><span>👨 친근 · 🧠</span></div>`;
+          } else if (s0Bar === "mini") {
+            fbarStage.innerHTML = `<div class="fbar-mini"><span>⋮⋮</span><span style="color:var(--accent);">🌐</span><span>TalktoU · ${s0On ? "ON" : "OFF"}</span><span>⤢</span><span>✕</span></div>`;
+          } else {
+            fbarStage.innerHTML = '<div class="fbar-hidden"><span>👁️ 플로팅 바 숨김 상태 (화면 100% 확보)</span><button type="button" class="kbd-cap primary" id="btnRestoreFbar">Ctrl+Alt+B 복구</button></div>';
+            const restoreBtn = document.getElementById("btnRestoreFbar");
+            if (restoreBtn) restoreBtn.addEventListener("click", () => {
+              s0Bar = "full";
+              document.querySelectorAll("[data-fbar]").forEach((b) => b.classList.toggle("active", b.dataset.fbar === "full"));
+              renderScene0();
+            });
+          }
+        }
+        document.getElementById("s0Peer").textContent = c.peer;
+        document.getElementById("s0Orig").textContent = c.orig;
+        const trEl = document.getElementById("s0Trans");
+        trEl.style.display = s0On ? "flex" : "none";
+        trEl.innerHTML = `<span>🌐</span><span>${c.trans}</span>`;
+        document.getElementById("s0Banner").textContent = s0On
+          ? "✓ 말풍선 바로 아래 원어민 번역 카드 자동 부착"
+          : "⏸ 자동 번역 일시 정지됨 — 스위치를 켜면 즉시 번역됩니다";
+      }
+      document.getElementById("liveAutoSwitch").addEventListener("click", () => { s0On = !s0On; renderScene0(); });
+      document.querySelectorAll("[data-fbar]").forEach((btn) => {
+        btn.addEventListener("click", () => { setChipGroupActive(btn, "[data-fbar]"); s0Bar = btn.dataset.fbar; renderScene0(); });
+      });
+      document.querySelectorAll("[data-s0chat]").forEach((btn) => {
+        btn.addEventListener("click", () => { setChipGroupActive(btn, "[data-s0chat]"); s0Chat = btn.dataset.s0chat; renderScene0(); });
+      });
+
+      // Scene 1: 24-Lang UI Flag Dropdown + 100+ Auto-Detect + Currency
+      const flagWrap = document.getElementById("flagDdWrap");
+      const flagBtn = document.getElementById("flagDdBtn");
+      const FLAG_UI_LABELS = {
+        ko: "🇰🇷 내 언어: 한국어 (24개국 UI) ▾",
+        en: "🇺🇸 My UI: English (24 Langs) ▾",
+        ja: "🇯🇵 UI言語: 日本語 (24言語) ▾",
+        th: "🇹🇭 ภาษา UI: ไทย (24 ภาษา) ▾",
+        ar: "🇸🇦 واجهة: العربية (RTL) ▾"
+      };
+      flagBtn.addEventListener("click", (e) => { e.stopPropagation(); flagWrap.classList.toggle("open"); });
+      document.addEventListener("click", () => flagWrap.classList.remove("open"));
+      document.querySelectorAll("[data-mylang]").forEach((item) => {
+        item.addEventListener("click", () => {
+          document.querySelectorAll("[data-mylang]").forEach((x) => x.classList.toggle("active", x === item));
+          flagBtn.textContent = FLAG_UI_LABELS[item.dataset.mylang] || FLAG_UI_LABELS.ko;
+          flagWrap.classList.remove("open");
+        });
+      });
+      const S1_DATA = {
+        cn1688: {
+          peer: "🇨🇳 1688 공장 도매상 (중국어 자동 감지)",
+          tag: "사입 · 화폐 환산",
+          orig: '"这款MOQ 100件，单价 ¥120，3天内发货。"',
+          trans: '"이 상품 MOQ 100개, 단가 ¥120 <span class="fx-badge">💱 ₩23,400</span>, 3일 내 출고됩니다."',
+          hint: "✓ 위안화·엔화·달러·바트 감지 즉시 실시간 원화 환산 뱃지 표시"
+        },
+        th555: {
+          peer: "🇹🇭 @pluem_bkk (태국어 자동 감지)",
+          tag: "현지 슬랭 · 555 감지",
+          orig: '"ไปกินข้าวกันไหม555 วันนี้หิวมากเลย!"',
+          trans: '"같이 밥 먹을래? ㅋㅋㅋ <span class="fx-badge">💡 555 = 태국어 웃음(하하하)</span> 오늘 진짜 배고파!"',
+          hint: "✓ 태국어 웃음 표현(555)까지 직역하지 않고 자연스러운 한국어 감성으로 번역"
+        },
+        jp: {
+          peer: "🇯🇵 @haruka_jp (일본어 자동 감지)",
+          tag: "엔화 자동 환산",
+          orig: '"明日の午後、渋谷で会えますか？予算は¥8,500くらいです。"',
+          trans: '"내일 오후 시부야에서 만날 수 있나요? 예산은 ¥8,500 <span class="fx-badge">💱 ₩79,900</span> 정도예요."',
+          hint: "✓ 일본어 채팅 속 엔화 가격도 계산기 없이 즉시 원화 확인"
+        },
+        es: {
+          peer: "🇪🇸 Carlos · Buyer (스페인어 자동 감지)",
+          tag: "달러 자동 환산",
+          orig: '"¿Cuánto cuesta el envío a Madrid? El total es $45."',
+          trans: '"마드리드 배송비가 얼마인가요? 합계는 $45 <span class="fx-badge">💱 ₩62,100</span>예요."',
+          hint: "✓ 유럽·남미 바이어 스페인어·달러 견적도 100+ 자동 감지로 즉시 이해"
+        }
+      };
+      document.querySelectorAll("[data-s1msg]").forEach((btn) => {
         btn.addEventListener("click", () => {
-          setChipGroupActive(btn, "[data-plat]");
-          const d = PLAT_DATA[btn.dataset.plat];
+          setChipGroupActive(btn, "[data-s1msg]");
+          const d = S1_DATA[btn.dataset.s1msg];
           if (!d) return;
-          document.getElementById("dmPeerName").textContent = d.peer;
-          document.getElementById("dmPlatBadge").textContent = d.badge;
-          document.getElementById("dmOrigMsg").textContent = d.orig;
-          document.getElementById("dmTransMsg").innerHTML = `<span>🌐</span><span>${d.trans}</span>`;
+          document.getElementById("s1Peer").textContent = d.peer;
+          document.getElementById("s1Tag").textContent = d.tag;
+          document.getElementById("s1Orig").textContent = d.orig;
+          document.getElementById("s1Trans").innerHTML = `<span>🌐</span><span>${d.trans}</span>`;
+          document.getElementById("s1Hint").textContent = d.hint;
         });
       });
 
-      // Scene 1: Live Interactive Ctrl+Enter Reply Converter
-      let rLang = "en", rTone = "natural", rGender = "male", currentSample = "dinner";
-      const replyInput = document.getElementById("dmReplyInput");
-      const replyLangTag = document.getElementById("replyLangTag");
-      const replyBanner = document.getElementById("replyStatusBanner");
+      // Scene 2: Gender + Tone + Auto-Voice Waveform
+      let s2Gender = "male", s2Tone = "casual", s2Lang = "th", s2Playing = true, s2Speed = "1.0";
+      const S2_DICT = {
+        th: {
+          male: {
+            casual: { out: '"เย็นนี้ไปกินข้าวด้วยกันไหม<span class="ending-hl">ครับ</span>"', pron: "발음: 옌니 빠이 낀 카오 두어이 깐 마이 <b>크랍</b>? (남성 친근 어미)" },
+            polite: { out: '"เย็นนี้สะดวกไปทานข้าวด้วยกันไหม<span class="ending-hl">ครับ</span>"', pron: "발음: 옌니 싸두억 빠이 탄 카오 두어이 깐 마이 <b>크랍</b>? (남성 정중 존댓말)" }
+          },
+          female: {
+            casual: { out: '"เย็นนี้ไปกินข้าวด้วยกันไหม<span class="ending-hl">คะ</span>"', pron: "발음: 옌니 빠이 낀 카오 두어이 깐 마이 <b>카</b>? (여성 친근 어미)" },
+            polite: { out: '"เย็นนี้สะดวกไปทานข้าวด้วยกันไหม<span class="ending-hl">คะ</span>"', pron: "발음: 옌니 싸두억 빠이 탄 카오 두어이 깐 마이 <b>카</b>? (여성 정중 존댓말)" }
+          }
+        },
+        ja: {
+          male: {
+            casual: { out: '"今日の夜、<span class="ending-hl">僕</span>と一緒にご飯食べようよ！"', pron: "발음: 쿄노 요루, <b>보쿠</b>토 잇쇼니 고항 타베요오요! (남성 친근 반말)" },
+            polite: { out: '"今夜、よろしければご一緒にお食事<span class="ending-hl">しませんか</span>？"', pron: "발음: 콘야, 요로시케레바 고잇쇼니 오쇼쿠지 <b>시마셍카</b>? (남성 정중 존댓말)" }
+          },
+          female: {
+            casual: { out: '"今日の夜、<span class="ending-hl">私</span>と一緒にご飯食べよ〜！"', pron: "발음: 쿄노 요루, <b>와타시</b>토 잇쇼니 고항 타베요~! (여성 친근 반말)" },
+            polite: { out: '"今夜、もしよろしければお食事ご一緒<span class="ending-hl">いかがですか</span>？"', pron: "발음: 콘야, 모시 요로시케레바 오쇼쿠지 고잇쇼 <b>이카가데스카</b>? (여성 정중 존댓말)" }
+          }
+        },
+        en: {
+          male: {
+            casual: { out: '"Hey, wanna grab dinner <span class="ending-hl">tonight</span>?"', pron: "발음: 헤이, 워너 그랩 디너 투나잇? (자연스러운 캐주얼 톤)" },
+            polite: { out: '"Would you like to have dinner together <span class="ending-hl">this evening</span>?"', pron: "발음: 우쥬 라이크 투 해브 디너 투게더 디스 이브닝? (정중한 톤)" }
+          },
+          female: {
+            casual: { out: '"Wanna grab dinner together <span class="ending-hl">tonight</span>? 😊"', pron: "발음: 워너 그랩 디너 투게더 투나잇? (부드러운 친근 톤)" },
+            polite: { out: '"Would you be free to join me for dinner <span class="ending-hl">tonight</span>?"', pron: "발음: 우쥬 비 프리 투 조인 미 포 디너 투나잇? (정중한 톤)" }
+          }
+        }
+      };
+      function renderScene2() {
+        const d = S2_DICT[s2Lang][s2Gender][s2Tone];
+        const lName = s2Lang === "th" ? "🇹🇭 태국어" : (s2Lang === "ja" ? "🇯🇵 일본어" : "🇺🇸 영어");
+        const gName = s2Gender === "male" ? "남성" : "여성";
+        const tName = s2Tone === "casual" ? "반말" : "존댓말";
+        document.getElementById("s2Badge").textContent = `${lName} · ${gName} · ${tName}`;
+        document.getElementById("s2Out").innerHTML = d.out;
+        document.getElementById("s2Pron").innerHTML = `<span>🗣️</span><span>${d.pron}</span>`;
+        const wave = document.getElementById("s2Wave");
+        const pBtn = document.getElementById("s2VoicePlay");
+        wave.classList.toggle("playing", s2Playing);
+        wave.classList.toggle("slow", s2Speed === "0.8");
+        pBtn.textContent = s2Playing ? `🔊 ${gName} 보이스 재생 중 (${s2Speed}x)` : "▶ 자동 음성 듣기";
+      }
+      document.querySelectorAll("[data-s2gender]").forEach((b) => b.addEventListener("click", () => { setChipGroupActive(b, "[data-s2gender]"); s2Gender = b.dataset.s2gender; renderScene2(); }));
+      document.querySelectorAll("[data-s2tone]").forEach((b) => b.addEventListener("click", () => { setChipGroupActive(b, "[data-s2tone]"); s2Tone = b.dataset.s2tone; renderScene2(); }));
+      document.querySelectorAll("[data-s2lang]").forEach((b) => b.addEventListener("click", () => { setChipGroupActive(b, "[data-s2lang]"); s2Lang = b.dataset.s2lang; renderScene2(); }));
+      document.querySelectorAll("[data-s2speed]").forEach((b) => b.addEventListener("click", () => { setChipGroupActive(b, "[data-s2speed]"); s2Speed = b.dataset.s2speed; s2Playing = true; renderScene2(); }));
+      document.getElementById("s2VoicePlay").addEventListener("click", () => { s2Playing = !s2Playing; renderScene2(); });
 
-      const SAMPLE_KO = {
+      // Scene 3: Ctrl+Enter Instant Native Replacement
+      let s3Lang = "en", s3Sample = "dinner";
+      const s3Input = document.getElementById("s3Input");
+      const s3Status = document.getElementById("s3Status");
+      const S3_KO = {
         dinner: "오늘 저녁 7시에 시간 괜찮아? 같이 밥 먹자!",
-        collab: "협업 제안 감사합니다! 조건 확인하고 내일 오전 중으로 회신드릴게요.",
+        nego: "300개 주문할 건데 단가 조금만 할인해 주실 수 있을까요?",
         thanks: "응원해 주셔서 정말 감사해요! 다음 영상도 기대해 주세요 😊"
       };
-
-      const REPLY_DICT = {
+      const S3_OUT = {
         dinner: {
-          en: {
-            natural: { male: "Are you free at 7 PM tonight? Let's grab dinner together!", female: "Are you free around 7 tonight? Would love to grab dinner together!" },
-            casual:  { male: "Free at 7 tonight? Let's go get some food!", female: "Hey, free at 7 tonight? Let's grab dinner together~" },
-            polite:  { male: "Would you happen to be available at 7:00 PM tonight? I'd love to treat you to dinner.", female: "Would you be available around 7:00 PM tonight? It would be lovely to have dinner together." }
-          },
-          ja: {
-            natural: { male: "今日の夜7時って空いてる？一緒にご飯食べよう！", female: "今日の夜7時って空いてる？一緒にご飯食べようね！" },
-            casual:  { male: "今日19時空いてる？飯行こうぜ！", female: "今日19時空いてる？一緒にご飯食べよ〜！" },
-            polite:  { male: "本日の19時頃はお時間よろしいでしょうか？よろしければ一緒にお食事しませんか。", female: "本日の19時頃はお時間ございますか？よろしければご一緒にお食事いかがですか。" }
-          },
-          th: {
-            natural: { male: "เย็นนี้ 1 ทุ่มว่างไหมครับ ไปกินข้าวด้วยกันนะ!", female: "เย็นนี้ 1 ทุ่มว่างไหมคะ ไปกินข้าวด้วยกันนะ!" },
-            casual:  { male: "เย็นนี้ทุ่มนึงว่างป่ะ ไปหาไรกินกัน!", female: "เย็นนี้ทุ่มนึงว่างมั้ย ไปกินข้าวกันนะ~" },
-            polite:  { male: "ไม่ทราบว่าเย็นนี้เวลา 19:00 น. สะดวกไหมครับ อยากชวนไปทานข้าวด้วยกันครับ", female: "ไม่ทราบว่าเย็นนี้เวลา 19:00 น. สะดวกไหมคะ อยากชวนไปทานข้าวด้วยกันค่ะ" }
-          }
+          en: "Are you free at 7 PM tonight? Let's grab dinner together!",
+          th: "เย็นนี้ 1 ทุ่มว่างไหมครับ ไปกินข้าวด้วยกันนะ!",
+          ja: "今日の夜7時って空いてる？一緒にご飯食べよう！"
         },
-        collab: {
-          en: {
-            natural: { male: "Thanks for reaching out about the collab! I'll review the details and get back to you tomorrow morning.", female: "Thank you so much for the collab offer! I'll look over the details and reply tomorrow morning." },
-            casual:  { male: "Thanks for the collab invite! Let me check the details and hit you back tomorrow morning.", female: "Thanks for the collab offer! I'll check the details and message you tomorrow morning~" },
-            polite:  { male: "Thank you for your collaboration inquiry. I will review the terms carefully and follow up by tomorrow morning.", female: "Thank you kindly for the collaboration proposal. I will review the details and respond by tomorrow morning." }
-          },
-          ja: {
-            natural: { male: "コラボのご提案ありがとうございます！内容を確認して明日の午前中にご返信します。", female: "コラボのご提案ありがとうございます！詳細を確認して明日の午前中にお返事しますね。" },
-            casual:  { male: "コラボありがとう！条件見て明日の朝に連絡するね！", female: "コラボのお誘いありがとう！確認して明日の朝に連絡するね〜" },
-            polite:  { male: "この度はコラボレーションのご提案をいただき誠にありがとうございます。条件を確認の上、明日の午前中にご返信申し上げます。", female: "コラボレーションのご提案をいただき誠にありがとうございます。内容を確認し、明日の午前中に改めてご連絡いたします。" }
-          },
-          th: {
-            natural: { male: "ขอบคุณสำหรับข้อเสนอร่วมงานนะครับ เดี๋ยวผมเช็กรายละเอียดแล้วตอบกลับพรุ่งนี้ช่วงเช้าครับ", female: "ขอบคุณสำหรับข้อเสนอร่วมงานนะคะ เดี๋ยวเช็กรายละเอียดแล้วตอบกลับพรุ่งนี้ช่วงเช้าค่ะ" },
-            casual:  { male: "ขอบคุณที่ชวนคอลแลปนะ เดี๋ยวดูรายละเอียดแล้วพรุ่งนี้เช้าทักไป!", female: "ขอบคุณที่ชวนคอลแลปนะ เดี๋ยวดูรายละเอียดแล้วพรุ่งนี้เช้าทักไปนะ~" },
-            polite:  { male: "ขอบพระคุณสำหรับข้อเสนอความร่วมมือครับ ผมขออนุญาตตรวจสอบรายละเอียดและจะติดต่อกลับภายในเช้าวันพรุ่งนี้ครับ", female: "ขอบพระคุณสำหรับข้อเสนอความร่วมมือค่ะ ขออนุญาตตรวจสอบรายละเอียดและจะติดต่อกลับภายในเช้าวันพรุ่งนี้ค่ะ" }
-          }
+        nego: {
+          en: "We're ordering 300 units—could you offer a slight discount on the unit price?",
+          th: "จะสั่ง 300 ชิ้นครับ พอจะลดราคาต่อชิ้นให้หน่อยได้ไหมครับ?",
+          ja: "300個発注予定なのですが、単価を少しお値引きいただくことは可能でしょうか？"
         },
         thanks: {
-          en: {
-            natural: { male: "Thank you so much for all the support! Hope you look forward to the next video too 😊", female: "Thank you so much for supporting me! Stay tuned for the next video 😊" },
-            casual:  { male: "Appreciate the love so much! Next video's gonna be fire too 😊", female: "Thank youuu for all the love! Can't wait to share the next video 😊" },
-            polite:  { male: "Thank you sincerely for your warm support. Please look forward to our upcoming video as well 😊", female: "Thank you sincerely for your kind support. I hope you enjoy our next video as well 😊" }
-          },
-          ja: {
-            natural: { male: "応援してくれて本当にありがとう！次の動画も楽しみにしててね 😊", female: "応援してくれて本当にありがとうございます！次の動画も楽しみにしていてくださいね 😊" },
-            casual:  { male: "応援マジでありがとう！次の動画も期待しててね 😊", female: "応援ほんとにありがとう！次の動画も楽しみにしててね〜 😊" },
-            polite:  { male: "温かい応援をいただき誠にありがとうございます。次回の動画もぜひご期待ください 😊", female: "温かい応援をいただき心より感謝申し上げます。次回の動画も楽しみにお待ちいただけますと幸いです 😊" }
-          },
-          th: {
-            natural: { male: "ขอบคุณที่คอยสนับสนุนนะครับ รอติดตามคลิปหน้าด้วยนะ 😊", female: "ขอบคุณที่คอยสนับสนุนนะคะ รอติดตามคลิปหน้าด้วยน้า 😊" },
-            casual:  { male: "ขอบคุณมากๆ เลยนะที่เชียร์กัน คลิปหน้ารอชมเลย! 😊", female: "ขอบคุณมากๆ เลยนะที่ซัพพอร์ตกัน คลิปหน้ารอดูเลยน้า 😊" },
-            polite:  { male: "ขอขอบพระคุณสำหรับการสนับสนุนอย่างอบอุ่นครับ ฝากติดตามวิดีโอตอนต่อไปด้วยนะครับ 😊", female: "ขอขอบพระคุณสำหรับการสนับสนุนอย่างอบอุ่นค่ะ ฝากติดตามวิดีโอตอนต่อไปด้วยนะคะ 😊" }
-          }
+          en: "Thank you so much for all the support! Stay tuned for the next video 😊",
+          th: "ขอบคุณที่คอยสนับสนุนนะครับ รอติดตามคลิปหน้าด้วยนะ 😊",
+          ja: "応援してくれて本当にありがとう！次の動画も楽しみにしててね 😊"
         }
       };
-
-      const LANG_LABELS = { en: "→ 영어 (EN)", ja: "→ 일본어 (JA)", th: "→ 태국어 (TH)" };
-
-      function runReplyConvert() {
-        const val = (replyInput.value || "").trim();
-        let out = "";
-        const pack = REPLY_DICT[currentSample];
-        if (pack && (val === SAMPLE_KO[currentSample] || !/[가-힣]/.test(val))) {
-          out = pack[rLang][rTone][rGender];
-        } else {
-          // Custom Korean text entered by user -> show natural demo conversion
-          const suffix = rLang === "th" ? (rGender === "male" ? "ครับ" : "ค่ะ") : "";
-          if (rLang === "en") out = `[Native EN · ${rTone}] "${val}" → Naturally phrased for DM!`;
-          else if (rLang === "ja") out = `[Native JA · ${rTone}] 「${val}」→ 自然なネイティブ表現に変換完了！`;
-          else out = `[Native TH · ${rTone}] "${val}" → แปลเป็นภาษาไทยธรรมชาติ${suffix}!`;
-        }
-        replyInput.value = out;
-        replyBanner.innerHTML = '<span>✓ 변환 완료 · 자동 전송 안 됨! 내용 확인 후 직접 Enter로 보내세요</span><span>🛡️ 수동</span>';
+      function runScene3Convert() {
+        const val = (s3Input.value || "").trim();
+        s3Input.classList.add("converting");
+        setTimeout(() => {
+          let out = S3_OUT[s3Sample][s3Lang];
+          if (val && val !== S3_KO[s3Sample] && /[가-힣]/.test(val)) {
+            out = s3Lang === "en" ? `[Native EN] "${val}" → Naturally phrased for DM!` :
+                  (s3Lang === "th" ? `[Native TH] "${val}" → แปลเป็นภาษาไทยธรรมชาติครับ!` : `[Native JA] 「${val}」→ 自然なネイティブ表現に変換完了！`);
+          }
+          s3Input.value = out;
+          s3Input.classList.remove("converting");
+          s3Status.innerHTML = "<span>✓ 0.5초 원어민 치환 완료! 확인 후 직접 Enter로 안전 전송하세요</span><span>🛡️ 수동</span>";
+        }, 260);
       }
+      document.querySelectorAll("[data-s3lang]").forEach((b) => b.addEventListener("click", () => {
+        setChipGroupActive(b, "[data-s3lang]");
+        s3Lang = b.dataset.s3lang;
+        document.getElementById("s3LangTag").textContent = s3Lang === "en" ? "→ 영어 (EN)" : (s3Lang === "th" ? "→ 태국어 (TH)" : "→ 일본어 (JA)");
+        runScene3Convert();
+      }));
+      document.querySelectorAll("[data-s3sample]").forEach((b) => b.addEventListener("click", () => {
+        s3Sample = b.dataset.s3sample;
+        s3Input.value = S3_KO[s3Sample];
+        s3Status.innerHTML = "<span>💡 한국어 예시 로드됨 · [Ctrl + ↵]를 눌러 즉시 치환을 확인하세요!</span><span>🛡️ 수동</span>";
+      }));
+      document.getElementById("s3CtrlBtn").addEventListener("click", runScene3Convert);
+      s3Input.addEventListener("keydown", (e) => { if (e.ctrlKey && e.key === "Enter") { e.preventDefault(); runScene3Convert(); } });
+      document.getElementById("s3AutoDemo").addEventListener("click", () => {
+        s3Input.value = S3_KO[s3Sample];
+        s3Status.innerHTML = "<span>⌨️ 한국어 입력 완료 → 잠시 후 Ctrl+Enter 자동 치환...</span><span>⚡ 시연</span>";
+        setTimeout(runScene3Convert, 480);
+      });
 
-      document.querySelectorAll("[data-rlang]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          setChipGroupActive(btn, "[data-rlang]");
-          rLang = btn.dataset.rlang;
-          replyLangTag.textContent = LANG_LABELS[rLang];
-          runReplyConvert();
-        });
-      });
-      document.querySelectorAll("[data-rtone]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          setChipGroupActive(btn, "[data-rtone]");
-          rTone = btn.dataset.rtone;
-          runReplyConvert();
-        });
-      });
-      document.querySelectorAll("[data-rgender]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          setChipGroupActive(btn, "[data-rgender]");
-          rGender = btn.dataset.rgender;
-          runReplyConvert();
-        });
-      });
-      document.querySelectorAll("[data-sample]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          currentSample = btn.dataset.sample;
-          replyInput.value = SAMPLE_KO[currentSample];
-          replyBanner.innerHTML = '<span>💡 한국어 예시 로드됨 · [Ctrl+↵ 변환]을 눌러 원어민 변환을 확인하세요!</span>';
-        });
-      });
-      document.getElementById("btnCtrlEnter").addEventListener("click", runReplyConvert);
-      replyInput.addEventListener("keydown", (e) => {
-        if (e.ctrlKey && e.key === "Enter") {
-          e.preventDefault();
-          runReplyConvert();
+      // Scene 4: /? AI Native Reply & Nego Cards
+      const S4_PRESETS = {
+        nego: {
+          tag: "1688 · 비즈니스 네고",
+          cmd: "/? 이거 20% 깎아달라고 정중하게 말해줘",
+          opts: [
+            { label: "추천 1 · 정중한 20% 네고 (영어)", txt: "We love the quality! Would it be possible to do 20% off if we place our initial order this week?", ko: "품질이 정말 마음에 듭니다! 이번 주 첫 발주 조건으로 20% 할인 가능할까요?" },
+            { label: "추천 2 · 중국 1688 공장 정중 네고 (중국어)", txt: "产品很不错！如果我们长期合作，价格可以优惠20%吗？", ko: "제품이 아주 좋네요! 장기 거래 조건으로 단가 20% 할인 가능할까요?" }
+          ]
+        },
+        collab: {
+          tag: "인스타 · 협찬 단가 회신",
+          cmd: "/? 미디어킷 링크 보내고 캠페인 일정이랑 예산 물어보기",
+          opts: [
+            { label: "추천 1 · 프로페셔널 영문 회신", txt: "Thanks for reaching out! Here's our media kit—could you share your timeline and budget range?", ko: "연락 감사합니다! 미디어킷 공유드립니다. 캠페인 일정과 예산 범위를 알려주실 수 있을까요?" },
+            { label: "추천 2 · 친근한 크리에이터 톤", txt: "Love your brand! I'd be happy to collab—what timeline and budget did you have in mind?", ko: "브랜드 정말 좋아해요! 협업 반갑습니다. 생각하신 일정과 예산이 어떻게 되시나요?" }
+          ]
+        },
+        delay: {
+          tag: "연인·친구 · 정중히 내일로 미루기",
+          cmd: "/? 오늘 너무 바빠서 내일 연락한다고 부드럽게 말해줘",
+          opts: [
+            { label: "추천 1 · 영어 부드러운 톤", txt: "So sorry, I'm super swamped today! Can I text you back first thing tomorrow? 🙏", ko: "미안해, 오늘 너무 정신없이 바빠서! 내일 아침에 바로 연락해도 될까? 🙏" },
+            { label: "추천 2 · 태국어 다정한 톤", txt: "ขอโทษนะ วันนี้ยุ่งมากเลย พรุ่งนี้ทักไปหานะครับ 🙏", ko: "미안해요, 오늘 너무 바빠서 내일 꼭 먼저 연락할게요 🙏" }
+          ]
         }
-      });
+      };
+      let s4Key = "nego";
+      function renderScene4() {
+        const d = S4_PRESETS[s4Key];
+        document.getElementById("s4Tag").textContent = d.tag;
+        document.getElementById("s4Input").value = d.cmd;
+        const wrap = document.getElementById("s4Cards");
+        wrap.innerHTML = d.opts.map((o, idx) =>
+          `<div class="ai-reply-opt"><div class="ai-reply-top"><span>✨ ${o.label}</span><button type="button" class="oc-chip" data-s4apply="${idx}" style="padding:2px 8px;font-size:10px;">입력창에 적용</button></div><div class="ai-reply-txt">"${o.txt}"</div><div class="ai-reply-ko">${o.ko}</div></div>`
+        ).join("");
+        wrap.querySelectorAll("[data-s4apply]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const toast = document.getElementById("s4Toast");
+            toast.textContent = "✓ 추천 문장을 메신저 입력창에 세팅 완료! 확인 후 직접 Enter로 보내세요.";
+            toast.classList.add("show");
+            setTimeout(() => toast.classList.remove("show"), 2600);
+          });
+        });
+      }
+      document.querySelectorAll("[data-s4preset]").forEach((b) => b.addEventListener("click", () => {
+        setChipGroupActive(b, "[data-s4preset]"); s4Key = b.dataset.s4preset; renderScene4();
+      }));
+      document.getElementById("s4GenBtn").addEventListener("click", renderScene4);
+      renderScene4();
 
-      // Scene 3: Bar Mode switcher
-      document.querySelectorAll("[data-barmode]").forEach((btn) => {
+      // Scene 5: Photo Click & Drag Area OCR
+      const OCR_DATA = {
+        ramen: {
+          badge: "📷 일본 라멘 메뉴판 · 클릭하여 스캔",
+          title: "TOKYO RAMEN HOUSE · MENU",
+          line: "特製濃厚豚骨ラーメン · ¥1,180",
+          sub: "半熟味玉トッピング +¥150 / 替え玉無料",
+          resMain: '특제 진한 돈코츠 라멘 · ¥1,180 <span class="fx-badge">💱 ₩11,100</span>',
+          resSub: "반숙 맛계란 추가 +¥150(₩1,410) / 면 사리 추가 무료"
+        },
+        wholesale: {
+          badge: "📷 1688 도매 견적표 · 클릭하여 스캔",
+          title: "1688 FACTORY QUOTATION",
+          line: "定制保温杯 500ml · 起订量 200个 · ¥24.5/个",
+          sub: "激光印LOGO免费 / 运费另计 ¥80",
+          resMain: '맞춤 보온병 500ml · MOQ 200개 · ¥24.5 <span class="fx-badge">💱 ₩4,780</span>',
+          resSub: "레이저 로고 각인 무료 / 현지 배송비 별도 ¥80(₩15,600)"
+        }
+      };
+      let ocrKey = "ramen";
+      function triggerOcrScan() {
+        const box = document.getElementById("ocrPhotoBox");
+        const d = OCR_DATA[ocrKey];
+        document.getElementById("ocrBadge").textContent = d.badge;
+        document.getElementById("ocrMenuTitle").textContent = d.title;
+        document.getElementById("ocrMenuLine").textContent = d.line;
+        document.getElementById("ocrMenuSub").textContent = d.sub;
+        document.getElementById("ocrResMain").innerHTML = d.resMain;
+        document.getElementById("ocrResSub").textContent = d.resSub;
+        box.classList.remove("scanned");
+        void box.offsetWidth;
+        setTimeout(() => box.classList.add("scanned"), 90);
+      }
+      document.querySelectorAll("[data-ocr]").forEach((b) => b.addEventListener("click", () => {
+        setChipGroupActive(b, "[data-ocr]"); ocrKey = b.dataset.ocr; triggerOcrScan();
+      }));
+      document.getElementById("btnRescanOcr").addEventListener("click", triggerOcrScan);
+      document.getElementById("ocrPhotoBox").addEventListener("click", triggerOcrScan);
+
+      // Scene 6: 3-Tab Coach / Study Room (Playable Match Game) / Assistant
+      document.querySelectorAll("[data-ctab]").forEach((btn) => {
         btn.addEventListener("click", () => {
-          setChipGroupActive(btn, "[data-barmode]");
-          const m = btn.dataset.barmode;
-          const box = document.getElementById("dmThemeStageBox");
-          if (m === "full") {
-            box.innerHTML = '<div style="font-size:12.5px;font-weight:800;margin-bottom:5px;">🎨 전체 플로팅 번역 바 (기본)</div><div style="font-size:11.5px;color:var(--oc-muted);">언어 선택·성별·말투·자동 번역 스위치를 한눈에 조작하는 Apple Liquid Glass 풀 패널입니다.</div>';
-          } else if (m === "mini") {
-            box.innerHTML = '<div style="font-size:11px;color:var(--oc-muted);margin-bottom:7px;">➖ 채팅창 방해 0% 초슬림 일자 유리 캡슐</div><div style="display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:999px;background:var(--card-bg);border:1px solid var(--oc-border);font-size:12px;font-weight:700;"><span>⋮⋮</span><span style="color:var(--accent);">🌐</span><span>DM 번역</span><span>⤢</span><span>✕</span></div>';
-          } else {
-            box.innerHTML = '<div style="font-size:12.5px;font-weight:800;margin-bottom:5px;">👁️ 완전 숨김 모드 (화면 100% 확보)</div><div style="font-size:11.5px;color:var(--oc-muted);">플로팅 바를 화면에서 완전히 숨겨도 Ctrl+Enter 번역은 계속 작동하며, <b>Ctrl+Alt+B</b>로 언제든 복구합니다.</div>';
-          }
+          document.querySelectorAll("[data-ctab]").forEach((b) => b.classList.toggle("active", b === btn));
+          const target = btn.dataset.ctab;
+          document.querySelectorAll("[data-csub]").forEach((sub) => sub.classList.toggle("active", sub.dataset.csub === target));
         });
       });
+      const coachStar = document.getElementById("btnCoachStar");
+      let coachStarred = false;
+      coachStar.addEventListener("click", () => {
+        coachStarred = !coachStarred;
+        coachStar.classList.toggle("active", coachStarred);
+        coachStar.textContent = coachStarred ? "★ 단어장 저장됨!" : "⭐ 단어장 저장";
+      });
 
-      // Scene 4: v4.0 Auto Voice + AI Coach & Seller Assistant
-      document.querySelectorAll("[data-ai]").forEach((btn) => {
+      // Playable 10s Match Madness Mini Game
+      let selLeft = null, matchedCount = 0;
+      const leftCards = Array.from(document.querySelectorAll("[data-mleft]"));
+      const rightCards = Array.from(document.querySelectorAll("[data-mright]"));
+      function resetMatchGame() {
+        selLeft = null; matchedCount = 0;
+        [...leftCards, ...rightCards].forEach((c) => c.classList.remove("selected", "matched", "wrong"));
+        document.getElementById("matchScoreBadge").textContent = "0 / 3 매칭";
+        document.getElementById("matchHint").textContent = "왼쪽 외국어와 오른쪽 한국어 뜻을 짝지어 보세요!";
+      }
+      leftCards.forEach((c) => c.addEventListener("click", () => {
+        if (c.classList.contains("matched")) return;
+        leftCards.forEach((x) => x.classList.remove("selected"));
+        c.classList.add("selected");
+        selLeft = c;
+      }));
+      rightCards.forEach((c) => c.addEventListener("click", () => {
+        if (c.classList.contains("matched") || !selLeft) return;
+        if (selLeft.dataset.mleft === c.dataset.mright) {
+          selLeft.classList.remove("selected");
+          selLeft.classList.add("matched");
+          c.classList.add("matched");
+          selLeft = null;
+          matchedCount++;
+          document.getElementById("matchScoreBadge").textContent = `${matchedCount} / 3 매칭`;
+          document.getElementById("matchHint").textContent = matchedCount === 3
+            ? "🎉 3/3 퍼펙트 클리어! 실제 공부방엔 300표현·글로벌 랭킹이 있어요!"
+            : "✓ 정답! 다음 단어도 맞춰보세요!";
+        } else {
+          c.classList.add("wrong");
+          setTimeout(() => c.classList.remove("wrong"), 360);
+        }
+      }));
+      document.getElementById("btnMatchReset").addEventListener("click", resetMatchGame);
+
+      // AI Assistant 1-Click Export Toast
+      const EXPORT_MSGS = {
+        notion: "✓ 노션(Notion) 마크다운 표 복사 완료! Ctrl+V로 바로 붙여넣으세요.",
+        sheet: "✓ 구글시트·엑셀 TSV 복사 완료! 셀에 맞춰 자동 정렬됩니다.",
+        csv: "✓ UTF-8 BOM CSV 파일 저장 완료! (한글 깨짐 0%)"
+      };
+      document.querySelectorAll("[data-export]").forEach((btn) => {
         btn.addEventListener("click", () => {
-          setChipGroupActive(btn, "[data-ai]");
-          const m = btn.dataset.ai;
-          const st = document.getElementById("aiHelperStage");
-          if (m === "coach") {
-            st.innerHTML = '<div class="dm-chat-hdr"><span>🔊 자동 음성 + AI 코치 (연인·학습 모드)</span><span class="dm-plat-tag">0.8x · 발음·단어장</span></div><div class="dm-bubble-in"><div class="dm-orig">🔊 원어민 보이스 자동 재생 (0.8x): <i>"วันนี้ว่างไหมคะ"</i></div><div class="dm-trans"><span>🧠</span><span><b>AI 코치 발음·뉘앙스:</b> 완니 왕 마이 카? ("오늘 시간 괜찮으세요?" · 부드러운 여성 존댓말 <b>ค่ะ</b>) · 단어장 저장 완료</span></div></div><div class="dm-safe-banner"><span>✓ 채팅하면서 귀가 트이는 🔊 자동 음성 + 발음·단어장 자동 기록</span></div>';
-          } else if (m === "seller") {
-            st.innerHTML = '<div class="dm-chat-hdr"><span>📊 1688·쇼피 AI 비서 (비즈니스·셀러)</span><span class="dm-plat-tag">화폐 환산 · 시트 정리</span></div><div class="dm-bubble-in"><div class="dm-orig">🇨🇳 공장 답변: <i>"MOQ 300개, 단가 ¥28.5, 납기 7일"</i> <span style="color:var(--accent);font-weight:800;">(≈ ₩5,560)</span></div><div class="dm-trans"><span>📋</span><span><b>스마트 요약 완료:</b> MOQ 300 · 단가 ¥28.5(약 5,560원) · 납기 7일 → [노션 복사] [구글시트/엑셀 TSV]</span></div></div><div class="dm-safe-banner"><span>✓ 1688·쇼피 상담부터 현지 화폐 환산·노션/구글시트 원클릭 정리까지</span></div>';
-          } else {
-            st.innerHTML = '<div class="dm-chat-hdr"><span>🖼 /? 원어민 답장 &amp; 사진 1클릭 번역</span><span class="dm-plat-tag">OCR + /? 초안</span></div><div class="dm-bubble-in"><div class="dm-orig">📷 사진 속 일본어: <i>"本日18時より臨時休業いたします"</i></div><div class="dm-trans"><span>🌐</span><span>"오늘 18시부터 임시 휴업합니다" · 입력창에 <code>/? 내일 다시 연락한다고 정중하게</code> 입력 시 원어민 답장 즉시 완성</span></div></div><div class="dm-safe-banner"><span>✓ 스크린샷·외부 앱 없이 채팅창 안에서 1클릭 완료</span></div>';
-          }
+          setChipGroupActive(btn, "[data-export]");
+          const t = document.getElementById("assistToast");
+          t.textContent = EXPORT_MSGS[btn.dataset.export] || "✓ 내보내기 완료!";
+          t.classList.add("show");
+          setTimeout(() => t.classList.remove("show"), 2600);
         });
       });
 
