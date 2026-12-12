@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 15:01 (파타야)",
+  "updated_at": "2026-12-12 15:18 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7090,6 +7090,100 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
+        {
+          "episode_id": "EP10_Carrier_Full_Throttle_Mk7",
+          "episode_title": "EP10 — Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land",
+          "updated_at": "2026-12-12",
+          "folder_url": "https://drive.google.com/drive/folders/1E3QbgFdweDCJFKCOufW9Gol5pQkPy2Cw",
+          "schedule_note": "[2026-12-18(금)] 미국 퇴근+인도 취침 최강 골든 슬롯 권장 (파타야 06:00~08:00 [EST 18:00~20:00] 1순위 / 21:00~23:00 2순위 · 영상 언어 English (United States) 고정 · VPN 절대 금지)",
+          "thumbnail_guide": "1순위: 00:03.5 (F/A-18 슈퍼호넷 반단면 엔진 + 쌍발 풀스로틀 화염 + 테일훅 스파크 폭발 + 상단 'FULL THROTTLE' 골드 HUD) · 2순위: 00:24.0 (4,700만 ft-lbs 장력으로 V자 당겨진 강철 와이어 청록 CAD 메쉬·붉은 응력 파동 + 상단 '47M FT-LBS' 레드 HUD) · 3순위: 00:44.5 (Mk-7 유압 실린더 단면 내부에서 고압 유체가 정밀 밸브를 통과하며 주황색 열에너지로 변환되는 순간 + 상단 'MK-7 HYDRAULIC' 골드 HUD)",
+          "videos": [
+            {
+              "name": "EP10_ArmorCutaway_CarrierMk7_720p.mp4",
+              "sizeMB": 67.44,
+              "viewUrl": "https://drive.google.com/file/d/1YGJB_XCPWZS52Yd1xkit73XKYDXPOj1n/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1YGJB_XCPWZS52Yd1xkit73XKYDXPOj1n&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 0초 훅 + 미국 정체성 록온)",
+                  "note": "미 해군 파일럿이 항모 착륙 순간 브레이크 대신 엔진 최대 출력을 밟는 이유",
+                  "text": "Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land"
+                },
+                {
+                  "label": "제목 2안 (임페리얼 단위 스케일형)",
+                  "note": "50,000파운드 전투기를 시속 150 MPH에서 단 2초 만에 멈추는 미 해군 항모의 비밀",
+                  "text": "How a U.S. Navy Carrier Stops a 50,000-LB Jet at 150 MPH in 2 Seconds"
+                },
+                {
+                  "label": "제목 3안 (갑판 아래 비밀 기계형)",
+                  "note": "전투기를 멈추기 위해 미 해군 항공모함 갑판 아래 숨겨둔 거대 기계",
+                  "text": "What's Hidden Below a U.S. Navy Carrier Deck to Stop Fighter Jets"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 빅5 록온 미군 전용 태그 4개)",
+                  "text": "Why do U.S. Navy fighter pilots slam full military throttle the exact second their wheels touch a pitching aircraft carrier deck—when they are trying to stop dead in two seconds?\n\nInside the U.S. Navy's Mk-7 Arresting Gear below deck:\n• 50,000 LBS at 150 MPH: with only ~300 feet of steel runway ahead, missing all four arresting wires means dropping straight into the ocean—so pilots max the engines on touchdown to guarantee an instant bolter takeoff\n• 47 Million Foot-Pounds: snagging a steel cable at full power unleashes enough violent kinetic energy to snap ordinary brakes or tear the airframe apart\n• 18-to-1 Steel Pulleys: below the flight deck, eighteen massive steel sheaves multiply the cable's pull, converting 18 feet of wire run-out into 1 foot of hydraulic thrust\n• Mk-7 Hydraulic Cylinder: a colossal piston blasts pressurized fluid through precision control valves, converting 25 tons of raw speed into heat and stopping the jet dead in 2 seconds\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of U.S. defense, naval aviation, and aerospace systems.\n\n#usnavy #aircraftcarrier #militaryengineering #aviation"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (미국 현역·예비역 시드 록온)",
+                  "note": "미 해군 비행갑판 승무원·조종사 등판 유도 → 미국 성인 남성 알고리즘 풀 록온",
+                  "text": "Any former U.S. Navy flight deck crew or naval aviators in here? What does it actually feel like standing feet away from a 150 MPH trap on the deck? 👇"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용 · 영상 언어 English (United States) 고정)",
+                  "text": "U.S. Navy,aircraft carrier landing,Mk-7 arresting gear,carrier full throttle,bolter landing,F/A-18 Super Hornet,tailhook cable,47 million foot pounds,18 to 1 pulleys,hydraulic arresting engine,naval aviation engineering,3D cutaway,Armor Cutaway,military engineering"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why do U.S. Navy pilots slam full throttle the exact second their wheels hit an aircraft carrier—when they need to stop dead in two seconds?\n\nA 50,000-pound fighter hits a pitching steel deck at 150 MPH with barely 300 feet ahead. If the tailhook misses all four steel cables, the jet drops straight into the ocean—so pilots max the engines on touchdown to blast right back skyward.\n\nTo handle 47 million foot-pounds of full-power arrestment force, the Navy hid the colossal Mk-7 arresting engine below deck: 18 giant steel pulleys turn 18 feet of cable into 1 foot of hydraulic thrust, jamming a massive piston through precision valves that turn 25 tons of speed into pure heat in 2 brutal seconds.\n\nAny former U.S. Navy flight deck crew in here—what's the loudest part of a trap up close? 👇\n\n#usnavy #aircraftcarrier #militaryengineering #aviation #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: Navy carrier deck cables are replaced after roughly 100 to 125 traps—and the hydraulic arresting room directly below deck is one of the hottest, loudest compartments on the entire ship! What U.S. Navy system should we dissect in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why U.S. Navy pilots slam full throttle the exact second their wheels hit an aircraft carrier.\n\n• 150 MPH, 300 Feet Ahead: miss all four steel wires and the jet drops into the ocean—so full power guarantees an instant bolter takeoff\n• 47M FT-LBS of Force: catching a cable at max throttle would rip ordinary brakes apart\n• Below-Deck 18:1 Pulleys: eighteen massive steel sheaves convert 18 feet of cable run-out into 1 foot of crushing thrust\n• Mk-7 Hydraulic Engine: precision control valves turn 25 tons of speed into pure heat in 2 seconds flat\n\nSave this for your next extreme naval engineering breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Slamming full throttle just to stop in 2 seconds—is carrier landing the hardest engineering feat in aviation? 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why U.S. Navy pilots slam full throttle the exact second they land on a carrier ✈️⚓\n\n#usnavy #aircraftcarrier #militaryengineering #aviation #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Any U.S. Navy flight deck vets here? How loud is a 150 MPH trap up close? 👇"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
           "episode_title": "EP09 — Why the Fastest Jet in History Was Built to Leak Fuel on the Runway",
