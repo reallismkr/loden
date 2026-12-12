@@ -626,25 +626,29 @@
       }
 
       function detectBrowserLang() {
-        const raw = (navigator.language || "en").toLowerCase();
-        if (raw.startsWith("ko")) return "ko";
-        if (raw.startsWith("ja")) return "ja";
-        if (raw.startsWith("zh")) return "zh-TW";
-        if (raw.startsWith("es")) return "es";
-        if (raw.startsWith("pt")) return "pt";
-        if (raw.startsWith("de")) return "de";
-        if (raw.startsWith("th")) return "th";
-        if (raw.startsWith("ar")) return "ar";
-        return "en";
+        const list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]).map((s) => String(s).toLowerCase());
+        for (const raw of list) {
+          if (raw.startsWith("ko")) return "ko";
+          if (raw.startsWith("ja")) return "ja";
+          if (raw.startsWith("zh")) return "zh-TW";
+          if (raw.startsWith("es")) return "es";
+          if (raw.startsWith("pt")) return "pt";
+          if (raw.startsWith("de")) return "de";
+          if (raw.startsWith("th")) return "th";
+          if (raw.startsWith("ar")) return "ar";
+          if (raw.startsWith("en")) return "en";
+        }
+        return "";
       }
 
-      // 1. Immediate render (saved preference or browser language)
+      // 1. Saved preference -> 2. Browser language (always respected abroad!)
       let saved = "";
       try { saved = localStorage.getItem(STORAGE_KEY) || ""; } catch (_) {}
-      applyLang(saved || detectBrowserLang(), false);
+      const browserLang = detectBrowserLang();
+      applyLang(saved || browserLang || "en", false);
 
-      // 2. Auto IP Geolocation via Cloudflare /cdn-cgi/trace (zero external API, ~50ms)
-      if (!saved) {
+      // 3. Only if neither saved nor supported browser language exists, fallback to Cloudflare IP loc
+      if (!saved && !browserLang) {
         fetch("/cdn-cgi/trace", { cache: "no-store" })
           .then((r) => (r.ok ? r.text() : ""))
           .then((txt) => {
