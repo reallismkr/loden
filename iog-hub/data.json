@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 14:59 (파타야)",
+  "updated_at": "2026-12-12 15:01 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6278,36 +6278,73 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1rkV6c5J9FGKISChgnm6nn9uqohJ9ZoHy",
       "episodes": [
         {
-          "episode_id": "BM_08",
-          "title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1O-7j7sWYlUNqz7jNlquoVyoUNlFXUViY&export=download&confirm=t",
-          "driveFileId": "1O-7j7sWYlUNqz7jNlquoVyoUNlFXUViY",
-          "youtube": {
-            "title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10",
-            "description": "소리가 들렸다면 이미 당신은 살았다는 뜻 — 미 공군 A-10 썬더볼트 II의 심장, GAU-8 어벤저 30mm 7총신 기관포🔥\n소형차만 한 6m 포신에서 1초에 65발, 4.5톤 반동으로 전차 900대 이상을 고철로 만든 살아있는 전설을 1분 안에 정리했습니다.\n\n#A10 #GAU8 #기관포 #탱크킬러 #밀리터리 #비스트모드 #Shorts",
-            "tags": [
-              "A10",
-              "GAU8",
-              "어벤저",
-              "기관포",
-              "탱크킬러",
-              "미공군",
-              "밀리터리",
-              "화기",
-              "비스트모드",
-              "쇼츠"
-            ],
-            "pinned_comment": "하늘을 찢는 A-10 BRRRT 소리 들으면 진짜 심장이 웅장해지지 않나요 형님들🔥 다음 편에 보고 싶은 괴물 화기 댓글로 추천해 주세요!"
-          },
-          "facebook": {
-            "caption": "형님들, 미 공군 지상군들이 전장에서 가장 듣고 싶어 하는 소리가 뭔지 아십니까?\n바로 30mm 콜라병 크기 탄환을 초당 65발씩 쏟아붓고 나서 뒤늦게 하늘을 찢으며 울려 퍼지는 A-10 GAU-8 어벤저의 'BRRRT' 굉음입니다.\n\n✅ 구경: 30×173mm 7총신 회전식 개틀링\n✅ 발사속도: 분당 3,900발 (초당 65발)\n✅ 사격 반동: 약 4.5톤 (제트 엔진 1기 추력 초과)\n✅ 실전 기록: 1991년 걸프전 이라크군 전차 900대 이상 격파\n\n형님들은 A-10 썬더볼트와 아파치 헬기 중 지상군에게 진짜 더 든든한 수호신은 어느 쪽이라고 보십니까? 댓글로 의견 남겨주세요!"
-          },
-          "instagram": {
-            "caption": "소리가 들렸다면, 이미 당신은 살았다는 뜻.\n\n총을 먼저 만들고 거기에 날개를 붙였다는 미 공군 탱크 킬러 A-10의 심장, GAU-8 30mm 어벤저 기관포입니다.\n\n포신 길이 6m, 1초에 65발, 콜라병만 한 30mm 탄환을 쏟아붓는 반동이 무려 4.5톤이라 방아쇠를 오래 당기면 진짜로 비행기가 뒤로 밀릴 정도죠.\n\n그래서!! 결론은, 무기는 역시 껍데기보다 속이 중요하다는 거."
-          },
-          "tiktok": {
-            "caption": "총에 날개를 달아놨다는 1초 65발 4.5톤 반동 괴물 기관포 A-10 GAU-8 🔥 #A10 #GAU8 #기관포 #밀리터리 #비스트모드"
-          },
+          "episode_id": "BM_08_A10_GAU8_30mm_어벤저기관포",
+          "episode_title": "BM_08 — 총에 날개를 달아놨다는 1초 65발 괴물 기관포 (A-10 GAU-8 30mm)",
+          "updated_at": "2026-12-12",
+          "schedule_note": "[2026-12-12(토)]",
+          "videos": [
+            {
+              "name": "EP08_BM_08_A_10_썬더볼트_GAU_8_30mm.mp4",
+              "filename": "EP08_BM_08_A_10_썬더볼트_GAU_8_30mm.mp4",
+              "sizeMB": 57.25,
+              "viewUrl": "https://drive.google.com/file/d/1O-7j7sWYlUNqz7jNlquoVyoUNlFXUViY/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1O-7j7sWYlUNqz7jNlquoVyoUNlFXUViY&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천)",
+                  "text": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 외부 URL 금지)",
+                  "text": "소리가 들렸다면 이미 당신은 살았다는 뜻 — 미 공군 A-10 썬더볼트 II의 심장, GAU-8 어벤저 30mm 7총신 기관포🔥\n소형차만 한 6m 포신에서 1초에 65발, 4.5톤 반동으로 전차 900대 이상을 고철로 만든 살아있는 전설을 1분 안에 정리했습니다.\n\n#A10 #GAU8 #기관포 #탱크킬러 #밀리터리 #비스트모드 #Shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 금지 · 댓글 유도)",
+                  "text": "하늘을 찢는 A-10 BRRRT 소리 들으면 진짜 심장이 웅장해지지 않나요 형님들🔥 다음 편에 보고 싶은 괴물 화기 댓글로 추천해 주세요!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "A10, GAU8, 어벤저, 기관포, 탱크킬러, 미공군, 밀리터리, 화기, 비스트모드, 쇼츠"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "형님들, 미 공군 지상군들이 전장에서 가장 듣고 싶어 하는 소리가 뭔지 아십니까?\n바로 30mm 콜라병 크기 탄환을 초당 65발씩 쏟아붓고 나서 뒤늦게 하늘을 찢으며 울려 퍼지는 A-10 GAU-8 어벤저의 'BRRRT' 굉음입니다.\n\n✅ 구경: 30×173mm 7총신 회전식 개틀링\n✅ 발사속도: 분당 3,900발 (초당 65발)\n✅ 사격 반동: 약 4.5톤 (제트 엔진 1기 추력 초과)\n✅ 실전 기록: 1991년 걸프전 이라크군 전차 900대 이상 격파\n\n형님들은 A-10 썬더볼트와 아파치 헬기 중 지상군에게 진짜 더 든든한 수호신은 어느 쪽이라고 보십니까? 댓글로 의견 남겨주세요!"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개)",
+                  "text": "소리가 들렸다면, 이미 당신은 살았다는 뜻.\n\n총을 먼저 만들고 거기에 날개를 붙였다는 미 공군 탱크 킬러 A-10의 심장, GAU-8 30mm 어벤저 기관포입니다.\n\n포신 길이 6m, 1초에 65발, 콜라병만 한 30mm 탄환을 쏟아붓는 반동이 무려 4.5톤이라 방아쇠를 오래 당기면 진짜로 비행기가 뒤로 밀릴 정도죠.\n\n그래서!! 결론은, 무기는 역시 껍데기보다 속이 중요하다는 거."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개 · 외부 URL 금지)",
+                  "text": "총에 날개를 달아놨다는 1초 65발 4.5톤 반동 괴물 기관포 A-10 GAU-8 🔥 #A10 #GAU8 #기관포 #밀리터리 #비스트모드"
+                }
+              ]
+            }
+          ],
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
@@ -6320,40 +6357,76 @@
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오후 6시 30분 (파타야)",
             "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-12(토)]"
+          }
         },
         {
-          "episode_id": "BM_09",
-          "title": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=10Fv9JSM4CHfE0K-YHAQDvdw6jaWGfRCZ&export=download&confirm=t",
-          "driveFileId": "10Fv9JSM4CHfE0K-YHAQDvdw6jaWGfRCZ",
-          "youtube": {
-            "title": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽",
-            "description": "수송기 옆구리에 105mm 육군 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 '하늘의 사신' AC-130 건쉽🔥\n밤하늘에 거대한 천사의 날개 플레어를 펼치며 밤새 포탄 비를 퍼붓는 공중 요새의 실전 전설을 1분 안에 정리했습니다.\n\n#AC130 #건쉽 #하늘의사신 #105mm #밀리터리 #비스트모드 #Shorts",
-            "tags": [
-              "AC130",
-              "건쉽",
-              "하늘의사신",
-              "105mm",
-              "곡사포",
-              "미공군",
-              "밀리터리",
-              "화기",
-              "비스트모드",
-              "쇼츠"
-            ],
-            "pinned_comment": "콜오브듀티에서 AC-130 열화상 띄우고 105mm 쏴본 형님들 손? 😂 다음 편에 보고 싶은 괴물 화기 댓글로 추천해 주세요!"
-          },
-          "facebook": {
-            "caption": "형님들, 미 공군 특수작전사령부에서 가장 무서운 비행기가 전투기가 아니라 프로펠러 수송기라는 사실 알고 계십니까?\nC-130 수송기 왼쪽 옆구리에 105mm 곡사포와 30mm 기관포를 몽땅 쑤셔 넣은 '하늘의 사신(Angel of Death)' AC-130 건쉽입니다.\n\n✅ 무장: 105mm M102 곡사포 + 30mm GAU-23 기관포\n✅ 전술: 표적 상공을 좌선회(Pylon Turn)하며 밤새 정밀 포격\n✅ 시그니처: 플레어 대량 살포 시 밤하늘에 뜨는 거대한 '천사의 날개'\n✅ 실전: 2001년 아프가니스탄 야간전 포위된 미 특수부대 구출\n\n형님들은 A-10 썬더볼트와 AC-130 건쉽 중 야간에 아군 지원 와주면 더 든든한 쪽은 어느 쪽이라고 보십니까? 댓글로 의견 남겨주세요!"
-          },
-          "instagram": {
-            "caption": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새.\n\n수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 하늘의 사신, AC-130 건쉽입니다.\n\n적 머리 위를 왼쪽으로 기울여 빙빙 선회하며 밤새도록 안 지치고 포탄 비를 퍼붓는 미친 지구력.\n\n그래서!! 결론은, 건쉽은 밤새 쏜다는데... 요즘 난 한 발 쏘기도 힘들다는 거."
-          },
-          "tiktok": {
-            "caption": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥 #AC130 #건쉽 #105mm #밀리터리 #비스트모드"
-          },
+          "episode_id": "BM_09_AC130_건쉽_105mm_하늘의사신",
+          "episode_title": "BM_09 — 하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 (AC-130 건쉽 105mm)",
+          "updated_at": "2026-12-12",
+          "schedule_note": "[2026-12-13(일)]",
+          "videos": [
+            {
+              "name": "EP09_BM_09_AC_130_건쉽_105mm_곡사포_.mp4",
+              "filename": "EP09_BM_09_AC_130_건쉽_105mm_곡사포_.mp4",
+              "sizeMB": 60.17,
+              "viewUrl": "https://drive.google.com/file/d/10Fv9JSM4CHfE0K-YHAQDvdw6jaWGfRCZ/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=10Fv9JSM4CHfE0K-YHAQDvdw6jaWGfRCZ&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천)",
+                  "text": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 외부 URL 금지)",
+                  "text": "수송기 옆구리에 105mm 육군 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 '하늘의 사신' AC-130 건쉽🔥\n밤하늘에 거대한 천사의 날개 플레어를 펼치며 밤새 포탄 비를 퍼붓는 공중 요새의 실전 전설을 1분 안에 정리했습니다.\n\n#AC130 #건쉽 #하늘의사신 #105mm #밀리터리 #비스트모드 #Shorts"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 금지 · 댓글 유도)",
+                  "text": "콜오브듀티에서 AC-130 열화상 띄우고 105mm 쏴본 형님들 손? 😂 다음 편에 보고 싶은 괴물 화기 댓글로 추천해 주세요!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "AC130, 건쉽, 하늘의사신, 105mm, 곡사포, 미공군, 밀리터리, 화기, 비스트모드, 쇼츠"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문",
+                  "text": "형님들, 미 공군 특수작전사령부에서 가장 무서운 비행기가 전투기가 아니라 프로펠러 수송기라는 사실 알고 계십니까?\nC-130 수송기 왼쪽 옆구리에 105mm 곡사포와 30mm 기관포를 몽땅 쑤셔 넣은 '하늘의 사신(Angel of Death)' AC-130 건쉽입니다.\n\n✅ 무장: 105mm M102 곡사포 + 30mm GAU-23 기관포\n✅ 전술: 표적 상공을 좌선회(Pylon Turn)하며 밤새 정밀 포격\n✅ 시그니처: 플레어 대량 살포 시 밤하늘에 뜨는 거대한 '천사의 날개'\n✅ 실전: 2001년 아프가니스탄 야간전 포위된 미 특수부대 구출\n\n형님들은 A-10 썬더볼트와 AC-130 건쉽 중 야간에 아군 지원 와주면 더 든든한 쪽은 어느 쪽이라고 보십니까? 댓글로 의견 남겨주세요!"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개)",
+                  "text": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새.\n\n수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 하늘의 사신, AC-130 건쉽입니다.\n\n적 머리 위를 왼쪽으로 기울여 빙빙 선회하며 밤새도록 안 지치고 포탄 비를 퍼붓는 미친 지구력.\n\n그래서!! 결론은, 건쉽은 밤새 쏜다는데... 요즘 난 한 발 쏘기도 힘들다는 거."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개 · 외부 URL 금지)",
+                  "text": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥 #AC130 #건쉽 #105mm #밀리터리 #비스트모드"
+                }
+              ]
+            }
+          ],
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
@@ -6366,8 +6439,7 @@
             "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "오후 6시 30분 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-13(일)]"
+          }
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
