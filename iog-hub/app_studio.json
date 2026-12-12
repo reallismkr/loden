@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-12 15:32 (파타야)",
+  "apps": [
+    {
+      "id": "oneclip",
+      "name": "OneClip Studio",
+      "version": "v4.3.0",
+      "status": "심사 준비 (크롬 웹스토어 출시 대기)",
+      "status_tone": "amber",
+      "store_url": "https://tolog.kr/app/",
+      "support_email": "contact@tolog.kr",
+      "connectors": [
+        {
+          "id": "cloudflare",
+          "label": "Cloudflare 트래픽·국가·보안",
+          "state": "ready",
+          "note": "확장 코드 수정 0줄 · 출시 즉시 연동"
+        },
+        {
+          "id": "gmail",
+          "label": "contact@tolog.kr 문의 자동수집",
+          "state": "ready",
+          "note": "Gmail API 연동 준비됨"
+        },
+        {
+          "id": "payments",
+          "label": "PRO 구독·충전팩 매출 웹훅",
+          "state": "pending",
+          "note": "결제 라이브 오픈 시 자동 집계"
+        },
+        {
+          "id": "cws",
+          "label": "Chrome Web Store 설치·리뷰",
+          "state": "pending",
+          "note": "웹스토어 승인 후 자동 수집"
+        },
+        {
+          "id": "telemetry",
+          "label": "확장 익명 이벤트·이탈 설문",
+          "state": "planned",
+          "note": "v4.3.1 마이너 패치 시 1회 장착"
+        }
+      ],
+      "kpi": {
+        "total_installs": 0,
+        "installs_delta_7d": 0,
+        "dau": 0,
+        "mau": 0,
+        "mrr_krw": 0,
+        "total_revenue_krw": 0,
+        "pro_users": 0,
+        "free_to_pro_rate": 0,
+        "open_inquiries": 0,
+        "security_blocks_7d": 0,
+        "uninstall_rate_7d": 0,
+        "avg_rating": null
+      },
+      "regions": [],
+      "funnel": [
+        {
+          "step": "1. 확장 설치 완료",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "2. 첫 영상 다운로드 성공",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "3. 30초 초과 / PRO 게이트 도달",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "4. 요금제 페이지 진입",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "5. PRO 구독 · 분 충전 결제",
+          "count": 0,
+          "rate": 0
+        }
+      ],
+      "platform_health": [
+        {
+          "platform": "YouTube",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "Instagram Reels",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "TikTok",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "Xiaohongshu (샤오홍수)",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "X / Facebook",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        }
+      ],
+      "top_features": [
+        {
+          "feature": "단일 영상 초고화질 저장 (4K/8K)",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "URL 붙여넣기 일괄 저장 (재생목록·채널)",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "AI 워터마크 제거 (분 단위)",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "AI 대본·자막 추출",
+          "uses": 0,
+          "share": 0
+        }
+      ],
+      "churn_reasons": [
+        {
+          "reason": "특정 사이트 다운로드 실패",
+          "count": 0
+        },
+        {
+          "reason": "무료 한도/가격 부담",
+          "count": 0
+        },
+        {
+          "reason": "화질·속도 불만",
+          "count": 0
+        },
+        {
+          "reason": "사용법 어려움 / UI 혼동",
+          "count": 0
+        },
+        {
+          "reason": "단발성 1회 사용 후 삭제",
+          "count": 0
+        }
+      ],
+      "bugs": [],
+      "security_events": [],
+      "inquiries": [],
+      "ai_briefing": {
+        "generated_at": "2026-12-12 15:35 (파타야)",
+        "well_done": [
+          "v4.3.0 글로벌 9개국어 공홈(tolog.kr/app/) · 4개국어 확장 · 분(Minute) 직관형 요금제 QA 완료",
+          "심사 통과 최우선 원칙: 현 시점 확장 코드 추가 수정 0줄 유지로 리젝·버그 리스크 차단"
+        ],
+        "weak_points": [
+          "출시 직후 초기 유저 이탈 사유(setUninstallURL)는 v4.3.1 마이너 패치에서 1회 장착 필요"
+        ],
+        "user_favorites": [
+          "출시 후 기능별 클릭·다운로드 비율 데이터가 쌓이면 자동 랭킹 생성"
+        ],
+        "next_actions": [
+          {
+            "priority": "P0",
+            "title": "v4.3.0 크롬 웹스토어 무수정 심사 제출 & 승인 확보",
+            "owner": "원클립 총괄팀장"
+          },
+          {
+            "priority": "P1",
+            "title": "승인 당일 Cloudflare 국가·보안 로그 + contact@tolog.kr 문의 자동 동기화 가동",
+            "owner": "비서실"
+          },
+          {
+            "priority": "P2",
+            "title": "첫 마이너 패치(v4.3.1) 때 setUninstallURL + 익명 성공률 훅 1회 일괄 탑재",
+            "owner": "원클립 총괄팀장"
+          }
+        ]
+      }
+    },
+    {
+      "id": "talktou",
+      "name": "TalktoU (DM 번역기 Pro)",
+      "version": "v2.6.0",
+      "status": "테스트 중 (출시 예정)",
+      "status_tone": "slate",
+      "store_url": "https://tolog.kr/",
+      "support_email": "contact@tolog.kr",
+      "connectors": [
+        {
+          "id": "cloudflare",
+          "label": "Cloudflare 번역 API·보안",
+          "state": "pending",
+          "note": "정식 배포 시 자동 연동"
+        },
+        {
+          "id": "gmail",
+          "label": "contact@tolog.kr 문의 자동수집",
+          "state": "ready",
+          "note": "Gmail API 연동 준비됨"
+        },
+        {
+          "id": "payments",
+          "label": "구독·결제 매출 웹훅",
+          "state": "pending",
+          "note": "결제 라이브 오픈 시 자동 집계"
+        }
+      ],
+      "kpi": {
+        "total_installs": 0,
+        "installs_delta_7d": 0,
+        "dau": 0,
+        "mau": 0,
+        "mrr_krw": 0,
+        "total_revenue_krw": 0,
+        "pro_users": 0,
+        "free_to_pro_rate": 0,
+        "open_inquiries": 0,
+        "security_blocks_7d": 0,
+        "uninstall_rate_7d": 0,
+        "avg_rating": null
+      },
+      "regions": [],
+      "funnel": [
+        {
+          "step": "1. 확장 / PC 앱 설치",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "2. 첫 실시간 DM 번역 실행",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "3. PRO 한도 도달",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "4. PRO 결제 완료",
+          "count": 0,
+          "rate": 0
+        }
+      ],
+      "platform_health": [
+        {
+          "platform": "Instagram DM",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 집계"
+        },
+        {
+          "platform": "WhatsApp Web",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 집계"
+        },
+        {
+          "platform": "KakaoTalk / LINE (PC)",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 집계"
+        }
+      ],
+      "top_features": [
+        {
+          "feature": "웹 5대 메신저 자동 번역",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "PC 카톡·라인 드래그 실시간 대화창",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "Alt+Q 이미지 번역",
+          "uses": 0,
+          "share": 0
+        }
+      ],
+      "churn_reasons": [],
+      "bugs": [],
+      "security_events": [],
+      "inquiries": [],
+      "ai_briefing": {
+        "generated_at": "2026-12-12 15:35 (파타야)",
+        "well_done": [
+          "웹 5대 메신저 + PC 카톡·라인·위챗 풀스택 v2.6.0 완성"
+        ],
+        "weak_points": [
+          "대표님 실사용 최종 테스트 후 웹스토어 배포 예정"
+        ],
+        "user_favorites": [
+          "배포 후 자동 집계 예정"
+        ],
+        "next_actions": [
+          {
+            "priority": "P1",
+            "title": "OneClip 웹스토어 승인 직후 TalktoU 순차 제출",
+            "owner": "DM번역기 팀"
+          }
+        ]
+      }
+    }
+  ]
+}

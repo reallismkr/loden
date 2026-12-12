@@ -687,6 +687,10 @@
         <span class="p-num">2</span>
         <span>🔥 역주행 스튜디오</span>
       </button>
+      <button id="ptab-3" class="page-tab" onclick="setPage(3)">
+        <span class="p-num">3</span>
+        <span>📱 앱 스튜디오</span>
+      </button>
     </div>
     <div id="clip-link-banner" class="clip-link-banner"></div>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
@@ -794,7 +798,8 @@
         const qPage = params.get('page');
         if (!forceLive) {
           selCh = 0; selEp = 0; selPt = 0;
-          if (qPage === '2' || qPage === '3' || qPage === 'resurgence') activePage = 2;
+          if (qPage === '2' || qPage === 'resurgence') activePage = 2;
+          else if (qPage === '3' || qPage === 'app' || qPage === 'appstudio') activePage = 3;
           else activePage = 1;
         }
 
@@ -836,6 +841,10 @@
       updatePageNavUI();
       if (activePage === 2) {
         renderResurgenceStudio();
+        return;
+      }
+      if (activePage === 3) {
+        renderAppStudio();
         return;
       }
       renderUnifiedBoard();
@@ -2264,13 +2273,15 @@
       const wrap = document.getElementById('mainWrap');
       const t1 = document.getElementById('ptab-1');
       const t2 = document.getElementById('ptab-2');
+      const t3 = document.getElementById('ptab-3');
       const badge = document.getElementById('ptab1-badge');
       if (wrap) {
         wrap.classList.toggle('wide', activePage === 1);
-        wrap.classList.toggle('wider', activePage === 2);
+        wrap.classList.toggle('wider', activePage === 2 || activePage === 3);
       }
       if (t1) t1.classList.toggle('active', activePage === 1);
       if (t2) t2.classList.toggle('active', activePage === 2);
+      if (t3) t3.classList.toggle('active', activePage === 3);
       if (badge && HUB) {
         const m = buildScheduleMatrix();
         if (m.fills.length > 0) {
@@ -2283,10 +2294,11 @@
     }
 
     function setPage(p) {
-      activePage = p === 2 ? 2 : 1;
+      activePage = p === 2 ? 2 : (p === 3 ? 3 : 1);
       try {
         const u = new URL(window.location.href);
         if (activePage === 2) u.searchParams.set('page', '2');
+        else if (activePage === 3) u.searchParams.set('page', '3');
         else u.searchParams.delete('page');
         window.history.replaceState({}, '', u.toString());
       } catch {}
@@ -2298,9 +2310,18 @@
       app.innerHTML = '<iframe id="resurgenceFrame" class="resurg-frame" src="./resurgence.html?v=' + Date.now() + '" title="리얼리즘 역주행 스튜디오" loading="eager"></iframe>';
     }
 
+    function renderAppStudio() {
+      const app = document.getElementById('app');
+      app.innerHTML = '<iframe id="appStudioFrame" class="resurg-frame" src="./app_studio.html?v=' + Date.now() + '" title="IOG App Studio 통합 분석·보안 관제" loading="eager"></iframe>';
+    }
+
     window.addEventListener('message', (ev) => {
       if (ev && ev.data && ev.data.type === 'iog-resurgence-height' && Number(ev.data.height) > 200) {
         const fr = document.getElementById('resurgenceFrame');
+        if (fr) fr.style.height = Math.ceil(Number(ev.data.height) + 24) + 'px';
+      }
+      if (ev && ev.data && ev.data.type === 'iog-appstudio-height' && Number(ev.data.height) > 200) {
+        const fr = document.getElementById('appStudioFrame');
         if (fr) fr.style.height = Math.ceil(Number(ev.data.height) + 24) + 'px';
       }
     });
