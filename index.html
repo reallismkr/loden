@@ -8,6 +8,18 @@
   <meta name="description" content="Simpler tools, better creation. Official portal for IOG App Studio — OneClip Studio and TalktoU." />
   <link rel="icon" type="image/svg+xml" href="./app/logo.svg" />
   <link rel="canonical" href="https://tolog.kr/" />
+  <link rel="prefetch" href="./app/" as="document" />
+  <link rel="prefetch" href="./talktou/" as="document" />
+  <script type="speculationrules">
+    {
+      "prerender": [
+        { "source": "list", "urls": ["./app/", "./talktou/"], "eagerness": "moderate" }
+      ],
+      "prefetch": [
+        { "source": "list", "urls": ["./app/", "./talktou/"], "eagerness": "eager" }
+      ]
+    }
+  </script>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="IOG App Studio" />
   <meta property="og:url" content="https://tolog.kr/" />
@@ -81,27 +93,27 @@
     }
     .blob-1 {
       position: absolute;
-      width: 70vw; height: 70vw; max-width: 880px; max-height: 880px;
-      top: -24%; left: -12%; border-radius: 50%;
-      background: radial-gradient(circle, rgba(56,189,248,0.32) 0%, rgba(37,99,235,0.15) 46%, transparent 72%);
-      filter: blur(62px);
-      animation: auroraFloat 16s ease-in-out infinite;
+      width: 78vw; height: 78vw; max-width: 960px; max-height: 960px;
+      top: -28%; left: -16%; border-radius: 50%;
+      background: radial-gradient(circle, rgba(56,189,248,0.28) 0%, rgba(37,99,235,0.12) 42%, transparent 70%);
+      animation: auroraFloat 18s ease-in-out infinite;
+      will-change: transform;
     }
     .blob-2 {
       position: absolute;
-      width: 66vw; height: 66vw; max-width: 820px; max-height: 820px;
-      bottom: -24%; right: -10%; border-radius: 50%;
-      background: radial-gradient(circle, rgba(236,72,153,0.30) 0%, rgba(124,58,237,0.18) 46%, transparent 72%);
-      filter: blur(66px);
-      animation: auroraFloat 18s ease-in-out infinite reverse;
+      width: 74vw; height: 74vw; max-width: 900px; max-height: 900px;
+      bottom: -28%; right: -14%; border-radius: 50%;
+      background: radial-gradient(circle, rgba(236,72,153,0.26) 0%, rgba(124,58,237,0.14) 42%, transparent 70%);
+      animation: auroraFloat 20s ease-in-out infinite reverse;
+      will-change: transform;
     }
     .blob-3 {
       position: absolute;
-      width: 44vw; height: 44vw; max-width: 580px; max-height: 580px;
-      top: 24%; left: 34%; border-radius: 50%;
-      background: radial-gradient(circle, rgba(251,146,60,0.11) 0%, transparent 68%);
-      filter: blur(72px);
-      animation: auroraFloat 20s ease-in-out infinite;
+      width: 52vw; height: 52vw; max-width: 660px; max-height: 660px;
+      top: 20%; left: 30%; border-radius: 50%;
+      background: radial-gradient(circle, rgba(251,146,60,0.10) 0%, transparent 66%);
+      animation: auroraFloat 22s ease-in-out infinite;
+      will-change: transform;
     }
 
     /* macOS Menu Bar */
@@ -290,6 +302,10 @@
       transform: translate3d(0, -11px, 0) scale(1.28);
       filter: brightness(1.07);
       box-shadow: 0 18px 34px rgba(0, 0, 0, 0.52);
+    }
+    .dock-slot:active .dock-visual {
+      transform: translate3d(0, -5px, 0) scale(1.14);
+      transition-duration: 0.07s;
     }
     .dock-slot:focus-visible { outline: none; }
 
