@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 15:18 KST",
+  "updated_at": "2026-12-12 15:43 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 349156
+          "yt_views": 349312
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 349156
+          "yt_views": 349312
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 349156
+          "yt_views": 349312
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -492,7 +492,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 22566
+          "yt_views": 22567
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -594,7 +594,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "",
-          "yt_views": 16858
+          "yt_views": 16861
         }
       ],
       "ct_schedule": [
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 14017
+          "views": 14185
         },
         {
           "video_id": "",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 19414
+          "views": 19476
         },
         {
           "video_id": "",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 349156
+          "views": 349312
         },
         {
           "video_id": "",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 68714
+          "views": 68822
         },
         {
           "video_id": "",
@@ -659,7 +659,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 22566
+          "views": 22567
         },
         {
           "video_id": "",
@@ -668,7 +668,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 16858
+          "views": 16861
         },
         {
           "video_id": "",
@@ -704,7 +704,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 58017
+          "views": 58051
         },
         {
           "video_id": "",
@@ -3114,7 +3114,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "",
-          "yt_views": 1370
+          "yt_views": 1372
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -3275,7 +3275,7 @@
           "published_at": "2026-12-05 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1370
+          "views": 1372
         },
         {
           "video_id": "",
@@ -6345,19 +6345,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-12",
-            "date_label": "2026-12-12(토)",
-            "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오후 6시 30분 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-12 20:30",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "episode_id": "BM_09_AC130_건쉽_105mm_하늘의사신",
@@ -6433,10 +6424,10 @@
             "date": "2026-12-13",
             "date_label": "2026-12-13(일)",
             "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 6시 30분 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -6926,6 +6917,15 @@
       "ct_schedule": [
         {
           "video_id": "",
+          "title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10",
+          "status": "scheduled",
+          "published_at": "2026-12-12 20:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
           "title": "세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 #MP5 #기관단총",
           "status": "published",
           "published_at": "2026-12-11 20:30",
@@ -7095,7 +7095,7 @@
           "episode_title": "EP10 — Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land",
           "updated_at": "2026-12-12",
           "folder_url": "https://drive.google.com/drive/folders/1E3QbgFdweDCJFKCOufW9Gol5pQkPy2Cw",
-          "schedule_note": "[2026-12-18(금)] 미국 퇴근+인도 취침 최강 골든 슬롯 권장 (파타야 06:00~08:00 [EST 18:00~20:00] 1순위 / 21:00~23:00 2순위 · 영상 언어 English (United States) 고정 · VPN 절대 금지)",
+          "schedule_note": "[2026-12-16(수)] 미국 퇴근+인도 취침 최강 골든 슬롯 권장 (파타야 06:00~08:00 [EST 18:00~20:00] 1순위 / 21:00~23:00 2순위 · 영상 언어 English (United States) 고정 · VPN 절대 금지)",
           "thumbnail_guide": "1순위: 00:03.5 (F/A-18 슈퍼호넷 반단면 엔진 + 쌍발 풀스로틀 화염 + 테일훅 스파크 폭발 + 상단 'FULL THROTTLE' 골드 HUD) · 2순위: 00:24.0 (4,700만 ft-lbs 장력으로 V자 당겨진 강철 와이어 청록 CAD 메쉬·붉은 응력 파동 + 상단 '47M FT-LBS' 레드 HUD) · 3순위: 00:44.5 (Mk-7 유압 실린더 단면 내부에서 고압 유체가 정밀 밸브를 통과하며 주황색 열에너지로 변환되는 순간 + 상단 'MK-7 HYDRAULIC' 골드 HUD)",
           "videos": [
             {
@@ -7182,7 +7182,20 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-16",
+            "date_label": "2026-12-16(수)",
+            "time_pattaya": "오전 6시~오전 8시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "recommended_at": "오전 6시~오전 8시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -7387,7 +7400,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 846
+          "yt_views": 902
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -8093,7 +8106,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 846
+          "views": 902
         },
         {
           "video_id": "",
@@ -8150,14 +8163,8 @@
           "views": 7269
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP10_ArmorCutaway_CarrierMk7_720p",
-          "ep_num": 10,
-          "track": "shorts"
-        }
-      ]
+      "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 16:59:15 KST"
+  "ct_synced_at": "2026-12-12 17:43:38 KST"
 }
