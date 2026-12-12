@@ -102,6 +102,126 @@
       }
     }
 
+    /* === Full-Width PC Full Hero Banner (Top of 2-Column Layout) === */
+    .pc-hero-banner {
+      grid-column: 1 / -1;
+      width: 100%;
+      background: linear-gradient(135deg, var(--accent-soft) 0%, var(--card) 58%, var(--card-strong) 100%);
+      border: 1.5px solid var(--accent);
+      border-radius: 26px;
+      padding: 22px 26px;
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      box-shadow: 0 18px 46px var(--accent-glow);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .pch-left {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .pch-badge {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 850;
+      letter-spacing: -0.01em;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+    }
+    .pch-title {
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      line-height: 1.3;
+      color: var(--text);
+    }
+    .pch-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .pch-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--card-strong);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 750;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .pch-right {
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      min-width: 264px;
+    }
+    .pch-cta {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 24px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #2563eb 100%);
+      color: #ffffff;
+      font-size: 15.5px;
+      font-weight: 850;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.34);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+    }
+    .pch-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(37, 99, 235, 0.42);
+      opacity: 0.96;
+    }
+    .pch-sub {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 10px;
+      font-size: 11.8px;
+      color: var(--muted);
+      font-weight: 650;
+      text-align: center;
+    }
+    .pch-guide {
+      color: var(--accent);
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .pch-guide:hover { text-decoration: underline; }
+    @media (max-width: 919px) {
+      .pc-hero-banner {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 18px;
+        gap: 16px;
+      }
+      .pch-title { font-size: 18px; }
+      .pch-right { min-width: 0; width: 100%; }
+    }
+
     .card {
       width: 100%;
       background: var(--card);
@@ -416,7 +536,7 @@
       background: rgba(5,150,105,0.14); color: var(--green); white-space: nowrap;
     }
   </style>
-  <script src="./i18n.js?v=4.3.1"></script>
+  <script src="./i18n.js?v=4.3.2"></script>
 </head>
 <body>
   <div class="topbar">
@@ -433,6 +553,27 @@
   </div>
 
   <main class="login-layout">
+    <!-- TOP FULL-WIDTH HERO BANNER: PC Full Edition Direct Download -->
+    <section class="pc-hero-banner" aria-label="OneClip Studio PC 풀버전 무료 다운로드">
+      <div class="pch-left">
+        <span class="pch-badge">🚀 PC 풀버전 100% 무료</span>
+        <h2 class="pch-title">OneClip Studio PC 풀버전으로 모든 기능을 100% 열어보세요</h2>
+        <div class="pch-chips">
+          <span class="pch-chip">✓ 4K·8K 초고화질 저장</span>
+          <span class="pch-chip">✓ 12분할 고속 일괄 저장</span>
+          <span class="pch-chip">✓ 무손실 병합 · MP3 추출</span>
+          <span class="pch-chip">✓ 1초 장면 컷분할 · 자동 이어받기</span>
+        </div>
+      </div>
+      <div class="pch-right">
+        <a href="./downloads/OneClip_Studio_PC_Full_v4.3.zip" download class="pch-cta">⬇ PC 풀버전 무료 다운로드</a>
+        <div class="pch-sub">
+          <span>196KB 확장 + 데스크톱 헬퍼 통합 · Windows</span>
+          <a href="./guide.html" class="pch-guide">📖 3초 설치 가이드 ↗</a>
+        </div>
+      </div>
+    </section>
+
     <!-- LEFT COLUMN: Login / Account & PortOne Billing Card -->
     <section class="card">
       <div class="logo"><img src="./logo.svg" alt="OneClip Studio" width="36" height="36" style="border-radius:10px;box-shadow:0 4px 12px rgba(37,99,235,0.28);" /><span>OneClip Studio</span></div>
@@ -500,7 +641,7 @@
           <div id="billingMsg" class="msg"></div>
         </div>
 
-        <a href="./#download" class="btn-google" style="margin-bottom:4px;text-decoration:none;">⚡ PC 풀버전(190KB 확장 + 헬퍼) 다운로드</a>
+        <a href="./guide.html" class="btn-google" style="margin-bottom:4px;text-decoration:none;">📖 설치 가이드 보기</a>
         <button id="btnLogout" class="btn-ghost" type="button">로그아웃</button>
       </div>
     </section>
