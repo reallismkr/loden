@@ -1076,8 +1076,10 @@
     }
 
     const DM_API_URL = 'https://iog-dm-queue.iog-dm-translator-api.workers.dev';
+    const IS_MOBILE_UA = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent || '');
     let _DM_BRIDGE_KEY_PROMISE = null;
     async function fetchDmKeyFromBridge() {
+      if (IS_MOBILE_UA) return '';
       if (_DM_BRIDGE_KEY_PROMISE) return _DM_BRIDGE_KEY_PROMISE;
       _DM_BRIDGE_KEY_PROMISE = (async () => {
         try {
@@ -1106,11 +1108,12 @@
       if (!forceRefresh) {
         try { k = (localStorage.getItem('iog_dm_api_key') || '').trim(); } catch (_) {}
       }
-      if (!k) {
+      if (!k && !IS_MOBILE_UA) {
         k = await fetchDmKeyFromBridge();
       }
       if (!k && promptIfMissing) {
-        const entered = window.prompt('🔐 IOG 대표님 전용 원격 키(또는 허브 패스코드)를 입력하세요 (이 기기에 1회 저장):');
+        // Mobile: runs synchronously inside user tap gesture (no preceding await!) so iOS Safari never blocks prompt
+        const entered = window.prompt('🔐 IOG 허브 패스코드(예: IOG-0B4F6C42)를 입력하세요 (이 기기에 1회 저장):');
         if (entered && entered.trim()) {
           k = entered.trim();
           try { localStorage.setItem('iog_dm_api_key', k); } catch (_) {}
