@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 10:53 (파타야)",
+  "updated_at": "2026-12-12 11:16 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348391
+          "yt_views": 348471
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 348391
+          "yt_views": 348471
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 11682
+          "views": 12073
         },
         {
           "video_id": "",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 19077
+          "views": 19103
         },
         {
           "video_id": "",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 348391
+          "views": 348471
         },
         {
           "video_id": "",
@@ -641,7 +641,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 12004
+          "views": 12015
         },
         {
           "video_id": "",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 68033
+          "views": 68125
         },
         {
           "video_id": "",
@@ -2179,19 +2179,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-12",
-            "date_label": "2026-12-12(토)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-12 19:00",
+          "yt_video_id": "",
+          "yt_views": 0
         },
         {
           "schema_version": "1.0",
@@ -2652,7 +2643,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 19:00",
           "yt_video_id": "",
-          "yt_views": 1157
+          "yt_views": 1165
         },
         {
           "schema_version": "1.0",
@@ -3101,12 +3092,21 @@
       "ct_schedule": [
         {
           "video_id": "",
+          "title": "水深63mの海底に壁を築いたのに、なぜ中央に300mの隙間を空けたのか",
+          "status": "scheduled",
+          "published_at": "2026-12-12 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "",
           "title": "数万トンの高層ビルを、なぜ柔らかいゴムの上に乗せるのか",
           "status": "published",
           "published_at": "2026-12-11 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1157
+          "views": 1165
         },
         {
           "video_id": "",
@@ -6335,7 +6335,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 18:00",
           "yt_video_id": "",
-          "yt_views": 1495
+          "yt_views": 1488
         },
         {
           "episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
@@ -6643,7 +6643,7 @@
           "published_at": "2026-12-09 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1495
+          "views": 1488
         },
         {
           "video_id": "",
@@ -6706,7 +6706,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472207
+          "views": 472213
         },
         {
           "video_id": "",
@@ -7002,7 +7002,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 557
+          "yt_views": 584
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -7708,7 +7708,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 557
+          "views": 584
         },
         {
           "video_id": "",
@@ -7768,5 +7768,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 12:53:01 KST"
+  "ct_synced_at": "2026-12-12 13:16:05 KST"
 }
