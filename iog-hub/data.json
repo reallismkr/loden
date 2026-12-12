@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-12 08:52 (파타야)",
+  "updated_at": "2026-12-12 09:52 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 347963
+          "yt_views": 348224
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "",
-          "yt_views": 347963
+          "yt_views": 348224
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -492,7 +492,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "",
-          "yt_views": 22470
+          "yt_views": 22494
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 9698
+          "views": 10770
         },
         {
           "video_id": "",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 18918
+          "views": 18997
         },
         {
           "video_id": "",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 347963
+          "views": 348224
         },
         {
           "video_id": "",
@@ -641,7 +641,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 11946
+          "views": 11988
         },
         {
           "video_id": "",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 67669
+          "views": 67852
         },
         {
           "video_id": "",
@@ -659,7 +659,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 22470
+          "views": 22494
         },
         {
           "video_id": "",
@@ -704,7 +704,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 57969
+          "views": 57956
         },
         {
           "video_id": "",
@@ -758,7 +758,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74317
+          "views": 74322
         },
         {
           "video_id": "",
@@ -794,7 +794,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 210564
+          "views": 210593
         },
         {
           "video_id": "",
@@ -821,7 +821,7 @@
           "published_at": "2026-11-22 21:35",
           "is_short": false,
           "track": "longform",
-          "views": 226369
+          "views": 226396
         }
       ],
       "capcut_queue": [
@@ -2882,7 +2882,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "",
-          "yt_views": 1448
+          "yt_views": 1450
         },
         {
           "schema_version": "1.0",
@@ -3142,7 +3142,7 @@
           "published_at": "2026-12-07 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1448
+          "views": 1450
         },
         {
           "video_id": "",
@@ -3927,7 +3927,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 10:00",
           "yt_video_id": "",
-          "yt_views": 56
+          "yt_views": 57
         },
         {
           "episode_id": "EP01_Taipei101_Damper",
@@ -4049,7 +4049,7 @@
           "published_at": "2026-12-10 10:00",
           "is_short": true,
           "track": "shorts",
-          "views": 56
+          "views": 57
         },
         {
           "video_id": "",
@@ -7002,7 +7002,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 22:30",
           "yt_video_id": "",
-          "yt_views": 410
+          "yt_views": 475
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
@@ -7708,7 +7708,7 @@
           "published_at": "2026-12-11 22:30",
           "is_short": true,
           "track": "shorts",
-          "views": 410
+          "views": 475
         },
         {
           "video_id": "",
@@ -7768,5 +7768,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-12 10:52:26 KST"
+  "ct_synced_at": "2026-12-12 11:52:44 KST"
 }
