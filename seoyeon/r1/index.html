@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>소풍 김밥 식어도 촉촉한 비법 레시피</title>
+  <meta property="og:title" content="소풍 김밥 식어도 촉촉한 비법 레시피 · 정서연" />
+  <meta property="og:description" content="참기름·소금만 넣지 마세요! 밥알 코팅 핵심재료 + 3단계 집밥 레시피 🍙" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://tolog.kr/seoyeon/assets/og_r1.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="600" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://tolog.kr/seoyeon/assets/og_r1.jpg" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 20px 16px 48px;
+      background: #f4f5f9; color: #22252a;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 480px; margin: 0 auto; }
+    .disclosure {
+      text-align: center; font-size: 11px; color: #a1a6b2; margin-bottom: 18px;
+    }
+    .hero { text-align: center; margin-bottom: 24px; }
+    .hero h1 { margin: 0 0 8px; font-size: 26px; font-weight: 900; letter-spacing: -0.5px; color: #1a1c20; }
+    .hero p { margin: 0; font-size: 14px; color: #7a808d; line-height: 1.6; }
+    .sec-title { font-size: 13px; font-weight: 700; color: #7b818f; margin: 18px 0 8px 4px; }
+    .card {
+      background: #ffffff; border-radius: 18px; padding: 6px 18px;
+      box-shadow: 0 2px 12px rgba(20, 24, 38, 0.04); margin-bottom: 14px;
+    }
+    .item-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 13px 2px; border-bottom: 1px solid #f1f2f6; font-size: 14.5px; color: #252830;
+      text-decoration: none;
+    }
+    .item-row:last-child { border-bottom: none; }
+    .item-left { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .em { font-size: 17px; width: 22px; text-align: center; }
+    .amt { color: #8c92a0; font-size: 13.5px; font-weight: 500; }
+    .secret-row { cursor: pointer; }
+    .secret-row:hover { background: #fffaf2; border-radius: 10px; }
+    .secret-name { color: #e08214; font-weight: 800; }
+    .secret-amt { color: #6b7280; font-size: 13.5px; font-weight: 600; }
+    .chev { color: #e08214; font-size: 20px; font-weight: 800; }
+
+    .step-row {
+      display: flex; align-items: flex-start; gap: 12px; padding: 15px 2px;
+      border-bottom: 1px solid #f1f2f6; font-size: 14.5px;
+    }
+    .step-row:last-child { border-bottom: none; }
+    .step-num {
+      flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%;
+      background: #e08b22; color: #fff; font-size: 12px; font-weight: 800;
+      display: inline-flex; align-items: center; justify-content: center; margin-top: 2px;
+    }
+    .step-body { flex: 1; min-width: 0; }
+    .step-txt { color: #2b2f38; line-height: 1.62; word-break: keep-all; }
+    .step-photo-wrap {
+      margin-top: 11px; border-radius: 14px; overflow: hidden;
+      background: #f2f3f7; border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+    .step-photo {
+      display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
+    }
+    .step-photo-cap {
+      padding: 7px 11px; font-size: 12.2px; color: #6b7280; background: #fafbfc;
+      border-top: 1px solid #eef0f4; font-weight: 600;
+    }
+    .secret-inline {
+      color: #e08214; font-weight: 800; text-decoration: none;
+      border-bottom: 2px solid #f4b760; padding-bottom: 1px; cursor: pointer;
+    }
+    .secret-inline.dark {
+      color: #ffbe55; border-bottom-color: rgba(255,190,85,.5);
+    }
+
+    .tips-card { padding: 16px 18px; }
+    .tips-head { font-size: 13px; font-weight: 800; color: #7b818f; margin-bottom: 8px; }
+    .tips-list { margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: #525763; }
+    .tips-list li { padding: 4px 0; }
+    .tips-list li::before { content: "· "; color: #e08214; font-weight: 900; }
+
+    .cta-card {
+      background: #1a1b1f; color: #ffffff; border-radius: 20px;
+      padding: 24px 20px 22px; text-align: center; margin-top: 18px;
+      box-shadow: 0 10px 28px rgba(15, 18, 28, 0.16);
+    }
+    .cta-copy { font-size: 17px; font-weight: 800; line-height: 1.55; margin-bottom: 16px; }
+    .cta-btn {
+      display: block; width: 100%; padding: 14px 18px; border-radius: 13px;
+      background: linear-gradient(135deg, #e79124, #d97a12); color: #ffffff;
+      font-size: 15.5px; font-weight: 800; text-decoration: none; cursor: pointer;
+      box-shadow: 0 4px 14px rgba(231, 145, 36, 0.35);
+    }
+    .cta-btn:active { transform: scale(0.99); }
+
+    /* 자동 복사 안내 팝업 모달 */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(12, 15, 22, 0.62);
+      display: none; align-items: flex-end; justify-content: center;
+      padding: 16px; z-index: 9999; backdrop-filter: blur(3px);
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-sheet {
+      width: 100%; max-width: 440px; background: #ffffff; border-radius: 22px;
+      padding: 24px 20px 18px; text-align: center;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+      animation: slideUp .18s ease-out;
+    }
+    @keyframes slideUp { from { transform: translateY(24px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    .modal-pill {
+      display: inline-block; padding: 5px 12px; border-radius: 999px;
+      background: #ecfdf5; color: #059669; font-size: 12.5px; font-weight: 800; margin-bottom: 10px;
+    }
+    .modal-title { font-size: 18px; font-weight: 900; color: #181a20; line-height: 1.45; margin-bottom: 14px; }
+    .modal-title span { color: #d97706; }
+    .kw-box {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #f8f9fc; border: 1.5px solid #e5e8f0; border-radius: 13px;
+      padding: 11px 14px; margin-bottom: 10px;
+    }
+    .kw-val { font-size: 17px; font-weight: 900; color: #1a1c20; letter-spacing: -0.3px; }
+    .kw-copy-btn {
+      padding: 6px 11px; border-radius: 8px; border: none;
+      background: #1a1b1f; color: #fff; font-size: 12px; font-weight: 800; cursor: pointer;
+    }
+    .modal-desc { font-size: 12.8px; color: #6b7280; margin-bottom: 16px; }
+    .modal-go-btn {
+      display: block; width: 100%; padding: 14px; border-radius: 13px;
+      background: linear-gradient(135deg, #e79124, #d97a12); color: #fff;
+      font-size: 15.5px; font-weight: 900; text-decoration: none;
+      box-shadow: 0 4px 14px rgba(231, 145, 36, 0.35);
+    }
+    .modal-close-btn {
+      margin-top: 10px; background: none; border: none; color: #9ca3af;
+      font-size: 13px; font-weight: 700; cursor: pointer; padding: 6px 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="disclosure">쿠팡 파트너스 활동의 일환으로 일정 수수료를 제공받습니다</div>
+    <div class="hero">
+      <h1>소풍 김밥 식어도 촉촉한 비법 레시피</h1>
+      <p><br></p>
+    </div>
+
+    <div class="sec-title">🛒 재료</div>
+    <div class="card">
+      <div class="item-row">
+                  <div class="item-left"><span class="em">🍚</span><span>고슬고슬한 흰쌀밥</span></div>
+                  <span class="amt">2공기 (약 420g)</span>
+                </div><a href="https://tolog.kr/seoyeon/1/" target="_blank" rel="noopener noreferrer" class="item-row secret-row">
+                  <div class="item-left"><span class="em">⭐</span><span class="secret-name">핵심재료</span><span class="secret-amt">밥 1공기당 2~3큰술</span></div>
+                  <span class="chev">›</span>
+                </a><div class="item-row">
+                  <div class="item-left"><span class="em">🥬</span><span>김밥용 구운 김</span></div>
+                  <span class="amt">3장</span>
+                </div><div class="item-row">
+                  <div class="item-left"><span class="em">🥚</span><span>달걀 (지단용)</span></div>
+                  <span class="amt">3알</span>
+                </div><div class="item-row">
+                  <div class="item-left"><span class="em">🥕</span><span>당근 (곱게 채 썰기)</span></div>
+                  <span class="amt">1/2개</span>
+                </div><div class="item-row">
+                  <div class="item-left"><span class="em">🥒</span><span>오이 또는 시금치</span></div>
+                  <span class="amt">김밥용 3줄</span>
+                </div><div class="item-row">
+                  <div class="item-left"><span class="em">🍡</span><span>단무지 · 우엉 · 햄</span></div>
+                  <span class="amt">각 3줄씩</span>
+                </div><div class="item-row">
+                  <div class="item-left"><span class="em">🫧</span><span>참기름 · 통깨</span></div>
+                  <span class="amt">마지막에 살짝</span>
+                </div>
+    </div>
+
+    <div class="sec-title">👩‍🍳 만드는 법</div>
+    <div class="card">
+      <div class="step-row">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <div class="step-txt"></div>
+                <div class="step-photo-wrap"><img src="../assets/r1_step1.webp" width="800" height="600" alt="Step 1" class="step-photo" fetchpriority="high" decoding="async" /></div>
+              </div>
+            </div><div class="step-row">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <div class="step-txt"></div>
+                <div class="step-photo-wrap"><img src="../assets/r1_step2.webp" width="800" height="600" alt="Step 2" class="step-photo" loading="lazy" decoding="async" /></div>
+              </div>
+            </div><div class="step-row">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <div class="step-txt"></div>
+                <div class="step-photo-wrap"><img src="../assets/r1_step3.webp" width="800" height="600" alt="Step 3" class="step-photo" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+    </div>
+
+    <div class="card tips-card">
+      <div class="tips-head">📌 포인트</div>
+      <ul class="tips-list">
+        <li>밥이 너무 뜨거울 때 넣으면 향이 날아가고, 너무 식으면 밥알에 덜 배어요. <strong>김이 한 번 훅 빠진 따뜻한 상태</strong>가 황금 타이밍!</li><li>단촛물 비율(식초·설탕·소금) 따로 맞출 필요 없이 <a href="https://tolog.kr/seoyeon/1/" target="_blank" rel="noopener noreferrer" class="secret-inline">⭐ 핵심재료 ⭐</a> 하나만 넣어도 새콤달콤 감칠맛 밸런스가 딱 맞아요.</li><li>아이 소풍 도시락이나 나들이 김밥으로 싸갈 때 <strong>몇 시간 지나도 밥알이 굳지 않아</strong> 진짜 만족도가 높아요.</li>
+      </ul>
+    </div>
+
+    <div class="cta-card">
+      <div class="cta-copy"><br><a href="https://tolog.kr/seoyeon/1/" target="_blank" rel="noopener noreferrer" class="secret-inline dark">⭐ 핵심재료 ⭐</a>였어요</div>
+      <a href="https://tolog.kr/seoyeon/1/" target="_blank" rel="noopener noreferrer" class="cta-btn">핵심재료 확인하기</a>
+    </div>
+  </div>
+</body>
+</html>

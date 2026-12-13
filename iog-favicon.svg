@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 110 780 780" width="1000" height="1000">
+  <rect width="1000" height="1000" fill="#FFFFFF"/>
+  <!-- Centered at y=500, total width ~644 (x=178..822) -->
+  <g transform="translate(178, 392)">
+    <!-- I -->
+    <rect x="0" y="6" width="52" height="204" fill="#141F18"/>
+    <!-- O (perfect geometric ring, outer r=108, inner r=56) -->
+    <path d="M188,0 A108,108 0 1,0 188,216 A108,108 0 1,0 188,0 Z M188,52 A56,56 0 1,1 188,164 A56,56 0 1,1 188,52 Z" fill-rule="evenodd" fill="#141F18"/>
+    <!-- G (exact matching ring geometry with crisp 90deg horizontal crossbar) -->
+    <path d="M432,0 C372.35,0 324,48.35 324,108 C324,167.65 372.35,216 432,216 C488,216 534,174 538,118 L538,94 L434,94 L434,138 L484,138 C477,156 456,166 432,166 C399.97,166 376,140.03 376,108 C376,75.97 399.97,50 432,50 C456,50 475,61 485,78 L534,54 C515,21 477,0 432,0 Z" fill="#141F18"/>
+    <!-- Olive square accent dot aligned strictly to baseline -->
+    <rect x="572" y="156" width="54" height="54" fill="#6F9447"/>
+  </g>
+</svg>

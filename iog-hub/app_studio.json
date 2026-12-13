@@ -1,0 +1,391 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-13 03:12 (파타야)",
+  "apps": [
+    {
+      "id": "oneclip",
+      "name": "OneClip Studio",
+      "version": "v4.3.0",
+      "status": "1차 심사 검토 대기 중 (CWS)",
+      "status_tone": "amber",
+      "store_url": "https://tolog.kr/app/",
+      "support_email": "oneclip@tolog.kr",
+      "connectors": [
+        {
+          "id": "uptime",
+          "label": "서버·공홈 24h 생존 신호등",
+          "state": "live",
+          "note": "공홈 OK(758ms) · 서버 OK(4673ms) · Supabase OK(1011ms)"
+        },
+        {
+          "id": "supabase",
+          "label": "Supabase 가입·결제·크레딧",
+          "state": "live",
+          "note": "oneclip-studio DB 실시간 집계"
+        },
+        {
+          "id": "feedback_cs",
+          "label": "공홈 인웹 문의·버그 AI분류",
+          "state": "live",
+          "note": "공용 /api/feedback (app=oneclip) 실시간 집계"
+        },
+        {
+          "id": "cloudflare",
+          "label": "Cloudflare 트래픽·국가·보안",
+          "state": "ready",
+          "note": "CLOUDFLARE_API_TOKEN 등록 시 자동 활성화"
+        },
+        {
+          "id": "cws",
+          "label": "Chrome Web Store 설치·리뷰",
+          "state": "pending",
+          "note": "fklggpomheobogokankecjmboeponoge 승인 후 수집"
+        },
+        {
+          "id": "telemetry",
+          "label": "확장 익명 이벤트·이탈 설문",
+          "state": "planned",
+          "note": "v4.3.1 마이너 패치 시 1회 장착"
+        }
+      ],
+      "kpi": {
+        "total_installs": 1,
+        "installs_delta_7d": 1,
+        "dau": 0,
+        "mau": 1,
+        "mrr_krw": 0,
+        "total_revenue_krw": 0,
+        "pro_users": 0,
+        "free_to_pro_rate": 0.0,
+        "open_inquiries": 0,
+        "security_blocks_7d": 0,
+        "uninstall_rate_7d": 0,
+        "avg_rating": null
+      },
+      "regions": [],
+      "funnel": [
+        {
+          "step": "1. 무료 회원가입 (Google/이메일)",
+          "count": 1,
+          "rate": 100
+        },
+        {
+          "step": "2. AI 자막·워터마크 제거 사용",
+          "count": 3,
+          "rate": 100
+        },
+        {
+          "step": "3. AI 대본 리라이팅 사용",
+          "count": 0,
+          "rate": 0.0
+        },
+        {
+          "step": "4. PRO · 시간 충전 실결제",
+          "count": 0,
+          "rate": 0.0
+        }
+      ],
+      "platform_health": [
+        {
+          "platform": "YouTube",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "Instagram Reels",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "TikTok",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "Xiaohongshu (샤오홍수)",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        },
+        {
+          "platform": "X / Facebook",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "출시 후 실시간 집계"
+        }
+      ],
+      "top_features": [
+        {
+          "feature": "AI 자막·텍스트·오버레이 클린업 (Cloud GPU)",
+          "uses": 3,
+          "share": 100
+        },
+        {
+          "feature": "AI 3초 훅 분석 · 대본 리라이팅",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "단일/일괄 초고화질 저장 (v4.3.1 집계)",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "캡처 스튜디오 · 팝업차단 · 위젯 (v4.3.1 집계)",
+          "uses": 0,
+          "share": 0
+        }
+      ],
+      "churn_reasons": [
+        {
+          "reason": "특정 사이트 다운로드 실패",
+          "count": 0
+        },
+        {
+          "reason": "무료 한도/가격 부담",
+          "count": 0
+        },
+        {
+          "reason": "화질·속도 불만",
+          "count": 0
+        },
+        {
+          "reason": "사용법 어려움 / UI 혼동",
+          "count": 0
+        },
+        {
+          "reason": "단발성 1회 사용 후 삭제",
+          "count": 0
+        }
+      ],
+      "bugs": [],
+      "security_events": [],
+      "inquiries": [],
+      "ai_briefing": {
+        "generated_at": "2026-12-13 03:13 (파타야)",
+        "well_done": [
+          "v4.3.0 CWS 1차 심사 접수 완료 (fklggpomheobogokankecjmboeponoge · 코덱스 1~7차 PASS · 4개국어 20장 에셋)",
+          "Google OAuth 프로덕션 + OneClip Studio 브랜딩 인증 접수 및 공홈 9개국어·SmartScreen SHA-256·인웹 문의·24h 생존신호등 연동 완료"
+        ],
+        "weak_points": [
+          "통신판매업 신고 및 PortOne 실결제(토스/PayPal) 채널키 전환 대기",
+          "확장 인앱 문의(🐞)·setUninstallURL 이탈 설문·플랫폼 성공률 집계는 승인 직후 v4.3.1 장착 예정"
+        ],
+        "user_favorites": [
+          "Supabase 실측 + v4.3.1 익명 기능 집계 연동 후 인기 기능 자동 랭킹 생성"
+        ],
+        "next_actions": [
+          {
+            "priority": "P0",
+            "title": "CWS v4.3.0 심사 결과 대응 (승인 시 STORE_REVIEW_URL · 공홈 스토어 링크 즉시 연결)",
+            "owner": "원클립 총괄팀장"
+          },
+          {
+            "priority": "P1",
+            "title": "통신판매업 신고 완료 후 PortOne 토스/PayPal 실결제 채널 전환",
+            "owner": "대표님 · 2번방"
+          },
+          {
+            "priority": "P2",
+            "title": "v4.3.1 패치: 인앱 🐞 문의 + setUninstallURL 설문 + 익명 텔레메트리 장착",
+            "owner": "원클립 1·2번방"
+          }
+        ]
+      }
+    },
+    {
+      "id": "talktou",
+      "name": "TalktoU",
+      "version": "v3.5.1 · PC v3.6.5",
+      "status": "1차 심사 검토 대기 중 (CWS)",
+      "status_tone": "amber",
+      "store_url": "https://tolog.kr/talktou/",
+      "support_email": "talktou@tolog.kr",
+      "connectors": [
+        {
+          "id": "uptime",
+          "label": "서버·공홈 24h 생존 신호등",
+          "state": "live",
+          "note": "공홈 OK(534ms) · Worker OK(114ms)"
+        },
+        {
+          "id": "d1_api",
+          "label": "Cloudflare Workers · D1 실사용량",
+          "state": "live",
+          "note": "talktou-db 실시간 집계 (30일 활성기기 0대 · 월 FUP 번역 0회 · TTS 0자)"
+        },
+        {
+          "id": "desktop_dl",
+          "label": "Windows PC 앱(.exe) 다운로드",
+          "state": "live",
+          "note": "GitHub Releases 누적 3회 (v3.6.5)"
+        },
+        {
+          "id": "feedback_cs",
+          "label": "인앱·공홈 문의·버그 AI분류",
+          "state": "live",
+          "note": "D1 feedbacks + v3.6.4 팩트 시트 AI 응대 + 텔레그램 푸시"
+        },
+        {
+          "id": "payments",
+          "label": "Polar.sh 월/연 실결제 웹훅",
+          "state": "live",
+          "note": "유료 Pro 0명 · VIP/보상 1명 분리 집계"
+        },
+        {
+          "id": "cws",
+          "label": "Chrome Web Store 설치·리뷰",
+          "state": "pending",
+          "note": "jfblmndajchjoajlclkfodeojjhlangp 승인 후 수집"
+        },
+        {
+          "id": "telemetry",
+          "label": "이탈 설문(setUninstallURL)",
+          "state": "planned",
+          "note": "v3.5.2 마이너 패치 시 1회 장착"
+        }
+      ],
+      "kpi": {
+        "total_installs": 4,
+        "installs_delta_7d": 1,
+        "dau": 0,
+        "mau": 1,
+        "mrr_krw": 0,
+        "total_revenue_krw": 0,
+        "pro_users": 0,
+        "free_to_pro_rate": 0.0,
+        "open_inquiries": 0,
+        "security_blocks_7d": 0,
+        "uninstall_rate_7d": 0,
+        "avg_rating": null
+      },
+      "regions": [],
+      "funnel": [
+        {
+          "step": "1. 활성 기기 · 간편 가입 (D1)",
+          "count": 1,
+          "rate": 100
+        },
+        {
+          "step": "2. 실시간 번역 호출 (IP 중복 제외)",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "3. AI 코치·요약·복습 호출",
+          "count": 0,
+          "rate": 0
+        },
+        {
+          "step": "4. 유료 PRO 실결제 (VIP 1명 별도)",
+          "count": 0,
+          "rate": 0.0
+        }
+      ],
+      "platform_health": [
+        {
+          "platform": "Instagram DM / WhatsApp / X / TikTok",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "CWS 승인 후 실시간 집계"
+        },
+        {
+          "platform": "Shopee / 1688 / Taobao / Amazon",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "2중 기하학 자동 감지 적용 · 출시 후 집계"
+        },
+        {
+          "platform": "KakaoTalk / LINE / WeChat (PC 앱 v3.6.5)",
+          "success_rate": null,
+          "attempts": 0,
+          "fails": 0,
+          "note": "GitHub Releases 누적 3회 다운로드 (v3.6.5) · 방 연결 시 최근 10문장 번역"
+        }
+      ],
+      "top_features": [
+        {
+          "feature": "실시간 DM · 쇼핑몰 채팅 자동 번역",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "AI 코치 · 비서 · 공부방 (5종 AI)",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "원어민 Neural AI 보이스 (월 FUP 0자)",
+          "uses": 0,
+          "share": 0
+        },
+        {
+          "feature": "공부방 암기 게임 주간 랭킹 (2026-W50)",
+          "uses": 0,
+          "share": 0
+        }
+      ],
+      "churn_reasons": [
+        {
+          "reason": "특정 메신저·쇼핑몰 번역 미작동",
+          "count": 0
+        },
+        {
+          "reason": "번역 품질·원어민 말투 부자연스러움",
+          "count": 0
+        },
+        {
+          "reason": "무료 한도·Pro 가격 부담",
+          "count": 0
+        },
+        {
+          "reason": "플로팅 바 UI 불편·화면 가림",
+          "count": 0
+        },
+        {
+          "reason": "단발성 1회 사용 후 삭제",
+          "count": 0
+        }
+      ],
+      "bugs": [],
+      "security_events": [],
+      "inquiries": [],
+      "ai_briefing": {
+        "generated_at": "2026-12-13 03:13 (파타야)",
+        "well_done": [
+          "v3.5.1 CWS 1차 심사 접수 + API v3.6.4(AI CS 팩트 시트 고정) + 공홈 아이폰 390×844 모바일 반응형 전수 수정(commit b34e9f5) 완료",
+          "Polar.sh 실결제 웹훅 E2E + PC 앱 v3.6.5 GitHub Releases(누적 3회) + 24h 생존신호등·D1 실사용량 가동 중"
+        ],
+        "weak_points": [
+          "CWS 승인 후 CWS_REVIEW_URL · setUninstallURL 이탈 설문 반영 예정 (v3.5.2)",
+          "CLOUDFLARE_API_TOKEN 미등록으로 국가별 접속·WAF 차단 로그 대기 중"
+        ],
+        "user_favorites": [
+          "Cloudflare D1 실사용 카운터 기반 번역·AI 코치·TTS·주간 게임 랭킹 실시간 자동 집계 중"
+        ],
+        "next_actions": [
+          {
+            "priority": "P0",
+            "title": "CWS v3.5.1 심사 승인 확인 및 실사용 트래픽·Polar 웹훅 모니터링",
+            "owner": "TalktoU 총괄"
+          },
+          {
+            "priority": "P1",
+            "title": "승인 직후 v3.5.2 패치 (CWS_REVIEW_URL + setUninstallURL 이탈 설문 + talktou@tolog.kr)",
+            "owner": "TalktoU 1번방"
+          }
+        ]
+      }
+    }
+  ]
+}

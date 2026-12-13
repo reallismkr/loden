@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FOX LAB (@foxlab.ai) — 실전 AI 워크플로우 & 무료 세팅 모음</title>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="FOX LAB — 실전 AI 툴 & 자동화 세팅 모음집" />
+<meta property="og:description" content="영상·편집·블로그·자동화, 직접 써보고 효과 검증된 AI 세팅만 모아뒀습니다." />
+<meta property="og:url" content="https://tolog.kr/foxlab/" />
+<meta property="og:image" content="https://tolog.kr/foxlab/assets/og_p1.jpg" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #07090E;
+    color: #F3F4F6;
+    font-family: 'Noto Sans KR', 'Pretendard', 'Malgun Gothic', -apple-system, sans-serif;
+    padding: 32px 16px 80px 16px;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 540px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+  .profile {
+    text-align: center;
+    padding: 26px 20px 22px 20px;
+    background: linear-gradient(160deg, #131824 0%, #0C1018 100%);
+    border: 1px solid #232D42;
+    border-radius: 24px;
+  }
+  .avatar {
+    width: 92px; height: 92px; border-radius: 50%;
+    padding: 3.5px; margin: 0 auto 14px auto;
+    background: linear-gradient(135deg, #FF7A18, #FACC15, #A855F7);
+    box-shadow: 0 8px 28px rgba(255, 122, 24, 0.28);
+  }
+  .avatar img {
+    width: 100%; height: 100%; border-radius: 50%; object-fit: cover;
+    display: block; border: 3px solid #0C1018;
+  }
+  .name { font-size: 23px; font-weight: 900; letter-spacing: 0.06em; color: #FFFFFF; }
+  .handle { font-size: 13.5px; font-weight: 700; color: #FACC15; margin-top: 2px; }
+  .bio { font-size: 14px; color: #B8C4D6; margin-top: 10px; word-break: keep-all; }
+  .search-box {
+    width: 100%; padding: 13px 16px; border-radius: 14px;
+    background: #111622; border: 1px solid #242F45;
+    color: #F8FAFC; font-size: 14.5px; outline: none;
+  }
+  .search-box:focus { border-color: #FACC15; }
+  .sec-title {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 13px; font-weight: 800; color: #94A3B8; letter-spacing: 0.08em;
+    padding: 0 4px;
+  }
+  .list { display: flex; flex-direction: column; gap: 16px; }
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    background: #111622; border: 1px solid #232E43; border-radius: 20px;
+    overflow: hidden; transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .card:hover { transform: translateY(-2px); border-color: #FACC15; }
+  .banner { position: relative; width: 100%; aspect-ratio: 2 / 1; background: #090C12; overflow: hidden; }
+  .banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .num-badge {
+    position: absolute; top: 12px; left: 12px;
+    padding: 5px 12px; border-radius: 999px;
+    background: rgba(8,10,15,0.82); border: 1px solid rgba(250,204,21,0.65);
+    color: #FACC15; font-size: 12px; font-weight: 900; letter-spacing: 0.04em;
+  }
+  .kw-badge {
+    position: absolute; top: 12px; right: 12px;
+    padding: 5px 11px; border-radius: 999px;
+    background: rgba(8,10,15,0.78); border: 1px solid rgba(255,255,255,0.2);
+    color: #E2E8F0; font-size: 12px; font-weight: 700;
+  }
+  .info { padding: 16px 18px 18px 18px; display: flex; flex-direction: column; gap: 8px; }
+  .c-title { font-size: 18px; font-weight: 800; color: #FFFFFF; line-height: 1.35; word-break: keep-all; }
+  .c-sub { font-size: 13.5px; color: #A8B5C8; word-break: keep-all; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .tag {
+    font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 8px;
+    background: #1A2233; color: #CBD5E1; border: 1px solid #2A364F;
+  }
+  .footer { text-align: center; font-size: 12px; color: #64748B; margin-top: 12px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="profile">
+      <div class="avatar"><img src="/foxlab/assets/foxlab_profile.png" alt="FOX LAB" /></div>
+      <div class="name">FOX LAB</div>
+      <div class="handle">@foxlab.ai</div>
+      <p class="bio">🦊 여우탈 쓴 AI 실전 연구소<br/>편집·영상·블로그 자동화, 바로 써먹는 세팅만 모았습니다.</p>
+    </header>
+
+    <input id="q" class="search-box" type="search" placeholder="키워드·툴 검색 (예: 영화, 클로드, ElevenLabs)" />
+
+    <div class="sec-title">
+      <span>AI WORKFLOW GUIDES</span>
+      <span id="cnt">총 1개</span>
+    </div>
+
+    <div id="list" class="list"></div>
+
+    <footer class="footer">
+      © FOX LAB (@foxlab.ai) · 일부 가이드에는 제휴 파트너 링크가 포함될 수 있습니다.
+    </footer>
+  </div>
+  <script>
+    const ITEMS = [{"id": "p1", "num": 1, "title": "혼자서 영화 예고편 만드는 AI 3단계 세팅", "subtitle": "Midjourney · Kling · ElevenLabs 프롬프트 & 보이스 설정표", "keyword": "영화", "tools": ["Midjourney", "Kling", "ElevenLabs"], "thumb": "/foxlab/assets/og_p1.jpg", "url": "/foxlab/p1/"}];
+    const listEl = document.getElementById("list");
+    const cntEl = document.getElementById("cnt");
+    const qEl = document.getElementById("q");
+
+    function render(keyword = "") {
+      const kw = keyword.trim().toLowerCase();
+      const filtered = ITEMS.filter(it => {
+        if (!kw) return true;
+        return (it.title + " " + it.subtitle + " " + it.keyword + " " + it.tools.join(" ")).toLowerCase().includes(kw);
+      });
+      cntEl.textContent = `총 ${filtered.length}개`;
+      listEl.innerHTML = filtered.map(it => `
+        <a class="card" href="${it.url}">
+          <div class="banner">
+            <img src="${it.thumb}" alt="${it.title}" loading="lazy" />
+            <span class="num-badge">#${String(it.num).padStart(2, "0")} · ${it.id.toUpperCase()}</span>
+            <span class="kw-badge">키워드 “${it.keyword}”</span>
+          </div>
+          <div class="info">
+            <div class="c-title">${it.title}</div>
+            <div class="c-sub">${it.subtitle}</div>
+            <div class="tags">${it.tools.map(t => `<span class="tag">${t}</span>`).join("")}</div>
+          </div>
+        </a>
+      `).join("");
+    }
+    qEl.addEventListener("input", e => render(e.target.value));
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 (Privacy Policy) — TalktoU</title>
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TalktoU" />
+  <meta property="og:url" content="https://tolog.kr/talktou/privacy.html" />
+  <meta property="og:title" content="개인정보처리방침 (Privacy Policy) — TalktoU" />
+  <meta property="og:description" content="TalktoU 개인정보처리방침, Zero-Log 실시간 번역 원칙, 최소 권한 및 민감 사이트 차단 안내." />
+  <meta property="og:image" content="https://tolog.kr/talktou/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="개인정보처리방침 (Privacy Policy) — TalktoU" />
+  <meta name="twitter:description" content="TalktoU 개인정보처리방침, Zero-Log 실시간 번역 원칙, 최소 권한 및 민감 사이트 차단 안내." />
+  <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root { --bg: #070b14; --card: rgba(255,255,255,0.05); --border: rgba(255,255,255,0.12); --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7; padding: 40px 20px 80px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .back { display: inline-block; color: #60a5fa; text-decoration: none; font-size: 14px; font-weight: 600; margin-bottom: 24px; }
+    .back:hover { text-decoration: underline; }
+    .doc {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 36px 32px;
+    }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 18px; font-weight: 700; margin: 26px 0 10px; color: #e2e8f0; }
+    p, li { font-size: 14.5px; color: #cbd5e1; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    code { background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 6px; font-size: 13px; color: #93c5fd; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+
+    /* === Mobile Responsive Only (<= 768px · Desktop > 768px untouched) === */
+    @media (max-width: 768px) {
+      html, body { overflow-x: clip; max-width: 100%; }
+      body { padding: 20px 14px 48px; }
+      body, h1, h2, h3, p, li, a { word-break: keep-all; overflow-wrap: break-word; }
+      .doc { padding: 24px 18px; border-radius: 18px; }
+      .topbar, .oc-privacy-topbar { flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+      .back { white-space: nowrap; font-size: 13px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+  <script src="./i18n.js?v=20261213b"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+      <a href="./" class="back" style="margin-bottom:0;">← TalktoU 홈으로 돌아가기</a>
+      <a href="./terms.html" class="back" style="margin-bottom:0;">이용약관 · 환불정책 →</a>
+    </div>
+    <article class="doc">
+      <h1>개인정보처리방침 (Privacy Policy)</h1>
+      <div class="meta">
+        시행일: 2026년 12월 9일 · 최종 개정일: 2026년 12월 13일 · 운영사: IOG (대표: 박남주) · 문의: talktou@tolog.kr · 홈페이지: https://tolog.kr/talktou/
+      </div>
+
+      <h2>1. 개인정보 수집 및 대화 데이터 처리 원칙</h2>
+      <p><strong>TalktoU</strong>는 사용자의 사적인 DM 대화 원문, 브라우저 쿠키, 메신저 계정 비밀번호 및 인증 토큰을 영구 저장·수집·판매하지 않습니다.</p>
+      <ul>
+        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 내 언어, 상대 언어, 화자 성별, 기본 말투, 플로팅 바 모드, 테마 색상, 패널 위치/크기, 단어장·템플릿 및 Pro 라이선스 키 상태는 사용자 브라우저 내부에 저장됩니다.</li>
+        <li><strong>실시간 번역·TTS 처리 및 단문·학습 익명 캐시 (최대 7일)</strong>: 번역 정확도와 문맥 유지를 위해 <strong>번역 대상 텍스트와 함께 직전 대화 문맥(최대 수 줄) 및 사용자가 직접 입력한 방 메모가 암호화(HTTPS)되어 전송될 수 있으며</strong>, 장문 대화 원문은 서버에 영구 저장하지 않습니다. 단, 응답 속도 향상과 비용 절감을 위해 <strong>48자 이하 짧은 일반 표현의 번역·TTS 결과와 최대 400자 단어 학습 분석 결과</strong>를 개인 식별 정보(사용자 ID·채팅방 정보) 없이 익명 해시 키로 <strong>최대 7일간(<code>TTL 7일</code>, 서버 메모리 캐시 포함 자동 만료)</strong> 임시 캐싱합니다.</li>
+        <li><strong>일일 무료 쿼터 및 Pro 라이선스 기기 인증</strong>: 무료 일일 한도(번역 100회 · AI 5종 5회 · 원어민 보이스 5회) 관리 및 Pro 구독 기기 슬롯(최대 3대) 인증을 위해 익명 기기 ID(<code>X-Client-Id</code>), 라이선스 상태 및 기기 슬롯 정보가 서버(Cloudflare D1)에 최소한으로 보관됩니다.</li>
+        <li><strong>사용자 선택 기능 데이터 보관 (Cloudflare D1)</strong>: 아래 기능은 사용자가 직접 선택하여 이용하는 경우에만 최소한의 데이터를 서버(Cloudflare D1)에 보관하며, 삭제 요청 시 즉시 파기합니다.
+          <ul>
+            <li><strong>3초 간편 로그인 &amp; 암기 게임 주간 랭킹</strong>: 사용자가 직접 입력한 이메일 주소, 닉네임, 언어별 게임 최고 점수 및 주간 보상 기록</li>
+            <li><strong>인앱 버그·기능 제보</strong>: 사용자가 직접 제출한 제보 내용, 선택 입력 이메일, 오류 진단을 위한 앱 버전·환경 메타데이터</li>
+            <li><strong>Pro 라이선스 키 인증</strong>: 결제 연동(Polar.sh)을 통해 발급된 라이선스 상태 및 등록 기기 ID(기기 해제 시 슬롯 반환)</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>2. 브라우저 권한 및 호스트 접근 범위 소명</h2>
+      <ul>
+        <li><code>storage</code>: 언어·성별·말투·테마·패널 크기·단어장 등 사용자 설정을 브라우저 로컬에 저장하기 위해 사용합니다.</li>
+        <li><code>activeTab</code> / <code>scripting</code>: 사용자가 확장 아이콘을 클릭하거나 현재 열려 있는 탭에서 플로팅 번역 패널 및 <code>Ctrl+Enter</code> 단축키를 열고 동기화하기 위해 사용합니다.</li>
+        <li><strong>실행 범위 (<code>https://*/*</code>) 및 민감 보안 사이트 자동 차단</strong>: 인스타그램·왓츠앱·페이스북·X·틱톡·쇼피·타오바오·1688 및 전 세계 웹사이트의 DM·채팅 입력창(<code>https://*/*</code>)에서 실시간 번역을 지원합니다. 단, 금융·결제·세무·계정 인증 등 민감 보안 사이트(국내 주요 은행, 홈택스, Google 계정, YouTube Studio, Facebook Business, 로컬호스트 등)에서는 <code>exclude_matches</code> 및 수동 주입 차단 로직으로 자동 실행이 원천 차단됩니다.</li>
+      </ul>
+
+      <h2>3. 100% 수동 전송 안전 모드 및 플랫폼 정책 준수</h2>
+      <ul>
+        <li>본 확장 프로그램은 자동 메시지 발송, 자동 클릭 매크로, 대량 DM 전송 기능을 일절 포함하지 않습니다.</li>
+        <li><code>Ctrl+Enter</code>는 입력창의 텍스트를 번역문으로 변환할 뿐이며, 최종 확인 및 전송은 100% 사용자가 직접 수행합니다.</li>
+      </ul>
+
+      <h2>4. 제3자 제공, 데이터 삭제 요청 및 문의</h2>
+      <p>사용자의 DM 대화 내용 및 선택 제공 정보를 제3자에게 판매하거나 광고·모델 학습 목적으로 사용하지 않습니다. 계정·랭킹·제보 데이터 삭제 요청 및 개인정보 관련 문의는 <strong><a href="mailto:talktou@tolog.kr" style="color:#60a5fa;">talktou@tolog.kr</a></strong>로 연락해 주시기 바랍니다.</p>
+
+      <hr />
+
+      <h1>Privacy Policy (English Summary)</h1>
+      <p><strong>TalktoU (Real-Time Native DM Translator)</strong> does not permanently store, sell, or log your private DM conversations, browsing history, cookies, or messenger credentials.</p>
+      <ul>
+        <li><strong>Real-Time Translation &amp; 7-Day Anonymous Cache</strong>: For translation accuracy and context continuity, <strong>the text to be translated may be transmitted over HTTPS together with recent conversation context (up to a few preceding lines) and user-entered room memos</strong>; long conversation threads are never permanently stored on our servers. To improve speed and reduce latency, <strong>short common phrases (48 characters or fewer) for translation/TTS and vocabulary breakdown results (up to 400 characters) are temporarily cached for up to 7 days (<code>TTL 7 days</code>, including automatic expiration of server in-memory caches)</strong> using anonymous hash keys without any user ID or chat room metadata.</li>
+        <li><strong>Optional User-Initiated Features (Cloudflare D1)</strong>: Minimal account/service data is stored on Cloudflare D1 only when you explicitly opt in—specifically: (1) 3-second sign-in &amp; weekly vocabulary game leaderboard (email, nickname, scores), (2) in-app bug/feature reports (submitted message, optional email, app environment metadata), and (3) Pro license key verification &amp; device slots (up to 3 devices via <code>X-Client-Id</code>).</li>
+        <li><strong>Local Preferences</strong>: Language, tone, gender, theme, panel layout, vocabulary book, and Pro license key status are stored locally in <code>chrome.storage.local</code> on your device.</li>
+        <li><strong>Execution Scope &amp; Sensitive Site Blocking</strong>: TalktoU supports real-time translation across Instagram, WhatsApp, Facebook, X, TikTok, Shopee, Taobao, 1688, and DM/chat inputs on websites worldwide (<code>https://*/*</code>), while automatically blocking execution and manual injection on sensitive financial, payment, tax, and account-authentication sites (banks, Hometax, Google Account, YouTube Studio, Facebook Business, localhost).</li>
+        <li><strong>Minimal Permissions &amp; 100% Manual Send Safety</strong>: Uses only <code>storage</code>, <code>activeTab</code>, and <code>scripting</code>. The extension never auto-sends messages or runs account automation macros. Users always review and send messages manually.</li>
+        <li>Contact &amp; Data Deletion Requests: <strong><a href="mailto:talktou@tolog.kr" style="color:#60a5fa;">talktou@tolog.kr</a></strong></li>
+      </ul>
+      <div style="margin-top:28px;padding-top:18px;border-top:1px solid var(--border);font-size:13px;color:var(--muted);line-height:1.8;">
+        <strong style="color:var(--text);">상호:</strong> IOG &nbsp;|&nbsp; <strong style="color:var(--text);">대표자:</strong> 박남주 &nbsp;|&nbsp; <strong style="color:var(--text);">고객센터 이메일:</strong> <a href="mailto:talktou@tolog.kr" style="color:#60a5fa;">talktou@tolog.kr</a><br />
+        <a href="./" style="color:#60a5fa;">홈</a> &nbsp;|&nbsp; <a href="./terms.html" style="color:#60a5fa;">이용약관 · 환불정책</a> &nbsp;|&nbsp; <a href="./guide.html" style="color:#60a5fa;">사용기능법</a>
+      </div>
+    </article>
+  </div>
+</body>
+</html>

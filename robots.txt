@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /iog-hub/
+Disallow: /mag/
+Disallow: /pages_index.json
+Disallow: /hub-assets/
+Allow: /app/
+Allow: /talktou/

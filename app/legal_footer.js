@@ -1,0 +1,39 @@
+/**
+ * OneClip Studio — PG Compliance Business Info & Legal Footer Constants
+ * 확정된 사업자등록번호/통신판매업신고번호/소재지/연락처는 아래 상수만 1초 만에 교체하면
+ * 전 페이지(index, login, guide, privacy, terms)에 자동 일괄 반영됩니다.
+ */
+(function () {
+  "use strict";
+
+  const ONECLIP_BUSINESS_INFO = {
+    companyName: "IOG",
+    ceoName: "박남주",
+    email: "reallismkr@gmail.com",
+    bizRegNo: "사업자등록번호 등록 확인 중",
+    mailOrderNo: "통신판매업 신고 진행 중",
+    address: "사업장 소재지 등록 예정 (대한민국)",
+    phone: "이메일 고객센터 (reallismkr@gmail.com)",
+  };
+
+  window.ONECLIP_BUSINESS_INFO = ONECLIP_BUSINESS_INFO;
+
+  function renderBusinessFooter() {
+    const info = ONECLIP_BUSINESS_INFO;
+    const line1 = `상호: ${info.companyName} · 대표자: ${info.ceoName} · 사업자등록번호: ${info.bizRegNo} · 통신판매업신고번호: ${info.mailOrderNo}`;
+    const line2 = `사업장 소재지: ${info.address} · 고객센터: ${info.phone} · 이메일: ${info.email}`;
+
+    document.querySelectorAll("[data-oc-biz-line1]").forEach((el) => {
+      el.textContent = line1;
+    });
+    document.querySelectorAll("[data-oc-biz-line2]").forEach((el) => {
+      el.textContent = line2;
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", renderBusinessFooter);
+  } else {
+    renderBusinessFooter();
+  }
+})();

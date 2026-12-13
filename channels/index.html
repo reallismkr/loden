@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOLOG · IOG 채널 링크 허브</title>
+  <meta property="og:title" content="TOLOG · IOG 채널 링크 허브" />
+  <meta property="og:description" content="로덴스튜디오 · 리얼리즘 큐레이션 · IOG 앱 스튜디오 공식 바로가기" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+KR:wght@400;500;600;700;800;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fbfbfa;
+      --surface: #ffffff;
+      --surface-soft: #f3f2ee;
+      --ink: #141517;
+      --ink-soft: #4e535b;
+      --ink-muted: #7d838c;
+      --line: #e7e5df;
+      --line-strong: #d5d2c9;
+      --forest: #1f4230;
+      --forest-deep: #152e21;
+      --burgundy: #7f1d24;
+      --ocean: #2563eb;
+      --shadow-card: 0 10px 30px -14px rgba(20, 21, 23, 0.12);
+      --shadow-hover: 0 22px 46px -16px rgba(20, 21, 23, 0.2);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; min-height: 100%;
+      background: var(--bg); color: var(--ink);
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      word-break: keep-all; letter-spacing: -0.015em; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+    .topbar {
+      border-bottom: 1px solid var(--line);
+      background: rgba(251, 251, 250, 0.92);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      position: sticky; top: 0; z-index: 20;
+    }
+    .topbar-inner { height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 700; letter-spacing: 0.14em; color: var(--ink); line-height: 1; }
+    .studio-tag { font-size: 11.5px; font-weight: 700; letter-spacing: 0.16em; color: var(--ink-muted); text-transform: uppercase; }
+
+    .hero { text-align: center; padding: 58px 0 42px; }
+    .hero-kicker { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: 0.2em; color: var(--ink-muted); text-transform: uppercase; margin-bottom: 12px; }
+    .hero h1 { margin: 0 0 12px; font-family: 'Cormorant Garamond', 'Noto Serif KR', Georgia, serif; font-size: clamp(32px, 4.4vw, 48px); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; color: var(--ink); }
+    .hero p { margin: 0 auto; font-size: 15.5px; color: var(--ink-soft); max-width: 480px; line-height: 1.65; }
+
+    .gallery-section { padding: 4px 0 72px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+
+    .poster-card {
+      position: relative; background: var(--surface); border: 1px solid var(--line);
+      border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: var(--shadow-card); transform-style: preserve-3d; will-change: transform, box-shadow;
+      --mx: 50%; --my: 50%; --sx: 0; --sy: 0;
+      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease;
+    }
+    .poster-card::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 4; opacity: 0;
+      background: radial-gradient(420px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.46) 0%, rgba(255, 255, 255, 0.14) 32%, transparent 64%);
+      transition: opacity 0.28s ease;
+    }
+    .poster-card::after {
+      content: ""; position: absolute; inset: 0; border-radius: 16px; pointer-events: none; z-index: 5; opacity: 0;
+      box-shadow: inset 0 0 0 1.5px rgba(20, 21, 23, 0.14); transition: opacity 0.28s ease;
+    }
+    .poster-card.mag-card::after { box-shadow: inset 0 0 0 1.5px rgba(31, 66, 48, 0.28); }
+    .poster-card.app-card::after { box-shadow: inset 0 0 0 1.5px rgba(37, 99, 235, 0.28); }
+    .poster-card.is-tilting {
+      transition: transform 0.08s linear, box-shadow 0.12s linear, border-color 0.2s ease;
+      border-color: var(--line-strong);
+      box-shadow: calc(var(--sx) * 1px) calc(24px + var(--sy) * 1px) 48px -12px rgba(20, 21, 23, 0.24), 0 8px 18px -6px rgba(20, 21, 23, 0.12);
+    }
+    .poster-card.is-tilting::before, .poster-card.is-tilting::after, .poster-card:hover::before, .poster-card:hover::after { opacity: 1; }
+    .poster-card:hover {
+      border-color: var(--line-strong);
+      box-shadow: calc(var(--sx) * 1px) calc(24px + var(--sy) * 1px) 48px -12px rgba(20, 21, 23, 0.24), 0 8px 18px -6px rgba(20, 21, 23, 0.12);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .poster-card:hover:not(.is-tilting) { transform: perspective(1000px) translateY(-10px) scale(1.022); }
+    }
+
+    .poster-media { position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface-soft); }
+    .poster-media img.photo { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+    .poster-card:hover .poster-media img.photo { transform: scale(1.045); }
+
+    .media-pill {
+      position: absolute; top: 14px; left: 14px; padding: 5px 11px; border-radius: 999px;
+      font-size: 11px; font-weight: 800; letter-spacing: 0.1em; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    }
+    .media-pill.light { background: rgba(255, 255, 255, 0.86); color: var(--ink); border: 1px solid rgba(20, 21, 23, 0.08); }
+    .media-pill.dark { background: rgba(18, 22, 26, 0.78); color: #f3f4f6; border: 1px solid rgba(255, 255, 255, 0.14); }
+    .media-pill.member { background: rgba(127, 29, 36, 0.92); color: #ffffff; }
+    .media-pill.app { background: rgba(37, 99, 235, 0.92); color: #ffffff; }
+
+    .mag-stage {
+      width: 100%; height: 100%;
+      background: radial-gradient(circle at 50% 35%, #27523c 0%, #163022 72%, #102319 100%);
+      display: flex; align-items: center; justify-content: center; padding: 20px; position: relative;
+    }
+    .mag-mini-book {
+      position: relative; height: 100%; aspect-ratio: 3 / 4; border-radius: 4px; overflow: hidden;
+      box-shadow: 0 18px 34px -8px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(244, 243, 238, 0.22);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .poster-card:hover .mag-mini-book { transform: translateY(-3px) scale(1.03); }
+    .mag-mini-book img { width: 100%; height: 100%; object-fit: cover; }
+    .mag-mini-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(16, 30, 23, 0.62) 0%, rgba(16, 30, 23, 0.08) 46%, rgba(16, 30, 23, 0.82) 100%);
+      display: flex; flex-direction: column; justify-content: space-between; padding: 11px 12px; color: #f4f3ee;
+    }
+    .mag-mini-title { font-family: 'Noto Serif KR', Georgia, serif; font-size: 16px; font-weight: 900; letter-spacing: 0.08em; line-height: 1; }
+    .mag-mini-sub { font-size: 9.5px; font-weight: 700; letter-spacing: 0.08em; color: #dce4de; }
+
+    /* Special Apple Glass Visual for Card 4: IOG App Studio */
+    .app-stage {
+      width: 100%; height: 100%;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.36), transparent 55%),
+        radial-gradient(circle at 82% 80%, rgba(99, 102, 241, 0.34), transparent 55%),
+        linear-gradient(145deg, #eef2f8 0%, #e2e8f0 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 10px; padding: 20px; position: relative;
+    }
+    .app-glass-tile {
+      display: flex; flex-direction: column; align-items: center; gap: 9px;
+      padding: 15px 18px; border-radius: 18px;
+      background: rgba(255, 255, 255, 0.80); border: 1px solid rgba(255, 255, 255, 0.94);
+      box-shadow: 0 14px 32px -10px rgba(37, 99, 235, 0.28);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .poster-card:hover .app-glass-tile { transform: translateY(-3px) scale(1.04); }
+    .app-icon-dock { display: flex; align-items: center; gap: 10px; }
+    .app-icon-dock img {
+      width: 46px; height: 46px; border-radius: 12px;
+      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.28);
+    }
+    .app-icon-more {
+      width: 46px; height: 46px; border-radius: 12px;
+      background: rgba(37, 99, 235, 0.10); border: 1.5px dashed rgba(37, 99, 235, 0.38);
+      color: #2563eb; font-size: 16px; font-weight: 900;
+      display: grid; place-items: center;
+    }
+    .app-glass-name { font-size: 13px; font-weight: 900; color: #0f172a; letter-spacing: -0.02em; }
+    .app-glass-sub { font-size: 10px; font-weight: 800; color: #2563eb; background: rgba(37, 99, 235, 0.10); padding: 2px 9px; border-radius: 999px; }
+
+    .poster-body { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
+    .poster-meta { font-size: 12px; font-weight: 700; color: var(--ink-muted); margin-bottom: 6px; letter-spacing: 0.01em; }
+    .poster-title { margin: 0 0 10px; font-size: 20px; font-weight: 900; color: var(--ink); letter-spacing: -0.025em; line-height: 1.3; }
+    .poster-desc { margin: 0 0 22px; font-size: 14px; line-height: 1.65; color: var(--ink-soft); }
+
+    .poster-cta {
+      display: inline-flex; align-items: center; justify-content: space-between; width: 100%;
+      padding: 13px 18px; border-radius: 999px; background: var(--surface-soft); border: 1px solid var(--line);
+      font-size: 13.5px; font-weight: 800; color: var(--ink); transition: all 0.2s ease;
+    }
+    .poster-cta .arrow { font-size: 16px; transition: transform 0.2s ease; }
+    .poster-card:hover .poster-cta { background: var(--ink); border-color: var(--ink); color: #ffffff; }
+    .poster-card:hover .poster-cta .arrow { transform: translateX(4px); }
+
+    .poster-card.mag-card .poster-cta { background: #eef3ef; border-color: #cfe0d4; color: var(--forest); }
+    .poster-card.mag-card:hover .poster-cta { background: var(--forest); border-color: var(--forest); color: #ffffff; }
+
+    .poster-card.app-card .poster-cta { background: #eff6ff; border-color: #bfdbfe; color: var(--ocean); }
+    .poster-card.app-card:hover .poster-cta { background: var(--ocean); border-color: var(--ocean); color: #ffffff; }
+
+    footer { border-top: 1px solid var(--line); padding: 28px 0 42px; text-align: center; font-size: 12px; color: var(--ink-muted); line-height: 1.7; }
+    footer strong { color: var(--ink-soft); font-weight: 700; }
+
+    @media (max-width: 1060px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+    @media (max-width: 640px) {
+      .gallery-grid { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; gap: 20px; }
+      .hero { padding: 40px 0 30px; }
+      .gallery-section { padding-bottom: 52px; }
+    }
+    @media (max-width: 520px) {
+      .container { padding: 0 18px; }
+      .topbar-inner { height: 56px; }
+      .logo { font-size: 22px; }
+      .studio-tag { font-size: 10.5px; letter-spacing: 0.12em; }
+      .poster-body { padding: 20px 20px 22px; }
+      .poster-title { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">TOLOG</div>
+      <div class="studio-tag">IOG MEDIA STUDIO</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-kicker">OFFICIAL CHANNEL HUB</div>
+        <h1>Select Your Channel</h1>
+        <p>원하시는 채널을 선택해 바로 이동하세요</p>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="container">
+        <div class="gallery-grid">
+
+          <!-- Card 1: 로덴스튜디오 -->
+          <a class="poster-card" href="../loden/">
+            <div class="poster-media">
+              <img class="photo" src="../hub-assets/loden_card.jpg?v=3" alt="로덴스튜디오 감성 테크·라이프스타일 큐레이션" />
+              <span class="media-pill light">TECH · LIFESTYLE</span>
+            </div>
+            <div class="poster-body">
+              <div>
+                <div class="poster-meta">@loden.studios</div>
+                <h2 class="poster-title">로덴스튜디오</h2>
+                <p class="poster-desc">테크에 감성을 더한 IT · 시계 · 자동차 · 캠핑 · 스타일 아이템 큐레이션</p>
+              </div>
+              <div class="poster-cta">
+                <span>바로가기</span>
+                <span class="arrow">→</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 2: 리얼리즘 큐레이션 & 매거진 -->
+          <a class="poster-card" href="../realism/">
+            <div class="poster-media">
+              <img class="photo" src="../hub-assets/realism_card.jpg?v=3" alt="리얼리즘 큐레이션 밀리터리·테크 추천템 및 매거진" />
+              <span class="media-pill dark">MILITARY · TECH</span>
+            </div>
+            <div class="poster-body">
+              <div>
+                <div class="poster-meta">@realism_kr</div>
+                <h2 class="poster-title">리얼리즘 큐레이션</h2>
+                <p class="poster-desc">밀리터리 · 테크 영상 속 화제의 아이템 &amp; 멤버십 주간 매거진 바로가기</p>
+              </div>
+              <div class="poster-cta">
+                <span>바로가기</span>
+                <span class="arrow">→</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 3: IOG 앱 스튜디오 -->
+          <a class="poster-card app-card" href="../apps/">
+            <div class="poster-media">
+              <div class="app-stage">
+                <div class="app-glass-tile">
+                  <div class="app-icon-dock">
+                    <img src="../app/logo.svg" alt="OneClip Studio" />
+                    <img src="../talktou/logo.svg" alt="TalktoU" />
+                    <div class="app-icon-more">+</div>
+                  </div>
+                  <div class="app-glass-name">IOG App Studio</div>
+                  <div class="app-glass-sub">OneClip · TalktoU · More</div>
+                </div>
+              </div>
+              <span class="media-pill app">APP STUDIO</span>
+            </div>
+            <div class="poster-body">
+              <div>
+                <div class="poster-meta">OneClip · TalktoU · 차기 앱 라인업</div>
+                <h2 class="poster-title">IOG 앱 스튜디오</h2>
+                <p class="poster-desc">원클립 스튜디오 · TalktoU 실시간 DM 번역기 등 IOG 공식 크리에이터 앱 모음</p>
+              </div>
+              <div class="poster-cta">
+                <span>앱 스튜디오 보기</span>
+                <span class="arrow">→</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>IOG MEDIA STUDIO</strong> · tolog.kr<br />
+      쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const cards = document.querySelectorAll('.poster-card');
+      const MAX_TILT = 6.5;
+
+      cards.forEach((card) => {
+        card.addEventListener('pointerenter', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          card.classList.add('is-tilting');
+        });
+
+        card.addEventListener('pointermove', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const px = (x / rect.width) - 0.5;
+          const py = (y / rect.height) - 0.5;
+
+          const rotY = px * MAX_TILT * 2;
+          const rotX = -py * MAX_TILT * 2;
+
+          card.style.setProperty('--mx', `${x.toFixed(1)}px`);
+          card.style.setProperty('--my', `${y.toFixed(1)}px`);
+          card.style.setProperty('--sx', `${(-px * 22).toFixed(1)}`);
+          card.style.setProperty('--sy', `${(-py * 14).toFixed(1)}`);
+          card.style.transform =
+            `perspective(1000px) translateY(-10px) scale(1.024) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+        });
+
+        card.addEventListener('pointerleave', () => {
+          card.classList.remove('is-tilting');
+          card.style.transform = '';
+          card.style.setProperty('--sx', '0');
+          card.style.setProperty('--sy', '0');
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

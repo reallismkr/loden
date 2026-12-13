@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REALISM MAGAZINE Vol.01 — 창간호 프로토타입</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+    .mag-book {
+      perspective: 2200px;
+    }
+    .spread-wrap {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+      transform-style: preserve-3d;
+    }
+    .flip-next {
+      animation: flipNext 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .flip-prev {
+      animation: flipPrev 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes flipNext {
+      0% { transform: rotateY(14deg) scale(0.985); opacity: 0.65; }
+      100% { transform: rotateY(0deg) scale(1); opacity: 1; }
+    }
+    @keyframes flipPrev {
+      0% { transform: rotateY(-14deg) scale(0.985); opacity: 0.65; }
+      100% { transform: rotateY(0deg) scale(1); opacity: 1; }
+    }
+    .page-sheet {
+      background: #111318;
+      color: #f1f5f9;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-paper {
+      background: #f8f6f0;
+      color: #14171f;
+      position: relative;
+      overflow: hidden;
+    }
+    .spine-left {
+      box-shadow: inset -18px 0 26px -14px rgba(0, 0, 0, 0.42);
+    }
+    .spine-right {
+      box-shadow: inset 18px 0 26px -14px rgba(0, 0, 0, 0.42);
+    }
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .editorial-serif {
+      font-family: "Georgia", "Batang", "Malgun Gothic", serif;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] min-h-screen flex flex-col antialiased m-0 p-0">
+
+  <!-- Top Toolbar -->
+  <header class="sticky top-0 z-30 bg-[var(--card)] border-b border-[var(--border)] px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5">
+      <span class="px-2 py-0.5 rounded bg-red-700 text-white text-xs font-black tracking-widest">REALISM</span>
+      <span class="text-sm font-bold text-[var(--foreground)]">MAGAZINE Vol.01</span>
+      <span class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">8P 양면 플립북 프로토타입</span>
+    </div>
+    <div class="flex items-center gap-2 text-xs">
+      <button id="btnMode" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] text-[var(--foreground)] font-medium">
+        📖 양면 펼침
+      </button>
+      <button id="btnLockTest" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] text-[var(--foreground)] font-medium">
+        🔐 입장코드 테스트
+      </button>
+      <div class="flex items-center gap-1 ml-1">
+        <button id="btnPrev" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--card)] disabled:opacity-35">◀ 이전</button>
+        <span id="pageLabel" class="px-2 font-mono tabular-nums font-semibold text-[var(--foreground)] min-w-[82px] text-center">표지 (1/8)</span>
+        <button id="btnNext" class="px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold hover:opacity-90 disabled:opacity-35">다음 ▶</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Book Viewport -->
+  <main class="flex-1 flex flex-col items-center justify-center p-3 sm:p-5 mag-book">
+    <div id="spreadContainer" class="spread-wrap w-full max-w-[1060px] flex justify-center">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Bottom Quick Jump Pills -->
+    <div class="mt-4 flex flex-wrap items-center justify-center gap-1.5 text-xs">
+      <button data-jump="0" class="jump-btn px-2.5 py-1 rounded-full border border-[var(--border)]">1P 표지</button>
+      <button data-jump="1" class="jump-btn px-2.5 py-1 rounded-full border border-[var(--border)]">2–3P K-방산 주가·추적</button>
+      <button data-jump="2" class="jump-btn px-2.5 py-1 rounded-full border border-[var(--border)]">4–5P 무기 해부·비하인드</button>
+      <button data-jump="3" class="jump-btn px-2.5 py-1 rounded-full border border-[var(--border)]">6–7P 금기 실록(야사)</button>
+      <button data-jump="4" class="jump-btn px-2.5 py-1 rounded-full border border-[var(--border)]">8P 얼리버드·계급장</button>
+    </div>
+    <p class="mt-2 text-xs text-[var(--muted-foreground)]">
+      💡 오른쪽/왼쪽 페이지를 클릭하거나 키보드 <kbd class="px-1.5 py-0.5 rounded border border-[var(--border)] font-mono">←</kbd> <kbd class="px-1.5 py-0.5 rounded border border-[var(--border)] font-mono">→</kbd> 키로 책장을 넘길 수 있습니다. (복사·우클릭 차단 적용)
+    </p>
+  </main>
+
+  <!-- Passcode Gate Modal (Demo for Vol.02+) -->
+  <div id="lockModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-sm rounded-xl bg-[#14171f] border border-slate-700 p-6 text-slate-100 shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <span class="px-2 py-0.5 rounded bg-red-700 text-white text-xs font-black tracking-widest">REALISM MEMBERS</span>
+        <button id="closeLock" class="text-slate-400 hover:text-white text-xs">닫기 ✕</button>
+      </div>
+      <h2 class="text-lg font-bold mb-1">유튜브 멤버십 전용 열람</h2>
+      <p class="text-xs text-slate-400 leading-relaxed mb-4">
+        2호부터는 유튜브 <strong>리얼리즘 멤버십 전용 커뮤니티</strong>에 매호 공개되는 <strong>4자리 입장코드</strong>를 입력해야 열람할 수 있습니다.
+      </p>
+      <div class="flex gap-2 mb-2">
+        <input id="codeInput" type="text" maxlength="4" placeholder="데모 코드: 2101" class="flex-1 px-3 py-2 rounded-lg bg-slate-900 border border-slate-600 text-center font-mono text-base tracking-[0.4em] text-white focus:outline-none focus:border-red-500" />
+        <button id="unlockBtn" class="px-4 py-2 rounded-lg bg-red-700 hover:bg-red-600 text-white text-xs font-bold">입장</button>
+      </div>
+      <p id="lockMsg" class="text-xs text-amber-400 min-h-[18px]">※ 프로토타입 테스트 코드: <strong>2101</strong></p>
+    </div>
+  </div>
+
+  <script>
+    // Block right-click to simulate anti-piracy webzine protection
+    document.addEventListener("contextmenu", e => e.preventDefault());
+
+    // Live K-Defense 4 Stocks Data (2026-12-03 close)
+    const STOCKS = [
+      { name: "한화에어로스페이스", code: "012450", last: "751,000", w1: "+19.78%", m1: "+10.44%", h52: "1,655,000", ratio: 45, pts: [605,575,628,633,627,663,679,689,695,751], note: "천무 해상 실사격·폴란드 2차 기대감" },
+      { name: "현대로템", code: "064350", last: "75,500", w1: "+29.95%", m1: "+0.13%", h52: "282,000", ratio: 27, pts: [61.6,57.1,60.2,59.0,58.1,62.7,66.7,67.5,68.3,75.5], note: "낙폭 과대 반발 + K2 동유럽 추가 협상" },
+      { name: "LIG넥스원", code: "079550", last: "490,000", w1: "+25.64%", m1: "+36.68%", h52: "1,118,000", ratio: 44, pts: [348,335.5,366,387,390,418.5,437.5,455,464.5,490], note: "중동 천궁-II·L-SAM 수주 모멘텀 지속" },
+      { name: "한국항공우주(KAI)", code: "047810", last: "114,200", w1: "+15.47%", m1: "+8.56%", h52: "215,500", ratio: 53, pts: [100.4,93.1,99.8,98.1,98.9,104.2,105.0,108.3,108.9,114.2], note: "KF-21 양산 진척·FA-50 동남아 수출" }
+    ];
+
+    function sparklineSVG(pts, color) {
+      const min = Math.min(...pts), max = Math.max(...pts);
+      const span = max - min || 1;
+      const W = 86, H = 26;
+      const coords = pts.map((v, i) => {
+        const x = (i / (pts.length - 1)) * W;
+        const y = H - 3 - ((v - min) / span) * (H - 6);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
+      return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" class="inline-block align-middle">
+        <polyline fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${coords}" />
+      </svg>`;
+    }
+
+    // Individual 8 Pages HTML
+    const PAGES = [
+      // P1: COVER
+      `
+      <div class="page-sheet grid-bg w-full h-[640px] flex flex-col justify-between p-7 border border-slate-700/80 rounded-r-md shadow-2xl">
+        <div class="flex items-start justify-between border-b border-red-600/70 pb-3">
+          <div>
+            <div class="text-[11px] font-mono tracking-[0.28em] text-red-400 font-bold">IOG MILITARY &amp; DEFENSE JOURNAL</div>
+            <div class="text-5xl font-black tracking-tight text-white leading-none mt-1">REALISM</div>
+          </div>
+          <div class="text-right font-mono">
+            <div class="px-2 py-0.5 bg-red-700 text-white text-xs font-bold rounded-sm">VOL.01 창간호</div>
+            <div class="text-xs text-slate-400 mt-1">2026. 12. 04</div>
+            <div class="text-[11px] text-amber-400 font-bold">35만 구독자 무료 맛보기</div>
+          </div>
+        </div>
+
+        <!-- Center Cover Tactical Graphic -->
+        <div class="relative my-3 flex-1 rounded-lg bg-gradient-to-br from-slate-900 via-[#171d29] to-black border border-slate-700/70 overflow-hidden flex flex-col justify-between p-5">
+          <svg viewBox="0 0 420 200" class="absolute inset-0 w-full h-full opacity-35 pointer-events-none">
+            <circle cx="290" cy="100" r="85" fill="none" stroke="#ef4444" stroke-width="0.7" stroke-dasharray="4 4"/>
+            <circle cx="290" cy="100" r="52" fill="none" stroke="#ef4444" stroke-width="0.6"/>
+            <line x1="205" y1="100" x2="375" y2="100" stroke="#ef4444" stroke-width="0.5"/>
+            <line x1="290" y1="15" x2="290" y2="185" stroke="#ef4444" stroke-width="0.5"/>
+            <!-- Stylized Fighter Silhouette -->
+            <path d="M60 118 L185 88 L225 50 L248 52 L228 90 L315 84 L348 64 L362 68 L338 94 L355 103 L332 110 L232 112 L255 148 L228 150 L188 118 L108 128 Z" fill="#cbd5e1" opacity="0.85"/>
+          </svg>
+          <div class="relative z-10">
+            <span class="inline-block px-2 py-0.5 text-[11px] font-bold bg-amber-500 text-black rounded-sm tracking-wider">COVER SPECIAL</span>
+            <h1 class="text-2xl sm:text-3xl font-black text-white leading-tight mt-2 drop-shadow">
+              K-방산 4사 주간 +15~30% 급반등,<br/>
+              <span class="text-red-400">리얼리즘 영상 뒤 주가는 어떻게 움직였나?</span>
+            </h1>
+          </div>
+          <div class="relative z-10 space-y-2 border-t border-slate-700/80 pt-3">
+            <div class="flex items-center gap-2 text-xs text-slate-200">
+              <span class="px-1.5 py-0.5 bg-slate-800 border border-slate-600 text-amber-400 font-bold rounded-sm">해부 특집</span>
+              <span>천무 해상 실사격 · 현무-5 괴물 탄두 스펙 완전 해부</span>
+            </div>
+            <div class="flex items-center gap-2 text-xs text-slate-200">
+              <span class="px-1.5 py-0.5 bg-red-900/80 border border-red-500 text-red-200 font-bold rounded-sm">19금 실록</span>
+              <span>공영방송 불가 · 주치의가 폭로한 마오쩌둥의 충격 사생활</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-end justify-between pt-2 border-t border-slate-800 text-xs">
+          <div class="text-slate-400">
+            <div class="font-bold text-slate-200">YouTube @realism_kr 공식 디지털 매거진</div>
+            <div class="text-[11px]">웹 플립북 전용 · 무단 복제 및 재배포 금지</div>
+          </div>
+          <div class="text-right font-mono text-[11px] text-slate-400">
+            <div class="tracking-widest text-white font-bold">ISSN 2026-1201</div>
+            <div>정가 ₩2,900 · 얼리버드 ₩1,990</div>
+          </div>
+        </div>
+      </div>
+      `,
+
+      // P2: K-DEFENSE 4 STOCKS DASHBOARD
+      `
+      <div class="page-paper spine-left w-full h-[640px] flex flex-col justify-between p-6 border border-slate-300">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-slate-900 pb-2 mb-3">
+            <div>
+              <div class="text-[11px] font-mono font-bold text-red-700 tracking-widest">SECTION 01 · K-DEFENSE DATA</div>
+              <h2 class="text-xl font-black text-slate-900">이번 주 K-방산 핵심 4사 성적표</h2>
+            </div>
+            <span class="text-xs font-mono text-slate-500">기준: 2026-12-03 종가</span>
+          </div>
+
+          <p class="text-xs text-slate-700 leading-relaxed mb-3 bg-amber-50 border-l-4 border-amber-500 px-3 py-2">
+            <strong>주간 요약:</strong> 최근 2주간 급락했던 K-방산 4사가 이번 주 <strong>+15.5% ~ +30.0%</strong> 일제히 강한 반등을 기록했습니다. 특히 <strong>현대로템(+29.95%)</strong>과 <strong>LIG넥스원(+25.64%)</strong>이 반등을 주도했습니다.
+          </p>
+
+          <div class="space-y-2.5">
+            ${STOCKS.map(s => `
+              <div class="p-2.5 rounded-lg bg-white border border-slate-200 shadow-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <div>
+                    <span class="text-sm font-black text-slate-900">${s.name}</span>
+                    <span class="text-[11px] font-mono text-slate-400 ml-1">${s.code}</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    ${sparklineSVG(s.pts, "#dc2626")}
+                    <div class="text-right font-mono">
+                      <div class="text-sm font-black text-slate-900">${s.last}원</div>
+                      <div class="text-xs font-bold text-red-600">1주 ${s.w1}</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-1.5 flex items-center justify-between text-[11px] text-slate-600">
+                  <span>1개월 <strong class="text-red-700">${s.m1}</strong> · 52주 고점 대비 <strong>${s.ratio}%</strong> 위치</span>
+                  <span class="text-slate-500 truncate max-w-[195px]">${s.note}</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full mt-1 overflow-hidden">
+                  <div class="h-full bg-slate-800 rounded-full" style="width:${s.ratio}%"></div>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-300 text-[11px] text-slate-500 font-mono">
+          <span>REALISM MAGAZINE VOL.01</span>
+          <span class="font-bold text-slate-800">02</span>
+        </div>
+      </div>
+      `,
+
+      // P3: POST-VIDEO STOCK REACTION TRACKER
+      `
+      <div class="page-paper spine-right w-full h-[640px] flex flex-col justify-between p-6 border border-slate-300">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-slate-900 pb-2 mb-3">
+            <div>
+              <div class="text-[11px] font-mono font-bold text-red-700 tracking-widest">SECTION 01 · REALISM TRACKER</div>
+              <h2 class="text-xl font-black text-slate-900">리얼리즘 이슈 ‘사후 주가 반응’ 추적</h2>
+            </div>
+            <span class="text-xs font-mono text-slate-500">팩트 기록 전용</span>
+          </div>
+
+          <p class="text-xs text-slate-600 leading-relaxed mb-3">
+            리얼리즘 본편에서 다룬 핵심 무기·수주 뉴스가 시장에 나온 뒤, 관련 방산주 주가가 실제로 어떻게 움직였는지 <strong>예측 없이 결과 숫자만 사후 기록</strong>합니다.
+          </p>
+
+          <table class="w-full text-xs border-collapse mb-4 bg-white rounded overflow-hidden border border-slate-200">
+            <thead>
+              <tr class="bg-slate-900 text-white text-left">
+                <th class="p-2">다룬 이슈 (영상)</th>
+                <th class="p-2">관련 기업</th>
+                <th class="p-2 text-right">최근 1주</th>
+                <th class="p-2 text-right">1개월</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 font-mono">
+              <tr>
+                <td class="p-2 font-sans font-semibold text-slate-900">천무 함대함 해상 실사격</td>
+                <td class="p-2 font-sans text-slate-700">한화에어로</td>
+                <td class="p-2 text-right font-bold text-red-600">+19.78%</td>
+                <td class="p-2 text-right text-red-600">+10.44%</td>
+              </tr>
+              <tr>
+                <td class="p-2 font-sans font-semibold text-slate-900">극초음속 메탄엔진 (LF02)</td>
+                <td class="p-2 font-sans text-slate-700">현대로템</td>
+                <td class="p-2 text-right font-bold text-red-600">+29.95%</td>
+                <td class="p-2 text-right text-slate-700">+0.13%</td>
+              </tr>
+              <tr>
+                <td class="p-2 font-sans font-semibold text-slate-900">천궁-II vs HQ-9B 비교</td>
+                <td class="p-2 font-sans text-slate-700">LIG넥스원</td>
+                <td class="p-2 text-right font-bold text-red-600">+25.64%</td>
+                <td class="p-2 text-right font-bold text-red-600">+36.68%</td>
+              </tr>
+              <tr>
+                <td class="p-2 font-sans font-semibold text-slate-900">KF-21 티타늄 국산화 (LF03)</td>
+                <td class="p-2 font-sans text-slate-700">KAI</td>
+                <td class="p-2 text-right font-bold text-red-600">+15.47%</td>
+                <td class="p-2 text-right text-red-600">+8.56%</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="rounded-lg bg-slate-900 text-slate-100 p-3.5 space-y-2">
+            <div class="text-xs font-bold text-amber-400 tracking-wide">📌 이번 주 군사·방산 팩트 체크 3선</div>
+            <ul class="text-xs text-slate-200 space-y-1.5 leading-relaxed list-disc pl-4">
+              <li><strong>천무 해상 실사격 의미:</strong> 육상 다연장로켓이 움직이는 해상 표적까지 타격 가능한 정밀유도 체계로 진화 — 섬·연안 국가 수출 카드 확대.</li>
+              <li><strong>LIG넥스원 1개월 +36.7%:</strong> 4사 중 가장 빠른 회복세. 중동 방공망 실전 수요와 L-SAM 양산 일정이 핵심 팩트.</li>
+              <li><strong>52주 고점 대비 괴리:</strong> 4사 모두 아직 고점 대비 45~73% 하락 구간에서 반등 중으로, 변동성이 매우 큰 장세 지속.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-300 text-[11px] text-slate-500 font-mono">
+          <span>※ 본 페이지는 투자 권유가 아닌 공개 데이터 기록입니다.</span>
+          <span class="font-bold text-slate-800">03</span>
+        </div>
+      </div>
+      `,
+
+      // P4: WEAPON ANATOMY BLUEPRINT
+      `
+      <div class="page-sheet spine-left grid-bg w-full h-[640px] flex flex-col justify-between p-6 border border-slate-700">
+        <div>
+          <div class="flex items-center justify-between border-b border-amber-500/70 pb-2 mb-3">
+            <div>
+              <div class="text-[11px] font-mono font-bold text-amber-400 tracking-widest">SECTION 02 · WEAPON ANATOMY</div>
+              <h2 class="text-xl font-black text-white">괴물 탄두 ‘현무-5’ vs ‘천무’ 정밀 해부</h2>
+            </div>
+            <span class="text-xs font-mono text-slate-400">BLUEPRINT</span>
+          </div>
+
+          <!-- Tactical Blueprint SVG -->
+          <div class="rounded-lg bg-[#0a0f18] border border-cyan-900/80 p-3 mb-3">
+            <svg viewBox="0 0 420 190" class="w-full h-[185px]">
+              <defs>
+                <linearGradient id="warhead" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#f59e0b"/>
+                  <stop offset="100%" stop-color="#ef4444"/>
+                </linearGradient>
+              </defs>
+              <!-- Missile body -->
+              <text x="14" y="22" fill="#38bdf8" font-size="11" font-family="monospace" font-weight="bold">HYUNMOO-5 · 8-TON PENETRATOR CONCEPT</text>
+              <path d="M35 85 L295 85 L365 103 L295 121 L35 121 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+              <!-- Warhead cutaway -->
+              <path d="M245 87 L295 87 L356 103 L295 119 L245 119 Z" fill="url(#warhead)" opacity="0.85"/>
+              <!-- Fins -->
+              <polygon points="35,85 72,85 52,62 28,62" fill="#334155" stroke="#38bdf8" stroke-width="1"/>
+              <polygon points="35,121 72,121 52,144 28,144" fill="#334155" stroke="#38bdf8" stroke-width="1"/>
+              <!-- Callouts -->
+              <line x1="305" y1="87" x2="325" y2="52" stroke="#f59e0b" stroke-width="1"/>
+              <text x="260" y="45" fill="#fbbf24" font-size="10" font-family="sans-serif" font-weight="bold">초중량 관통 탄두 (8톤급)</text>
+              <line x1="165" y1="121" x2="165" y2="155" stroke="#38bdf8" stroke-width="1"/>
+              <text x="108" y="170" fill="#bae6fd" font-size="10" font-family="sans-serif">고체 추진체 · 콜드런치 사출</text>
+              <line x1="50" y1="144" x2="50" y2="170" stroke="#94a3b8" stroke-width="1"/>
+              <text x="14" y="182" fill="#cbd5e1" font-size="10" font-family="sans-serif">마하 10 하강 제어핀</text>
+            </svg>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5 text-xs">
+            <div class="p-3 rounded bg-slate-900/90 border border-slate-700">
+              <div class="text-amber-400 font-bold mb-1">현무-5 (초고위력 탄도미사일)</div>
+              <ul class="space-y-1 text-slate-300 text-[11.5px]">
+                <li>• <strong>탄두 중량:</strong> 세계 최대급 8톤 탄두</li>
+                <li>• <strong>핵심 임무:</strong> 지하 100m 벙커 물리적 타격</li>
+                <li>• <strong>발사 방식:</strong> 9축 18륜 TEL 콜드런치</li>
+              </ul>
+            </div>
+            <div class="p-3 rounded bg-slate-900/90 border border-slate-700">
+              <div class="text-cyan-400 font-bold mb-1">K239 천무 (다연장 정밀타격)</div>
+              <ul class="space-y-1 text-slate-300 text-[11.5px]">
+                <li>• <strong>화력 모듈:</strong> 130mm~600mm 탄종 호환</li>
+                <li>• <strong>최근 진화:</strong> 이동 해상 표적 정밀타격</li>
+                <li>• <strong>수출 강점:</strong> 폴란드 현지화 + 빠른 납기</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-800 text-[11px] text-slate-400 font-mono">
+          <span>MONTHLY PLATOON STYLE EDITION</span>
+          <span class="font-bold text-white">04</span>
+        </div>
+      </div>
+      `,
+
+      // P5: YOUTUBE CUT BEHIND-THE-SCENES
+      `
+      <div class="page-sheet spine-right grid-bg w-full h-[640px] flex flex-col justify-between p-6 border border-slate-700">
+        <div>
+          <div class="flex items-center justify-between border-b border-red-600/80 pb-2 mb-3">
+            <div>
+              <div class="text-[11px] font-mono font-bold text-red-400 tracking-widest">DIRECTOR'S CUT · 멤버십 전용</div>
+              <h2 class="text-xl font-black text-white">유튜브 본편에서 잘린 비하인드 3선</h2>
+            </div>
+            <span class="px-2 py-0.5 bg-red-900/70 text-red-200 text-[11px] rounded font-bold">노란딱지 삭제분</span>
+          </div>
+
+          <div class="space-y-3">
+            <div class="p-3.5 rounded-lg bg-slate-900/90 border-l-4 border-red-500">
+              <div class="text-xs font-bold text-red-400 mb-1">01. 왜 전술핵 대신 ‘8톤 재래식 탄두’에 올인했나?</div>
+              <p class="text-xs text-slate-200 leading-relaxed">
+                방사능 낙진 없이도 마하 10에 가까운 종말 속도로 8톤짜리 금속 덩어리가 수직 낙하하면, 운동에너지(½mv²)만으로 소형 전술핵에 버금가는 지하 충격파를 만듭니다. 외교적 핵확산금지조약(NPT)을 깨지 않고 사실상 동일한 전략 억지력을 확보한 한국식 해법입니다.
+              </p>
+            </div>
+
+            <div class="p-3.5 rounded-lg bg-slate-900/90 border-l-4 border-amber-500">
+              <div class="text-xs font-bold text-amber-400 mb-1">02. 폴란드가 미국 하이마스 대신 천무를 290대나 산 진짜 이유</div>
+              <p class="text-xs text-slate-200 leading-relaxed">
+                유튜브 본편에선 ‘빠른 납기’만 강조했지만, 유럽 군 관계자들이 진짜 꼽는 이유는 <strong>‘탄약 통제권’</strong>입니다. 미국 무기는 교전 시 표적 승인·탄약 보급에 워싱턴의 정치적 제약이 걸릴 수 있지만, 한국은 현지 생산 라인까지 열어주며 자율 운용을 보장했습니다.
+              </p>
+            </div>
+
+            <div class="p-3.5 rounded-lg bg-slate-900/90 border-l-4 border-cyan-500">
+              <div class="text-xs font-bold text-cyan-400 mb-1">03. 1톤짜리 국산 극초음속(HGV)에 주변국이 예민한 이유</div>
+              <p class="text-xs text-slate-200 leading-relaxed">
+                기존 탄도미사일은 포물선 궤적이 계산되어 요격이 가능하지만, 활공체(HGV)는 대기권 상층에서 지그재그로 선회합니다. 현무-5 발사대 플랫폼에 그대로 얹을 수 있는 크기라는 점이 주변국 방공망의 계산기를 완전히 꼬이게 만들었습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-800 text-[11px] text-slate-400 font-mono">
+          <span>REALISM EXCLUSIVE BRIEFING</span>
+          <span class="font-bold text-white">05</span>
+        </div>
+      </div>
+      `,
+
+      // P6: FORBIDDEN HISTORY PART 1 (MAO)
+      `
+      <div class="page-paper spine-left w-full h-[640px] flex flex-col justify-between p-6 border border-slate-300">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-red-800 pb-2 mb-3">
+            <div>
+              <div class="text-[11px] font-mono font-bold text-red-700 tracking-widest">SECTION 03 · 공영방송 불가 금기 실록</div>
+              <h2 class="text-xl font-black text-slate-900 editorial-serif">주치의가 폭로한 마오쩌둥의 사생활</h2>
+            </div>
+            <span class="px-2 py-0.5 bg-red-800 text-white text-[11px] font-bold rounded-sm">19+ 역사야사</span>
+          </div>
+
+          <div class="text-[11px] text-slate-500 mb-3 italic">
+            ※ 본 코너는 마오쩌둥을 22년간 지근거리에서 모신 전속 주치의 <strong>리즈쑤이(李志綏)</strong>의 실제 출간 회고록 《마오쩌둥의 사생활(The Private Life of Chairman Mao, 1994)》 사료를 바탕으로 재구성했습니다.
+          </div>
+
+          <div class="space-y-3 text-xs text-slate-800 leading-relaxed">
+            <div class="p-3 rounded bg-white border border-slate-200">
+              <h3 class="font-black text-sm text-red-900 mb-1">① 평생 칫솔을 거부한 남자 — “호랑이가 양치하는 걸 봤나?”</h3>
+              <p>
+                주치의 리즈쑤이가 중난하이(중국의 청와대)에 부임해 가장 먼저 경악한 것은 마오쩌둥의 치아 상태였습니다. 마오는 평생 칫솔질을 하지 않고 아침마다 <strong>진한 녹차로 입만 헹군 뒤 찻잎을 씹어 삼키는 습관</strong>을 고수했습니다. 리즈쑤이가 잇몸 고름과 치석을 보고 양치를 권하자, 마오는 태연하게 이렇게 답했다고 기록되어 있습니다.<br/>
+                <span class="font-bold text-slate-900">“호랑이가 이 닦는 걸 본 적 있나? 그래도 호랑이 이빨은 날카롭지 않은가.”</span>
+              </p>
+            </div>
+
+            <div class="p-3 rounded bg-white border border-slate-200">
+              <h3 class="font-black text-sm text-red-900 mb-1">② 목욕 거부와 기이한 위생 관념</h3>
+              <p>
+                회고록에 따르면 마오는 욕조 목욕도 극도로 싫어해, 시종들이 <strong>뜨거운 물수건으로 몸을 닦아주는 것</strong>으로 대신했습니다. 심지어 성병(트리코모나스 감염) 진단을 받고도 치료를 거부한 채 주치의에게 남긴 충격적인 발언은 서구 역사학계에서도 악명 높습니다. 그는 자신의 신체를 씻지 않는 이유에 대해 <em>“여성의 몸 안에서 씻으면 된다”</em>는 식의 기괴한 궤변을 늘어놓았다고 리즈쑤이는 증언했습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-300 text-[11px] text-slate-500 font-mono">
+          <span>CONFIDENTIAL HISTORICAL ARCHIVE</span>
+          <span class="font-bold text-slate-800">06</span>
+        </div>
+      </div>
+      `,
+
+      // P7: FORBIDDEN HISTORY PART 2
+      `
+      <div class="page-paper spine-right w-full h-[640px] flex flex-col justify-between p-6 border border-slate-300">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-red-800 pb-2 mb-3">
+            <div>
+              <div class="text-[11px] font-mono font-bold text-red-700 tracking-widest">SECTION 03 · 금기 실록 (계속)</div>
+              <h2 class="text-xl font-black text-slate-900 editorial-serif">중난하이의 비밀 무도회와 절대 권력</h2>
+            </div>
+            <span class="text-xs font-mono text-slate-500">사료 분석</span>
+          </div>
+
+          <div class="space-y-3 text-xs text-slate-800 leading-relaxed">
+            <div class="p-3 rounded bg-white border border-slate-200">
+              <h3 class="font-black text-sm text-slate-900 mb-1">③ “전 인민은 검소하게” 외치던 시대의 비밀 연회</h3>
+              <p>
+                대약진 운동과 문화대혁명으로 수천만 중국 인민이 굶주리고 사상 검증에 떨던 시기, 중난하이 내부에서는 매주 두 차례 비밀 댄스파티가 열렸습니다. 전국 문공단에서 선발된 젊은 여성 단원들이 호출되었고, 마오의 침실은 폭 2미터가 넘는 거대한 나무 침대 한쪽을 고서(古書)로 가득 채운 기이한 공간이었습니다.
+              </p>
+            </div>
+
+            <div class="p-3 rounded bg-white border border-slate-200">
+              <h3 class="font-black text-sm text-slate-900 mb-1">④ 왜 이 회고록이 전 세계를 뒤흔들었나?</h3>
+              <p>
+                리즈쑤이는 마오 사후 미국으로 망명한 뒤 1994년 이 책을 출간했고, 중국 정부는 즉각 금서로 지정했습니다. 유튜브에서는 단어 하나만 잘못 써도 즉시 노란딱지·연령제한이 걸려 다룰 수 없지만, 역사적으로 볼 때 <strong>견제받지 않는 절대 권력이 인간을 어떻게 괴물로 만드는지</strong>를 가장 적나라하게 보여주는 1차 사료입니다.
+              </p>
+            </div>
+
+            <div class="p-3 rounded-lg bg-slate-900 text-slate-100 border border-slate-700">
+              <div class="text-[11px] font-mono text-amber-400 font-bold mb-1">NEXT ISSUE PREVIEW · Vol.02 금기 실록 예고</div>
+              <div class="text-xs font-bold text-white">“2차대전 독일군 전격전의 숨겨진 비밀 — 병사들에게 배급된 마약 ‘페르비틴’ 3,500만 정의 진실”</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-300 text-[11px] text-slate-500 font-mono">
+          <span>유튜브 노란딱지 불가 · 멤버십 전용 연재</span>
+          <span class="font-bold text-slate-800">07</span>
+        </div>
+      </div>
+      `,
+
+      // P8: BACK COVER (EARLY BIRD + RANKS)
+      `
+      <div class="page-sheet grid-bg w-full h-[640px] flex flex-col justify-between p-7 border border-slate-700/80 rounded-l-md shadow-2xl">
+        <div>
+          <div class="flex items-center justify-between border-b border-slate-700 pb-3 mb-4">
+            <span class="px-2 py-0.5 bg-amber-500 text-black text-xs font-black rounded-sm">창간 기념 얼리버드</span>
+            <span class="text-xs font-mono text-slate-400">REALISM MEMBERSHIP</span>
+          </div>
+
+          <h2 class="text-2xl font-black text-white leading-snug mb-2">
+            12월 창간 가입자는<br/>
+            <span class="text-amber-400">평생 월 1,990원</span> 고정 혜택
+          </h2>
+          <p class="text-xs text-slate-300 leading-relaxed mb-4">
+            1월부터 신규 가입자는 정가 <strong>월 2,900원</strong>으로 전환됩니다. 지금 가입하신 창간 멤버분들은 해지하지 않는 한 평생 1,990원으로 매호 <strong>REALISM MAGAZINE</strong>과 모든 혜택을 받아보실 수 있습니다.
+          </p>
+
+          <!-- 6 Rank Badges Preview -->
+          <div class="rounded-lg bg-slate-900/90 border border-slate-700 p-3.5 mb-4">
+            <div class="text-xs font-bold text-slate-200 mb-2.5">🎖️ 멤버십 자동 진급 계급장 배지 (댓글창 적용)</div>
+            <div class="grid grid-cols-3 gap-2 text-center text-[11px]">
+              <div class="p-2 rounded bg-slate-800/80 border border-slate-700">
+                <div class="text-amber-400 font-black text-sm">━</div>
+                <div class="font-bold text-white">이병</div>
+                <div class="text-slate-400 text-[10px]">신규 가입</div>
+              </div>
+              <div class="p-2 rounded bg-slate-800/80 border border-slate-700">
+                <div class="text-amber-400 font-black text-sm">☰</div>
+                <div class="font-bold text-white">상병</div>
+                <div class="text-slate-400 text-[10px]">1개월</div>
+              </div>
+              <div class="p-2 rounded bg-slate-800/80 border border-slate-700">
+                <div class="text-amber-400 font-black text-sm">≣</div>
+                <div class="font-bold text-white">병장</div>
+                <div class="text-slate-400 text-[10px]">2개월</div>
+              </div>
+              <div class="p-2 rounded bg-slate-800/80 border border-slate-700">
+                <div class="text-cyan-300 font-black text-sm">♦♦♦</div>
+                <div class="font-bold text-white">대위</div>
+                <div class="text-slate-400 text-[10px]">6개월</div>
+              </div>
+              <div class="p-2 rounded bg-slate-800/80 border border-slate-700">
+                <div class="text-emerald-300 font-black text-sm">❖❖❖</div>
+                <div class="font-bold text-white">대령</div>
+                <div class="text-slate-400 text-[10px]">12개월</div>
+              </div>
+              <div class="p-2 rounded bg-amber-950/60 border border-amber-500/70">
+                <div class="text-amber-300 font-black text-sm">★</div>
+                <div class="font-bold text-amber-300">장군</div>
+                <div class="text-amber-200/80 text-[10px]">24개월</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-lg bg-red-950/50 border border-red-800/70 text-xs text-slate-200">
+            <strong class="text-red-300">🔜 곧 오픈 예정:</strong> K-방산 2D 방공 디펜스 미니게임 &amp; 태극기×리얼리즘 한정판 금속 브로치 우선 구매권
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-800 text-[10.5px] text-slate-400 leading-relaxed">
+          <strong class="text-slate-300">[법적 면책]</strong> 본 매거진의 주가·수주 정보는 공개된 시장 데이터와 언론 보도를 정리한 참고 자료이며, 특정 종목의 매수·매도 권유가 아닙니다. 역사 실록 코너는 정식 출간된 회고록 및 공개 사료를 인용하였습니다.
+          <div class="mt-1 font-mono text-slate-500">© 2026 IOG · REALISM (@realism_kr) · Powered by tolog.kr</div>
+        </div>
+      </div>
+      `
+    ];
+
+    // Spread indices: 0=[P1], 1=[P2,P3], 2=[P4,P5], 3=[P6,P7], 4=[P8]
+    const SPREADS = [
+      { label: "표지 (1/8)", pages: [0] },
+      { label: "2–3P / 8", pages: [1, 2] },
+      { label: "4–5P / 8", pages: [3, 4] },
+      { label: "6–7P / 8", pages: [5, 6] },
+      { label: "뒷표지 (8/8)", pages: [7] }
+    ];
+
+    let isSpreadMode = window.innerWidth >= 900;
+    let spreadIdx = 0;
+    let singleIdx = 0;
+
+    const container = document.getElementById("spreadContainer");
+    const pageLabel = document.getElementById("pageLabel");
+    const btnPrev = document.getElementById("btnPrev");
+    const btnNext = document.getElementById("btnNext");
+    const btnMode = document.getElementById("btnMode");
+
+    function render(dir = "") {
+      container.classList.remove("flip-next", "flip-prev");
+      void container.offsetWidth;
+      if (dir === "next") container.classList.add("flip-next");
+      if (dir === "prev") container.classList.add("flip-prev");
+
+      if (isSpreadMode) {
+        btnMode.textContent = "📖 양면 펼침";
+        const sp = SPREADS[spreadIdx];
+        pageLabel.textContent = sp.label;
+        btnPrev.disabled = spreadIdx === 0;
+        btnNext.disabled = spreadIdx === SPREADS.length - 1;
+
+        if (sp.pages.length === 1) {
+          container.innerHTML = `<div class="w-full max-w-[500px] cursor-pointer" id="singleClick">${PAGES[sp.pages[0]]}</div>`;
+          document.getElementById("singleClick").onclick = () => {
+            if (spreadIdx === 0) goNext();
+            else goPrev();
+          };
+        } else {
+          container.innerHTML = `
+            <div class="w-full grid grid-cols-2 shadow-2xl rounded-md overflow-hidden">
+              <div id="leftPage" class="cursor-pointer" title="클릭하여 이전 페이지">${PAGES[sp.pages[0]]}</div>
+              <div id="rightPage" class="cursor-pointer" title="클릭하여 다음 페이지">${PAGES[sp.pages[1]]}</div>
+            </div>`;
+          document.getElementById("leftPage").onclick = goPrev;
+          document.getElementById("rightPage").onclick = goNext;
+        }
+      } else {
+        btnMode.textContent = "📱 단면 확대";
+        pageLabel.textContent = `${singleIdx + 1}P / 8`;
+        btnPrev.disabled = singleIdx === 0;
+        btnNext.disabled = singleIdx === PAGES.length - 1;
+        container.innerHTML = `<div class="w-full max-w-[500px]">${PAGES[singleIdx]}</div>`;
+      }
+
+      // Highlight jump pills
+      const activeSpread = isSpreadMode ? spreadIdx : (singleIdx === 0 ? 0 : singleIdx === 7 ? 4 : Math.ceil(singleIdx / 2));
+      document.querySelectorAll(".jump-btn").forEach(b => {
+        const j = Number(b.dataset.jump);
+        if (j === activeSpread) {
+          b.className = "jump-btn px-2.5 py-1 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold";
+        } else {
+          b.className = "jump-btn px-2.5 py-1 rounded-full border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]";
+        }
+      });
+    }
+
+    function goNext() {
+      if (isSpreadMode) {
+        if (spreadIdx < SPREADS.length - 1) { spreadIdx++; render("next"); }
+      } else {
+        if (singleIdx < PAGES.length - 1) { singleIdx++; render("next"); }
+      }
+    }
+
+    function goPrev() {
+      if (isSpreadMode) {
+        if (spreadIdx > 0) { spreadIdx--; render("prev"); }
+      } else {
+        if (singleIdx > 0) { singleIdx--; render("prev"); }
+      }
+    }
+
+    btnNext.onclick = goNext;
+    btnPrev.onclick = goPrev;
+    btnMode.onclick = () => {
+      if (isSpreadMode) {
+        singleIdx = SPREADS[spreadIdx].pages[0];
+        isSpreadMode = false;
+      } else {
+        spreadIdx = singleIdx === 0 ? 0 : singleIdx === 7 ? 4 : Math.ceil(singleIdx / 2);
+        isSpreadMode = true;
+      }
+      render();
+    };
+
+    document.querySelectorAll(".jump-btn").forEach(b => {
+      b.onclick = () => {
+        const j = Number(b.dataset.jump);
+        if (isSpreadMode) { spreadIdx = j; }
+        else { singleIdx = SPREADS[j].pages[0]; }
+        render("next");
+      };
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "ArrowRight") goNext();
+      if (e.key === "ArrowLeft") goPrev();
+    });
+
+    // Lock modal test
+    const lockModal = document.getElementById("lockModal");
+    const codeInput = document.getElementById("codeInput");
+    const lockMsg = document.getElementById("lockMsg");
+    document.getElementById("btnLockTest").onclick = () => {
+      codeInput.value = "";
+      lockMsg.innerHTML = '※ 프로토타입 테스트 코드: <strong>2101</strong>';
+      lockModal.classList.remove("hidden");
+      codeInput.focus();
+    };
+    document.getElementById("closeLock").onclick = () => lockModal.classList.add("hidden");
+    document.getElementById("unlockBtn").onclick = () => {
+      if (codeInput.value.trim() === "2101") {
+        lockMsg.innerHTML = '<span class="text-emerald-400 font-bold">✅ 인증 완료! Vol.01이 열립니다.</span>';
+        setTimeout(() => lockModal.classList.add("hidden"), 650);
+      } else {
+        lockMsg.innerHTML = '<span class="text-red-400 font-bold">❌ 코드가 일치하지 않습니다. (테스트: 2101)</span>';
+      }
+    };
+
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "IOG Upload Hub",
+  "short_name": "IOG Hub",
+  "description": "IOG 전 채널 원클릭 업로드 복붙 허브",
+  "start_url": "/iog-hub/",
+  "scope": "/iog-hub/",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

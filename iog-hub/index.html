@@ -1,0 +1,3614 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#f5f6f8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="IOG Hub" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <title>IOG Upload Hub</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --card: #ffffff;
+      --sub-bg: #f9fafb;
+      --border: #e2e6ee;
+      --text: #111827;
+      --sub: #4b5563;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --green: #16a34a;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      padding: 16px 14px 64px;
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      letter-spacing: -0.015em;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+
+    /* Header */
+    .header {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 12px; border-bottom: 1.5px solid var(--border); margin-bottom: 14px;
+    }
+    .brand-row { display: flex; align-items: center; gap: 10px; }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 9px; background: #1d4ed8; color: #fff;
+      display: grid; place-items: center; font-weight: 800; font-size: 13px;
+    }
+    .brand { font-size: 18px; font-weight: 800; color: var(--text); }
+    .sub { font-size: 12px; color: var(--muted); margin-top: 1px; }
+    .btn-ghost {
+      background: var(--card); color: var(--text); border: 1px solid #d1d5db;
+      border-radius: 9px; padding: 8px 12px; font-size: 13px; font-weight: 700;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .btn-ghost:hover { background: #eff6ff; border-color: #93c5fd; color: #1d4ed8; }
+    .btn-ghost:active { transform: scale(0.97); }
+
+    /* Top Studio Switcher Tabs */
+    .studio-tabs {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;
+    }
+    .studio-tab {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--card); color: var(--text); border: 1.5px solid var(--border);
+      border-radius: 999px; padding: 6px 13px 6px 7px;
+      font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer;
+      transition: border-color .12s, background .12s;
+    }
+    .studio-tab:hover { border-color: #93c5fd; background: #f8fbff; }
+    .studio-tab.active {
+      background: #eff6ff; border-color: var(--accent); color: #1d4ed8;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.14);
+    }
+    .studio-tab .av {
+      width: 26px; height: 26px; border-radius: 50%; overflow: hidden; flex-shrink: 0;
+      border: 1px solid #e2e8f0; background: #fff;
+      display: grid; place-items: center; font-size: 11px; font-weight: 800; color: #fff;
+    }
+    .studio-tab .av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .studio-tab .cnt {
+      font-size: 11.5px; font-weight: 800; padding: 1px 7px; border-radius: 999px;
+      background: #e5e7eb; color: #4b5563;
+    }
+    .studio-tab.has-ep .cnt { background: #dbeafe; color: #1d4ed8; }
+    .studio-tab.active .cnt { background: var(--accent); color: #fff; }
+
+    /* Episode Selector */
+    .ep-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+    select {
+      flex: 1; min-width: 220px; background: var(--card); color: var(--text);
+      border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 10px 12px;
+      font-family: inherit; font-size: 14.5px; font-weight: 700;
+    }
+
+    /* Meta & Video Download Box */
+    .meta-box {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 14px;
+    }
+    .meta-note {
+      font-size: 13.5px; color: #1e3a8a; background: #eff6ff; border: 1px solid #dbeafe;
+      border-radius: 9px; padding: 9px 12px; margin-bottom: 12px; font-weight: 600;
+    }
+    .hub-next-line {
+      margin-top: 8px; padding-top: 8px; border-top: 1px dashed #bfdbfe;
+      font-size: 12.8px; color: #1e40af; font-weight: 600;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    }
+    .hub-next-line.solo { margin-top: 0; padding-top: 0; border-top: none; }
+    .hub-next-pill {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: #ffffff; color: #1d4ed8; border: 1px solid #93c5fd;
+      border-radius: 999px; padding: 2px 9px; font-size: 12px; font-weight: 700;
+      cursor: pointer; font-family: inherit;
+    }
+    .hub-next-pill:hover { background: #dbeafe; border-color: #2563eb; }
+    .video-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn-video {
+      background: var(--accent); color: #fff; border: none; border-radius: 9px;
+      padding: 10px 14px; font-size: 13.5px; font-weight: 700;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-dl {
+      background: #f3f4f6; color: #1f2937; border: 1px solid #d1d5db; border-radius: 9px;
+      padding: 10px 14px; font-size: 13.5px; font-weight: 700;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-dl:hover { background: #e5e7eb; }
+
+    /* Checkboxes (Feed / Story / YT / DM) */
+    .check-bar {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 12px;
+      border-top: 1px dashed #dde3ec;
+    }
+    .chk-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #f9fafb; border: 1.5px solid #d1d5db; border-radius: 999px;
+      padding: 6px 12px; font-size: 13px; font-weight: 700; color: var(--sub);
+      cursor: pointer; user-select: none;
+    }
+    .chk-pill input { width: 15px; height: 15px; accent-color: #16a34a; margin: 0; cursor: pointer; }
+    .chk-pill.checked { background: #ecfdf5; border-color: #16a34a; color: #166534; }
+
+    /* Thumbnail Frame & Music Picks & Auto DM Boxes */
+    .thumb-note {
+      font-size: 13.5px; color: #92400e; background: #fffbeb; border: 1px solid #fde68a;
+      border-radius: 9px; padding: 9px 12px; margin-bottom: 10px; font-weight: 600;
+    }
+    .btn-thumb-dl {
+      margin-top: 8px;
+      background: #d97706; color: #fff; border: none; border-radius: 8px;
+      padding: 7px 12px; font-family: inherit; font-size: 12.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.25);
+    }
+    .btn-thumb-dl:hover { background: #b45309; }
+    .btn-thumb-dl:disabled { opacity: 0.6; cursor: wait; }
+    .thumb-preview-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+      margin-top: 10px;
+    }
+    .thumb-card {
+      background: #fff; border: 1px solid #fcd34d; border-radius: 8px; overflow: hidden;
+      text-align: center; padding-bottom: 6px;
+    }
+    .thumb-card img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; background: #111; }
+    .thumb-card .t-cap { font-size: 11.5px; font-weight: 800; color: #78350f; margin: 5px 4px 3px; }
+    .thumb-card a {
+      display: inline-block; font-size: 11px; font-weight: 700; color: #1d4ed8;
+      text-decoration: none; padding: 2px 8px; border-radius: 5px; background: #eff6ff;
+    }
+    .music-box {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 14px;
+    }
+    .music-box h3 { margin: 0 0 10px; font-size: 14.5px; font-weight: 800; color: var(--text); }
+    .music-list { display: flex; flex-direction: column; gap: 7px; }
+    .music-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 9px; padding: 8px 11px;
+    }
+    .music-info { font-size: 13.5px; font-weight: 700; color: var(--text); }
+    .music-info small { display: block; font-size: 12px; color: var(--muted); font-weight: 500; }
+    .btn-mini-copy {
+      flex-shrink: 0; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
+      border-radius: 7px; padding: 6px 10px; font-family: inherit; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; min-width: 72px; text-align: center; white-space: nowrap;
+    }
+    .btn-mini-copy:hover { background: #dbeafe; }
+
+    .dm-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      margin-top: 12px; padding-top: 12px; border-top: 1px dashed #dde3ec;
+    }
+    .btn-dm {
+      background: #7c3aed; color: #fff; border: none; border-radius: 9px;
+      padding: 9px 14px; font-family: inherit; font-size: 13px; font-weight: 700;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+    }
+    .btn-dm:hover { background: #6d28d9; }
+    .btn-dm-ai {
+      background: #111827; color: #fff; border: none; border-radius: 9px;
+      padding: 9px 14px; font-family: inherit; font-size: 13px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+    }
+    .btn-dm-ai:hover { background: #1f2937; }
+    .btn-dm-run {
+      background: #16a34a; color: #fff; border: none; border-radius: 9px;
+      padding: 10px 15px; font-family: inherit; font-size: 13.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      box-shadow: 0 2px 6px rgba(22, 163, 74, 0.28);
+    }
+    .btn-dm-run:hover { background: #15803d; }
+    .btn-dm-run:disabled { opacity: 0.65; cursor: wait; }
+    .btn-ymt {
+      background: linear-gradient(135deg, #6366f1, #7c3aed);
+      color: #fff; border: none; border-radius: 10px;
+      padding: 9px 13px; font-family: inherit; font-size: 13px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      box-shadow: 0 3px 10px rgba(99, 102, 241, 0.28);
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn-ymt:hover { opacity: 0.93; transform: translateY(-1px); }
+    .btn-ymt:disabled { opacity: 0.65; cursor: wait; transform: none; }
+    .ymt-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+      margin-top: 10px; padding-top: 10px; border-top: 1px dashed #dde3ec;
+    }
+    .btn-plat {
+      border: 1.5px solid var(--border); background: #fff; color: var(--text);
+      border-radius: 10px; padding: 8px 12px; font-family: inherit; font-size: 13px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-plat svg { width: 17px; height: 17px; flex-shrink: 0; }
+    .btn-plat:hover { transform: translateY(-1px); }
+    .btn-plat:disabled { opacity: 0.6; cursor: wait; transform: none; }
+    .btn-plat.yt { border-color: #fecaca; background: #fef2f2; color: #b91c1c; }
+    .btn-plat.yt:hover { background: #fee2e2; }
+    .btn-plat.meta { border-color: #bfdbfe; background: #eff6ff; color: #1d4ed8; }
+    .btn-plat.meta:hover { background: #dbeafe; }
+    .btn-plat.tt { border-color: #cbd5e1; background: #f8fafc; color: #0f172a; }
+    .btn-plat.tt:hover { background: #e2e8f0; }
+    .dm-status-line {
+      width: 100%; font-size: 12.5px; font-weight: 600; color: var(--sub);
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
+      padding: 7px 10px; margin-top: 4px;
+    }
+    .dm-status-line.ok { background: #ecfdf5; border-color: #86efac; color: #166534; }
+    .dm-status-line.err { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+    .btn-save-photo {
+      background: #0284c7; color: #fff; border: none; border-radius: 10px;
+      padding: 11px 16px; font-family: inherit; font-size: 14px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.25);
+    }
+    .btn-save-photo:hover { background: #0369a1; }
+    .btn-save-photo.ready { background: #16a34a; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.35); }
+    .btn-save-photo:disabled { opacity: 0.72; cursor: wait; }
+
+    /* Platform Tabs */
+    .ptabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .ptab {
+      flex: 1; min-width: 100px; text-align: center;
+      background: var(--card); color: var(--sub); border: 1.5px solid var(--border);
+      border-radius: 10px; padding: 10px 8px; font-family: inherit;
+      font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .ptab.active { background: #111827; color: #ffffff; border-color: #111827; }
+
+    /* Copy Cards */
+    .card {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 15px 16px; margin-bottom: 12px;
+    }
+    .card-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-title { font-size: 15px; font-weight: 800; color: var(--text); }
+    .card-note { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .btn-copy {
+      flex-shrink: 0; background: #16a34a; color: #ffffff; border: none;
+      border-radius: 9px; padding: 10px 16px; font-family: inherit;
+      font-size: 14px; font-weight: 800; cursor: pointer; min-width: 84px;
+      text-align: center; white-space: nowrap;
+    }
+    .btn-copy:hover { background: #15803d; }
+    .btn-copy.copied { background: #059669; }
+    .btn-copy:active { transform: scale(0.96); }
+    pre {
+      margin: 0; padding: 13px 14px; border-radius: 10px;
+      background: var(--sub-bg); border: 1px solid #e5e7eb;
+      color: var(--text); font-family: inherit; font-size: 14.5px; line-height: 1.6;
+      white-space: pre-wrap; word-break: break-word;
+    }
+
+    .empty-box {
+      background: var(--card); border: 1.5px dashed #cbd5e1; border-radius: 14px;
+      padding: 36px 20px; text-align: center; color: var(--sub);
+    }
+    .empty-box strong { display: block; font-size: 16px; color: var(--text); margin-bottom: 6px; }
+    .empty-box p { font-size: 13.5px; margin: 0 0 14px; color: var(--muted); }
+
+    .loading { text-align: center; padding: 48px 16px; color: var(--muted); font-size: 14.5px; }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: #111827; color: #ffffff; font-weight: 800; font-size: 14px;
+      padding: 11px 22px; border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+      opacity: 0; pointer-events: none; transition: opacity 0.18s ease;
+    }
+    .toast.show { opacity: 1; }
+    .status-banner {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      padding: 10px 13px; border-radius: 10px; margin-bottom: 10px;
+      font-size: 13.5px; font-weight: 800;
+    }
+    .status-banner.published {
+      background: #dcfce7; color: #166534; border: 1.5px solid #86efac;
+    }
+    .status-banner.scheduled {
+      background: #dbeafe; color: #1e40af; border: 1.5px solid #93c5fd;
+    }
+    .status-banner.unlisted {
+      background: #fef3c7; color: #92400e; border: 1.5px solid #fcd34d;
+    }
+    .status-banner small { font-weight: 600; opacity: 0.85; }
+    .zack-line {
+      margin-top: 6px; padding-top: 6px; border-top: 1px dashed #bfdbfe;
+      font-size: 13px; color: #1e3a8a; line-height: 1.5;
+    }
+    .zack-line .z-tag {
+      display: inline-block; background: #1e3a8a; color: #fff;
+      font-size: 11px; font-weight: 800; padding: 1px 6px; border-radius: 5px; margin-right: 5px;
+    }
+    .btn-clip-link {
+      background: #ecfdf5; color: #15803d; border: 1px solid #86efac;
+      border-radius: 10px; padding: 7px 11px; font-family: inherit;
+      font-size: 12.5px; font-weight: 800; cursor: pointer; white-space: nowrap;
+    }
+    .btn-clip-link:hover { background: #dcfce7; }
+    .btn-clip-link:disabled { opacity: 0.65; cursor: wait; }
+    .clip-link-banner {
+      display: none; margin: -4px 0 12px; padding: 9px 12px; border-radius: 10px;
+      background: #f0fdf4; border: 1px solid #86efac; color: #166534;
+      font-size: 12.5px; font-weight: 700; line-height: 1.4;
+    }
+    .clip-link-banner.show { display: block; }
+    .clip-link-banner.err { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
+
+    /* Top Page Switcher (Page 1: Upload Hub / Page 2: 1일 1쇼츠 일정표 / Page 3: 역주행 스튜디오) */
+    .wrap.wide { max-width: 1420px; }
+    .wrap.wider { max-width: 1420px; }
+    .page-nav {
+      display: flex; gap: 8px; margin-bottom: 14px;
+      background: #e9edf5; padding: 5px; border-radius: 12px;
+    }
+    .page-tab {
+      flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      border: none; background: transparent; color: var(--sub);
+      border-radius: 9px; padding: 9px 12px; font-family: inherit;
+      font-size: 13.5px; font-weight: 800; cursor: pointer;
+      transition: background .14s, color .14s, box-shadow .14s;
+      white-space: nowrap;
+    }
+    @media (max-width: 600px) {
+      .page-nav { gap: 4px; padding: 4px; }
+      .page-tab { font-size: 12px; padding: 8px 6px; gap: 4px; }
+      .page-tab .p-num { width: 17px; height: 17px; font-size: 10px; }
+      .page-tab .p-badge { display: none !important; }
+    }
+    .resurg-frame {
+      width: 100%; min-height: 82vh; border: none; border-radius: 14px;
+      background: transparent; display: block;
+    }
+    .page-tab:hover { color: var(--text); }
+    .page-tab.active {
+      background: #ffffff; color: #1d4ed8;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+    .page-tab .p-num {
+      display: inline-grid; place-items: center; width: 20px; height: 20px;
+      border-radius: 6px; font-size: 11px; font-weight: 900;
+      background: #d1d5db; color: #374151;
+    }
+    .page-tab.active .p-num { background: #2563eb; color: #fff; }
+    .page-tab .p-badge {
+      font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 999px;
+      background: #fef3c7; color: #b45309;
+    }
+    .page-tab.active .p-badge { background: #dbeafe; color: #1d4ed8; }
+    .page-tab .p-badge.miss-warn { background: #ffedd5; color: #c2410c; }
+    .page-tab.active .p-badge.miss-warn { background: #fed7aa; color: #9a3412; }
+    .page-tab .p-badge.miss-ok { background: #dcfce7; color: #15803d; }
+
+    /* Missing Upload Manager Page */
+    .sched-fbtn.miss-pill {
+      background: #fff7ed; color: #c2410c; border-color: #fdba74; font-weight: 800;
+    }
+    .sched-fbtn.miss-pill:hover { background: #ffedd5; }
+    .sched-fbtn.miss-pill.all-ok { background: #f0fdf4; color: #15803d; border-color: #86efac; }
+    .miss-top {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 14px;
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px; padding: 14px 16px;
+    }
+    .miss-top-title { font-size: 16px; font-weight: 900; color: var(--text); display: flex; align-items: center; gap: 8px; }
+    .miss-top-sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    .miss-top-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .miss-btn-scan {
+      background: #eff6ff; color: #1d4ed8; border: 1.5px solid #bfdbfe;
+      border-radius: 9px; padding: 7px 12px; font-family: inherit; font-size: 12.5px; font-weight: 800;
+      cursor: pointer; transition: background .14s;
+    }
+    .miss-btn-scan:hover { background: #dbeafe; }
+    .miss-btn-scan:disabled { opacity: 0.6; cursor: wait; }
+    .miss-kpis {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px;
+    }
+    @media (max-width: 640px) { .miss-kpis { grid-template-columns: 1fr; } }
+    .miss-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px;
+    }
+    @media (max-width: 1060px) { .miss-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 700px) { .miss-grid { grid-template-columns: 1fr; } }
+    .miss-card {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 16px;
+      padding: 15px; display: flex; flex-direction: column; gap: 12px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .miss-card.has-miss { border-color: #fdba74; background: linear-gradient(180deg, #fffbf5 0%, #ffffff 34%); }
+    .miss-card.all-ok { border-color: #bbf7d0; }
+    .miss-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .miss-ch-info { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .miss-ch-av {
+      width: 34px; height: 34px; border-radius: 50%; overflow: hidden; flex-shrink: 0;
+      border: 1.5px solid #e2e8f0; display: inline-grid; place-items: center; font-weight: 900; font-size: 12px; color: #fff;
+    }
+    .miss-ch-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .miss-ch-name { font-size: 15px; font-weight: 900; color: var(--text); }
+    .miss-badge {
+      font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px; white-space: nowrap;
+    }
+    .miss-badge.warn { background: #ffedd5; color: #c2410c; }
+    .miss-badge.ok { background: #dcfce7; color: #15803d; }
+    .miss-yt-box {
+      display: flex; gap: 10px; align-items: flex-start;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 11px; padding: 9px 10px;
+    }
+    .miss-yt-thumb {
+      width: 68px; height: 42px; border-radius: 7px; object-fit: cover; flex-shrink: 0;
+      background: #0f172a; border: 1px solid #cbd5e1;
+    }
+    .miss-yt-meta { flex: 1; min-width: 0; }
+    .miss-yt-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 4px; }
+    .miss-tag {
+      font-size: 10px; font-weight: 800; padding: 1.5px 6px; border-radius: 5px;
+      background: #fee2e2; color: #b91c1c;
+    }
+    .miss-tag.sf { background: #e2e8f0; color: #334155; }
+    .miss-tag.dt { background: transparent; color: #64748b; padding: 0 2px; }
+    .miss-tag.sched { background: #dcfce7; color: #15803d; }
+    .miss-tag.dplus { background: #fee2e2; color: #dc2626; margin-left: auto; }
+    .miss-yt-title {
+      font-size: 12.5px; font-weight: 800; color: var(--text); line-height: 1.35;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .miss-ep-ref { font-size: 11px; color: #475569; margin-top: 4px; font-weight: 700; }
+    .miss-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; }
+    .miss-tile {
+      position: relative; border-radius: 12px; padding: 12px 8px 10px;
+      display: flex; flex-direction: column; align-items: center; gap: 5px;
+      border: 1.5px solid #e2e8f0; background: #fff; cursor: pointer;
+      font-family: inherit; transition: transform .12s, box-shadow .12s, border-color .12s;
+    }
+    .miss-tile:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(15,23,42,0.08); }
+    .miss-tile.is-miss { background: #fffaf2; border-color: #fb923c; }
+    .miss-tile.is-miss:hover { background: #ffedd5; border-color: #ea580c; }
+    .miss-tile.is-ok { background: #f0fdf4; border-color: #86efac; }
+    .miss-tile-ico { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; }
+    .miss-tile-ico svg { width: 22px; height: 22px; }
+    .miss-tile-name { font-size: 12.5px; font-weight: 800; color: var(--text); }
+    .miss-tile-st {
+      font-size: 10.5px; font-weight: 900; padding: 2px 8px; border-radius: 999px;
+    }
+    .miss-tile.is-miss .miss-tile-st { background: #ea580c; color: #fff; }
+    .miss-tile.is-ok .miss-tile-st { background: #16a34a; color: #fff; }
+    .miss-tile-cta { font-size: 10px; font-weight: 800; color: #c2410c; margin-top: 1px; }
+    .miss-tile.is-ok .miss-tile-cta { color: #15803d; }
+    .miss-tile-chk {
+      position: absolute; top: 6px; right: 6px; width: 20px; height: 20px; border-radius: 50%;
+      border: 1.5px solid #cbd5e1; background: #fff; color: #64748b;
+      font-size: 11px; font-weight: 900; cursor: pointer; display: inline-grid; place-items: center; padding: 0;
+    }
+    .miss-tile-chk:hover { border-color: #16a34a; background: #dcfce7; color: #15803d; }
+    .miss-tile-chk.checked { border-color: #16a34a; background: #16a34a; color: #fff; }
+    .miss-tile-ext {
+      position: absolute; top: 6px; left: 6px; width: 20px; height: 20px; border-radius: 50%;
+      color: #94a3b8; text-decoration: none; font-size: 11px; font-weight: 900;
+      display: inline-grid; place-items: center;
+    }
+    .miss-tile-ext:hover { color: #1d4ed8; background: #eff6ff; }
+    .miss-card-foot { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 4px; }
+    .miss-btn-oneclick {
+      flex: 1; min-width: 150px; border: none; border-radius: 10px; padding: 9px 12px;
+      background: linear-gradient(135deg, #ea580c 0%, #f59e0b 100%); color: #fff;
+      font-family: inherit; font-size: 12.5px; font-weight: 900; cursor: pointer;
+      box-shadow: 0 3px 10px rgba(234, 88, 12, 0.25); transition: filter .14s;
+    }
+    .miss-btn-oneclick:hover { filter: brightness(1.06); }
+    .miss-btn-oneclick:disabled { opacity: 0.6; cursor: wait; }
+    .miss-btn-dock {
+      border: 1.5px solid #cbd5e1; background: #fff; color: #334155;
+      border-radius: 10px; padding: 8px 11px; font-family: inherit; font-size: 12px; font-weight: 800;
+      cursor: pointer; white-space: nowrap;
+    }
+    .miss-btn-dock:hover { background: #f1f5f9; border-color: #94a3b8; }
+    .miss-empty-ok {
+      background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 16px;
+      padding: 36px 20px; text-align: center; margin-bottom: 16px;
+    }
+    .miss-empty-ok h3 { font-size: 18px; font-weight: 900; color: #15803d; margin: 0 0 6px; }
+    .miss-empty-ok p { font-size: 13px; color: #166534; margin: 0; }
+
+    /* Page 2: 1일 1쇼츠 일정표 */
+    .sched-kpis {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px;
+    }
+    @media (max-width: 640px) { .sched-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .sched-kpi {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 12px; padding: 11px 13px;
+    }
+    .sched-kpi .k-lbl { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+    .sched-kpi .k-val { font-size: 20px; font-weight: 900; margin-top: 2px; }
+    .sched-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 12px;
+    }
+    .sched-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+    .sched-fbtn {
+      background: var(--card); color: var(--sub); border: 1.5px solid var(--border);
+      border-radius: 8px; padding: 6px 11px; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .sched-fbtn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+    .sched-table-wrap {
+      overflow-x: auto; background: var(--card); border: 1.5px solid var(--border);
+      border-radius: 14px; margin-bottom: 16px;
+    }
+    .sched-table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left; }
+    @media (max-width: 720px) { .sched-table { min-width: 680px; } }
+    .sched-table th {
+      padding: 8px 6px; font-size: 11.5px; font-weight: 800; color: var(--sub);
+      border-bottom: 1.5px solid var(--border); background: #f8fafc;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .sched-table td {
+      padding: 6px 5px; border-bottom: 1px solid #eef2f7; vertical-align: top; font-size: 11.5px;
+      overflow: hidden;
+    }
+    .sched-table tr:last-child td { border-bottom: none; }
+    .sched-ch-cell { width: 136px; }
+    .sched-ch-btn {
+      display: flex; align-items: center; gap: 6px; background: none; border: none; padding: 0;
+      font-family: inherit; font-size: 12.5px; font-weight: 800; color: var(--text); cursor: pointer; text-align: left;
+      line-height: 1.25;
+    }
+    .sched-ch-btn:hover { color: #2563eb; }
+    .sched-ch-time { font-size: 10.5px; color: var(--muted); margin-top: 3px; font-weight: 600; line-height: 1.25; }
+    .scard {
+      border-radius: 8px; padding: 6px 7px; line-height: 1.3; border: 1.5px solid var(--border);
+      background: #f9fafb; min-width: 0;
+    }
+    .scard.keep { background: #f0fdf4; border-color: #bbf7d0; cursor: pointer; }
+    .scard.published { background: #ecfdf5; border-color: #34d399; cursor: pointer; }
+    .scard.fill { background: #eff6ff; border-color: #93c5fd; cursor: pointer; }
+    .scard.fill.today { background: #fffbeb; border-color: #f59e0b; }
+    .scard.fill.done { opacity: 0.52; background: #f0fdf4; border-color: #86efac; }
+    .scard.capcut { background: #f5f3ff; border-color: #a78bfa; cursor: pointer; }
+    .scard.plan { background: #fff; border-style: dashed; color: var(--muted); }
+    .scard.selected { box-shadow: 0 0 0 2.5px #2563eb; border-color: #2563eb !important; }
+    .scard-stack { display: flex; flex-direction: column; gap: 4px; }
+    .scard-top { display: flex; align-items: center; justify-content: space-between; gap: 3px; margin-bottom: 3px; }
+    .scard-tag { font-size: 10px; font-weight: 800; white-space: nowrap; }
+    .scard-tag.keep { color: #15803d; }
+    .scard-tag.published { color: #047857; }
+    .scard-tag.fill { color: #1d4ed8; }
+    .scard-tag.today { color: #b45309; }
+    .scard-tag.capcut { color: #6d28d9; }
+    .scard-lf {
+      display: inline-block; font-size: 9.5px; font-weight: 900; padding: 0 4px; border-radius: 4px;
+      background: #ede9fe; color: #6d28d9; margin-right: 3px; vertical-align: middle;
+    }
+    .capcut-toggle {
+      display: inline-flex; align-items: center; gap: 4px; margin-top: 4px;
+      font-size: 10.5px; font-weight: 700; color: #6d28d9; cursor: pointer; user-select: none;
+    }
+    .capcut-toggle input { width: 12px; height: 12px; accent-color: #7c3aed; margin: 0; cursor: pointer; }
+    .scard-act.capcut { background: #7c3aed; }
+    .scard-act.capcut:hover { background: #6d28d9; }
+
+    /* Unified Action Dock */
+    .action-dock {
+      background: var(--card); border: 2px solid #93c5fd; border-radius: 16px;
+      padding: 15px 18px; margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.08);
+    }
+    .action-dock.capcut-mode { border-color: #a78bfa; box-shadow: 0 6px 20px rgba(124, 58, 237, 0.09); }
+    .dock-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding-bottom: 11px; border-bottom: 1.5px solid #e5e7eb; margin-bottom: 12px;
+    }
+    .dock-title-wrap { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .dock-av {
+      width: 34px; height: 34px; border-radius: 50%; overflow: hidden; flex-shrink: 0;
+      border: 1.5px solid #e2e8f0; display: grid; place-items: center; font-weight: 800; color: #fff; font-size: 12px;
+    }
+    .dock-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .dock-ep-title { font-size: 15.5px; font-weight: 900; color: var(--text); word-break: keep-all; }
+    .dock-ep-sub { font-size: 12px; color: var(--muted); font-weight: 700; margin-top: 2px; }
+    .dock-actions {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 12px;
+    }
+    .dock-time-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+      margin: -2px 0 11px; padding: 7px 10px;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px;
+      font-size: 11.5px; color: #475569;
+    }
+    .dock-time-label { font-weight: 800; color: #334155; margin-right: 2px; }
+    .dock-time-warn {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: #fef3c7; color: #92400e; border: 1px solid #fcd34d;
+      padding: 2px 8px; border-radius: 999px; font-weight: 800; font-size: 11px;
+    }
+    .dock-time-pill {
+      border: 1px solid #cbd5e1; background: #fff; color: #334155;
+      padding: 4px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      cursor: pointer; transition: all .12s; line-height: 1.2;
+    }
+    .dock-time-pill:hover { border-color: #2563eb; color: #1d4ed8; background: #eff6ff; }
+    .dock-time-pill.active {
+      background: #2563eb; color: #fff; border-color: #2563eb;
+      box-shadow: 0 2px 6px rgba(37,99,235,.22);
+    }
+    .copy-matrix { display: flex; flex-direction: column; gap: 7px; }
+    .copy-plat-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 11px;
+    }
+    .copy-plat-name {
+      min-width: 112px; font-size: 12.5px; font-weight: 900; color: var(--text);
+      display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0;
+    }
+    .copy-plat-btns {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px; flex: 1; min-width: 0;
+    }
+    .copy-btn-1 {
+      background: #ffffff; color: #111827; border: 1.5px solid #cbd5e1;
+      border-radius: 8px; padding: 6px 12px; font-family: inherit;
+      font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      white-space: nowrap;
+      transition: background .12s, border-color .12s, color .12s;
+    }
+    .copy-btn-1:hover { background: #eff6ff; border-color: #2563eb; color: #1d4ed8; }
+    .copy-btn-1.copied { background: #16a34a !important; border-color: #16a34a !important; color: #ffffff !important; }
+    @media (max-width: 600px) {
+      .action-dock { padding: 12px 10px !important; }
+      .dock-actions { gap: 6px; }
+      .dock-actions > .btn, .dock-actions > button { flex: 1 1 auto; justify-content: center; font-size: 12.5px; padding: 8px 10px; }
+      .copy-matrix { gap: 6px; }
+      .copy-plat-row {
+        flex-wrap: nowrap; align-items: center; gap: 6px;
+        padding: 7px 8px; border-radius: 10px;
+      }
+      .copy-plat-name {
+        width: 86px; min-width: 86px; font-size: 11.5px; gap: 4px;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .copy-plat-btns {
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px; flex: 1; min-width: 0;
+      }
+      .copy-plat-btns.cnt-1 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .copy-btn-1 {
+        width: 100%; padding: 7px 6px; font-size: 11.5px; gap: 3px;
+        overflow: hidden; text-overflow: ellipsis;
+      }
+      .music-pick-btn {
+        max-width: 100%; width: auto !important; overflow: hidden; text-overflow: ellipsis;
+        padding: 5px 9px !important; font-size: 11.5px !important;
+      }
+    }
+    .dock-preview { margin-top: 10px; }
+    .dock-preview summary {
+      font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; user-select: none;
+    }
+    .dock-preview-body {
+      margin-top: 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+    }
+    @media (max-width: 760px) { .dock-preview-body { grid-template-columns: 1fr; } }
+    .dock-preview-card {
+      background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 9px; padding: 9px 11px;
+    }
+    .dock-preview-card h4 { margin: 0 0 5px; font-size: 12px; font-weight: 800; color: #1e3a8a; }
+    .dock-preview-card pre { font-size: 12px; padding: 7px 9px; max-height: 150px; overflow-y: auto; }
+    .capcut-draft-grid {
+      display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px;
+    }
+    .capcut-draft-btn {
+      background: #f5f3ff; color: #5b21b6; border: 1.5px solid #c4b5fd;
+      border-radius: 8px; padding: 7px 11px; font-family: inherit; font-size: 12px; font-weight: 800;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .capcut-draft-btn:hover { background: #ede9fe; border-color: #7c3aed; }
+    .capcut-draft-btn.exported { opacity: 0.6; border-style: dashed; }
+    .archive-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    }
+    .archive-sel {
+      background: var(--card); color: var(--text); border: 1.5px solid var(--border);
+      border-radius: 8px; padding: 5px 9px; font-family: inherit; font-size: 12px; font-weight: 700;
+      min-width: 170px; max-width: 280px;
+    }
+    .scard-title {
+      font-size: 11.5px; font-weight: 800; color: var(--text);
+      overflow-wrap: anywhere; word-break: break-word;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .scard.done .scard-title { text-decoration: line-through; }
+    .scard-sub { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+    .scard-act {
+      margin-top: 5px; display: inline-flex; align-items: center; gap: 3px;
+      background: #2563eb; color: #fff; border: none; border-radius: 6px;
+      padding: 3px 7px; font-family: inherit; font-size: 11px; font-weight: 800; cursor: pointer;
+    }
+    .scard-act:hover { background: #1d4ed8; }
+    .scard.today .scard-act { background: #d97706; }
+    .scard.today .scard-act:hover { background: #b45309; }
+    .sched-list-title { font-size: 14px; font-weight: 800; margin: 0 0 10px; }
+    .sched-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    @media (max-width: 700px) { .sched-list { grid-template-columns: 1fr; } }
+    .srow {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 11px 13px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .srow.done { opacity: 0.55; border-color: #86efac; }
+
+    /* Global Mobile Optimization (iPhone 375~430px — zero overflow / zero click-jump) */
+    @media (max-width: 600px) {
+      html, body { overflow-x: hidden; }
+      body { padding: 10px 10px 64px; }
+      .header { flex-wrap: wrap; gap: 8px; padding-bottom: 10px; }
+      .brand { font-size: 16px; }
+      .btn-ghost, .btn-clip-link { padding: 6px 9px; font-size: 12px; white-space: nowrap; }
+      .btn-clip-link { min-width: 84px; text-align: center; }
+
+      /* Studio tabs: smooth horizontal scroll instead of tall messy wrapping */
+      .studio-tabs {
+        flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px; gap: 6px; scrollbar-width: none;
+      }
+      .studio-tabs::-webkit-scrollbar { display: none; }
+      .studio-tab { flex-shrink: 0; padding: 5px 10px 5px 6px; font-size: 12.5px; gap: 6px; }
+      .studio-tab .av { width: 22px; height: 22px; }
+
+      /* Selects: prevent iOS Safari horizontal blowout */
+      .ep-bar { flex-wrap: nowrap; }
+      select { min-width: 0; width: 100%; max-width: 100%; font-size: 13.5px; padding: 9px 10px; }
+
+      /* Meta / Check pills / Action buttons */
+      .meta-box, .card, .music-box { padding: 12px 11px; border-radius: 12px; }
+      .check-bar { gap: 5px; }
+      .chk-pill { padding: 5px 9px; font-size: 11.5px; gap: 4px; white-space: nowrap; }
+      .chk-pill input { width: 13px; height: 13px; }
+      .dock-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .dock-actions > .btn, .dock-actions > button {
+        width: 100%; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        padding: 9px 8px; font-size: 12px;
+      }
+      .dock-actions > *:only-child { grid-column: 1 / -1; }
+      .dm-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .dm-bar > .btn-dm-run, .dm-bar > .dm-status-line { grid-column: 1 / -1; justify-content: center; }
+      .dm-bar > a, .dm-bar > button { width: 100%; justify-content: center; font-size: 12px; padding: 8px 8px; white-space: nowrap; }
+      .video-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .video-row > *:only-child { grid-column: 1 / -1; }
+      .video-row > a, .video-row > button { width: 100%; justify-content: center; font-size: 12.5px; padding: 9px 8px; white-space: nowrap; }
+
+      /* Platform tabs (Page 1) */
+      .ptabs { gap: 5px; }
+      .ptab { min-width: 68px; padding: 8px 5px; font-size: 12px; white-space: nowrap; }
+
+      /* Copy cards & music rows */
+      .music-info { min-width: 0; overflow-wrap: anywhere; font-size: 12.5px; }
+      .card-head { gap: 8px; }
+      .card-title { font-size: 13.5px; }
+      .btn-copy { padding: 8px 12px; font-size: 12.5px; min-width: 74px; }
+      pre { font-size: 13px; padding: 10px 11px; }
+
+      /* Schedule toolbar & sticky channel column */
+      .sched-toolbar { gap: 6px; }
+      .sched-filters { width: 100%; gap: 4px; }
+      .sched-fbtn { padding: 5px 8px; font-size: 11.5px; white-space: nowrap; }
+      .archive-bar { width: 100%; flex-wrap: nowrap; }
+      .archive-sel { flex: 1; min-width: 0; max-width: none; font-size: 11.5px; }
+      .sched-ch-cell {
+        position: sticky; left: 0; z-index: 2; background: #ffffff;
+        width: 114px; box-shadow: 2px 0 6px rgba(15, 23, 42, 0.06);
+      }
+      .sched-table thead .sched-ch-cell { z-index: 3; background: #f8fafc; }
+      .sched-ch-btn { font-size: 11.5px; }
+      .sched-ch-time { font-size: 9.5px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="mainWrap">
+    <div class="header">
+      <div class="brand-row">
+        <div class="brand-badge">IOG</div>
+        <div>
+          <div class="brand">IOG Upload Hub</div>
+          <div id="status" class="sub">불러오는 중...</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:6px; align-items:center;">
+        <button id="btn-clip-link" class="btn-clip-link" onclick="triggerNaverClipLink(this)" title="집 PC가 공개된 네이버 3형제 클립↔블로그 연동을 즉시 실행합니다">🔗 클립연동</button>
+        <button id="btn-refresh" class="btn-ghost" onclick="loadData(true)">🔄 새로고침</button>
+      </div>
+    </div>
+    <div id="pageNav" class="page-nav">
+      <button id="ptab-1" class="page-tab active" onclick="setPage(1)">
+        <span class="p-num">1</span>
+        <span>📅 전격 업로드 표</span>
+        <span id="ptab1-badge" class="p-badge" style="display:none"></span>
+      </button>
+      <button id="ptab-4" class="page-tab" onclick="setPage(4)">
+        <span class="p-num">2</span>
+        <span>⚠️ 누락 관리</span>
+        <span id="ptab4-badge" class="p-badge miss-warn" style="display:none"></span>
+      </button>
+      <button id="ptab-2" class="page-tab" onclick="setPage(2)">
+        <span class="p-num">3</span>
+        <span>🔥 역주행 스튜디오</span>
+      </button>
+      <button id="ptab-3" class="page-tab" onclick="setPage(3)">
+        <span class="p-num">4</span>
+        <span>📱 앱 스튜디오</span>
+      </button>
+    </div>
+    <div id="clip-link-banner" class="clip-link-banner"></div>
+    <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
+  </div>
+  <div id="toast" class="toast">복사되었습니다 ✓</div>
+
+  <script>
+    let HUB = null, selCh = 0, selEp = 0, selPt = 0;
+    let activePage = 1;
+    let schedFilter = 'all';
+    let missingOnlyMode = true;
+    const PLAT_MANUAL_STORE_KEY = 'iog_hub_plat_manual_v1';
+    let selectedSlot = null; // { mode: 'ep'|'ct'|'capcut', chId, epId, dayYmd, dayLabel, time, ctItem, rowLabel }
+    let CAPCUT_DRAFTS = null;
+    const SCHED_CHECK_KEY = 'iog_hub_sched_checks_v1';
+    const CAPCUT_PLAN_KEY = 'iog_hub_capcut_plans_v1';
+    const SCHED_ROWS = [
+      { key: '01_realism_shorts', id: '01_realism', track: 'shorts', label: '리얼리즘 · 쇼츠', time: '오후 5시 (파타야)' },
+      { key: '01_realism_long', id: '01_realism', track: 'longform', label: '리얼리즘 · 롱폼', time: '오후 5시 (파타야)' },
+      { key: '02_kimdaehan', id: '02_kimdaehan', track: 'all', label: '건축천재 김대한', time: '오후 4시 (파타야)' },
+      { key: '04_why_engineers', id: '04_why_engineers', track: 'all', label: 'Why Engineers', time: '오전 6시 (파타야)' },
+      { key: '08_armor_cutaway_shorts', id: '08_armor_cutaway', track: 'shorts', label: 'Armor Cutaway · 쇼츠', time: '오전 6시 (파타야)' },
+      { key: '08_armor_cutaway_long', id: '08_armor_cutaway', track: 'longform', label: 'Armor Cutaway · 롱폼', time: '오전 6시 (파타야)' },
+      { key: '09_body3d_long', id: '09_body3d', track: 'longform', label: '몸속 3D · 롱폼', time: '오후 5시 (파타야)' },
+      { key: '09_body3d_shorts', id: '09_body3d', track: 'shorts', label: '몸속 3D · 쇼츠', time: '오후 5시 (파타야)' },
+      { key: '10_bricklab_long', id: '10_bricklab', track: 'longform', label: '브릭연구소 · 롱폼', time: '오후 4시 (파타야)' },
+      { key: '10_bricklab_shorts', id: '10_bricklab', track: 'shorts', label: '브릭연구소 · 쇼츠', time: '오후 4시 (파타야)' },
+      { key: '03_danmen_jp', id: '03_danmen_jp', track: 'all', label: '断面と理 (일본)', time: '오후 5시 (파타야)' },
+      { key: '06_beastmode', id: '06_beastmode', track: 'all', label: '비스트모드', time: '오후 6시 30분 (파타야)' },
+      { key: '05_loden', id: '05_loden', track: 'all', perDay: 3, slots: ['오전 10시', '오후 3시', '오후 6시'], label: '로덴스튜디오 (1일 3편)', time: '오전 10시 · 오후 3시 · 오후 6시 (파타야)' }
+    ];
+
+    const SHOPPING_CH_IDS = ['05_loden'];
+    const PLATFORM_ORDER_MAIN = [
+      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt'] },
+      { id: 'facebook', name: 'Facebook', aliases: ['facebook', 'fb'] },
+      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig'] },
+      { id: 'tiktok_clip', name: 'TikTok / 네이버', aliases: ['tiktok_clip', 'tiktok', 'naver_clip', 'naver'] }
+    ];
+    const PLATFORM_ORDER_SHOPPING = [
+      { id: 'instagram', name: 'Instagram', aliases: ['instagram', 'ig'] },
+      { id: 'tiktok', name: 'TikTok', aliases: ['tiktok', 'tiktok_clip'] },
+      { id: 'facebook', name: 'Facebook', aliases: ['facebook', 'fb'] },
+      { id: 'naver_clip', name: '네이버 클립', aliases: ['naver_clip', 'naver', '네이버'] },
+      { id: 'youtube', name: 'YouTube', aliases: ['youtube', 'yt'] }
+    ];
+
+    function normalizePlatforms(chId, rawPlatforms) {
+      const schema = SHOPPING_CH_IDS.includes(chId) ? PLATFORM_ORDER_SHOPPING : PLATFORM_ORDER_MAIN;
+      const list = rawPlatforms || [];
+      return schema.map(slot => {
+        const matched =
+          list.find(p => {
+            const pid = String(p.id || '').toLowerCase();
+            return pid === slot.id || slot.aliases.includes(pid);
+          }) ||
+          list.find(p => {
+            const pid = String(p.id || '').toLowerCase();
+            const pname = String(p.name || '').toLowerCase();
+            return slot.aliases.some(a => pid.includes(a) || pname.includes(a));
+          });
+        return {
+          id: slot.id,
+          name: slot.name,
+          items: matched ? (matched.items || []) : []
+        };
+      });
+    }
+
+    async function loadData(forceLive) {
+      const statusEl = document.getElementById('status');
+      const refreshBtn = document.getElementById('btn-refresh');
+      if (refreshBtn) refreshBtn.disabled = true;
+      try {
+        let liveHub = null;
+        if (forceLive && !IS_MOBILE_UA) {
+          statusEl.innerText = '유튜브 실시간 추적 중...';
+          try {
+            const ctrl = new AbortController();
+            const timer = setTimeout(() => ctrl.abort(), 35000);
+            const r = await fetch('http://127.0.0.1:8790/api/sync-hub', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: '{}',
+              signal: ctrl.signal
+            });
+            clearTimeout(timer);
+            if (r.ok) {
+              const j = await r.json();
+              if (j && j.ok && j.hub) {
+                liveHub = j.hub;
+                showToast('유튜브 실시간 동기화 완료 ✓');
+              }
+            }
+          } catch (e) {
+            // PC 외부(아이폰 등)에서는 조용히 정적 data.json 새로고침으로 폴백
+          }
+        }
+        if (liveHub) {
+          HUB = liveHub;
+        } else {
+          statusEl.innerText = '동기화 중...';
+          const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          HUB = await res.json();
+        }
+        statusEl.innerText = '업데이트 · ' + String(HUB.updated_at || '').replace(/\s*KST\s*$/i, ' (파타야)');
+
+        const params = new URLSearchParams(window.location.search);
+        const qCh = params.get('ch');
+        const qEp = params.get('ep');
+        const qPage = params.get('page');
+        if (!forceLive) {
+          selCh = 0; selEp = 0; selPt = 0;
+          if (qPage === '2' || qPage === 'resurgence') activePage = 2;
+          else if (qPage === '3' || qPage === 'app' || qPage === 'appstudio') activePage = 3;
+          else if (qPage === '4' || qPage === 'missing') activePage = 4;
+          else activePage = 1;
+        }
+
+        if (HUB.channels) {
+          HUB.channels = HUB.channels.filter(c => c.id !== '07_imsua');
+        }
+
+        if (!forceLive && qCh && HUB.channels) {
+          const chObj = HUB.channels.find(c => c.id === qCh);
+          if (chObj && chObj.episodes && chObj.episodes.length) {
+            const epObj = qEp ? chObj.episodes.find(e => e.episode_id === qEp) : chObj.episodes[0];
+            if (epObj) {
+              selectedSlot = {
+                mode: 'ep',
+                chId: chObj.id,
+                epId: epObj.episode_id,
+                dayYmd: (epObj.zack_rec && epObj.zack_rec.date) || String(epObj.published_at || '').slice(0, 10) || '',
+                dayLabel: (epObj.zack_rec && epObj.zack_rec.date_label) || '',
+                time: (epObj.zack_rec && epObj.zack_rec.time_pattaya) || ''
+              };
+            }
+          }
+        }
+        render();
+      } catch (e) {
+        document.getElementById('app').innerHTML = '<div class="loading">불러오기 실패: ' + esc(e.message) + '</div>';
+      } finally {
+        if (refreshBtn) refreshBtn.disabled = false;
+      }
+    }
+
+    function render() {
+      const app = document.getElementById('app');
+      if (!HUB || !HUB.channels || !HUB.channels.length) {
+        app.innerHTML = '<div class="loading">등록된 스튜디오가 없습니다.</div>';
+        return;
+      }
+
+      updatePageNavUI();
+      if (activePage === 5) {
+        renderPromoPage();
+        return;
+      }
+      if (activePage === 4) {
+        renderMissingPage();
+        return;
+      }
+      if (activePage === 2) {
+        renderResurgenceStudio();
+        return;
+      }
+      if (activePage === 3) {
+        renderAppStudio();
+        return;
+      }
+      renderUnifiedBoard();
+      return;
+
+      // Top Studio Switcher with Avatars
+      let html = '<div class="studio-tabs">';
+      HUB.channels.forEach((c, i) => {
+        const epCount = (c.episodes || []).length;
+        const avHtml = c.avatar
+          ? '<span class="av"><img src="' + esc(c.avatar) + '" alt=""></span>'
+          : '<span class="av" style="background:' + esc(c.color || '#2563eb') + '">' + esc(c.mono || 'IO') + '</span>';
+        html += '<button class="studio-tab' + (i === selCh ? ' active' : '') + (epCount > 0 ? ' has-ep' : '') + '" onclick="pickCh(' + i + ')">'
+          + avHtml
+          + '<span>' + esc(c.name) + '</span>'
+          + '<span class="cnt">' + epCount + '</span>'
+          + '</button>';
+      });
+      html += '</div>';
+
+      const ch = HUB.channels[selCh] || HUB.channels[0];
+      const eps = ch.episodes || [];
+      const ep = eps[selEp] || null;
+
+      if (!ep) {
+        html += '<div class="empty-box">'
+          + '<strong>' + esc(ch.name) + ' (' + esc(ch.handle || '') + ')</strong>'
+          + '<p>아직 업로드 대기 중인 영상이 없습니다.<br>작업방에서 "영상 내보내기했어"라고 말씀하시면 여기에 자동 등록됩니다.</p>'
+          + '</div>';
+        app.innerHTML = html;
+        return;
+      }
+
+      const platforms = normalizePlatforms(ch.id, ep.platforms || []);
+      if (selPt >= platforms.length) selPt = 0;
+
+      html += '<div class="ep-bar"><select onchange="pickEp(this.value)">';
+      eps.forEach((e, i) => {
+        const stPrefix = e.publish_status === 'published' ? '✅ [발행완료] '
+          : (e.publish_status === 'scheduled' ? '⏰ [예약완료] '
+          : (e.publish_status === 'unlisted' ? '📤 [일부공개] ' : ''));
+        const label = epDisplayName(e);
+        const dt = e.updated_at ? ' (' + e.updated_at + ')' : '';
+        html += '<option value="' + i + '"' + (i === selEp ? ' selected' : '') + '>' + esc(stPrefix + label + dt) + '</option>';
+      });
+      html += '</select>';
+      html += '</div>';
+
+      html += '<div class="meta-box">';
+      if (ep.publish_status === 'published') {
+        const pubTime = ep.published_at ? formatPattayaTimestamp(ep.published_at) : '';
+        const viewsTxt = (typeof ep.yt_views === 'number' && ep.yt_views > 0) ? ' · 조회수 ' + ep.yt_views.toLocaleString() + '회' : '';
+        html += '<div class="status-banner published">✅ 발행 완료' + (pubTime ? ' <small>(' + esc(pubTime) + esc(viewsTxt) + ')</small>' : '') + '</div>';
+      } else if (ep.publish_status === 'scheduled') {
+        const schTime = ep.published_at ? formatPattayaTimestamp(ep.published_at) : '';
+        html += '<div class="status-banner scheduled">⏰ 예약 완료' + (schTime ? ' <small>(' + esc(schTime) + ')</small>' : '') + '</div>';
+      } else if (ep.publish_status === 'unlisted') {
+        const upTime = ep.published_at ? formatPattayaTimestamp(ep.published_at) : '';
+        html += '<div class="status-banner unlisted">📤 유튜브 업로드됨 (일부공개 · 예약 대기)' + (upTime ? ' <small>(' + esc(upTime) + ')</small>' : '') + '</div>';
+      }
+      const hubNextHtml = buildHubNextHtml(eps, selEp);
+      const zackHtml = buildZackHtml(ep);
+      if (ep.schedule_note || zackHtml || hubNextHtml) {
+        html += '<div class="meta-note">';
+        if (ep.schedule_note) html += '<div>📌 ' + formatScheduleHtml(ep.schedule_note) + '</div>';
+        if (zackHtml) html += zackHtml;
+        if (hubNextHtml) html += '<div class="hub-next-line' + ((ep.schedule_note || zackHtml) ? '' : ' solo') + '">' + hubNextHtml + '</div>';
+        html += '</div>';
+      }
+      if (ep.thumbnail_guide) {
+        let tgHtml = '';
+        if (typeof ep.thumbnail_guide === 'string') {
+          tgHtml = esc(ep.thumbnail_guide);
+        } else if (Array.isArray(ep.thumbnail_guide)) {
+          tgHtml = ep.thumbnail_guide.map(item => {
+            if (typeof item === 'string') return '• ' + esc(item);
+            if (item && typeof item === 'object') {
+              const rank = item.rank || item.label || '';
+              const tm = item.time || item.sec || item.timestamp || '';
+              const rsn = item.reason || item.desc || item.description || item.note || '';
+              const head = [rank, tm].filter(Boolean).join(' · ');
+              return '• ' + (head ? '<strong>' + esc(head) + '</strong>' : '') + (rsn ? (head ? ' — ' : '') + esc(rsn) : '');
+            }
+            return '';
+          }).filter(Boolean).join('<br>');
+        } else if (typeof ep.thumbnail_guide === 'object') {
+          tgHtml = Object.entries(ep.thumbnail_guide).map(([k, v]) => '• <strong>' + esc(k) + '</strong>: ' + esc(typeof v === 'object' ? JSON.stringify(v) : v)).join('<br>');
+        }
+        if (tgHtml) {
+          const v0Name = ((ep.videos && ep.videos[0]) ? (ep.videos[0].filename || ep.videos[0].name || '') : '').trim();
+          const thumbBtnHtml = !/iPhone|iPad|Android/i.test(navigator.userAgent || '')
+            ? '<div><button class="btn-thumb-dl" onclick="extractThumbTop1(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(v0Name) + '\')">📸 1·2·3순위 썸네일 사진 받기</button></div><div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;"></div>'
+            : '';
+          html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임:<br>' + tgHtml + thumbBtnHtml + '</div>';
+        }
+      }
+      html += '<div class="video-row">';
+      const vidList = ep.videos || [];
+      let primaryVideoName = '';
+      if (vidList.length > 0) primaryVideoName = (vidList[0].filename || vidList[0].name || '').trim();
+      const allDirectItems = vidList.filter(v => v.directUrl);
+      const isMultiDirect = vidList.length > 1 && allDirectItems.length === vidList.length;
+      const allDlItems = vidList.filter(v => !v.directUrl && v.downloadUrl);
+      const isMultiBatch = vidList.length > 1 && allDlItems.length === vidList.length;
+
+      if (isMultiDirect) {
+        const isImgBatch = vidList.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test((v.filename || v.name || v.directUrl || '')));
+        const totalMB = vidList.reduce((acc, v) => acc + (Number(v.sizeMB) || 0), 0);
+        const unit = isImgBatch ? '장' : '개';
+        const szTxt = totalMB > 0 ? ' · ' + totalMB.toFixed(2) + 'MB' : '';
+        html += '<button class="btn-save-photo" onclick="saveAllMediaToPhotos(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">'
+          + '📱 전체 사진첩 저장 (' + vidList.length + unit + szTxt + ')</button>';
+        html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
+        vidList.forEach((v, vi) => {
+          const rawFname = (v.filename || v.name || ('file_' + (vi + 1))).trim();
+          const shortLbl = (v.name || v.filename || ((vi + 1) + '번')).replace(/\.(jpg|jpeg|png|webp|mp4)$/i, '');
+          html += '<button class="btn-dl" style="font-size:12px;padding:6px 10px;" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(rawFname) + '\')">📱 ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</button>';
+        });
+        html += '</div></details>';
+      } else if (isMultiBatch) {
+        const isImgBatch = vidList.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test((v.filename || v.name || '')));
+        const totalMB = vidList.reduce((acc, v) => acc + (Number(v.sizeMB) || 0), 0);
+        const unit = isImgBatch ? '장' : '개';
+        const icon = isImgBatch ? '🖼️' : '📦';
+        const szTxt = totalMB > 0 ? ' · ' + totalMB.toFixed(2) + 'MB' : '';
+        html += '<button class="btn-dl" style="background:#2563eb;color:#fff;border-color:#2563eb;font-weight:700;" onclick="downloadAllEpisodeFiles(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">'
+          + icon + ' 전체 일괄 다운로드 (' + vidList.length + unit + szTxt + ')</button>';
+        html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
+        vidList.forEach((v, vi) => {
+          const shortLbl = (v.name || v.filename || ((vi + 1) + '번')).replace(/\.(jpg|jpeg|png|webp|mp4)$/i, '');
+          const directDl = toDirectDriveUrl(v.downloadUrl);
+          html += '<a class="btn-dl" style="font-size:12px;padding:6px 10px;" href="' + esc(directDl) + '" target="_blank" rel="noopener">⬇ ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+        });
+        html += '</div></details>';
+      } else {
+        vidList.forEach(v => {
+          if (v.directUrl) {
+            const rawFname = (v.filename || v.name || 'video.mp4').trim();
+            const isImg = /\.(jpg|jpeg|png|webp|gif)\b/i.test(rawFname) || /\.(jpg|jpeg|png|webp|gif)(\?|$)/i.test(v.directUrl);
+            const fname = isImg ? rawFname : (rawFname.replace(/\.mp4.*$/i, '') + '.mp4');
+            const sz = v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '';
+            html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(fname) + '\')">📱 사진첩 저장' + esc(sz) + '</button>';
+          } else if (v.downloadUrl) {
+            const rawFname = (v.filename || v.name || 'video.mp4').trim();
+            const isImg = /\.(jpg|jpeg|png|webp|gif)\b/i.test(rawFname);
+            const lbl = isImg ? '⬇ 이미지 다운로드' : '⬇ 영상 다운로드';
+            const directDl = toDirectDriveUrl(v.downloadUrl);
+            if (isImg) {
+              html += '<a class="btn-dl" href="' + esc(directDl) + '" target="_blank" rel="noopener">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+            } else {
+              html += '<a class="btn-dl" href="' + esc(directDl) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + esc(directDl) + '\', \'' + esc(rawFname) + '\')">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+            }
+          }
+        });
+      }
+      const ymtMeta = YMT_CHANNELS[ch.id];
+      html += '</div>';
+      if (ymtMeta && !/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
+        const epArg = '\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(primaryVideoName) + '\'';
+        html += '<div class="ymt-bar">';
+        html += '<button class="btn-ymt" onclick="launchMultiUpload(this, ' + epArg + ', null)">' + esc(ymtMeta.label) + '</button>';
+        if (ymtMeta.platforms.includes('youtube')) {
+          html += '<button class="btn-plat yt" onclick="launchMultiUpload(this, ' + epArg + ', [\'youtube\'])">' + ICON_YT + '<span>유튜브</span></button>';
+        }
+        if (ymtMeta.platforms.includes('meta_business')) {
+          html += '<button class="btn-plat meta" onclick="launchMultiUpload(this, ' + epArg + ', [\'meta_business\'])">' + ICON_META + '<span>메타</span></button>';
+        }
+        if (ymtMeta.platforms.includes('tiktok')) {
+          html += '<button class="btn-plat tt" onclick="launchMultiUpload(this, ' + epArg + ', [\'tiktok\'])">' + ICON_TT + '<span>틱톡</span></button>';
+        }
+        html += '</div>';
+      }
+
+      // Upload Checklist (3 targets: 인스타 피드 · 인스타 스토리 · 틱톡)
+      const chkState = getChecks(ch.id, ep.episode_id);
+      const chkItems = [
+        ['ig_feed', '인스타 피드'],
+        ['ig_story', '인스타 스토리'],
+        ['tiktok', '틱톡']
+      ];
+      html += '<div class="check-bar">';
+      chkItems.forEach(([k, lbl]) => {
+        const on = !!chkState[k];
+        html += '<label class="chk-pill' + (on ? ' checked' : '') + '"><input type="checkbox"' + (on ? ' checked' : '')
+          + ' onchange="toggleCheck(\'' + esc(ch.id) + '\',\'' + esc(ep.episode_id) + '\',\'' + k + '\', this.checked)">'
+          + esc(lbl) + '</label>';
+      });
+      html += '</div>';
+
+      // Auto DM Action Bar (Single Clean 1-Click Trigger)
+      const dmTools = ch.dm_tools || [];
+      if (dmTools.length) {
+        const engineName = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
+        html += '<div class="dm-bar">';
+        html += '<button class="btn-dm-run" id="btnDmRun" onclick="triggerAutoDm(\'' + esc(ch.id) + '\',\'' + esc(ep.episode_id) + '\', this)">🚀 ' + engineName + ' 자동 DM 발행</button>';
+        html += '<div id="dmStatusBox" class="dm-status-line">' + engineName + ' 연결 상태 확인 중...</div>';
+        html += '</div>';
+      }
+      html += '</div>';
+
+      // Shopping Reels Music Picks (5 Songs)
+      const musics = ep.music_picks || [];
+      if (musics.length) {
+        html += '<div class="music-box"><h3>🎵 추천 배경음악 TOP ' + musics.length + ' (바이럴 트렌드 반영)</h3><div class="music-list">';
+        musics.forEach((m, mi) => {
+          const mTitle = typeof m === 'string' ? m : (m.title || '');
+          const mNote = typeof m === 'string' ? '' : (m.note || '');
+          const mid = 'music-item-' + mi;
+          html += '<div class="music-row"><div class="music-info"><span id="' + mid + '">' + esc(mTitle) + '</span>'
+            + (mNote ? '<small>' + esc(mNote) + '</small>' : '')
+            + '</div><button class="btn-mini-copy" onclick="copyById(\'' + mid + '\', this)">곡명 복사</button></div>';
+        });
+        html += '</div></div>';
+      }
+
+      if (platforms.length) {
+        html += '<div class="ptabs">';
+        platforms.forEach((p, i) => {
+          html += '<button class="ptab ' + (i === selPt ? 'active' : '') + '" onclick="pickPt(' + i + ')">' + esc(p.name) + '</button>';
+        });
+        html += '</div>';
+
+        const pItems = platforms[selPt].items || [];
+        if (!pItems.length) {
+          html += '<div class="empty-box" style="padding:20px 14px;"><p style="margin:0;">이 플랫폼(' + esc(platforms[selPt].name) + ')용 카피는 아직 등록되지 않았습니다.</p></div>';
+        } else {
+          pItems.forEach((item, idx) => {
+            const id = 'copy-item-' + idx;
+            html += '<div class="card"><div class="card-head"><div><div class="card-title">' + esc(item.label) + '</div>';
+            if (item.note) html += '<div class="card-note">' + esc(item.note) + '</div>';
+            html += '</div><button class="btn-copy" onclick="copyById(\'' + id + '\', this)">복사</button></div>';
+            html += '<pre id="' + id + '">' + esc(item.text) + '</pre></div>';
+          });
+        }
+      }
+      app.innerHTML = html;
+      refreshDmStatus(ch.id, ep.episode_id);
+    }
+
+    const DM_API_URL = 'https://iog-dm-queue.iog-dm-translator-api.workers.dev';
+    const IS_MOBILE_UA = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent || '')
+      || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent || ''));
+    let _DM_BRIDGE_KEY_PROMISE = null;
+    async function fetchDmKeyFromBridge() {
+      if (IS_MOBILE_UA) return '';
+      if (_DM_BRIDGE_KEY_PROMISE) return _DM_BRIDGE_KEY_PROMISE;
+      _DM_BRIDGE_KEY_PROMISE = (async () => {
+        try {
+          const ctrl = new AbortController();
+          const tid = setTimeout(() => ctrl.abort(), 700);
+          const r = await fetch('http://127.0.0.1:8899/api/dm-key', { signal: ctrl.signal, cache: 'no-store' });
+          clearTimeout(tid);
+          if (!r.ok) return '';
+          const j = await r.json();
+          const k = (j && j.ok && j.key) ? String(j.key).trim() : '';
+          if (k) {
+            try { localStorage.setItem('iog_dm_api_key', k); } catch (_) {}
+          }
+          return k;
+        } catch (_) {
+          return '';
+        } finally {
+          setTimeout(() => { _DM_BRIDGE_KEY_PROMISE = null; }, 5000);
+        }
+      })();
+      return _DM_BRIDGE_KEY_PROMISE;
+    }
+
+    async function ensureDmApiKey(promptIfMissing, forceRefresh) {
+      let k = '';
+      if (!forceRefresh) {
+        try { k = (localStorage.getItem('iog_dm_api_key') || '').trim(); } catch (_) {}
+      }
+      if (!k && !IS_MOBILE_UA) {
+        k = await fetchDmKeyFromBridge();
+      }
+      if (!k && promptIfMissing) {
+        // Mobile: runs synchronously inside user tap gesture (no preceding await!) so iOS Safari never blocks prompt
+        const entered = window.prompt('🔐 IOG 허브 패스코드(예: IOG-0B4F6C42)를 입력하세요 (이 기기에 1회 저장):');
+        if (entered && entered.trim()) {
+          k = entered.trim();
+          try { localStorage.setItem('iog_dm_api_key', k); } catch (_) {}
+        }
+      }
+      return k;
+    }
+
+    async function dmApiFetch(method, payload, promptIfMissing) {
+      let key = await ensureDmApiKey(promptIfMissing, false);
+      if (promptIfMissing && !key) {
+        return new Response(JSON.stringify({ ok: false, error: '패스코드 입력이 취소되었습니다.' }), { status: 401, headers: { 'Content-Type': 'application/json' } });
+      }
+      const doReq = async (k) => {
+        const url = DM_API_URL + '?key=' + encodeURIComponent(k || '') + (method === 'GET' ? ('&t=' + Date.now()) : '');
+        const opts = method === 'GET'
+          ? { cache: 'no-store' }
+          : { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(payload || {}) };
+        return await fetch(url, opts);
+      };
+      let res = await doReq(key);
+      if (res.status === 401) {
+        // 1) Try refreshing automatically from local PC bridge (:8899)
+        const bridgeKey = await fetchDmKeyFromBridge();
+        if (bridgeKey && bridgeKey !== key) {
+          res = await doReq(bridgeKey);
+        }
+        // 2) If still 401, clear bad stored key (only prompt synchronously on desktop; mobile uses the 🔑 button)
+        if (res.status === 401) {
+          try { localStorage.removeItem('iog_dm_api_key'); } catch (_) {}
+          if (promptIfMissing && !IS_MOBILE_UA) {
+            const newKey = await ensureDmApiKey(true, true);
+            if (newKey) res = await doReq(newKey);
+          }
+        }
+      }
+      return res;
+    }
+
+    async function promptAndRefreshDmKey(chId, epId) {
+      try { localStorage.removeItem('iog_dm_api_key'); } catch (_) {}
+      const k = await ensureDmApiKey(true, true);
+      if (k) refreshDmStatus(chId, epId);
+    }
+
+    let DM_POLL_TIMER = null;
+    let CLIP_POLL_TIMER = null;
+
+    async function pollNaverClipStatus(jobId) {
+      const banner = document.getElementById('clip-link-banner');
+      if (!banner) return;
+      try {
+        const res = await dmApiFetch('GET', null, false);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const pcBadge = data.worker_online ? '🟢 PC 워커 연결됨' : '⚪ PC 워커 오프라인 (PC 켜면 자동 실행)';
+        const job = (data.jobs || []).find(j => j.id === jobId)
+          || (data.jobs || []).find(j => j.channel_id === 'naver_blog_clip');
+        banner.classList.add('show');
+        banner.classList.remove('err');
+        if (!job) {
+          banner.innerText = pcBadge + ' · 요청 확인 중...';
+          return;
+        }
+        if (job.status === 'done') {
+          banner.innerText = pcBadge + ' · ✅ ' + job.message;
+        } else if (job.status === 'failed') {
+          banner.classList.add('err');
+          banner.innerText = pcBadge + ' · ⚠️ ' + job.message;
+        } else {
+          const runTxt = job.status === 'running' ? '집 PC에서 네이버 3형제 클립↔블로그 연동 실행 중...' : '집 PC 원격 워커 대기 중 (최대 25초 내 실행)...';
+          banner.innerText = pcBadge + ' · ⏳ ' + runTxt;
+          if (CLIP_POLL_TIMER) clearTimeout(CLIP_POLL_TIMER);
+          CLIP_POLL_TIMER = setTimeout(() => { CLIP_POLL_TIMER = null; pollNaverClipStatus(job.id); }, 4000);
+        }
+      } catch (e) {
+        banner.classList.add('show', 'err');
+        banner.innerText = '⚠️ 클립 연동 상태 조회 실패: ' + e.message;
+      }
+    }
+
+    async function triggerNaverClipLink(btn) {
+      const banner = document.getElementById('clip-link-banner');
+      btn.disabled = true;
+      btn.innerText = '⏳ 전송중...';
+      try {
+        const res = await dmApiFetch('POST', {
+          action: 'enqueue',
+          channel_id: 'naver_blog_clip',
+          channel_name: '네이버 3형제 클립연동',
+          episode_id: 'clip_sync_' + Date.now(),
+          episode_title: '공개된 미연동 글 전체 클립↔블로그 연동',
+          include_feed: false
+        }, true);
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
+        showToast('🔗 네이버 클립 연동 요청 전송 완료!');
+        if (banner) {
+          banner.classList.add('show');
+          banner.classList.remove('err');
+          banner.innerText = '⏳ 집 PC 원격 워커로 연동 요청을 보냈습니다 (최대 25초 내 자동 실행)...';
+        }
+        pollNaverClipStatus(data.job && data.job.id);
+      } catch (e) {
+        alert('클립 연동 요청 실패: ' + e.message);
+      } finally {
+        setTimeout(() => { btn.disabled = false; btn.innerText = '🔗 클립연동'; }, 2000);
+      }
+    }
+
+    async function refreshDmStatus(chId, epId) {
+      if (DM_POLL_TIMER) { clearTimeout(DM_POLL_TIMER); DM_POLL_TIMER = null; }
+      const box = document.getElementById('dmStatusBox');
+      if (!box) return;
+      try {
+        const res = await dmApiFetch('GET', null, false);
+        // Abort write if user switched to another episode while fetch was in-flight
+        if (selectedSlot && selectedSlot.mode === 'ep' && (selectedSlot.chId !== chId || selectedSlot.epId !== epId)) return;
+        const liveBox = document.getElementById('dmStatusBox');
+        if (!liveBox) return;
+        if (res.status === 401) {
+          liveBox.classList.remove('ok');
+          liveBox.classList.add('err');
+          liveBox.innerHTML = '🔐 원격 DM 인증 필요 · <button style="padding:2px 8px;border:1px solid #fca5a5;border-radius:6px;background:#fff;color:#991b1b;font-weight:700;cursor:pointer;font-size:11.5px;" onclick="promptAndRefreshDmKey(\'' + escJs(chId) + '\',\'' + escJs(epId) + '\')">🔑 패스코드 입력</button>';
+          return;
+        }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        if (selectedSlot && selectedSlot.mode === 'ep' && (selectedSlot.chId !== chId || selectedSlot.epId !== epId)) return;
+        const pcBadge = data.worker_online ? '🟢 PC 자동워커 연결됨' : '⚪ PC 워커 오프라인 (PC 켜면 자동 처리)';
+        const latest = (data.jobs || []).find(j => j.channel_id === chId && j.episode_id === epId);
+        liveBox.classList.remove('ok', 'err');
+        if (latest) {
+          if (latest.status === 'done') {
+            liveBox.classList.add('ok');
+            liveBox.innerText = pcBadge + ' · ✅ ' + latest.message;
+          } else if (latest.status === 'failed') {
+            liveBox.classList.add('err');
+            liveBox.innerText = pcBadge + ' · ⚠️ ' + latest.message;
+          } else {
+            liveBox.innerText = pcBadge + ' · ⏳ ' + latest.message;
+            DM_POLL_TIMER = setTimeout(() => { DM_POLL_TIMER = null; refreshDmStatus(chId, epId); }, 4000);
+          }
+        } else {
+          liveBox.innerText = pcBadge + ' · 인스타 업로드 후 [🚀 자동 DM 지금 발행]을 누르세요.';
+        }
+      } catch (e) {
+        const liveBox = document.getElementById('dmStatusBox');
+        if (liveBox) liveBox.innerText = '⚪ 자동 DM 서버 대기 중 (' + e.message + ')';
+      }
+    }
+
+    async function triggerAutoDm(chId, epId, btn) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const st = getChecks(chId, epId);
+      const engineName = chId === '05_loden' ? 'InstantDM' : 'Zorcha';
+      const dmMeta = ep.dm_automation || {};
+      let prodNum = dmMeta.product_number ? String(dmMeta.product_number).replace(/\D/g, '') : '';
+      if (!prodNum) {
+        const tologSrc = String(dmMeta.tolog_url || ep.schedule_note || '');
+        const tm = tologSrc.match(/tolog\.kr\/[a-z0-9_-]+\/(\d+)/i);
+        if (tm) prodNum = tm[1];
+      }
+      if (!prodNum) {
+        const eidStr = String(ep.episode_id || '');
+        const titleStr = String(ep.episode_title || '');
+        const em = eidStr.match(/(?:EP|SF|LF)(\d+)/i)
+          || eidStr.match(/^\d+M_0*(\d+)/i)
+          || titleStr.match(/(?:EP|SF|LF)(\d+)/i)
+          || eidStr.match(/^(\d+)/);
+        if (em) prodNum = em[1];
+      }
+      const prodName = (dmMeta.product_name && String(dmMeta.product_name).trim())
+        || String(ep.episode_title || epId).replace(/^\d+번?\s*[—\-:]\s*/, '').trim();
+
+      const hasAny = !!(st.ig_feed || st.ig_story || st.tiktok);
+      const incFeed = hasAny ? !!st.ig_feed : true;
+      const incStory = !!st.ig_story;
+      const incTiktok = !!st.tiktok;
+
+      btn.disabled = true;
+      btn.innerText = '⏳ ' + engineName + ' 요청 전송 중...';
+      try {
+        const res = await dmApiFetch('POST', {
+          action: 'enqueue',
+          channel_id: chId,
+          channel_name: ch.name || chId,
+          episode_id: epId,
+          episode_title: ep.episode_title || epId,
+          product_number: prodNum,
+          product_name: prodName,
+          include_feed: incFeed,
+          include_story: incStory,
+          include_tiktok: incTiktok
+        }, true);
+        let data = {};
+        try { data = await res.json(); } catch (_) {}
+        if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status));
+        showToast(engineName + ' 자동 DM 발행 요청 완료!');
+        btn.innerText = '✅ 요청 전송됨';
+        setTimeout(() => { btn.disabled = false; btn.innerText = '🚀 ' + engineName + ' 자동 DM 발행'; }, 2200);
+        refreshDmStatus(chId, epId);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = '🚀 ' + engineName + ' 자동 DM 발행';
+        alert('요청 실패: ' + e.message);
+      }
+    }
+
+    function pickCh(i) {
+      selCh = i; selEp = 0; selPt = 0;
+      const ch = HUB && HUB.channels && HUB.channels[i];
+      if (ch && history.replaceState) {
+        history.replaceState(null, '', '?ch=' + encodeURIComponent(ch.id));
+      }
+      render();
+    }
+    function pickEp(i) { selEp = parseInt(i, 10); selPt = 0; render(); }
+    function pickPt(i) { selPt = i; render(); }
+
+    function chkKey(chId, epId) { return 'iog_hub_chk_' + chId + '_' + epId; }
+    function getChecks(chId, epId) {
+      try { return JSON.parse(localStorage.getItem(chkKey(chId, epId)) || '{}'); } catch (e) { return {}; }
+    }
+    function toggleCheck(chId, epId, field, val, inputEl) {
+      const st = getChecks(chId, epId);
+      st[field] = !!val;
+      try { localStorage.setItem(chkKey(chId, epId), JSON.stringify(st)); } catch (e) {}
+      if (inputEl && inputEl.closest) {
+        const lbl = inputEl.closest('.chk-pill');
+        if (lbl) lbl.classList.toggle('checked', !!val);
+        return;
+      }
+      render();
+    }
+    function copyDmOrder(chId, epId, btn) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const st = getChecks(chId, epId);
+      const posted = [];
+      if (st.ig_feed) posted.push('피드');
+      if (st.ig_story) posted.push('스토리');
+      const where = posted.length ? posted.join('+') : '피드(미체크)';
+      const tools = (ch.dm_tools || []).map(t => t.name).join(' / ') || 'Zorcha';
+      const prompt = ch.name + ' (' + (ch.handle || '') + ') ' + (ep.episode_title || epId)
+        + ' — 인스타 [' + where + '] 업로드 완료했어. ' + tools + ' 자동 DM 바로 발행해줘!';
+      const ok = () => {
+        btn.innerText = '지시 복사됨 ✓'; showToast();
+        setTimeout(() => { btn.innerText = '🤖 AI 자동 DM 발행 지시 복사'; }, 1400);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(prompt).then(ok).catch(() => fb(prompt, ok));
+      } else { fb(prompt, ok); }
+    }
+
+    function copyById(id, btn) {
+      const txt = document.getElementById(id).innerText;
+      const ok = () => {
+        btn.innerText = '복사됨 ✓'; btn.classList.add('copied'); showToast();
+        setTimeout(() => { btn.innerText = '복사'; btn.classList.remove('copied'); }, 1200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(ok).catch(() => fb(txt, ok));
+      } else { fb(txt, ok); }
+    }
+    function fb(txt, ok) {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); ok(); } finally { document.body.removeChild(ta); }
+    }
+    let TOAST_TIMER = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      if (msg) t.innerText = msg; else t.innerText = '복사 완료';
+      t.classList.add('show');
+      if (TOAST_TIMER) clearTimeout(TOAST_TIMER);
+      TOAST_TIMER = setTimeout(() => { t.classList.remove('show'); TOAST_TIMER = null; }, 1500);
+    }
+
+    function toDirectDriveUrl(url) {
+      const s = String(url || '').trim();
+      if (!s) return s;
+      const m = s.match(/(?:[?&]id=|\/file\/d\/)([a-zA-Z0-9_-]{15,})/);
+      if (m && (s.includes('drive.google.com') || s.includes('drive.usercontent.google.com'))) {
+        return 'https://drive.usercontent.google.com/download?id=' + m[1] + '&export=download&confirm=t';
+      }
+      return s;
+    }
+
+    const VIDEO_CACHE = {};
+    async function downloadAllEpisodeFiles(btn, chId, epId) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const files = (ep.videos || []).filter(v => v && v.downloadUrl);
+      if (!files.length) return;
+
+      const orig = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = orig;
+      btn.disabled = true;
+      btn.innerText = '⏳ ' + files.length + '개 일괄 다운로드 중...';
+
+      // 1) PC 브리지 서버(8899)로 Downloads 폴더에 일괄 저장 + 탐색기 자동 열기
+      if (!IS_MOBILE_UA) {
+        try {
+          const res = await fetch(YMT_BRIDGE_URL + '/api/batch-download', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ channel_id: chId, episode_id: epId, open_folder: true })
+          });
+          if (res.ok) {
+            const data = await res.json();
+            if (data && data.ok) {
+              btn.innerText = '✅ ' + data.count + '개 저장 완료! (폴더 열림)';
+              showToast(data.count + '개 파일 다운로드 폴더 저장 완료!');
+              setTimeout(() => { btn.disabled = false; btn.innerText = orig; }, 2600);
+              return;
+            }
+          }
+        } catch (_) {}
+      }
+
+      // 2) 폴백: Google Drive는 iframe 차단(X-Frame-Options)되므로 새 탭 링크로 순차 다운로드
+      for (let i = 0; i < files.length; i++) {
+        btn.innerText = '⏳ 다운로드 중 (' + (i + 1) + '/' + files.length + ')...';
+        const a = document.createElement('a');
+        a.href = toDirectDriveUrl(files[i].downloadUrl);
+        a.target = '_blank';
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        if (i < files.length - 1) {
+          await new Promise(r => setTimeout(r, 350));
+        }
+      }
+
+      btn.innerText = '✅ ' + files.length + '개 다운로드 요청 완료!';
+      showToast(files.length + '개 다운로드 시작! (팝업 차단 시 주소창 허용)');
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.innerText = orig;
+      }, 2500);
+    }
+
+    function smartDownloadVideo(e, el, url, filename) {
+      // 모바일(아이폰·아이패드·안드로이드)은 기존 브라우저 다운로드 그대로 유지
+      if (IS_MOBILE_UA) {
+        return true;
+      }
+      e.preventDefault();
+      if (el.dataset.busy === '1') return false;
+      const origText = el.dataset.orig || el.innerText;
+      el.dataset.orig = origText;
+      el.dataset.busy = '1';
+      el.innerText = '⏳ D:\\캡컷\\내보내기 확인 중...';
+
+      (async () => {
+        try {
+          // 1) 0.6초 내에 데스크탑 8899 브리지 응답 여부 확인 (노트북 등 브리지 없는 기기는 즉시 폴백)
+          const ctrl = new AbortController();
+          const timer = setTimeout(() => ctrl.abort(), 600);
+          const hRes = await fetch(YMT_BRIDGE_URL + '/api/health', { signal: ctrl.signal });
+          clearTimeout(timer);
+          if (!hRes.ok) throw new Error('no bridge');
+
+          // 2) 데스크탑 브리지 감지됨 -> D:\캡컷\내보내기 직접 저장
+          el.innerText = '⏳ D:\\캡컷\\내보내기 저장 중...';
+          const res = await fetch(YMT_BRIDGE_URL + '/api/download-video', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ url, filename, open_folder: true })
+          });
+          const data = await res.json();
+          if (res.ok && data && data.ok) {
+            el.innerText = data.already_exists
+              ? '✅ 이미 D:\\캡컷\\내보내기에 있음 (폴더 열림)'
+              : '✅ D:\\캡컷\\내보내기 저장 완료!';
+            showToast(data.already_exists
+              ? '이미 D:\\캡컷\\내보내기에 있어 폴더를 열었습니다!'
+              : 'D:\\캡컷\\내보내기\\' + filename + ' 저장 완료!');
+            setTimeout(() => { el.innerText = origText; el.dataset.busy = '0'; }, 3000);
+            return;
+          }
+          throw new Error((data && data.error) || 'bridge download failed');
+        } catch (_) {
+          // 노트북 등 브리지가 없거나 실패 시 기존 브라우저 다운로드로 자동 폴백
+          el.innerText = origText;
+          el.dataset.busy = '0';
+          window.open(url, '_blank', 'noopener');
+        }
+      })();
+      return false;
+    }
+
+    function guessMimeType(nameOrUrl) {
+      const s = String(nameOrUrl || '').toLowerCase().replace(/\s*\([^)]*\)\s*$/, '').trim();
+      if (/\.png(\?|$|\b)/.test(s)) return 'image/png';
+      if (/\.webp(\?|$|\b)/.test(s)) return 'image/webp';
+      if (/\.gif(\?|$|\b)/.test(s)) return 'image/gif';
+      if (/\.jpe?g(\?|$|\b)/.test(s)) return 'image/jpeg';
+      return 'video/mp4';
+    }
+
+    async function saveAllMediaToPhotos(btn, chId, epId) {
+      const ch = (HUB.channels || []).find(c => c.id === chId) || {};
+      const ep = (ch.episodes || []).find(e => e.episode_id === epId) || {};
+      const items = (ep.videos || []).filter(v => v && v.directUrl);
+      if (!items.length) return;
+
+      const origLabel = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = origLabel;
+      const isImgBatch = items.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test(v.directUrl || v.filename || v.name || ''));
+      const saveHint = isImgBatch ? (items.length + '개의 이미지 저장') : '사진첩 저장';
+      const isTouchMobile = IS_MOBILE_UA;
+
+      // PC(데스크탑)에서는 8899 브리지로 Downloads 폴더 일괄 저장 우선 시도
+      if (!isTouchMobile) {
+        try {
+          const ctrl = new AbortController();
+          const t = setTimeout(() => ctrl.abort(), 600);
+          const hRes = await fetch(YMT_BRIDGE_URL + '/api/health', { signal: ctrl.signal });
+          clearTimeout(t);
+          if (hRes.ok) {
+            btn.disabled = true;
+            btn.innerText = '⏳ ' + items.length + '개 일괄 저장 중...';
+            const res = await fetch(YMT_BRIDGE_URL + '/api/batch-download', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ channel_id: chId, episode_id: epId, open_folder: true })
+            });
+            if (res.ok) {
+              const data = await res.json();
+              if (data && data.ok) {
+                btn.innerText = '✅ ' + data.count + '개 저장 완료! (폴더 열림)';
+                showToast(data.count + '개 파일 다운로드 폴더 저장 완료!');
+                setTimeout(() => { btn.disabled = false; btn.innerText = origLabel; }, 2600);
+                return;
+              }
+            }
+            btn.disabled = false;
+            btn.innerText = origLabel;
+          }
+        } catch (_) {
+          btn.disabled = false;
+          btn.innerText = origLabel;
+        }
+      }
+
+      async function triggerMultiShareOrDownload(files) {
+        if (navigator.canShare && navigator.canShare({ files })) {
+          try {
+            await navigator.share({ files, title: ep.episode_title || epId });
+            btn.classList.remove('ready');
+            btn.innerText = '✅ 공유창 열림! (' + saveHint + ')';
+            setTimeout(() => { btn.innerText = origLabel; }, 2200);
+            return true;
+          } catch (err) {
+            if (err && err.name === 'AbortError') {
+              btn.classList.remove('ready');
+              btn.innerText = origLabel;
+              return true;
+            }
+            // iOS Safari: 비동기 fetch 후 제스처 만료 -> 한 번 더 탭하면 캐시에서 즉시 공유창 오픈
+            btn.classList.add('ready');
+            btn.innerText = '✅ 준비 완료! 한 번 더 눌러 [' + saveHint + ']';
+            showToast('준비 완료! 버튼을 한 번 더 누르면 사진첩에 ' + files.length + '장 바로 저장됩니다');
+            return false;
+          }
+        }
+        // 공유 미지원 브라우저(노트북 등) -> 순차 직접 다운로드
+        for (let i = 0; i < files.length; i++) {
+          const blobUrl = URL.createObjectURL(files[i]);
+          const a = document.createElement('a');
+          a.href = blobUrl;
+          a.download = files[i].name;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+          if (i < files.length - 1) await new Promise(r => setTimeout(r, 250));
+        }
+        btn.innerText = '✅ ' + files.length + '개 다운로드 완료!';
+        setTimeout(() => { btn.innerText = origLabel; }, 2200);
+        return true;
+      }
+
+      const allCached = items.every(v => !!VIDEO_CACHE[v.directUrl]);
+      if (allCached) {
+        await triggerMultiShareOrDownload(items.map(v => VIDEO_CACHE[v.directUrl]));
+        return;
+      }
+
+      btn.disabled = true;
+      try {
+        const files = [];
+        for (let i = 0; i < items.length; i++) {
+          const v = items[i];
+          if (VIDEO_CACHE[v.directUrl]) {
+            files.push(VIDEO_CACHE[v.directUrl]);
+            continue;
+          }
+          btn.innerText = '⏳ 불러오는 중 (' + (i + 1) + '/' + items.length + ')...';
+          const res = await fetch(v.directUrl);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const rawBlob = await res.blob();
+          const mime = guessMimeType(v.directUrl || v.filename);
+          const fname = (v.filename || v.name || ('slide_' + String(i + 1).padStart(2, '0') + '.jpg')).replace(/\s*\(.*?\)\s*$/, '').trim();
+          const file = new File([rawBlob], fname, { type: mime });
+          VIDEO_CACHE[v.directUrl] = file;
+          files.push(file);
+        }
+        btn.disabled = false;
+        await triggerMultiShareOrDownload(files);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = origLabel;
+        alert('파일 불러오기 실패: ' + e.message);
+      }
+    }
+
+    async function saveVideoToPhotos(btn, url, filename) {
+      const origLabel = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = origLabel;
+      const mime = guessMimeType(url || filename);
+      const isImg = mime.startsWith('image/');
+      const saveHint = isImg ? '이미지 저장' : '비디오 저장';
+
+      async function triggerShareOrDownload(file) {
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          try {
+            await navigator.share({ files: [file], title: filename });
+            btn.classList.remove('ready');
+            btn.innerText = '✅ 공유창 열림! (' + saveHint + ')';
+            setTimeout(() => { btn.innerText = origLabel; }, 2200);
+            return true;
+          } catch (err) {
+            if (err && err.name === 'AbortError') {
+              btn.classList.remove('ready');
+              btn.innerText = origLabel;
+              return true;
+            }
+            // iOS Safari user gesture expired after async fetch -> 1 more tap opens share sheet immediately
+            btn.classList.add('ready');
+            btn.innerText = '✅ 준비 완료! 눌러서 [' + saveHint + ']';
+            showToast('준비 완료! 버튼을 한 번 더 눌러주세요');
+            return false;
+          }
+        }
+        // Desktop or browser without file share -> direct download
+        const blobUrl = URL.createObjectURL(file);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+        btn.innerText = '✅ 다운로드 시작됨';
+        setTimeout(() => { btn.innerText = origLabel; }, 2000);
+        return true;
+      }
+
+      if (VIDEO_CACHE[url]) {
+        await triggerShareOrDownload(VIDEO_CACHE[url]);
+        return;
+      }
+
+      btn.disabled = true;
+      btn.innerText = isImg ? '⏳ 이미지 불러오는 중...' : '⏳ 영상 불러오는 중...';
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const total = parseInt(res.headers.get('content-length') || '0', 10);
+        let blob;
+        if (total && res.body && res.body.getReader) {
+          const reader = res.body.getReader();
+          const chunks = [];
+          let loaded = 0;
+          while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            chunks.push(value);
+            loaded += value.length;
+            const pct = Math.min(99, Math.round((loaded / total) * 100));
+            btn.innerText = '⏳ 불러오는 중 ' + pct + '%';
+          }
+          blob = new Blob(chunks, { type: mime });
+        } else {
+          blob = await res.blob();
+        }
+        const file = new File([blob], filename, { type: mime });
+        VIDEO_CACHE[url] = file;
+        btn.disabled = false;
+        await triggerShareOrDownload(file);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = origLabel;
+        alert('불러오기 실패: ' + e.message);
+      }
+    }
+    function esc(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    function escJs(s) {
+      return esc(String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\r?\n/g, ' '));
+    }
+    function fmt12hKr(h, min) {
+      h = ((h % 24) + 24) % 24;
+      let period, h12;
+      if (h === 0) { period = '오전'; h12 = 12; }
+      else if (h < 12) { period = '오전'; h12 = h; }
+      else if (h === 12) { period = '오후'; h12 = 12; }
+      else { period = '오후'; h12 = h - 12; }
+      return period + ' ' + h12 + '시' + (min > 0 ? ' ' + min + '분' : '');
+    }
+
+    function relDateLabel(dt) {
+      const dows = ['일', '월', '화', '수', '목', '금', '토'];
+      const now = new Date();
+      const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+      const dayMid = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate()).getTime();
+      const diff = Math.round((dayMid - todayMid) / 86400000);
+      const rel = diff === 0 ? '오늘 ' : diff === 1 ? '내일 ' : diff === 2 ? '모레 ' : diff === -1 ? '어제 ' : '';
+      return rel + (dt.getMonth() + 1) + '/' + dt.getDate() + '(' + dows[dt.getDay()] + ')';
+    }
+
+    // Convert KST "YYYY-MM-DD HH:MM" timestamp -> Pattaya (UTC+7, -2h)
+    function formatPattayaTimestamp(str) {
+      const m = String(str || '').match(/(20\d{2})-(\d{1,2})-(\d{1,2})\s+(\d{1,2}):(\d{2})/);
+      if (!m) return formatKoreanTime(str);
+      const dt = new Date(parseInt(m[1], 10), parseInt(m[2], 10) - 1, parseInt(m[3], 10), parseInt(m[4], 10) - 2, parseInt(m[5], 10));
+      return relDateLabel(dt) + ' ' + fmt12hKr(dt.getHours(), dt.getMinutes()) + ' (파타야)';
+    }
+
+    // Format schedule notes into Pattaya time (KST -> -2h + "(파타야)")
+    function formatKoreanTime(str) {
+      let out = String(str || '');
+      const hasExplicitPattaya = /파타야\s*\d{1,2}:\d{2}/.test(out);
+      out = out.replace(/(?:어제\s+|오늘\s+|내일\s+|모레\s+)?(20\d{2})-(\d{1,2})-(\d{1,2})(?:\s*\([월화수목금토일]\))?/g, (m, y, mo, da) => {
+        const dt = new Date(parseInt(y, 10), parseInt(mo, 10) - 1, parseInt(da, 10));
+        return relDateLabel(dt);
+      });
+      if (hasExplicitPattaya) {
+        out = out.replace(/\s*\(?\s*\/?\s*KST\s*\d{1,2}:\d{2}(?:\s*~\s*\d{1,2}:\d{2})?\s*\)?/gi, '');
+        out = out.replace(/파타야\s*(\d{1,2}):(\d{2})(?:\s*~\s*(\d{1,2}):(\d{2}))?/g, (m, h1, m1, h2, m2) => {
+          const s1 = fmt12hKr(parseInt(h1, 10), parseInt(m1, 10));
+          if (h2 !== undefined) {
+            const s2 = fmt12hKr(parseInt(h2, 10), parseInt(m2, 10));
+            return s1 + '~' + s2 + ' (파타야)';
+          }
+          return s1 + ' (파타야)';
+        });
+        return out;
+      }
+      out = out.replace(/(?<!오전\s|오후\s)(\b\d{1,2}):(\d{2})\s*(?:\(?KST\)?|\(한국\/일본 동일\)|한국시간)?/gi, (m, hh, mm) => {
+        const h = parseInt(hh, 10), min = parseInt(mm, 10);
+        if (isNaN(h) || h > 24 || isNaN(min) || min > 59) return m;
+        return fmt12hKr(h - 2, min) + ' (파타야)';
+      });
+      out = out.replace(/(오전|오후)\s*(\d{1,2})시(?:\s*(\d{1,2})분)?(?!\s*\(파타야\))(?:\s*(?:\(?KST\)?|\(한국\/일본 동일\)|한국시간))?/gi, (m, ap, hh, mm) => {
+        let h = parseInt(hh, 10);
+        const min = parseInt(mm || '0', 10);
+        if (ap === '오후' && h < 12) h += 12;
+        if (ap === '오전' && h === 12) h = 0;
+        return fmt12hKr(h - 2, min) + ' (파타야)';
+      });
+      return out;
+    }
+
+    function formatScheduleHtml(str) {
+      const formatted = esc(formatKoreanTime(str));
+      return formatted.replace(/(오늘|내일|모레|어제)\s+(\d{1,2}\/\d{1,2}\([월화수목금토일]\))/g, (m, rel, d) => {
+        const bg = rel === '오늘' ? '#dc2626' : rel === '내일' ? '#2563eb' : '#475569';
+        return '<span style="display:inline-block;background:' + bg + ';color:#fff;padding:1px 6px;border-radius:5px;font-weight:800;margin-right:4px;">' + rel + '</span><strong>' + d + '</strong>';
+      });
+    }
+
+    function epDisplayName(e) {
+      const v0 = (e && e.videos && e.videos[0]) ? e.videos[0] : null;
+      const fname = v0 ? String(v0.name || v0.filename || '').trim() : '';
+      return fname || String((e && (e.episode_title || e.episode_id)) || '');
+    }
+
+    function buildZackHtml(ep) {
+      if (!ep || ep.publish_status === 'published' || ep.publish_status === 'scheduled' || !ep.zack_rec) return '';
+      const z = ep.zack_rec;
+      const dtHtml = z.date_label ? formatScheduleHtml(z.date_label) : '';
+      const tmHtml = z.time_pattaya ? ' <strong>' + esc(z.time_pattaya) + '</strong>' : '';
+      const head = z.headline ? ' · ' + esc(z.headline) : '';
+      const rsn = z.reason ? '<div style="font-size:12px;color:#475569;margin-top:2px;">└ ' + esc(z.reason) + '</div>' : '';
+      const isDaily = z.mode === 'daily_shorts' || /1일\s*1쇼츠/.test(String(z.headline || ''));
+      const tagLabel = isDaily ? ('1일 1쇼츠 #' + esc(z.rank || 1)) : ('ZACK #' + esc(z.rank || 1));
+      const tagStyle = (isDaily && z.emoji === '🔥') ? ' style="background:#d97706"' : (isDaily ? ' style="background:#2563eb"' : '');
+      return '<div class="zack-line"><span class="z-tag"' + tagStyle + '>' + tagLabel + '</span>' + esc(z.emoji || '📅') + ' 추천일: ' + dtHtml + tmHtml + head + rsn + '</div>';
+    }
+
+    function buildHubNextHtml(eps, curIdx) {
+      if (!eps || !eps.length) return '';
+      const others = eps.map((e, idx) => ({ e, idx })).filter(x => x.idx !== curIdx);
+      const isDone = (e) => e.publish_status === 'published' || e.publish_status === 'scheduled' || /(발행\s*완료|예약\s*완료)/.test(String(e.schedule_note || ''));
+      const pending = others.filter(x => !isDone(x.e)).reverse();
+      if (pending.length > 0) {
+        const pills = pending.map(x => {
+          const raw = epDisplayName(x.e);
+          const shortTitle = raw.length > 34 ? raw.slice(0, 34) + '…' : raw;
+          return '<button type="button" class="hub-next-pill" onclick="pickEp(' + x.idx + ')">' + esc(shortTitle) + '</button>';
+        }).join('');
+        return '<span>📦 <strong>허브 다음편 ' + pending.length + '편 대기 중</strong> (전체 ' + eps.length + '편):</span>' + pills;
+      }
+      if (others.length > 0) {
+        return '<span>📦 <strong>허브 대기 다음편 없음</strong> (총 ' + eps.length + '편 등록 · 모두 예약/발행 완료)</span>';
+      }
+      return '<span>📦 <strong>허브 대기 다음편 없음</strong> (현재 이 채널 허브 총 ' + eps.length + '편 등록)</span>';
+    }
+
+    const YMT_BRIDGE_URL = 'http://127.0.0.1:8899';
+    const ICON_YT = '<svg viewBox="0 0 24 24" fill="none"><rect width="24" height="17" y="3.5" rx="4.5" fill="#FF0000"/><path d="M10 8.5L15.8 12L10 15.5V8.5Z" fill="#FFF"/></svg>';
+    const ICON_META = '<svg viewBox="0 0 24 24" fill="none"><path d="M5.5 16.5C3.5 16.5 2.5 14.8 2.5 12.5C2.5 9.2 4.4 6.5 6.8 6.5C8.5 6.5 9.9 7.8 11.4 10.2L12 11.2L12.6 10.2C14.1 7.8 15.5 6.5 17.2 6.5C19.6 6.5 21.5 9.2 21.5 12.5C21.5 14.8 20.5 16.5 18.5 16.5C16.8 16.5 15.6 15.3 14.2 13L12 9.4L9.8 13C8.4 15.3 7.2 16.5 5.5 16.5Z" stroke="#0081FB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const ICON_TT = '<svg viewBox="0 0 24 24" fill="none"><path d="M16.5 3C16.8 5.2 18.2 6.8 20.5 7.1V10.1C18.9 10 17.6 9.5 16.5 8.7V14.8C16.5 18.2 13.8 21 10.3 21C6.9 21 4.2 18.3 4.2 14.8C4.2 11.3 6.9 8.6 10.3 8.6C10.7 8.6 11.1 8.6 11.5 8.7V11.8C11.1 11.7 10.7 11.6 10.3 11.6C8.6 11.6 7.3 13 7.3 14.8C7.3 16.5 8.6 17.9 10.3 17.9C12.2 17.9 13.4 16.6 13.4 14.5V3H16.5Z" fill="#0F172A"/></svg>';
+    const YMT_CHANNELS = {
+      '01_realism': { label: '🚀 전체 열기', platforms: ['youtube', 'meta_business', 'tiktok'] },
+      '06_beastmode': { label: '🚀 전체 열기', platforms: ['youtube', 'meta_business', 'tiktok'] },
+      '02_kimdaehan': { label: '🚀 전체 열기', platforms: ['youtube', 'meta_business', 'tiktok'] },
+      '04_why_engineers': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] },
+      '08_armor_cutaway': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] },
+      '09_body3d': { label: '🚀 유튜브 열기', platforms: ['youtube'] },
+      '10_bricklab': { label: '🚀 유튜브 열기', platforms: ['youtube'] },
+      '03_danmen_jp': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] }
+    };
+
+    async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms, schedOverride) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 PC 전용 기능입니다 (집 PC에서 실행하세요)');
+        return;
+      }
+      const origHtml = btn.dataset.origHtml || btn.innerHTML;
+      btn.dataset.origHtml = origHtml;
+      btn.disabled = true;
+      btn.innerText = '⏳ 여는 중...';
+      try {
+        const payload = {
+          channel_id: chId,
+          episode_id: epId,
+          video_filename: videoFilename || ''
+        };
+        if (Array.isArray(onlyPlatforms) && onlyPlatforms.length) {
+          payload.platforms = onlyPlatforms;
+        }
+        if (schedOverride) {
+          payload.schedule_override = schedOverride;
+        }
+        const res = await fetch(YMT_BRIDGE_URL + '/api/launch-upload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          throw new Error((data && data.error) || ('HTTP ' + res.status));
+        }
+        const bName = data.browser === 'ego' ? 'EGO' : 'Chrome';
+        const vidNote = data.video_found ? (' · 영상 ' + data.size_mb + 'MB 장전') : ' · 로컬 영상 없음';
+        const profWarn = data.profile_ready ? '' : ' ⚠️프로필 미로그인';
+        btn.innerText = '✅ 열림!';
+        showToast(bName + ' [' + data.profile_dir + '] 실행 완료' + vidNote + profWarn);
+        setTimeout(() => { btn.disabled = false; btn.innerHTML = origHtml; }, 2600);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerHTML = origHtml;
+        alert('PC 로컬 업로드 브리지(8899)에 연결할 수 없습니다.\n바탕화면의 IOG_업로드브리지_켜기.vbs를 1회 실행해 주세요.\n(' + e.message + ')');
+      }
+    }
+
+    async function extractThumbTop1(btn, chId, epId, videoFilename) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 PC 전용 기능입니다 (집 PC에서 실행하세요)');
+        return;
+      }
+      const origHtml = btn.dataset.origHtml || btn.innerHTML;
+      btn.dataset.origHtml = origHtml;
+      btn.disabled = true;
+      btn.innerText = '⏳ 1·2·3순위 사진 추출 중...';
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/extract-thumb', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            channel_id: chId,
+            episode_id: epId,
+            video_filename: videoFilename || '',
+            open_folder: false
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || ('HTTP ' + res.status));
+        const thumbs = data.thumbs || [];
+        const grid = document.getElementById('thumbPreviewGrid');
+        if (grid && thumbs.length) {
+          grid.style.display = 'grid';
+          grid.innerHTML = thumbs.map(t =>
+            '<div class="thumb-card">'
+            + '<a href="' + esc(t.url) + '" target="_blank" style="padding:0;background:none;display:block;"><img src="' + esc(t.url) + '" alt="thumb"></a>'
+            + '<div class="t-cap">' + t.rank + '순위 (' + t.seconds + '초)</div>'
+            + '<a href="' + esc(t.url) + '" download="' + esc(t.filename) + '">⬇ 사진 저장</a>'
+            + '</div>'
+          ).join('');
+        }
+        btn.innerText = '✅ ' + thumbs.length + '장 다운로드 폴더 저장 완료!';
+        showToast('1·2·3순위 썸네일 ' + thumbs.length + '장 저장 완료 (다운로드 폴더)');
+        setTimeout(() => { btn.disabled = false; btn.innerHTML = origHtml; }, 3200);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerHTML = origHtml;
+        alert('썸네일 추출 실패: ' + e.message + '\n(바탕화면 IOG_업로드브리지_켜기.vbs 실행 여부를 확인해 주세요)');
+      }
+    }
+
+    function getKstYmdList(daysCount) {
+      const nowKst = new Date(Date.now() + 9 * 3600 * 1000);
+      const y0 = nowKst.getUTCFullYear(), m0 = nowKst.getUTCMonth(), d0 = nowKst.getUTCDate();
+      const dowKr = ['일', '월', '화', '수', '목', '금', '토'];
+      const list = [];
+      for (let i = 0; i < daysCount; i++) {
+        const dt = new Date(Date.UTC(y0, m0, d0 + i));
+        const y = dt.getUTCFullYear();
+        const m = String(dt.getUTCMonth() + 1).padStart(2, '0');
+        const d = String(dt.getUTCDate()).padStart(2, '0');
+        list.push({
+          ymd: `${y}-${m}-${d}`,
+          label: `${m}/${d} (${dowKr[dt.getUTCDay()]})`,
+          isToday: i === 0
+        });
+      }
+      return list;
+    }
+
+    function epNumOrder(ep) {
+      const s = String(ep.episode_id || '') + ' ' + String(ep.episode_title || '');
+      const m = s.match(/(?:EP|SF|LF|BM_|2M_|_0?|^0?)(\d{1,3})(?=\D|$)/i) || s.match(/(\d{1,3})\s*(?:호|번)/);
+      return m ? parseInt(m[1], 10) : 9999;
+    }
+
+    function loadSchedChecks() {
+      try { return JSON.parse(localStorage.getItem(SCHED_CHECK_KEY) || '{}'); } catch { return {}; }
+    }
+
+    function toggleSchedCheck(key) {
+      const map = loadSchedChecks();
+      map[key] = !map[key];
+      try { localStorage.setItem(SCHED_CHECK_KEY, JSON.stringify(map)); } catch {}
+      render();
+    }
+
+    function loadCapcutPlans() {
+      try { return JSON.parse(localStorage.getItem(CAPCUT_PLAN_KEY) || '{}'); } catch { return {}; }
+    }
+
+    function saveCapcutPlans(map) {
+      try { localStorage.setItem(CAPCUT_PLAN_KEY, JSON.stringify(map)); } catch {}
+    }
+
+    async function openCapcutApp(projName, btn) {
+      if (IS_MOBILE_UA) {
+        showToast(projName ? ('🎬 캡컷 프로젝트: ' + projName + ' (PC에서 열기)') : '📱 캡컷 열기는 PC 전용입니다');
+        return;
+      }
+      const orig = btn ? (btn.dataset.orig || btn.innerHTML) : '';
+      if (btn) {
+        btn.dataset.orig = orig;
+        btn.disabled = true;
+        btn.innerText = '⏳ 캡컷 실행 중...';
+      }
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/open-capcut', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ project: projName || '' })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || 'CapCut 실행 실패');
+        let toastMsg = '🎬 CapCut 실행 완료!';
+        if (projName && data.bumped) {
+          toastMsg = '🎬 CapCut 실행됨 — [' + projName + '] 1번 맨 앞으로 정렬 완료!';
+        } else if (projName && data.already_running) {
+          toastMsg = '🎬 CapCut 창 앞으로 띄움 (이미 실행 중 — [' + projName + '] 선택 / 닫았다 열면 1번 정렬)';
+        } else if (projName) {
+          toastMsg = '🎬 CapCut 실행됨: ' + projName;
+        }
+        showToast(toastMsg);
+        if (btn) {
+          btn.innerText = data.bumped ? '✅ 1번 정렬·열림!' : '✅ 캡컷 열림!';
+          setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 2600);
+        }
+      } catch (e) {
+        if (btn) { btn.disabled = false; btn.innerHTML = orig; }
+        alert('PC 로컬 브리지(8899)에 연결할 수 없습니다.\n(' + e.message + ')');
+      }
+    }
+
+    async function fetchCapcutDrafts() {
+      if (CAPCUT_DRAFTS !== null) return;
+      if (IS_MOBILE_UA) { CAPCUT_DRAFTS = []; return; }
+      try {
+        const ctrl = new AbortController();
+        const t = setTimeout(() => ctrl.abort(), 1500);
+        const res = await fetch(YMT_BRIDGE_URL + '/api/capcut-drafts', { signal: ctrl.signal });
+        clearTimeout(t);
+        if (res.ok) {
+          const j = await res.json();
+          CAPCUT_DRAFTS = (j && j.drafts) || [];
+          render();
+          return;
+        }
+      } catch {}
+      CAPCUT_DRAFTS = [];
+    }
+
+    function toggleCapcutPlan(chId, rowKey, dayYmd, dayLabel, time, checked) {
+      const map = loadCapcutPlans();
+      const key = rowKey + '::' + dayYmd;
+      if (checked) {
+        map[key] = true;
+        saveCapcutPlans(map);
+        selectedSlot = { mode: 'capcut', chId, rowKey, dayYmd, dayLabel, time };
+        fetchCapcutDrafts();
+        openCapcutApp('');
+      } else {
+        delete map[key];
+        saveCapcutPlans(map);
+        if (selectedSlot && selectedSlot.mode === 'capcut' && selectedSlot.rowKey === rowKey && selectedSlot.dayYmd === dayYmd) {
+          selectedSlot = null;
+        }
+      }
+      render();
+    }
+
+    function selectCapcutCell(chId, rowKey, dayYmd, dayLabel, time) {
+      selectedSlot = { mode: 'capcut', chId, rowKey, dayYmd, dayLabel, time };
+      fetchCapcutDrafts();
+      openCapcutApp('');
+      render();
+      scrollToDock();
+    }
+
+    function selectEpSlot(chId, epId, dayYmd, dayLabel, time) {
+      selectedSlot = { mode: 'ep', chId, epId, dayYmd: dayYmd || '', dayLabel: dayLabel || '', time: time || '' };
+      render();
+      scrollToDock();
+    }
+
+    function selectCtSlot(chId, videoId, dayYmd, dayLabel, time) {
+      const ch = (HUB && HUB.channels || []).find(c => c.id === chId);
+      const ctItem = ch && (ch.ct_schedule || []).find(x => x.video_id === videoId);
+      selectedSlot = { mode: 'ct', chId, videoId, ctItem: ctItem || null, dayYmd: dayYmd || '', dayLabel: dayLabel || '', time: time || '' };
+      render();
+      scrollToDock();
+    }
+
+    function pickArchiveEp(val) {
+      if (!val) return;
+      const [chId, epId] = val.split('::');
+      if (chId && epId) {
+        selectEpSlot(chId, epId, '', '', '');
+      }
+    }
+
+    function scrollToDock() {
+      setTimeout(() => {
+        const dock = document.getElementById('actionDock');
+        if (dock) dock.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 60);
+    }
+
+    function resetSchedChecks() {
+      try {
+        localStorage.removeItem(SCHED_CHECK_KEY);
+        localStorage.removeItem(CAPCUT_PLAN_KEY);
+      } catch {}
+      render();
+    }
+
+    function kstHmToPattayaKr(hhmm) {
+      const m = String(hhmm || '').match(/(\d{1,2}):(\d{2})/);
+      if (!m) return hhmm || '';
+      return fmt12hKr(parseInt(m[1], 10) - 2, parseInt(m[2], 10)) + ' (파타야)';
+    }
+
+    function isLongformEp(ep) {
+      if (!ep) return false;
+      if (ep.track === 'longform' || ep.is_short === false) return true;
+      if (ep.track === 'shorts' || ep.is_short === true) return false;
+      const s = String(ep.episode_id || '') + ' ' + String(ep.episode_title || '');
+      return /(?:^|[\s_\[])LF\d+/i.test(s) || /롱폼/.test(s);
+    }
+
+    function buildScheduleMatrix() {
+      const days = getKstYmdList(7);
+      const capcutPlans = loadCapcutPlans();
+      const rows = [];
+      const fills = [];
+      let keepCount = 0;
+      let pubCount = 0;
+      let todayFillCount = 0;
+      let capcutCount = 0;
+
+      SCHED_ROWS.forEach(spec => {
+        const ch = (HUB && HUB.channels || []).find(c => c.id === spec.id);
+        if (!ch) return;
+
+        const allEps = (ch.episodes || []).filter(e => {
+          if (spec.track === 'longform') return isLongformEp(e);
+          if (spec.track === 'shorts') return !isLongformEp(e);
+          return true;
+        });
+
+        const byDate = {};
+        const seenVidIds = new Set();
+        const readyQueue = [];
+
+        allEps.forEach(e => {
+          const st = e.publish_status || 'ready';
+          let ymd = String(e.published_at || '').slice(0, 10);
+          if ((st === 'scheduled' || st === 'published') && ymd.length !== 10) {
+            const snM = String(e.schedule_note || '').match(/(20\d{2}-\d{2}-\d{2})/);
+            const upd = String(e.updated_at || '').slice(0, 10);
+            ymd = (upd.length === 10 ? upd : (snM ? snM[1] : ''));
+          }
+          if ((st === 'scheduled' || st === 'published') && ymd.length === 10) {
+            if (!byDate[ymd]) byDate[ymd] = [];
+            byDate[ymd].push({ kind: 'ep', status: st, ep: e, isLong: isLongformEp(e), timeStr: kstHmToPattayaKr(String(e.published_at || '').slice(11, 16)) });
+            if (e.yt_video_id) seenVidIds.add(e.yt_video_id);
+          } else if (st === 'ready' || st === 'unlisted') {
+            readyQueue.push(e);
+          }
+        });
+
+        // Merge Control Tower published/scheduled videos not already matched in Hub episodes
+        (ch.ct_schedule || []).forEach(v => {
+          if (v.video_id && seenVidIds.has(v.video_id)) return;
+          const isLong = (v.track === 'longform' || v.is_short === false);
+          if (spec.track === 'longform' && !isLong) return;
+          if (spec.track === 'shorts' && isLong) return;
+          const ymd = String(v.published_at || '').slice(0, 10);
+          if (ymd.length !== 10) return;
+          // Deduplicate when Hub episode already covers this date + track
+          const alreadyHasEp = (byDate[ymd] || []).some(x => x.kind === 'ep' && x.isLong === isLong);
+          if (alreadyHasEp) return;
+          if (!byDate[ymd]) byDate[ymd] = [];
+          byDate[ymd].push({ kind: 'ct', status: v.status || 'published', ct: v, isLong, timeStr: kstHmToPattayaKr(String(v.published_at || '').slice(11, 16)) });
+        });
+
+        readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
+
+        // Real CapCut projects built by staff (not yet exported/uploaded to Hub)
+        const capcutQueue = (ch.capcut_queue || []).filter(cd => {
+          if (spec.track === 'longform') return cd.track === 'longform';
+          if (spec.track === 'shorts') return cd.track !== 'longform';
+          return true;
+        });
+
+        let qIdx = 0;
+        let ccIdx = 0;
+        const perDay = spec.perDay || 1;
+        const slotLabels = spec.slots || [];
+        const cells = days.map(day => {
+          const existingList = byDate[day.ymd] || [];
+          if (perDay > 1) {
+            // Multi-post-per-day channel (e.g. Loden 3/day): stack existing + fills + capcut up to perDay
+            const stack = [];
+            existingList.forEach(x => {
+              if (x.status === 'published') pubCount++;
+              else keepCount++;
+              stack.push({ type: 'existing_one', item: x });
+            });
+            while (stack.length < perDay && qIdx < readyQueue.length) {
+              const nextEp = readyQueue[qIdx++];
+              const slotIdx = stack.length;
+              const slotTm = (slotLabels[slotIdx] ? (slotLabels[slotIdx] + ' (파타야)') : spec.time);
+              const checkKey = ch.id + '::' + nextEp.episode_id + '::' + day.ymd;
+              const fillItem = {
+                type: 'fill',
+                day,
+                ch,
+                spec,
+                slotIdx,
+                time: slotTm,
+                ep: nextEp,
+                isLong: isLongformEp(nextEp),
+                checkKey
+              };
+              fills.push(fillItem);
+              if (day.isToday) todayFillCount++;
+              stack.push(fillItem);
+            }
+            while (stack.length < perDay && ccIdx < capcutQueue.length) {
+              const draft = capcutQueue[ccIdx++];
+              capcutCount++;
+              stack.push({ type: 'capcut', day, draft, isLong: draft.track === 'longform' });
+            }
+            return { type: 'multi', day, perDay, slotLabels, stack };
+          }
+
+          if (existingList.length) {
+            existingList.forEach(x => {
+              if (x.status === 'published') pubCount++;
+              else keepCount++;
+            });
+            return { type: 'existing', day, items: existingList };
+          }
+          if (qIdx < readyQueue.length) {
+            const nextEp = readyQueue[qIdx++];
+            const checkKey = ch.id + '::' + nextEp.episode_id + '::' + day.ymd;
+            const item = {
+              type: 'fill',
+              day,
+              ch,
+              spec,
+              time: spec.time,
+              ep: nextEp,
+              isLong: isLongformEp(nextEp),
+              checkKey
+            };
+            fills.push(item);
+            if (day.isToday) todayFillCount++;
+            return item;
+          }
+          if (ccIdx < capcutQueue.length) {
+            const draft = capcutQueue[ccIdx++];
+            capcutCount++;
+            return {
+              type: 'capcut',
+              day,
+              draft,
+              isLong: draft.track === 'longform'
+            };
+          }
+          return { type: 'plan', day };
+        });
+
+        rows.push({ ch, spec, time: spec.time, cells });
+      });
+
+      return { days, rows, fills, keepCount, pubCount, todayFillCount, capcutCount };
+    }
+
+    function updatePageNavUI() {
+      const wrap = document.getElementById('mainWrap');
+      const t1 = document.getElementById('ptab-1');
+      const t2 = document.getElementById('ptab-2');
+      const t3 = document.getElementById('ptab-3');
+      const t4 = document.getElementById('ptab-4');
+      const badge = document.getElementById('ptab1-badge');
+      const missBadge = document.getElementById('ptab4-badge');
+      if (wrap) {
+        wrap.classList.toggle('wide', activePage === 1 || activePage === 4);
+        wrap.classList.toggle('wider', activePage === 2 || activePage === 3);
+      }
+      if (t1) t1.classList.toggle('active', activePage === 1);
+      if (t2) t2.classList.toggle('active', activePage === 2);
+      if (t3) t3.classList.toggle('active', activePage === 3);
+      if (t4) t4.classList.toggle('active', activePage === 4);
+      if (badge && HUB) {
+        const m = buildScheduleMatrix();
+        if (m.fills.length > 0) {
+          badge.style.display = 'inline-block';
+          badge.textContent = m.todayFillCount > 0 ? ('오늘 ' + m.todayFillCount + ' · 빈칸 ' + m.fills.length) : ('빈칸 ' + m.fills.length);
+        } else {
+          badge.style.display = 'none';
+        }
+      }
+      if (missBadge && HUB) {
+        const cnt = countEffectiveMissing();
+        missBadge.style.display = 'inline-block';
+        if (cnt > 0) {
+          missBadge.className = 'p-badge miss-warn';
+          missBadge.textContent = cnt + '건';
+        } else {
+          missBadge.className = 'p-badge miss-ok';
+          missBadge.textContent = '0건 ✓';
+        }
+      }
+    }
+
+    function setPage(p) {
+      activePage = p === 2 ? 2 : (p === 3 ? 3 : (p === 4 ? 4 : (p === 5 ? 5 : 1)));
+      try {
+        const u = new URL(window.location.href);
+        if (activePage === 2) u.searchParams.set('page', '2');
+        else if (activePage === 3) u.searchParams.set('page', '3');
+        else if (activePage === 4) u.searchParams.set('page', 'missing');
+        else if (activePage === 5) u.searchParams.set('page', 'promo');
+        else u.searchParams.delete('page');
+        window.history.replaceState({}, '', u.toString());
+      } catch {}
+      render();
+    }
+
+    let PROMO_CACHE = { items: [], jobs: {}, loaded: false };
+    let PROMO_PREVIEW_ID = null;
+
+    async function fetchPromoQueue(silent) {
+      try {
+        const r = await fetch('http://127.0.0.1:8899/api/promo/list', { cache: 'no-store' });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const j = await r.json();
+        if (j && j.ok) {
+          PROMO_CACHE = { items: j.items || [], jobs: j.jobs || {}, loaded: true };
+          const waitCnt = PROMO_CACHE.items.filter(x => !(x.loden_promotion && x.loden_promotion.status === 'PROMOTED')).length;
+          const b = document.getElementById('promoWaitBadgeBtn');
+          if (b) b.textContent = '🚀 승격 대기 (' + waitCnt + ')';
+          if (!silent && activePage === 5) renderPromoPageUI();
+          // Keep polling if any promotion job is running
+          const anyRunning = Object.values(PROMO_CACHE.jobs || {}).some(st => st && st.state === 'running');
+          if (anyRunning && activePage === 5) {
+            setTimeout(() => fetchPromoQueue(false), 3000);
+          }
+          return true;
+        }
+      } catch (e) {
+        if (!silent && activePage === 5) {
+          const app = document.getElementById('app');
+          app.innerHTML = '<div style="padding:28px;max-width:720px;margin:24px auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;">'
+            + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">'
+            + '<h2 style="margin:0;font-size:18px;">🚀 로덴 승격 대기함</h2>'
+            + '<button class="sched-fbtn" onclick="setPage(1)">← 캘린더로 돌아가기</button></div>'
+            + '<p style="color:#b45309;font-size:13px;">로컬 브릿지 서버(:8899)에 연결할 수 없습니다. 데스크탑 PC에서 열어주시거나 브릿지 서버를 확인해 주세요.</p></div>';
+        }
+      }
+      return false;
+    }
+
+    function renderPromoPage() {
+      const app = document.getElementById('app');
+      app.innerHTML = '<div class="loading">🚀 승격 대기 목록 불러오는 중...</div>';
+      fetchPromoQueue(false);
+    }
+
+    function previewPromoVideo(epId) {
+      PROMO_PREVIEW_ID = (PROMO_PREVIEW_ID === epId) ? null : epId;
+      renderPromoPageUI();
+    }
+
+    async function triggerPromoteToLoden(epId) {
+      if (!confirm('이 영상을 로덴스튜디오 다음 번호(EP###)로 승격하고\n썸네일·구글 드라이브·업로드 허브까지 자동 배포할까요?')) return;
+      try {
+        const r = await fetch('http://127.0.0.1:8899/api/promo/promote', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ep_id: epId })
+        });
+        const j = await r.json();
+        if (!j.ok) { alert('승격 실행 실패: ' + (j.error || '오류')); return; }
+        fetchPromoQueue(false);
+      } catch (e) {
+        alert('브릿지 서버(:8899) 연결 실패: ' + e.message);
+      }
+    }
+
+    function renderPromoPageUI() {
+      const app = document.getElementById('app');
+      const items = PROMO_CACHE.items || [];
+      const jobs = PROMO_CACHE.jobs || {};
+      const waitCount = items.filter(x => !(x.loden_promotion && x.loden_promotion.status === 'PROMOTED')).length;
+
+      let html = '<div style="max-width:1280px;margin:0 auto;padding:16px 20px 80px;">'
+        + '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:16px 20px;margin-bottom:18px;">'
+        + '<div>'
+        + '<div style="font-size:18px;font-weight:900;color:#1e1b4b;">🚀 셀렉트랩 → 로덴 승격 대기함 (' + waitCount + '건 대기)</div>'
+        + '<div style="font-size:12px;color:#64748b;margin-top:4px;">영상 카드를 클릭해 바로 미리보기 후 <strong>[로덴 승격 실행]</strong>을 누르면 다음 번호(EP###) 자동 채번 → 드라이브·허브 배포까지 원클릭 완료됩니다.</div>'
+        + '</div>'
+        + '<div style="display:flex;gap:8px;">'
+        + '<button class="sched-fbtn" onclick="fetchPromoQueue(false)">🔄 목록 새로고침</button>'
+        + '<button class="sched-fbtn" onclick="setPage(1)">← 캘린더로 돌아가기</button>'
+        + '</div></div>';
+
+      if (!items.length) {
+        html += '<div style="background:#fff;border:1px dashed #cbd5e1;border-radius:16px;padding:48px;text-align:center;color:#64748b;">현재 승격 대기 중인 영상이 없습니다.</div></div>';
+        app.innerHTML = html;
+        return;
+      }
+
+      html += '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;">';
+      items.forEach(it => {
+        const epId = it.ep_id || '';
+        const lp = it.loden_promotion || {};
+        const nc = it.naver_connect || {};
+        const cc = it.clip_copy || {};
+        const job = jobs[epId] || null;
+        const isPromoted = lp.status === 'PROMOTED' || (job && job.state === 'done');
+        const isRunning = job && job.state === 'running';
+        const isPreview = PROMO_PREVIEW_ID === epId;
+        const vidUrl = 'http://127.0.0.1:8899/api/promo/video?id=' + encodeURIComponent(epId);
+        const thumbUrl = 'http://127.0.0.1:8899/api/promo/thumb?id=' + encodeURIComponent(epId);
+
+        html += '<div style="background:#fff;border:1px solid ' + (isPromoted ? '#86efac' : '#ddd6fe') + ';border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(15,23,42,0.04);display:flex;flex-direction:column;">';
+
+        if (isPreview) {
+          html += '<div style="background:#000;position:relative;aspect-ratio:9/16;max-height:460px;display:flex;align-items:center;justify-content:center;">'
+            + '<video src="' + vidUrl + '" controls autoplay playsinline style="width:100%;height:100%;object-fit:contain;"></video>'
+            + '<button onclick="previewPromoVideo(\'' + esc(epId) + '\')" style="position:absolute;top:10px;right:10px;background:rgba(0,0,0,0.72);color:#fff;border:none;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;">✕ 닫기</button>'
+            + '</div>';
+        } else {
+          html += '<div onclick="previewPromoVideo(\'' + esc(epId) + '\')" style="cursor:pointer;position:relative;height:260px;background:#0f172a;overflow:hidden;">'
+            + '<img src="' + thumbUrl + '" style="width:100%;height:100%;object-fit:cover;opacity:0.92;" alt="">'
+            + '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(to top,rgba(0,0,0,0.65),transparent 55%);">'
+            + '<div style="background:rgba(255,255,255,0.92);color:#111827;font-weight:900;padding:8px 16px;border-radius:999px;font-size:13px;box-shadow:0 4px 12px rgba(0,0,0,0.3);">▶ 클릭해서 영상 미리보기</div>'
+            + '</div>'
+            + '<span style="position:absolute;top:10px;left:10px;background:' + (isPromoted ? '#16a34a' : '#7c3aed') + ';color:#fff;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;">'
+            + (isPromoted ? '✅ 승격 완료 (' + esc(lp.loden_ep || (job && job.loden_ep) || '로덴') + ')' : '🚀 승격 대기중') + '</span>'
+            + '</div>';
+        }
+
+        html += '<div style="padding:14px 16px;display:flex;flex-direction:column;gap:8px;flex:1;">'
+          + '<div style="font-size:11px;font-weight:700;color:#6d28d9;">[' + esc(it.category || '생활') + '] ' + esc(epId) + '</div>'
+          + '<div style="font-size:15px;font-weight:900;color:#0f172a;line-height:1.35;">' + esc(cc.title || epId) + '</div>'
+          + '<div style="font-size:12px;color:#475569;background:#f8fafc;border-radius:10px;padding:8px 10px;line-height:1.5;">'
+          + '<div>🟢 <strong>네이버</strong>: ' + esc(nc.commission_pct || '-') + '% · ' + (nc.price_krw ? Number(nc.price_krw).toLocaleString() + '원' : '') + '</div>'
+          + '<div>🟠 <strong>쿠팡 매칭</strong>: ' + esc(lp.coupang_match || '확인 필요') + '</div>'
+          + '</div>';
+
+        if (isRunning) {
+          html += '<div style="margin-top:auto;padding:10px;border-radius:10px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:700;text-align:center;">⏳ ' + esc(job.msg || '승격 배포 진행 중...') + '</div>';
+        } else if (job && job.state === 'error') {
+          html += '<div style="padding:8px 10px;border-radius:10px;background:#fee2e2;color:#991b1b;font-size:11px;word-break:break-all;">❌ ' + esc(job.msg) + '</div>'
+            + '<button onclick="triggerPromoteToLoden(\'' + esc(epId) + '\')" style="margin-top:auto;width:100%;padding:11px;border:none;border-radius:10px;background:#7c3aed;color:#fff;font-weight:800;font-size:13px;cursor:pointer;">🔁 다시 승격 시도</button>';
+        } else if (isPromoted) {
+          html += '<button onclick="window.location.href=\'?ch=05_loden&t=\' + Date.now()" style="margin-top:auto;width:100%;padding:11px;border:none;border-radius:10px;background:#16a34a;color:#fff;font-weight:800;font-size:13px;cursor:pointer;">🔄 허브 새로고침 → 로덴 업로드</button>';
+        } else {
+          html += '<button onclick="triggerPromoteToLoden(\'' + esc(epId) + '\')" style="margin-top:auto;width:100%;padding:11px;border:none;border-radius:10px;background:linear-gradient(135deg,#7c3aed,#4f46e5);color:#fff;font-weight:900;font-size:13px;cursor:pointer;">🔥 로덴 승격 실행 (자동 채번·드라이브·허브)</button>';
+        }
+
+        html += '</div></div>';
+      });
+      html += '</div></div>';
+      app.innerHTML = html;
+    }
+
+    // Preload promo waiting count quietly on hub open
+    setTimeout(() => fetchPromoQueue(true), 600);
+
+    function renderResurgenceStudio() {
+      const app = document.getElementById('app');
+      app.innerHTML = '<iframe id="resurgenceFrame" class="resurg-frame" src="./resurgence.html?v=' + Date.now() + '" title="리얼리즘 역주행 스튜디오" loading="eager"></iframe>';
+    }
+
+    function renderAppStudio() {
+      const app = document.getElementById('app');
+      app.innerHTML = '<iframe id="appStudioFrame" class="resurg-frame" src="./app_studio.html?v=' + Date.now() + '" title="IOG App Studio 통합 분석·보안 관제" loading="eager"></iframe>';
+    }
+
+    const ICON_IG = '<svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="igG" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse"><stop stop-color="#FEDA75"/><stop offset="0.35" stop-color="#FA7E1E"/><stop offset="0.65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="url(#igG)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" stroke="url(#igG)" stroke-width="2.1"/><circle cx="17.2" cy="6.8" r="1.2" fill="#D62976"/></svg>';
+
+    function getPlatManualMap() {
+      try { return JSON.parse(localStorage.getItem(PLAT_MANUAL_STORE_KEY) || '{}') || {}; }
+      catch { return {}; }
+    }
+    function setPlatManualMap(m) {
+      try { localStorage.setItem(PLAT_MANUAL_STORE_KEY, JSON.stringify(m || {})); } catch {}
+    }
+
+    function isPlatformEffectivelyOk(p, ytSfId) {
+      if (p.status === 'ok') return true;
+      if (!ytSfId) return false;
+      const m = getPlatManualMap();
+      return m[p.key] === ytSfId;
+    }
+
+    function countEffectiveMissing() {
+      const pm = HUB && HUB.platform_missing;
+      if (!pm || !Array.isArray(pm.channels)) return 0;
+      let cnt = 0;
+      pm.channels.forEach(ch => {
+        const ytId = ch.youtube_sf && ch.youtube_sf.id;
+        (ch.platforms || []).forEach(p => {
+          if (ytId && !isPlatformEffectivelyOk(p, ytId)) cnt += 1;
+        });
+      });
+      return cnt;
+    }
+
+    async function togglePlatformDone(key, ytVid, markDone, ev) {
+      if (ev) { ev.preventDefault(); ev.stopPropagation(); }
+      const m = getPlatManualMap();
+      if (markDone) m[key] = ytVid;
+      else delete m[key];
+      setPlatManualMap(m);
+      // Optimistic local state update
+      const pm = HUB && HUB.platform_missing;
+      if (pm && Array.isArray(pm.channels)) {
+        pm.channels.forEach(ch => {
+          (ch.platforms || []).forEach(p => {
+            if (p.key === key) {
+              p.status = markDone ? 'ok' : 'missing';
+              p.manual_ok = markDone;
+            }
+          });
+        });
+      }
+      render();
+      showToast(markDone ? '✅ 올림 완료로 처리했습니다' : '↩️ 누락 상태로 되돌렸습니다');
+      if (!IS_MOBILE_UA) {
+        try {
+          const res = await fetch(YMT_BRIDGE_URL + '/api/mark-platform-done', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ key: key, yt_video_id: ytVid, done: !!markDone })
+          });
+          const data = await res.json();
+          if (res.ok && data && data.ok && data.platform_missing) {
+            HUB.platform_missing = data.platform_missing;
+            render();
+          }
+        } catch (_) {}
+      }
+    }
+
+    async function triggerScanPlatforms(btn) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 실시간 EGO 감지는 PC에서 실행하세요');
+        return;
+      }
+      const orig = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '⏳ EGO 실시간 감지 중...';
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/scan-platforms', { method: 'POST' });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || ('HTTP ' + res.status));
+        if (data.platform_missing) {
+          HUB.platform_missing = data.platform_missing;
+        }
+        btn.innerHTML = '✅ 감지 완료!';
+        showToast('플랫폼 최신 상태 실시간 감지 완료 ✓');
+        render();
+        setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 2000);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerHTML = orig;
+        alert('실시간 감지 실패: ' + e.message + '\n(로컬 업로드 브리지 :8899 실행 여부를 확인해 주세요)');
+      }
+    }
+
+    function selectMissingEpDock(hubChId, hubEpId) {
+      if (!hubChId || !hubEpId) {
+        showToast('이 영상은 아직 허브 에피소드와 연결되지 않았습니다');
+        return;
+      }
+      selectedSlot = {
+        mode: 'ep',
+        chId: hubChId,
+        epId: hubEpId,
+        dayYmd: '',
+        dayLabel: '누락 재업로드',
+        time: ''
+      };
+      render();
+      setTimeout(() => {
+        const dock = document.getElementById('actionDock');
+        if (dock) dock.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    }
+
+    function launchMissingPlatform(btn, hubChId, hubEpId, videoFname, launchList, profileUrl) {
+      if (!hubEpId) {
+        if (profileUrl) window.open(profileUrl, '_blank', 'noopener');
+        else showToast('매칭된 허브 에피소드가 없습니다');
+        return;
+      }
+      // Also select in Action Dock so captions & thumbnails are ready right below
+      selectedSlot = {
+        mode: 'ep',
+        chId: hubChId,
+        epId: hubEpId,
+        dayYmd: '',
+        dayLabel: '누락 재업로드',
+        time: ''
+      };
+      launchMultiUpload(btn, hubChId, hubEpId, videoFname || '', launchList);
+    }
+
+    function setMissingOnlyMode(flag) {
+      missingOnlyMode = !!flag;
+      render();
+    }
+
+    function renderMissingPage() {
+      const app = document.getElementById('app');
+      const pm = HUB && HUB.platform_missing;
+      if (!pm || !Array.isArray(pm.channels) || !pm.channels.length) {
+        app.innerHTML = '<div class="loading">누락 관리 데이터가 아직 동기화되지 않았습니다.<br>상단 [🔄 새로고침]을 눌러 주세요.</div>';
+        return;
+      }
+
+      const channels = pm.channels;
+      let totalMissing = 0;
+      let missChCount = 0;
+      let matchedReadyCount = 0;
+      let totalChWithMiss = 0;
+
+      const enriched = channels.map(ch => {
+        const yt = ch.youtube_sf || null;
+        const ytId = yt ? yt.id : '';
+        const plats = (ch.platforms || []).map(p => ({
+          ...p,
+          effectiveOk: isPlatformEffectivelyOk(p, ytId)
+        }));
+        const missPlats = ytId ? plats.filter(p => !p.effectiveOk) : [];
+        if (missPlats.length > 0) {
+          totalMissing += missPlats.length;
+          missChCount += 1;
+          totalChWithMiss += 1;
+          if (yt && yt.hub_episode_id) matchedReadyCount += 1;
+        }
+        return { ch, yt, ytId, plats, missPlats };
+      });
+
+      // Auto-select first missing episode in bottom dock if nothing selected or current slot isn't from missing list
+      if ((!selectedSlot || selectedSlot.dayLabel !== '누락 재업로드') && enriched.some(x => x.missPlats.length > 0 && x.yt && x.yt.hub_episode_id)) {
+        const first = enriched.find(x => x.missPlats.length > 0 && x.yt && x.yt.hub_episode_id);
+        selectedSlot = {
+          mode: 'ep',
+          chId: first.ch.hub_ch_id,
+          epId: first.yt.hub_episode_id,
+          dayYmd: first.yt.date_ymd || '',
+          dayLabel: '누락 재업로드',
+          time: ''
+        };
+      }
+
+      let scanFreshTxt = '미스캔';
+      let scanStale = true;
+      if (pm.scanned_at) {
+        const ms = Date.parse(pm.scanned_at);
+        if (!isNaN(ms)) {
+          const hrs = Math.floor((Date.now() - ms) / 3600000);
+          const dt = new Date(ms + 7 * 3600000);
+          const mm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+          const dd = String(dt.getUTCDate()).padStart(2, '0');
+          const hh = String(dt.getUTCHours()).padStart(2, '0');
+          const mi = String(dt.getUTCMinutes()).padStart(2, '0');
+          scanFreshTxt = mm + '-' + dd + ' ' + hh + ':' + mi + ' (파타야)';
+          scanStale = hrs >= 6;
+          if (hrs >= 24) scanFreshTxt += ' · ⚠️ ' + Math.floor(hrs / 24) + '일 전 스캔 (실시간 감지 권장)';
+          else if (hrs >= 6) scanFreshTxt += ' · ' + hrs + '시간 전 스캔';
+        }
+      }
+      const scanSub = '최근 EGO 스캔: <strong style="color:' + (scanStale ? '#c2410c' : '#15803d') + '">' + esc(scanFreshTxt) + '</strong> · 캘린더에서 지난 날짜 영상도 여기서 원클릭 재업로드';
+
+      let html = '';
+      html += '<div class="miss-top">'
+        + '<div>'
+        + '<div class="miss-top-title">⚠️ 크로스포스팅 누락 관리 <span style="font-size:12px;font-weight:700;color:#64748b;">(유튜브 최신 발행 기준)</span></div>'
+        + '<div class="miss-top-sub">' + scanSub + '</div>'
+        + '</div>'
+        + '<div class="miss-top-actions">'
+        + '<button class="sched-fbtn' + (missingOnlyMode ? ' active' : '') + '" onclick="setMissingOnlyMode(true)">⚠️ 누락만 보기 (' + totalMissing + ')</button>'
+        + '<button class="sched-fbtn' + (!missingOnlyMode ? ' active' : '') + '" onclick="setMissingOnlyMode(false)">📋 전체 플랫폼 보기</button>'
+        + '<button class="miss-btn-scan" onclick="triggerScanPlatforms(this)">🔍 실시간 감지 (EGO)</button>'
+        + '</div>'
+        + '</div>';
+
+      html += '<div class="miss-kpis">'
+        + '<div class="sched-kpi"><div class="k-lbl">재업로드 필요한 누락 플랫폼</div><div class="k-val" style="color:' + (totalMissing > 0 ? '#ea580c' : '#16a34a') + '">' + totalMissing + '건' + (totalMissing === 0 ? ' 🎉' : '') + '</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">누락 있는 채널</div><div class="k-val" style="color:' + (missChCount > 0 ? '#d97706' : '#16a34a') + '">' + missChCount + ' / ' + channels.length + ' 채널</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">원클릭 재업로드 장전</div><div class="k-val" style="color:#2563eb">' + matchedReadyCount + ' / ' + totalChWithMiss + '편 매칭</div></div>'
+        + '</div>';
+
+      const visibleCards = missingOnlyMode ? enriched.filter(x => x.missPlats.length > 0) : enriched;
+
+      if (visibleCards.length === 0) {
+        html += '<div class="miss-empty-ok">'
+          + '<h3>🎉 모든 플랫폼 누락 0건 — 완벽합니다!</h3>'
+          + '<p>리얼리즘 · 비스트모드 · 건축천재 김대한 최신 쇼츠가 인스타/페북/틱톡에 모두 반영되었습니다.</p>'
+          + '</div>';
+      } else {
+        html += '<div class="miss-grid">';
+        visibleCards.forEach(({ ch, yt, ytId, plats, missPlats }) => {
+          const hasMiss = missPlats.length > 0;
+          const avHtml = ch.avatar
+            ? '<span class="miss-ch-av"><img src="' + esc(ch.avatar) + '" alt=""></span>'
+            : '<span class="miss-ch-av" style="background:' + esc(ch.color || '#2563eb') + '">' + esc(ch.mono || 'IO') + '</span>';
+
+          html += '<div class="miss-card ' + (hasMiss ? 'has-miss' : 'all-ok') + '">';
+          // Header
+          html += '<div class="miss-card-head">'
+            + '<div class="miss-ch-info">' + avHtml + '<span class="miss-ch-name">' + esc(ch.name) + '</span></div>'
+            + '<div style="display:flex;align-items:center;gap:5px;">'
+            + '<span class="miss-badge ' + (hasMiss ? 'warn' : 'ok') + '">' + (hasMiss ? ('⚠️ ' + missPlats.length + '건 누락') : '✓ 완료') + '</span>'
+            + (ch.yt_url ? '<a href="' + esc(ch.yt_url) + '" target="_blank" rel="noopener" style="font-size:11px;font-weight:800;color:#64748b;text-decoration:none;border:1px solid #e2e8f0;border-radius:6px;padding:2px 6px;background:#fff;">YT</a>' : '')
+            + '</div></div>';
+
+          // Latest YouTube Video Box
+          if (yt) {
+            const dPlus = (yt.days_ago !== null && yt.days_ago !== undefined)
+              ? (yt.days_ago <= 0 ? '오늘' : ('D+' + yt.days_ago))
+              : '';
+            const schedTxt = (ch.scheduled_sf && ch.scheduled_sf.length)
+              ? ('예약 ' + ch.scheduled_sf.slice(0, 3).join(' '))
+              : '';
+            html += '<div class="miss-yt-box">'
+              + (yt.thumb ? '<img class="miss-yt-thumb" src="' + esc(yt.thumb) + '" alt="">' : '')
+              + '<div class="miss-yt-meta">'
+              + '<div class="miss-yt-tags">'
+              + '<span class="miss-tag">유튜브</span>'
+              + '<span class="miss-tag sf">SF</span>'
+              + (yt.date ? '<span class="miss-tag dt">' + esc(yt.date) + '</span>' : '')
+              + (schedTxt ? '<span class="miss-tag sched">' + esc(schedTxt) + '</span>' : '')
+              + (dPlus ? '<span class="miss-tag dplus">' + esc(dPlus) + '</span>' : '')
+              + '</div>'
+              + '<div class="miss-yt-title" title="' + esc(yt.title) + '">' + esc(yt.title) + '</div>'
+              + (yt.hub_episode_id
+                ? '<div class="miss-ep-ref">📦 ' + esc(yt.hub_episode_id) + (yt.video_filename ? ' · 🎬 MP4 장전됨' : '') + '</div>'
+                : '<div class="miss-ep-ref" style="color:#dc2626;">⚠️ 허브 에피소드 미매칭</div>')
+              + '</div></div>';
+          }
+
+          // Platform Tiles
+          const tilesToShow = missingOnlyMode ? missPlats : plats;
+          html += '<div class="miss-tiles">';
+          tilesToShow.forEach(p => {
+            const isOk = p.effectiveOk;
+            const ico = p.id === 'instagram' ? ICON_IG : (p.id === 'facebook' ? ICON_META : ICON_TT);
+            const launchArr = JSON.stringify([p.launch]);
+            const chArg = JSON.stringify(ch.hub_ch_id);
+            const epArg = JSON.stringify((yt && yt.hub_episode_id) || '');
+            const vidArg = JSON.stringify((yt && yt.video_filename) || '');
+            const urlArg = JSON.stringify(p.profile_url || '');
+            const keyArg = JSON.stringify(p.key);
+            const ytIdArg = JSON.stringify(ytId);
+
+            html += '<div class="miss-tile ' + (isOk ? 'is-ok' : 'is-miss') + '" '
+              + 'onclick=\'launchMissingPlatform(this, ' + chArg + ', ' + epArg + ', ' + vidArg + ', ' + launchArr + ', ' + urlArg + ')\' '
+              + 'title="' + esc(isOk ? (p.name + ' 올림 완료 (클릭 시 재열기)') : (p.name + ' 누락 — 클릭하면 영상·캡션 장전해서 바로 업로드 창 열기')) + '">'
+              + (p.profile_url ? '<a class="miss-tile-ext" href="' + esc(p.profile_url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="프로필 페이지 확인">↗</a>' : '')
+              + '<button type="button" class="miss-tile-chk' + (isOk ? ' checked' : '') + '" '
+              + 'onclick=\'togglePlatformDone(' + keyArg + ', ' + ytIdArg + ', ' + (!isOk) + ', event)\' '
+              + 'title="' + (isOk ? '누락으로 되돌리기' : '올림 완료로 체크') + '">✓</button>'
+              + '<span class="miss-tile-ico">' + ico + '</span>'
+              + '<span class="miss-tile-name">' + esc(p.name) + '</span>'
+              + '<span class="miss-tile-st">' + (isOk ? '✓ 올림' : '⚠️ 누락') + '</span>'
+              + '<span class="miss-tile-cta">' + (isOk ? '재열기' : '원클릭 넣기 →') + '</span>'
+              + '</div>';
+          });
+          html += '</div>';
+
+          // Footer One-Click Batch Bar
+          if (hasMiss && yt && yt.hub_episode_id) {
+            const uniqueLaunch = [];
+            missPlats.forEach(p => {
+              if (p.launch && uniqueLaunch.indexOf(p.launch) === -1) uniqueLaunch.push(p.launch);
+            });
+            const batchLabel = uniqueLaunch.map(l => l === 'meta_business' ? '메타' : (l === 'tiktok' ? '틱톡' : l)).join('+');
+            html += '<div class="miss-card-foot">'
+              + '<button class="miss-btn-oneclick" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ', ' + JSON.stringify(yt.video_filename || '') + ', ' + JSON.stringify(uniqueLaunch) + ', "")\'>'
+              + '🚀 누락만 원클릭 열기 (' + esc(batchLabel) + ')'
+              + '</button>'
+              + '<button class="miss-btn-dock" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·썸네일</button>'
+              + '</div>';
+          } else if (yt && yt.hub_episode_id) {
+            html += '<div class="miss-card-foot">'
+              + '<button class="miss-btn-dock" style="flex:1;" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·영상 패널 열기</button>'
+              + '</div>';
+          }
+
+          html += '</div>';
+        });
+        html += '</div>';
+      }
+
+      // Bottom Action Dock for the selected missing episode (full copy/thumb/download/upload power!)
+      const dummyMatrix = { fills: [] };
+      html += buildActionDockHtml(dummyMatrix);
+
+      app.innerHTML = html;
+    }
+
+    window.addEventListener('message', (ev) => {
+      if (ev && ev.data && ev.data.type === 'iog-resurgence-height' && Number(ev.data.height) > 200) {
+        const fr = document.getElementById('resurgenceFrame');
+        if (fr) fr.style.height = Math.ceil(Number(ev.data.height) + 24) + 'px';
+      }
+      if (ev && ev.data && ev.data.type === 'iog-appstudio-height' && Number(ev.data.height) > 200) {
+        const fr = document.getElementById('appStudioFrame');
+        if (fr) fr.style.height = Math.ceil(Number(ev.data.height) + 24) + 'px';
+      }
+    });
+
+    function setSchedFilter(f) {
+      schedFilter = f;
+      render();
+    }
+
+    function epShortLabel(e) {
+      let s = epDisplayName(e);
+      s = s.replace(/\.(mp4|mov|mkv)$/i, '')
+        .replace(/\(\d+\)\s*$/, '')
+        .replace(/_?(720p|1080p|4k|v\d+)$/gi, '')
+        .replace(/[_]+/g, ' ')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
+      return s || epDisplayName(e);
+    }
+
+    let QUICK_COPY_MAP = {};
+
+    function pickFirstOption(rawText, label) {
+      const s = String(rawText || '').trim();
+      if (!s) return '';
+      const lbl = String(label || '').toLowerCase();
+      if (/제목|title|후보|옵션/.test(lbl)) {
+        const lines = s.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        if (lines.length > 1) {
+          const first = lines.find(l => /^(1[\.\)]|①|\[?1안\]?|추천|★)/.test(l)) || lines[0];
+          return first.replace(/^(?:1[\.\)]\s*|①\s*|\[?1안\]?\s*[:\-]?\s*|★?\s*추천\s*\d*\s*[:\-]?\s*)/, '').trim();
+        }
+        return s.replace(/^(?:1[\.\)]\s*|①\s*|\[?1안\]?\s*[:\-]?\s*)/, '').trim();
+      }
+      return s;
+    }
+
+    function classifyCopySlot(label) {
+      const l = String(label || '').toLowerCase();
+      if (/고정\s*댓글|첫\s*번째\s*댓글|댓글|comment/.test(l)) return { key: 'comment', name: '💬 고정댓글' };
+      if (/dm\s*문구|자동\s*dm/.test(l)) return { key: 'dm_text', name: '🤖 자동 DM 문구' };
+      if (/제품\s*태그|상품\s*id/.test(l)) return { key: 'prod_id', name: '🛒 제품 ID' };
+      if (/네이버\s*클립|클립\s*본문/.test(l)) return { key: 'clip_body', name: '🟢 클립 본문' };
+      if (/설명|본문|캡션|caption|desc/.test(l)) return { key: 'body', name: '📝 본문/설명' };
+      if (/제목|title/.test(l)) return { key: 'title', name: '📋 제목' };
+      if (/태그|tag/.test(l)) return { key: 'tags', name: '🏷️ 태그' };
+      if (/링크|쿠팡/.test(l)) return { key: 'link', name: '🔗 ' + String(label || '링크').slice(0, 12) };
+      return { key: 'other_' + l.slice(0, 10), name: '📋 ' + String(label || '복사').slice(0, 14) };
+    }
+
+    async function markEpisodePublished(chId, epId, btn) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 발행완료 동기화는 PC에서 실행하세요');
+        return;
+      }
+      const orig = btn.innerText;
+      btn.disabled = true;
+      btn.innerText = '⏳ 처리 중...';
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/mark-published', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ channel_id: chId, episode_id: epId })
+        });
+        let data = {};
+        try { data = await res.json(); } catch (_) {}
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || '저장 실패');
+        const ch = (HUB.channels || []).find(c => c.id === chId);
+        const ep = ch && (ch.episodes || []).find(e => e.episode_id === epId);
+        if (ep) {
+          ep.publish_status = 'published';
+          if (!ep.published_at) {
+            const nowKst = new Date(Date.now() + 9 * 3600 * 1000);
+            ep.published_at = nowKst.toISOString().slice(0, 16).replace('T', ' ');
+          }
+        }
+        showToast('✅ 발행 완료로 동기화되었습니다!');
+        render();
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = orig;
+        alert('발행완료 동기화 실패 (PC 브리지 8899 확인): ' + e.message);
+      }
+    }
+
+    function copyQuickText(mapKey, btn) {
+      const txt = QUICK_COPY_MAP[mapKey] || '';
+      if (!txt) return;
+      const orig = btn.dataset.orig || btn.innerText;
+      btn.dataset.orig = orig;
+      const ok = () => {
+        btn.innerText = '✅ 복사됨';
+        btn.classList.add('copied');
+        showToast('복사 완료 ✓');
+        setTimeout(() => { btn.innerText = orig; btn.classList.remove('copied'); }, 1200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(ok).catch(() => fb(txt, ok));
+      } else {
+        fb(txt, ok);
+      }
+    }
+
+    function buildActionDockHtml(matrix) {
+      QUICK_COPY_MAP = {};
+      // Auto-select first today-fill or first fill if nothing selected yet
+      if (!selectedSlot && matrix.fills.length > 0) {
+        const first = matrix.fills.find(f => f.day.isToday) || matrix.fills[0];
+        selectedSlot = {
+          mode: 'ep',
+          chId: first.ch.id,
+          epId: first.ep.episode_id,
+          dayYmd: first.day.ymd,
+          dayLabel: first.day.label,
+          time: first.time
+        };
+      }
+      if (!selectedSlot) {
+        return '<div id="actionDock" class="action-dock"><div style="font-size:13.5px;color:#64748b;font-weight:700;text-align:center;padding:8px;">위 7일 표에서 아무 영상이나 날짜 칸을 클릭하면 원클릭 업로드·복붙 패널이 여기 열립니다.</div></div>';
+      }
+
+      const ch = (HUB.channels || []).find(c => c.id === selectedSlot.chId);
+      if (!ch) return '';
+      const avHtml = ch.avatar
+        ? '<span class="dock-av"><img src="' + esc(ch.avatar) + '" alt=""></span>'
+        : '<span class="dock-av" style="background:' + esc(ch.color || '#2563eb') + '">' + esc(ch.mono || 'IO') + '</span>';
+
+      // Mode 1: CapCut Export Slot
+      if (selectedSlot.mode === 'capcut') {
+        const drafts = CAPCUT_DRAFTS || [];
+        let draftHtml = '';
+        if (CAPCUT_DRAFTS === null) {
+          draftHtml = '<div style="font-size:12px;color:#6d28d9;font-weight:700;">⏳ PC 캡컷 프로젝트 목록 불러오는 중...</div>';
+        } else if (!drafts.length) {
+          draftHtml = '<div style="font-size:12px;color:#64748b;">PC 로컬 브리지(8899)가 켜져 있으면 최근 캡컷 프로젝트가 여기 자동 표시됩니다.</div>';
+        } else {
+          draftHtml = '<div style="font-size:12px;font-weight:800;color:#5b21b6;margin-bottom:4px;">🎬 최근 캡컷 프로젝트 (클릭 시 목록 맨 앞으로 정렬 후 CapCut 즉시 실행)</div><div class="capcut-draft-grid">';
+          drafts.slice(0, 14).forEach(d => {
+            const cls = 'capcut-draft-btn' + (d.exported ? ' exported' : '');
+            const tag = d.exported ? '✅ ' : '🎬 ';
+            draftHtml += '<button class="' + cls + '" onclick="openCapcutApp(\'' + esc(d.name).replace(/'/g, "\\'") + '\', this)">' + tag + esc(d.name) + '</button>';
+          });
+          draftHtml += '</div>';
+        }
+        return '<div id="actionDock" class="action-dock capcut-mode">'
+          + '<div class="dock-head">'
+          + '<div class="dock-title-wrap">' + avHtml
+          + '<div><div class="dock-ep-title">🎬 캡컷 내보내기 예정 · ' + esc(ch.name) + ' (' + esc(selectedSlot.dayLabel || selectedSlot.dayYmd) + ')</div>'
+          + '<div class="dock-ep-sub">' + esc(selectedSlot.time || '') + ' · 내보내기 후 "영상 다 만들고 내보내기했어"라고 하시면 바로 허브 등록됩니다.</div></div></div>'
+          + '<button class="btn-ymt" style="background:#7c3aed" onclick="openCapcutApp(\'\', this)">🎬 캡컷 창 바로 띄우기</button>'
+          + '</div>'
+          + draftHtml
+          + '</div>';
+      }
+
+      // Mode 2: Control Tower Only Video (published/scheduled directly without Hub copy)
+      if (selectedSlot.mode === 'ct') {
+        const v = selectedSlot.ctItem || {};
+        const stBadge = v.status === 'published'
+          ? '<span style="background:#dcfce7;color:#166534;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">✅ 발행 완료' + (v.views ? ' · ' + Number(v.views).toLocaleString() + '회' : '') + '</span>'
+          : '<span style="background:#dbeafe;color:#1e40af;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">⏰ 예약 유지</span>';
+        const ytUrl = v.video_id ? ('https://studio.youtube.com/video/' + encodeURIComponent(v.video_id) + '/edit') : '';
+        const watchUrl = v.video_id ? ('https://youtu.be/' + encodeURIComponent(v.video_id)) : '';
+        return '<div id="actionDock" class="action-dock">'
+          + '<div class="dock-head">'
+          + '<div class="dock-title-wrap">' + avHtml
+          + '<div><div class="dock-ep-title">' + (v.is_short === false ? '<span class="scard-lf">🎬 롱폼</span>' : '') + esc(v.title || '유튜브 영상') + '</div>'
+          + '<div class="dock-ep-sub">' + esc(ch.name) + ' · ' + esc(v.published_at || selectedSlot.dayLabel) + '</div></div></div>'
+          + stBadge
+          + '</div>'
+          + '<div class="dock-actions">'
+          + (watchUrl ? '<a class="btn-video" href="' + watchUrl + '" target="_blank" rel="noopener">▶️ 유튜브에서 보기</a>' : '')
+          + (ytUrl ? '<a class="btn-dl" href="' + ytUrl + '" target="_blank" rel="noopener">⚙️ YouTube Studio 편집</a>' : '')
+          + (!IS_MOBILE_UA ? '<button class="btn-dl" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>' : '')
+          + '</div></div>';
+      }
+
+      // Mode 3: Full Upload Hub Episode
+      const ep = (ch.episodes || []).find(e => e.episode_id === selectedSlot.epId);
+      if (!ep) return '';
+      const isMobile = IS_MOBILE_UA;
+      const vidList = ep.videos || [];
+      const primaryVideoName = vidList.length ? String(vidList[0].filename || vidList[0].name || '').trim() : '';
+      const effTime = getEffectiveSlotTime(ch.id, ep.episode_id, selectedSlot.time || '');
+      const schedOverride = (selectedSlot.dayLabel ? (selectedSlot.dayLabel + ' ') : '') + effTime;
+
+      let stBadge = '';
+      if (ep.publish_status === 'published') {
+        stBadge = '<span style="background:#dcfce7;color:#166534;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">✅ 발행 완료' + (ep.yt_views ? ' · ' + ep.yt_views.toLocaleString() + '회' : '') + '</span>';
+      } else if (ep.publish_status === 'scheduled') {
+        stBadge = '<span style="background:#dbeafe;color:#1e40af;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">⏰ 예약 유지</span>';
+      } else {
+        stBadge = '<span style="background:#fef3c7;color:#b45309;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;">🚀 업로드 대기</span>';
+      }
+
+      // 1) Action buttons row (Upload Helper + Thumb + CapCut + Video Download + Auto DM)
+      const isLong = isLongformEp(ep);
+      let actHtml = '<div class="dock-actions">';
+      const ymtCfg = YMT_CHANNELS[ch.id];
+      if (ymtCfg && !isMobile) {
+        const eCh = esc(ch.id), eEp = esc(ep.episode_id), eVn = esc(primaryVideoName), eSc = esc(schedOverride);
+        if (!isLong && ymtCfg.platforms.length > 1) {
+          actHtml += '<button class="btn-ymt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', null, \'' + eSc + '\')">🚀 전체 열기</button>';
+        }
+        if (ymtCfg.platforms.includes('youtube')) {
+          actHtml += '<button class="btn-plat yt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'youtube\'], \'' + eSc + '\')">' + ICON_YT + '유튜브</button>';
+        }
+        if (!isLong && ymtCfg.platforms.includes('meta_business')) {
+          actHtml += '<button class="btn-plat meta" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'meta_business\'], \'' + eSc + '\')">' + ICON_META + '메타</button>';
+        }
+        if (!isLong && ymtCfg.platforms.includes('tiktok')) {
+          actHtml += '<button class="btn-plat tt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'tiktok\'], \'' + eSc + '\')">' + ICON_TT + '틱톡</button>';
+        }
+      }
+      if (!isMobile && !isLong && (ep.thumbnail_guide || ch.id === '06_beastmode')) {
+        actHtml += '<button class="btn-thumb-dl" style="margin-top:0" onclick="extractThumbTop1(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(primaryVideoName) + '\')">📸 1·2·3순위 썸네일 받기</button>';
+      }
+      if (!isMobile) {
+        actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>';
+      }
+
+      if (isLong) {
+        // Longform: clean Drive folder (thumbnails + CC + master) & direct CC .srt button (no 1~5번 clutter!)
+        if (ep.folder_url) {
+          actHtml += '<a class="btn-dl" style="padding:8px 12px;font-size:12.5px;background:#eff6ff;border-color:#93c5fd;color:#1d4ed8;" href="' + esc(ep.folder_url) + '" target="_blank" rel="noopener">📁 드라이브 (썸네일·CC)</a>';
+        }
+        const srtItem = vidList.find(v => /\.srt$/i.test(String(v.filename || v.name || '')));
+        if (srtItem && srtItem.downloadUrl) {
+          const srtFn = (srtItem.filename || srtItem.name || 'subtitles.srt').trim();
+          actHtml += '<a class="btn-dl" style="padding:8px 11px;font-size:12.5px;" href="' + esc(toDirectDriveUrl(srtItem.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + escJs(toDirectDriveUrl(srtItem.downloadUrl)) + '\', \'' + escJs(srtFn) + '\')">📝 CC 자막(.srt)</a>';
+        }
+      } else {
+        // Shorts / Reels: Media save / download buttons
+        const allDirect = vidList.filter(v => v.directUrl);
+        if (vidList.length > 1 && allDirect.length === vidList.length) {
+          actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveAllMediaToPhotos(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\')">📱 전체 저장 (' + vidList.length + '개)</button>';
+        } else if (vidList.length > 1) {
+          vidList.forEach((vItem, vi) => {
+            const vFn = (vItem.filename || vItem.name || ('file_' + (vi + 1))).replace(/\s*\([^)]*\)\s*$/, '').trim();
+            const numLbl = (vi + 1) + '번';
+            if (vItem.directUrl) {
+              actHtml += '<button class="btn-save-photo" style="padding:8px 11px;font-size:12px;" onclick="saveVideoToPhotos(this, \'' + escJs(vItem.directUrl) + '\', \'' + escJs(vFn) + '\')">📱 ' + numLbl + ' 저장</button>';
+            } else if (vItem.downloadUrl) {
+              actHtml += '<a class="btn-dl" style="padding:8px 10px;font-size:12px;" href="' + esc(toDirectDriveUrl(vItem.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + escJs(toDirectDriveUrl(vItem.downloadUrl)) + '\', \'' + escJs(vFn) + '\')">⬇ ' + numLbl + ' 받기</a>';
+            }
+          });
+        } else if (vidList.length === 1) {
+          const v0 = vidList[0];
+          if (v0.directUrl) {
+            actHtml += '<button class="btn-save-photo" style="padding:8px 12px;font-size:12.5px;" onclick="saveVideoToPhotos(this, \'' + escJs(v0.directUrl) + '\', \'' + escJs(primaryVideoName || 'video.mp4') + '\')">📱 사진첩 저장</button>';
+          }
+          if (v0.downloadUrl) {
+            actHtml += '<a class="btn-dl" style="padding:8px 11px;font-size:12.5px;" href="' + esc(toDirectDriveUrl(v0.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + escJs(toDirectDriveUrl(v0.downloadUrl)) + '\', \'' + escJs(primaryVideoName || 'video.mp4') + '\')">⬇ 영상 받기</a>';
+          }
+        }
+      }
+      if (ch.dm_tools && ch.dm_tools.length) {
+        const dmEng = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
+        actHtml += '<button class="btn-dm-run" style="padding:8px 12px;font-size:12.5px;" onclick="triggerAutoDm(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">🤖 ' + dmEng + ' 자동 DM</button>';
+      }
+      if (!isMobile && ch.id === '05_loden' && ep.publish_status !== 'published') {
+        actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#ecfdf5;border-color:#86efac;color:#166534;" onclick="markEpisodePublished(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">✅ 발행완료 처리</button>';
+      }
+      actHtml += '</div>';
+
+      // Feed / Story / TikTok upload checkboxes for DM channels (Realism / Loden)
+      if (ch.dm_tools && ch.dm_tools.length) {
+        const stChk = getChecks(ch.id, ep.episode_id);
+        const chkItems = [
+          { k: 'ig_feed', lbl: '📸 인스타 피드' },
+          { k: 'ig_story', lbl: '⭕ 인스타 스토리' },
+          { k: 'tiktok', lbl: '♪ 틱톡' }
+        ];
+        actHtml += '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">';
+        chkItems.forEach(ci => {
+          const isC = !!stChk[ci.k];
+          actHtml += '<label class="chk-pill' + (isC ? ' checked' : '') + '" style="padding:4px 10px;font-size:12px;"><input type="checkbox" ' + (isC ? 'checked' : '') + ' onchange="toggleCheck(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + ci.k + '\', this.checked, this)" />' + ci.lbl + '</label>';
+        });
+        actHtml += '</div>';
+      }
+
+      // Music picks (compact 1-click copy pills for Loden)
+      if (Array.isArray(ep.music_picks) && ep.music_picks.length) {
+        actHtml += '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:9px;padding:7px 10px;background:#fefce8;border:1px solid #fde68a;border-radius:9px;">'
+          + '<span style="font-size:12px;font-weight:800;color:#854d0e;">🎵 추천 노래:</span>';
+        ep.music_picks.slice(0, 5).forEach((m, mi) => {
+          const title = typeof m === 'string' ? m : ((m.title || m.song || '') + (m.artist ? ' - ' + m.artist : ''));
+          const qk = 'mp_' + mi;
+          QUICK_COPY_MAP[qk] = title.trim();
+          actHtml += '<button class="copy-btn-1 music-pick-btn" style="padding:4px 9px;font-size:11.5px;" onclick="copyQuickText(\'' + qk + '\', this)">🎵 ' + esc(title) + '</button>';
+        });
+        actHtml += '</div>';
+      }
+
+      // Thumbnail preview grid container
+      if (!isMobile && ep.thumbnail_guide) {
+        actHtml += '<div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;margin-bottom:10px;"></div>';
+      }
+      if (ch.dm_tools && ch.dm_tools.length) {
+        actHtml += '<div id="dmStatusBox" class="dm-status-line" style="margin-bottom:10px;">⏳ 자동 DM 상태 확인 중...</div>';
+        setTimeout(() => refreshDmStatus(ch.id, ep.episode_id), 80);
+      }
+
+      // 2) Platform 1-Option Instant Copy Matrix (No clutter!)
+      const platforms = normalizePlatforms(ch.id, ep.platforms || []);
+      const platIcons = { youtube: '▶️', facebook: '📘', instagram: '📸', tiktok: '♪', tiktok_clip: '♪', naver_clip: '🟢' };
+      let copyHtml = '<div class="copy-matrix">';
+      let previewCards = '';
+
+      platforms.forEach((p, pi) => {
+        const items = (p.items || []).filter(it => it && String(it.text || '').trim());
+        if (!items.length) return;
+        const usedSlots = new Set();
+        let btns = '';
+        items.forEach((it, ii) => {
+          const slot = classifyCopySlot(it.label);
+          if (usedSlots.has(slot.key)) return;
+          usedSlots.add(slot.key);
+          const cleanTxt = pickFirstOption(it.text, it.label);
+          const mKey = 'qc_' + pi + '_' + ii;
+          QUICK_COPY_MAP[mKey] = cleanTxt;
+          btns += '<button class="copy-btn-1" onclick="copyQuickText(\'' + mKey + '\', this)">' + esc(slot.name) + '</button>';
+          previewCards += '<div class="dock-preview-card"><h4>' + esc(p.name) + ' · ' + esc(slot.name) + '</h4><pre>' + esc(cleanTxt) + '</pre></div>';
+        });
+        if (btns) {
+          const cntCls = usedSlots.size === 1 ? ' cnt-1' : '';
+          copyHtml += '<div class="copy-plat-row"><span class="copy-plat-name">' + (platIcons[p.id] || '📌') + ' ' + esc(p.name) + '</span><div class="copy-plat-btns' + cntCls + '">' + btns + '</div></div>';
+        }
+      });
+      copyHtml += '</div>';
+
+      if (previewCards) {
+        copyHtml += '<details class="dock-preview"><summary>👁 추천 1안 텍스트 미리보기 (필요할 때만 펼치기)</summary><div class="dock-preview-body">' + previewCards + '</div></details>';
+      }
+
+      const timeBarHtml = buildDockTimeBar(ch, ep, isLong, selectedSlot.dayYmd, effTime);
+
+      return '<div id="actionDock" class="action-dock">'
+        + '<div class="dock-head">'
+        + '<div class="dock-title-wrap">' + avHtml
+        + '<div><div class="dock-ep-title">' + (isLongformEp(ep) ? '<span class="scard-lf">🎬 롱폼</span>' : '') + esc(epShortLabel(ep)) + '</div>'
+        + '<div class="dock-ep-sub">' + esc(ch.name) + (schedOverride ? (' · 📅 ' + esc(schedOverride)) : '') + '</div></div></div>'
+        + stBadge
+        + '</div>'
+        + timeBarHtml
+        + actHtml
+        + copyHtml
+        + '</div>';
+    }
+
+    const SLOT_TIME_STORE_KEY = 'iog_hub_slot_times_v1';
+    function _loadSlotTimes() {
+      try { return JSON.parse(localStorage.getItem(SLOT_TIME_STORE_KEY) || '{}') || {}; } catch (e) { return {}; }
+    }
+    function getEffectiveSlotTime(chId, epId, fallbackTime) {
+      const m = _loadSlotTimes();
+      const k = chId + '|' + epId;
+      return m[k] || fallbackTime || '';
+    }
+    function setSlotTime(chId, epId, newTime) {
+      const m = _loadSlotTimes();
+      m[chId + '|' + epId] = newTime;
+      try { localStorage.setItem(SLOT_TIME_STORE_KEY, JSON.stringify(m)); } catch (e) {}
+      if (selectedSlot && selectedSlot.chId === chId && selectedSlot.epId === epId) {
+        selectedSlot.time = newTime;
+      }
+      render();
+      showToast('⏰ 예약 시각 변경: ' + newTime);
+    }
+    function promptCustomSlotTime(chId, epId, currentTime) {
+      const val = window.prompt('파타야 기준 예약 시각을 입력하세요 (예: 오후 9시 30분 (파타야))', currentTime || '오후 9시 (파타야)');
+      if (!val || !val.trim()) return;
+      const clean = val.trim().includes('파타야') ? val.trim() : (val.trim() + ' (파타야)');
+      setSlotTime(chId, epId, clean);
+    }
+    function hasSameDayLongform(ch, dayYmd) {
+      if (!ch || !dayYmd) return false;
+      const eps = ch.episodes || [];
+      for (const e of eps) {
+        if (!isLongformEp(e)) continue;
+        const d = String(e.zack_date || e.yt_date_ymd || '').slice(0, 10);
+        if (d === dayYmd) return true;
+      }
+      const ct = (ch.ct_schedule && ch.ct_schedule.items) || [];
+      for (const v of ct) {
+        if (v.is_short === false && String(v.date_ymd || '').slice(0, 10) === dayYmd) return true;
+      }
+      return false;
+    }
+    function buildDockTimeBar(ch, ep, isLong, dayYmd, curTime) {
+      const isUS = (ch.id === '04_why_engineers' || ch.id === '08_armor_cutaway');
+      const sameDayLf = !isLong && hasSameDayLongform(ch, dayYmd);
+      const presets = isUS
+        ? [
+            { label: '🌅 오전 6시 (EST 18시·1순위)', val: '오전 6시 (파타야)' },
+            { label: '☀️ 오전 7시 (EST 19시)', val: '오전 7시 (파타야)' },
+            { label: '🌙 오후 9시 (롱폼날 쇼츠)', val: '오후 9시 (파타야)' },
+            { label: '🌙 오후 10시 (EST 10시)', val: '오후 10시 (파타야)' }
+          ]
+        : [
+            { label: '오후 4시', val: '오후 4시 (파타야)' },
+            { label: '오후 5시', val: '오후 5시 (파타야)' },
+            { label: '오후 6시', val: '오후 6시 (파타야)' },
+            { label: '오후 8시', val: '오후 8시 (파타야)' },
+            { label: '오후 9시', val: '오후 9시 (파타야)' }
+          ];
+      let html = '<div class="dock-time-bar"><span class="dock-time-label">⏰ 예약 시각:</span>';
+      if (sameDayLf) {
+        html += '<span class="dock-time-warn">⚡ 오늘 롱폼 있음 · ' + (isUS ? '오후 9시 추천 (8h+ 간격)' : '8시간+ 간격 추천') + '</span>';
+      }
+      presets.forEach(p => {
+        const act = curTime === p.val ? ' active' : '';
+        html += '<button class="dock-time-pill' + act + '" onclick="setSlotTime(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(p.val) + '\')">' + esc(p.label) + '</button>';
+      });
+      html += '<button class="dock-time-pill" onclick="promptCustomSlotTime(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(curTime) + '\')">✏️ 직접</button>';
+      html += '</div>';
+      return html;
+    }
+
+    async function openChannelStudio(chId, track, label) {
+      const STUDIO_FALLBACK = {
+        '01_realism': 'https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
+        '02_kimdaehan': 'https://studio.youtube.com/channel/UCckcSh-0oYvusGHA-c14d0Q/videos/short',
+        '04_why_engineers': 'https://studio.youtube.com/channel/UC_3Ru1srjRfXcoJQzUgMfwg/videos/short',
+        '08_armor_cutaway': 'https://studio.youtube.com/channel/UC5kJiVgrWj-qaHwkbT2GKcw/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
+        '09_body3d': 'https://studio.youtube.com/channel/UCdEO6a8A7xGg-QeFzQxSkhQ/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
+        '10_bricklab': 'https://studio.youtube.com/channel/UCwXVMfWkaPnN7FiofnDDcbQ/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
+        '03_danmen_jp': 'https://studio.youtube.com/channel/UC48XyOSlXhkPvC8uqed6PiA/videos/short',
+        '06_beastmode': 'https://studio.youtube.com/channel/UC07A7W6QpC_7sxZZQnBn5WA/videos/short',
+        '05_loden': 'https://www.instagram.com/loden.studios/'
+      };
+      try {
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 3000);
+        const res = await fetch(
+          YMT_BRIDGE_URL + '/api/open-studio?channel=' + encodeURIComponent(chId) + '&track=' + encodeURIComponent(track || 'all'),
+          { signal: ctrl.signal }
+        );
+        clearTimeout(tid);
+        const data = await res.json();
+        if (data && data.ok) {
+          showToast('🚀 ' + (label || chId) + ' 스튜디오 열었습니다!');
+          return;
+        }
+      } catch (e) {}
+      const fb = STUDIO_FALLBACK[chId] || 'https://studio.youtube.com/';
+      window.open(fb, '_blank', 'noopener');
+      showToast('🔗 ' + (label || chId) + ' 새 탭으로 열었습니다');
+    }
+
+    function renderUnifiedBoard() {
+      const app = document.getElementById('app');
+      const checks = loadSchedChecks();
+      const matrix = buildScheduleMatrix();
+      const { days, rows, fills, keepCount, pubCount, todayFillCount, capcutCount } = matrix;
+      const doneCount = fills.filter(f => checks[f.checkKey]).length;
+
+      let html = '';
+      html += '<div class="sched-kpis">'
+        + '<div class="sched-kpi"><div class="k-lbl">발행 완료 · 예약 유지</div><div class="k-val" style="color:#16a34a">' + pubCount + '완료 · ' + keepCount + '예약</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">빈칸 채우기 (대기 영상)</div><div class="k-val" style="color:#2563eb">' + fills.length + '편</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">오늘(' + days[0].label + ') 바로 채우기</div><div class="k-val" style="color:#d97706">' + todayFillCount + '편</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">완료 체크 · 캡컷 대기</div><div class="k-val">' + doneCount + '/' + fills.length + (capcutCount ? (' · 🎬' + capcutCount) : '') + '</div></div>'
+        + '</div>';
+
+      // Build archive episode quick dropdown
+      let archOpts = '<option value="">📦 과거·전체 에피소드 불러오기...</option>';
+      (HUB.channels || []).forEach(c => {
+        if (!c.episodes || !c.episodes.length) return;
+        archOpts += '<optgroup label="' + esc(c.name) + ' (' + c.episodes.length + ')">';
+        c.episodes.forEach(e => {
+          const stIco = e.publish_status === 'published' ? '✅ ' : (e.publish_status === 'scheduled' ? '⏰ ' : '🚀 ');
+          archOpts += '<option value="' + esc(c.id + '::' + e.episode_id) + '">' + esc(stIco + epShortLabel(e)) + '</option>';
+        });
+        archOpts += '</optgroup>';
+      });
+
+      html += '<div class="sched-toolbar">'
+        + '<div class="sched-filters">'
+        + '<button class="sched-fbtn' + (schedFilter === 'all' ? ' active' : '') + '" onclick="setSchedFilter(\'all\')">전체 7일</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'fill' ? ' active' : '') + '" onclick="setSchedFilter(\'fill\')">🚀 빈칸 채우기 (' + fills.length + ')</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'today' ? ' active' : '') + '" onclick="setSchedFilter(\'today\')">🔥 오늘만 (' + todayFillCount + ')</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'done_pub' ? ' active' : '') + '" onclick="setSchedFilter(\'done_pub\')">✅ 발행·예약</button>'
+        + '<button class="sched-fbtn' + (schedFilter === 'capcut' ? ' active' : '') + '" onclick="setSchedFilter(\'capcut\')">🎬 캡컷 내보내기 (' + capcutCount + ')</button>'
+        + '<button class="sched-fbtn miss-pill' + (countEffectiveMissing() === 0 ? ' all-ok' : '') + '" onclick="setPage(4)">⚠️ 누락만 보기 (' + countEffectiveMissing() + ')</button>'
+        + '<button id="promoWaitBadgeBtn" class="sched-fbtn" style="background:#f5f3ff;color:#6d28d9;border-color:#c4b5fd;font-weight:800;" onclick="setPage(5)">🚀 승격 대기 (' + (PROMO_CACHE.loaded ? PROMO_CACHE.items.filter(x => !(x.loden_promotion && x.loden_promotion.status === 'PROMOTED')).length : '…') + ')</button>'
+        + '</div>'
+        + '<div class="archive-bar">'
+        + '<select class="archive-sel" onchange="pickArchiveEp(this.value); this.value=\'\';">' + archOpts + '</select>'
+        + '<button class="sched-fbtn" onclick="resetSchedChecks()">초기화</button>'
+        + '</div></div>';
+
+      // 7-Day Unified Table
+      html += '<div class="sched-table-wrap"><table class="sched-table"><thead><tr><th class="sched-ch-cell">채널 / 발행 시각</th>';
+      days.forEach(d => {
+        html += '<th>' + esc(d.label) + (d.isToday ? ' <span style="color:#d97706">오늘</span>' : '') + '</th>';
+      });
+      html += '</tr></thead><tbody>';
+
+      rows.forEach(r => {
+        const avHtml = r.ch.avatar
+          ? '<span style="width:20px;height:20px;border-radius:50%;overflow:hidden;flex-shrink:0;display:inline-block;border:1px solid #e2e8f0;"><img src="' + esc(r.ch.avatar) + '" style="width:100%;height:100%;object-fit:cover;display:block;" alt=""></span>'
+          : '<span style="width:20px;height:20px;border-radius:50%;flex-shrink:0;display:inline-grid;place-items:center;font-size:9px;font-weight:900;color:#fff;background:' + esc(r.ch.color || '#2563eb') + '">' + esc(r.ch.mono || 'IO') + '</span>';
+        html += '<tr><td class="sched-ch-cell">'
+          + '<div class="sched-ch-btn" style="cursor:pointer;" title="클릭하면 로그인된 스튜디오로 바로 이동" onclick="openChannelStudio(\'' + esc(r.spec.id) + '\', \'' + esc(r.spec.track || 'all') + '\', \'' + esc(r.spec.label) + '\')">' + avHtml + '<span>' + esc(r.spec.label) + '</span><span style="margin-left:auto;font-size:10px;opacity:0.45;">↗</span></div>'
+          + '<div class="sched-ch-time">' + esc(r.time) + '</div>'
+          + '</td>';
+
+        r.cells.forEach(c => {
+          const hasTypeInMulti = (t) => c.type === 'multi' && c.stack.some(s => (t === 'existing' ? s.type === 'existing_one' : s.type === t));
+          const muted = (schedFilter === 'fill' && c.type !== 'fill' && !hasTypeInMulti('fill'))
+            || (schedFilter === 'today' && !((c.type === 'fill' || hasTypeInMulti('fill')) && c.day.isToday))
+            || (schedFilter === 'done_pub' && c.type !== 'existing' && !hasTypeInMulti('existing'))
+            || (schedFilter === 'capcut' && c.type !== 'capcut' && !hasTypeInMulti('capcut'));
+          if (muted) {
+            html += '<td style="opacity:0.2"><div class="scard plan"><div class="scard-sub">—</div></div></td>';
+            return;
+          }
+
+          if (c.type === 'multi') {
+            html += '<td><div class="scard-stack">';
+            c.stack.forEach((s, si) => {
+              const slotNum = ['①', '②', '③'][si] || (si + 1);
+              if (s.type === 'existing_one') {
+                const it = s.item;
+                const isPub = it.status === 'published';
+                const clsBase = isPub ? 'published' : 'keep';
+                if (it.kind === 'ep' && it.ep) {
+                  const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
+                  html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" style="padding:4px 6px;" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + escJs(r.ch.id) + '\', \'' + escJs(it.ep.episode_id) + '\', \'' + escJs(c.day.ymd) + '\', \'' + escJs(c.day.label) + '\', \'' + escJs(r.time) + '\')">'
+                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(epShortLabel(it.ep)) + '</div>'
+                    + '</div>';
+                } else if (it.ct) {
+                  html += '<div class="scard ' + clsBase + '" style="padding:4px 6px;" title="' + esc(it.ct.title || '') + '">'
+                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(it.ct.title || '') + '</div>'
+                    + '</div>';
+                }
+              } else if (s.type === 'fill') {
+                const isDone = !!checks[s.checkKey];
+                const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === s.ep.episode_id;
+                const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '') + (isSel ? ' selected' : '');
+                html += '<div class="' + cls + '" style="padding:4px 6px;" title="' + esc(epDisplayName(s.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(s.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(s.time) + '\')">'
+                  + '<div class="scard-top" style="margin-bottom:1px;"><span class="scard-tag ' + (c.day.isToday ? 'today' : 'fill') + '">' + slotNum + ' ' + (c.slotLabels[si] || '') + '</span>'
+                  + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onclick="event.stopPropagation()" onchange="toggleSchedCheck(\'' + esc(s.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
+                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + esc(epShortLabel(s.ep)) + '</div>'
+                  + '</div>';
+              } else if (s.type === 'capcut') {
+                const dName = s.draft.draft_name;
+                const shortD = dName.replace(/_?(720p|1080p|4k)$/i, '').replace(/[_]+/g, ' ').trim();
+                html += '<div class="scard capcut" style="padding:4px 6px;" title="캡컷: ' + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
+                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' 🎬 ' + esc(shortD) + '</div>'
+                  + '</div>';
+              }
+            });
+            const rem = c.perDay - c.stack.length;
+            if (rem > 0) {
+              html += '<div class="scard plan" style="padding:4px 6px;"><div class="scard-sub" style="margin:0;">' + c.stack.length + '/' + c.perDay + ' · 빈칸 ' + rem + '개</div></div>';
+            }
+            html += '</div></td>';
+            return;
+          }
+
+          if (c.type === 'existing') {
+            html += '<td><div class="scard-stack">';
+            c.items.forEach(it => {
+              const isPub = it.status === 'published';
+              const clsBase = isPub ? 'published' : 'keep';
+              const tagTxt = isPub ? '✅ 발행 완료' : '✅ 예약 유지';
+              const lfBadge = (it.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
+              if (it.kind === 'ep') {
+                const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
+                const viewsTxt = (isPub && it.ep.yt_views) ? (' · ' + it.ep.yt_views.toLocaleString() + '회') : '';
+                html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(it.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
+                  + '<div class="scard-top"><span class="scard-tag ' + clsBase + '">' + tagTxt + '</span></div>'
+                  + '<div class="scard-title">' + lfBadge + esc(epShortLabel(it.ep)) + '</div>'
+                  + '<div class="scard-sub">' + esc(it.timeStr || '예약됨') + viewsTxt + '</div>'
+                  + '</div>';
+              } else {
+                const isSel = selectedSlot && selectedSlot.mode === 'ct' && selectedSlot.chId === r.ch.id && selectedSlot.videoId === it.ct.video_id;
+                const viewsTxt = (isPub && it.ct.views) ? (' · ' + Number(it.ct.views).toLocaleString() + '회') : '';
+                html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" title="' + esc(it.ct.title) + '" onclick="selectCtSlot(\'' + esc(r.ch.id) + '\', \'' + esc(it.ct.video_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
+                  + '<div class="scard-top"><span class="scard-tag ' + clsBase + '">' + tagTxt + '</span></div>'
+                  + '<div class="scard-title">' + lfBadge + esc(it.ct.title) + '</div>'
+                  + '<div class="scard-sub">' + esc(it.timeStr || '') + viewsTxt + '</div>'
+                  + '</div>';
+              }
+            });
+            html += '</div></td>';
+          } else if (c.type === 'fill') {
+            const isDone = !!checks[c.checkKey];
+            const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === c.ep.episode_id;
+            const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '') + (isSel ? ' selected' : '');
+            const tagCls = 'scard-tag ' + (c.day.isToday ? 'today' : 'fill');
+            const tagTxt = isDone ? '☑️ 완료' : (c.day.isToday ? '🔥 오늘 채우기' : '🚀 빈칸 채우기');
+            const lfBadge = (c.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
+            html += '<td><div class="' + cls + '" title="' + esc(epDisplayName(c.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
+              + '<div class="scard-top"><span class="' + tagCls + '">' + tagTxt + '</span>'
+              + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onclick="event.stopPropagation()" onchange="toggleSchedCheck(\'' + esc(c.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
+              + '<div class="scard-title">' + lfBadge + esc(epShortLabel(c.ep)) + '</div>'
+              + '<button class="scard-act" onclick="event.stopPropagation(); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">⚡ 업로드·복붙</button>'
+              + '</div></td>';
+          } else if (c.type === 'capcut') {
+            const dName = c.draft.draft_name;
+            const shortD = dName.replace(/_?(720p|1080p|4k)$/i, '').replace(/[_]+/g, ' ').trim();
+            const lfBadge = (c.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
+            html += '<td><div class="scard capcut" title="캡컷 프로젝트: ' + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
+              + '<div class="scard-top"><span class="scard-tag capcut">🎬 캡컷 대기</span></div>'
+              + '<div class="scard-title">' + lfBadge + esc(shortD) + '</div>'
+              + (!IS_MOBILE_UA ? '<button class="scard-act capcut" onclick="event.stopPropagation(); openCapcutApp(\'' + escJs(dName) + '\', this)">🎬 캡컷 열기</button>' : '')
+              + '</div></td>';
+          } else {
+            html += '<td><div class="scard plan"><div style="font-size:11px;font-weight:700;">빈칸</div><div class="scard-sub">제작 예정</div></div></td>';
+          }
+        });
+        html += '</tr>';
+      });
+      html += '</tbody></table></div>';
+
+      // Unified Action Dock (directly below the 7-day table!)
+      html += buildActionDockHtml(matrix);
+
+      app.innerHTML = html;
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
