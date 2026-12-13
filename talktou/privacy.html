@@ -61,19 +61,20 @@
     <article class="doc">
       <h1>개인정보처리방침 (Privacy Policy)</h1>
       <div class="meta">
-        시행일: 2026년 12월 9일 · 최종 개정일: 2026년 12월 13일 · 운영사: IOG (대표: 박남주) · 문의: talktou@tolog.kr · 홈페이지: https://tolog.kr/talktou/
+        시행일: 2026년 12월 9일 · 최종 개정일: 2026년 12월 14일 · 운영사: IOG (대표: 박남주) · 문의: talktou@tolog.kr · 홈페이지: https://tolog.kr/talktou/
       </div>
 
       <h2>1. 개인정보 수집 및 대화 데이터 처리 원칙</h2>
       <p><strong>TalktoU</strong>는 사용자의 사적인 DM 대화 원문, 브라우저 쿠키, 메신저 계정 비밀번호 및 인증 토큰을 영구 저장·수집·판매하지 않습니다.</p>
       <ul>
         <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 내 언어, 상대 언어, 화자 성별, 기본 말투, 플로팅 바 모드, 테마 색상, 패널 위치/크기, 단어장·템플릿 및 Pro 라이선스 키 상태는 사용자 브라우저 내부에 저장됩니다.</li>
-        <li><strong>실시간 번역·TTS 처리 및 단문·학습 익명 캐시 (최대 7일)</strong>: 번역 정확도와 문맥 유지를 위해 <strong>번역 대상 텍스트와 함께 직전 대화 문맥(최대 수 줄) 및 사용자가 직접 입력한 방 메모가 암호화(HTTPS)되어 전송될 수 있으며</strong>, 장문 대화 원문은 서버에 영구 저장하지 않습니다. 단, 응답 속도 향상과 비용 절감을 위해 <strong>48자 이하 짧은 일반 표현의 번역·TTS 결과와 최대 400자 단어 학습 분석 결과</strong>를 개인 식별 정보(사용자 ID·채팅방 정보) 없이 익명 해시 키로 <strong>최대 7일간(<code>TTL 7일</code>, 서버 메모리 캐시 포함 자동 만료)</strong> 임시 캐싱합니다.</li>
-        <li><strong>일일 무료 쿼터 및 Pro 라이선스 기기 인증</strong>: 무료 일일 한도(번역 100회 · AI 5종 5회 · 원어민 보이스 5회) 관리 및 Pro 구독 기기 슬롯(최대 3대) 인증을 위해 익명 기기 ID(<code>X-Client-Id</code>), 라이선스 상태 및 기기 슬롯 정보가 서버(Cloudflare D1)에 최소한으로 보관됩니다.</li>
+        <li><strong>실시간 번역·OCR 이미지·요약/복습 처리 및 단문·학습 익명 캐시 (최대 7일)</strong>: 번역 정확도와 문맥 유지를 위해 <strong>번역 대상 텍스트와 함께 직전 대화 문맥(최대 수 줄) 및 사용자가 직접 입력한 방 메모가 암호화(HTTPS)되어 전송될 수 있으며</strong>, <strong><code>오늘의 복습</code>·<code>AI 비서 스마트 요약</code> 기능 사용 시 최근 대화 문맥 최대 30문장</strong>이 일시 전송될 수 있습니다. 또한 사용자가 직접 클릭하거나 드래그로 선택한 <strong>채팅 이미지·화면 영역 캡처(OCR 번역용)</strong>는 암호화(HTTPS)되어 API로 전송되며 번역 직후 즉시 폐기됩니다. 위 대화 원문과 이미지는 서버에 영구 저장하지 않습니다. 단, 응답 속도 향상과 비용 절감을 위해 <strong>48자 이하 짧은 일반 표현의 번역·TTS 결과와 최대 400자 단어 학습 분석 결과</strong>를 개인 식별 정보(사용자 ID·채팅방 정보) 없이 익명 해시 키로 <strong>최대 7일간(<code>TTL 7일</code>, 서버 메모리 캐시 포함 자동 만료)</strong> 임시 캐싱합니다.</li>
+        <li><strong>외부 환율 정보 익명 조회</strong>: 해외 소싱·단가 계산 편의를 위해 외부 환율 API(<code>https://open.er-api.com</code>)에서 환율 시세 정보만 익명으로 조회합니다. 이 과정에서 사용자의 개인정보나 대화 내용은 일절 전송되지 않습니다.</li>
+        <li><strong>일일 무료 쿼터, 남용 방지 레이트 리밋 및 Pro 라이선스 기기 인증</strong>: 무료 일일 한도(번역 100회 · AI 기능 5회 · 원어민 보이스 5회) 관리 및 Pro 구독 기기 슬롯(최대 3대) 인증을 위해 익명 기기 ID(<code>X-Client-Id</code>), 라이선스 상태 및 기기 슬롯 정보가 서버(Cloudflare D1)에 최소한으로 보관되며, 서비스 남용 방지를 위해 <strong>IP 기반 일시 레이트 리밋 카운터(자동 만료)</strong>를 운영합니다.</li>
         <li><strong>사용자 선택 기능 데이터 보관 (Cloudflare D1)</strong>: 아래 기능은 사용자가 직접 선택하여 이용하는 경우에만 최소한의 데이터를 서버(Cloudflare D1)에 보관하며, 삭제 요청 시 즉시 파기합니다.
           <ul>
             <li><strong>3초 간편 로그인 &amp; 암기 게임 주간 랭킹</strong>: 사용자가 직접 입력한 이메일 주소, 닉네임, 언어별 게임 최고 점수 및 주간 보상 기록</li>
-            <li><strong>인앱 버그·기능 제보</strong>: 사용자가 직접 제출한 제보 내용, 선택 입력 이메일, 오류 진단을 위한 앱 버전·환경 메타데이터</li>
+            <li><strong>인앱 버그·기능 제보</strong>: 사용자가 직접 제출한 제보 내용, 선택 입력 이메일, 오류 진단을 위한 앱 버전·환경 및 <strong>현재 웹 페이지 경로(<code>room</code>) 메타데이터</strong></li>
             <li><strong>Pro 라이선스 키 인증</strong>: 결제 연동(Polar.sh)을 통해 발급된 라이선스 상태 및 등록 기기 ID(기기 해제 시 슬롯 반환)</li>
           </ul>
         </li>
@@ -83,7 +84,7 @@
       <ul>
         <li><code>storage</code>: 언어·성별·말투·테마·패널 크기·단어장 등 사용자 설정을 브라우저 로컬에 저장하기 위해 사용합니다.</li>
         <li><code>activeTab</code> / <code>scripting</code>: 사용자가 확장 아이콘을 클릭하거나 현재 열려 있는 탭에서 플로팅 번역 패널 및 <code>Ctrl+Enter</code> 단축키를 열고 동기화하기 위해 사용합니다.</li>
-        <li><strong>실행 범위 (<code>https://*/*</code>) 및 민감 보안 사이트 자동 차단</strong>: 인스타그램·왓츠앱·페이스북·X·틱톡·쇼피·타오바오·1688 및 전 세계 웹사이트의 DM·채팅 입력창(<code>https://*/*</code>)에서 실시간 번역을 지원합니다. 단, 금융·결제·세무·계정 인증 등 민감 보안 사이트(국내 주요 은행, 홈택스, Google 계정, YouTube Studio, Facebook Business, 로컬호스트 등)에서는 <code>exclude_matches</code> 및 수동 주입 차단 로직으로 자동 실행이 원천 차단됩니다.</li>
+        <li><strong>실행 범위 (<code>https://*/*</code>) 및 민감 보안 사이트 자동 차단</strong>: 글로벌 SNS 웹 메신저, 해외 커머스·소싱 셀러 채팅방, 웹 이메일 및 커뮤니티 댓글창 등 전 세계 웹사이트의 채팅·텍스트 입력창(<code>https://*/*</code>)에서 실시간 번역을 지원합니다. 단, 금융·결제·세무·계정 보안 등 민감 페이지에서는 <code>exclude_matches</code> 및 수동 주입 차단 로직으로 자동 실행이 원천 차단됩니다.</li>
       </ul>
 
       <h2>3. 100% 수동 전송 안전 모드 및 플랫폼 정책 준수</h2>
@@ -100,10 +101,11 @@
       <h1>Privacy Policy (English Summary)</h1>
       <p><strong>TalktoU (Real-Time Native DM Translator)</strong> does not permanently store, sell, or log your private DM conversations, browsing history, cookies, or messenger credentials.</p>
       <ul>
-        <li><strong>Real-Time Translation &amp; 7-Day Anonymous Cache</strong>: For translation accuracy and context continuity, <strong>the text to be translated may be transmitted over HTTPS together with recent conversation context (up to a few preceding lines) and user-entered room memos</strong>; long conversation threads are never permanently stored on our servers. To improve speed and reduce latency, <strong>short common phrases (48 characters or fewer) for translation/TTS and vocabulary breakdown results (up to 400 characters) are temporarily cached for up to 7 days (<code>TTL 7 days</code>, including automatic expiration of server in-memory caches)</strong> using anonymous hash keys without any user ID or chat room metadata.</li>
-        <li><strong>Optional User-Initiated Features (Cloudflare D1)</strong>: Minimal account/service data is stored on Cloudflare D1 only when you explicitly opt in—specifically: (1) 3-second sign-in &amp; weekly vocabulary game leaderboard (email, nickname, scores), (2) in-app bug/feature reports (submitted message, optional email, app environment metadata), and (3) Pro license key verification &amp; device slots (up to 3 devices via <code>X-Client-Id</code>).</li>
+        <li><strong>Real-Time Translation, OCR Image Capture, Review/Summary Context &amp; 7-Day Anonymous Cache</strong>: For translation accuracy and context continuity, <strong>the text to be translated may be transmitted over HTTPS together with recent conversation context (up to a few preceding lines) and user-entered room memos</strong>. When you invoke <strong>Daily Review or AI Assistant Smart Summary, up to 30 recent conversation messages</strong> may be temporarily transmitted over HTTPS. When you explicitly click or drag-select a <strong>chat image or screen region for OCR translation</strong>, that image is transmitted over HTTPS to our API and discarded immediately after translation. None of these conversation logs or images are permanently stored on our servers. To improve speed and reduce latency, <strong>short common phrases (48 characters or fewer) for translation/TTS and vocabulary breakdown results (up to 400 characters) are temporarily cached for up to 7 days (<code>TTL 7 days</code>, including automatic expiration of server in-memory caches)</strong> using anonymous hash keys without any user ID or chat room metadata.</li>
+        <li><strong>Anonymous Exchange Rate Lookup</strong>: To assist with cross-border pricing and currency hints, TalktoU anonymously queries public exchange rates from <code>https://open.er-api.com</code>. No personal data or conversation content is ever sent to this endpoint.</li>
+        <li><strong>Abuse Prevention &amp; Optional User-Initiated Features (Cloudflare D1)</strong>: To prevent abuse, we maintain temporary, auto-expiring <strong>IP-based rate-limit counters</strong>. Minimal account/service data is stored on Cloudflare D1 only when you explicitly opt in—specifically: (1) 3-second sign-in &amp; weekly vocabulary game leaderboard (email, nickname, scores), (2) in-app bug/feature reports (submitted message, optional email, app environment metadata, and the <strong>current web page path (<code>room</code>) metadata</strong> included upon user submission), and (3) Pro license key verification &amp; device slots (up to 3 devices via <code>X-Client-Id</code>).</li>
         <li><strong>Local Preferences</strong>: Language, tone, gender, theme, panel layout, vocabulary book, and Pro license key status are stored locally in <code>chrome.storage.local</code> on your device.</li>
-        <li><strong>Execution Scope &amp; Sensitive Site Blocking</strong>: TalktoU supports real-time translation across Instagram, WhatsApp, Facebook, X, TikTok, Shopee, Taobao, 1688, and DM/chat inputs on websites worldwide (<code>https://*/*</code>), while automatically blocking execution and manual injection on sensitive financial, payment, tax, and account-authentication sites (banks, Hometax, Google Account, YouTube Studio, Facebook Business, localhost).</li>
+        <li><strong>Execution Scope &amp; Sensitive Site Blocking</strong>: TalktoU supports real-time translation across global web messengers, cross-border e-commerce/sourcing chats, webmail, and web chat/text inputs worldwide (<code>https://*/*</code>), while automatically blocking execution and manual injection on sensitive financial, payment, tax, and account-security sites.</li>
         <li><strong>Minimal Permissions &amp; 100% Manual Send Safety</strong>: Uses only <code>storage</code>, <code>activeTab</code>, and <code>scripting</code>. The extension never auto-sends messages or runs account automation macros. Users always review and send messages manually.</li>
         <li>Contact &amp; Data Deletion Requests: <strong><a href="mailto:talktou@tolog.kr" style="color:#60a5fa;">talktou@tolog.kr</a></strong></li>
       </ul>
