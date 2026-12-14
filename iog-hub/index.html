@@ -926,23 +926,36 @@
       try {
         let liveHub = null;
         if (forceLive && !IS_MOBILE_UA) {
-          statusEl.innerText = '유튜브 실시간 추적 중...';
+          statusEl.innerText = '유튜브·멀티플랫폼 동시 스캔 중...';
           try {
             const ctrl = new AbortController();
             const timer = setTimeout(() => ctrl.abort(), 35000);
-            const r = await fetch('http://127.0.0.1:8790/api/sync-hub', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: '{}',
-              signal: ctrl.signal
-            });
+            const [ytRes, platRes] = await Promise.allSettled([
+              fetch('http://127.0.0.1:8790/api/sync-hub', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: '{}',
+                signal: ctrl.signal
+              }).then(r => r.ok ? r.json() : null),
+              fetch('http://127.0.0.1:8899/api/scan-platforms', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: '{}',
+                signal: ctrl.signal
+              }).then(r => r.ok ? r.json() : null)
+            ]);
             clearTimeout(timer);
-            if (r.ok) {
-              const j = await r.json();
-              if (j && j.ok && j.hub) {
-                liveHub = j.hub;
-                showToast('유튜브 실시간 동기화 완료 ✓');
-              }
+            const ytJson = ytRes.status === 'fulfilled' ? ytRes.value : null;
+            const platJson = platRes.status === 'fulfilled' ? platRes.value : null;
+            if (ytJson && ytJson.ok && ytJson.hub) {
+              liveHub = ytJson.hub;
+            }
+            if (platJson && platJson.ok && platJson.platform_missing) {
+              if (liveHub) liveHub.platform_missing = platJson.platform_missing;
+              else if (HUB) HUB.platform_missing = platJson.platform_missing;
+            }
+            if (liveHub) {
+              showToast('유튜브 + 멀티플랫폼 동시 스캔 완료 ✓');
             }
           } catch (e) {
             // PC 외부(아이폰 등)에서는 조용히 정적 data.json 새로고침으로 폴백
