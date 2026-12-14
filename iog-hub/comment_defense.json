@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 10,
+  "pending_defense": 9,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -287,8 +287,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "고증 매의 눈 인정합니다 형님 👍 실제 HITRON 부대 주력 기체는 MH-65 돌핀인데 단속 자료화면 교차 편집 과정에서 다른 기체가 섞였습니다. 다음 편부터 헬기·총기 고증 100% 칼같이 맞추겠습니다!",
       "rebuttal_source": "ai"
     },
