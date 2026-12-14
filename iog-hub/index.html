@@ -523,6 +523,51 @@
     .miss-empty-ok h3 { font-size: 18px; font-weight: 900; color: #15803d; margin: 0 0 6px; }
     .miss-empty-ok p { font-size: 13px; color: #166534; margin: 0; }
 
+    /* Comment Defense Page (Page 6) */
+    .page-tab .p-badge.def-warn { background: #fee2e2; color: #b91c1c; }
+    .page-tab.active .p-badge.def-warn { background: #fecaca; color: #991b1b; }
+    .def-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 960px) { .def-list { grid-template-columns: 1fr; } }
+    .def-card {
+      background: var(--card); border: 1.5px solid #fecaca; border-radius: 16px;
+      padding: 15px; display: flex; flex-direction: column; gap: 10px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      background: linear-gradient(180deg, #fff5f5 0%, #ffffff 28%);
+    }
+    .def-card.is-done { border-color: #bbf7d0; background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 28%); opacity: 0.88; }
+    .def-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .def-ch-tag { font-size: 12.5px; font-weight: 900; color: #0f172a; display: inline-flex; align-items: center; gap: 6px; }
+    .def-cat { font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: #fee2e2; color: #b91c1c; }
+    .def-cat.done { background: #dcfce7; color: #15803d; }
+    .def-vid { font-size: 11.5px; color: #475569; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .def-orig {
+      background: #fff1f2; border: 1px solid #fecdd3; border-radius: 11px; padding: 10px 12px;
+      font-size: 12.5px; color: #1e293b; line-height: 1.48; word-break: break-word;
+    }
+    .def-orig-author { font-size: 11.5px; font-weight: 900; color: #be123c; margin-bottom: 4px; display: flex; justify-content: space-between; }
+    .def-reb-label { font-size: 11.5px; font-weight: 800; color: #1e40af; display: flex; align-items: center; justify-content: space-between; }
+    .def-reb-ta {
+      width: 100%; min-height: 84px; border: 1.5px solid #bfdbfe; border-radius: 10px;
+      padding: 9px 11px; font-family: inherit; font-size: 12.5px; line-height: 1.48; color: #0f172a;
+      background: #f8fafc; resize: vertical; box-sizing: border-box;
+    }
+    .def-reb-ta:focus { outline: none; border-color: #2563eb; background: #fff; }
+    .def-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
+    .def-btn-launch {
+      flex: 1; min-width: 175px; border: none; border-radius: 10px; padding: 9px 12px;
+      background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%); color: #fff;
+      font-family: inherit; font-size: 12.5px; font-weight: 900; cursor: pointer;
+      box-shadow: 0 3px 10px rgba(220, 38, 38, 0.25);
+    }
+    .def-btn-launch:hover { filter: brightness(1.06); }
+    .def-btn-launch:disabled { opacity: 0.6; cursor: wait; }
+    .def-btn-sub {
+      border: 1.5px solid #cbd5e1; background: #fff; color: #334155;
+      border-radius: 10px; padding: 8px 10px; font-family: inherit; font-size: 12px; font-weight: 800; cursor: pointer;
+    }
+    .def-btn-sub:hover { background: #f1f5f9; }
+    .def-btn-sub.done-ok { border-color: #86efac; background: #f0fdf4; color: #15803d; }
+
     /* Page 2: 1일 1쇼츠 일정표 */
     .sched-kpis {
       display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px;
@@ -842,12 +887,17 @@
         <span>⚠️ 누락 관리</span>
         <span id="ptab4-badge" class="p-badge miss-warn" style="display:none"></span>
       </button>
-      <button id="ptab-2" class="page-tab" onclick="setPage(2)">
+      <button id="ptab-6" class="page-tab" onclick="setPage(6)">
         <span class="p-num">3</span>
+        <span>🛡️ 댓글 방어</span>
+        <span id="ptab6-badge" class="p-badge def-warn" style="display:none"></span>
+      </button>
+      <button id="ptab-2" class="page-tab" onclick="setPage(2)">
+        <span class="p-num">4</span>
         <span>🔥 역주행 스튜디오</span>
       </button>
       <button id="ptab-3" class="page-tab" onclick="setPage(3)">
-        <span class="p-num">4</span>
+        <span class="p-num">5</span>
         <span>📱 앱 스튜디오</span>
       </button>
     </div>
@@ -861,7 +911,11 @@
     let activePage = 1;
     let schedFilter = 'all';
     let missingOnlyMode = true;
+    let COMMENT_DEF = null;
+    let defStatusFilter = 'pending';
+    let defChFilter = 'all';
     const PLAT_MANUAL_STORE_KEY = 'iog_hub_plat_manual_v1';
+    const DEF_DONE_STORE_KEY = 'iog_hub_comment_def_done_v1';
     let selectedSlot = null; // { mode: 'ep'|'ct'|'capcut', chId, epId, dayYmd, dayLabel, time, ctItem, rowLabel }
     let CAPCUT_DRAFTS = null;
     const SCHED_CHECK_KEY = 'iog_hub_sched_checks_v1';
@@ -980,6 +1034,7 @@
           if (qPage === '2' || qPage === 'resurgence') activePage = 2;
           else if (qPage === '3' || qPage === 'app' || qPage === 'appstudio') activePage = 3;
           else if (qPage === '4' || qPage === 'missing') activePage = 4;
+          else if (qPage === '6' || qPage === 'defense' || qPage === 'comments') activePage = 6;
           else activePage = 1;
         }
 
@@ -1004,6 +1059,7 @@
           }
         }
         render();
+        loadCommentDefense(false);
       } catch (e) {
         document.getElementById('app').innerHTML = '<div class="loading">불러오기 실패: ' + esc(e.message) + '</div>';
       } finally {
@@ -1021,6 +1077,10 @@
       updatePageNavUI();
       if (activePage === 5) {
         renderPromoPage();
+        return;
+      }
+      if (activePage === 6) {
+        renderCommentDefensePage();
         return;
       }
       if (activePage === 4) {
@@ -2465,16 +2525,19 @@
       const t2 = document.getElementById('ptab-2');
       const t3 = document.getElementById('ptab-3');
       const t4 = document.getElementById('ptab-4');
+      const t6 = document.getElementById('ptab-6');
       const badge = document.getElementById('ptab1-badge');
       const missBadge = document.getElementById('ptab4-badge');
+      const defBadge = document.getElementById('ptab6-badge');
       if (wrap) {
-        wrap.classList.toggle('wide', activePage === 1 || activePage === 4);
+        wrap.classList.toggle('wide', activePage === 1 || activePage === 4 || activePage === 6);
         wrap.classList.toggle('wider', activePage === 2 || activePage === 3);
       }
       if (t1) t1.classList.toggle('active', activePage === 1);
       if (t2) t2.classList.toggle('active', activePage === 2);
       if (t3) t3.classList.toggle('active', activePage === 3);
       if (t4) t4.classList.toggle('active', activePage === 4);
+      if (t6) t6.classList.toggle('active', activePage === 6);
       if (badge && HUB) {
         const m = buildScheduleMatrix();
         if (m.fills.length > 0) {
@@ -2495,16 +2558,28 @@
           missBadge.textContent = '0건 ✓';
         }
       }
+      if (defBadge && COMMENT_DEF) {
+        const pCnt = countPendingDefense();
+        defBadge.style.display = 'inline-block';
+        if (pCnt > 0) {
+          defBadge.className = 'p-badge def-warn';
+          defBadge.textContent = pCnt + '건';
+        } else {
+          defBadge.className = 'p-badge miss-ok';
+          defBadge.textContent = '0건 ✓';
+        }
+      }
     }
 
     function setPage(p) {
-      activePage = p === 2 ? 2 : (p === 3 ? 3 : (p === 4 ? 4 : (p === 5 ? 5 : 1)));
+      activePage = [1, 2, 3, 4, 5, 6].includes(p) ? p : 1;
       try {
         const u = new URL(window.location.href);
         if (activePage === 2) u.searchParams.set('page', '2');
         else if (activePage === 3) u.searchParams.set('page', '3');
         else if (activePage === 4) u.searchParams.set('page', 'missing');
         else if (activePage === 5) u.searchParams.set('page', 'promo');
+        else if (activePage === 6) u.searchParams.set('page', 'defense');
         else u.searchParams.delete('page');
         window.history.replaceState({}, '', u.toString());
       } catch {}
@@ -2990,6 +3065,265 @@
       app.innerHTML = html;
     }
 
+    function getDefDoneMap() {
+      try { return JSON.parse(localStorage.getItem(DEF_DONE_STORE_KEY) || '{}') || {}; }
+      catch { return {}; }
+    }
+    function setDefDoneMap(m) {
+      try { localStorage.setItem(DEF_DONE_STORE_KEY, JSON.stringify(m || {})); } catch {}
+    }
+
+    function isCommentEffectivelyDefended(c) {
+      if (c.defended || c.owner_replied || c.manual_done) return true;
+      const m = getDefDoneMap();
+      return !!m[c.comment_id];
+    }
+
+    function countPendingDefense() {
+      if (!COMMENT_DEF || !Array.isArray(COMMENT_DEF.negative_comments)) return 0;
+      return COMMENT_DEF.negative_comments.filter(c => !isCommentEffectivelyDefended(c)).length;
+    }
+
+    async function loadCommentDefense(forceLive) {
+      try {
+        if (forceLive && !IS_MOBILE_UA) {
+          const r = await fetch(YMT_BRIDGE_URL + '/api/sync-comments', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: '{}'
+          });
+          const j = await r.json();
+          if (r.ok && j && j.ok && j.data) {
+            COMMENT_DEF = j.data;
+            updatePageNavUI();
+            if (activePage === 6) renderCommentDefensePage();
+            return true;
+          }
+        }
+        const res = await fetch('./comment_defense.json?t=' + Date.now(), { cache: 'no-store' });
+        if (res.ok) {
+          COMMENT_DEF = await res.json();
+          updatePageNavUI();
+          if (activePage === 6) renderCommentDefensePage();
+          return true;
+        }
+      } catch (_) {}
+      return false;
+    }
+
+    async function triggerSyncComments(btn) {
+      if (IS_MOBILE_UA) {
+        showToast('📱 실시간 댓글 스캔은 PC에서 실행하세요');
+        return;
+      }
+      const orig = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '⏳ 7개 채널 댓글 스캔 중...';
+      try {
+        const ok = await loadCommentDefense(true);
+        if (!ok) throw new Error('로컬 브리지(:8899) 응답 없음');
+        btn.innerHTML = '✅ 스캔 완료!';
+        showToast('전 채널(리얼리즘 제외) 부정 댓글 실시간 스캔 완료 ✓');
+        setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 1800);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerHTML = orig;
+        alert('댓글 스캔 실패: ' + e.message);
+      }
+    }
+
+    async function saveCommentRebuttal(cid, btn) {
+      const ta = document.getElementById('def-ta-' + cid);
+      const txt = ta ? ta.value.trim() : '';
+      if (!txt) { showToast('반박 내용을 입력해 주세요'); return; }
+      if (COMMENT_DEF && Array.isArray(COMMENT_DEF.negative_comments)) {
+        const item = COMMENT_DEF.negative_comments.find(x => x.comment_id === cid);
+        if (item) item.rebuttal = txt;
+      }
+      if (!IS_MOBILE_UA) {
+        try {
+          await fetch(YMT_BRIDGE_URL + '/api/save-rebuttal', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ comment_id: cid, reply: txt })
+          });
+        } catch (_) {}
+      }
+      if (btn) {
+        const orig = btn.innerText;
+        btn.innerText = '✅ 저장됨';
+        setTimeout(() => { btn.innerText = orig; }, 1200);
+      }
+      showToast('반박글 저장 완료 ✓');
+    }
+
+    async function toggleCommentDefended(cid, markDone) {
+      const m = getDefDoneMap();
+      if (markDone) m[cid] = true;
+      else delete m[cid];
+      setDefDoneMap(m);
+      if (COMMENT_DEF && Array.isArray(COMMENT_DEF.negative_comments)) {
+        const item = COMMENT_DEF.negative_comments.find(x => x.comment_id === cid);
+        if (item) {
+          item.manual_done = !!markDone;
+          item.defended = !!(item.owner_replied || markDone);
+        }
+      }
+      updatePageNavUI();
+      renderCommentDefensePage();
+      showToast(markDone ? '✅ 방어 완료 처리되었습니다' : '↩️ 방어 대기로 되돌렸습니다');
+      if (!IS_MOBILE_UA) {
+        try {
+          await fetch(YMT_BRIDGE_URL + '/api/mark-comment-defended', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ comment_id: cid, done: !!markDone })
+          });
+        } catch (_) {}
+      }
+    }
+
+    async function launchCommentDefense(btn, cid) {
+      if (!COMMENT_DEF || !Array.isArray(COMMENT_DEF.negative_comments)) return;
+      const item = COMMENT_DEF.negative_comments.find(x => x.comment_id === cid);
+      if (!item) return;
+      const ta = document.getElementById('def-ta-' + cid);
+      const reb = ta ? ta.value.trim() : (item.rebuttal || '');
+      if (reb) item.rebuttal = reb;
+
+      if (IS_MOBILE_UA) {
+        if (reb && navigator.clipboard) { try { await navigator.clipboard.writeText(reb); } catch (_) {} }
+        if (item.video_url) window.open(item.video_url, '_blank', 'noopener');
+        showToast('📋 반박글 복사 완료 · 유튜브 댓글창 열림');
+        return;
+      }
+
+      const orig = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '⏳ 댓글창 여는 중...';
+      try {
+        const res = await fetch(YMT_BRIDGE_URL + '/api/launch-comment-defense', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            channel_id: item.hub_ch_id,
+            comment_id: item.comment_id,
+            video_id: item.video_id,
+            author: item.author,
+            original_text: item.text,
+            rebuttal: reb,
+            video_title: item.video_title
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || ('HTTP ' + res.status));
+        btn.innerHTML = '✅ 열림 · 자동 입력 대기!';
+        showToast('🛡️ [' + data.profile_dir + '] 댓글창 열림 — IOG 도우미가 반박 답글을 자동 입력합니다!');
+        setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 2600);
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerHTML = orig;
+        alert('댓글 방어 창 열기 실패 (PC 브리지 :8899 확인): ' + e.message);
+      }
+    }
+
+    function copyCommentRebuttal(cid, btn) {
+      const ta = document.getElementById('def-ta-' + cid);
+      const txt = ta ? ta.value.trim() : '';
+      if (!txt) return;
+      const done = () => {
+        const orig = btn.innerText;
+        btn.innerText = '✅ 복사됨';
+        showToast('반박글 복사 완료 ✓');
+        setTimeout(() => { btn.innerText = orig; }, 1200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(done).catch(() => fb(txt, done));
+      } else {
+        fb(txt, done);
+      }
+    }
+
+    function setDefStatusFilter(f) { defStatusFilter = f; renderCommentDefensePage(); }
+    function setDefChFilter(ch) { defChFilter = ch; renderCommentDefensePage(); }
+
+    function renderCommentDefensePage() {
+      const app = document.getElementById('app');
+      if (!COMMENT_DEF) {
+        app.innerHTML = '<div class="loading">부정 댓글 방어 데이터를 불러오는 중입니다...</div>';
+        loadCommentDefense(false);
+        return;
+      }
+
+      const allNeg = COMMENT_DEF.negative_comments || [];
+      const pendingList = allNeg.filter(c => !isCommentEffectivelyDefended(c));
+      const doneList = allNeg.filter(c => isCommentEffectivelyDefended(c));
+      const baseList = defStatusFilter === 'pending' ? pendingList : (defStatusFilter === 'done' ? doneList : allNeg);
+      const filtered = defChFilter === 'all' ? baseList : baseList.filter(c => c.hub_ch_id === defChFilter);
+
+      let html = '';
+      html += '<div class="miss-top">'
+        + '<div>'
+        + '<div class="miss-top-title">🛡️ 부정·시비 댓글 방어 센터 <span style="font-size:12px;font-weight:700;color:#64748b;">(리얼리즘 제외 7개 채널)</span></div>'
+        + '<div class="miss-top-sub">최근 스캔: <strong>' + esc(COMMENT_DEF.updated_at || '') + '</strong> · [댓글 열기 + 반박 자동 입력] 클릭 시 해당 채널 브라우저로 이동해 IOG 도우미가 답글창에 자동 입력합니다.</div>'
+        + '</div>'
+        + '<div class="miss-top-actions">'
+        + '<button class="sched-fbtn' + (defStatusFilter === 'pending' ? ' active' : '') + '" onclick="setDefStatusFilter(\'pending\')">🛡️ 방어 필요 (' + pendingList.length + ')</button>'
+        + '<button class="sched-fbtn' + (defStatusFilter === 'done' ? ' active' : '') + '" onclick="setDefStatusFilter(\'done\')">✅ 방어 완료 (' + doneList.length + ')</button>'
+        + '<button class="sched-fbtn' + (defStatusFilter === 'all' ? ' active' : '') + '" onclick="setDefStatusFilter(\'all\')">📋 전체 (' + allNeg.length + ')</button>'
+        + '<button class="miss-btn-scan" onclick="triggerSyncComments(this)">🔍 댓글 실시간 스캔</button>'
+        + '</div></div>';
+
+      // Channel Filter Pills
+      const chCounts = {};
+      baseList.forEach(c => { chCounts[c.hub_ch_id] = (chCounts[c.hub_ch_id] || 0) + 1; });
+      html += '<div class="sched-filters" style="margin-bottom:14px;">'
+        + '<button class="sched-fbtn' + (defChFilter === 'all' ? ' active' : '') + '" onclick="setDefChFilter(\'all\')">전체 채널 (' + baseList.length + ')</button>';
+      (COMMENT_DEF.channels || []).forEach(ch => {
+        const cnt = chCounts[ch.hub_ch_id] || 0;
+        if (cnt > 0 || defChFilter === ch.hub_ch_id) {
+          html += '<button class="sched-fbtn' + (defChFilter === ch.hub_ch_id ? ' active' : '') + '" onclick="setDefChFilter(\'' + esc(ch.hub_ch_id) + '\')">' + esc(ch.name) + ' (' + cnt + ')</button>';
+        }
+      });
+      html += '</div>';
+
+      if (!filtered.length) {
+        html += '<div class="miss-empty-ok">'
+          + '<h3>🎉 방어할 부정 댓글 0건 — 완벽합니다!</h3>'
+          + '<p>현재 조건에 해당하는 미대응 부정·시비 댓글이 없습니다. 상단 [🔍 댓글 실시간 스캔]으로 새 댓글을 확인할 수 있습니다.</p>'
+          + '</div>';
+      } else {
+        html += '<div class="def-list">';
+        filtered.forEach(c => {
+          const isDone = isCommentEffectivelyDefended(c);
+          const cid = c.comment_id;
+          const dtStr = c.published_at ? c.published_at.slice(5, 10) : '';
+          html += '<div class="def-card' + (isDone ? ' is-done' : '') + '">'
+            + '<div class="def-head">'
+            + '<span class="def-ch-tag">📺 ' + esc(c.channel_name) + '</span>'
+            + '<span class="def-cat' + (isDone ? ' done' : '') + '">' + (isDone ? '✅ 방어 완료' : ('⚠️ ' + esc(c.category))) + '</span>'
+            + '</div>'
+            + '<div class="def-vid" title="' + esc(c.video_title) + '">🎬 ' + esc(c.video_title || c.video_id) + (dtStr ? (' · ' + esc(dtStr)) : '') + '</div>'
+            + '<div class="def-orig">'
+            + '<div class="def-orig-author"><span>' + esc(c.author || '시청자') + '</span><span>👍 ' + (c.likes || 0) + '</span></div>'
+            + '<div>' + esc(c.text) + '</div>'
+            + '</div>'
+            + '<div class="def-reb-label"><span>💬 맞춤 반박 답글 (수정 가능)</span><span style="font-size:10.5px;color:#64748b;">' + (c.rebuttal_source === 'ai' ? '✨ 맞춤 작성됨' : (c.rebuttal_source === 'user' ? '✏️ 수정 저장됨' : '기본 템플릿')) + '</span></div>'
+            + '<textarea id="def-ta-' + esc(cid) + '" class="def-reb-ta">' + esc(c.rebuttal || '') + '</textarea>'
+            + '<div class="def-actions">'
+            + '<button class="def-btn-launch" onclick=\'launchCommentDefense(this, ' + JSON.stringify(cid) + ')\'>🛡️ 댓글 열기 + 반박 자동 입력</button>'
+            + '<button class="def-btn-sub" onclick=\'copyCommentRebuttal(' + JSON.stringify(cid) + ', this)\'>📋 복사</button>'
+            + '<button class="def-btn-sub" onclick=\'saveCommentRebuttal(' + JSON.stringify(cid) + ', this)\'>💾 저장</button>'
+            + '<button class="def-btn-sub' + (isDone ? ' done-ok' : '') + '" onclick=\'toggleCommentDefended(' + JSON.stringify(cid) + ', ' + (!isDone) + ')\'>' + (isDone ? '↩️ 되돌리기' : '✓ 방어 완료') + '</button>'
+            + '</div>'
+            + '</div>';
+        });
+        html += '</div>';
+      }
+
+      app.innerHTML = html;
+    }
+
     window.addEventListener('message', (ev) => {
       if (ev && ev.data && ev.data.type === 'iog-resurgence-height' && Number(ev.data.height) > 200) {
         const fr = document.getElementById('resurgenceFrame');
@@ -3075,6 +3409,7 @@
         }
         showToast('✅ 발행 완료로 동기화되었습니다!');
         render();
+        loadCommentDefense(false);
       } catch (e) {
         btn.disabled = false;
         btn.innerText = orig;
