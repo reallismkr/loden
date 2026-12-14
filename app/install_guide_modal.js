@@ -1,7 +1,6 @@
 /**
  * OneClip Studio — Post-Download Thank-You & 30-Second 1080p Video Install Guide Modal
- * Modular trigger: set `window.ONECLIP_INSTALL_MODAL_ENABLED = false` (or remove this script)
- * when switching primary CTA to the Chrome Web Store listing after approval.
+ * Triggered ONLY on manual PC Full Edition ZIP downloads (never on Chrome Web Store 1-click links).
  */
 (function () {
   "use strict";
