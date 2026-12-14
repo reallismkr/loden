@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14 13:59 (파타야)",
+  "updated_at": "2026-12-14 14:00 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9067,9 +9067,9 @@
   ],
   "ct_synced_at": "2026-12-14 15:59:04 KST",
   "platform_missing": {
-    "updated_at": "2026-12-14 13:59",
-    "scanned_at": "2026-12-12T19:22:43.000Z",
-    "total_missing": 8,
+    "updated_at": "2026-12-14 14:00",
+    "scanned_at": "2026-12-14T07:00:15.769Z",
+    "total_missing": 2,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -9116,39 +9116,39 @@
             "key": "realism:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reels/",
+            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg4tXstmYmC/",
             "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
-            "scanned_date": "12/7"
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
+            "scanned_date": "12/13"
           },
           {
             "id": "facebook",
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/realism.kr/reels/",
+            "profile_url": "https://www.facebook.com/reel/1142464165447693/?s=fb_shorts_profile&stack_idx=0",
             "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
-            "scanned_date": "12/7"
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
+            "scanned_date": ""
           },
           {
             "id": "tiktok",
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718072747301063954",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "미·중 2개국만 독점하던 초음속 호위 전자전기, 한국이 KF-21EJ로 뚫어버림ㄷㄷ 포드 3개 떼면 전투기로 변신까지?! #...",
-            "scanned_date": "12/13"
+            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+            "scanned_date": "12/14"
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -9184,27 +9184,27 @@
             "key": "beastmode:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-            "status": "missing",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg4xrthEYZB/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물 #CIWS #CRAM",
-            "scanned_date": "12/7"
+            "scanned_title": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새. 수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아",
+            "scanned_date": "12/13"
           },
           {
             "id": "tiktok",
             "key": "beastmode:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718326323956944180",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718336448587468050",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10",
-            "scanned_date": "12/13"
+            "scanned_title": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥",
+            "scanned_date": "12/14"
           }
         ],
-        "missing_count": 2
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
@@ -9241,23 +9241,23 @@
             "key": "kimdaehan:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reel/DgcfTFEC2rm/",
-            "status": "missing",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg4tj2vSnED/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본 간사이공항은 11m 가라앉는데, 갯벌 위 인천공항은 3cm도 안 꺼진 미친 이유 🇰🇷✈️ 1990년대 초, 전 세계 전문가들은 서해 갯벌에 공항",
-            "scanned_date": "12/2"
+            "scanned_title": "평택 논밭에 여의도 5배 미국 도시를 통째로 세운 한국 기술력 🇰🇷🇺🇸 전 세계 해외 미군 기지 중 압도적 세계 최대 규모, 평택 캠프 험프리스.",
+            "scanned_date": "12/13"
           },
           {
             "id": "facebook",
             "key": "kimdaehan:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1152121997735699/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
+            "profile_url": "https://www.facebook.com/reel/1478721520995464/?s=fb_shorts_profile&stack_idx=0",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본 간사이공항은 바다로 11m 넘게 가라앉고 있는데, 더 물렁한 서해 갯벌 위에 지은 우리 인천국제공항은 왜 3cm도 안 꺼졌을까요? 🇰🇷✈️ 19",
+            "scanned_title": "평택 논밭에 여의도 5배 미국 도시를 통째로 세운 한국 기술력 🇰🇷🇺🇸 전 세계 해외 미군 기지 중 압도적 세계 최대 규모, 평택 캠프 험프리스.",
             "scanned_date": ""
           },
           {
@@ -9265,15 +9265,15 @@
             "key": "kimdaehan:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7715337982005218578",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7718740667333152007",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본 공항이 11m 가라앉을때, 한국 공항은 멀쩡했던 이유",
-            "scanned_date": "12/13"
+            "scanned_title": "평택 논밭 밑을 걷어내니 여의도 5배 크기 세계 최대 해외 미군기지가 숨어 있었다 ㄷㄷ 🇰🇷🇺🇸 1,100만㎥ 성토 + 51...",
+            "scanned_date": "12/14"
           }
         ],
-        "missing_count": 3
+        "missing_count": 0
       }
     ]
   }
