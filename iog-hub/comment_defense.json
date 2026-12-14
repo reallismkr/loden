@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 9,
+  "pending_defense": 8,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -233,8 +233,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "형님 눈썰미 인정합니다 👍 초반 해안경비대 마약선 단속 자료화면(AR 계열)이 같이 들어가서 헷갈리게 해드렸네요! 실제 HITRON 부대가 마약선 엔진을 한 방에 뚫어 멈추는 주력 대물 저격총이 바렛 M107입니다. 다음 편부터 실총기 고증 컷 100% 칼같이 맞추겠습니다!",
       "rebuttal_source": "ai"
     },
