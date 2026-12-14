@@ -288,7 +288,15 @@
 
   function sanitizeDownloadHref(href) {
     const raw = String(href || "").trim();
-    if (/^(\.\/|\/|https:\/\/)/i.test(raw)) return raw;
+    if (!raw || raw.startsWith("//") || raw.startsWith("/\\")) {
+      return CONFIG.defaultDownloadHref;
+    }
+    try {
+      const u = new URL(raw, window.location.href || window.location.origin);
+      if ((u.protocol === "https:" || u.protocol === "http:") && u.origin === window.location.origin) {
+        return u.href;
+      }
+    } catch (_) {}
     return CONFIG.defaultDownloadHref;
   }
 

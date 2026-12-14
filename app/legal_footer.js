@@ -13,7 +13,7 @@
     bizRegNo: "713-27-00909",
     mailOrderNo: "통신판매업 신고 진행 중",
     address: "사업장 소재지 등록 예정 (대한민국)",
-    phone: "이메일 고객센터 (reallismkr@gmail.com)",
+    phone: "010-4059-5060",
   };
 
   window.ONECLIP_BUSINESS_INFO = ONECLIP_BUSINESS_INFO;
