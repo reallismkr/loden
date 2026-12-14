@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14 18:27 KST",
+  "updated_at": "2026-12-14 19:23 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 101085
+          "yt_views": 105192
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 45453
+          "yt_views": 46354
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 357451
+          "yt_views": 357574
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 24118
+          "yt_views": 24164
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -492,7 +492,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "_Sfylzbu5-4",
-          "yt_views": 23199
+          "yt_views": 23227
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -594,7 +594,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "8Wd24E9N7M0",
-          "yt_views": 17221
+          "yt_views": 17225
         }
       ],
       "ct_schedule": [
@@ -605,7 +605,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 101085
+          "views": 105192
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 45453
+          "views": 46354
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 24118
+          "views": 24164
         },
         {
           "video_id": "5rM53phEF6o",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 357451
+          "views": 357574
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -641,7 +641,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 12810
+          "views": 12820
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 76679
+          "views": 76767
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -659,7 +659,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23199
+          "views": 23227
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -668,7 +668,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17221
+          "views": 17225
         },
         {
           "video_id": "NtxwxHv8ARM",
@@ -677,7 +677,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14210
+          "views": 14225
         },
         {
           "video_id": "YUld9UKFaLs",
@@ -704,7 +704,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 58912
+          "views": 58937
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -749,7 +749,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40118
+          "views": 40129
         },
         {
           "video_id": "yPy11CQUX9I",
@@ -821,7 +821,7 @@
           "published_at": "2026-11-22 21:35",
           "is_short": false,
           "track": "longform",
-          "views": 226832
+          "views": 226855
         }
       ],
       "capcut_queue": [
@@ -1648,7 +1648,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "tTsnZShIugs",
-          "yt_views": 207
+          "yt_views": 772
         },
         {
           "episode_id": "20261205_08_남극_장보고_과학기지",
@@ -2017,7 +2017,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 207
+          "views": 772
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -2422,7 +2422,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 19:00",
           "yt_video_id": "vk6QNpErc0g",
-          "yt_views": 7893
+          "yt_views": 7935
         },
         {
           "schema_version": "1.0",
@@ -2537,7 +2537,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 67
+          "yt_views": 244
         },
         {
           "schema_version": "1.0",
@@ -2768,7 +2768,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 3074
+          "yt_views": 3227
         },
         {
           "schema_version": "1.0",
@@ -2998,7 +2998,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "HSHtIdg8e8g",
-          "yt_views": 163
+          "yt_views": 164
         },
         {
           "schema_version": "1.0",
@@ -3113,7 +3113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "xqAXMrgaNh0",
-          "yt_views": 1453
+          "yt_views": 1455
         },
         {
           "schema_version": "1.0",
@@ -3336,7 +3336,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 67
+          "views": 244
         },
         {
           "video_id": "2XuMathNBb4",
@@ -3345,7 +3345,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3074
+          "views": 3227
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3354,7 +3354,7 @@
           "published_at": "2026-12-12 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7893
+          "views": 7935
         },
         {
           "video_id": "G0mcPvSV6oc",
@@ -3381,7 +3381,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 163
+          "views": 164
         },
         {
           "video_id": "xqAXMrgaNh0",
@@ -3390,7 +3390,7 @@
           "published_at": "2026-12-07 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1453
+          "views": 1455
         },
         {
           "video_id": "JP4mfaoYLOU",
@@ -3709,7 +3709,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 22:00",
           "yt_video_id": "3PgzSuSy-So",
-          "yt_views": 2222
+          "yt_views": 2233
         },
         {
           "episode_id": "EP07_Tunnel_Boring_Machine",
@@ -4381,7 +4381,7 @@
           "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2222
+          "views": 2233
         },
         {
           "video_id": "c_3d9Gs03pU",
@@ -4576,7 +4576,8 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1QYcidgLHIUotayWQv4TTHG8iqZjTT_K0&export=download&confirm=t",
               "directUrl": "./media/05_loden_EP136_G_차량용360원형테이블_261214.mp4"
             }
-          ]
+          ],
+          "publish_status": "published"
         },
         {
           "episode_id": "EP130_G_수면마그네슘_261209",
@@ -6373,13 +6374,7 @@
           "publish_status": "published"
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP135_G_거울포켓면도기_261212",
-          "ep_num": 135,
-          "track": "shorts"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "06_beastmode",
@@ -6458,7 +6453,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "schedule_note": "[2026-12-14(월)]",
           "published_at": "2026-12-14 20:30",
           "yt_video_id": "NR7L5T3L1B8",
@@ -6608,7 +6603,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 2917
+          "yt_views": 3038
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -6705,7 +6700,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 20:30",
           "yt_video_id": "wy30_NTMHSE",
-          "yt_views": 58
+          "yt_views": 59
         },
         {
           "episode_id": "BM_06_MG42_히틀러의_전기톱",
@@ -7096,7 +7091,7 @@
         {
           "video_id": "NR7L5T3L1B8",
           "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
-          "status": "scheduled",
+          "status": "published",
           "published_at": "2026-12-14 20:30",
           "is_short": true,
           "track": "shorts",
@@ -7109,7 +7104,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2917
+          "views": 3038
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -7127,7 +7122,7 @@
           "published_at": "2026-12-11 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 58
+          "views": 59
         },
         {
           "video_id": "RxV8W4FGMUE",
@@ -7190,7 +7185,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1552
+          "views": 1554
         },
         {
           "video_id": "askhJ63vkOQ",
@@ -7199,7 +7194,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472304
+          "views": 472320
         },
         {
           "video_id": "LwhojAltQPk",
@@ -7262,7 +7257,7 @@
           "published_at": "2026-06-13 21:54",
           "is_short": true,
           "track": "shorts",
-          "views": 145554
+          "views": 145556
         },
         {
           "video_id": "cXfx73-SGYk",
@@ -7808,7 +7803,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 22:00",
           "yt_video_id": "MGFnPwpHYUY",
-          "yt_views": 1215
+          "yt_views": 1216
         },
         {
           "episode_id": "EP08_ERA_Explosive_Armor",
@@ -8434,7 +8429,7 @@
           "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1215
+          "views": 1216
         },
         {
           "video_id": "EiR4cA6qF9Q",
@@ -8541,7 +8536,7 @@
           "platforms": [],
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "EZVD_cbx8Qg",
-          "yt_views": 591
+          "yt_views": 619
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠02_빈속커피_위장10분",
@@ -8561,7 +8556,7 @@
           "platforms": [],
           "published_at": "2026-12-14 19:30",
           "yt_video_id": "0kyl6357RoA",
-          "yt_views": 0
+          "yt_views": 8
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠03_아침찬물_혈관수축",
@@ -8601,7 +8596,7 @@
           "published_at": "2026-12-14 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 8
         },
         {
           "video_id": "EZVD_cbx8Qg",
@@ -8610,7 +8605,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 591
+          "views": 619
         },
         {
           "video_id": "uFicIvKV5VA",
@@ -9014,7 +9009,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "lWSP5im1DK4",
-          "yt_views": 0
+          "yt_views": 1
         }
       ],
       "ct_schedule": [
@@ -9025,7 +9020,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": false,
           "track": "longform",
-          "views": 0
+          "views": 1
         },
         {
           "video_id": "002sbS7hjww",
@@ -9058,5 +9053,213 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-14 20:23:26 KST"
+  "ct_synced_at": "2026-12-14 21:23:46 KST",
+  "platform_missing": {
+    "updated_at": "2026-12-14 19:23",
+    "scanned_at": "2026-12-14T09:12:15.378Z",
+    "total_missing": 1,
+    "channels": [
+      {
+        "hub_ch_id": "01_realism",
+        "ct_key": "realism",
+        "name": "리얼리즘",
+        "avatar": "./avatars/realism.webp",
+        "color": "#1e3a8a",
+        "mono": "리",
+        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
+        "has_lf": true,
+        "youtube_sf": {
+          "id": "UKw805NMnPo",
+          "title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/UKw805NMnPo/maxresdefault.jpg",
+          "date": "12/13",
+          "date_ymd": "2026-12-13",
+          "days_ago": 1,
+          "url": "https://www.youtube.com/watch?v=UKw805NMnPo",
+          "is_scheduled": false,
+          "duration_sec": 120,
+          "hub_episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
+          "hub_episode_title": "SF09 (2M_09) — “고작 4.5세대” 비웃던 한국, KF-21에 AI 무인기 12대+국산 AI 반도체까지 × 양면 55도 조약돌 손난로",
+          "video_filename": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4"
+        },
+        "youtube_lf": {
+          "id": "coOvbS8IVXw",
+          "title": "“보잉도 3년 줄 서는데 한국은 5개월?” 사천 공장 26대 동시 조립 포착되자 에어버스 CEO 충격 실토! 비웃던 中 입 꾹 닫은 ‘1,100도 괴물 소재’",
+          "thumb": "https://i.ytimg.com/vi/coOvbS8IVXw/maxresdefault.jpg",
+          "date": "12/9",
+          "date_ymd": "2026-12-09",
+          "days_ago": 5,
+          "url": "https://www.youtube.com/watch?v=coOvbS8IVXw",
+          "is_scheduled": false,
+          "duration_sec": 755,
+          "hub_episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
+          "hub_episode_title": "LF03 — KF-21 양산 5호기 출고 & 항공우주 티타늄 국산화 대역전극 (모두닥 PPL · 12/9 예정)",
+          "video_filename": "LF03_KF21_티타늄_임플란트__모두닥.mp4"
+        },
+        "scheduled_sf": [],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "realism:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg4tXstmYmC/",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
+            "scanned_date": "12/13"
+          },
+          {
+            "id": "facebook",
+            "key": "realism:facebook",
+            "name": "페북",
+            "launch": "meta_business",
+            "profile_url": "https://www.facebook.com/reel/1142464165447693/?s=fb_shorts_profile&stack_idx=0",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
+            "scanned_date": ""
+          },
+          {
+            "id": "tiktok",
+            "key": "realism:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+            "scanned_date": "12/14"
+          }
+        ],
+        "missing_count": 0
+      },
+      {
+        "hub_ch_id": "06_beastmode",
+        "ct_key": "beastmode",
+        "name": "비스트모드",
+        "avatar": "./avatars/beastmode.webp",
+        "color": "#991b1b",
+        "mono": "BM",
+        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
+        "has_lf": false,
+        "youtube_sf": {
+          "id": "NR7L5T3L1B8",
+          "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
+          "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
+          "date": "12/14",
+          "date_ymd": "2026-12-14",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
+          "is_scheduled": false,
+          "duration_sec": 55,
+          "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
+          "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
+          "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
+        },
+        "youtube_lf": null,
+        "scheduled_sf": [],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "beastmode:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg4xrthEYZB/",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새. 수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아",
+            "scanned_date": "12/13"
+          },
+          {
+            "id": "tiktok",
+            "key": "beastmode:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718336448587468050",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥",
+            "scanned_date": "12/14"
+          }
+        ],
+        "missing_count": 1
+      },
+      {
+        "hub_ch_id": "02_kimdaehan",
+        "ct_key": "kimdaehan",
+        "name": "건축천재 김대한",
+        "avatar": "./avatars/kimdaehan.webp",
+        "color": "#0369a1",
+        "mono": "김",
+        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
+        "has_lf": false,
+        "youtube_sf": {
+          "id": "tTsnZShIugs",
+          "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
+          "thumb": "https://i.ytimg.com/vi/tTsnZShIugs/maxresdefault.jpg",
+          "date": "12/14",
+          "date_ymd": "2026-12-14",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=tTsnZShIugs",
+          "is_scheduled": false,
+          "duration_sec": 110,
+          "hub_episode_id": "20261206_09_두바이_아틀란티스_더_로열",
+          "hub_episode_title": "9호 — 두바이 아틀란티스 더 로열 (1박 1억 두바이 레고 호텔에 1,300톤 다리 띄운 한국 공법)",
+          "video_filename": "EP09_김대한_두바이_아틀란티스_더_로열.mp4"
+        },
+        "youtube_lf": null,
+        "scheduled_sf": [
+          "12/15"
+        ],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "kimdaehan:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
+            "scanned_date": "12/14"
+          },
+          {
+            "id": "facebook",
+            "key": "kimdaehan:facebook",
+            "name": "페북",
+            "launch": "meta_business",
+            "profile_url": "https://www.facebook.com/reel/1164023479552274/?s=fb_shorts_profile&stack_idx=0",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 수영장 94개 · 최상위 객실 1박 1억 원 · 하늘에 쌓은 S자 레고 호텔 🇰🇷 두바",
+            "scanned_date": ""
+          },
+          {
+            "id": "tiktok",
+            "key": "kimdaehan:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7716289733957094657",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "🇰🇷 왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까  #아틀란티스더로열 #쌍용건설 #두바이호텔 #한국건설사 ...",
+            "scanned_date": "12/14"
+          }
+        ],
+        "missing_count": 0
+      }
+    ]
+  }
 }
