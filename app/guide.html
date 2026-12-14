@@ -355,7 +355,7 @@
       .foot-links { flex-wrap: wrap; gap: 10px 16px; max-width: 100%; }
     }
   </style>
-  <script src="./i18n.js?v=4.4.1"></script>
+  <script src="./i18n.js?v=4.4.2"></script>
 </head>
 <body>
   <nav class="top-nav">
@@ -391,12 +391,22 @@
       <p>복잡한 설명 없이, 설치부터 핵심 기능까지 한눈에 바로 익혀보세요.</p>
     </header>
 
-    <!-- SECTION 1: Install & Start (3 Visual Step Cards) -->
+    <!-- SECTION 1: Install & Start (Primary Chrome Web Store 1-Click + Secondary PC Full 3-Step) -->
     <section id="sec-start" class="g-sec">
       <div class="g-sec-head">
         <h2>설치 &amp; 시작하기</h2>
-        <span>딱 3단계, 30초면 바로 시작할 수 있어요</span>
+        <span>Chrome 웹 스토어 1클릭 설치 (권장) · 데스크톱 헬퍼/PC 풀버전</span>
       </div>
+
+      <div style="margin-bottom:18px;padding:18px 20px;border-radius:18px;background:var(--accent-soft);border:1.5px solid var(--accent);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+        <div style="flex:1;min-width:220px;">
+          <div style="font-size:15px;font-weight:900;margin-bottom:4px;">🧩 가장 빠른 설치 · Chrome 웹 스토어 (1클릭)</div>
+          <div style="font-size:13px;color:var(--muted);line-height:1.5;">압축 해제나 개발자 모드 없이 Chrome 웹 스토어에서 1클릭으로 즉시 설치되고 자동 업데이트됩니다.</div>
+        </div>
+        <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="white-space:nowrap;">🧩 Chrome 웹 스토어에서 무료 설치 (1클릭) ↗</a>
+      </div>
+
+      <div style="font-size:13px;font-weight:800;color:var(--muted);margin-bottom:10px;">⚡ 크리에이터용 데스크톱 헬퍼 · PC 풀버전 수동 설치 (3단계 · 30초)</div>
 
       <div class="guide-vid-wrap">
         <video id="guideInstallVideo" src="./assets/OneClip_Install_Guide_KO_1080p.mp4?v=4.3.6" autoplay loop muted playsinline controls preload="metadata"></video>
