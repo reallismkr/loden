@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 7,
+  "pending_defense": 6,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -315,8 +315,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "형님 밀덕 내공 장난 아니시네요 👍 실제로 미 육군 내부에서도 80,000 psi 초고압과 20발 탄창·무게 때문에 '차기 돌격소총이 아니라 지정사수용 전투소총 아니냐'는 논쟁이 엄청 뜨겁습니다! 다만 러·중 신형 방탄복 관통을 최우선으로 둔 미 육군 NGSW 요구조건 때문에 나온 괴물이라는 관점으로 재밌게 풀어봤습니다 🔥",
       "rebuttal_source": "ai"
     },
