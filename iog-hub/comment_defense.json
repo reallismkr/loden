@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 12,
+  "pending_defense": 11,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -179,8 +179,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "매의 눈이시네요 형님 👍 미 해안경비대 마약선 단속 실전 기록 여러 건의 자료화면을 교차 편집하다 보니 선박이 달라 보였습니다. 다음 편부터는 동일 작전·동일 기체 고증 컷으로 더 깔끔하게 맞추겠습니다!",
       "rebuttal_source": "ai"
     },
