@@ -397,7 +397,7 @@
     if (loadingPromises.has(lang)) return loadingPromises.get(lang);
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=20261214a`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=20261214b`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {
