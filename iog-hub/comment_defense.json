@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 5,
+  "pending_defense": 4,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -369,8 +369,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "정확한 지적 감사합니다 형님! 초반 단속 자료화면(AR 계열)이 섞여 들어가 오해 소지가 있었네요 🙇‍♂️ 실제 미 해안경비대 HITRON이 마약선 엔진 정밀 사격에 쓰는 주력 대물 저격총은 바렛 M107이며, 다음 편부터 총기 고증 컷 100% 칼같이 챙기겠습니다!",
       "rebuttal_source": "ai"
     },
