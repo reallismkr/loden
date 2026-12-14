@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14 20:11 (파타야)",
+  "updated_at": "2026-12-14 20:12 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9055,9 +9055,9 @@
   ],
   "ct_synced_at": "2026-12-14 22:11:41 KST",
   "platform_missing": {
-    "updated_at": "2026-12-14 20:11",
-    "scanned_at": "2026-12-14T09:12:15.378Z",
-    "total_missing": 1,
+    "updated_at": "2026-12-14 20:12",
+    "scanned_at": "2026-12-14T13:12:09.783Z",
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -9170,27 +9170,27 @@
             "key": "beastmode:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg4xrthEYZB/",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새. 수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아",
-            "scanned_date": "12/13"
+            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+            "scanned_date": "12/14"
           },
           {
             "id": "tiktok",
             "key": "beastmode:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718336448587468050",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥",
+            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
             "scanned_date": "12/14"
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
