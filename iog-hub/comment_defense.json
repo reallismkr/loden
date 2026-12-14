@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 4,
+  "pending_defense": 2,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -423,8 +423,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "귀한 피드백 감사합니다! 거친 밀리터리 썰 컨셉으로 연출하다 보니 불편하게 느끼실 수 있었네요. 과한 표현은 줄이고 알찬 무기 팩트와 재미 위주로 깔끔하게 다듬어가겠습니다!",
       "rebuttal_source": "ai"
     },
@@ -450,8 +450,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "솔직한 의견 감사합니다 형님! 다음 편은 훨씬 더 화끈하고 알찬 팩트로 꽉 채워오겠습니다 🔥",
       "rebuttal_source": "ai"
     },
@@ -2212,8 +2212,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "솔직한 의견 감사합니다 형님! 다음 편은 훨씬 더 화끈하고 알찬 팩트로 꽉 채워오겠습니다 🔥",
       "rebuttal_source": "ai"
     },
