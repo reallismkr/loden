@@ -7,10 +7,10 @@
   "use strict";
 
   const ONECLIP_BUSINESS_INFO = {
-    companyName: "IOG",
+    companyName: "아이오지(IOG)",
     ceoName: "박남주",
     email: "reallismkr@gmail.com",
-    bizRegNo: "사업자등록번호 등록 확인 중",
+    bizRegNo: "713-27-00909",
     mailOrderNo: "통신판매업 신고 진행 중",
     address: "사업장 소재지 등록 예정 (대한민국)",
     phone: "이메일 고객센터 (reallismkr@gmail.com)",

@@ -139,7 +139,7 @@
         } else if ((m = key.match(/^(\d+)초$/))) {
           translated = lang === "ja" ? `${m[1]}秒` : `${m[1]}s`;
         } else if ((m = key.match(/^(\d+)회$/))) {
-          translated = lang === "ja" ? `${m[1]}回` : (lang === "es" ? `${m[1]} usos` : `${m[1]} left`);
+          translated = lang === "ja" ? `${m[1]}回` : (lang === "es" ? (m[1] === "1" ? "1 uso" : `${m[1]} usos`) : `${m[1]} left`);
         } else if ((m = key.match(/^★ Creator PRO \(~([^)]+)\)$/))) {
           translated = lang === "ja" ? `★ Creator PRO (〜${m[1]})`
             : (lang === "es" ? `★ Creator PRO (hasta ${m[1]})` : `★ Creator PRO (until ${m[1]})`);
@@ -162,6 +162,32 @@
           const tail = m[1] ? (lang === "ja" ? ` (〜${m[1]})` : (lang === "es" ? ` (hasta ${m[1]})` : ` (until ${m[1]})`)) : "";
           translated = lang === "ja" ? `🎉 友達1+1 Lite 30日パスが有効化されました！${tail}`
             : (lang === "es" ? `🎉 ¡Pase Friend 1+1 Lite de 30 días activado!${tail}` : `🎉 Friend 1+1 Lite 30-day pass activated!${tail}`);
+        } else {
+          // Dynamic error prefix translations (login.html billing/auth/account messages)
+          const ERR_PREFIXES = [
+            ["주문 생성 오류: ", { en: "Order creation error: ", ja: "注文作成エラー: ", es: "Error al crear pedido: " }],
+            ["결제가 취소되었거나 완료되지 않았습니다: ", { en: "Payment was canceled or incomplete: ", ja: "決済がキャンセルされたか完了しませんでした: ", es: "El pago fue cancelado o no se completó: " }],
+            ["서버 결제 검증 오류: ", { en: "Server payment verification error: ", ja: "サーバー決済検証エラー: ", es: "Error de verificación de pago: " }],
+            ["결제창 오류: ", { en: "Checkout error: ", ja: "決済画面エラー: ", es: "Error en la ventana de pago: " }],
+            ["Google 로그인 오류: ", { en: "Google sign-in error: ", ja: "Googleログインエラー: ", es: "Error de inicio con Google: " }],
+            ["발송 오류: ", { en: "Send error: ", ja: "送信エラー: ", es: "Error de envío: " }],
+            ["코드가 올바르지 않습니다: ", { en: "Invalid verification code: ", ja: "認証コードが正しくありません: ", es: "Código de verificación inválido: " }],
+            ["탈퇴 오류: ", { en: "Account deletion error: ", ja: "退会エラー: ", es: "Error al eliminar cuenta: " }],
+          ];
+          for (const [koPre, map] of ERR_PREFIXES) {
+            if (key.startsWith(koPre) && map[lang]) {
+              let rest = key.slice(koPre.length);
+              if (koPre === "탈퇴 오류: ") {
+                rest = rest.replace(
+                  "(긴급 문의: reallismkr@gmail.com)",
+                  lang === "ja" ? "（緊急お問い合わせ: reallismkr@gmail.com）"
+                    : (lang === "es" ? "(Soporte urgente: reallismkr@gmail.com)" : "(Urgent support: reallismkr@gmail.com)")
+                );
+              }
+              translated = map[lang] + rest;
+              break;
+            }
+          }
         }
       }
     }
@@ -271,7 +297,7 @@
 
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.2`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.3`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {

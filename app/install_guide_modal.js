@@ -65,7 +65,7 @@
     try {
       const qs = new URLSearchParams(window.location.search).get("lang");
       const raw = (
-        localStorage.getItem("oneclip_site_lang") ||
+        localStorage.getItem("oneclip_lang") ||
         localStorage.getItem("iog_site_lang") ||
         document.documentElement.lang ||
         qs ||
