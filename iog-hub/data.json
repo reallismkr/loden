@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14 14:17 (파타야)",
+  "updated_at": "2026-12-14 14:21 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 43152
+          "yt_views": 43165
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 23941
+          "yt_views": 23943
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 43152
+          "views": 43165
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 23941
+          "views": 23943
         },
         {
           "video_id": "5rM53phEF6o",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 76431
+          "views": 76437
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -713,7 +713,7 @@
           "published_at": "2026-11-28 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 120391
+          "views": 120397
         },
         {
           "video_id": "S6jt2h-40_w",
@@ -722,7 +722,7 @@
           "published_at": "2026-11-27 21:43",
           "is_short": true,
           "track": "shorts",
-          "views": 10343
+          "views": 10345
         },
         {
           "video_id": "LWeGBI3M25w",
@@ -785,7 +785,7 @@
           "published_at": "2026-11-25 05:30",
           "is_short": true,
           "track": "shorts",
-          "views": 6490
+          "views": 6492
         },
         {
           "video_id": "yP9NNwtAgkc",
@@ -1554,7 +1554,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 18:00",
           "yt_video_id": "KmaEkQxkBdg",
-          "yt_views": 1482
+          "yt_views": 1526
         },
         {
           "episode_id": "20261206_09_두바이_아틀란티스_더_로열",
@@ -2017,7 +2017,7 @@
           "published_at": "2026-12-13 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1482
+          "views": 1526
         },
         {
           "video_id": "u6uqCbYLwDQ",
@@ -2422,7 +2422,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 19:00",
           "yt_video_id": "vk6QNpErc0g",
-          "yt_views": 7657
+          "yt_views": 7658
         },
         {
           "schema_version": "1.0",
@@ -2768,7 +2768,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 2457
+          "yt_views": 2467
         },
         {
           "schema_version": "1.0",
@@ -3345,7 +3345,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2457
+          "views": 2467
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3354,7 +3354,7 @@
           "published_at": "2026-12-12 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7657
+          "views": 7658
         },
         {
           "video_id": "G0mcPvSV6oc",
@@ -6615,7 +6615,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 2354
+          "yt_views": 2375
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -7116,7 +7116,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2354
+          "views": 2375
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -9065,9 +9065,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-14 16:17:44 KST",
+  "ct_synced_at": "2026-12-14 16:21:47 KST",
   "platform_missing": {
-    "updated_at": "2026-12-14 14:17",
+    "updated_at": "2026-12-14 14:21",
     "scanned_at": "2026-12-14T07:00:15.769Z",
     "total_missing": 0,
     "channels": [
