@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14 15:22 (파타야)",
+  "updated_at": "2026-12-14 16:09 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 86988
+          "yt_views": 90209
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 43579
+          "yt_views": 43928
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 357092
+          "yt_views": 357189
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -390,7 +390,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 23987
+          "yt_views": 24010
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -492,7 +492,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "_Sfylzbu5-4",
-          "yt_views": 23187
+          "yt_views": 23199
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -594,7 +594,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "8Wd24E9N7M0",
-          "yt_views": 17185
+          "yt_views": 17184
         }
       ],
       "ct_schedule": [
@@ -605,7 +605,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 86988
+          "views": 90209
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 43579
+          "views": 43928
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 23987
+          "views": 24010
         },
         {
           "video_id": "5rM53phEF6o",
@@ -632,7 +632,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 357092
+          "views": 357189
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -641,7 +641,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 12775
+          "views": 12780
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -650,7 +650,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 76494
+          "views": 76537
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -659,7 +659,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23187
+          "views": 23199
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -668,7 +668,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17185
+          "views": 17184
         },
         {
           "video_id": "NtxwxHv8ARM",
@@ -677,7 +677,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14206
+          "views": 14210
         },
         {
           "video_id": "YUld9UKFaLs",
@@ -686,7 +686,7 @@
           "published_at": "2026-12-01 22:01",
           "is_short": true,
           "track": "shorts",
-          "views": 9000
+          "views": 9005
         },
         {
           "video_id": "ThGod25_mJc",
@@ -704,7 +704,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 58851
+          "views": 58868
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -794,7 +794,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 211720
+          "views": 211734
         },
         {
           "video_id": "q15LKoYEFb8",
@@ -803,7 +803,7 @@
           "published_at": "2026-11-24 00:55",
           "is_short": true,
           "track": "shorts",
-          "views": 39618
+          "views": 39620
         },
         {
           "video_id": "o9loQGHkNyc",
@@ -1455,7 +1455,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "SfzyTHsRYzY",
-          "yt_views": 2278
+          "yt_views": 2283
         },
         {
           "episode_id": "20261207_11_평택_캠프_험프리스",
@@ -1645,7 +1645,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "tTsnZShIugs",
           "yt_views": 0
@@ -2011,6 +2011,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "tTsnZShIugs",
+          "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
+          "status": "published",
+          "published_at": "2026-12-14 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "KmaEkQxkBdg",
           "title": "논밭에 여의도 5배 세계최고 기지를 세운 한국",
           "status": "published",
@@ -2035,7 +2044,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2278
+          "views": 2283
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -2063,15 +2072,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 1057
-        },
-        {
-          "video_id": "tTsnZShIugs",
-          "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
-          "status": "scheduled",
-          "published_at": "2026-12-14 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
         },
         {
           "video_id": "ZlWMRxPOfJ0",
@@ -2161,7 +2161,7 @@
           "published_at": "2026-11-18 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2524
+          "views": 2525
         },
         {
           "video_id": "bkqg9njTC4s",
@@ -2422,7 +2422,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 19:00",
           "yt_video_id": "vk6QNpErc0g",
-          "yt_views": 7720
+          "yt_views": 7775
         },
         {
           "schema_version": "1.0",
@@ -2768,7 +2768,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 2600
+          "yt_views": 2717
         },
         {
           "schema_version": "1.0",
@@ -3345,7 +3345,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2600
+          "views": 2717
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3354,7 +3354,7 @@
           "published_at": "2026-12-12 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7720
+          "views": 7775
         },
         {
           "video_id": "G0mcPvSV6oc",
@@ -3709,7 +3709,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 22:00",
           "yt_video_id": "3PgzSuSy-So",
-          "yt_views": 2110
+          "yt_views": 2149
         },
         {
           "episode_id": "EP07_Tunnel_Boring_Machine",
@@ -4381,7 +4381,7 @@
           "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2110
+          "views": 2149
         },
         {
           "video_id": "c_3d9Gs03pU",
@@ -6615,7 +6615,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 2505
+          "yt_views": 2579
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -6712,7 +6712,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 20:30",
           "yt_video_id": "wy30_NTMHSE",
-          "yt_views": 55
+          "yt_views": 58
         },
         {
           "episode_id": "BM_06_MG42_히틀러의_전기톱",
@@ -7116,7 +7116,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2505
+          "views": 2579
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -7134,7 +7134,7 @@
           "published_at": "2026-12-11 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 55
+          "views": 58
         },
         {
           "video_id": "RxV8W4FGMUE",
@@ -7206,7 +7206,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472299
+          "views": 472304
         },
         {
           "video_id": "LwhojAltQPk",
@@ -7414,7 +7414,7 @@
           "is_short": false,
           "published_at": "2026-12-14 08:00",
           "yt_video_id": "j5pRIJx62XQ",
-          "yt_views": 20
+          "yt_views": 28
         },
         {
           "episode_id": "EP10_Carrier_Full_Throttle_Mk7",
@@ -7815,7 +7815,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 22:00",
           "yt_video_id": "MGFnPwpHYUY",
-          "yt_views": 1211
+          "yt_views": 1215
         },
         {
           "episode_id": "EP08_ERA_Explosive_Armor",
@@ -8414,7 +8414,7 @@
           "published_at": "2026-12-14 08:00",
           "is_short": false,
           "track": "longform",
-          "views": 20
+          "views": 28
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -8441,7 +8441,7 @@
           "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1211
+          "views": 1215
         },
         {
           "video_id": "EiR4cA6qF9Q",
@@ -9018,13 +9018,22 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "lWSP5im1DK4",
           "yt_views": 0
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "lWSP5im1DK4",
+          "title": "전자레인지에 은박지 넣으면 안에서 실제로 벌어지는 3초 (5cm 블록 직접 침투)",
+          "status": "published",
+          "published_at": "2026-12-14 18:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 0
+        },
         {
           "video_id": "002sbS7hjww",
           "title": "전자레인지에 은박지 넣으면 딱 3초 만에 벌어지는 일 ⚡ #shorts",
@@ -9051,24 +9060,15 @@
           "is_short": true,
           "track": "shorts",
           "views": 0
-        },
-        {
-          "video_id": "lWSP5im1DK4",
-          "title": "전자레인지에 은박지 넣으면 안에서 실제로 벌어지는 3초 (5cm 블록 직접 침투)",
-          "status": "scheduled",
-          "published_at": "2026-12-14 18:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 0
         }
       ],
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-14 17:22:27 KST",
+  "ct_synced_at": "2026-12-14 18:09:07 KST",
   "platform_missing": {
-    "updated_at": "2026-12-14 15:22",
-    "scanned_at": "2026-12-14T07:00:15.769Z",
+    "updated_at": "2026-12-14 16:09",
+    "scanned_at": "2026-12-14T09:09:07.000Z",
     "total_missing": 0,
     "channels": [
       {
@@ -9216,22 +9216,21 @@
         "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
         "has_lf": false,
         "youtube_sf": {
-          "id": "KmaEkQxkBdg",
-          "title": "논밭에 여의도 5배 세계최고 기지를 세운 한국",
-          "thumb": "https://i.ytimg.com/vi/KmaEkQxkBdg/maxresdefault.jpg",
-          "date": "12/13",
-          "date_ymd": "2026-12-13",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=KmaEkQxkBdg",
+          "id": "tTsnZShIugs",
+          "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
+          "thumb": "https://i.ytimg.com/vi/tTsnZShIugs/maxresdefault.jpg",
+          "date": "12/14",
+          "date_ymd": "2026-12-14",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=tTsnZShIugs",
           "is_scheduled": false,
-          "duration_sec": 52,
-          "hub_episode_id": "20261207_11_평택_캠프_험프리스",
-          "hub_episode_title": "11호(콜라보 2호) — 평택 캠프 험프리스 (평택 논밭에 여의도 5배 미국 도시를 세운 한국)",
-          "video_filename": "EP11_김대한_평택_캠프_험프리스.mp4"
+          "duration_sec": 110,
+          "hub_episode_id": "20261206_09_두바이_아틀란티스_더_로열",
+          "hub_episode_title": "9호 — 두바이 아틀란티스 더 로열 (1박 1억 두바이 레고 호텔에 1,300톤 다리 띄운 한국 공법)",
+          "video_filename": "EP09_김대한_두바이_아틀란티스_더_로열.mp4"
         },
         "youtube_lf": null,
         "scheduled_sf": [
-          "12/14",
           "12/15"
         ],
         "scheduled_lf": [],
@@ -9265,11 +9264,11 @@
             "key": "kimdaehan:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7718740667333152007",
+            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7716289733957094657",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "평택 논밭 밑을 걷어내니 여의도 5배 크기 세계 최대 해외 미군기지가 숨어 있었다 ㄷㄷ 🇰🇷🇺🇸 1,100만㎥ 성토 + 51...",
+            "scanned_title": "🇰🇷 왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까  #아틀란티스더로열 #쌍용건설 #두바이호텔 #한국건설사 ...",
             "scanned_date": "12/14"
           }
         ],
