@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 14,
+  "pending_defense": 13,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -125,8 +125,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "형님, 16시간 내내 방아쇠를 안 떼고 연사했다는 뜻이 아니라 2008년 아프간 와낫(Wanat) 전투 당시 M240B가 5초 퀵체인지 예비 총열을 교대해가며 16시간 교전 내내 치명적 기능고장 없이 화력 지원을 버텨낸 실제 미 육군 전투 기록입니다! 화끈한 팩트 체크 감사합니다 🔥",
       "rebuttal_source": "ai"
     },
