@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
-  "total_negative": 18,
-  "pending_defense": 18,
+  "total_negative": 15,
+  "pending_defense": 15,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -11,8 +11,8 @@
       "lang": "ko",
       "ok": true,
       "total_scanned": 17,
-      "negative_count": 1,
-      "pending_count": 1
+      "negative_count": 0,
+      "pending_count": 0
     },
     {
       "ct_key": "beastmode",
@@ -21,8 +21,8 @@
       "lang": "ko",
       "ok": true,
       "total_scanned": 197,
-      "negative_count": 15,
-      "pending_count": 15
+      "negative_count": 13,
+      "pending_count": 13
     },
     {
       "ct_key": "arch_en",
@@ -348,33 +348,6 @@
       "rebuttal_source": "ai"
     },
     {
-      "comment_id": "UgynvQUN8chDo4SLkft4AaABAg",
-      "video_id": "hx6Oz4qW1jc",
-      "video_title": "미 특수부대의 입벌어지는 대물 저격총 #M107",
-      "video_url": "https://www.youtube.com/watch?v=hx6Oz4qW1jc&lc=UgynvQUN8chDo4SLkft4AaABAg",
-      "author": "@조원제-t9e",
-      "text": "사진 찍어서 가게 붙여 놔요\n쓰레기들\n돈 없으면 라면  먹어라!",
-      "likes": 0,
-      "published_at": "2026-08-14T00:00:00Z",
-      "reply_count": 0,
-      "owner_replied": false,
-      "owner_reply_text": "",
-      "is_negative": true,
-      "category": "악플·비방·욕설",
-      "severity": "high",
-      "hits": [
-        "쓰레기"
-      ],
-      "hub_ch_id": "06_beastmode",
-      "ct_key": "beastmode",
-      "channel_name": "비스트모드",
-      "lang": "ko",
-      "manual_done": false,
-      "defended": false,
-      "rebuttal": "소중한 의견 감사합니다! 말씀해주신 부분은 다음 편 제작 시 더 완성도 있게 반영하겠습니다. 지켜봐 주셔서 감사합니다!",
-      "rebuttal_source": "template"
-    },
-    {
       "comment_id": "UgzdYRXb6Q66sxi00md4AaABAg",
       "video_id": "hx6Oz4qW1jc",
       "video_title": "미 특수부대의 입벌어지는 대물 저격총 #M107",
@@ -400,33 +373,6 @@
       "defended": false,
       "rebuttal": "정확한 지적 감사합니다 형님! 초반 단속 자료화면(AR 계열)이 섞여 들어가 오해 소지가 있었네요 🙇‍♂️ 실제 미 해안경비대 HITRON이 마약선 엔진 정밀 사격에 쓰는 주력 대물 저격총은 바렛 M107이며, 다음 편부터 총기 고증 컷 100% 칼같이 챙기겠습니다!",
       "rebuttal_source": "ai"
-    },
-    {
-      "comment_id": "Ugydgbc7F8GkLruukut4AaABAg",
-      "video_id": "bkqg9njTC4s",
-      "video_title": "한국이 기둥 없이 2km 바다를 다리로 이은 이유",
-      "video_url": "https://www.youtube.com/watch?v=bkqg9njTC4s&lc=Ugydgbc7F8GkLruukut4AaABAg",
-      "author": "@박상준-b7k",
-      "text": "이 현수교 건설이 완공되고 얼마의 시간이 지난후\n터키 대지진으로 수많은 이재민이 발생해도 이 현수교는\n멀청한 것을 중국이 이 현수교 건설을 자기네가 건설 했다고\n뻥을 치고 세계인을 상대로 사기를 친 사건.\n사실 이 대교와 지진 발생 진앙지와의 거리는 1000KM이상.\n지금도 이 땅에는 중국바라기들은 이 사실을 부정 하고\n있다는 사실.",
-      "likes": 1,
-      "published_at": "2026-11-23T00:00:00Z",
-      "reply_count": 0,
-      "owner_replied": false,
-      "owner_reply_text": "",
-      "is_negative": true,
-      "category": "팩트·고증 시비",
-      "severity": "high",
-      "hits": [
-        "뻥"
-      ],
-      "hub_ch_id": "02_kimdaehan",
-      "ct_key": "kimdaehan",
-      "channel_name": "건축천재 김대한",
-      "lang": "ko",
-      "manual_done": false,
-      "defended": false,
-      "rebuttal": "좋은 지적 감사합니다! 쇼츠 특성상 1분 안에 핵심 공학·구조 원리를 압축해 전달하다 보니 세부 수치를 간략화한 부분이 있습니다. 실제 공개 자료와 공학 원리를 바탕으로 정리한 내용이며, 더 궁금하신 세부 포인트가 있으면 댓글로 남겨주시면 꼼꼼히 보충 설명드리겠습니다!",
-      "rebuttal_source": "template"
     },
     {
       "comment_id": "UgxoQMMePZDEKm6_YhJ4AaABAg",
@@ -481,33 +427,6 @@
       "defended": false,
       "rebuttal": "귀한 피드백 감사합니다! 거친 밀리터리 썰 컨셉으로 연출하다 보니 불편하게 느끼실 수 있었네요. 과한 표현은 줄이고 알찬 무기 팩트와 재미 위주로 깔끔하게 다듬어가겠습니다!",
       "rebuttal_source": "ai"
-    },
-    {
-      "comment_id": "Ugw8gDfGAKWfuUeCmGt4AaABAg",
-      "video_id": "Sc0Eairg2DQ",
-      "video_title": "발사순간 홍콩가버리는 #소총 #XM7",
-      "video_url": "https://www.youtube.com/watch?v=Sc0Eairg2DQ&lc=Ugw8gDfGAKWfuUeCmGt4AaABAg",
-      "author": "@THEHORSFIELDII",
-      "text": "으짤수 없데이. 탄이 커지면 그만큼 탄에 실리는 힘도 커지지만 반작용은 당연히 있고 부피도 커지는거고, 작아지면 그만치 쏘기는 편해도 힘은 약해지는거고. 그래서 결국은 두 체제로 탄이 갈 수 밖에 없음. 돌격소총탄(5.56mm, 5.45mm,7.62**39mm), 원거리 소총탄(7.62mm 나토탄,7.62×54mmR러시아탄들), 7.62미리들이야 워낙 반동이 강하니까 저격이나 기관총 전용으로 쓴다 쳐도, 돌격소총탄은 다 나름의 장점은 있음. 7.62*39탄은 나토 5.56미리보다 확실히 140부터는 탄도가 확 퍼짐. 그런데 파워는 절륜함. 그런데 미군이 아프간, 이라크 전쟁 하면서 ak-47,m시리즈에 7.62미리 탄을 쓰면 탄도가 정확치 않다는 것을 알지만 이라크에서는 타부크 저격소총, 아프간에서는 rpk 경기관총에서 쓸 때는 총열길이가 600mm가량 되어서 탄도가 더 정밀해진게 힘은 좋은 경우를 보여주기도 했음. ak-47은 총열길이가 415mm라 선술한 총들보다 7.62mm39탄의 위력을 제대로 내지 못했다고 봄. 그래서 요즘은 7.62mm39탄에 총열 길이를 늘인 총기를 쓰는 경우도 많다고 함. 미국도 m4 계열로 갔다가 짧은 총열로 화약 불완전연소로 기존의 총열에서 나오던 탄도와 에너지가 좋던 5.56mm에 불만이 터져나왔음. \n그런데 더 큰 구경으로 쏘려면 어쩔 수 없이 탄의 부피가 커져 기존의 탄창에 들어가던 총알 개수가 적어질 수 밖에 없음. 그러므로 결국 반동 제어 쉽고 많이 휴대 가능하고 탄두 에너지는 좋은 탄환을 개발하기란 매우 어렵다는 것임. 뭐 하나 포기하는 수 밖에 없음. 오죽하면 소련군도 자기네 보병 소총들이 140미터 이상은 못맞추는거 아니까 분대별로 드라구노프 저격소총, 경기관총, 기관총들을 운용하게 해서 원거리 적을 잡을 수 있게 했음. 물론 소련의 비효율적이고 유연하지 못한 사고방식과 인명경기 사상덕에 좋은 화기를 줘도 개떡같이 말아 먹어 문제였지만. 따라서 지금 우리 군도 5.56mm에 대해서 잘 생각해봐야함. 왜냐면 한국은 산지가 많고 언덕이니 구릉도 많으며 평지나 확실히 적은 나라임. 게다가 이제는 평지에 뭐가 많지? 아파트와 빌라 등의 주거지가 많음. 이런데서는 탄도가 200~300미터가 좋은게 나쁜 건 아니지만 그 이하의 수준의 탄이어도(가령 7.62mm*39탄) 탄두 에너지가 좋아 콘크리트 블럭 정도는 뚫어 버리고 가지고 다닐만 하고 전투가 시가전이나 산악전, 참호전 같이 근거리에서 싸운다면 평지나 원거리 사격 전용의 탄들보다 소련, 러시아의7.62mm*39탄을 쓰되 총열을 길게 하여 탄도를 좋게 한다면 탄도와 탄두의 높은 에너지를 쓰고 탄창이 많이 휘지만 그래도 보병이 들도 다닐만한 크기라면 차라리 7.62mm*39탄을 도입하는 것도 나쁘지 않다고 봄.",
-      "likes": 0,
-      "published_at": "2026-07-14T00:00:00Z",
-      "reply_count": 0,
-      "owner_replied": false,
-      "owner_reply_text": "",
-      "is_negative": true,
-      "category": "AI·퀄리티 비판",
-      "severity": "medium",
-      "hits": [
-        "별로"
-      ],
-      "hub_ch_id": "06_beastmode",
-      "ct_key": "beastmode",
-      "channel_name": "비스트모드",
-      "lang": "ko",
-      "manual_done": false,
-      "defended": false,
-      "rebuttal": "소중한 의견 감사합니다! 말씀해주신 부분은 다음 편 제작 시 더 완성도 있게 반영하겠습니다. 지켜봐 주셔서 감사합니다!",
-      "rebuttal_source": "template"
     },
     {
       "comment_id": "UgwYbzMLDejpgP5o8hx4AaABAg",
