@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14 14:00 (파타야)",
+  "updated_at": "2026-12-14 14:01 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9067,9 +9067,9 @@
   ],
   "ct_synced_at": "2026-12-14 15:59:04 KST",
   "platform_missing": {
-    "updated_at": "2026-12-14 14:00",
+    "updated_at": "2026-12-14 14:01",
     "scanned_at": "2026-12-14T07:00:15.769Z",
-    "total_missing": 2,
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -9117,7 +9117,7 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reel/Dg4tXstmYmC/",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
@@ -9129,7 +9129,7 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/reel/1142464165447693/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
@@ -9148,7 +9148,7 @@
             "scanned_date": "12/14"
           }
         ],
-        "missing_count": 2
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
