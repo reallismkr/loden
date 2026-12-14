@@ -139,7 +139,9 @@
         } else if ((m = key.match(/^(\d+)초$/))) {
           translated = lang === "ja" ? `${m[1]}秒` : `${m[1]}s`;
         } else if ((m = key.match(/^(\d+)회$/))) {
-          translated = lang === "ja" ? `${m[1]}回` : (lang === "es" ? (m[1] === "1" ? "1 uso" : `${m[1]} usos`) : `${m[1]} left`);
+          translated = lang === "ja" ? `${m[1]}回`
+            : (lang === "es" ? (m[1] === "1" ? "1 uso" : `${m[1]} usos`)
+              : (m[1] === "1" ? "1 time" : `${m[1]} times`));
         } else if ((m = key.match(/^★ Creator PRO \(~([^)]+)\)$/))) {
           translated = lang === "ja" ? `★ Creator PRO (〜${m[1]})`
             : (lang === "es" ? `★ Creator PRO (hasta ${m[1]})` : `★ Creator PRO (until ${m[1]})`);
@@ -178,11 +180,17 @@
             if (key.startsWith(koPre) && map[lang]) {
               let rest = key.slice(koPre.length);
               if (koPre === "탈퇴 오류: ") {
-                rest = rest.replace(
-                  "(긴급 문의: reallismkr@gmail.com)",
-                  lang === "ja" ? "（緊急お問い合わせ: reallismkr@gmail.com）"
-                    : (lang === "es" ? "(Soporte urgente: reallismkr@gmail.com)" : "(Urgent support: reallismkr@gmail.com)")
-                );
+                const suf = " (긴급 문의: reallismkr@gmail.com)";
+                const hasSuf = rest.endsWith(suf);
+                let mid = hasSuf ? rest.slice(0, -suf.length).trim() : rest.trim();
+                if (dict && Object.prototype.hasOwnProperty.call(dict, mid)) {
+                  mid = dict[mid];
+                }
+                const trSuf = hasSuf
+                  ? (lang === "ja" ? "（緊急お問い合わせ: reallismkr@gmail.com）"
+                    : (lang === "es" ? " (Soporte urgente: reallismkr@gmail.com)" : " (Urgent support: reallismkr@gmail.com)"))
+                  : "";
+                rest = mid + trSuf;
               }
               translated = map[lang] + rest;
               break;
@@ -297,7 +305,7 @@
 
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.3`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.4`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {

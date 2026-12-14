@@ -66,7 +66,6 @@
       const qs = new URLSearchParams(window.location.search).get("lang");
       const raw = (
         localStorage.getItem("oneclip_lang") ||
-        localStorage.getItem("iog_site_lang") ||
         document.documentElement.lang ||
         qs ||
         "ko"
@@ -287,6 +286,12 @@
     }
   }
 
+  function sanitizeDownloadHref(href) {
+    const raw = String(href || "").trim();
+    if (/^(\.\/|\/|https:\/\/)/i.test(raw)) return raw;
+    return CONFIG.defaultDownloadHref;
+  }
+
   function openModal(downloadHref) {
     ensureModal();
     if (copyTimer) {
@@ -295,7 +300,7 @@
     }
     backdrop.classList.add("open");
     backdrop.setAttribute("aria-hidden", "false");
-    renderContent(downloadHref);
+    renderContent(sanitizeDownloadHref(downloadHref));
   }
 
   function closeModal() {
