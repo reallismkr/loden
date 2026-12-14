@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 6,
+  "pending_defense": 5,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -342,8 +342,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "ㅋㅋㅋ 진짜 표현 찰지시네요 형님! 약실압력 80,000 psi라 실제로 곰도 한 방에 보낼 화력 맞습니다 😂 신형 방탄복 뚫겠다고 미 육군이 작정하고 만든 오버킬 소총이라 현장에서도 호불호가 확 갈리는 놈입니다 🔥",
       "rebuttal_source": "ai"
     },
