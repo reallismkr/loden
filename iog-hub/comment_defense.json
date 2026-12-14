@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 11,
+  "pending_defense": 10,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -206,8 +206,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "형님 눈썰미 진짜 매섭습니다 👍 초반 임팩트용 해안경비대 마약선 단속 실전 자료화면(AR 계열)이 같이 편집되다 보니 오해 소지가 있었네요! 실제 미 해안경비대 HITRON 부대가 마약선 엔진 정밀 타격에 투입하는 주력 대물 저격총이 바렛 M107(.50 BMG)입니다. 다음 편부터는 실총기 고증 컷만 100% 칼같이 맞추겠습니다!",
       "rebuttal_source": "ai"
     },
