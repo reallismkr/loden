@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 13,
+  "pending_defense": 12,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -152,8 +152,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "좋은 지적 감사합니다 형님! 실제 전투명은 2008년 7월 아프가니스탄 '와낫(Wanat) 전투'인데 자막·발음 표기가 매끄럽지 못했네요. 당시 미 육군 173공수여단 2소대가 M240B로 수적 열세를 버텨낸 실화입니다. 다음 편부터 고유명사 검수 더 빡세게 챙기겠습니다!",
       "rebuttal_source": "ai"
     },
