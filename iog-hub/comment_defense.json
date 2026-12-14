@@ -2,7 +2,7 @@
   "updated_at": "2026-12-14 15:43 (파타야)",
   "total_scanned": 217,
   "total_negative": 15,
-  "pending_defense": 8,
+  "pending_defense": 7,
   "channels": [
     {
       "ct_key": "kimdaehan",
@@ -260,8 +260,8 @@
       "ct_key": "beastmode",
       "channel_name": "비스트모드",
       "lang": "ko",
-      "manual_done": false,
-      "defended": false,
+      "manual_done": true,
+      "defended": true,
       "rebuttal": "정확히 보셨습니다 형님! 해당 컷은 해안경비대 단속 자료화면(AR 계열)이 섞여 들어간 편집 미스였습니다 🙇‍♂️ 실제 마약선 엔진 타격 임무에 투입되는 주력 대물 저격총은 바렛 M107(.50 BMG)이고, 다음 편부터는 실총기 고증 컷만 100% 칼같이 검수해서 올리겠습니다!",
       "rebuttal_source": "ai"
     },
