@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 03:38 (파타야)",
+  "updated_at": "2026-12-16 03:39 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4896,7 +4896,8 @@
               "directUrl": "./media/05_loden_EP144_G_풀알루미늄Qi2거치대_261216.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-16 12:30"
         },
         {
           "episode_id": "EP145_G_TV화면연동LED백라이트_261216",
@@ -9865,7 +9866,7 @@
   ],
   "ct_synced_at": "2026-12-16 05:35:40 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 03:38",
+    "updated_at": "2026-12-16 03:39",
     "scanned_at": "2026-12-15T20:00:16.000Z",
     "total_missing": 2,
     "channels": [
