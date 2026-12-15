@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 14:16 (파타야)",
+  "updated_at": "2026-12-15 14:30 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -113,7 +113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 144030
+          "yt_views": 144404
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -200,7 +200,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 54769
+          "yt_views": 54808
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -297,7 +297,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 359697
+          "yt_views": 359722
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -614,7 +614,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 144030
+          "views": 144404
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -623,7 +623,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 54769
+          "views": 54808
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -641,7 +641,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 359697
+          "views": 359722
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -659,7 +659,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 79351
+          "views": 79368
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -803,7 +803,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 212283
+          "views": 212291
         },
         {
           "video_id": "q15LKoYEFb8",
@@ -828,11 +828,6 @@
         {
           "draft_name": "SF11_천광_레이저발진기",
           "ep_num": 11,
-          "track": "shorts"
-        },
-        {
-          "draft_name": "SF14_LF04파생2_2분_K9중국SH15비교",
-          "ep_num": 14,
           "track": "shorts"
         }
       ]
@@ -2537,7 +2532,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 3627
+          "yt_views": 3655
         },
         {
           "schema_version": "1.0",
@@ -3336,7 +3331,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3627
+          "views": 3655
         },
         {
           "video_id": "2XuMathNBb4",
@@ -6654,7 +6649,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 3936
+          "yt_views": 3941
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -7164,7 +7159,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3936
+          "views": 3941
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -7245,7 +7240,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1571
+          "views": 1572
         },
         {
           "video_id": "askhJ63vkOQ",
@@ -7254,7 +7249,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472339
+          "views": 472341
         },
         {
           "video_id": "LwhojAltQPk",
@@ -9113,9 +9108,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-15 16:16:00 KST",
+  "ct_synced_at": "2026-12-15 16:30:23 KST",
   "platform_missing": {
-    "updated_at": "2026-12-15 14:16",
+    "updated_at": "2026-12-15 14:30",
     "scanned_at": "2026-12-15T07:16:23.126Z",
     "total_missing": 0,
     "channels": [

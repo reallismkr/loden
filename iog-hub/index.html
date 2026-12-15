@@ -3103,7 +3103,6 @@
           if (r.ok && j && j.ok && j.data) {
             COMMENT_DEF = j.data;
             updatePageNavUI();
-            if (activePage === 6) renderCommentDefensePage();
             return true;
           }
         }
@@ -3111,7 +3110,6 @@
         if (res.ok) {
           COMMENT_DEF = await res.json();
           updatePageNavUI();
-          if (activePage === 6) renderCommentDefensePage();
           return true;
         }
       } catch (_) {}
@@ -3177,7 +3175,6 @@
         }
       }
       updatePageNavUI();
-      renderCommentDefensePage();
       showToast(markDone ? '✅ 방어 완료 처리되었습니다' : '↩️ 방어 대기로 되돌렸습니다');
       if (!IS_MOBILE_UA) {
         try {
