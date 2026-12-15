@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="gray">
+<html lang="ko" data-theme="default">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,40 +15,47 @@
   <meta property="og:description" content="OneClip Studio, TalktoU 실시간 DM 번역기 및 차기 IOG 크리에이터 앱을 한곳에서 확인하세요." />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
-    :root, html[data-theme="gray"] {
-      --bg-base: #eef1f5; --bg-grad1: rgba(148,163,184,0.28); --bg-grad2: rgba(203,213,225,0.45);
+    :root, html[data-theme="default"] {
+      --bg-base: #eef1f5; --bg-grad1: rgba(148,163,184,0.26); --bg-grad2: rgba(203,213,225,0.42);
       --nav-bg: rgba(242,244,248,0.80); --card-bg: rgba(255,255,255,0.72); --card-hover: rgba(255,255,255,0.92);
       --card-border: rgba(15,23,42,0.10); --text: #111827; --muted: #4b5563;
       --accent: #2563eb; --accent-soft: rgba(37,99,235,0.12); --accent-glow: rgba(37,99,235,0.28);
       --green: #059669; --shadow: 0 12px 34px rgba(15,23,42,0.08);
     }
-    html[data-theme="dark"] {
-      --bg-base: #090d16; --bg-grad1: rgba(59,130,246,0.18); --bg-grad2: rgba(139,92,246,0.15);
-      --nav-bg: rgba(9,13,22,0.80); --card-bg: rgba(255,255,255,0.055); --card-hover: rgba(255,255,255,0.10);
-      --card-border: rgba(255,255,255,0.12); --text: #f8fafc; --muted: #94a3b8;
-      --accent: #3b82f6; --accent-soft: rgba(59,130,246,0.18); --accent-glow: rgba(59,130,246,0.36);
-      --green: #34d399; --shadow: 0 18px 44px rgba(0,0,0,0.45);
+    html[data-theme="orange"] {
+      --bg-base: #fff5ee; --bg-grad1: rgba(244,130,60,0.24); --bg-grad2: rgba(251,146,60,0.20);
+      --nav-bg: rgba(255,246,238,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+      --card-border: rgba(234,88,12,0.16); --text: #23140b; --muted: #6b4e3d;
+      --accent: #ea580c; --accent-soft: rgba(234,88,12,0.13); --accent-glow: rgba(234,88,12,0.28);
+      --green: #059669; --shadow: 0 14px 36px rgba(234,88,12,0.10);
     }
-    html[data-theme="blue"] {
-      --bg-base: #eaf2ff; --bg-grad1: rgba(59,130,246,0.24); --bg-grad2: rgba(56,189,248,0.22);
-      --nav-bg: rgba(236,244,255,0.82); --card-bg: rgba(255,255,255,0.76); --card-hover: rgba(255,255,255,0.94);
-      --card-border: rgba(37,99,235,0.16); --text: #0f172a; --muted: #475569;
-      --accent: #2563eb; --accent-soft: rgba(37,99,235,0.13); --accent-glow: rgba(37,99,235,0.32);
-      --green: #059669; --shadow: 0 14px 36px rgba(37,99,235,0.10);
+    html[data-theme="violet"] {
+      --bg-base: #f5f1ff; --bg-grad1: rgba(157,123,250,0.24); --bg-grad2: rgba(139,92,246,0.20);
+      --nav-bg: rgba(245,241,255,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+      --card-border: rgba(124,58,237,0.16); --text: #1c1230; --muted: #584a70;
+      --accent: #7c3aed; --accent-soft: rgba(124,58,237,0.13); --accent-glow: rgba(124,58,237,0.30);
+      --green: #059669; --shadow: 0 14px 36px rgba(124,58,237,0.10);
     }
-    html[data-theme="rose"] {
-      --bg-base: #fdf2f6; --bg-grad1: rgba(244,114,182,0.22); --bg-grad2: rgba(192,132,252,0.18);
-      --nav-bg: rgba(253,242,246,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+    html[data-theme="pink"] {
+      --bg-base: #fdf2f8; --bg-grad1: rgba(244,114,182,0.24); --bg-grad2: rgba(236,72,153,0.18);
+      --nav-bg: rgba(253,242,248,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
       --card-border: rgba(219,39,119,0.15); --text: #1f1221; --muted: #6b4c63;
       --accent: #db2777; --accent-soft: rgba(219,39,119,0.12); --accent-glow: rgba(219,39,119,0.28);
       --green: #059669; --shadow: 0 14px 36px rgba(219,39,119,0.09);
     }
-    html[data-theme="mint"] {
-      --bg-base: #ecfdf5; --bg-grad1: rgba(16,185,129,0.20); --bg-grad2: rgba(45,212,191,0.20);
-      --nav-bg: rgba(236,253,245,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
-      --card-border: rgba(5,150,105,0.16); --text: #06281e; --muted: #3b6356;
-      --accent: #059669; --accent-soft: rgba(5,150,105,0.12); --accent-glow: rgba(5,150,105,0.28);
-      --green: #059669; --shadow: 0 14px 36px rgba(5,150,105,0.09);
+    html[data-theme="prism"] {
+      --bg-base: #f7f4fb; --bg-grad1: rgba(244,130,60,0.24); --bg-grad2: rgba(157,123,250,0.26);
+      --nav-bg: rgba(250,247,254,0.82); --card-bg: rgba(255,255,255,0.76); --card-hover: rgba(255,255,255,0.94);
+      --card-border: rgba(157,123,250,0.18); --text: #171226; --muted: #554c68;
+      --accent: #8b5cf6; --accent-soft: rgba(139,92,246,0.13); --accent-glow: rgba(236,72,153,0.28);
+      --green: #059669; --shadow: 0 14px 38px rgba(139,92,246,0.12);
+    }
+    html[data-theme="custom"] {
+      --bg-base: #f6f8fc; --bg-grad1: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.24); --bg-grad2: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.14);
+      --nav-bg: rgba(255,255,255,0.82); --card-bg: rgba(255,255,255,0.78); --card-hover: rgba(255,255,255,0.95);
+      --card-border: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.22); --text: #0f172a; --muted: #475569;
+      --accent: var(--custom-hex, #0284c7); --accent-soft: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.16); --accent-glow: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.30);
+      --green: #059669; --shadow: 0 14px 36px rgba(15,23,42,0.09);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -81,9 +88,11 @@
       background: var(--card-bg); border: 1px solid var(--card-border);
     }
     .theme-bar span { font-size: 11px; font-weight: 700; color: var(--muted); }
-    .t-dot { width: 15px; height: 15px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.15s ease; }
+    .t-dot { width: 15px; height: 15px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.15s ease; position: relative; display: inline-block; flex-shrink: 0; }
     .t-dot:hover { transform: scale(1.2); }
     .t-dot.active { border-color: var(--text); transform: scale(1.15); }
+    .t-dot-custom { background: conic-gradient(#f4823c, #f472b6, #9d7bfa, #38bdf8, #34d399, #f4823c); overflow: hidden; }
+    .t-dot-custom input[type="color"] { position: absolute; inset: -4px; width: 24px; height: 24px; opacity: 0; cursor: pointer; border: 0; padding: 0; }
     .nav-links { display: flex; align-items: center; gap: 16px; font-size: 13.5px; color: var(--muted); font-weight: 600; }
     .nav-links a:hover { color: var(--text); }
 
@@ -190,13 +199,14 @@
         <span>IOG 앱 스튜디오</span>
       </a>
 
-      <div class="theme-bar" title="시그니처 5가지 스타일 전환">
-        <span>시그니처 테마</span>
-        <button class="t-dot active" data-set-theme="gray" style="background:#94a3b8" title="뉴트럴 그레이"></button>
-        <button class="t-dot" data-set-theme="dark" style="background:#111827" title="미드나잇 다크"></button>
-        <button class="t-dot" data-set-theme="blue" style="background:#3b82f6" title="오션 블루"></button>
-        <button class="t-dot" data-set-theme="rose" style="background:#ec4899" title="로즈 핑크"></button>
-        <button class="t-dot" data-set-theme="mint" style="background:#10b981" title="에메랄드 민트"></button>
+      <div class="theme-bar" title="6색 글래스 테마 전환">
+        <span>6색 테마</span>
+        <button class="t-dot active" data-set-theme="default" style="background:#e2e8f0" title="화이트"></button>
+        <button class="t-dot" data-set-theme="orange" style="background:#f4823c" title="오렌지"></button>
+        <button class="t-dot" data-set-theme="violet" style="background:#9d7bfa" title="보라"></button>
+        <button class="t-dot" data-set-theme="pink" style="background:#f472b6" title="분홍"></button>
+        <button class="t-dot" data-set-theme="prism" style="background:linear-gradient(135deg,#fb923c,#f472b6,#9d7bfa,#38bdf8)" title="혼합 오로라"></button>
+        <label class="t-dot t-dot-custom" data-set-theme="custom" title="사용자 지정 컬러"><input type="color" id="siteCustomColor" value="#38bdf8" aria-label="사용자 지정 컬러" /></label>
       </div>
 
       <div class="nav-links">
@@ -212,7 +222,7 @@
       <span class="pill">✦ APPLE LIQUID GLASS · IOG APP STUDIO</span>
       <h1>크리에이터와 글로벌 소통을 위한<br />초경량 IOG 앱 스튜디오</h1>
       <p>
-        광고·트래커 0%, 동일한 Apple Liquid Glass 디자인과 시그니처 5테마로 설계된
+        광고·트래커 0%, 동일한 Apple Liquid Glass 디자인과 6색 글래스 테마로 설계된
         IOG의 공식 크롬 확장 &amp; 데스크탑 앱 라인업을 한곳에서 만나보세요.
       </p>
     </header>
@@ -328,7 +338,7 @@
           </p>
           <div class="tag-row">
             <span class="tag">초경량 로컬 우선</span>
-            <span class="tag">시그니처 5테마</span>
+            <span class="tag">6색 글래스 테마</span>
             <span class="tag">패밀리 번들 예정</span>
           </div>
         </div>
@@ -354,14 +364,45 @@
   <script>
     (function () {
       const THEME_KEY = "talktou_site_theme";
+      const CUSTOM_KEY = "talktou_site_custom_hex";
+      function hexToRgb(hex) {
+        const clean = String(hex || "#38bdf8").replace("#", "");
+        const n = parseInt(clean.length === 3 ? clean.split("").map((c) => c + c).join("") : clean, 16);
+        if (Number.isNaN(n)) return [56, 189, 248];
+        return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+      }
+      function migrateTheme(t) {
+        if (t === "rose") return "pink";
+        if (t === "mint" || t === "blue") return "prism";
+        if (["default", "orange", "violet", "pink", "prism", "custom"].includes(t)) return t;
+        return "default";
+      }
+      function applyCustomColor(hex) {
+        const [r, g, b] = hexToRgb(hex);
+        document.documentElement.style.setProperty("--custom-hex", hex);
+        document.documentElement.style.setProperty("--custom-r", String(r));
+        document.documentElement.style.setProperty("--custom-g", String(g));
+        document.documentElement.style.setProperty("--custom-b", String(b));
+        try { localStorage.setItem(CUSTOM_KEY, hex); } catch (_) {}
+      }
       function applyTheme(t) {
-        const valid = ["gray", "dark", "blue", "rose", "mint"].includes(t) ? t : "gray";
+        const valid = migrateTheme(t);
         document.documentElement.setAttribute("data-theme", valid);
         try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
         document.querySelectorAll(".t-dot").forEach((d) => d.classList.toggle("active", d.dataset.setTheme === valid));
       }
-      try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
+      try {
+        const savedHex = localStorage.getItem(CUSTOM_KEY);
+        if (savedHex) {
+          applyCustomColor(savedHex);
+          const sc = document.getElementById("siteCustomColor");
+          if (sc) sc.value = savedHex;
+        }
+        applyTheme(localStorage.getItem(THEME_KEY) || "default");
+      } catch (_) { applyTheme("default"); }
       document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+      const siteCustomInput = document.getElementById("siteCustomColor");
+      if (siteCustomInput) siteCustomInput.addEventListener("input", (e) => { applyCustomColor(e.target.value); applyTheme("custom"); });
     })();
   </script>
 </body>
