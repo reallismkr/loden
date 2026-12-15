@@ -2106,11 +2106,11 @@
       '03_danmen_jp': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] }
     };
 
-    // 로덴 Meta 페이지 asset_id (비우면 메타가 마지막 사용 페이지로 열림). 예: '1234567890&business_id=987654321'
-    const LODEN_META_ASSET = '';
+    // 로덴 Meta 비즈니스 스위트 직행 URL (릴스 9:16 vs 게시물·캐러셀 4:5)
+    const LODEN_META_REELS_URL = 'https://business.facebook.com/latest/reels_composer/?asset_id=1331023450092345&business_id=1022850536967839&ir_qe_exposed=1&ref=biz_web_home_create_reel&context_ref=HOME';
+    const LODEN_META_POST_URL  = 'https://business.facebook.com/latest/composer/?asset_id=1331023450092345&business_id=1022850536967839&ref=biz_web_home_create_post&context_ref=HOME';
     async function openLodenMeta(kind, epId, videoFilename, sched) {
-      const path = kind === 'post' ? 'composer' : 'reels_composer';
-      const url = 'https://business.facebook.com/latest/' + path + (LODEN_META_ASSET ? ('?asset_id=' + LODEN_META_ASSET) : '');
+      const url = kind === 'post' ? LODEN_META_POST_URL : LODEN_META_REELS_URL;
       const w = window.open('about:blank', '_blank'); // 팝업 차단 방지: 클릭 즉시 창 확보
       try {
         // 도우미(확장)가 이 에피소드를 인식하도록 브릿지에 초안만 장전 (브라우저는 열지 않음)
@@ -3657,10 +3657,10 @@
         }
       }
       if (!isMobile && ch.id === '05_loden') {
-        // 로덴: 릴스 슬롯 → 메타 릴스 만들기 / 캐러셀(4:5) 슬롯 → 메타 게시물 만들기
-        const slotTxt = String(selectedSlot.time || '') + ' ' + String(effTime || '');
-        const imgOnly = vidList.length > 0 && vidList.every(v => /\.(jpe?g|png|webp)$/i.test(String(v.filename || v.name || '')));
-        const metaKind = /릴스/.test(slotTxt) ? 'reels' : (/캐러셀/.test(slotTxt) || imgOnly ? 'post' : 'reels');
+        // 로덴: 슬롯명이 아닌 실제 미디어 기준 분기 — 이미지 포함·다중 미디어·4:5 캐러셀 → 메타 게시물 / 단일 9:16 영상 → 메타 릴스
+        const hasImg = vidList.some(v => /\.(jpe?g|png|webp)$/i.test(String(v.filename || v.name || '')));
+        const isCarousel = hasImg || vidList.length > 1 || /캐러셀|카드뉴스|4x5|4_5|4:5/i.test(String(ep.format || '') + ' ' + String(primaryVideoName || ''));
+        const metaKind = isCarousel ? 'post' : 'reels';
         actHtml += '<button class="btn-plat meta" style="padding:8px 12px;font-size:12.5px;" onclick="openLodenMeta(\'' + metaKind + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(primaryVideoName) + '\', \'' + escJs(schedOverride) + '\')">' + ICON_META + (metaKind === 'reels' ? '메타 릴스' : '메타 게시물') + '</button>';
       }
       if (ch.dm_tools && ch.dm_tools.length) {
