@@ -2458,45 +2458,93 @@
           return true;
         });
 
+        const isCarouselEp = (ep) => {
+          const vl = (ep && Array.isArray(ep.videos)) ? ep.videos : [];
+          const hasImg = vl.some(v => /\.(jpe?g|png|webp)$/i.test(String(v.filename || v.name || '')));
+          const v0Name = vl[0] ? String(vl[0].filename || vl[0].name || '') : '';
+          return hasImg || vl.length > 1 || /캐러셀|카드뉴스|4x5|4_5|4:5/i.test(String((ep && ep.format) || '') + ' ' + v0Name);
+        };
+        const kstHmToLodenSlot = (hmStr) => {
+          const m = String(hmStr || '').match(/^(\d{1,2}):(\d{2})/);
+          if (!m) return -1;
+          const mins = parseInt(m[1], 10) * 60 + parseInt(m[2], 10);
+          if (mins < 11 * 60) return 0;      // ~10:59 KST -> ① 08:00 할인·캐러셀
+          if (mins < 16 * 60) return 1;      // 11:00~15:59 -> ② 12:30 남성·릴스
+          if (mins < 20 * 60) return 2;      // 16:00~19:59 -> ③ 18:30 레시피·캐러셀
+          return 3;                          // 20:00~      -> ④ 21:30 가족·릴스
+        };
+
         let qIdx = 0;
+        const usedReadyIdx = new Set();
         let ccIdx = 0;
         const perDay = spec.perDay || 1;
         const slotLabels = spec.slots || [];
         const cells = days.map(day => {
           const existingList = byDate[day.ymd] || [];
           if (perDay > 1) {
-            // Multi-post-per-day channel (e.g. Loden 3/day): stack existing + fills + capcut up to perDay
-            const stack = [];
+            // Multi-post-per-day channel (Loden 4/day): place scheduled/published by actual KST slot time,
+            // and match ready Reels vs Carousel strictly to Reels vs Carousel slots!
+            const slotsArr = new Array(perDay).fill(null);
+            const overflowExisting = [];
             existingList.forEach(x => {
               if (x.status === 'published') pubCount++;
               else keepCount++;
-              stack.push({ type: 'existing_one', item: x });
+              const rawPub = String((x.ep && x.ep.published_at) || (x.ct && x.ct.published_at) || '');
+              const pref = (perDay === 4 && slotLabels.length === 4) ? kstHmToLodenSlot(rawPub.slice(11, 16)) : -1;
+              if (pref >= 0 && pref < perDay && !slotsArr[pref]) {
+                slotsArr[pref] = { type: 'existing_one', item: x, slotIdx: pref };
+              } else {
+                overflowExisting.push(x);
+              }
             });
-            while (stack.length < perDay && qIdx < readyQueue.length) {
-              const nextEp = readyQueue[qIdx++];
-              const slotIdx = stack.length;
-              const slotTm = (slotLabels[slotIdx] ? (slotLabels[slotIdx] + ' (파타야)') : spec.time);
-              const checkKey = ch.id + '::' + nextEp.episode_id + '::' + day.ymd;
-              const fillItem = {
-                type: 'fill',
-                day,
-                ch,
-                spec,
-                slotIdx,
-                time: slotTm,
-                ep: nextEp,
-                isLong: isLongformEp(nextEp),
-                checkKey
-              };
-              fills.push(fillItem);
-              if (day.isToday) todayFillCount++;
-              stack.push(fillItem);
+            overflowExisting.forEach(x => {
+              const emptyIdx = slotsArr.findIndex(s => !s);
+              if (emptyIdx >= 0) slotsArr[emptyIdx] = { type: 'existing_one', item: x, slotIdx: emptyIdx };
+            });
+
+            // Fill empty slots with media-type-matched readyQueue items (릴스→릴스 슬롯, 캐러셀→캐러셀 슬롯)
+            for (let sIdx = 0; sIdx < perDay; sIdx++) {
+              if (slotsArr[sIdx]) continue;
+              const lbl = slotLabels[sIdx] || '';
+              const slotWantsCarousel = /캐러셀/.test(lbl);
+              const slotWantsReels = /릴스/.test(lbl);
+              let pickedIdx = -1;
+              for (let ri = 0; ri < readyQueue.length; ri++) {
+                if (usedReadyIdx.has(ri)) continue;
+                const epIsCar = isCarouselEp(readyQueue[ri]);
+                if (slotWantsCarousel && !epIsCar) continue;
+                if (slotWantsReels && epIsCar) continue;
+                pickedIdx = ri;
+                break;
+              }
+              if (pickedIdx >= 0) {
+                usedReadyIdx.add(pickedIdx);
+                const nextEp = readyQueue[pickedIdx];
+                const slotTm = (lbl ? (lbl + ' (파타야)') : spec.time);
+                const checkKey = ch.id + '::' + nextEp.episode_id + '::' + day.ymd;
+                const fillItem = {
+                  type: 'fill',
+                  day,
+                  ch,
+                  spec,
+                  slotIdx: sIdx,
+                  time: slotTm,
+                  ep: nextEp,
+                  isLong: isLongformEp(nextEp),
+                  checkKey
+                };
+                fills.push(fillItem);
+                if (day.isToday) todayFillCount++;
+                slotsArr[sIdx] = fillItem;
+              }
             }
-            while (stack.length < perDay && ccIdx < capcutQueue.length) {
+            for (let sIdx = 0; sIdx < perDay && ccIdx < capcutQueue.length; sIdx++) {
+              if (slotsArr[sIdx]) continue;
               const draft = capcutQueue[ccIdx++];
               capcutCount++;
-              stack.push({ type: 'capcut', day, draft, isLong: draft.track === 'longform' });
+              slotsArr[sIdx] = { type: 'capcut', day, draft, slotIdx: sIdx, isLong: draft.track === 'longform' };
             }
+            const stack = slotsArr.filter(Boolean);
             return { type: 'multi', day, perDay, slotLabels, stack };
           }
 
@@ -3933,7 +3981,8 @@
           if (c.type === 'multi') {
             html += '<td><div class="scard-stack">';
             c.stack.forEach((s, si) => {
-              const slotNum = ['①', '②', '③'][si] || (si + 1);
+              const realIdx = (typeof s.slotIdx === 'number') ? s.slotIdx : si;
+              const slotNum = ['①', '②', '③', '④'][realIdx] || (realIdx + 1);
               if (s.type === 'existing_one') {
                 const it = s.item;
                 const isPub = it.status === 'published';
@@ -3953,7 +4002,7 @@
                 const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === s.ep.episode_id;
                 const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '') + (isSel ? ' selected' : '');
                 html += '<div class="' + cls + '" style="padding:4px 6px;" title="' + esc(epDisplayName(s.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(s.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(s.time) + '\')">'
-                  + '<div class="scard-top" style="margin-bottom:1px;"><span class="scard-tag ' + (c.day.isToday ? 'today' : 'fill') + '">' + slotNum + ' ' + (c.slotLabels[si] || '') + '</span>'
+                  + '<div class="scard-top" style="margin-bottom:1px;"><span class="scard-tag ' + (c.day.isToday ? 'today' : 'fill') + '">' + slotNum + ' ' + (c.slotLabels[realIdx] || '') + '</span>'
                   + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onclick="event.stopPropagation()" onchange="toggleSchedCheck(\'' + esc(s.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
                   + '<div class="scard-title" style="-webkit-line-clamp:1;">' + esc(epShortLabel(s.ep)) + '</div>'
                   + '</div>';
