@@ -889,7 +889,7 @@
       </button>
       <button id="ptab-6" class="page-tab" onclick="setPage(6)">
         <span class="p-num">3</span>
-        <span>🛡️ 댓글 방어</span>
+        <span>📊 총괄 브리핑</span>
         <span id="ptab6-badge" class="p-badge def-warn" style="display:none"></span>
       </button>
       <button id="ptab-2" class="page-tab" onclick="setPage(2)">
@@ -1080,7 +1080,7 @@
         return;
       }
       if (activePage === 6) {
-        renderCommentDefensePage();
+        renderBriefingPage();
         return;
       }
       if (activePage === 4) {
@@ -2530,8 +2530,8 @@
       const missBadge = document.getElementById('ptab4-badge');
       const defBadge = document.getElementById('ptab6-badge');
       if (wrap) {
-        wrap.classList.toggle('wide', activePage === 1 || activePage === 4 || activePage === 6);
-        wrap.classList.toggle('wider', activePage === 2 || activePage === 3);
+        wrap.classList.toggle('wide', activePage === 1 || activePage === 4);
+        wrap.classList.toggle('wider', activePage === 2 || activePage === 3 || activePage === 6);
       }
       if (t1) t1.classList.toggle('active', activePage === 1);
       if (t2) t2.classList.toggle('active', activePage === 2);
@@ -2737,6 +2737,13 @@
     function renderAppStudio() {
       const app = document.getElementById('app');
       app.innerHTML = '<iframe id="appStudioFrame" class="resurg-frame" src="./app_studio.html?v=' + Date.now() + '" title="IOG App Studio 통합 분석·보안 관제" loading="eager"></iframe>';
+    }
+
+    function renderBriefingPage() {
+      const app = document.getElementById('app');
+      const subTab = new URLSearchParams(location.search).get('tab');
+      const qs = (subTab ? ('tab=' + encodeURIComponent(subTab) + '&') : '') + 'v=' + Date.now();
+      app.innerHTML = '<iframe id="briefingFrame" class="resurg-frame" src="./daily_report.html?' + qs + '" title="IOG 1급 총괄 브리핑 (/보고 v2.6)" loading="eager"></iframe>';
     }
 
     const ICON_IG = '<svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="igG" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse"><stop stop-color="#FEDA75"/><stop offset="0.35" stop-color="#FA7E1E"/><stop offset="0.65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="url(#igG)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" stroke="url(#igG)" stroke-width="2.1"/><circle cx="17.2" cy="6.8" r="1.2" fill="#D62976"/></svg>';
@@ -3331,6 +3338,10 @@
       }
       if (ev && ev.data && ev.data.type === 'iog-appstudio-height' && Number(ev.data.height) > 200) {
         const fr = document.getElementById('appStudioFrame');
+        if (fr) fr.style.height = Math.ceil(Number(ev.data.height) + 24) + 'px';
+      }
+      if (ev && ev.data && ev.data.type === 'iog-briefing-height' && Number(ev.data.height) > 200) {
+        const fr = document.getElementById('briefingFrame');
         if (fr) fr.style.height = Math.ceil(Number(ev.data.height) + 24) + 'px';
       }
     });
