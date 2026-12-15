@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 19:04 KST",
+  "updated_at": "2026-12-15 19:06 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7924,6 +7924,84 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
+        {
+          "episode_id": "SF02(L)_SR71_4000_Missiles_Manual_261215",
+          "episode_title": "SF02(L) — The SR-71's Insane Missile Evasion Manual (39s)",
+          "updated_at": "2026-12-15",
+          "schedule_note": "[2026-12-16(수)] 파타야 06:30~07:30 (EST 18:30~19:30 최강 슬롯 · SF01 24시간 후 투하) | 관련 동영상: LF01 SR-71 본편 직결 필수",
+          "thumbnail_guide": "추천 썸네일 프레임: 1.5초 (NASA SR-71 비행 실사) / 27.5초 (SR-71 vs SAM 미사일 3D 궤적) / 37.8초 (SR-71 성층권 X-Ray 단면)",
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 (끝에 #shorts)",
+                  "text": "Why the U.S. SR-71 Blackbird's Missile Evasion Manual Was Just 1 Step #shorts"
+                },
+                {
+                  "label": "설명란 (본편 관련 동영상 직결 · 미군 고RPM 태그 4개)",
+                  "text": "At Mach 3.2—more than half a mile per second—a gentle turn in the SR-71 Blackbird carved an arc over 100 miles wide across multiple U.S. states.\n\nSo when enemy radar locked on, the official flight manual didn't tell pilots to dodge. It told them to push the throttles forward and outrun the missile. Nearly 4,000 SAMs fired—zero ever hit.\n\n👇 Watch the full 11-minute SR-71 Blackbird engineering cutaway via the Related Video below!\n#usairforce #sr71 #militaryengineering #aerospace"
+                },
+                {
+                  "label": "고정 댓글 (미국인·미군 예비역 시드 질문)",
+                  "text": "Carrying zero weapons, zero flares, and zero chaff—and still going 4,000-0 against surface-to-air missiles purely on J58 thrust. Do you think any manned air-breathing U.S. jet will ever officially break the Blackbird's Mach 3.2 speed record?"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "SR-71 Blackbird, U.S. Air Force, Mach 3.2, J58 engine, Skunk Works, aerospace engineering, military engineering, aviation"
+                },
+                {
+                  "label": "업로드 체크 (필수)",
+                  "text": "1) 동영상 언어: English (United States) 고정 | 2) 카테고리: Science & Technology | 3) 관련 동영상: LF01 Inside the SR-71 Blackbird 본편 직결 | 4) 권장 예약: SF01(L) 공개 +24시간 뒤 파타야 06:00~08:00"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문 (토론형 · 인스타 차별화)",
+                  "text": "When you fly at more than half a mile per second, a gentle banking turn takes over 100 miles of airspace—sometimes crossing multiple states just to reverse direction.\n\nSo what did the official SR-71 flight manual tell U.S. Air Force pilots when enemy SAM radar locked on? Don't turn. Push both throttles forward and outrun the missile.\n\nNearly 4,000 surface-to-air missiles were fired at the Blackbird over its entire career. Not a single aircraft was ever shot down. Greatest engineering achievement in U.S. aviation history?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개 필수)",
+                  "text": "Nearly 4,000 missiles fired. Zero shot down.\n\nAt Mach 3.2, a gentle turn in the SR-71 Blackbird carved an arc over 100 miles wide. You couldn't out-turn a missile—so Skunk Works wrote the simplest evasive procedure in aviation history straight into the flight manual:\n\nPush the throttles forward and outrun it."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 딱 5개)",
+                  "text": "4,000 missiles fired at the SR-71 Blackbird. Official evasion manual: push the throttles forward. #sr71 #usairforce #militaryengineering #aviation #aerospace"
+                }
+              ]
+            }
+          ],
+          "publish_status": "ready",
+          "track": "shorts",
+          "is_short": true,
+          "videos": [
+            {
+              "name": "SF02(L)_SR71_4000_Missiles_Manual_261215.mp4",
+              "filename": "SF02(L)_SR71_4000_Missiles_Manual_261215.mp4",
+              "sizeMB": 26.44,
+              "viewUrl": "https://drive.google.com/file/d/1TA5rKjlYaO0BUQZk3pMcpHYbwI4EDI0y/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1TA5rKjlYaO0BUQZk3pMcpHYbwI4EDI0y&export=download&confirm=t",
+              "directUrl": "./media/08_armor_cutaway_SF02(L)_SR71_4000_Missiles_Manual_261215.mp4"
+            }
+          ]
+        },
         {
           "episode_id": "SF01(L)_SR71_CIA_Soviet_Titanium_261215",
           "episode_title": "SF01(L) — How the CIA Stole Soviet Titanium for the SR-71 (41s)",
