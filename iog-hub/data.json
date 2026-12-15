@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 16:18 KST",
+  "updated_at": "2026-12-15 16:20 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6657,7 +6657,16 @@
               ]
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "ready",
+          "videos": [
+            {
+              "name": "LF01_SH01_A10_앞바퀴비대칭_261215.mp4",
+              "filename": "LF01_SH01_A10_앞바퀴비대칭_261215.mp4",
+              "sizeMB": 48.53,
+              "viewUrl": "https://drive.google.com/file/d/1-UET4SB6YWqJ542nU9sCvKCvlE4U7K5a/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1-UET4SB6YWqJ542nU9sCvKCvlE4U7K5a&export=download&confirm=t"
+            }
+          ]
         },
         {
           "episode_id": "LF01_A10_GAU8_어벤저_261214",
