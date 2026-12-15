@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 16:25 KST",
+  "updated_at": "2026-12-15 16:30 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -104,7 +104,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "scheduled",
+          "published_at": "2026-12-15 21:00",
+          "yt_video_id": "IeVLIr46c9E",
+          "yt_views": 0
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -197,14 +201,18 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "scheduled",
+          "published_at": "2026-12-15 19:00",
+          "yt_video_id": "x44hlWELUfQ",
+          "yt_views": 0
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
           "episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
           "updated_at": "2026-12-15",
           "folder_url": "https://drive.google.com/drive/folders/1wNhkfhg9_IzxAtMP4QGbrm_KkhotasR2",
-          "schedule_note": "[2026-12-18(금)] LF04 파생① (1분 역주행 연금 전용 · 59.40초 · 광고 0초 · 유튜브 [관련 동영상]에 LF04 본편 롱폼 필수 연결!)",
+          "schedule_note": "[2026-12-16(수)] LF04 파생① (1분 역주행 연금 전용 · 59.40초 · 광고 0초 · 유튜브 [관련 동영상]에 LF04 본편 롱폼 필수 연결!)",
           "videos": [
             {
               "name": "SF13_LF04파생1_1분_K9제트포탄.mp4",
@@ -285,7 +293,20 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-16",
+            "date_label": "2026-12-16(수)",
+            "time_pattaya": "오후 6시 (파타야)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -382,14 +403,14 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 146139
+          "yt_views": 147955
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
           "episode_title": "SF10 (1M_08) — 한국이 미·중만 가진 'KF-21 전자전기' 공개하자, 전 세계 공군이 경악한 진짜 이유ㄷㄷ",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1wGscqTL7fKVGgZNdzImX1f1RUtm9D3nb",
-          "schedule_note": "[2026-12-12(토)] 권장 예약: 내일 20:00 KST (트랙 A 수·토 1분 역주행 연금 전용 · 58.77초 · 광고 0초)",
+          "schedule_note": "[2026-12-16(수)] 권장 예약: 내일 20:00 KST (트랙 A 수·토 1분 역주행 연금 전용 · 58.77초 · 광고 0초)",
           "videos": [
             {
               "name": "SF10_KF21EJ_전자전기.mp4",
@@ -469,7 +490,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 55067
+          "yt_views": 55219
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -566,7 +587,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 359813
+          "yt_views": 359887
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -659,7 +680,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 24927
+          "yt_views": 24951
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -761,7 +782,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "_Sfylzbu5-4",
-          "yt_views": 23310
+          "yt_views": 23323
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -868,6 +889,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "IeVLIr46c9E",
+          "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
+          "status": "scheduled",
+          "published_at": "2026-12-15 21:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "x44hlWELUfQ",
           "title": "“여러분, 저건 미사일 그 자체입니다” 韓 K9, 미국도 포기한 제트 ‘포탄’ 개발하자 비웃던 中 “이건 반칙” 말한 진짜 이유",
           "status": "scheduled",
@@ -883,7 +913,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 146139
+          "views": 147955
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -892,7 +922,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 55067
+          "views": 55219
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -901,7 +931,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 24927
+          "views": 24951
         },
         {
           "video_id": "5rM53phEF6o",
@@ -910,7 +940,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 359813
+          "views": 359887
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -928,7 +958,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 79424
+          "views": 79471
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -937,7 +967,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23310
+          "views": 23323
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -982,7 +1012,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 59478
+          "views": 59545
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -1009,7 +1039,7 @@
           "published_at": "2026-11-27 13:19",
           "is_short": true,
           "track": "shorts",
-          "views": 3794
+          "views": 3805
         },
         {
           "video_id": "r-joABhUO0k",
@@ -1036,7 +1066,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74599
+          "views": 74609
         },
         {
           "video_id": "-40e_1CtaNs",
@@ -1072,7 +1102,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 212329
+          "views": 212335
         },
         {
           "video_id": "q15LKoYEFb8",
@@ -1082,24 +1112,9 @@
           "is_short": true,
           "track": "shorts",
           "views": 39645
-        },
-        {
-          "video_id": "o9loQGHkNyc",
-          "title": "미군 핵미사일을 닦던 기름이 지금은 집집마다 들어온 이유",
-          "status": "published",
-          "published_at": "2026-11-23 12:37",
-          "is_short": true,
-          "track": "shorts",
-          "views": 5439
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "SF11_천광_레이저발진기",
-          "ep_num": 11,
-          "track": "shorts"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "02_kimdaehan",
@@ -1622,7 +1637,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
           "yt_views": 0
@@ -2275,6 +2290,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "FSc3a55U-M0",
+          "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
+          "status": "published",
+          "published_at": "2026-12-15 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "tTsnZShIugs",
           "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
           "status": "published",
@@ -2309,15 +2333,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 2289
-        },
-        {
-          "video_id": "FSc3a55U-M0",
-          "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
-          "status": "scheduled",
-          "published_at": "2026-12-15 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
         },
         {
           "video_id": "SVdIgLRmxJ4",
@@ -2801,7 +2816,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 3792
+          "yt_views": 3920
         },
         {
           "schema_version": "1.0",
@@ -3147,7 +3162,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 19:00",
           "yt_video_id": "G0mcPvSV6oc",
-          "yt_views": 1311
+          "yt_views": 1314
         },
         {
           "schema_version": "1.0",
@@ -3600,7 +3615,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3792
+          "views": 3920
         },
         {
           "video_id": "2XuMathNBb4",
@@ -3627,7 +3642,7 @@
           "published_at": "2026-12-11 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1311
+          "views": 1314
         },
         {
           "video_id": "DB1JZA4epU4",
@@ -4862,7 +4877,8 @@
               "directUrl": "./media/05_loden_EP139_G_밀가루0양배추참치전_261215_05.jpg",
               "sizeMB": 0.43
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "EP137_G_오후3시피로활성비타민B_261215",
@@ -6665,7 +6681,20 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1Fayvp2vDTflgoA0wDGv0pjhIk_St9g9d&export=download&confirm=t",
               "directUrl": "./media/06_beastmode_LF01_SH02_A10_탄피자동회수_261215.mp4"
             }
-          ]
+          ],
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-17",
+            "date_label": "2026-12-17(목)",
+            "time_pattaya": "오후 6시 30분 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 6시 30분 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          },
+          "schedule_note": "[2026-12-17(목)]"
         },
         {
           "episode_id": "LF01_SH01_A10_앞바퀴비대칭_261215",
@@ -6738,7 +6767,20 @@
               "viewUrl": "https://drive.google.com/file/d/1-UET4SB6YWqJ542nU9sCvKCvlE4U7K5a/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1-UET4SB6YWqJ542nU9sCvKCvlE4U7K5a&export=download&confirm=t"
             }
-          ]
+          ],
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-16",
+            "date_label": "2026-12-16(수)",
+            "time_pattaya": "오후 6시 30분 (파타야)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 6시 30분 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          },
+          "schedule_note": "[2026-12-16(수)]"
         },
         {
           "episode_id": "LF01_A10_GAU8_어벤저_261214",
@@ -7063,7 +7105,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 3977
+          "yt_views": 3982
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -7573,7 +7615,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3977
+          "views": 3982
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -8361,7 +8403,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 23:00",
           "yt_video_id": "OtTm_MYvHTw",
-          "yt_views": 1365
+          "yt_views": 1364
         },
         {
           "episode_id": "EP07_Cheyenne_Mountain_1319_Springs",
@@ -8655,7 +8697,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 22:00",
           "yt_video_id": "Iise1vyA9WE",
-          "yt_views": 1236
+          "yt_views": 1237
         },
         {
           "episode_id": "EP02_Ejection_Seat_Shrink",
@@ -8871,7 +8913,7 @@
           "published_at": "2026-12-14 23:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1365
+          "views": 1364
         },
         {
           "video_id": "j5pRIJx62XQ",
@@ -8934,7 +8976,7 @@
           "published_at": "2026-12-08 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1236
+          "views": 1237
         },
         {
           "video_id": "QSd01vDARSw",
@@ -9005,7 +9047,7 @@
           "platforms": [],
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "EZVD_cbx8Qg",
-          "yt_views": 674
+          "yt_views": 677
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠02_빈속커피_위장10분",
@@ -9074,7 +9116,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 674
+          "views": 677
         },
         {
           "video_id": "uFicIvKV5VA",
@@ -9185,7 +9227,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "c90uym9ahSg",
           "yt_views": 0
@@ -9483,6 +9525,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "c90uym9ahSg",
+          "title": "껍질 깐 삶은 계란 전자레인지에 돌리면 수류탄처럼 터지는 이유 🥚💥 #shorts",
+          "status": "published",
+          "published_at": "2026-12-15 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "lWSP5im1DK4",
           "title": "전자레인지에 은박지 넣으면 안에서 실제로 벌어지는 3초 (5cm 블록 직접 침투)",
           "status": "published",
@@ -9508,19 +9559,220 @@
           "is_short": true,
           "track": "shorts",
           "views": 0
-        },
-        {
-          "video_id": "c90uym9ahSg",
-          "title": "껍질 깐 삶은 계란 전자레인지에 돌리면 수류탄처럼 터지는 이유 🥚💥 #shorts",
-          "status": "scheduled",
-          "published_at": "2026-12-15 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
         }
       ],
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-15 17:31:09 KST"
+  "ct_synced_at": "2026-12-15 18:30:40 KST",
+  "platform_missing": {
+    "updated_at": "2026-12-15 16:30",
+    "scanned_at": "2026-12-15T09:30:39.000Z",
+    "total_missing": 1,
+    "channels": [
+      {
+        "hub_ch_id": "01_realism",
+        "ct_key": "realism",
+        "name": "리얼리즘",
+        "avatar": "./avatars/realism.webp",
+        "color": "#1e3a8a",
+        "mono": "리",
+        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
+        "has_lf": true,
+        "youtube_sf": {
+          "id": "UKw805NMnPo",
+          "title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/UKw805NMnPo/maxresdefault.jpg",
+          "date": "12/13",
+          "date_ymd": "2026-12-13",
+          "days_ago": 2,
+          "url": "https://www.youtube.com/watch?v=UKw805NMnPo",
+          "is_scheduled": false,
+          "duration_sec": 120,
+          "hub_episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
+          "hub_episode_title": "SF09 (2M_09) — “고작 4.5세대” 비웃던 한국, KF-21에 AI 무인기 12대+국산 AI 반도체까지 × 양면 55도 조약돌 손난로",
+          "video_filename": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4"
+        },
+        "youtube_lf": {
+          "id": "coOvbS8IVXw",
+          "title": "“보잉도 3년 줄 서는데 한국은 5개월?” 사천 공장 26대 동시 조립 포착되자 에어버스 CEO 충격 실토! 비웃던 中 입 꾹 닫은 ‘1,100도 괴물 소재’",
+          "thumb": "https://i.ytimg.com/vi/coOvbS8IVXw/maxresdefault.jpg",
+          "date": "12/9",
+          "date_ymd": "2026-12-09",
+          "days_ago": 6,
+          "url": "https://www.youtube.com/watch?v=coOvbS8IVXw",
+          "is_scheduled": false,
+          "duration_sec": 755,
+          "hub_episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
+          "hub_episode_title": "LF03 — KF-21 양산 5호기 출고 & 항공우주 티타늄 국산화 대역전극 (모두닥 PPL · 12/9 예정)",
+          "video_filename": "LF03_KF21_티타늄_임플란트__모두닥.mp4"
+        },
+        "scheduled_sf": [
+          "12/15"
+        ],
+        "scheduled_lf": [
+          "12/15"
+        ],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "realism:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg4tXstmYmC/",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
+            "scanned_date": "12/13"
+          },
+          {
+            "id": "facebook",
+            "key": "realism:facebook",
+            "name": "페북",
+            "launch": "meta_business",
+            "profile_url": "https://www.facebook.com/reel/1142464165447693/?s=fb_shorts_profile&stack_idx=0",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
+            "scanned_date": ""
+          },
+          {
+            "id": "tiktok",
+            "key": "realism:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+            "scanned_date": "12/15"
+          }
+        ],
+        "missing_count": 0
+      },
+      {
+        "hub_ch_id": "06_beastmode",
+        "ct_key": "beastmode",
+        "name": "비스트모드",
+        "avatar": "./avatars/beastmode.webp",
+        "color": "#991b1b",
+        "mono": "BM",
+        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
+        "has_lf": false,
+        "youtube_sf": {
+          "id": "NR7L5T3L1B8",
+          "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
+          "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
+          "date": "12/14",
+          "date_ymd": "2026-12-14",
+          "days_ago": 1,
+          "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
+          "is_scheduled": false,
+          "duration_sec": 55,
+          "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
+          "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
+          "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
+        },
+        "youtube_lf": null,
+        "scheduled_sf": [],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "beastmode:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+            "scanned_date": "12/14"
+          },
+          {
+            "id": "tiktok",
+            "key": "beastmode:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+            "scanned_date": "12/15"
+          }
+        ],
+        "missing_count": 0
+      },
+      {
+        "hub_ch_id": "02_kimdaehan",
+        "ct_key": "kimdaehan",
+        "name": "건축천재 김대한",
+        "avatar": "./avatars/kimdaehan.webp",
+        "color": "#0369a1",
+        "mono": "김",
+        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
+        "has_lf": false,
+        "youtube_sf": {
+          "id": "FSc3a55U-M0",
+          "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
+          "thumb": "https://i.ytimg.com/vi/FSc3a55U-M0/maxresdefault.jpg",
+          "date": "12/15",
+          "date_ymd": "2026-12-15",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=FSc3a55U-M0",
+          "is_scheduled": false,
+          "duration_sec": 74,
+          "hub_episode_id": "20261211_12_시화호_조력발전소",
+          "hub_episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
+          "video_filename": "EP12_김대한_시화호_조력발전소.mp4"
+        },
+        "youtube_lf": null,
+        "scheduled_sf": [],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "kimdaehan:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
+            "scanned_date": "12/14"
+          },
+          {
+            "id": "facebook",
+            "key": "kimdaehan:facebook",
+            "name": "페북",
+            "launch": "meta_business",
+            "profile_url": "https://www.facebook.com/reel/1164023479552274/?s=fb_shorts_profile&stack_idx=0",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 수영장 94개 · 최상위 객실 1박 1억 원 · 하늘에 쌓은 S자 레고 호텔 🇰🇷 두바",
+            "scanned_date": ""
+          },
+          {
+            "id": "tiktok",
+            "key": "kimdaehan:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
+            "scanned_date": "12/15"
+          }
+        ],
+        "missing_count": 1
+      }
+    ]
+  }
 }
