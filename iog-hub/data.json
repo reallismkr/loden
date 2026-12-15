@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 16:59 (파타야)",
+  "updated_at": "2026-12-15 17:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -202,10 +202,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-15 19:00",
           "yt_video_id": "x44hlWELUfQ",
-          "yt_views": 0
+          "yt_views": 64
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
@@ -403,7 +403,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 149082
+          "yt_views": 149259
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -490,7 +490,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 55305
+          "yt_views": 55330
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -587,7 +587,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 359943
+          "yt_views": 359952
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -889,6 +889,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "x44hlWELUfQ",
+          "title": "“여러분, 저건 미사일 그 자체입니다” 韓 K9, 미국도 포기한 제트 ‘포탄’ 개발하자 비웃던 中 “이건 반칙” 말한 진짜 이유",
+          "status": "published",
+          "published_at": "2026-12-15 19:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 64
+        },
+        {
           "video_id": "IeVLIr46c9E",
           "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
           "status": "scheduled",
@@ -898,22 +907,13 @@
           "views": 0
         },
         {
-          "video_id": "x44hlWELUfQ",
-          "title": "“여러분, 저건 미사일 그 자체입니다” 韓 K9, 미국도 포기한 제트 ‘포탄’ 개발하자 비웃던 中 “이건 반칙” 말한 진짜 이유",
-          "status": "scheduled",
-          "published_at": "2026-12-15 19:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 0
-        },
-        {
           "video_id": "UKw805NMnPo",
           "title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 149082
+          "views": 149259
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -922,7 +922,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 55305
+          "views": 55330
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -940,7 +940,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 359943
+          "views": 359952
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -958,7 +958,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 79511
+          "views": 79522
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1012,7 +1012,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 59573
+          "views": 59574
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -1102,7 +1102,7 @@
           "published_at": "2026-11-24 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 212335
+          "views": 212342
         },
         {
           "video_id": "q15LKoYEFb8",
@@ -1111,7 +1111,7 @@
           "published_at": "2026-11-24 00:55",
           "is_short": true,
           "track": "shorts",
-          "views": 39645
+          "views": 39649
         }
       ],
       "capcut_queue": []
@@ -1622,7 +1622,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 2
+          "yt_views": 4
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -1909,7 +1909,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "tTsnZShIugs",
-          "yt_views": 1362
+          "yt_views": 1369
         },
         {
           "episode_id": "20261205_08_남극_장보고_과학기지",
@@ -2296,7 +2296,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2
+          "views": 4
         },
         {
           "video_id": "tTsnZShIugs",
@@ -2305,7 +2305,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1362
+          "views": 1369
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -2807,7 +2807,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 3996
+          "yt_views": 4035
         },
         {
           "schema_version": "1.0",
@@ -2920,7 +2920,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-15 19:00",
           "yt_video_id": "DB1JZA4epU4",
           "yt_views": 0
@@ -3038,7 +3038,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 4789
+          "yt_views": 4731
         },
         {
           "schema_version": "1.0",
@@ -3600,6 +3600,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "DB1JZA4epU4",
+          "title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
+          "status": "published",
+          "published_at": "2026-12-15 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "YK9yYRLwBYE",
           "title": "すでに14m沈み続けている海上空港で、なぜ1.7kmの建物が全く傾かないのか",
           "status": "scheduled",
@@ -3615,7 +3624,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3996
+          "views": 4035
         },
         {
           "video_id": "2XuMathNBb4",
@@ -3624,7 +3633,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4789
+          "views": 4731
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3643,15 +3652,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 1314
-        },
-        {
-          "video_id": "DB1JZA4epU4",
-          "title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
-          "status": "scheduled",
-          "published_at": "2026-12-15 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
         },
         {
           "video_id": "HSHtIdg8e8g",
@@ -3895,7 +3895,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 08:00",
           "yt_video_id": "Uy7CrZeqc_I",
-          "yt_views": 414
+          "yt_views": 417
         },
         {
           "episode_id": "EP08_Windowless_Skyscraper",
@@ -3988,7 +3988,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 22:00",
           "yt_video_id": "3PgzSuSy-So",
-          "yt_views": 2543
+          "yt_views": 2542
         },
         {
           "episode_id": "EP07_Tunnel_Boring_Machine",
@@ -4651,7 +4651,7 @@
           "published_at": "2026-12-15 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 414
+          "views": 417
         },
         {
           "video_id": "3PgzSuSy-So",
@@ -4660,7 +4660,7 @@
           "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2543
+          "views": 2542
         },
         {
           "video_id": "c_3d9Gs03pU",
@@ -6671,7 +6671,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "videos": [
             {
               "name": "SF03(L)_A10_킴캠벨바그다드_261215.mp4",
@@ -6683,19 +6683,10 @@
           ],
           "track": "shorts",
           "is_short": true,
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
-            "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 3,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
-            "recommended_at": "오후 6시 30분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-18(금)]"
+          "schedule_note": "[2026-12-18(금)]",
+          "published_at": "2026-12-18 20:30",
+          "yt_video_id": "RAcOZaNJmKQ",
+          "yt_views": 0
         },
         {
           "episode_id": "SF02(L)_A10_탄피자동회수_261215",
@@ -6759,7 +6750,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "videos": [
             {
               "name": "SF02(L)_A10_탄피자동회수_261215.mp4",
@@ -6772,19 +6763,10 @@
           ],
           "track": "shorts",
           "is_short": true,
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-17",
-            "date_label": "2026-12-17(목)",
-            "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
-            "recommended_at": "오후 6시 30분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-17(목)]"
+          "schedule_note": "[2026-12-17(목)]",
+          "published_at": "2026-12-17 20:30",
+          "yt_video_id": "IVvmM9RQFNE",
+          "yt_views": 0
         },
         {
           "episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
@@ -6848,7 +6830,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "videos": [
             {
               "name": "SF01(L)_A10_앞바퀴비대칭_261215.mp4",
@@ -6860,19 +6842,10 @@
           ],
           "track": "shorts",
           "is_short": true,
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-16",
-            "date_label": "2026-12-16(수)",
-            "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 6시 30분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-16(수)]"
+          "schedule_note": "[2026-12-16(수)]",
+          "published_at": "2026-12-16 20:30",
+          "yt_video_id": "mwsVT64KvXU",
+          "yt_views": 0
         },
         {
           "episode_id": "LF01_A10_GAU8_어벤저_261214",
@@ -7683,6 +7656,33 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "RAcOZaNJmKQ",
+          "title": "유압 0% 벌집이 된 전투기로 1시간 날아온 전설의 실화 #shorts",
+          "status": "scheduled",
+          "published_at": "2026-12-18 20:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "IVvmM9RQFNE",
+          "title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts",
+          "status": "scheduled",
+          "published_at": "2026-12-17 20:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "mwsVT64KvXU",
+          "title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts",
+          "status": "scheduled",
+          "published_at": "2026-12-16 20:30",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "vFEsc83j5r4",
           "title": "총 먼저 만들고 비행기를 끼웠다! A-10 썬더볼트 II & 30mm GAU-8 어벤저 내부 완전 해부",
           "status": "scheduled",
@@ -7797,7 +7797,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472341
+          "views": 472344
         },
         {
           "video_id": "LwhojAltQPk",
@@ -9130,7 +9130,7 @@
           ],
           "published_at": "2026-12-13 17:00",
           "yt_video_id": "uFicIvKV5VA",
-          "yt_views": 53
+          "yt_views": 50
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠01_공복커피vs물_10분차이",
@@ -9252,7 +9252,7 @@
           "published_at": "2026-12-13 17:00",
           "is_short": false,
           "track": "longform",
-          "views": 53
+          "views": 50
         },
         {
           "video_id": "Lar34mpA-DY",
@@ -9691,10 +9691,10 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-15 18:59:16 KST",
+  "ct_synced_at": "2026-12-15 19:05:41 KST",
   "platform_missing": {
-    "updated_at": "2026-12-15 16:59",
-    "scanned_at": "2026-12-15T09:59:42.304Z",
+    "updated_at": "2026-12-15 17:05",
+    "scanned_at": "2026-12-15T10:05:41.000Z",
     "total_missing": 0,
     "channels": [
       {
@@ -9721,25 +9721,23 @@
           "video_filename": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4"
         },
         "youtube_lf": {
-          "id": "coOvbS8IVXw",
-          "title": "“보잉도 3년 줄 서는데 한국은 5개월?” 사천 공장 26대 동시 조립 포착되자 에어버스 CEO 충격 실토! 비웃던 中 입 꾹 닫은 ‘1,100도 괴물 소재’",
-          "thumb": "https://i.ytimg.com/vi/coOvbS8IVXw/maxresdefault.jpg",
-          "date": "12/9",
-          "date_ymd": "2026-12-09",
-          "days_ago": 6,
-          "url": "https://www.youtube.com/watch?v=coOvbS8IVXw",
+          "id": "x44hlWELUfQ",
+          "title": "“여러분, 저건 미사일 그 자체입니다” 韓 K9, 미국도 포기한 제트 ‘포탄’ 개발하자 비웃던 中 “이건 반칙” 말한 진짜 이유",
+          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
+          "date": "12/15",
+          "date_ymd": "2026-12-15",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
           "is_scheduled": false,
-          "duration_sec": 755,
-          "hub_episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
-          "hub_episode_title": "LF03 — KF-21 양산 5호기 출고 & 항공우주 티타늄 국산화 대역전극 (모두닥 PPL · 12/9 예정)",
-          "video_filename": "LF03_KF21_티타늄_임플란트__모두닥.mp4"
+          "duration_sec": 995,
+          "hub_episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
+          "hub_episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
+          "video_filename": "SF14_LF04파생2_2분_K9중국SH15비교.mp4"
         },
         "scheduled_sf": [
           "12/15"
         ],
-        "scheduled_lf": [
-          "12/15"
-        ],
+        "scheduled_lf": [],
         "platforms": [
           {
             "id": "instagram",
@@ -9804,7 +9802,11 @@
           "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
         },
         "youtube_lf": null,
-        "scheduled_sf": [],
+        "scheduled_sf": [
+          "12/16",
+          "12/17",
+          "12/18"
+        ],
         "scheduled_lf": [],
         "platforms": [
           {
