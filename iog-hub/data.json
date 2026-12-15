@@ -9077,7 +9077,18 @@
               "sizeMB": 2570.8
             }
           ],
-          "platforms": [],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Longform",
+              "items": [
+                {
+                  "label": "제목 1안 (실제 유튜브 등록 제목)",
+                  "text": "60대 뇌졸중 부르는 최악의 아침 습관 — 공복 커피 vs 물 한 잔, 10분 뒤 혈관에서 벌어지는 일 3D"
+                }
+              ]
+            }
+          ],
           "published_at": "2026-12-13 17:00",
           "yt_video_id": "uFicIvKV5VA",
           "yt_views": 50
@@ -9097,7 +9108,18 @@
               "sizeMB": 35.2
             }
           ],
-          "platforms": [],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (실제 유튜브 등록 제목)",
+                  "text": "공복 커피 vs 물 한 잔, 딱 10분 뒤 몸속 차이 3D #shorts"
+                }
+              ]
+            }
+          ],
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "EZVD_cbx8Qg",
           "yt_views": 677
@@ -9117,7 +9139,18 @@
               "sizeMB": 65.7
             }
           ],
-          "platforms": [],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (실제 유튜브 등록 제목)",
+                  "text": "빈속에 커피 마시면 딱 10분 뒤 위장에서 벌어지는 일 3D #shorts"
+                }
+              ]
+            }
+          ],
           "published_at": "2026-12-14 19:30",
           "yt_video_id": "0kyl6357RoA",
           "yt_views": 983
@@ -9128,7 +9161,7 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-13",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "schedule_note": "[2026-12-16(수)] 관련 동영상 → EP01 공복커피 vs 물 본편 직결 필수",
           "videos": [
             {
@@ -9137,7 +9170,18 @@
               "sizeMB": 74.8
             }
           ],
-          "platforms": [],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (실제 유튜브 등록 제목)",
+                  "text": "아침에 '찬물' 벌컥벌컥 마시면 60대 혈관에 생기는 일 3D #shorts"
+                }
+              ]
+            }
+          ],
           "zack_rec": {
             "mode": "daily_shorts",
             "date": "2026-12-16",
@@ -9149,7 +9193,9 @@
             "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 5시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          },
+          "yt_video_id": "Lar34mpA-DY",
+          "published_at": "2026-12-15 19:30"
         }
       ],
       "ct_schedule": [
