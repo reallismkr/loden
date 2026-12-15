@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 16:20 KST",
+  "updated_at": "2026-12-15 16:24 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4733,6 +4733,138 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP139_G_밀가루0양배추참치전_261215",
+          "episode_title": "밀가루 0g 고단백 양배추 참치전 레시피 + 저당 찍먹 소스",
+          "updated_at": "2026-12-15",
+          "schedule_note": "[2027-01-05(화)] 4:5 5장 레시피 카드뉴스 (18:30 KST 저녁 집밥·술안주 슬롯 · 저장/공유 극대화) · 레시피 링크: https://tolog.kr/loden/r4/ · 소스 직행(139번): https://tolog.kr/loden/139/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "music_picks": [
+            {
+              "title": "Daystar - Cookin' (Instrumental)",
+              "note": "집밥·10분 요리 캐러셀에 경쾌하고 따뜻한 주방 리듬감을 더하는 경음악"
+            },
+            {
+              "title": "Lukas Graham - Love Someone (Acoustic Instrumental)",
+              "note": "퇴근 후 가족·부부 저녁 식탁 무드에 편안하게 어우러지는 어쿠스틱"
+            },
+            {
+              "title": "Jinsang - Affection",
+              "note": "노릇하게 굽는 팬 컷과 찍먹 컷의 식욕을 돋우는 부드러운 칠 로파이"
+            },
+            {
+              "title": "Acoustic Trench - Here Comes The Sun",
+              "note": "건강한 집밥·다이어트 레시피 저장률을 높이는 산뜻한 기타 연주곡"
+            },
+            {
+              "title": "Mimi Chill Music - Cozy Evening Kitchen",
+              "note": "저녁 6시 30분 퇴근길·식사 준비 시간대 완독률을 끌어올리는 감성 브금"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 10분 레시피 + 저당 찍먹 소스 정보 바로 보내드려요!\n\n퇴근하고 저녁 반찬이나 가벼운 술안주 고민될 때, 밀가루 한 톨 없이 딱 10분 만에 끝나는 고단백 양배추 참치전 한번 부쳐보세요 🔥\n\n채 썬 양배추에 기름 쫙 뺀 참치 1캔, 계란 2알만 섞어 중약불에 꾹꾹 눌러 3분씩 구워주면 겉은 바삭하고 속은 촉촉해서 진짜 오코노미야끼보다 맛있습니다 😋\n\n여기에 칼로리 부담 확 낮춘 저당 매콤 크리미 소스 한 번 콕 찍어 먹으면 와이프도 엄지 척하는 최강 집밥 완성 ✨\n\n정확한 계량 레시피랑 저당 마법 소스 최저가 정리해뒀으니 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "오늘 저녁 뭐 먹지 고민 끝! 참치 기름만 쫙 빼주면 절대 안 부서지고 진짜 바삭해요 🔥\n댓글에 \"나도\" 남기시면 레시피 + 저당 소스 링크 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "퇴근 후 10분 컷! 밀가루 0g인데 오코노미야끼보다 바삭한 고단백 양배추 참치전 🔥\n정확한 계량 레시피 + 저당 매콤 크리미 찍먹 소스는 프로필 링크 139번(레시피 r4) 🍳\n\n#양배추참치전 #다이어트레시피 #10분요리 #고단백식단 #저당소스"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "밀가루 0g 양배추 참치전 레시피 & 저당 찍먹 소스 정보는 프로필 링크에서 바로 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "퇴근 후 저녁 반찬이나 부담 없는 야식·술안주 고민되실 때, 밀가루 한 톨 없이 딱 10분이면 끝나는 고단백 양배추 참치전 추천드려요! 🍳\n\n채 썬 양배추 + 기름 쫙 뺀 참치 1캔 + 계란 2알만 섞어 중약불에 앞뒤 3분씩 꾹꾹 눌러 구우면 겉바속촉 식감이 살아나고, 단백질도 30g 넘게 채워집니다. 마지막에 저당 매콤 크리미 소스 콕 찍어 드시면 진짜 꿀맛이에요!\n\n👇 정확한 계량 레시피와 저당 찍먹 소스 정보는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 밀가루 0g 양배추 참치전 10분 레시피 + 저당 찍먹 소스\n🔗 https://tolog.kr/loden/r4/\n🛒 저당 소스 바로가기 (139번): https://tolog.kr/loden/139/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "밀가루 0g인데 바삭함이 미친 퇴근 후 10분 고단백 양배추 참치전 + 저당 찍먹 소스 🍳🔥\n#양배추참치전 #양배추요리 #다이어트식단 #고단백레시피 #10분집밥"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티/쇼츠 본문",
+                  "text": "퇴근 후 10분이면 끝! 밀가루 0g 고단백 양배추 참치전 레시피 + 저당 매콤 크리미 찍먹 소스 🍳\n✨ 레시피 & 소스 보기: https://tolog.kr/loden/r4/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "product_number": 139,
+            "product_name": "양배추 참치전 10분 레시피 + 저당 찍먹 소스",
+            "tolog_url": "https://tolog.kr/loden/r4/"
+          },
+          "drive_folder_url": "https://drive.google.com/drive/folders/1C80rJrvdIj_7eDuiPA1DTXe37GvH2H1K",
+          "folder_url": "https://drive.google.com/drive/folders/1C80rJrvdIj_7eDuiPA1DTXe37GvH2H1K",
+          "videos": [
+            {
+              "name": "EP139_G_밀가루0양배추참치전_261215_01.jpg",
+              "filename": "EP139_G_밀가루0양배추참치전_261215_01.jpg",
+              "directUrl": "./media/05_loden_EP139_G_밀가루0양배추참치전_261215_01.jpg",
+              "sizeMB": 0.42
+            },
+            {
+              "name": "EP139_G_밀가루0양배추참치전_261215_02.jpg",
+              "filename": "EP139_G_밀가루0양배추참치전_261215_02.jpg",
+              "directUrl": "./media/05_loden_EP139_G_밀가루0양배추참치전_261215_02.jpg",
+              "sizeMB": 0.44
+            },
+            {
+              "name": "EP139_G_밀가루0양배추참치전_261215_03.jpg",
+              "filename": "EP139_G_밀가루0양배추참치전_261215_03.jpg",
+              "directUrl": "./media/05_loden_EP139_G_밀가루0양배추참치전_261215_03.jpg",
+              "sizeMB": 0.38
+            },
+            {
+              "name": "EP139_G_밀가루0양배추참치전_261215_04.jpg",
+              "filename": "EP139_G_밀가루0양배추참치전_261215_04.jpg",
+              "directUrl": "./media/05_loden_EP139_G_밀가루0양배추참치전_261215_04.jpg",
+              "sizeMB": 0.41
+            },
+            {
+              "name": "EP139_G_밀가루0양배추참치전_261215_05.jpg",
+              "filename": "EP139_G_밀가루0양배추참치전_261215_05.jpg",
+              "directUrl": "./media/05_loden_EP139_G_밀가루0양배추참치전_261215_05.jpg",
+              "sizeMB": 0.43
+            }
+          ]
+        },
+        {
           "episode_id": "EP137_G_오후3시피로활성비타민B_261215",
           "episode_title": "약사 추천 활성형 비타민B군 (오후 3시 피로회복)",
           "updated_at": "2026-12-15",
@@ -6445,140 +6577,6 @@
             "product_number": 128,
             "product_name": "발렌시아가맛 올블랙 키높이 아디다스",
             "tolog_url": "https://tolog.kr/loden/128/"
-          },
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "EP127_G_삼겹살반값소고기수육_261209",
-          "episode_title": "EP127_G_삼겹살반값소고기수육_261209 (127번)",
-          "updated_at": "2026-12-09",
-          "schedule_note": "[2026-12-19(토)] 4:5 고단백 소고기 수육 카드뉴스 4장 · IOG 레시피 페이지: https://tolog.kr/loden/127/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "folder_url": "https://drive.google.com/drive/folders/1gk8FB3_XwEezo33vGYWKlSwrP-H3P3AV",
-          "videos": [
-            {
-              "name": "EP127_G_삼겹살반값소고기수육_261209_01.jpg (1번 표지)",
-              "filename": "EP127_G_삼겹살반값소고기수육_261209_01.jpg",
-              "sizeMB": 0.45,
-              "viewUrl": "https://drive.google.com/file/d/1ZkFi7jlwaQQb3KJ-vL2PFkXQ-mDfVm2C/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZkFi7jlwaQQb3KJ-vL2PFkXQ-mDfVm2C&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP127_G_삼겹살반값소고기수육_261209_01.jpg"
-            },
-            {
-              "name": "EP127_G_삼겹살반값소고기수육_261209_02.jpg",
-              "filename": "EP127_G_삼겹살반값소고기수육_261209_02.jpg",
-              "sizeMB": 0.34,
-              "viewUrl": "https://drive.google.com/file/d/1Fd3ps832MdMRqJV1u31wbBP7lew-oR0F/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Fd3ps832MdMRqJV1u31wbBP7lew-oR0F&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP127_G_삼겹살반값소고기수육_261209_02.jpg"
-            },
-            {
-              "name": "EP127_G_삼겹살반값소고기수육_261209_03.jpg",
-              "filename": "EP127_G_삼겹살반값소고기수육_261209_03.jpg",
-              "sizeMB": 0.36,
-              "viewUrl": "https://drive.google.com/file/d/1S5C1wU-fJC52tvp0K0iV82zLypBb91kH/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1S5C1wU-fJC52tvp0K0iV82zLypBb91kH&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP127_G_삼겹살반값소고기수육_261209_03.jpg"
-            },
-            {
-              "name": "EP127_G_삼겹살반값소고기수육_261209_04.jpg (CTA)",
-              "filename": "EP127_G_삼겹살반값소고기수육_261209_04.jpg",
-              "sizeMB": 0.42,
-              "viewUrl": "https://drive.google.com/file/d/1_VHs4RDckteujSKHwcPfEkXv1W6FMfBj/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1_VHs4RDckteujSKHwcPfEkXv1W6FMfBj&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP127_G_삼겹살반값소고기수육_261209_04.jpg"
-            }
-          ],
-          "music_picks": [
-            {
-              "title": "Vulfpeck - Wait for the Moment (Instrumental)",
-              "note": "고기 수육·든든한 고단백 한 끼 카드뉴스에 따뜻하고 경쾌한 리듬을 주는 펑크 소울"
-            },
-            {
-              "title": "Jinsang - Affection",
-              "note": "집밥 수육·단백질 반찬 캐러셀에서 편안하게 스와이프하게 만드는 칠 로파이"
-            },
-            {
-              "title": "Parcels - Tieduprightnow (Instrumental)",
-              "note": "남성 팔로워 비중이 높은 식단·가성비 정보 피드에 세련된 텐션을 주는 누디스코"
-            },
-            {
-              "title": "D'Angelo - Feel Like Makin' Love (Instrumental)",
-              "note": "야들야들한 수육 단면·소금 찍는 클로즈업과 잘 어울리는 묵직한 그루브"
-            },
-            {
-              "title": "Cory Wong - Golden (Instrumental)",
-              "note": "가성비 꿀팁·단백질 반찬 정보 전달에 경쾌함을 더하는 클린 기타 인스트루멘탈"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Feed",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 소고기 이 부위 정보랑 수육 레시피 바로 보내드려요!\n\n소고기는 비싸서 매번 삼겹살이나 퍽퍽한 닭가슴살만 사 드셨던 적 많으시잖아요 😅\n\n알고 보니 삼겹살보다 저렴한데 단백질·아연·철분·콜라겐까지 꽉 찬 숨은 부위가 있는데, 푹 삶아 소금만 살짝 찍어 먹으면 야들야들 고소해서 운동 후 단백질 보충으로 진짜 최고인 거 있죠? ✨\n\n강호동 아들 188cm 성장 비법으로도 유명한 이 부위, 궁금하신 분은 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "삼겹살 가격으로 소고기 수육 배 터지게 먹는 법… 정육점 단골들만 알던 건데 들켰네요 😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "소고기인데 삼겹살 반값? 단백질·아연·콜라겐 꽉 찬 숨은 부위 🥩\n푹 삶아 소금만 찍어도 꿀맛 ✨ 프로필 링크 127번!\n\n#소고기수육 #고단백식단 #가성비소고기 #근성장식단 #단백질반찬"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "가성비 소고기 부위 정보랑 야들야들 수육 레시피는 프로필 링크 '127번'에서 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "소고기인데 삼겹살보다 저렴한 가성비 고단백 숨은 부위 아시나요? 🥩✨\n\n단백질, 철분, 아연, 비타민 B12, 천연 콜라겐까지 풍부해서 운동하는 직장인 단백질 보충이나 성장기 아이들 반찬으로도 최고입니다. 냄비에 푹 삶아 얇게 썰어 소금만 살짝 찍어 먹으면 기름기 부담 없이 야들야들 고소합니다.\n\n👇 가성비 부위 최저가 정보와 야들야들 수육 레시피는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 삼겹살 반값 고단백 소고기 부위 & 수육 레시피 (127번)\n🔗 https://tolog.kr/loden/127/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "소고기인데 삼겹살 반값? 단백질·아연·콜라겐 꽉 찬 가성비 소고기 수육 부위 🥩 운동 후 단백질 보충과 가족 반찬으로 강추!\n#소고기수육 #가성비소고기 #고단백식단 #단백질반찬 #근성장"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 커뮤니티/쇼츠 본문",
-                  "text": "삼겹살 반값으로 먹는 고단백·고아연 소고기 수육 숨은 부위 🥩\n✨ 부위 최저가 & 야들야들 수육 레시피: https://tolog.kr/loden/127/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": 127,
-            "product_name": "삼겹살 반값 고단백 소고기 부위",
-            "tolog_url": "https://tolog.kr/loden/127/"
           },
           "publish_status": "published"
         }
