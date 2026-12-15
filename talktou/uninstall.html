@@ -183,7 +183,7 @@
       .act-row .btn-link { width: 100%; }
     }
   </style>
-  <script src="./i18n.js?v=20261215d"></script>
+  <script src="./i18n.js?v=20261215e"></script>
 </head>
 <body>
   <div class="topbar">
@@ -252,7 +252,7 @@
       </div>
       <div class="act-row">
         <a href="https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp" target="_blank" rel="noopener noreferrer" class="btn-link btn-reinstall">🧩 TalktoU 다시 설치하기</a>
-        <a href="./guide.html" class="btn-link btn-ghost">📖 사용기능법 보기</a>
+        <a href="./guide.html" class="btn-link btn-ghost">📖 사용법 보기</a>
         <a href="./" class="btn-link btn-ghost">홈으로</a>
       </div>
     </section>
@@ -354,6 +354,9 @@
         });
       });
 
+      const SUBMIT_LABEL_KO = "피드백 보내기";
+      const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
       submitBtn.addEventListener("click", async () => {
         const extra = (extraMsg.value || "").trim();
         const email = (replyEmail.value || "").trim();
@@ -361,8 +364,11 @@
           setStatus("이탈 사유를 1개 이상 선택하거나 의견을 입력해 주세요.", true);
           return;
         }
+        if (email && !EMAIL_RE.test(email)) {
+          setStatus("올바른 이메일 주소를 입력해 주세요.", true);
+          return;
+        }
         submitBtn.disabled = true;
-        const origText = submitBtn.textContent;
         submitBtn.textContent = "전송 중...";
         if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
 
@@ -371,11 +377,21 @@
           extra ? `Detail: ${extra}` : ""
         ].filter(Boolean).join(" | ");
 
+        const curLang =
+          (window.TalktoUI18n &&
+            (typeof window.TalktoUI18n.getLang === "function"
+              ? window.TalktoUI18n.getLang()
+              : typeof window.TalktoUI18n.getLanguage === "function"
+              ? window.TalktoUI18n.getLanguage()
+              : "ko")) ||
+          "ko";
+
         const payload = {
           app: "talktou",
           source: "uninstall",
           category: "churn",
-          message: combinedMessage
+          message: combinedMessage,
+          env: { myLang: curLang }
         };
         if (email) payload.email = email;
 
@@ -385,11 +401,15 @@
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(payload)
           });
+          const data = await res.json().catch(() => ({}));
           if (res.status === 429) {
-            setStatus("일일 문의 접수 한도(5건)에 도달했습니다. 급한 문의는 talktou@tolog.kr로 보내주세요.", true);
+            if (data && data.code === "RATE_LIMITED") {
+              setStatus("요청이 잠시 몰렸습니다. 잠시 후 다시 시도해 주세요.", true);
+            } else {
+              setStatus("일일 문의 접수 한도(5건)에 도달했습니다. 급한 문의는 talktou@tolog.kr로 보내주세요.", true);
+            }
             return;
           }
-          const data = await res.json().catch(() => ({}));
           if (!res.ok) {
             setStatus(data.error || "전송에 실패했습니다. 잠시 후 다시 시도해 주세요.", true);
             return;
@@ -405,7 +425,7 @@
           setStatus("네트워크 오류가 발생했습니다. talktou@tolog.kr로 직접 메일 보내실 수 있어요.", true);
         } finally {
           submitBtn.disabled = false;
-          submitBtn.textContent = origText;
+          submitBtn.textContent = SUBMIT_LABEL_KO;
           if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
         }
       });
