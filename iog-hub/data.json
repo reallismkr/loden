@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 02:36 (파타야)",
+  "updated_at": "2026-12-16 02:37 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5309,7 +5309,7 @@
               "sizeMB": 0.43
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP137_G_오후3시피로활성비타민B_261215",
@@ -5553,7 +5553,7 @@
               "directUrl": "./media/05_loden_EP140_G_휴대용순간온열정수기_261215.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP138_G_건조기틈새먼지클리너_261215",
@@ -9918,7 +9918,7 @@
   ],
   "ct_synced_at": "2026-12-16 04:36:22 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 02:36",
+    "updated_at": "2026-12-16 02:37",
     "scanned_at": "2026-12-15T19:36:25.000Z",
     "total_missing": 2,
     "channels": [
