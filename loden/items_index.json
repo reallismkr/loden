@@ -1733,6 +1733,18 @@
   {
     "kind": "recipe",
     "group": "recipe",
+    "slug": "r5",
+    "code": "141번",
+    "title": "단백질 55g 순두부 참치계란찜 전자레인지 5분 레시피",
+    "subtitle": "한그릇 5분 컷 고단백 야식 + 저당 만능 맛간장 소스 (141번)",
+    "badge": "🍳 5분 레시피",
+    "href": "./r5/",
+    "thumb": "./assets/p_r5.jpg",
+    "updated_at": "2026-12-15 20:03"
+  },
+  {
+    "kind": "recipe",
+    "group": "recipe",
     "slug": "r4",
     "code": "139번",
     "title": "밀가루 0g 고단백 양배추 참치전 10분 레시피",
