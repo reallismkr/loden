@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="default">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; connect-src 'self' https://iog-dm-translator-api.iog-dm-translator-api.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>TalktoU를 이용해 주셔서 감사합니다 — 1클릭 피드백</title>
+  <meta name="description" content="TalktoU 확장 프로그램 삭제 이유를 1클릭으로 알려주시면 더 나은 번역 경험으로 개선하겠습니다." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root, html[data-theme="default"] {
+      --bg-base: #eef1f5; --g1: rgba(148,163,184,0.26); --g2: rgba(203,213,225,0.42);
+      --card: rgba(255,255,255,0.80); --card-hover: rgba(255,255,255,0.96);
+      --border: rgba(15,23,42,0.11); --text: #111827; --muted: #4b5563;
+      --accent: #2563eb; --accent-soft: rgba(37,99,235,0.12); --accent-glow: rgba(37,99,235,0.26);
+      --inp-bg: rgba(241,245,249,0.92); --green: #059669; --red: #dc2626;
+    }
+    html[data-theme="orange"] {
+      --bg-base: #fff5ee; --g1: rgba(244,130,60,0.24); --g2: rgba(251,146,60,0.20);
+      --card: rgba(255,255,255,0.84); --card-hover: rgba(255,255,255,0.97);
+      --border: rgba(234,88,12,0.16); --text: #23140b; --muted: #6b4e3d;
+      --accent: #ea580c; --accent-soft: rgba(234,88,12,0.13); --accent-glow: rgba(234,88,12,0.28);
+      --inp-bg: rgba(255,247,237,0.94); --green: #059669; --red: #dc2626;
+    }
+    html[data-theme="violet"] {
+      --bg-base: #f5f1ff; --g1: rgba(157,123,250,0.24); --g2: rgba(139,92,246,0.20);
+      --card: rgba(255,255,255,0.84); --card-hover: rgba(255,255,255,0.97);
+      --border: rgba(124,58,237,0.16); --text: #1c1230; --muted: #584a70;
+      --accent: #7c3aed; --accent-soft: rgba(124,58,237,0.13); --accent-glow: rgba(124,58,237,0.28);
+      --inp-bg: rgba(245,243,255,0.94); --green: #059669; --red: #dc2626;
+    }
+    html[data-theme="pink"] {
+      --bg-base: #fdf2f8; --g1: rgba(244,114,182,0.24); --g2: rgba(236,72,153,0.18);
+      --card: rgba(255,255,255,0.84); --card-hover: rgba(255,255,255,0.97);
+      --border: rgba(219,39,119,0.16); --text: #1f1221; --muted: #6b4c63;
+      --accent: #db2777; --accent-soft: rgba(219,39,119,0.12); --accent-glow: rgba(219,39,119,0.28);
+      --inp-bg: rgba(253,242,248,0.94); --green: #059669; --red: #dc2626;
+    }
+    html[data-theme="prism"] {
+      --bg-base: #f7f4fb; --g1: rgba(244,130,60,0.24); --g2: rgba(157,123,250,0.26);
+      --card: rgba(255,255,255,0.82); --card-hover: rgba(255,255,255,0.96);
+      --border: rgba(157,123,250,0.18); --text: #171226; --muted: #554c68;
+      --accent: #8b5cf6; --accent-soft: rgba(139,92,246,0.13); --accent-glow: rgba(236,72,153,0.26);
+      --inp-bg: rgba(248,245,255,0.94); --green: #059669; --red: #dc2626;
+    }
+    html[data-theme="custom"] {
+      --bg-base: #f6f8fc;
+      --g1: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.24);
+      --g2: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.14);
+      --card: rgba(255,255,255,0.84); --card-hover: rgba(255,255,255,0.97);
+      --border: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.22);
+      --text: #0f172a; --muted: #475569;
+      --accent: var(--custom-hex, #0284c7);
+      --accent-soft: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.16);
+      --accent-glow: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.28);
+      --inp-bg: rgba(248,250,252,0.94); --green: #059669; --red: #dc2626;
+    }
+    html.dark-mode {
+      --bg-base: #090d16; --g1: rgba(157,123,250,0.20); --g2: rgba(244,114,182,0.16);
+      --card: rgba(17,24,39,0.78); --card-hover: rgba(30,41,59,0.90);
+      --border: rgba(255,255,255,0.14); --text: #f8fafc; --muted: #94a3b8;
+      --inp-bg: rgba(15,23,42,0.78); --green: #34d399; --red: #f87171;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 18% 10%, var(--g1), transparent 46%),
+                  radial-gradient(circle at 86% 85%, var(--g2), transparent 46%),
+                  var(--bg-base);
+      color: var(--text); min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 78px 18px 40px; transition: background 0.3s ease, color 0.3s ease;
+    }
+    .topbar {
+      position: fixed; top: 16px; left: 20px; right: 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; z-index: 40;
+    }
+    .back { font-size: 13.5px; font-weight: 700; color: var(--accent); text-decoration: none; white-space: nowrap; }
+    .back:hover { text-decoration: underline; }
+    .theme-bar {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px;
+      background: var(--card); border: 1px solid var(--border); backdrop-filter: blur(16px);
+    }
+    .t-dot { width: 13px; height: 13px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; position: relative; display: inline-block; flex-shrink: 0; transition: transform 0.14s ease; }
+    .t-dot:hover { transform: scale(1.18); }
+    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
+    .t-dot-custom { background: conic-gradient(#f4823c, #f472b6, #9d7bfa, #38bdf8, #34d399, #f4823c); overflow: hidden; }
+    .t-dot-custom input[type="color"] { position: absolute; inset: -4px; width: 24px; height: 24px; opacity: 0; cursor: pointer; border: 0; padding: 0; }
+    .mode-btn {
+      border: 1px solid var(--border); background: transparent; color: var(--text);
+      border-radius: 999px; width: 24px; height: 24px; font-size: 12px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; margin-left: 2px;
+    }
+
+    .card {
+      width: 100%; max-width: 520px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 28px; padding: 32px 28px;
+      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+      box-shadow: 0 22px 56px rgba(15,23,42,0.14);
+    }
+    .brand-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 16px; }
+    .brand-row img { width: 38px; height: 38px; border-radius: 11px; box-shadow: 0 6px 16px rgba(236,72,153,0.28); }
+    .brand-name { font-size: 20px; font-weight: 900; letter-spacing: -0.02em; }
+    .tt-sunset { background: linear-gradient(135deg, #fb923c 0%, #ec4899 52%, #7c3aed 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+    h1 { text-align: center; font-size: 23px; font-weight: 900; letter-spacing: -0.025em; margin-bottom: 8px; line-height: 1.3; }
+    .sub { text-align: center; font-size: 14px; color: var(--muted); margin-bottom: 22px; line-height: 1.55; }
+
+    .reasons { display: flex; flex-direction: column; gap: 9px; margin-bottom: 16px; }
+    .reason-btn {
+      width: 100%; text-align: start; padding: 13px 15px; border-radius: 15px;
+      background: var(--inp-bg); border: 1.5px solid var(--border);
+      color: var(--text); font-size: 14px; font-weight: 700; font-family: inherit;
+      cursor: pointer; display: flex; align-items: center; gap: 11px;
+      transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, transform 0.12s ease;
+    }
+    .reason-btn:hover { background: var(--card-hover); border-color: var(--accent); transform: translateY(-1px); }
+    .reason-btn.active {
+      background: var(--accent-soft); border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+    .reason-ico { font-size: 17px; flex-shrink: 0; }
+
+    .detail-wrap { margin-bottom: 16px; }
+    .detail-label { display: block; font-size: 12.5px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+    .inp, .txa {
+      width: 100%; padding: 11px 13px; border-radius: 13px;
+      background: var(--inp-bg); border: 1px solid var(--border);
+      color: var(--text); font-size: 13.5px; font-family: inherit; outline: none;
+    }
+    .txa { min-height: 78px; resize: vertical; margin-bottom: 8px; }
+    .inp:focus, .txa:focus { border-color: var(--accent); }
+
+    .btn-primary {
+      width: 100%; padding: 13px 18px; border-radius: 14px; border: none;
+      background: linear-gradient(135deg, #fb923c 0%, #ec4899 52%, #7c3aed 100%);
+      color: #fff; font-size: 15px; font-weight: 800; font-family: inherit; cursor: pointer;
+      box-shadow: 0 10px 26px rgba(236,72,153,0.28); transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+    .status { display: none; margin-top: 12px; padding: 11px 13px; border-radius: 12px; font-size: 13px; font-weight: 700; line-height: 1.5; }
+    .status.ok { display: block; background: rgba(5,150,105,0.14); color: var(--green); }
+    .status.err { display: block; background: rgba(220,38,38,0.12); color: var(--red); }
+
+    .thanks-box { display: none; text-align: center; padding: 8px 0 4px; }
+    .thanks-box.show { display: block; }
+    .thanks-ico { font-size: 42px; margin-bottom: 10px; }
+    .thanks-title { font-size: 21px; font-weight: 900; margin-bottom: 8px; }
+    .thanks-desc { font-size: 14px; color: var(--muted); line-height: 1.6; margin-bottom: 20px; }
+    .ai-tip {
+      display: none; text-align: start; margin-bottom: 18px; padding: 13px 15px; border-radius: 14px;
+      background: var(--accent-soft); border: 1px solid var(--accent); font-size: 13px; line-height: 1.55;
+    }
+    .ai-tip.show { display: block; }
+    .ai-tip-hdr { font-weight: 800; color: var(--accent); margin-bottom: 4px; }
+
+    .act-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .btn-link {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 11px 18px; border-radius: 13px; font-size: 13.5px; font-weight: 800; text-decoration: none;
+    }
+    .btn-reinstall { background: var(--accent); color: #fff; box-shadow: 0 8px 20px var(--accent-glow); }
+    .btn-ghost { background: var(--inp-bg); color: var(--text); border: 1px solid var(--border); }
+
+    .foot { text-align: center; font-size: 12px; color: var(--muted); margin-top: 18px; line-height: 1.6; }
+    .foot a { color: var(--accent); text-decoration: none; font-weight: 700; }
+    .foot a:hover { text-decoration: underline; }
+
+    @media (max-width: 768px) {
+      html, body { overflow-x: clip; max-width: 100%; }
+      body { padding: 70px 14px 32px; }
+      body, h1, p, button, a, label { word-break: keep-all; overflow-wrap: break-word; }
+      .topbar { top: 12px; left: 12px; right: 12px; }
+      .card { padding: 24px 18px; border-radius: 22px; }
+      h1 { font-size: 20px; }
+      .reason-btn { padding: 12px 13px; font-size: 13.5px; }
+      .act-row .btn-link { width: 100%; }
+    }
+  </style>
+  <script src="./i18n.js?v=20261215c"></script>
+</head>
+<body>
+  <div class="topbar">
+    <a href="./" class="back">← TalktoU 홈</a>
+    <div class="theme-bar" title="6가지 글래스 테마">
+      <button class="t-dot active" data-set-theme="default" style="background:#e2e8f0" title="화이트"></button>
+      <button class="t-dot" data-set-theme="orange" style="background:#f4823c" title="오렌지"></button>
+      <button class="t-dot" data-set-theme="violet" style="background:#9d7bfa" title="보라"></button>
+      <button class="t-dot" data-set-theme="pink" style="background:#f472b6" title="분홍"></button>
+      <button class="t-dot" data-set-theme="prism" style="background:linear-gradient(135deg,#fb923c,#f472b6,#9d7bfa,#38bdf8)" title="혼합 오로라"></button>
+      <label class="t-dot t-dot-custom" data-set-theme="custom" title="사용자 지정 컬러"><input type="color" id="siteCustomColor" value="#38bdf8" aria-label="사용자 지정 컬러" /></label>
+      <button type="button" class="mode-btn" id="btnDarkMode" title="라이트 / 다크 전환" aria-label="라이트 / 다크 전환">☀️</button>
+    </div>
+  </div>
+
+  <main class="card">
+    <div class="brand-row">
+      <img src="./logo.svg" alt="TalktoU" />
+      <span class="brand-name"><span class="tt-sunset">Talk</span>to<span class="tt-sunset">U</span></span>
+    </div>
+
+    <section id="surveyForm">
+      <h1>잠깐만요! 떠나시는 이유를 1클릭으로 알려주세요</h1>
+      <p class="sub">소중한 의견은 개발팀에 바로 전달되어 다음 업데이트에서 최우선으로 개선하겠습니다.</p>
+
+      <div class="reasons" role="radiogroup" aria-label="삭제 이유 선택">
+        <button type="button" class="reason-btn" data-reason="site_not_working">
+          <span class="reason-ico">🌐</span>
+          <span>원하는 사이트/앱에서 작동 안 함</span>
+        </button>
+        <button type="button" class="reason-btn" data-reason="quality_speed">
+          <span class="reason-ico">⚡</span>
+          <span>번역 품질·속도가 아쉬움</span>
+        </button>
+        <button type="button" class="reason-btn" data-reason="quota_price">
+          <span class="reason-ico">💎</span>
+          <span>무료 횟수가 부족함 / 가격 부담</span>
+        </button>
+        <button type="button" class="reason-btn" data-reason="hard_to_use">
+          <span class="reason-ico">🧭</span>
+          <span>사용법이 복잡함</span>
+        </button>
+        <button type="button" class="reason-btn" data-reason="just_testing">
+          <span class="reason-ico">🧪</span>
+          <span>잠시 테스트만 해봄 / 기타</span>
+        </button>
+      </div>
+
+      <div class="detail-wrap">
+        <label class="detail-label" for="extraMsg">추가 의견 (선택 사항 · 불편했던 사이트 주소나 기능을 적어주시면 큰 도움이 됩니다)</label>
+        <textarea id="extraMsg" class="txa" maxlength="800" placeholder="예: 특정 쇼핑몰 채팅창에서 말풍선 번역이 안 떴어요"></textarea>
+        <input id="replyEmail" class="inp" type="email" autocomplete="email" placeholder="개선 소식을 받을 이메일 (선택)" />
+      </div>
+
+      <button type="button" class="btn-primary" id="btnSubmitUninstall">피드백 보내기</button>
+      <div id="statusMsg" class="status" role="status"></div>
+    </section>
+
+    <section id="thanksBox" class="thanks-box" aria-live="polite">
+      <div class="thanks-ico">💌</div>
+      <div class="thanks-title">소중한 피드백 감사합니다!</div>
+      <p class="thanks-desc">남겨주신 의견을 바탕으로 더 빠르고 편리한 TalktoU로 개선하겠습니다. 언제든 다시 돌아오실 수 있어요.</p>
+      <div id="aiTipBox" class="ai-tip">
+        <div class="ai-tip-hdr">✨ AI 즉시 해결 가이드</div>
+        <div id="aiTipText"></div>
+      </div>
+      <div class="act-row">
+        <a href="https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp" target="_blank" rel="noopener noreferrer" class="btn-link btn-reinstall">🧩 TalktoU 다시 설치하기</a>
+        <a href="./guide.html" class="btn-link btn-ghost">📖 사용기능법 보기</a>
+        <a href="./" class="btn-link btn-ghost">홈으로</a>
+      </div>
+    </section>
+
+    <div class="foot">
+      실수로 삭제하셨나요? <a href="https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp" target="_blank" rel="noopener noreferrer">Chrome 웹스토어에서 1초 재설치</a><br />
+      직접 문의: <a href="mailto:talktou@tolog.kr">talktou@tolog.kr</a> · <a href="./privacy.html">개인정보처리방침</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const THEME_KEY = "talktou_site_theme";
+      const CUSTOM_KEY = "talktou_site_custom_hex";
+      const DARK_KEY = "talktou_uninstall_dark";
+      const FEEDBACK_API = "https://iog-dm-translator-api.iog-dm-translator-api.workers.dev/api/feedback";
+
+      function hexToRgb(hex) {
+        const clean = String(hex || "#38bdf8").replace("#", "");
+        const n = parseInt(clean.length === 3 ? clean.split("").map((c) => c + c).join("") : clean, 16);
+        if (Number.isNaN(n)) return [56, 189, 248];
+        return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+      }
+      function migrateTheme(t) {
+        if (t === "rose") return "pink";
+        if (t === "mint" || t === "blue") return "prism";
+        if (["default", "orange", "violet", "pink", "prism", "custom"].includes(t)) return t;
+        return "default";
+      }
+      function applyCustomColor(hex) {
+        const [r, g, b] = hexToRgb(hex);
+        document.documentElement.style.setProperty("--custom-hex", hex);
+        document.documentElement.style.setProperty("--custom-r", String(r));
+        document.documentElement.style.setProperty("--custom-g", String(g));
+        document.documentElement.style.setProperty("--custom-b", String(b));
+        try { localStorage.setItem(CUSTOM_KEY, hex); } catch (_) {}
+      }
+      function applyTheme(t) {
+        const valid = migrateTheme(t);
+        document.documentElement.setAttribute("data-theme", valid);
+        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        document.querySelectorAll(".t-dot").forEach((d) => d.classList.toggle("active", d.dataset.setTheme === valid));
+      }
+      try {
+        const savedHex = localStorage.getItem(CUSTOM_KEY);
+        if (savedHex) {
+          applyCustomColor(savedHex);
+          const sc = document.getElementById("siteCustomColor");
+          if (sc) sc.value = savedHex;
+        }
+        applyTheme(localStorage.getItem(THEME_KEY) || "default");
+        if (localStorage.getItem(DARK_KEY) === "1") {
+          document.documentElement.classList.add("dark-mode");
+          document.getElementById("btnDarkMode").textContent = "🌙";
+        }
+      } catch (_) { applyTheme("default"); }
+
+      document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+      const siteCustomInput = document.getElementById("siteCustomColor");
+      if (siteCustomInput) siteCustomInput.addEventListener("input", (e) => { applyCustomColor(e.target.value); applyTheme("custom"); });
+
+      const btnDark = document.getElementById("btnDarkMode");
+      if (btnDark) {
+        btnDark.addEventListener("click", () => {
+          const isDark = document.documentElement.classList.toggle("dark-mode");
+          btnDark.textContent = isDark ? "🌙" : "☀️";
+          try { localStorage.setItem(DARK_KEY, isDark ? "1" : "0"); } catch (_) {}
+        });
+      }
+
+      const reasonBtns = Array.from(document.querySelectorAll(".reason-btn"));
+      const extraMsg = document.getElementById("extraMsg");
+      const replyEmail = document.getElementById("replyEmail");
+      const submitBtn = document.getElementById("btnSubmitUninstall");
+      const statusMsg = document.getElementById("statusMsg");
+      const surveyForm = document.getElementById("surveyForm");
+      const thanksBox = document.getElementById("thanksBox");
+      const aiTipBox = document.getElementById("aiTipBox");
+      const aiTipText = document.getElementById("aiTipText");
+
+      let selectedCode = "";
+      let selectedLabel = "";
+
+      function setStatus(text, isErr) {
+        statusMsg.textContent = text;
+        statusMsg.className = "status " + (isErr ? "err" : "ok");
+        if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+      }
+
+      reasonBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          reasonBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          selectedCode = btn.dataset.reason || "";
+          const spans = btn.querySelectorAll("span");
+          selectedLabel = spans[1] ? spans[1].textContent.trim() : btn.textContent.trim();
+          statusMsg.className = "status";
+        });
+      });
+
+      submitBtn.addEventListener("click", async () => {
+        const extra = (extraMsg.value || "").trim();
+        const email = (replyEmail.value || "").trim();
+        if (!selectedCode && extra.length < 3) {
+          setStatus("이탈 사유를 1개 이상 선택하거나 의견을 입력해 주세요.", true);
+          return;
+        }
+        submitBtn.disabled = true;
+        const origText = submitBtn.textContent;
+        submitBtn.textContent = "전송 중...";
+        if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+
+        const combinedMessage = [
+          selectedCode ? `[${selectedCode}] ${selectedLabel}` : "[other]",
+          extra ? `Detail: ${extra}` : ""
+        ].filter(Boolean).join(" | ");
+
+        const payload = {
+          app: "talktou",
+          source: "uninstall",
+          category: "churn",
+          message: combinedMessage
+        };
+        if (email) payload.email = email;
+
+        try {
+          const res = await fetch(FEEDBACK_API, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          if (res.status === 429) {
+            setStatus("일일 문의 접수 한도(5건)에 도달했습니다. 급한 문의는 talktou@tolog.kr로 보내주세요.", true);
+            return;
+          }
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) {
+            setStatus(data.error || "전송에 실패했습니다. 잠시 후 다시 시도해 주세요.", true);
+            return;
+          }
+          surveyForm.style.display = "none";
+          thanksBox.classList.add("show");
+          if (data.ai_reply && aiTipBox && aiTipText) {
+            aiTipText.textContent = String(data.ai_reply);
+            aiTipBox.classList.add("show");
+          }
+          if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+        } catch (_) {
+          setStatus("네트워크 오류가 발생했습니다. talktou@tolog.kr로 직접 메일 보내실 수 있어요.", true);
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = origText;
+          if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
