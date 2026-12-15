@@ -2104,6 +2104,14 @@
       '03_danmen_jp': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] }
     };
 
+    // 로덴 Meta 페이지 asset_id (비우면 메타가 마지막 사용 페이지로 열림). 예: '1234567890&business_id=987654321'
+    const LODEN_META_ASSET = '';
+    function openLodenMeta(kind) {
+      const path = kind === 'post' ? 'composer' : 'reels_composer';
+      const url = 'https://business.facebook.com/latest/' + path + (LODEN_META_ASSET ? ('?asset_id=' + LODEN_META_ASSET) : '');
+      window.open(url, '_blank', 'noopener');
+    }
+
     async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms, schedOverride) {
       if (IS_MOBILE_UA) {
         showToast('📱 PC 전용 기능입니다 (집 PC에서 실행하세요)');
@@ -3595,6 +3603,13 @@
             actHtml += '<a class="btn-dl" style="padding:8px 11px;font-size:12.5px;" href="' + esc(toDirectDriveUrl(v0.downloadUrl)) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + escJs(toDirectDriveUrl(v0.downloadUrl)) + '\', \'' + escJs(primaryVideoName || 'video.mp4') + '\')">⬇ 영상 받기</a>';
           }
         }
+      }
+      if (!isMobile && ch.id === '05_loden') {
+        // 로덴: 릴스 슬롯 → 메타 릴스 만들기 / 캐러셀(4:5) 슬롯 → 메타 게시물 만들기
+        const slotTxt = String(selectedSlot.time || '') + ' ' + String(effTime || '');
+        const imgOnly = vidList.length > 0 && vidList.every(v => /\.(jpe?g|png|webp)$/i.test(String(v.filename || v.name || '')));
+        const metaKind = /릴스/.test(slotTxt) ? 'reels' : (/캐러셀/.test(slotTxt) || imgOnly ? 'post' : 'reels');
+        actHtml += '<button class="btn-plat meta" style="padding:8px 12px;font-size:12.5px;" onclick="openLodenMeta(\'' + metaKind + '\')">' + ICON_META + (metaKind === 'reels' ? '메타 릴스' : '메타 게시물') + '</button>';
       }
       if (ch.dm_tools && ch.dm_tools.length) {
         const dmEng = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
