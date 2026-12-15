@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 02:37 (파타야)",
+  "updated_at": "2026-12-16 02:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5048,7 +5048,8 @@
               "sizeMB": 0.35
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-16 21:30"
         },
         {
           "episode_id": "EP141_G_12월난방비반토막보일러설정법_261216",
@@ -9918,7 +9919,7 @@
   ],
   "ct_synced_at": "2026-12-16 04:36:22 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 02:37",
+    "updated_at": "2026-12-16 02:42",
     "scanned_at": "2026-12-15T19:36:25.000Z",
     "total_missing": 2,
     "channels": [
