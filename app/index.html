@@ -23,7 +23,7 @@
   <meta name="twitter:image" content="https://tolog.kr/app/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
-    /* === 5 Signature Styles (Default: Neutral Gray Liquid Glass) === */
+    /* === 6 Signature Styles (Default: White Liquid Glass) === */
     :root, html[data-theme="gray"] {
       --bg-base: #eef1f5;
       --bg-grad1: rgba(148, 163, 184, 0.28);
@@ -70,39 +70,62 @@
       --oc-muted: #94a3b8;
       --oc-tint: rgba(59, 130, 246, 0.16);
     }
-    html[data-theme="blue"] {
-      --bg-base: #eaf2ff;
-      --bg-grad1: rgba(59, 130, 246, 0.24);
-      --bg-grad2: rgba(56, 189, 248, 0.22);
-      --nav-bg: rgba(236, 244, 255, 0.8);
-      --card-bg: rgba(255, 255, 255, 0.72);
-      --card-hover: rgba(255, 255, 255, 0.92);
-      --card-border: rgba(37, 99, 235, 0.16);
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #2563eb;
-      --accent-soft: rgba(37, 99, 235, 0.13);
-      --accent-glow: rgba(37, 99, 235, 0.32);
-      --green: #059669;
-      --red: #dc2626;
-      --shadow: 0 14px 36px rgba(37, 99, 235, 0.10);
-      --oc-bg: rgba(255, 255, 255, 0.86);
-      --oc-surface: rgba(239, 246, 255, 0.9);
-      --oc-border: rgba(37, 99, 235, 0.16);
-      --oc-text: #0f172a;
-      --oc-muted: #475569;
-      --oc-tint: rgba(59, 130, 246, 0.18);
-    }
-    html[data-theme="rose"] {
-      --bg-base: #fdf2f6;
-      --bg-grad1: rgba(244, 114, 182, 0.22);
-      --bg-grad2: rgba(192, 132, 252, 0.18);
-      --nav-bg: rgba(253, 242, 246, 0.8);
+    html[data-theme="orange"] {
+      --bg-base: #fff6ef;
+      --bg-grad1: rgba(242, 133, 56, 0.24);
+      --bg-grad2: rgba(251, 146, 60, 0.18);
+      --nav-bg: rgba(255, 246, 239, 0.82);
       --card-bg: rgba(255, 255, 255, 0.74);
       --card-hover: rgba(255, 255, 255, 0.94);
-      --card-border: rgba(219, 39, 119, 0.15);
-      --text: #1f1221;
-      --muted: #6b4c63;
+      --card-border: rgba(234, 88, 12, 0.16);
+      --text: #27150a;
+      --muted: #6b4e3d;
+      --accent: #ea580c;
+      --accent-soft: rgba(234, 88, 12, 0.12);
+      --accent-glow: rgba(234, 88, 12, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(234, 88, 12, 0.09);
+      --oc-bg: rgba(255, 255, 255, 0.88);
+      --oc-surface: rgba(255, 247, 237, 0.92);
+      --oc-border: rgba(234, 88, 12, 0.16);
+      --oc-text: #27150a;
+      --oc-muted: #6b4e3d;
+      --oc-tint: rgba(242, 133, 56, 0.18);
+    }
+    html[data-theme="violet"] {
+      --bg-base: #f5f3ff;
+      --bg-grad1: rgba(167, 139, 250, 0.24);
+      --bg-grad2: rgba(192, 132, 252, 0.20);
+      --nav-bg: rgba(245, 243, 255, 0.82);
+      --card-bg: rgba(255, 255, 255, 0.74);
+      --card-hover: rgba(255, 255, 255, 0.94);
+      --card-border: rgba(124, 58, 237, 0.16);
+      --text: #1b1130;
+      --muted: #5b4d78;
+      --accent: #7c3aed;
+      --accent-soft: rgba(124, 58, 237, 0.12);
+      --accent-glow: rgba(124, 58, 237, 0.28);
+      --green: #059669;
+      --red: #dc2626;
+      --shadow: 0 14px 36px rgba(124, 58, 237, 0.10);
+      --oc-bg: rgba(255, 255, 255, 0.88);
+      --oc-surface: rgba(245, 243, 255, 0.92);
+      --oc-border: rgba(124, 58, 237, 0.16);
+      --oc-text: #1b1130;
+      --oc-muted: #5b4d78;
+      --oc-tint: rgba(167, 139, 250, 0.18);
+    }
+    html[data-theme="pink"] {
+      --bg-base: #fdf2f8;
+      --bg-grad1: rgba(244, 114, 182, 0.24);
+      --bg-grad2: rgba(251, 113, 133, 0.18);
+      --nav-bg: rgba(253, 242, 248, 0.82);
+      --card-bg: rgba(255, 255, 255, 0.74);
+      --card-hover: rgba(255, 255, 255, 0.94);
+      --card-border: rgba(219, 39, 119, 0.16);
+      --text: #22101d;
+      --muted: #6e4a62;
       --accent: #db2777;
       --accent-soft: rgba(219, 39, 119, 0.12);
       --accent-glow: rgba(219, 39, 119, 0.28);
@@ -112,32 +135,42 @@
       --oc-bg: rgba(255, 255, 255, 0.88);
       --oc-surface: rgba(253, 242, 248, 0.92);
       --oc-border: rgba(219, 39, 119, 0.16);
-      --oc-text: #1f1221;
-      --oc-muted: #6b4c63;
-      --oc-tint: rgba(236, 72, 153, 0.16);
+      --oc-text: #22101d;
+      --oc-muted: #6e4a62;
+      --oc-tint: rgba(244, 114, 182, 0.18);
     }
-    html[data-theme="mint"] {
-      --bg-base: #ecfdf5;
-      --bg-grad1: rgba(16, 185, 129, 0.2);
-      --bg-grad2: rgba(45, 212, 191, 0.2);
-      --nav-bg: rgba(236, 253, 245, 0.8);
-      --card-bg: rgba(255, 255, 255, 0.74);
-      --card-hover: rgba(255, 255, 255, 0.94);
-      --card-border: rgba(5, 150, 105, 0.16);
-      --text: #06281e;
-      --muted: #3b6356;
-      --accent: #059669;
-      --accent-soft: rgba(5, 150, 105, 0.12);
-      --accent-glow: rgba(5, 150, 105, 0.28);
+    html[data-theme="aurora"] {
+      --bg-base: #f7f4ff;
+      --bg-grad1: rgba(244, 114, 182, 0.22);
+      --bg-grad2: rgba(56, 189, 248, 0.20);
+      --nav-bg: rgba(249, 246, 255, 0.80);
+      --card-bg: rgba(255, 255, 255, 0.72);
+      --card-hover: rgba(255, 255, 255, 0.92);
+      --card-border: rgba(139, 92, 246, 0.16);
+      --text: #16132b;
+      --muted: #524c6e;
+      --accent: #7c3aed;
+      --accent-soft: rgba(124, 58, 237, 0.12);
+      --accent-glow: rgba(124, 58, 237, 0.30);
       --green: #059669;
       --red: #dc2626;
-      --shadow: 0 14px 36px rgba(5, 150, 105, 0.09);
-      --oc-bg: rgba(255, 255, 255, 0.88);
-      --oc-surface: rgba(236, 253, 245, 0.92);
-      --oc-border: rgba(5, 150, 105, 0.16);
-      --oc-text: #06281e;
-      --oc-muted: #3b6356;
-      --oc-tint: rgba(16, 185, 129, 0.16);
+      --shadow: 0 14px 36px rgba(124, 58, 237, 0.10);
+      --oc-bg: rgba(255, 255, 255, 0.86);
+      --oc-surface: rgba(248, 245, 255, 0.92);
+      --oc-border: rgba(139, 92, 246, 0.16);
+      --oc-text: #16132b;
+      --oc-muted: #524c6e;
+      --oc-tint: rgba(167, 139, 250, 0.18);
+    }
+    html[data-theme="aurora"] body {
+      background:
+        radial-gradient(circle at 12% 14%, rgba(220, 38, 38, 0.22), transparent 44%),
+        radial-gradient(circle at 36% 10%, rgba(249, 115, 22, 0.20), transparent 44%),
+        radial-gradient(circle at 64% 18%, rgba(236, 72, 153, 0.22), transparent 46%),
+        radial-gradient(circle at 88% 36%, rgba(139, 92, 246, 0.24), transparent 48%),
+        radial-gradient(circle at 22% 76%, rgba(6, 182, 212, 0.22), transparent 48%),
+        var(--bg-base);
+      background-attachment: fixed;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -463,6 +496,16 @@
     .oc-tints { display: flex; align-items: center; gap: 6px; }
     .oc-dot { width: 12px; height: 12px; border-radius: 50%; cursor: pointer; border: 1.5px solid rgba(127,127,127,0.4); transition: transform 0.14s ease; }
     .oc-dot:hover { transform: scale(1.22); }
+    .oc-dot-photo { background: rgba(255,255,255,0.22); border: 1.5px dashed rgba(15,23,42,0.45); }
+    html[data-theme="dark"] .oc-dot-photo { background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.58); }
+    .oc-dot-photo.active { border-style: solid; border-color: #38bdf8; background: radial-gradient(circle at 35% 35%, #38bdf8, #8b5cf6); box-shadow: 0 0 8px rgba(56,189,248,0.55); }
+    .oc-window.photo-glow {
+      background:
+        radial-gradient(circle at 18% 16%, rgba(56,189,248,0.26), transparent 52%),
+        radial-gradient(circle at 84% 82%, rgba(168,85,247,0.24), transparent 52%),
+        var(--oc-bg);
+      box-shadow: 0 18px 46px rgba(56,189,248,0.22), 0 0 0 1px rgba(56,189,248,0.34) inset;
+    }
     .oc-title { font-size: 12px; font-weight: 800; }
     .oc-win-btns { display: flex; align-items: center; gap: 5px; }
     .oc-wbtn {
@@ -977,7 +1020,7 @@
       .sup-cats { grid-template-columns: 1fr; }
     }
   </style>
-  <script src="./i18n.js?v=4.4.5"></script>
+  <script src="./i18n.js?v=4.4.6"></script>
 </head>
 <body>
   <nav>
@@ -987,14 +1030,15 @@
         <span>OneClip Studio</span>
       </a>
 
-      <!-- OneClip Signature 5-Style Switcher -->
-      <div class="theme-bar" title="OneClip 시그니처 5가지 스타일 전환">
+      <!-- OneClip Signature 6-Style Switcher -->
+      <div class="theme-bar" title="OneClip 시그니처 6가지 스타일 전환">
         <span>시그니처 테마</span>
-        <button class="t-dot active" data-set-theme="gray" style="background:#94a3b8" title="뉴트럴 그레이 (기본)"></button>
+        <button class="t-dot active" data-set-theme="gray" style="background:#ffffff;border-color:rgba(15,23,42,0.22)" title="화이트 (기본)"></button>
         <button class="t-dot" data-set-theme="dark" style="background:#111827" title="미드나잇 다크"></button>
-        <button class="t-dot" data-set-theme="blue" style="background:#3b82f6" title="오션 블루"></button>
-        <button class="t-dot" data-set-theme="rose" style="background:#ec4899" title="로즈 핑크"></button>
-        <button class="t-dot" data-set-theme="mint" style="background:#10b981" title="에메랄드 민트"></button>
+        <button class="t-dot" data-set-theme="orange" style="background:#F28538" title="아이폰 오렌지"></button>
+        <button class="t-dot" data-set-theme="violet" style="background:#a78bfa" title="바이올렛"></button>
+        <button class="t-dot" data-set-theme="pink" style="background:#f472b6" title="핑크"></button>
+        <button class="t-dot" data-set-theme="aurora" style="background:conic-gradient(from 210deg,#dc2626,#f97316,#ec4899,#8b5cf6,#06b6d4,#dc2626)" title="오로라 혼합"></button>
       </div>
 
       <div class="nav-links">
@@ -1277,7 +1321,7 @@
     <!-- 11 Features Real-UI Showcase -->
     <section id="features">
       <h2 class="sec-title">실제 OneClip Studio UI로 11대 기능 체험하기</h2>
-      <p class="sec-sub">왼쪽 기능에 마우스를 올리면 오른쪽 실제 앱 패널이 전환됩니다. 상단 5가지 시그니처 테마도 직접 바꿔보세요!</p>
+      <p class="sec-sub">왼쪽 기능에 마우스를 올리면 오른쪽 실제 앱 패널이 전환됩니다. 상단 6가지 시그니처 테마도 직접 바꿔보세요!</p>
 
       <div class="showcase">
         <div class="feat-list" id="featList">
@@ -1285,7 +1329,7 @@
           <button class="feat-tab" data-feat="1" type="button"><span class="feat-ico">🔤</span><div class="feat-meta"><h3>캡처 OCR 글자 추출 &amp; 1클릭 번역</h3><p>이미지 속 한·중·일·영 텍스트 복사 &amp; 한국어 즉시 번역</p></div></button>
           <button class="feat-tab" data-feat="2" type="button"><span class="feat-ico">🎥</span><div class="feat-meta"><h3>네이티브 화면 녹화 (MP4)</h3><p>원하는 영역·화면을 1클릭 고화질 MP4로 즉시 녹화</p></div></button>
           <button class="feat-tab" data-feat="3" type="button"><span class="feat-ico">🛡️</span><div class="feat-meta"><h3>스마트 전면 광고 팝업 차단 <span class="badge-tag">단독</span></h3><p>전면 모달 · 코너 플로팅 라이브캠/비디오 광고 스마트 차단 · 스크롤 해제</p></div></button>
-          <button class="feat-tab" data-feat="4" type="button"><span class="feat-ico">🎨</span><div class="feat-meta"><h3>시그니처 5가지 테마 &amp; 미니바 <span class="badge-tag">단독</span></h3><p>그레이·다크·블루·로즈·민트 · 일자 캡슐 · 전 탭 동기화</p></div></button>
+          <button class="feat-tab" data-feat="4" type="button"><span class="feat-ico">🎨</span><div class="feat-meta"><h3>시그니처 6색 테마 &amp; 미니바 <span class="badge-tag">단독</span></h3><p>화이트·오렌지·바이올렛·핑크·오로라·내 사진 · 일자 캡슐 · 전 탭 동기화</p></div></button>
           <button class="feat-tab" data-feat="5" type="button"><span class="feat-ico">🕰️</span><div class="feat-meta"><h3>플로팅 위젯 (시계·달력·메모) <span class="badge-tag">단독</span></h3><p>아날로그 시계 · 달력 · 포모도로 · 영상 타임스탬프 메모</p></div></button>
           <button class="feat-tab" data-feat="6" type="button"><span class="feat-ico">⚡</span><div class="feat-meta"><h3>8분할 로컬 고속 저장 &amp; 화질 선택</h3><p>4K/1080p · HLS 16병렬 · MP3 추출 · 영상 위 저장버튼 1클릭</p></div></button>
           <button class="feat-tab" data-feat="7" type="button"><span class="feat-ico">📐</span><div class="feat-meta"><h3>캡컷식 구간 클립 &amp; 조회한 영상 기록</h3><p>구간 칼컷 · 🕒 조회한 영상 기록(최대 120개) · URL 일괄 저장(3일 체험 후 PRO 무제한)</p></div></button>
@@ -1297,18 +1341,19 @@
         <div class="stage-wrap">
           <div class="stage-meta-top">
             <span class="stage-pill" id="stagePill">실제 UI 프리뷰 · 확장 단독 100% 작동</span>
-            <span class="try-hint">상단 5색 테마 도트를 누르면 사이트 전체가 바뀝니다</span>
+            <span class="try-hint">상단 6색 테마 도트를 누르면 사이트 전체가 바뀝니다</span>
           </div>
 
           <div class="oc-stage-bg">
             <div class="oc-window" id="ocWindow">
               <div class="oc-hdr">
                 <div class="oc-tints">
-                  <span class="oc-dot" style="background:#94a3b8" data-set-theme="gray" title="그레이 기본"></span>
-                  <span class="oc-dot" style="background:#111827" data-set-theme="dark" title="미드나잇 다크"></span>
-                  <span class="oc-dot" style="background:#3b82f6" data-set-theme="blue" title="오션 블루"></span>
-                  <span class="oc-dot" style="background:#ec4899" data-set-theme="rose" title="로즈 핑크"></span>
-                  <span class="oc-dot" style="background:#10b981" data-set-theme="mint" title="에메랄드 민트"></span>
+                  <span class="oc-dot" style="background:#ffffff;border-color:rgba(15,23,42,0.28)" data-set-theme="gray" title="화이트 (기본 글래스)"></span>
+                  <span class="oc-dot" style="background:#F28538" data-set-theme="orange" title="아이폰 오렌지"></span>
+                  <span class="oc-dot" style="background:#a78bfa" data-set-theme="violet" title="바이올렛"></span>
+                  <span class="oc-dot" style="background:#f472b6" data-set-theme="pink" title="핑크"></span>
+                  <span class="oc-dot" style="background:conic-gradient(from 210deg,#dc2626,#f97316,#ec4899,#8b5cf6,#06b6d4,#dc2626)" data-set-theme="aurora" title="오로라 혼합"></span>
+                  <span class="oc-dot oc-dot-photo" id="ocDotPhoto" role="button" tabindex="0" title="지정 (내 사진 리퀴드 글로우 미리보기 토글)"></span>
                 </div>
                 <span class="oc-title">OneClip Studio</span>
                 <div class="oc-win-btns">
@@ -1426,8 +1471,8 @@
                 <!-- 4: Interactive 5-Theme & Minibar -->
                 <div class="demo-scene" data-scene="4">
                   <div class="oc-card" id="styleModeBox">
-                    <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">🎨 5가지 시그니처 테마 실시간 전환</div>
-                    <div style="font-size:11.5px;color:var(--oc-muted);">상단 5색 도트(그레이·다크·블루·로즈·민트)를 클릭하면 웹사이트와 앱 패널 전체가 즉시 바뀝니다.</div>
+                    <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">🎨 6가지 시그니처 테마 실시간 전환</div>
+                    <div style="font-size:11.5px;color:var(--oc-muted);">상단 6색 도트(화이트·다크·아이폰 오렌지·바이올렛·핑크·오로라 혼합)를 클릭하면 웹사이트와 앱 패널 전체가 즉시 바뀝니다.</div>
                   </div>
                   <div class="oc-btn-bar">
                     <button class="oc-chip active" type="button" data-ui="full">풀 패널 모드</button>
@@ -1769,11 +1814,11 @@
 
         <div class="faq-item" data-cat="ui">
           <button class="faq-q" type="button" aria-expanded="false">
-            <span class="faq-q-left"><span class="faq-q-badge">테마·동기화</span><span>5가지 테마·창 크기·위치·메모는 다른 탭이나 새 창을 열어도 유지되나요?</span></span>
+            <span class="faq-q-left"><span class="faq-q-badge">테마·동기화</span><span>6가지 테마·창 크기·위치·메모는 다른 탭이나 새 창을 열어도 유지되나요?</span></span>
             <span class="faq-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
           </button>
           <div class="faq-a-wrap"><div class="faq-a-inner"><div class="faq-a">
-            네! 선택한 5가지 유리 틴트·라이트/다크 모드·창 가로/세로 크기·위치·핀 고정·구간 트림·캡처 테두리/배경 설정·위젯 메모와 할일은 <strong>모든 탭과 새 창에 실시간 영구 동기화</strong>됩니다. ✕ 닫기를 눌러도 방금 작업하던 상태가 100% 그대로 보존됩니다.
+            네! 선택한 6가지 유리 틴트(화이트·아이폰 오렌지·바이올렛·핑크·오로라 혼합·내 사진)·라이트/다크 모드·창 가로/세로 크기·위치·핀 고정·구간 트림·캡처 테두리/배경 설정·위젯 메모와 할일은 <strong>모든 탭과 새 창에 실시간 영구 동기화</strong>됩니다. ✕ 닫기를 눌러도 방금 작업하던 상태가 100% 그대로 보존됩니다.
           </div></div></div>
         </div>
       </div>
@@ -1879,10 +1924,13 @@
 
   <script>
     (function () {
-      // 1) Signature 5-Style Theme Switcher (persisted across site)
+      // 1) Signature 6-Style Theme Switcher (persisted across site with legacy migration)
       const THEME_KEY = "oneclip_site_theme";
+      const VALID_THEMES = ["gray", "dark", "orange", "violet", "pink", "aurora"];
+      const LEGACY_MAP = { rose: "pink", blue: "aurora", mint: "aurora" };
       function applyTheme(t) {
-        const valid = ["gray", "dark", "blue", "rose", "mint"].includes(t) ? t : "gray";
+        const mapped = LEGACY_MAP[t] || t;
+        const valid = VALID_THEMES.includes(mapped) ? mapped : "gray";
         document.documentElement.setAttribute("data-theme", valid);
         try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
         document.querySelectorAll(".t-dot").forEach((d) => {
@@ -1891,8 +1939,27 @@
       }
       try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
       document.querySelectorAll("[data-set-theme]").forEach((btn) => {
-        btn.addEventListener("click", () => applyTheme(btn.dataset.setTheme));
+        btn.addEventListener("click", () => {
+          const ocWin = document.getElementById("ocWindow");
+          const photoDot = document.getElementById("ocDotPhoto");
+          if (ocWin) ocWin.classList.remove("photo-glow");
+          if (photoDot) photoDot.classList.remove("active");
+          applyTheme(btn.dataset.setTheme);
+        });
       });
+      const ocDotPhoto = document.getElementById("ocDotPhoto");
+      if (ocDotPhoto) {
+        const togglePhotoPreview = () => {
+          const ocWin = document.getElementById("ocWindow");
+          if (!ocWin) return;
+          const on = ocWin.classList.toggle("photo-glow");
+          ocDotPhoto.classList.toggle("active", on);
+        };
+        ocDotPhoto.addEventListener("click", togglePhotoPreview);
+        ocDotPhoto.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); togglePhotoPreview(); }
+        });
+      }
 
       // 2) 11-Feature Interactive Showcase
       const DATA = [
@@ -1900,7 +1967,7 @@
         { pill: "실제 UI 프리뷰 · AI OCR", title: "캡처 OCR 텍스트 추출 & 1클릭 번역", desc: "드래그로 캡처한 이미지 속 한국어·영어·중국어·일본어 글자를 즉시 텍스트로 추출하고, 버튼 한 번으로 자연스러운 한국어 번역까지 복사합니다.", steps: [["STEP 1", "글자가 있는 영역을 드래그 캡처"], ["STEP 2", "인라인 툴바에서 [🔤 OCR/번역] 클릭"], ["STEP 3", "추출 텍스트·번역문 즉시 클립보드 복사"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "네이티브 화면 녹화 (MP4)", desc: "별도 녹화 프로그램 없이 브라우저 패널에서 원하는 화면 영역을 고화질 MP4로 즉시 녹화하고 내 PC 저장 폴더에 자동 저장합니다.", steps: [["STEP 1", "패널에서 [🎥 화면 녹화] 클릭"], ["STEP 2", "녹화할 화면 영역 지정 후 시작"], ["STEP 3", "종료 시 H.264 MP4 자동 저장"]] },
         { pill: "실제 UI 프리뷰 · 타사 연 $40 유료 기능까지 100% 무료", title: "스마트 팝업·쿠키 배너 차단 & 1클릭 요소 지우개", desc: "전면 광고 모달·악성 새 탭은 물론, 해외 사이트 쿠키 동의 배너·코너 플로팅 라이브캠/비디오 팝업 광고·뉴스레터 모달까지 스마트하게 자동 차단합니다. 거슬리는 배너는 1클릭 요소 지우개로 즉시 삭제하고, 차단 건수 확인·사이트 예외 등록도 무료로 지원합니다.", steps: [["STEP 1", "쿠키 배너·코너 플로팅 라이브캠/비디오 광고 0.1초 차단"], ["STEP 2", "[🪄 지우개] 클릭 → 거슬리는 요소 1클릭 삭제"], ["STEP 3", "오늘 차단 카운트 + 현재 사이트 1클릭 예외"]] },
-        { pill: "실제 UI 프리뷰 · 시그니처 5스타일", title: "시그니처 5가지 테마 & 초슬림 미니바", desc: "뉴트럴 그레이(기본)·미드나잇 다크·오션 블루·로즈 핑크·에메랄드 민트 5가지 스타일과 일자 미니 캡슐을 지원하며 모든 탭·창에 실시간 영구 동기화됩니다.", steps: [["STEP 1", "상단 5색 스타일 도트로 취향 맞춤"], ["STEP 2", "[➖] 클릭 시 방해 0% 일자 미니바 축소"], ["STEP 3", "모든 탭·창에서 동일한 위치·테마 유지"]] },
+        { pill: "실제 UI 프리뷰 · 시그니처 6색 팔레트", title: "시그니처 6색 테마 & 초슬림 미니바", desc: "화이트(기본)·아이폰 오렌지·바이올렛·핑크·오로라 혼합·내 사진(지정) 6가지 유리 틴트와 라이트/다크 모드, 일자 미니 캡슐을 지원하며 모든 탭·창에 실시간 영구 동기화됩니다.", steps: [["STEP 1", "상단 6색 스타일 도트로 취향 맞춤"], ["STEP 2", "[➖] 클릭 시 방해 0% 일자 미니바 축소"], ["STEP 3", "모든 탭·창에서 동일한 위치·테마 유지"]] },
         { pill: "실제 UI 프리뷰 · 확장 단독 100% 작동", title: "플로팅 위젯 (시계·달력·메모·할일·일정)", desc: "클래식 아날로그 시계·달력·메모·할일·일정은 무료 기본 제공되며, 5개 다중 알람·베젤 집중 타이머·프리미엄 시계 4종·내 사진 리퀴드 글로우는 PRO·Lite에서 이용할 수 있습니다.", steps: [["STEP 1", "클래식 아날로그 시계·달력·메모·할일·일정 무료"], ["STEP 2", "5개 다중 알람·베젤 집중 타이머·프리미엄 시계 4종·내 사진 리퀴드 글로우 (PRO·Lite)"], ["STEP 3", "영상 [+ 시간찍기] 메모 & 공유하기"]] },
         { pill: "실제 UI 프리뷰 · 최대 ~100MB/s 초고속", title: "8분할 로컬 고속 저장 & 화질 선택", desc: "IDM급 8분할 Range 병렬 + HLS 16병렬 + 100% 로컬 처리(외부 서버 경유 0%)로 일반 웹 다운로더 대비 6~10배 빠릅니다. 쇼츠 30MB는 0.5~1초, 10분 1080p(300MB)는 3~5초면 끝납니다.", steps: [["STEP 1", "8분할 + HLS 16병렬 동시 다운로드"], ["STEP 2", "GPU 가속(NVENC/QSV) H.264 자동 호환"], ["STEP 3", "쇼츠 0.5~1초 · 10분 영상 3~5초 완료"]] },
         { pill: "실제 UI 프리뷰 · 데스크탑 헬퍼", title: "캡컷식 구간 클립 · 조회한 영상 기록 & URL 일괄 저장", desc: "긴 영상 전체를 받을 필요 없이 원하는 시작~끝 초 구간만 칼컷으로 저장하고, 🕒 조회한 영상 기록(최대 120개 로컬 자동 누적) 및 URL 일괄 저장(3일 무료 체험 후 PRO 무제한)·자동 이어받기까지 지원합니다.", steps: [["STEP 1", "구간 바에서 필요한 시작~끝 초 지정 (용량 90% 절감)"], ["STEP 2", "🕒 조회한 영상 기록 (최대 120개 로컬 자동 누적)"], ["STEP 3", "URL 일괄 저장 (3일 무료 체험 후 PRO 무제한) & 자동 이어받기"]] },
@@ -2095,7 +2162,7 @@
         btn.addEventListener("click", () => {
           setSubActive(btn);
           const m = btn.dataset.ui, box = document.getElementById("styleModeBox");
-          if (m === "full") box.innerHTML = '<div style="font-size:12.5px;font-weight:700;margin-bottom:4px;">🎨 5가지 시그니처 테마 실시간 전환</div><div style="font-size:11.5px;color:var(--oc-muted);">뉴트럴 그레이(기본)·다크·블루·로즈·민트 스타일이 웹사이트와 앱 패널에 동일하게 적용됩니다.</div>';
+          if (m === "full") box.innerHTML = '<div style="font-size:12.5px;font-weight:700;margin-bottom:4px;">🎨 6가지 시그니처 테마 실시간 전환</div><div style="font-size:11.5px;color:var(--oc-muted);">화이트(기본)·다크·아이폰 오렌지·바이올렛·핑크·오로라 혼합 스타일이 웹사이트와 앱 패널에 동일하게 적용됩니다.</div>';
           else if (m === "mini") box.innerHTML = '<div style="font-size:11px;color:var(--oc-muted);margin-bottom:6px;">➖ 축소 시 화면 방해 0% 일자 미니 캡슐</div><div style="display:inline-flex;gap:8px;padding:6px 12px;border-radius:999px;background:var(--card-bg);border:1px solid var(--oc-border);font-size:12px;"><span>●</span><span>✂ ○/□</span><span>4K</span><span>⬇ 1클릭</span><span>📌</span></div>';
           else box.innerHTML = '<div style="font-size:12.5px;font-weight:700;margin-bottom:4px;">🔄 모든 탭 &amp; 새 창 100% 영구 동기화</div><div style="font-size:11.5px;color:var(--oc-muted);">창 크기·위치·핀 고정·테마·캡처 스타일이 다른 탭이나 새 창을 열어도 그대로 유지됩니다.</div>';
         });

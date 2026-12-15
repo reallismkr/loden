@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="gray">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,7 +7,46 @@
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
-    :root { --bg: #070b14; --card: rgba(255,255,255,0.05); --border: rgba(255,255,255,0.12); --text: #f8fafc; --muted: #94a3b8; }
+    :root, html[data-theme="gray"] {
+      --bg: #eef1f5; --card: rgba(255,255,255,0.86); --border: rgba(15,23,42,0.11);
+      --text: #111827; --muted: #4b5563; --accent: #2563eb;
+      --code-bg: rgba(15,23,42,0.07); --code-fg: #1d4ed8;
+    }
+    html[data-theme="dark"] {
+      --bg: #070b14; --card: rgba(255,255,255,0.05); --border: rgba(255,255,255,0.12);
+      --text: #f8fafc; --muted: #94a3b8; --accent: #60a5fa;
+      --code-bg: rgba(255,255,255,0.10); --code-fg: #93c5fd;
+    }
+    html[data-theme="orange"] {
+      --bg: #fff6ef; --card: rgba(255,255,255,0.88); --border: rgba(234,88,12,0.16);
+      --text: #27150a; --muted: #6b4e3d; --accent: #ea580c;
+      --code-bg: rgba(234,88,12,0.08); --code-fg: #c2410c;
+    }
+    html[data-theme="violet"] {
+      --bg: #f5f3ff; --card: rgba(255,255,255,0.88); --border: rgba(124,58,237,0.16);
+      --text: #1b1130; --muted: #5b4d78; --accent: #7c3aed;
+      --code-bg: rgba(124,58,237,0.08); --code-fg: #6d28d9;
+    }
+    html[data-theme="pink"] {
+      --bg: #fdf2f8; --card: rgba(255,255,255,0.88); --border: rgba(219,39,119,0.16);
+      --text: #22101d; --muted: #6e4a62; --accent: #db2777;
+      --code-bg: rgba(219,39,119,0.08); --code-fg: #be185d;
+    }
+    html[data-theme="aurora"] {
+      --bg: #f7f4ff; --card: rgba(255,255,255,0.84); --border: rgba(139,92,246,0.16);
+      --text: #16132b; --muted: #524c6e; --accent: #7c3aed;
+      --code-bg: rgba(124,58,237,0.08); --code-fg: #6d28d9;
+    }
+    html[data-theme="aurora"] body {
+      background:
+        radial-gradient(circle at 12% 14%, rgba(220,38,38,0.22), transparent 44%),
+        radial-gradient(circle at 36% 10%, rgba(249,115,22,0.20), transparent 44%),
+        radial-gradient(circle at 64% 18%, rgba(236,72,153,0.22), transparent 46%),
+        radial-gradient(circle at 88% 36%, rgba(139,92,246,0.24), transparent 48%),
+        radial-gradient(circle at 22% 76%, rgba(6,182,212,0.22), transparent 48%),
+        var(--bg);
+      background-attachment: fixed;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -15,21 +54,27 @@
     }
     .wrap { max-width: 780px; margin: 0 auto; }
     .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
-    .back { display: inline-block; color: #60a5fa; text-decoration: none; font-size: 14px; font-weight: 600; }
+    .topbar-links { display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .theme-bar { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: var(--card); border: 1px solid var(--border); }
+    .t-dot { width: 13px; height: 13px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.15s ease; padding: 0; }
+    .t-dot:hover { transform: scale(1.2); }
+    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
+    .back { display: inline-block; color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 600; }
     .back:hover { text-decoration: underline; }
     .doc {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 22px; padding: 36px 32px;
+      border-radius: 22px; padding: 36px 32px; backdrop-filter: blur(18px);
+      box-shadow: 0 18px 48px rgba(15,23,42,0.08);
     }
-    h1 { font-size: 27px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.02em; }
+    h1 { font-size: 27px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.02em; color: var(--text); }
     .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 18px; font-weight: 700; margin: 26px 0 10px; color: #e2e8f0; }
-    p, li { font-size: 14.5px; color: #cbd5e1; margin-bottom: 8px; }
+    h2 { font-size: 18px; font-weight: 700; margin: 26px 0 10px; color: var(--text); }
+    p, li { font-size: 14.5px; color: var(--muted); margin-bottom: 8px; }
     ol, ul { padding-left: 20px; margin-bottom: 12px; }
     ol > li { margin-bottom: 12px; }
     ol > li > ul { margin-top: 6px; margin-bottom: 4px; }
-    code { background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 6px; font-size: 13px; color: #93c5fd; }
-    a.lnk { color: #60a5fa; text-decoration: none; }
+    code { background: var(--code-bg); padding: 2px 6px; border-radius: 6px; font-size: 13px; color: var(--code-fg); }
+    a.lnk { color: var(--accent); text-decoration: none; }
     a.lnk:hover { text-decoration: underline; }
     hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
     .biz-foot {
@@ -37,7 +82,7 @@
       font-size: 12px; color: var(--muted); line-height: 1.7;
     }
     .biz-foot-links { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-top: 10px; font-weight: 700; }
-    .biz-foot-links a { color: #60a5fa; text-decoration: none; }
+    .biz-foot-links a { color: var(--accent); text-decoration: none; }
     .biz-foot-links a:hover { text-decoration: underline; }
     @media (max-width: 768px) {
       html, body { overflow-x: clip; }
@@ -47,13 +92,23 @@
       code, a { overflow-wrap: anywhere; }
     }
   </style>
-  <script src="./i18n.js?v=4.4.5"></script>
+  <script src="./i18n.js?v=4.4.6"></script>
 </head>
 <body>
   <div class="wrap">
     <div class="topbar">
-      <a href="./" class="back">← OneClip Studio 홈으로 돌아가기</a>
-      <a href="./terms.html" class="back">이용약관 · 환불정책 →</a>
+      <div class="topbar-links">
+        <a href="./" class="back">← OneClip Studio 홈으로 돌아가기</a>
+        <a href="./terms.html" class="back">이용약관 · 환불정책 →</a>
+      </div>
+      <div class="theme-bar" title="6가지 시그니처 테마">
+        <button class="t-dot active" data-set-theme="gray" style="background:#ffffff;border-color:rgba(15,23,42,0.22)" title="화이트 (기본)"></button>
+        <button class="t-dot" data-set-theme="dark" style="background:#111827" title="미드나잇 다크"></button>
+        <button class="t-dot" data-set-theme="orange" style="background:#F28538" title="아이폰 오렌지"></button>
+        <button class="t-dot" data-set-theme="violet" style="background:#a78bfa" title="바이올렛"></button>
+        <button class="t-dot" data-set-theme="pink" style="background:#f472b6" title="핑크"></button>
+        <button class="t-dot" data-set-theme="aurora" style="background:conic-gradient(from 210deg,#dc2626,#f97316,#ec4899,#8b5cf6,#06b6d4,#dc2626)" title="오로라 혼합"></button>
+      </div>
     </div>
     <article class="doc">
       <h1>개인정보처리방침 (Privacy Policy) — OneClip Studio</h1>
@@ -221,6 +276,22 @@
       </footer>
     </article>
   </div>
+  <script>
+    (function () {
+      const THEME_KEY = "oneclip_site_theme";
+      const VALID_THEMES = ["gray", "dark", "orange", "violet", "pink", "aurora"];
+      const LEGACY_MAP = { rose: "pink", blue: "aurora", mint: "aurora" };
+      function applyTheme(t) {
+        const mapped = LEGACY_MAP[t] || t;
+        const valid = VALID_THEMES.includes(mapped) ? mapped : "gray";
+        document.documentElement.setAttribute("data-theme", valid);
+        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        document.querySelectorAll(".t-dot").forEach((d) => d.classList.toggle("active", d.dataset.setTheme === valid));
+      }
+      try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
+      document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+    })();
+  </script>
   <script src="./legal_footer.js?v=4.4.5" defer></script>
 </body>
 </html>
