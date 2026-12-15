@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 13:07 KST",
+  "updated_at": "2026-12-15 13:25 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4474,6 +4474,138 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP137_G_오후3시피로활성비타민B_261215",
+          "episode_title": "약사 추천 활성형 비타민B군 (오후 3시 피로회복)",
+          "updated_at": "2026-12-15",
+          "schedule_note": "[2027-01-04(월)] 4:5 5장 카드뉴스 (오후 3시 직장인·부부 만성피로 직격) · 직행 링크: https://tolog.kr/loden/137/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
+          "music_picks": [
+            {
+              "title": "Lofi Girl - Afternoon Coffee Break (Instrumental)",
+              "note": "오후 3시 사무실·티타임 카드뉴스를 차분하고 세련되게 넘기게 하는 로파이 비트"
+            },
+            {
+              "title": "Honne - No Song Without You (Instrumental)",
+              "note": "직장인·부부 건강 루틴 캐러셀에 편안한 공감 무드를 더하는 소프트 팝"
+            },
+            {
+              "title": "Bruno Major - Easily (Instrumental)",
+              "note": "피로회복·자기관리 정보성 카드뉴스 완독률을 높여주는 따뜻한 어쿠스틱"
+            },
+            {
+              "title": "FKJ - Skyline (Instrumental)",
+              "note": "오후 햇살·깨끗한 책상 컨디션 회복 컷과 찰떡인 트렌디 칠아웃"
+            },
+            {
+              "title": "Tom Misch - Movie (Instrumental)",
+              "note": "과하지 않고 고급스러운 매거진 카드뉴스 전용 백그라운드 트랙"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n점심 먹고 오후 3시만 되면 눈 감기고 머리가 멍해져서 매일 커피 2~3잔씩 들이켜고 계시지 않나요?\n\n저도 커피로만 버티다가 약사 추천 활성형 비타민B군으로 바꿨는데, 몸에 바로 쓰이는 활성형 B6·B12·활성엽산 조합이라 오후 피로가 거짓말처럼 싹 사라지더라고요 ✨\n\n리뷰 6,300개 넘게 검증된 해외직구 1위 정품 최저가 찾아뒀으니 궁금하시면 댓글에 \"나도\" 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "오늘도 오후 3시에 아아 수혈하러 가려다 딱 멈췄습니다… ☕😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "오후 3시만 되면 눈 감기는 직장인 필독 ☕ 커피 3잔보다 효과 10배! 약사들이 추천하는 활성형 비타민B군 하나로 오후 컨디션이 확 달라져요 ✨\n정품 최저가는 프로필 링크 137번 💊\n\n#비타민B #피로회복제 #직장인영양제 #만성피로 #영양제추천"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "약사 추천 활성형 비타민B군 정품 최저가 정보는 프로필 링크 '137번'에서 바로 확인해 주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "오후 3시만 되면 쏟아지는 만성피로, 매일 커피로만 버티고 계신가요? ☕\n\n비타민B군도 아무거나 드시면 흡수가 안 되고 대부분 빠져나갑니다. 몸에 바로 쓰이는 활성형 B6·B12·활성엽산 풀세트로 구성된 해외직구 1위(리뷰 6,300개+) 활성 비타민B군으로 바꾸면 오후 3시 피로와 멍한 컨디션이 확 달라져요!\n\n👇 정품 최저가는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "✨ 약사 추천 활성형 비타민B군 (137번)\n🔗 https://tolog.kr/loden/137/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "오후 3시 만성피로 종결! 커피 3잔보다 효과 좋은 약사 추천 활성형 비타민B군 💊✨\n#비타민B군 #활성비타민 #피로회복 #직장인건강 #영양제추천"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티/쇼츠 본문",
+                  "text": "오후 3시만 되면 눈 감기는 직장인 필독 ☕ 커피 3잔보다 효과 좋은 약사 원픽 활성형 비타민B군\n✨ 정품 최저가: https://tolog.kr/loden/137/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "product_number": 137,
+            "product_name": "약사 추천 활성형 비타민B군",
+            "tolog_url": "https://tolog.kr/loden/137/"
+          },
+          "drive_folder_url": "https://drive.google.com/drive/folders/1ao2ZSoVGbLx8ivbayDSY4Vk1XcqJc0xo",
+          "folder_url": "https://drive.google.com/drive/folders/1ao2ZSoVGbLx8ivbayDSY4Vk1XcqJc0xo",
+          "videos": [
+            {
+              "name": "EP137_G_오후3시피로활성비타민B_261215_01.jpg",
+              "filename": "EP137_G_오후3시피로활성비타민B_261215_01.jpg",
+              "directUrl": "./media/05_loden_EP137_G_오후3시피로활성비타민B_261215_01.jpg",
+              "sizeMB": 0.32
+            },
+            {
+              "name": "EP137_G_오후3시피로활성비타민B_261215_02.jpg",
+              "filename": "EP137_G_오후3시피로활성비타민B_261215_02.jpg",
+              "directUrl": "./media/05_loden_EP137_G_오후3시피로활성비타민B_261215_02.jpg",
+              "sizeMB": 0.39
+            },
+            {
+              "name": "EP137_G_오후3시피로활성비타민B_261215_03.jpg",
+              "filename": "EP137_G_오후3시피로활성비타민B_261215_03.jpg",
+              "directUrl": "./media/05_loden_EP137_G_오후3시피로활성비타민B_261215_03.jpg",
+              "sizeMB": 0.33
+            },
+            {
+              "name": "EP137_G_오후3시피로활성비타민B_261215_04.jpg",
+              "filename": "EP137_G_오후3시피로활성비타민B_261215_04.jpg",
+              "directUrl": "./media/05_loden_EP137_G_오후3시피로활성비타민B_261215_04.jpg",
+              "sizeMB": 0.37
+            },
+            {
+              "name": "EP137_G_오후3시피로활성비타민B_261215_05.jpg",
+              "filename": "EP137_G_오후3시피로활성비타민B_261215_05.jpg",
+              "directUrl": "./media/05_loden_EP137_G_오후3시피로활성비타민B_261215_05.jpg",
+              "sizeMB": 0.38
+            }
+          ]
+        },
+        {
           "episode_id": "EP140_G_휴대용순간온열정수기_261215",
           "episode_title": "휴대용 3초 순간 온열정수기",
           "updated_at": "2026-12-15",
@@ -6185,140 +6317,6 @@
             "product_number": 127,
             "product_name": "삼겹살 반값 고단백 소고기 부위",
             "tolog_url": "https://tolog.kr/loden/127/"
-          },
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "EP126_G_소지섭닭가슴살치트키_261209",
-          "episode_title": "EP126_G_소지섭닭가슴살치트키_261209 (126번)",
-          "updated_at": "2026-12-09",
-          "schedule_note": "[2026-12-18(금)] 4:5 연예인·근성장 카드뉴스 4장 · IOG 레시피 페이지: https://tolog.kr/loden/126/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "folder_url": "https://drive.google.com/drive/folders/1paO96pyBSmV2tChfFknWkHwUXxUjfxMu",
-          "videos": [
-            {
-              "name": "EP126_G_소지섭닭가슴살치트키_261209_01.jpg (1번 표지)",
-              "filename": "EP126_G_소지섭닭가슴살치트키_261209_01.jpg",
-              "sizeMB": 0.32,
-              "viewUrl": "https://drive.google.com/file/d/1lM70fNoeLr5VOkUBDysNrszgdru4vyLz/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1lM70fNoeLr5VOkUBDysNrszgdru4vyLz&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP126_G_소지섭닭가슴살치트키_261209_01.jpg"
-            },
-            {
-              "name": "EP126_G_소지섭닭가슴살치트키_261209_02.jpg",
-              "filename": "EP126_G_소지섭닭가슴살치트키_261209_02.jpg",
-              "sizeMB": 0.35,
-              "viewUrl": "https://drive.google.com/file/d/1t4xAS_EGGIGIjlV3zQLZQiOhD1Gydyfr/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1t4xAS_EGGIGIjlV3zQLZQiOhD1Gydyfr&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP126_G_소지섭닭가슴살치트키_261209_02.jpg"
-            },
-            {
-              "name": "EP126_G_소지섭닭가슴살치트키_261209_03.jpg",
-              "filename": "EP126_G_소지섭닭가슴살치트키_261209_03.jpg",
-              "sizeMB": 0.45,
-              "viewUrl": "https://drive.google.com/file/d/1dMi4KYQehcFW_uNat3Fh0o76bOfbuJ1D/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1dMi4KYQehcFW_uNat3Fh0o76bOfbuJ1D&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP126_G_소지섭닭가슴살치트키_261209_03.jpg"
-            },
-            {
-              "name": "EP126_G_소지섭닭가슴살치트키_261209_04.jpg (CTA)",
-              "filename": "EP126_G_소지섭닭가슴살치트키_261209_04.jpg",
-              "sizeMB": 0.41,
-              "viewUrl": "https://drive.google.com/file/d/14sBzKLJezNejYTO-fzaKXTJcGPGeP3wY/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=14sBzKLJezNejYTO-fzaKXTJcGPGeP3wY&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP126_G_소지섭닭가슴살치트키_261209_04.jpg"
-            }
-          ],
-          "music_picks": [
-            {
-              "title": "Tom Misch - It Runs Through Me (Instrumental)",
-              "note": "남성 라이프스타일·운동 식단 카드뉴스에 세련되고 묵직한 그루브를 더하는 네오소울 비트"
-            },
-            {
-              "title": "PREP - Cheapest Flight (Instrumental)",
-              "note": "깔끔한 요리·단백질 레시피 슬라이드 전환에 리듬감을 살려주는 시티팝 인스트루멘탈"
-            },
-            {
-              "title": "Nujabes - Feather (Instrumental)",
-              "note": "남자 팔로워 비중이 높은 자기관리·식단 피드에서 저장률과 체류시간이 높은 재즈 힙합"
-            },
-            {
-              "title": "Khruangbin - White Gloves",
-              "note": "노릇하게 구워진 닭가슴살 시즐 비주얼과 잘 어울리는 감각적인 칠 기타 루프"
-            },
-            {
-              "title": "Anderson .Paak - Come Down (Instrumental)",
-              "note": "근성장·벌크업 식단 훅에 에너지를 불어넣는 경쾌한 펑크 베이스 라인"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Feed",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 레시피랑 핵심 킥재료 바로 보내드려요!\n\n운동하면서 퍽퍽한 닭가슴살 억지로 삼키다 며칠 만에 포기한 적 많으시잖아요 😅\n\n소지섭 -20kg 식단으로 화제된 이 조합은 닭가슴살에 이 킥소스만 딱 한 스푼 둘러 구우면 단짠 감칠맛이 살아나서 술술 들어가는 거 있죠? ✨\n\n와이프랑 저녁마다 챙겨 먹고 있는데 레시피 궁금하신 분은 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "퍽퍽한 닭가슴살 먹다 턱 근육만 커지신 분들 여기 모이세요…😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "소지섭도 -20kg 뺐다는 감칠맛 미친 닭가슴살 치트키 식단 🍗\n퍽퍽함 0% 근성장 한 끼 ✨ 프로필 링크 126번!\n\n#소지섭식단 #닭가슴살레시피 #근성장식단 #다이어트레시피 #고단백식단"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "5분 레시피랑 핵심 킥재료는 프로필 링크 '126번'에서 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "소지섭 -20kg 감량 식단으로 화제된 감칠맛 폭발 닭가슴살 레시피 🍗✨\n\n고단백 저지방이라 근육 유지와 체지방 관리에 최고인데, 퍽퍽해서 못 드셨다면 이 감칠맛 치트키 소스 딱 한 스푼만 둘러 구워 보세요. 단짠 풍미가 살아나서 식단 느낌이 전혀 안 나고 가벼운 안주나 운동 후 한 끼로 딱입니다.\n\n👇 5분 레시피와 핵심 킥재료는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 감칠맛 닭가슴살 치트키 5분 레시피 & 핵심소스 (126번)\n🔗 https://tolog.kr/loden/126/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "소지섭 -20kg 감량 식단으로 화제된 감칠맛 미친 닭가슴살 치트키 레시피 🍗 퍽퍽함 없이 5분 만에 완성하는 고단백 근성장 한 끼!\n#소지섭식단 #닭가슴살요리 #고단백식단 #근성장 #체지방감량"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 커뮤니티/쇼츠 본문",
-                  "text": "소지섭 -20kg 체지방 감량 닭가슴살 치트키 레시피 🍗\n✨ 5분 레시피 & 핵심 킥재료: https://tolog.kr/loden/126/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": 126,
-            "product_name": "감칠맛 닭가슴살 치트키 소스",
-            "tolog_url": "https://tolog.kr/loden/126/"
           },
           "publish_status": "published"
         }
