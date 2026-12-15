@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 02:32 (파타야)",
+  "updated_at": "2026-12-16 02:35 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -627,7 +627,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 361020
+          "yt_views": 361010
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -720,7 +720,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 25198
+          "yt_views": 25279
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -989,7 +989,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 25198
+          "views": 25279
         },
         {
           "video_id": "5rM53phEF6o",
@@ -998,7 +998,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 361020
+          "views": 361010
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1016,7 +1016,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 80903
+          "views": 80918
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -2847,7 +2847,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 7522
+          "yt_views": 7533
         },
         {
           "schema_version": "1.0",
@@ -3078,7 +3078,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 4989
+          "yt_views": 5061
         },
         {
           "schema_version": "1.0",
@@ -3673,7 +3673,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7522
+          "views": 7533
         },
         {
           "video_id": "2XuMathNBb4",
@@ -3682,7 +3682,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4989
+          "views": 5061
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3935,7 +3935,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 08:00",
           "yt_video_id": "Uy7CrZeqc_I",
-          "yt_views": 625
+          "yt_views": 635
         },
         {
           "episode_id": "EP08_Windowless_Skyscraper",
@@ -4691,7 +4691,7 @@
           "published_at": "2026-12-15 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 625
+          "views": 635
         },
         {
           "video_id": "3PgzSuSy-So",
@@ -6990,7 +6990,7 @@
           "schedule_note": "[2026-12-15(화)]",
           "published_at": "2026-12-15 20:30",
           "yt_video_id": "vFEsc83j5r4",
-          "yt_views": 4
+          "yt_views": 5
         },
         {
           "episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
@@ -7728,7 +7728,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 4
+          "views": 5
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -8696,7 +8696,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 23:00",
           "yt_video_id": "OtTm_MYvHTw",
-          "yt_views": 1381
+          "yt_views": 1378
         },
         {
           "episode_id": "EP07_Cheyenne_Mountain_1319_Springs",
@@ -9224,7 +9224,7 @@
           "published_at": "2026-12-14 23:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1381
+          "views": 1378
         },
         {
           "video_id": "j5pRIJx62XQ",
@@ -9916,9 +9916,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 04:32:14 KST",
+  "ct_synced_at": "2026-12-16 04:35:18 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 02:32",
+    "updated_at": "2026-12-16 02:35",
     "scanned_at": "2026-12-15T19:32:16.000Z",
     "total_missing": 2,
     "channels": [
