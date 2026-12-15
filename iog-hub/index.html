@@ -618,6 +618,8 @@
     }
     .scard.keep { background: #f0fdf4; border-color: #bbf7d0; cursor: pointer; }
     .scard.published { background: #ecfdf5; border-color: #34d399; cursor: pointer; }
+    .scard.scheduled { background: #eef2ff; border-color: #818cf8; cursor: pointer; }
+    .scard-tag.scheduled { color: #4338ca; }
     .scard.fill { background: #eff6ff; border-color: #93c5fd; cursor: pointer; }
     .scard.fill.today { background: #fffbeb; border-color: #f59e0b; }
     .scard.fill.done { opacity: 0.52; background: #f0fdf4; border-color: #86efac; }
@@ -3411,6 +3413,42 @@
       return { key: 'other_' + l.slice(0, 10), name: '📋 ' + String(label || '복사').slice(0, 14) };
     }
 
+    async function markEpisodeScheduled(chId, epId, btn) {
+      const orig = btn.innerText;
+      btn.disabled = true;
+      btn.innerText = '⏳ 저장 중...';
+      try {
+        const slotTime = (selectedSlot && selectedSlot.time) || '';
+        const eff = (typeof getEffectiveSlotTime === 'function') ? getEffectiveSlotTime(chId, epId, slotTime) : slotTime;
+        const ymd = (selectedSlot && selectedSlot.dayYmd) || '';
+        const mt = String(eff || slotTime).match(/(오전|오후)\s*(\d{1,2})\s*(?:시|:)\s*(\d{1,2})?/);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd) || !mt) throw new Error('슬롯 날짜/시간을 해석할 수 없습니다 (슬롯을 다시 선택해 주세요)');
+        let h = parseInt(mt[2], 10); const mi = mt[3] ? parseInt(mt[3], 10) : 0;
+        if (mt[1] === '오후' && h < 12) h += 12;
+        if (mt[1] === '오전' && h === 12) h = 0;
+        // 파타야(UTC+7) → KST(UTC+9)
+        const inst = Date.UTC(+ymd.slice(0, 4), +ymd.slice(5, 7) - 1, +ymd.slice(8, 10), h - 7, mi);
+        const kst = new Date(inst + 9 * 3600 * 1000).toISOString().slice(0, 16).replace('T', ' ');
+        const res = await fetch(YMT_BRIDGE_URL + '/api/mark-published', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ channel_id: chId, episode_id: epId, scheduled_at: kst })
+        });
+        let data = {};
+        try { data = await res.json(); } catch (_) {}
+        if (!res.ok || !data.ok) throw new Error((data && data.error) || '저장 실패');
+        const ch = (HUB.channels || []).find(c => c.id === chId);
+        const ep = ch && (ch.episodes || []).find(e => e.episode_id === epId);
+        if (ep) { ep.publish_status = 'scheduled'; ep.published_at = kst; }
+        showToast('⏰ 예약완료로 저장되었습니다 (' + kst + ' KST)');
+        render();
+      } catch (e) {
+        btn.disabled = false;
+        btn.innerText = orig;
+        alert('예약완료 동기화 실패 (PC 브리지 8899 확인): ' + e.message);
+      }
+    }
+
     async function markEpisodePublished(chId, epId, btn) {
       if (IS_MOBILE_UA) {
         showToast('📱 발행완료 동기화는 PC에서 실행하세요');
@@ -3628,6 +3666,9 @@
       if (ch.dm_tools && ch.dm_tools.length) {
         const dmEng = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
         actHtml += '<button class="btn-dm-run" style="padding:8px 12px;font-size:12.5px;" onclick="triggerAutoDm(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">🤖 ' + dmEng + ' 자동 DM</button>';
+      }
+      if (!isMobile && ch.id === '05_loden' && ep.publish_status !== 'published' && ep.publish_status !== 'scheduled') {
+        actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#eef2ff;border-color:#a5b4fc;color:#3730a3;" onclick="markEpisodeScheduled(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">⏰ 예약완료 처리</button>';
       }
       if (!isMobile && ch.id === '05_loden' && ep.publish_status !== 'published') {
         actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#ecfdf5;border-color:#86efac;color:#166534;" onclick="markEpisodePublished(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">✅ 발행완료 처리</button>';
@@ -3895,15 +3936,15 @@
               if (s.type === 'existing_one') {
                 const it = s.item;
                 const isPub = it.status === 'published';
-                const clsBase = isPub ? 'published' : 'keep';
+                const clsBase = isPub ? 'published' : (it.status === 'scheduled' ? 'scheduled' : 'keep');
                 if (it.kind === 'ep' && it.ep) {
                   const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
                   html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" style="padding:4px 6px;" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + escJs(r.ch.id) + '\', \'' + escJs(it.ep.episode_id) + '\', \'' + escJs(c.day.ymd) + '\', \'' + escJs(c.day.label) + '\', \'' + escJs(r.time) + '\')">'
-                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(epShortLabel(it.ep)) + '</div>'
+                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + (it.status === 'scheduled' ? ' ⏰ ' : ' ✅ ') + esc(epShortLabel(it.ep)) + '</div>'
                     + '</div>';
                 } else if (it.ct) {
                   html += '<div class="scard ' + clsBase + '" style="padding:4px 6px;" title="' + esc(it.ct.title || '') + '">'
-                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' ✅ ' + esc(it.ct.title || '') + '</div>'
+                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + (it.status === 'scheduled' ? ' ⏰ ' : ' ✅ ') + esc(it.ct.title || '') + '</div>'
                     + '</div>';
                 }
               } else if (s.type === 'fill') {
@@ -3935,8 +3976,8 @@
             html += '<td><div class="scard-stack">';
             c.items.forEach(it => {
               const isPub = it.status === 'published';
-              const clsBase = isPub ? 'published' : 'keep';
-              const tagTxt = isPub ? '✅ 발행 완료' : '✅ 예약 유지';
+              const clsBase = isPub ? 'published' : (it.status === 'scheduled' ? 'scheduled' : 'keep');
+              const tagTxt = isPub ? '✅ 발행 완료' : (it.status === 'scheduled' ? '⏰ 예약 완료' : '✅ 예약 유지');
               const lfBadge = (it.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
               if (it.kind === 'ep') {
                 const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
