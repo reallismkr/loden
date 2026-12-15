@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 19:40 (파타야)",
+  "updated_at": "2026-12-15 20:04 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4788,6 +4788,132 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP141_G_12월난방비반토막보일러설정법_261216",
+          "episode_title": "12월 난방비 반토막 내는 보일러 3초 설정법 (외출 X · 온돌 55~60도 · 온수 '중')",
+          "updated_at": "2026-12-15",
+          "schedule_note": "[2027-01-06(수)] 4:5 5장 카드뉴스 (12/16 08:00 KST 아침 슬롯 · 생활비 절약 정보 · DM 없는 본문 완결형 · 저장/공유 극대화) · 내부 참고 허브 링크: https://tolog.kr/loden/141/ (판매 링크 없음, 본문 노출 안 함)",
+          "music_picks": [
+            {
+              "title": "Lofi Fruits Music - Morning Coffee",
+              "note": "아침 출근 전 정보 캐러셀에 잔잔하게 어울리는 따뜻한 로파이"
+            },
+            {
+              "title": "Kevin MacLeod - Carefree",
+              "note": "생활 꿀팁 슬라이드의 가볍고 경쾌한 리듬감을 더하는 어쿠스틱"
+            },
+            {
+              "title": "Ikson - Paradise",
+              "note": "겨울 아침 집안 분위기에 어울리는 산뜻한 일렉 어쿠스틱"
+            },
+            {
+              "title": "Joakim Karud - Mellow Vibes",
+              "note": "차분한 설명형 콘텐츠 완독률을 높이는 칠 비트"
+            },
+            {
+              "title": "Chill Cafe - Warm Winter Home",
+              "note": "난방·보일러 소재와 잘 맞는 포근한 겨울 홈 무드"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
+                  "text": "12월 가스비 폭탄 맞기 전에 이것만 바꿔보세요 🥶\n\n출근할 때 '외출 모드' 누르는 분 많죠? 식은 집을 다시 데울 때 가스가 훨씬 더 들어서 오히려 손해일 때가 많더라고요 👀\n\n외출 땐 끄지 말고 평소보다 2~3도만 낮춰두고, 외풍 심한 집은 '온돌 모드'로 55~60도, 온수는 '고' 대신 '중'만 눌러도 한 달 난방비가 확 달라집니다 ✨\n\n까먹기 전에 저장해두고 가족·친구한테도 공유해주세요 ❤️"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "보일러 버튼 3개만 바꿔도 이번 달 가스비가 달라져요 🔥 (모델마다 버튼 이름은 조금씩 다를 수 있어요)\n도움 됐다면 저장 꾹 눌러두고 부모님·자취하는 친구한테도 공유해주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 5개)",
+                  "text": "난방비 반토막 내는 보일러 3초 설정법 🥶 외출 모드 금지 · 온돌 55~60도 · 온수 '중'!\n저장해두고 올겨울 가스비 아끼세요 🔥\n\n#난방비절약 #보일러설정 #겨울꿀팁 #생활꿀팁 #가스비"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "외출 모드 끄고 2~3도만 낮추는 게 핵심! 저장하고 가족에게도 공유해주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "12월 난방비 걱정되시죠? 보일러 조절기에서 딱 3가지만 바꿔보세요 🥶\n\n① 외출 모드 대신 평소보다 2~3도만 낮춰두기\n② 외풍 있는 집은 '온돌 모드' 55~60도 (물 온도 기준)\n③ 온수 조절은 '고' 대신 '중(약 45도)'\n\n집마다 보일러 모델에 따라 버튼 이름이 조금 다를 수 있으니 설명서도 함께 확인해 주세요. 저장해두고 부모님께도 알려드리면 좋아요!"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "난방비 반토막 내는 보일러 3초 설정법 🥶 외출 모드 금지, 온돌 55~60도, 온수 '중'!\n#난방비절약 #보일러설정 #겨울꿀팁 #가스비절약 #생활꿀팁"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티 본문",
+                  "text": "12월 가스비 폭탄 피하는 보일러 3초 설정법 🥶 외출 모드 대신 2~3도만 낮추기 · 온돌 55~60도 · 온수 '중'! 저장해두고 올겨울 난방비 아끼세요."
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "none",
+            "note": "DM 없는 본문 완결형 캐러셀 (무 DM)"
+          },
+          "drive_folder_url": "https://drive.google.com/drive/folders/1wJqKX7xd3ZN6Yi63hBJg3JINnZL6cIeE",
+          "folder_url": "https://drive.google.com/drive/folders/1wJqKX7xd3ZN6Yi63hBJg3JINnZL6cIeE",
+          "videos": [
+            {
+              "name": "EP141_G_12월난방비반토막보일러설정법_261216_01.jpg",
+              "filename": "EP141_G_12월난방비반토막보일러설정법_261216_01.jpg",
+              "directUrl": "./media/05_loden_EP141_G_12월난방비반토막보일러설정법_261216_01.jpg",
+              "sizeMB": 0.41
+            },
+            {
+              "name": "EP141_G_12월난방비반토막보일러설정법_261216_02.jpg",
+              "filename": "EP141_G_12월난방비반토막보일러설정법_261216_02.jpg",
+              "directUrl": "./media/05_loden_EP141_G_12월난방비반토막보일러설정법_261216_02.jpg",
+              "sizeMB": 0.46
+            },
+            {
+              "name": "EP141_G_12월난방비반토막보일러설정법_261216_03.jpg",
+              "filename": "EP141_G_12월난방비반토막보일러설정법_261216_03.jpg",
+              "directUrl": "./media/05_loden_EP141_G_12월난방비반토막보일러설정법_261216_03.jpg",
+              "sizeMB": 0.46
+            },
+            {
+              "name": "EP141_G_12월난방비반토막보일러설정법_261216_04.jpg",
+              "filename": "EP141_G_12월난방비반토막보일러설정법_261216_04.jpg",
+              "directUrl": "./media/05_loden_EP141_G_12월난방비반토막보일러설정법_261216_04.jpg",
+              "sizeMB": 0.46
+            },
+            {
+              "name": "EP141_G_12월난방비반토막보일러설정법_261216_05.jpg",
+              "filename": "EP141_G_12월난방비반토막보일러설정법_261216_05.jpg",
+              "directUrl": "./media/05_loden_EP141_G_12월난방비반토막보일러설정법_261216_05.jpg",
+              "sizeMB": 0.46
+            }
+          ]
+        },
+        {
           "episode_id": "EP139_G_밀가루0양배추참치전_261215",
           "episode_title": "밀가루 0g 고단백 양배추 참치전 레시피 + 저당 찍먹 소스",
           "updated_at": "2026-12-15",
@@ -6499,140 +6625,6 @@
             "product_number": 129,
             "product_name": "근성장 33% 치트키 독일산 보충제",
             "tolog_url": "https://tolog.kr/loden/129/"
-          },
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "EP128_G_발렌시아가맛아디다스운동화_261209",
-          "episode_title": "EP128_G_발렌시아가맛아디다스운동화_261209 (128번)",
-          "updated_at": "2026-12-09",
-          "schedule_note": "[2026-12-20(일)] 4:5 패션·신발 카드뉴스 4장 · 직행 링크: https://tolog.kr/loden/128/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "folder_url": "https://drive.google.com/drive/folders/1Nqj0TSc08gUrXz2EI-1EnCsLRcCvoznQ",
-          "videos": [
-            {
-              "name": "EP128_G_발렌시아가맛아디다스운동화_261209_01.jpg (1번 표지)",
-              "filename": "EP128_G_발렌시아가맛아디다스운동화_261209_01.jpg",
-              "sizeMB": 0.29,
-              "viewUrl": "https://drive.google.com/file/d/10uS8RizhNX3-SRXe38k0v-95AHn7gZ5y/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=10uS8RizhNX3-SRXe38k0v-95AHn7gZ5y&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP128_G_발렌시아가맛아디다스운동화_261209_01.jpg"
-            },
-            {
-              "name": "EP128_G_발렌시아가맛아디다스운동화_261209_02.jpg",
-              "filename": "EP128_G_발렌시아가맛아디다스운동화_261209_02.jpg",
-              "sizeMB": 0.36,
-              "viewUrl": "https://drive.google.com/file/d/1FKzphs4rWIJx28Ls4BVhcmS4aNzrb8po/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1FKzphs4rWIJx28Ls4BVhcmS4aNzrb8po&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP128_G_발렌시아가맛아디다스운동화_261209_02.jpg"
-            },
-            {
-              "name": "EP128_G_발렌시아가맛아디다스운동화_261209_03.jpg",
-              "filename": "EP128_G_발렌시아가맛아디다스운동화_261209_03.jpg",
-              "sizeMB": 0.3,
-              "viewUrl": "https://drive.google.com/file/d/1G2ZiiWwkuvK0fgRCVMVVipuPDJ7YQQCW/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1G2ZiiWwkuvK0fgRCVMVVipuPDJ7YQQCW&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP128_G_발렌시아가맛아디다스운동화_261209_03.jpg"
-            },
-            {
-              "name": "EP128_G_발렌시아가맛아디다스운동화_261209_04.jpg (CTA)",
-              "filename": "EP128_G_발렌시아가맛아디다스운동화_261209_04.jpg",
-              "sizeMB": 0.31,
-              "viewUrl": "https://drive.google.com/file/d/1xoxvBmqRJNw7BfUzjss-aEZ06dyqGVde/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1xoxvBmqRJNw7BfUzjss-aEZ06dyqGVde&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP128_G_발렌시아가맛아디다스운동화_261209_04.jpg"
-            }
-          ],
-          "music_picks": [
-            {
-              "title": "Kaytranada - 10% (Instrumental)",
-              "note": "올블랙 청키 스니커즈·스트릿 패션 카드뉴스에 힙한 무드를 더하는 하우스 그루브"
-            },
-            {
-              "title": "Fred again.. - Delilah (pull me out of this) [Instrumental]",
-              "note": "신발 디테일·착샷 스와이프 몰입감을 끌어올리는 트렌디 일렉트로닉 비트"
-            },
-            {
-              "title": "Frank Ocean - Nights (Instrumental)",
-              "note": "남성 패션·데일리 슈즈 피드에서 저장률이 높은 감각적인 얼터너티브 R&B"
-            },
-            {
-              "title": "Tyler, The Creator - EARFQUAKE (Instrumental)",
-              "note": "스트릿 룩·와이드팬츠 코디 캐러셀에 개성을 더하는 힙합 인스트루멘탈"
-            },
-            {
-              "title": "Disclosure - Latch (Instrumental)",
-              "note": "실물 깡패·품절 대란 훅에 세련된 에너지를 주는 UK 개러지 리듬"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Feed",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n평소 무난한 운동화만 신다 보면 코디가 밋밋해 보이고 비율도 애매할 때 많으시잖아요 😅\n\n이건 볼드한 청키 쉐입에 두툼한 아웃솔이라 신자마자 비율이 확 살아나는데, 올블랙 컬러라 와이드팬츠·데님·조거팬츠 어디에 툭 신어도 명품 감성 제대로 나는 거 있죠? ✨\n\n실물 퀄리티 때문에 품절 대란 중이라는데 궁금하신 분은 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "신고 나갔더니 친구가 명품 신발 샀냐고 물어봐서 속으로 웃참했습니다…😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "신자마자 비율 미쳤다는 발렌시아가맛 올블랙 아디다스 🖤\n청키 키높이 실물 깡패 ✨ 프로필 링크 128번!\n\n#아디다스운동화 #키높이운동화 #올블랙스니커즈 #남자신발추천 #데일리슈즈"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "최저가 정보는 프로필 링크 '128번'에서 바로 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "처음 보면 명품 스니커즈로 착각할 만큼 볼드하고 청키한 올블랙 아디다스 운동화 🖤✨\n\n두툼한 아웃솔로 자연스러운 키높이 비율을 살려주고, 발을 쫀쫀하게 잡아줘서 장시간 걸어도 편안합니다. 와이드팬츠, 데님, 조거팬츠 어디에나 찰떡인 데일리 슈즈!\n\n👇 최저가 구매 정보는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 발렌시아가맛 올블랙 키높이 아디다스 최저가 (128번)\n🔗 https://tolog.kr/loden/128/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "신자마자 비율 확 살아나는 발렌시아가맛 올블랙 키높이 아디다스 🖤 와이드팬츠·데님 어디든 찰떡인 실물 깡패!\n#아디다스운동화 #키높이스니커즈 #올블랙운동화 #데일리룩 #신발추천"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 커뮤니티/쇼츠 본문",
-                  "text": "신자마자 비율 미쳤다는 발렌시아가맛 올블랙 키높이 아디다스 🖤\n✨ 최저가 확인: https://tolog.kr/loden/128/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": 128,
-            "product_name": "발렌시아가맛 올블랙 키높이 아디다스",
-            "tolog_url": "https://tolog.kr/loden/128/"
           },
           "publish_status": "published"
         }
@@ -9922,217 +9914,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-15 21:40:07 KST",
-  "platform_missing": {
-    "updated_at": "2026-12-15 19:40",
-    "scanned_at": "2026-12-15T12:40:12.000Z",
-    "total_missing": 2,
-    "channels": [
-      {
-        "hub_ch_id": "01_realism",
-        "ct_key": "realism",
-        "name": "리얼리즘",
-        "avatar": "./avatars/realism.webp",
-        "color": "#1e3a8a",
-        "mono": "리",
-        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
-        "has_lf": true,
-        "youtube_sf": {
-          "id": "IeVLIr46c9E",
-          "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/IeVLIr46c9E/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=IeVLIr46c9E",
-          "is_scheduled": false,
-          "duration_sec": 57,
-          "hub_episode_id": "SF11_천광_레이저발진기",
-          "hub_episode_title": "SF11 (1M_09) — 한국이 '2,000원 레이저 무기' 심장 독자 개발하자, 미국·이스라엘이 경악한 진짜 이유ㄷㄷ",
-          "video_filename": "SF11_천광_레이저발진기.mp4"
-        },
-        "youtube_lf": {
-          "id": "x44hlWELUfQ",
-          "title": "“여러분, 저건 미사일 그 자체입니다” 韓 K9, 미국도 포기한 제트 ‘포탄’ 개발하자 비웃던 中 “이건 반칙” 말한 진짜 이유",
-          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
-          "is_scheduled": false,
-          "duration_sec": 995,
-          "hub_episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
-          "hub_episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
-          "video_filename": "SF14_LF04파생2_2분_K9중국SH15비교.mp4"
-        },
-        "scheduled_sf": [
-          "12/16",
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "realism:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg4tXstmYmC/",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
-            "scanned_date": "12/13"
-          },
-          {
-            "id": "facebook",
-            "key": "realism:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1142464165447693/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "realism:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
-            "scanned_date": "12/15"
-          }
-        ],
-        "missing_count": 2
-      },
-      {
-        "hub_ch_id": "06_beastmode",
-        "ct_key": "beastmode",
-        "name": "비스트모드",
-        "avatar": "./avatars/beastmode.webp",
-        "color": "#991b1b",
-        "mono": "BM",
-        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "NR7L5T3L1B8",
-          "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
-          "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
-          "date": "12/14",
-          "date_ymd": "2026-12-14",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
-          "is_scheduled": false,
-          "duration_sec": 55,
-          "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
-          "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
-          "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "beastmode:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "tiktok",
-            "key": "beastmode:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-            "scanned_date": "12/15"
-          }
-        ],
-        "missing_count": 0
-      },
-      {
-        "hub_ch_id": "02_kimdaehan",
-        "ct_key": "kimdaehan",
-        "name": "건축천재 김대한",
-        "avatar": "./avatars/kimdaehan.webp",
-        "color": "#0369a1",
-        "mono": "김",
-        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "FSc3a55U-M0",
-          "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
-          "thumb": "https://i.ytimg.com/vi/FSc3a55U-M0/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=FSc3a55U-M0",
-          "is_scheduled": false,
-          "duration_sec": 74,
-          "hub_episode_id": "20261211_12_시화호_조력발전소",
-          "hub_episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
-          "video_filename": "EP12_김대한_시화호_조력발전소.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/16",
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "kimdaehan:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "facebook",
-            "key": "kimdaehan:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1557356193112753/?s=fb_shorts_profile&stack_idx=0",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "kimdaehan:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
-            "scanned_date": "12/15"
-          }
-        ],
-        "missing_count": 0
-      }
-    ]
-  }
+  "ct_synced_at": "2026-12-15 21:40:07 KST"
 }
