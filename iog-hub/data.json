@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 03:00 (파타야)",
+  "updated_at": "2026-12-16 03:00 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4788,7 +4788,7 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
-          "episode_id": "EP144_G_카플맥세이프거치대_261215",
+          "episode_id": "EP144_G_풀알루미늄Qi2거치대_261216",
           "episode_title": "풀알루미늄 Qi2 맥세이프 거치대",
           "updated_at": "2026-12-16",
           "schedule_note": "[2027-01-09(토)] 9:16 낮 12:30 남성 61.5% 직격 차량용 문제해결템 · 직행 링크: https://tolog.kr/loden/142/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
@@ -4893,10 +4893,9 @@
               "sizeMB": 14.27,
               "viewUrl": "https://drive.google.com/file/d/1_2WLIeUmPJZG4vVP0Kh1MNndYkJnrtzN/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1_2WLIeUmPJZG4vVP0Kh1MNndYkJnrtzN&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP144_G_카플맥세이프거치대_261215.mp4"
+              "directUrl": "./media/05_loden_EP144_G_풀알루미늄Qi2거치대_261216.mp4"
             }
-          ],
-          "publish_status": "ready"
+          ]
         },
         {
           "episode_id": "EP145_G_TV화면연동LED백라이트_261216",
@@ -9862,221 +9861,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 05:00:13 KST",
-  "platform_missing": {
-    "updated_at": "2026-12-16 03:00",
-    "scanned_at": "2026-12-15T20:00:16.000Z",
-    "total_missing": 2,
-    "channels": [
-      {
-        "hub_ch_id": "01_realism",
-        "ct_key": "realism",
-        "name": "리얼리즘",
-        "avatar": "./avatars/realism.webp",
-        "color": "#1e3a8a",
-        "mono": "리",
-        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
-        "has_lf": true,
-        "youtube_sf": {
-          "id": "IeVLIr46c9E",
-          "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/IeVLIr46c9E/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=IeVLIr46c9E",
-          "is_scheduled": false,
-          "duration_sec": 57,
-          "hub_episode_id": "SF11_천광_레이저발진기",
-          "hub_episode_title": "SF11 (1M_09) — 한국이 '2,000원 레이저 무기' 심장 독자 개발하자, 미국·이스라엘이 경악한 진짜 이유ㄷㄷ",
-          "video_filename": "SF11_천광_레이저발진기.mp4"
-        },
-        "youtube_lf": {
-          "id": "x44hlWELUfQ",
-          "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
-          "is_scheduled": false,
-          "duration_sec": 995,
-          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
-        },
-        "scheduled_sf": [
-          "12/16",
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "realism:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg4tXstmYmC/",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
-            "scanned_date": "12/13"
-          },
-          {
-            "id": "facebook",
-            "key": "realism:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1142464165447693/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "realism:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 2
-      },
-      {
-        "hub_ch_id": "06_beastmode",
-        "ct_key": "beastmode",
-        "name": "비스트모드",
-        "avatar": "./avatars/beastmode.webp",
-        "color": "#991b1b",
-        "mono": "BM",
-        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "NR7L5T3L1B8",
-          "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
-          "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
-          "date": "12/14",
-          "date_ymd": "2026-12-14",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
-          "is_scheduled": false,
-          "duration_sec": 55,
-          "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
-          "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
-          "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/16",
-          "12/17",
-          "12/18"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "beastmode:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "tiktok",
-            "key": "beastmode:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 0
-      },
-      {
-        "hub_ch_id": "02_kimdaehan",
-        "ct_key": "kimdaehan",
-        "name": "건축천재 김대한",
-        "avatar": "./avatars/kimdaehan.webp",
-        "color": "#0369a1",
-        "mono": "김",
-        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "FSc3a55U-M0",
-          "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
-          "thumb": "https://i.ytimg.com/vi/FSc3a55U-M0/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=FSc3a55U-M0",
-          "is_scheduled": false,
-          "duration_sec": 74,
-          "hub_episode_id": "20261211_12_시화호_조력발전소",
-          "hub_episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
-          "video_filename": "EP12_김대한_시화호_조력발전소.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/16",
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "kimdaehan:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "facebook",
-            "key": "kimdaehan:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1557356193112753/?s=fb_shorts_profile&stack_idx=0",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "kimdaehan:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 0
-      }
-    ]
-  }
+  "ct_synced_at": "2026-12-16 05:00:13 KST"
 }
