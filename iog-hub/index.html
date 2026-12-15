@@ -3800,6 +3800,7 @@
       return false;
     }
     function buildDockTimeBar(ch, ep, isLong, dayYmd, curTime) {
+      if (ch && ch.id === '05_loden') return ''; // 로덴은 슬롯 시각이 고정(4편/일)라 예약 시각 칩 불필요
       const isUS = (ch.id === '04_why_engineers' || ch.id === '08_armor_cutaway');
       const sameDayLf = !isLong && hasSameDayLongform(ch, dayYmd);
       const presets = isUS
