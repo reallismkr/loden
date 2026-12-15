@@ -305,7 +305,7 @@
 
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.7`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.8`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {
