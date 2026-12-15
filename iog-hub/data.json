@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 19:39 (파타야)",
+  "updated_at": "2026-12-15 19:40 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -346,7 +346,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 453
+          "yt_views": 459
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -935,7 +935,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 453
+          "views": 459
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -962,7 +962,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 1873
+          "views": 1874
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1097,7 +1097,7 @@
           "published_at": "2026-11-27 13:19",
           "is_short": true,
           "track": "shorts",
-          "views": 3805
+          "views": 3807
         },
         {
           "video_id": "r-joABhUO0k",
@@ -2732,7 +2732,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 19:00",
           "yt_video_id": "vk6QNpErc0g",
-          "yt_views": 8327
+          "yt_views": 8334
         },
         {
           "schema_version": "1.0",
@@ -3078,7 +3078,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 4853
+          "yt_views": 4856
         },
         {
           "schema_version": "1.0",
@@ -3539,7 +3539,7 @@
           "publish_status": "published",
           "published_at": "2026-12-05 19:00",
           "yt_video_id": "JP4mfaoYLOU",
-          "yt_views": 1375
+          "yt_views": 1374
         },
         {
           "episode_id": "EP01_Horyuji_Shinbashira",
@@ -3673,7 +3673,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4853
+          "views": 4856
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3682,7 +3682,7 @@
           "published_at": "2026-12-12 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8327
+          "views": 8334
         },
         {
           "video_id": "G0mcPvSV6oc",
@@ -3718,7 +3718,7 @@
           "published_at": "2026-12-05 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1375
+          "views": 1374
         },
         {
           "video_id": "LMIH7Gw_9gs",
@@ -9922,10 +9922,10 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-15 21:39:33 KST",
+  "ct_synced_at": "2026-12-15 21:40:07 KST",
   "platform_missing": {
-    "updated_at": "2026-12-15 19:39",
-    "scanned_at": "2026-12-15T12:39:36.000Z",
+    "updated_at": "2026-12-15 19:40",
+    "scanned_at": "2026-12-15T12:40:08.000Z",
     "total_missing": 2,
     "channels": [
       {
