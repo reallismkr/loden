@@ -2106,10 +2106,24 @@
 
     // 로덴 Meta 페이지 asset_id (비우면 메타가 마지막 사용 페이지로 열림). 예: '1234567890&business_id=987654321'
     const LODEN_META_ASSET = '';
-    function openLodenMeta(kind) {
+    async function openLodenMeta(kind, epId, videoFilename) {
       const path = kind === 'post' ? 'composer' : 'reels_composer';
       const url = 'https://business.facebook.com/latest/' + path + (LODEN_META_ASSET ? ('?asset_id=' + LODEN_META_ASSET) : '');
-      window.open(url, '_blank', 'noopener');
+      const w = window.open('about:blank', '_blank'); // 팝업 차단 방지: 클릭 즉시 창 확보
+      try {
+        // 도우미(확장)가 이 에피소드를 인식하도록 브릿지에 초안만 장전 (브라우저는 열지 않음)
+        const res = await fetch(YMT_BRIDGE_URL + '/api/launch-upload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ channel_id: '05_loden', episode_id: epId, video_filename: videoFilename || '', platforms: ['meta_business'], draft_only: true })
+        });
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error || ('HTTP ' + res.status));
+        showToast('도우미에 ' + epId + ' 장전 완료');
+      } catch (e) {
+        showToast('⚠️ 도우미 장전 실패(브릿지 8899 확인): ' + e.message);
+      }
+      if (w) { w.location.href = url; } else { window.open(url, '_blank'); }
     }
 
     async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms, schedOverride) {
@@ -3609,7 +3623,7 @@
         const slotTxt = String(selectedSlot.time || '') + ' ' + String(effTime || '');
         const imgOnly = vidList.length > 0 && vidList.every(v => /\.(jpe?g|png|webp)$/i.test(String(v.filename || v.name || '')));
         const metaKind = /릴스/.test(slotTxt) ? 'reels' : (/캐러셀/.test(slotTxt) || imgOnly ? 'post' : 'reels');
-        actHtml += '<button class="btn-plat meta" style="padding:8px 12px;font-size:12.5px;" onclick="openLodenMeta(\'' + metaKind + '\')">' + ICON_META + (metaKind === 'reels' ? '메타 릴스' : '메타 게시물') + '</button>';
+        actHtml += '<button class="btn-plat meta" style="padding:8px 12px;font-size:12.5px;" onclick="openLodenMeta(\'' + metaKind + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(primaryVideoName) + '\')">' + ICON_META + (metaKind === 'reels' ? '메타 릴스' : '메타 게시물') + '</button>';
       }
       if (ch.dm_tools && ch.dm_tools.length) {
         const dmEng = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
