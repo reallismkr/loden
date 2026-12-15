@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-15 20:33 (파타야)",
+  "updated_at": "2026-12-15 20:54 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5045,7 +5045,7 @@
               "sizeMB": 0.46
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP139_G_밀가루0양배추참치전_261215",
@@ -9922,7 +9922,7 @@
   ],
   "ct_synced_at": "2026-12-15 22:33:40 KST",
   "platform_missing": {
-    "updated_at": "2026-12-15 20:33",
+    "updated_at": "2026-12-15 20:54",
     "scanned_at": "2026-12-15T13:33:45.000Z",
     "total_missing": 2,
     "channels": [
