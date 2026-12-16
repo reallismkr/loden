@@ -921,6 +921,8 @@
     let selectedSlot = null; // { mode: 'ep'|'ct'|'capcut', chId, epId, dayYmd, dayLabel, time, ctItem, rowLabel }
     let CAPCUT_DRAFTS = null;
     const SCHED_CHECK_KEY = 'iog_hub_sched_checks_v1';
+    const SKIPPED_EPS_KEY = 'iog_hub_skipped_eps_v1';
+    let LAST_SKIPPED_EP = null;
     const CAPCUT_PLAN_KEY = 'iog_hub_capcut_plans_v1';
     const SCHED_ROWS = [
       { key: '01_realism_shorts', id: '01_realism', track: 'shorts', label: '리얼리즘 · 쇼츠', time: '오후 5시 (파타야)' },
@@ -2418,6 +2420,7 @@
         const readyQueue = [];
 
         allEps.forEach(e => {
+          if (isEpSkipped(ch.id, e)) return;
           const st = e.publish_status || 'ready';
           let ymd = String(e.published_at || '').slice(0, 10);
           if ((st === 'scheduled' || st === 'published') && ymd.length !== 10) {
@@ -3497,6 +3500,62 @@
       }
     }
 
+    function loadSkippedEps() {
+      try { return JSON.parse(localStorage.getItem(SKIPPED_EPS_KEY) || '{}'); } catch { return {}; }
+    }
+    function saveSkippedEps(map) {
+      try { localStorage.setItem(SKIPPED_EPS_KEY, JSON.stringify(map)); } catch {}
+    }
+    function isEpSkipped(chId, ep) {
+      if (!ep) return false;
+      const key = chId + '::' + ep.episode_id;
+      const localMap = loadSkippedEps();
+      if (Object.prototype.hasOwnProperty.call(localMap, key)) {
+        return !!localMap[key];
+      }
+      return ep.publish_status === 'skipped';
+    }
+    async function toggleSkipEpisode(chId, epId, skipped, btn) {
+      const ch = (HUB && HUB.channels || []).find(c => c.id === chId);
+      const ep = ch && (ch.episodes || []).find(e => e.episode_id === epId);
+      const key = chId + '::' + epId;
+      const localMap = loadSkippedEps();
+      localMap[key] = !!skipped;
+      saveSkippedEps(localMap);
+      if (ep) {
+        ep.publish_status = skipped ? 'skipped' : 'ready';
+      }
+      if (skipped) {
+        LAST_SKIPPED_EP = { chId, epId, label: ep ? epShortLabel(ep) : epId };
+        if (selectedSlot && selectedSlot.chId === chId && selectedSlot.epId === epId) {
+          selectedSlot = null;
+        }
+        showToast('🚫 업로드 제외됨 — 상단에서 언제든 되돌릴 수 있습니다');
+      } else {
+        if (LAST_SKIPPED_EP && LAST_SKIPPED_EP.chId === chId && LAST_SKIPPED_EP.epId === epId) {
+          LAST_SKIPPED_EP = null;
+        }
+        showToast('↩ 복원 완료! 다시 업로드 표에 표시됩니다');
+      }
+      render();
+      if (!IS_MOBILE_UA) {
+        try {
+          await fetch(YMT_BRIDGE_URL + '/api/mark-skipped', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ channel_id: chId, episode_id: epId, skipped: !!skipped })
+          });
+        } catch (e) {}
+      }
+    }
+    function restoreSkippedFromSelect(val) {
+      if (!val || !val.includes('::')) return;
+      const idx = val.indexOf('::');
+      const chId = val.slice(0, idx);
+      const epId = val.slice(idx + 2);
+      toggleSkipEpisode(chId, epId, false, null);
+    }
+
     async function markEpisodePublished(chId, epId, btn) {
       if (IS_MOBILE_UA) {
         showToast('📱 발행완료 동기화는 PC에서 실행하세요');
@@ -3721,6 +3780,13 @@
       if (!isMobile && ch.id === '05_loden' && ep.publish_status !== 'published') {
         actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#ecfdf5;border-color:#86efac;color:#166534;" onclick="markEpisodePublished(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', this)">✅ 발행완료 처리</button>';
       }
+      if (ep.publish_status !== 'published' && ep.publish_status !== 'scheduled') {
+        if (isEpSkipped(ch.id, ep)) {
+          actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#eff6ff;border-color:#93c5fd;color:#1d4ed8;font-weight:700;" onclick="toggleSkipEpisode(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', false, this)">↩ 업로드 복원 (되돌리기)</button>';
+        } else {
+          actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;background:#fef2f2;border-color:#fca5a5;color:#b91c1c;font-weight:700;" onclick="toggleSkipEpisode(\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', true, this)">🚫 업로드 안 함</button>';
+        }
+      }
       actHtml += '</div>';
 
       // Feed / Story / TikTok upload checkboxes for DM channels (Realism / Loden)
@@ -3924,17 +3990,28 @@
         + '<div class="sched-kpi"><div class="k-lbl">완료 체크 · 캡컷 대기</div><div class="k-val">' + doneCount + '/' + fills.length + (capcutCount ? (' · 🎬' + capcutCount) : '') + '</div></div>'
         + '</div>';
 
-      // Build archive episode quick dropdown
+      // Build archive episode quick dropdown & skipped-restore dropdown
       let archOpts = '<option value="">📦 과거·전체 에피소드 불러오기...</option>';
+      const skippedEps = [];
       (HUB.channels || []).forEach(c => {
         if (!c.episodes || !c.episodes.length) return;
         archOpts += '<optgroup label="' + esc(c.name) + ' (' + c.episodes.length + ')">';
         c.episodes.forEach(e => {
-          const stIco = e.publish_status === 'published' ? '✅ ' : (e.publish_status === 'scheduled' ? '⏰ ' : '🚀 ');
+          const isSkip = isEpSkipped(c.id, e);
+          if (isSkip) skippedEps.push({ chId: c.id, chName: c.name, ep: e });
+          const stIco = isSkip ? '🚫 ' : (e.publish_status === 'published' ? '✅ ' : (e.publish_status === 'scheduled' ? '⏰ ' : '🚀 '));
           archOpts += '<option value="' + esc(c.id + '::' + e.episode_id) + '">' + esc(stIco + epShortLabel(e)) + '</option>';
         });
         archOpts += '</optgroup>';
       });
+      let skipRestoreHtml = '';
+      if (skippedEps.length > 0) {
+        let skipOpts = '<option value="">🚫 제외됨 (' + skippedEps.length + ') · 클릭해 복원...</option>';
+        skippedEps.forEach(item => {
+          skipOpts += '<option value="' + esc(item.chId + '::' + item.ep.episode_id) + '">↩ [' + esc(item.chName) + '] ' + esc(epShortLabel(item.ep)) + '</option>';
+        });
+        skipRestoreHtml = '<select class="archive-sel" style="border-color:#fca5a5;background:#fef2f2;color:#991b1b;font-weight:700;" onchange="restoreSkippedFromSelect(this.value); this.value=\'\';">' + skipOpts + '</select>';
+      }
 
       html += '<div class="sched-toolbar">'
         + '<div class="sched-filters">'
@@ -3947,9 +4024,19 @@
         + '<button id="promoWaitBadgeBtn" class="sched-fbtn" style="background:#f5f3ff;color:#6d28d9;border-color:#c4b5fd;font-weight:800;" onclick="setPage(5)">🚀 승격 대기 (' + (PROMO_CACHE.loaded ? PROMO_CACHE.items.filter(x => !(x.loden_promotion && x.loden_promotion.status === 'PROMOTED')).length : '…') + ')</button>'
         + '</div>'
         + '<div class="archive-bar">'
+        + skipRestoreHtml
         + '<select class="archive-sel" onchange="pickArchiveEp(this.value); this.value=\'\';">' + archOpts + '</select>'
         + '<button class="sched-fbtn" onclick="resetSchedChecks()">초기화</button>'
         + '</div></div>';
+
+      if (LAST_SKIPPED_EP) {
+        html += '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;margin-bottom:10px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;font-size:12.5px;font-weight:700;">'
+          + '<span>🚫 <strong>' + esc(LAST_SKIPPED_EP.label) + '</strong> 업로드 목록에서 제외되었습니다.</span>'
+          + '<div style="display:flex;gap:6px;flex-shrink:0;">'
+          + '<button class="sched-fbtn" style="background:#fff;border-color:#93c5fd;color:#1d4ed8;font-weight:800;" onclick="toggleSkipEpisode(\'' + escJs(LAST_SKIPPED_EP.chId) + '\', \'' + escJs(LAST_SKIPPED_EP.epId) + '\', false, this)">↩ 되돌리기</button>'
+          + '<button class="sched-fbtn" style="background:transparent;border-color:transparent;color:#991b1b;" onclick="LAST_SKIPPED_EP=null; render();">✕</button>'
+          + '</div></div>';
+      }
 
       // 7-Day Unified Table
       html += '<div class="sched-table-wrap"><table class="sched-table"><thead><tr><th class="sched-ch-cell">채널 / 발행 시각</th>';
