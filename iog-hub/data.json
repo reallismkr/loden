@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 22:54 (파타야)",
+  "updated_at": "2026-12-16 22:55 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10366,9 +10366,9 @@
   ],
   "ct_synced_at": "2026-12-17 00:54:38 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 22:54",
-    "scanned_at": "2026-12-16T15:54:42.000Z",
-    "total_missing": 3,
+    "updated_at": "2026-12-16 22:55",
+    "scanned_at": "2026-12-16T15:55:38.773Z",
+    "total_missing": 4,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -10542,23 +10542,23 @@
             "key": "kimdaehan:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
-            "status": "ok",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
-            "scanned_date": "12/14"
+            "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+            "scanned_date": "12/16"
           },
           {
             "id": "facebook",
             "key": "kimdaehan:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1557356193112753/?s=fb_shorts_profile&stack_idx=0",
+            "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
             "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호",
+            "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
             "scanned_date": ""
           },
           {
@@ -10574,7 +10574,7 @@
             "scanned_date": "12/16"
           }
         ],
-        "missing_count": 1
+        "missing_count": 2
       }
     ]
   }
