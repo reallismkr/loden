@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 09:43 (파타야)",
+  "updated_at": "2026-12-16 09:56 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7868,6 +7868,22 @@
       "capcut_queue": []
     },
     {
+      "id": "07_imsua",
+      "name": "임수아",
+      "handle": "@im.suaa_",
+      "avatar": "./avatars/imsua.webp",
+      "mono": "수",
+      "color": "#be185d",
+      "dm_tools": [
+        {
+          "name": "Zorcha",
+          "url": "https://zorcha.com/"
+        }
+      ],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
+      "episodes": []
+    },
+    {
       "id": "08_armor_cutaway",
       "name": "Armor Cutaway",
       "handle": "@ArmorCutaway",
@@ -9275,6 +9291,69 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/14yeN_3VZXtS9bQtl47Mj9KSrnlFSD2q2",
       "episodes": [
         {
+          "episode_id": "EP02_몸속3D_밤라면_수면6시간",
+          "episode_title": "EP02 — 60대 밤에 라면 먹고 바로 자면, 새벽 3시 위장·혈관에서 벌어지는 6시간 3D (롱폼)",
+          "track": "longform",
+          "is_short": false,
+          "updated_at": "2026-12-16",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-16(수)] EP02 2K 마스터 + 대표님 최종 썸네일 + 정식 한국어 SRT 자막 완비 · 파생 쇼츠 3편 관련 동영상 직결용 본편",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
+          "videos": [
+            {
+              "name": "EP02_몸속3D_밤라면_수면6시간.mp4 (2K 마스터)",
+              "filename": "EP02_몸속3D_밤라면_수면6시간.mp4",
+              "sizeMB": 1633.7,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Yj6R4J2j8_0Uk_vSwa5nqdAsEsVBKJSq&export=download&confirm=t"
+            },
+            {
+              "name": "EP02_몸속3D_밤라면_썸네일.png (최종 썸네일)",
+              "filename": "EP02_몸속3D_밤라면_썸네일.png",
+              "sizeMB": 1.67,
+              "directUrl": "./media/09_body3d_EP02_thumb.png",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1u_cxKh9j7D-OeQ9GVVw4msO452lyru5k&export=download&confirm=t"
+            },
+            {
+              "name": "EP02_Noyugi_v4_SEMANTIC.srt (유튜브 정식 한국어 자막)",
+              "filename": "EP02_Noyugi_v4_SEMANTIC.srt",
+              "sizeMB": 0.03,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1PYfGXqLjE5iKvODwwlKsDfmCb0Rsx8VX&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Longform",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 썸네일 직결형)",
+                  "text": "60대 밤에 라면 먹고 바로 자면 — 새벽 3시 위장과 혈관에서 벌어지는 충격 변화 3D"
+                },
+                {
+                  "label": "제목 2안 (호기심 반전형)",
+                  "text": "라면 먹고 바로 자면 아침에 얼굴만 붓는 게 아닙니다! 60대 몸속 6시간 3D 투시"
+                },
+                {
+                  "label": "제목 3안 (야간 혈압 강조형)",
+                  "text": "60대 야간 혈압 올리는 최악의 야식 습관 — 밤 라면 1그릇, 잠든 사이 혈관에서 생기는 일 3D"
+                },
+                {
+                  "label": "설명란 (의료 고지 + 챕터 타임스탬프 완비)",
+                  "text": "※ 본 영상은 일반 건강 정보이며, 개인의 건강 상태나 복용 중인 약에 따라 전문의 상담이 필요합니다.\n\n밤 10시 반, 출출해서 끓여 먹은 라면 한 그릇.\n“내일 아침에 얼굴만 조금 붓고 말겠지” 생각하고 바로 침대에 누우셨다면,\n잠든 사이 우리 몸속 4대 장기(위·혈관·췌장·콩팥)에서는 전혀 다른 일이 벌어지고 있습니다.\n\n식약처·WHO·대한소화기학회·순환기학회 기준을 바탕으로,\n60대 이후 밤에 라면을 먹고 바로 잠들었을 때 0분부터 아침 6시까지 몸속에서 일어나는 6시간의 연쇄 변화를 투명 3D 투시로 확인해 보세요.\n\n📌 영상 목차 (원하는 구간을 눌러 바로 보세요)\n00:00 밤 10시 반 라면 먹고 바로 누운 60대, 몸속 6시간 선공개\n01:04 [0~30분] 눕는 순간 위장 입구가 열리는 물리학 (하부식도괄약근 & 위산 역류)\n03:33 [1~2시간] 라면 나트륨 1,800mg 폭격과 '야간 혈압 논디퍼(Non-dipper)'\n06:44 [2~4시간] 새벽 1~3시 췌장·간 비상 & 새벽 야간뇨의 진짜 원인\n09:31 [4~6시간] 아침 붓기·모닝 서지 & 시니어 2대 함정 OX (면만 먹기 / 우유)\n12:06 [응급 방어 3단계] 밤에 라면을 먹었을 때 몸을 지키는 현실 처방 (왼쪽 눕기 3D)\n\n💡 가족·지인분들과 함께 보시면 좋습니다.\n야식 습관이 걱정되는 배우자나 부모님께 카카오톡으로 이 영상을 공유해 주세요!\n\n#몸속3D #시니어건강 #밤라면 #야간혈압 #역류성식도염 #혈관건강 #60대건강 #건강다큐"
+                },
+                {
+                  "label": "태그 (유튜브 스튜디오 복붙용)",
+                  "text": "몸속3D, 시니어건강, 60대건강, 밤라면, 라면먹고자면, 야간혈압, 논디퍼혈압, 모닝서지, 역류성식도염, 하부식도괄약근, 나트륨, 혈관건강, 고혈압, 야식, 왼쪽으로눕기, 좌측와위, 야간뇨, 혈당스파이크, 건강정보, 의학3D"
+                },
+                {
+                  "label": "고정댓글 (공감 유도 + EP01 연결)",
+                  "text": "밤에 출출할 때 라면 유혹 참기 정말 어렵죠 😅\n혹시 라면 드시고 자고 일어난 다음 날 아침, 목이 칼칼하거나 얼굴·손가락이 유독 부었던 경험 있으신가요? 댓글로 경험이나 나만의 야식 대처법을 나눠주세요!\n\n👉 다음 영상(EP03)에서는 '매일 계란 2알씩 30일 먹으면 60대 혈관과 뇌에 실제로 생기는 변화 3D'를 준비하고 있습니다. 구독과 알림 설정해 두시면 놓치지 않고 보실 수 있습니다!"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "episode_id": "EP01_몸속3D_공복커피_vs_물",
           "episode_title": "EP01 — 아침 공복 커피 vs 물 한 잔, 10분 뒤 위와 혈관에서 벌어지는 일 3D (롱폼)",
           "track": "longform",
@@ -9864,221 +9943,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 11:39:14 KST",
-  "platform_missing": {
-    "updated_at": "2026-12-16 09:43",
-    "scanned_at": "2026-12-16T02:43:26.407Z",
-    "total_missing": 0,
-    "channels": [
-      {
-        "hub_ch_id": "01_realism",
-        "ct_key": "realism",
-        "name": "리얼리즘",
-        "avatar": "./avatars/realism.webp",
-        "color": "#1e3a8a",
-        "mono": "리",
-        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
-        "has_lf": true,
-        "youtube_sf": {
-          "id": "IeVLIr46c9E",
-          "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/IeVLIr46c9E/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=IeVLIr46c9E",
-          "is_scheduled": false,
-          "duration_sec": 57,
-          "hub_episode_id": "SF11_천광_레이저발진기",
-          "hub_episode_title": "SF11 (1M_09) — 한국이 '2,000원 레이저 무기' 심장 독자 개발하자, 미국·이스라엘이 경악한 진짜 이유ㄷㄷ",
-          "video_filename": "SF11_천광_레이저발진기.mp4"
-        },
-        "youtube_lf": {
-          "id": "x44hlWELUfQ",
-          "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
-          "is_scheduled": false,
-          "duration_sec": 995,
-          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
-        },
-        "scheduled_sf": [
-          "12/16",
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "realism:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
-            "scanned_date": "12/16"
-          },
-          {
-            "id": "facebook",
-            "key": "realism:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "realism:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 0
-      },
-      {
-        "hub_ch_id": "06_beastmode",
-        "ct_key": "beastmode",
-        "name": "비스트모드",
-        "avatar": "./avatars/beastmode.webp",
-        "color": "#991b1b",
-        "mono": "BM",
-        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "NR7L5T3L1B8",
-          "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
-          "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
-          "date": "12/14",
-          "date_ymd": "2026-12-14",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
-          "is_scheduled": false,
-          "duration_sec": 55,
-          "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
-          "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
-          "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/16",
-          "12/17",
-          "12/18"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "beastmode:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "tiktok",
-            "key": "beastmode:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 0
-      },
-      {
-        "hub_ch_id": "02_kimdaehan",
-        "ct_key": "kimdaehan",
-        "name": "건축천재 김대한",
-        "avatar": "./avatars/kimdaehan.webp",
-        "color": "#0369a1",
-        "mono": "김",
-        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "FSc3a55U-M0",
-          "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
-          "thumb": "https://i.ytimg.com/vi/FSc3a55U-M0/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=FSc3a55U-M0",
-          "is_scheduled": false,
-          "duration_sec": 74,
-          "hub_episode_id": "20261211_12_시화호_조력발전소",
-          "hub_episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
-          "video_filename": "EP12_김대한_시화호_조력발전소.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/16",
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "kimdaehan:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "facebook",
-            "key": "kimdaehan:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1557356193112753/?s=fb_shorts_profile&stack_idx=0",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "kimdaehan:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 0
-      }
-    ]
-  }
+  "ct_synced_at": "2026-12-16 11:39:14 KST"
 }
