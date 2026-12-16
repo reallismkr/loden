@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 06:32 (파타야)",
+  "updated_at": "2026-12-17 06:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5340,7 +5340,7 @@
               "sha256_8": "475cafd2"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP147_G_130도고온스팀청소기_261216",
@@ -10674,7 +10674,7 @@
   ],
   "ct_synced_at": "2026-12-17 08:31:35 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 06:32",
+    "updated_at": "2026-12-17 06:41",
     "scanned_at": "2026-12-16T23:32:23.616Z",
     "total_missing": 10,
     "channels": [
