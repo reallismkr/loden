@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 09:39 (파타야)",
+  "updated_at": "2026-12-16 09:43 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9866,9 +9866,9 @@
   ],
   "ct_synced_at": "2026-12-16 11:39:14 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 09:39",
-    "scanned_at": "2026-12-16T02:39:31.000Z",
-    "total_missing": 2,
+    "updated_at": "2026-12-16 09:43",
+    "scanned_at": "2026-12-16T02:43:26.407Z",
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -9918,23 +9918,23 @@
             "key": "realism:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg4tXstmYmC/",
-            "status": "missing",
+            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
-            "scanned_date": "12/13"
+            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+            "scanned_date": "12/16"
           },
           {
             "id": "facebook",
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1142464165447693/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
+            "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 ",
+            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
             "scanned_date": ""
           },
           {
@@ -9950,7 +9950,7 @@
             "scanned_date": "12/16"
           }
         ],
-        "missing_count": 2
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
