@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 17:41 (파타야)",
+  "updated_at": "2026-12-16 17:48 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7862,6 +7862,22 @@
       "capcut_queue": []
     },
     {
+      "id": "07_imsua",
+      "name": "임수아",
+      "handle": "@im.suaa_",
+      "avatar": "./avatars/imsua.webp",
+      "mono": "수",
+      "color": "#be185d",
+      "dm_tools": [
+        {
+          "name": "Zorcha",
+          "url": "https://zorcha.com/"
+        }
+      ],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
+      "episodes": []
+    },
+    {
       "id": "08_armor_cutaway",
       "name": "Armor Cutaway",
       "handle": "@ArmorCutaway",
@@ -9274,17 +9290,17 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "scheduled",
-          "schedule_note": "[2026-12-19(토)] [EP02 본편 2일 차 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-22(화)] [EP02 본편 2일 차 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
               "name": "EP02_몸속3D_쇼츠03_야식후_왼쪽눕기.mp4",
               "filename": "EP02_몸속3D_쇼츠03_야식후_왼쪽눕기.mp4",
-              "sizeMB": 16.5,
+              "sizeMB": 14.49,
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1NkNdTXIhwjgrH2wMC6r9nDKAr6r0A7Ea&export=download&confirm=t",
-              "directUrl": "./media/09_body3d_EP02_몸속3D_쇼츠03_야식후_왼쪽눕기_22980b81.mp4",
-              "sha256_8": "22980b81"
+              "directUrl": "./media/09_body3d_EP02_몸속3D_쇼츠03_야식후_왼쪽눕기_1b599ecc.mp4",
+              "sha256_8": "1b599ecc"
             }
           ],
           "platforms": [
@@ -9310,10 +9326,7 @@
                 }
               ]
             }
-          ],
-          "published_at": "2026-12-16 20:00",
-          "yt_video_id": "jvHIsGb4kWc",
-          "yt_views": 0
+          ]
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠02_밤라면_야간혈압",
@@ -9321,16 +9334,17 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "scheduled",
-          "schedule_note": "[2026-12-18(금)] [EP02 본편 다음 날 오전 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-21(월)] [EP02 본편 다음 날 오전 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
               "name": "EP02_몸속3D_쇼츠02_밤라면_야간혈압.mp4",
               "filename": "EP02_몸속3D_쇼츠02_밤라면_야간혈압.mp4",
-              "sizeMB": 41.23,
+              "sizeMB": 28.49,
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1btbzxXRFtNt0A5Zsc6bHeHnzYJYMz-2w&export=download&confirm=t",
-              "sha256_8": "c948e31a"
+              "directUrl": "./media/09_body3d_EP02_몸속3D_쇼츠02_밤라면_야간혈압_4a8cd7d5.mp4",
+              "sha256_8": "4a8cd7d5"
             }
           ],
           "platforms": [
@@ -9356,10 +9370,7 @@
                 }
               ]
             }
-          ],
-          "published_at": "2026-12-17 19:00",
-          "yt_video_id": "-Rmk0cQ28YU",
-          "yt_views": 0
+          ]
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠01_라면후_위장역류",
@@ -9368,15 +9379,15 @@
           "is_short": true,
           "updated_at": "2026-12-16",
           "publish_status": "ready",
-          "schedule_note": "[2026-12-18(금)] [EP02 본편 발행 2시간 후 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "schedule_note": "[2026-12-20(일)] [EP02 본편 발행 2시간 후 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
               "name": "EP02_몸속3D_쇼츠01_라면후_위장역류.mp4",
               "filename": "EP02_몸속3D_쇼츠01_라면후_위장역류.mp4",
-              "sizeMB": 44.63,
+              "sizeMB": 33.45,
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1pFHn5wTBrJsEt8qCz2Xh4T6o_7GEoQFv&export=download&confirm=t",
-              "sha256_8": "7bb8d8e9"
+              "sha256_8": "c4642814"
             }
           ],
           "platforms": [
@@ -9402,19 +9413,7 @@
                 }
               ]
             }
-          ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          ]
         },
         {
           "episode_id": "EP02_몸속3D_밤라면_수면6시간",
@@ -10099,219 +10098,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 19:41:01 KST",
-  "platform_missing": {
-    "updated_at": "2026-12-16 17:41",
-    "scanned_at": "2026-12-16T02:43:26.407Z",
-    "total_missing": 4,
-    "channels": [
-      {
-        "hub_ch_id": "01_realism",
-        "ct_key": "realism",
-        "name": "리얼리즘",
-        "avatar": "./avatars/realism.webp",
-        "color": "#1e3a8a",
-        "mono": "리",
-        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
-        "has_lf": true,
-        "youtube_sf": {
-          "id": "l46HZIMt6k8",
-          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
-          "date": "12/16",
-          "date_ymd": "2026-12-16",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
-          "is_scheduled": false,
-          "duration_sec": 60,
-          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
-        },
-        "youtube_lf": {
-          "id": "x44hlWELUfQ",
-          "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
-          "is_scheduled": false,
-          "duration_sec": 995,
-          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
-        },
-        "scheduled_sf": [
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "realism:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
-            "scanned_date": "12/16"
-          },
-          {
-            "id": "facebook",
-            "key": "realism:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "realism:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 2
-      },
-      {
-        "hub_ch_id": "06_beastmode",
-        "ct_key": "beastmode",
-        "name": "비스트모드",
-        "avatar": "./avatars/beastmode.webp",
-        "color": "#991b1b",
-        "mono": "BM",
-        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "NR7L5T3L1B8",
-          "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
-          "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
-          "date": "12/14",
-          "date_ymd": "2026-12-14",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
-          "is_scheduled": false,
-          "duration_sec": 55,
-          "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
-          "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
-          "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/16",
-          "12/17",
-          "12/18"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "beastmode:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "tiktok",
-            "key": "beastmode:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 0
-      },
-      {
-        "hub_ch_id": "02_kimdaehan",
-        "ct_key": "kimdaehan",
-        "name": "건축천재 김대한",
-        "avatar": "./avatars/kimdaehan.webp",
-        "color": "#0369a1",
-        "mono": "김",
-        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "MutQ4DFixQw",
-          "title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패",
-          "thumb": "https://i.ytimg.com/vi/MutQ4DFixQw/maxresdefault.jpg",
-          "date": "12/16",
-          "date_ymd": "2026-12-16",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=MutQ4DFixQw",
-          "is_scheduled": false,
-          "duration_sec": 73,
-          "hub_episode_id": "20261211_13_평화의_댐",
-          "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
-          "video_filename": "EP13_김대한_평화의_댐.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "kimdaehan:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "facebook",
-            "key": "kimdaehan:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1557356193112753/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "kimdaehan:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 2
-      }
-    ]
-  }
+  "ct_synced_at": "2026-12-16 19:41:01 KST"
 }
