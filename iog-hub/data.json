@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 01:44 (파타야)",
+  "updated_at": "2026-12-17 02:21 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10389,9 +10389,9 @@
   ],
   "ct_synced_at": "2026-12-17 03:44:21 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 01:44",
-    "scanned_at": "2026-12-16T15:55:38.773Z",
-    "total_missing": 4,
+    "updated_at": "2026-12-17 02:21",
+    "scanned_at": "2026-12-16T19:21:03.000Z",
+    "total_missing": 7,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -10465,14 +10465,14 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
-            "scanned_date": "12/16"
+            "scanned_date": "12/13"
           }
         ],
-        "missing_count": 2
+        "missing_count": 3
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -10510,7 +10510,7 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
@@ -10522,14 +10522,14 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-            "scanned_date": "12/16"
+            "scanned_date": "12/14"
           }
         ],
-        "missing_count": 0
+        "missing_count": 2
       },
       {
         "hub_ch_id": "02_kimdaehan",

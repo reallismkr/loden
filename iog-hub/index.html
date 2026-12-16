@@ -2391,8 +2391,11 @@
       if (!ep) return false;
       if (ep.track === 'longform' || ep.is_short === false) return true;
       if (ep.track === 'shorts' || ep.is_short === true) return false;
-      const s = String(ep.episode_id || '') + ' ' + String(ep.episode_title || '');
-      return /(?:^|[\s_\[])LF\d+/i.test(s) || /롱폼/.test(s);
+      const eid = String(ep.episode_id || '').trim();
+      const title = String(ep.episode_title || '').trim();
+      // SF13_LF04파생1 / 2M_09 등 숏폼 접두어·파생 쇼츠는 무조건 쇼츠 처리
+      if (/^(?:SF|2M|SH)_?\d+/i.test(eid) || /파생/.test(eid) || /파생/.test(title)) return false;
+      return /^LF_?\d+/i.test(eid) || /^\[?LF_?\d+/i.test(title) || /롱폼/.test(title);
     }
 
     function buildScheduleMatrix() {
