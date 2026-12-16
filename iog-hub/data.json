@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 21:15 KST",
+  "updated_at": "2026-12-16 21:17 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -2647,7 +2647,7 @@
           "episode_id": "EP11_Kurobe_Dam_Wing_Arch",
           "episode_title": "EP11 — 쿠로베 댐 높이 186m · 두께 8.1m 돔형 아치 & 양끝 직각 윙댐(우잉그댐)",
           "updated_at": "2026-12-16",
-          "folder_url": "https://drive.google.com/drive/folders/10WB9EvcPF_f2oHK9RxQqLWfzu5RwpH7f",
+          "folder_url": "https://drive.google.com/drive/folders/1hGFePOKEAuJH9qztXsUBVNQ28b59IkOS",
           "schedule_note": "[2026-12-18(금)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 3.0초 (8.1m 3D 수치 + 붉은 수압 화살표 + 댐 수직 X-Ray 절개 단면 컷)",
           "thumbnail_guide": [
             {
@@ -2666,7 +2666,14 @@
               "reason": "북알프스 협곡과 186m 입체 수치, 관광 방류 무지개가 어우러진 쿠로베 댐 시그니처 항공 컷"
             }
           ],
-          "videos": [],
+          "videos": [
+            {
+              "name": "EP11_JP_Kurobe_Dam_720p.mp4",
+              "sizeMB": 65.79,
+              "viewUrl": "https://drive.google.com/file/d/1IPBuM-7OOGBQO2ZjhkF_hfPKBnwCnl60/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1IPBuM-7OOGBQO2ZjhkF_hfPKBnwCnl60&export=download&confirm=t"
+            }
+          ],
           "platforms": [
             {
               "id": "youtube",
