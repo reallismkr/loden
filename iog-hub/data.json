@@ -10662,8 +10662,8 @@
   "ct_synced_at": "2026-12-17 04:55:08 KST",
   "platform_missing": {
     "updated_at": "2026-12-17 02:55",
-    "scanned_at": "2026-12-16T19:55:08.000Z",
-    "total_missing": 12,
+    "scanned_at": "2026-12-16T19:55:11.000Z",
+    "total_missing": 14,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -10835,6 +10835,18 @@
             },
             "platforms": [
               {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
@@ -10859,7 +10871,7 @@
                 "scanned_date": "12/13"
               }
             ],
-            "missing_count": 2
+            "missing_count": 3
           },
           {
             "yt": {
@@ -10991,6 +11003,18 @@
             },
             "platforms": [
               {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
@@ -11091,6 +11115,18 @@
             },
             "platforms": [
               {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
@@ -11190,7 +11226,7 @@
             "scanned_ok": true,
             "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
             "scanned_date": "12/16",
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "id": "facebook",
@@ -11219,7 +11255,7 @@
             "missing_count": 2
           }
         ],
-        "missing_count": 5
+        "missing_count": 6
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -11323,6 +11359,18 @@
             },
             "platforms": [
               {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
                 "id": "facebook",
                 "key": "beastmode:facebook",
                 "name": "페북",
@@ -11347,7 +11395,7 @@
                 "scanned_date": "12/14"
               }
             ],
-            "missing_count": 2
+            "missing_count": 3
           },
           {
             "yt": {
@@ -11587,7 +11635,7 @@
             "scanned_ok": true,
             "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
             "scanned_date": "12/14",
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "id": "tiktok",
@@ -11603,7 +11651,7 @@
             "missing_count": 2
           }
         ],
-        "missing_count": 4
+        "missing_count": 5
       },
       {
         "hub_ch_id": "02_kimdaehan",
