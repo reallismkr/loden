@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 21:24 (파타야)",
+  "updated_at": "2026-12-16 21:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -385,7 +385,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "l46HZIMt6k8",
-          "yt_views": 1930
+          "yt_views": 2320
         },
         {
           "episode_id": "SF11_천광_레이저발진기",
@@ -477,7 +477,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 20528
+          "yt_views": 20713
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -574,7 +574,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 166420
+          "yt_views": 166775
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -661,7 +661,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 61490
+          "yt_views": 61788
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -758,7 +758,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 362037
+          "yt_views": 362135
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -1066,7 +1066,7 @@
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1930
+          "views": 2320
         },
         {
           "video_id": "IeVLIr46c9E",
@@ -1075,7 +1075,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 20528
+          "views": 20713
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1093,7 +1093,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 12684
+          "views": 12816
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1102,7 +1102,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 166420
+          "views": 166775
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1111,7 +1111,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 61490
+          "views": 61788
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1129,7 +1129,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 362037
+          "views": 362135
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1147,7 +1147,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 82388
+          "views": 82492
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1237,7 +1237,7 @@
           "published_at": "2026-11-27 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17433
+          "views": 17425
         },
         {
           "video_id": "Ma09syQ_gFo",
@@ -1246,7 +1246,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40194
+          "views": 40197
         },
         {
           "video_id": "yPy11CQUX9I",
@@ -1290,6 +1290,11 @@
           "draft_name": "LF05_KF21_장거리공대공미사일",
           "ep_num": 5,
           "track": "longform"
+        },
+        {
+          "draft_name": "SF15_KF21_링크K_전술통신망",
+          "ep_num": 15,
+          "track": "shorts"
         }
       ]
     },
@@ -1705,7 +1710,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 491
+          "yt_views": 816
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -1799,7 +1804,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 640
+          "yt_views": 744
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -2455,7 +2460,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 491
+          "views": 816
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -2473,7 +2478,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 640
+          "views": 744
         },
         {
           "video_id": "tTsnZShIugs",
@@ -2878,7 +2883,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "YK9yYRLwBYE",
-          "yt_views": 843
+          "yt_views": 923
         },
         {
           "schema_version": "1.0",
@@ -3108,7 +3113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 8538
+          "yt_views": 8683
         },
         {
           "schema_version": "1.0",
@@ -3339,7 +3344,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 5542
+          "yt_views": 5701
         },
         {
           "schema_version": "1.0",
@@ -3696,7 +3701,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 19:00",
           "yt_video_id": "xqAXMrgaNh0",
-          "yt_views": 1458
+          "yt_views": 1460
         },
         {
           "schema_version": "1.0",
@@ -3908,7 +3913,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 21:00",
           "yt_video_id": "LMIH7Gw_9gs",
-          "yt_views": 1461
+          "yt_views": 1464
         }
       ],
       "ct_schedule": [
@@ -3919,7 +3924,7 @@
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 843
+          "views": 923
         },
         {
           "video_id": "DB1JZA4epU4",
@@ -3937,7 +3942,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8538
+          "views": 8683
         },
         {
           "video_id": "2XuMathNBb4",
@@ -3946,7 +3951,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 5542
+          "views": 5701
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3973,7 +3978,7 @@
           "published_at": "2026-12-07 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1458
+          "views": 1460
         },
         {
           "video_id": "JP4mfaoYLOU",
@@ -3991,7 +3996,7 @@
           "published_at": "2026-12-03 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1461
+          "views": 1464
         }
       ],
       "capcut_queue": []
@@ -4190,7 +4195,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 08:00",
           "yt_video_id": "Uy7CrZeqc_I",
-          "yt_views": 986
+          "yt_views": 994
         },
         {
           "episode_id": "EP08_Windowless_Skyscraper",
@@ -4283,7 +4288,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 22:00",
           "yt_video_id": "3PgzSuSy-So",
-          "yt_views": 2589
+          "yt_views": 2591
         },
         {
           "episode_id": "EP07_Tunnel_Boring_Machine",
@@ -4470,7 +4475,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 08:00",
           "yt_video_id": "8kjOqqFpPAM",
-          "yt_views": 81
+          "yt_views": 96
         },
         {
           "episode_id": "EP05_Roman_vs_Modern_Concrete",
@@ -4955,7 +4960,7 @@
           "published_at": "2026-12-16 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 81
+          "views": 96
         },
         {
           "video_id": "Uy7CrZeqc_I",
@@ -4964,7 +4969,7 @@
           "published_at": "2026-12-15 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 986
+          "views": 994
         },
         {
           "video_id": "3PgzSuSy-So",
@@ -4973,7 +4978,7 @@
           "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2589
+          "views": 2591
         },
         {
           "video_id": "c_3d9Gs03pU",
@@ -7705,7 +7710,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 20:30",
           "yt_video_id": "xphxgILcOfk",
-          "yt_views": 1899
+          "yt_views": 1904
         },
         {
           "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
@@ -7989,7 +7994,7 @@
           "published_at": "2026-12-08 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1899
+          "views": 1904
         },
         {
           "video_id": "gzMtqvk8qRI",
@@ -8034,7 +8039,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1591
+          "views": 1593
         },
         {
           "video_id": "askhJ63vkOQ",
@@ -8511,7 +8516,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1033
+          "yt_views": 1065
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -9001,7 +9006,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 22:00",
           "yt_video_id": "EiR4cA6qF9Q",
-          "yt_views": 1229
+          "yt_views": 1230
         },
         {
           "episode_id": "EP04_The_Beast_Armored_Door",
@@ -9431,7 +9436,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1033
+          "views": 1065
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -9467,7 +9472,7 @@
           "published_at": "2026-12-12 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1229
+          "views": 1230
         },
         {
           "video_id": "akJ6yTDTibY",
@@ -9665,7 +9670,7 @@
           ],
           "published_at": "2026-12-16 19:46",
           "yt_video_id": "g20Ky8M5gAE",
-          "yt_views": 164
+          "yt_views": 357
         },
         {
           "episode_id": "EP02_몸속3D_밤라면_수면6시간",
@@ -9824,7 +9829,7 @@
           ],
           "published_at": "2026-12-14 19:30",
           "yt_video_id": "0kyl6357RoA",
-          "yt_views": 1215
+          "yt_views": 1216
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠03_아침찬물_혈관수축",
@@ -9855,7 +9860,7 @@
           ],
           "yt_video_id": "Lar34mpA-DY",
           "published_at": "2026-12-15 19:30",
-          "yt_views": 255
+          "yt_views": 256
         }
       ],
       "ct_schedule": [
@@ -9884,7 +9889,7 @@
           "published_at": "2026-12-16 19:46",
           "is_short": true,
           "track": "shorts",
-          "views": 164
+          "views": 357
         },
         {
           "video_id": "5z0mPkjS7yI",
@@ -9902,7 +9907,7 @@
           "published_at": "2026-12-15 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 255
+          "views": 256
         },
         {
           "video_id": "0kyl6357RoA",
@@ -9911,7 +9916,7 @@
           "published_at": "2026-12-14 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1215
+          "views": 1216
         },
         {
           "video_id": "EZVD_cbx8Qg",
@@ -10025,7 +10030,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "c90uym9ahSg",
-          "yt_views": 61
+          "yt_views": 66
         },
         {
           "episode_id": "EP01_SH02_포도불덩이",
@@ -10108,7 +10113,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "SAHNbDxVqw0",
-          "yt_views": 196
+          "yt_views": 206
         },
         {
           "episode_id": "EP01_SH01_은박지3초",
@@ -10326,7 +10331,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 196
+          "views": 206
         },
         {
           "video_id": "c90uym9ahSg",
@@ -10335,7 +10340,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 61
+          "views": 66
         },
         {
           "video_id": "lWSP5im1DK4",
@@ -10359,9 +10364,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 22:42:23 KST",
+  "ct_synced_at": "2026-12-16 23:42:46 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 21:24",
+    "updated_at": "2026-12-16 21:42",
     "scanned_at": "2026-12-16T02:43:26.407Z",
     "total_missing": 4,
     "channels": [
