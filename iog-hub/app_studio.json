@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13 03:12 (파타야)",
+  "updated_at": "2026-12-16 23:15 (파타야)",
   "apps": [
     {
       "id": "oneclip",
@@ -15,7 +15,7 @@
           "id": "uptime",
           "label": "서버·공홈 24h 생존 신호등",
           "state": "live",
-          "note": "공홈 OK(758ms) · 서버 OK(4673ms) · Supabase OK(1011ms)"
+          "note": "공홈 OK(760ms) · 서버 OK(4574ms) · Supabase OK(1227ms)"
         },
         {
           "id": "supabase",
@@ -49,15 +49,15 @@
         }
       ],
       "kpi": {
-        "total_installs": 1,
-        "installs_delta_7d": 1,
+        "total_installs": 3,
+        "installs_delta_7d": 2,
         "dau": 0,
-        "mau": 1,
+        "mau": 3,
         "mrr_krw": 0,
         "total_revenue_krw": 0,
         "pro_users": 0,
         "free_to_pro_rate": 0.0,
-        "open_inquiries": 0,
+        "open_inquiries": 1,
         "security_blocks_7d": 0,
         "uninstall_rate_7d": 0,
         "avg_rating": null
@@ -66,7 +66,7 @@
       "funnel": [
         {
           "step": "1. 무료 회원가입 (Google/이메일)",
-          "count": 1,
+          "count": 3,
           "rate": 100
         },
         {
@@ -166,11 +166,27 @@
           "count": 0
         }
       ],
-      "bugs": [],
+      "bugs": [
+        {
+          "message": "QA 테스트",
+          "where": "web",
+          "last_seen": "12-13 22:24",
+          "count": 1
+        }
+      ],
       "security_events": [],
-      "inquiries": [],
+      "inquiries": [
+        {
+          "category": "버그",
+          "subject": "QA 테스트",
+          "from": "익명 유저",
+          "date": "12-13 22:24",
+          "snippet": "테스트 메시지를 확인하였습니다. 원클립 스튜디오(OneClip Studio) 이용 중 다른 문의 사항이 있으시면 공식 웹사이…",
+          "status": "미답변"
+        }
+      ],
       "ai_briefing": {
-        "generated_at": "2026-12-13 03:13 (파타야)",
+        "generated_at": "2026-12-16 23:15 (파타야)",
         "well_done": [
           "v4.3.0 CWS 1차 심사 접수 완료 (fklggpomheobogokankecjmboeponoge · 코덱스 1~7차 PASS · 4개국어 20장 에셋)",
           "Google OAuth 프로덕션 + OneClip Studio 브랜딩 인증 접수 및 공홈 9개국어·SmartScreen SHA-256·인웹 문의·24h 생존신호등 연동 완료"
@@ -204,29 +220,29 @@
     {
       "id": "talktou",
       "name": "TalktoU",
-      "version": "v3.5.1 · PC v3.6.5",
-      "status": "1차 심사 검토 대기 중 (CWS)",
-      "status_tone": "amber",
-      "store_url": "https://tolog.kr/talktou/",
+      "version": "v3.5.3 · PC v3.6.7",
+      "status": "정식 출시 완료 (LIVE)",
+      "status_tone": "green",
+      "store_url": "https://chromewebstore.google.com/detail/talktou-%E2%80%94-live-native-web/jfblmndajchjoajlclkfodeojjhlangp",
       "support_email": "talktou@tolog.kr",
       "connectors": [
         {
           "id": "uptime",
           "label": "서버·공홈 24h 생존 신호등",
           "state": "live",
-          "note": "공홈 OK(534ms) · Worker OK(114ms)"
+          "note": "공홈 OK(686ms) · Worker OK(104ms)"
         },
         {
           "id": "d1_api",
           "label": "Cloudflare Workers · D1 실사용량",
           "state": "live",
-          "note": "talktou-db 실시간 집계 (30일 활성기기 0대 · 월 FUP 번역 0회 · TTS 0자)"
+          "note": "talktou-db 실시간 집계 (30일 활성기기 0대 · 월 FUP 번역 113회 · TTS 0자)"
         },
         {
           "id": "desktop_dl",
           "label": "Windows PC 앱(.exe) 다운로드",
           "state": "live",
-          "note": "GitHub Releases 누적 3회 (v3.6.5)"
+          "note": "GitHub Releases 누적 6회 (v3.6.7)"
         },
         {
           "id": "feedback_cs",
@@ -243,18 +259,18 @@
         {
           "id": "cws",
           "label": "Chrome Web Store 설치·리뷰",
-          "state": "pending",
-          "note": "jfblmndajchjoajlclkfodeojjhlangp 승인 후 수집"
+          "state": "live",
+          "note": "v3.5.3 정식 출시 완료 (jfblmndajchjoajlclkfodeojjhlangp)"
         },
         {
           "id": "telemetry",
           "label": "이탈 설문(setUninstallURL)",
-          "state": "planned",
-          "note": "v3.5.2 마이너 패치 시 1회 장착"
+          "state": "ready",
+          "note": "v3.5.4 업데이트 대기 (setUninstallURL · 6색 팔레트 선행 장착 완료)"
         }
       ],
       "kpi": {
-        "total_installs": 4,
+        "total_installs": 7,
         "installs_delta_7d": 1,
         "dau": 0,
         "mau": 1,
@@ -262,7 +278,7 @@
         "total_revenue_krw": 0,
         "pro_users": 0,
         "free_to_pro_rate": 0.0,
-        "open_inquiries": 0,
+        "open_inquiries": 2,
         "security_blocks_7d": 0,
         "uninstall_rate_7d": 0,
         "avg_rating": null
@@ -276,13 +292,13 @@
         },
         {
           "step": "2. 실시간 번역 호출 (IP 중복 제외)",
-          "count": 0,
-          "rate": 0
+          "count": 113,
+          "rate": 100
         },
         {
           "step": "3. AI 코치·요약·복습 호출",
           "count": 0,
-          "rate": 0
+          "rate": 0.0
         },
         {
           "step": "4. 유료 PRO 실결제 (VIP 1명 별도)",
@@ -310,14 +326,14 @@
           "success_rate": null,
           "attempts": 0,
           "fails": 0,
-          "note": "GitHub Releases 누적 3회 다운로드 (v3.6.5) · 방 연결 시 최근 10문장 번역"
+          "note": "GitHub Releases 누적 6회 다운로드 (v3.6.7) · 방 연결 시 최근 10문장 번역"
         }
       ],
       "top_features": [
         {
           "feature": "실시간 DM · 쇼핑몰 채팅 자동 번역",
-          "uses": 0,
-          "share": 0
+          "uses": 113,
+          "share": 100
         },
         {
           "feature": "AI 코치 · 비서 · 공부방 (5종 AI)",
@@ -330,7 +346,7 @@
           "share": 0
         },
         {
-          "feature": "공부방 암기 게임 주간 랭킹 (2026-W50)",
+          "feature": "공부방 암기 게임 주간 랭킹 (2026-W51)",
           "uses": 0,
           "share": 0
         }
@@ -357,17 +373,69 @@
           "count": 0
         }
       ],
-      "bugs": [],
+      "bugs": [
+        {
+          "message": "버튼이 두번씩 눌러요",
+          "where": "extension",
+          "last_seen": "12-14 04:10",
+          "count": 1
+        },
+        {
+          "message": "번역을 할때 너무 느려서 버벅거려요.",
+          "where": "extension",
+          "last_seen": "12-14 03:31",
+          "count": 1
+        },
+        {
+          "message": "ㅁㄴㅇㅁㄴㅇ",
+          "where": "extension",
+          "last_seen": "12-14 03:31",
+          "count": 1
+        }
+      ],
       "security_events": [],
-      "inquiries": [],
+      "inquiries": [
+        {
+          "category": "버그",
+          "subject": "버튼이 두번씩 눌러요",
+          "from": "re***@gmail.com",
+          "date": "12-14 04:10",
+          "snippet": "버튼이 두 번 눌리는 현상으로 불편을 드려 죄송합니다. 해당 문제에 대해 개발팀에서 확인 후 신속히 수정하도록 하겠습니다. …",
+          "status": "처리완료"
+        },
+        {
+          "category": "버그",
+          "subject": "번역을 할때 너무 느려서 버벅거려요.",
+          "from": "re***@gmail.com",
+          "date": "12-14 03:31",
+          "snippet": "번역 이용 시 속도가 느려 불편을 드려 죄송합니다. 네트워크 상태를 확인해주시고, 증상이 지속될 경우 상세 내용과 함께 공식…",
+          "status": "처리완료"
+        },
+        {
+          "category": "버그",
+          "subject": "ㅁㄴㅇㅁㄴㅇ",
+          "from": "re***@gmail.com",
+          "date": "12-14 03:31",
+          "snippet": "의미 없는 문자(ㅁㄴㅇㅁㄴㅇ)가 입력되어 정상적인 번역이나 동작이 수행되지 않았습니다. 이용 중 궁금하신 점이나 지속적인 문…",
+          "status": "미답변"
+        },
+        {
+          "category": "문의",
+          "subject": "QA 테스트 문의입니다",
+          "from": "익명 유저",
+          "date": "12-13 22:29",
+          "snippet": "안녕하세요, TalktoU 지원팀입니다. QA 테스트와 관련하여 궁금하신 점이 있으신 경우 공식 이메일(ta***@tolog…",
+          "status": "미답변"
+        }
+      ],
       "ai_briefing": {
-        "generated_at": "2026-12-13 03:13 (파타야)",
+        "generated_at": "2026-12-16 23:15 (파타야)",
         "well_done": [
-          "v3.5.1 CWS 1차 심사 접수 + API v3.6.4(AI CS 팩트 시트 고정) + 공홈 아이폰 390×844 모바일 반응형 전수 수정(commit b34e9f5) 완료",
-          "Polar.sh 실결제 웹훅 E2E + PC 앱 v3.6.5 GitHub Releases(누적 3회) + 24h 생존신호등·D1 실사용량 가동 중"
+          "v3.5.3 Chrome Web Store 정식 출시 완료(2026-12-16) + Polar.sh 정산 계좌·신분증·계정 승인(Account approved) 100% 개통",
+          "API v3.6.7(주간 랭킹 보상 자동 정산) + PC 앱 v3.6.7 GitHub Releases(누적 6회) + 24h 생존신호등·D1 실사용량 가동 중"
         ],
         "weak_points": [
-          "CWS 승인 후 CWS_REVIEW_URL · setUninstallURL 이탈 설문 반영 예정 (v3.5.2)",
+          "1번방 v3.5.4(6색 팔레트·미니바·setUninstallURL) 업데이트 제출 대기 중",
           "CLOUDFLARE_API_TOKEN 미등록으로 국가별 접속·WAF 차단 로그 대기 중"
         ],
         "user_favorites": [
@@ -376,12 +444,12 @@
         "next_actions": [
           {
             "priority": "P0",
-            "title": "CWS v3.5.1 심사 승인 확인 및 실사용 트래픽·Polar 웹훅 모니터링",
-            "owner": "TalktoU 총괄"
+            "title": "공홈 '검토 중' 문구 제거 · v3.5.3 LIVE 전환 및 2번방 v3.6.8 AI 접두사 패치",
+            "owner": "TalktoU 2·4번방"
           },
           {
             "priority": "P1",
-            "title": "승인 직후 v3.5.2 패치 (CWS_REVIEW_URL + setUninstallURL 이탈 설문 + talktou@tolog.kr)",
+            "title": "실사용 버그 수집 후 v3.5.4 업데이트 일괄 제출 (6색 팔레트·미니바·setUninstallURL)",
             "owner": "TalktoU 1번방"
           }
         ]
