@@ -2838,7 +2838,7 @@
     }
 
     function isPlatformEffectivelyOk(p, ytSfId) {
-      if (p.status === 'ok') return true;
+      if (p.status === 'ok' || p.status === 'scheduled') return true;
       if (!ytSfId) return false;
       const m = getPlatManualMap();
       return m[p.key + '::' + ytSfId] === true || m[p.key] === ytSfId;
@@ -3222,7 +3222,7 @@
                 + 'title="' + (isOk ? '누락으로 되돌리기' : '올림 완료로 체크') + '">✓</button>'
                 + '<span class="miss-tile-ico">' + ico + '</span>'
                 + '<span class="miss-tile-name">' + esc(p.name) + '</span>'
-                + '<span class="miss-tile-st">' + (isOk ? '✓ 올림' : '⚠️ 누락') + '</span>'
+                + '<span class="miss-tile-st">' + (p.status === 'scheduled' ? ('⏰ 예약' + (p.scanned_date ? ' ' + esc(p.scanned_date) : '')) : (isOk ? '✓ 올림' : '⚠️ 누락')) + '</span>'
                 + '<span class="miss-tile-cta">' + (isOk ? '재열기' : (yt.hub_episode_id ? '원클릭 넣기 →' : '업로드 창 열기 →')) + '</span>'
                 + '</div>';
             });
