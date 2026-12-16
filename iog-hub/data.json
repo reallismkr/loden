@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 20:42 (파타야)",
+  "updated_at": "2026-12-16 20:58 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -18,6 +18,124 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1eMLOGUwMSIUH0MTAZc6LZUeLm3AY5ewk",
       "episodes": [
+        {
+          "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
+          "episode_title": "SF12 (2분 커머스) — “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ × 4in1 차량용 점프스타터 무선 에어펌프",
+          "updated_at": "2026-12-16",
+          "folder_url": "https://drive.google.com/drive/folders/1YsNrsiLgFoZtBETGMs8IvkkUe1cbxE1x",
+          "schedule_note": "[추천: 2026-12-16(수) 20:00~21:00 KST (파타야 18:00~19:00) 또는 12-17(목) 20:00 KST] 독립 해군 이지스함 2분 커머스 (107.07초 · K9 소재 중복 0%) · 유튜브 [관련 동영상]에 LF04(K9 제트포탄 롱폼) 연결 + 제품 스티커: 4in1 차량용 점프스타터 무선 에어펌프(tolog.kr/realism/10)",
+          "videos": [
+            {
+              "name": "SF12_정조대왕함_점프스타터에어펌프(1).mp4",
+              "filename": "SF12_정조대왕함_점프스타터에어펌프(1).mp4",
+              "sizeMB": 132.81,
+              "viewUrl": "https://drive.google.com/file/d/1jHnH10V0UaU6iD82O9iKBggq-9U0_QEg/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1jHnH10V0UaU6iD82O9iKBggq-9U0_QEg&export=download&confirm=t"
+            },
+            {
+              "name": "🥇 1순위 썸네일 (5.5초 · 미사일 수직발사 화염 직격)",
+              "filename": "SF12_썸네일_1순위_05s_미사일수직발사화염.jpg",
+              "sizeMB": 0.13,
+              "viewUrl": "https://drive.google.com/file/d/10j3ZYTmMgBBnvA4sA1oanDnNnqM606o-/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=10j3ZYTmMgBBnvA4sA1oanDnNnqM606o-&export=download&confirm=t",
+              "directUrl": "./media/01_realism_SF12_thumb1.jpg"
+            },
+            {
+              "name": "🥈 2순위 썸네일 (13.5초 · 정조대왕함 풀샷 위압감)",
+              "filename": "SF12_썸네일_2순위_13s_정조대왕함풀샷.jpg",
+              "sizeMB": 0.18,
+              "viewUrl": "https://drive.google.com/file/d/1ozuAvWGUZ2DRq01nnhgfEq48beeyXjUt/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1ozuAvWGUZ2DRq01nnhgfEq48beeyXjUt&export=download&confirm=t",
+              "directUrl": "./media/01_realism_SF12_thumb2.jpg"
+            },
+            {
+              "name": "🥉 3순위 썸네일 (88.5초 · 정조대왕 청동 동상 3D CGI)",
+              "filename": "SF12_썸네일_3순위_88s_정조대왕동상3D.jpg",
+              "sizeMB": 0.17,
+              "viewUrl": "https://tolog.kr/iog-hub/media/01_realism_SF12_thumb3.jpg",
+              "downloadUrl": "https://tolog.kr/iog-hub/media/01_realism_SF12_thumb3.jpg",
+              "directUrl": "./media/01_realism_SF12_thumb3.jpg"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 상단 배너 100% 싱크 · 39자)",
+                  "note": "모바일 무잘림 40자 이내 · 배너 '화력 줄었네? 비웃더니 / 韓 이지스함 실체에 경악ㄷㄷ' 직결",
+                  "text": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
+                },
+                {
+                  "label": "제목 2안 (역주행 에버그린 공식 · 40자)",
+                  "note": "반값·초고속 건조 + 미국 해군 경악",
+                  "text": "한국이 반값에 괴물 이지스함을 뽑아내자, 미국 해군이 경악한 진짜 이유ㄷㄷ"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 2026-12-11 역주행 완전 공백 규칙)",
+                  "text": ""
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 절대 금지 · 2줄 공식)",
+                  "note": "주제×제품 유머 1줄 + 제품 스티커 안내",
+                  "text": "정조대왕함은 우주 요격까지 다 하는데, 내 차도 이거 하나면 겨울 방전·타이어 한 방에 끝이네요🔥\n화면 속 제품 스티커 누르시면 바로 확인하실 수 있어요👀"
+                },
+                {
+                  "label": "유튜브 태그 (2026-12-11 역주행 완전 공백 규칙)",
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (45~65세 팩트 요약 · 대가성 문구 제외)",
+                  "text": "한국 신형 이지스함 정조대왕함을 두고 “화력이 줄었네?”라며 비웃던 주변국들이 지금 발칵 뒤집혔습니다.\n\n✔️ 발사관 128발 → 88발 축소의 진짜 반전 — 잔잔한 칸을 줄이고 아파트 3층 높이(9.8m) 초대형 국산 발사관 24문을 박아 넣어 탑재 중량 185%·파괴력 2배 이상 폭증\n✔️ 바다 위에서 적 심장부를 때리는 국산 함대지 탄도미사일부터 대기권 밖 우주 요격까지 한 척에 모두 탑재\n✔️ 미국 해군이 진짜 기겁한 가격과 속도 — 미국 3조 원·6년+ vs 한국 반값도 안 되는 1조 3천억 원·3년 10개월 초고속 건조\n\n하늘에서 우주까지 다 되는 만능 전함 정조대왕함처럼, 영상 후반부 한겨울 방전 시동 3초 컷부터 타이어 에어펌프·보조배터리·비상등까지 한 방에 끝내는 4in1 차량용 점프스타터 무선 에어펌프 정보는 고정 댓글 링크에서 바로 확인해 보세요!"
+                },
+                {
+                  "label": "페이스북 고정 댓글 (확정 2줄 · 19자 대구 + 슬래시 제거)",
+                  "text": "바다는 정조대왕함, 내 차는 얘가👇\nhttps://tolog.kr/realism/10"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (첫 줄 '나도' 전면 배치 · 해시태그 0개)",
+                  "text": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요!\n\n“화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ\n\n세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다.\n심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠.\n\n실제 정조대왕처럼 하나면 다 되는 만능 전함!\n한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥"
+                },
+                {
+                  "label": "인스타그램 고정 댓글 (확정 2줄 템플릿 · 키워드 '나도' · 링크 금지)",
+                  "text": "정조대왕함은 우주까지 요격하는데 내 차도 이거 하나면 겨울 방전 끝이네요🔥\n\"나도\" 남겨주시면 3초내 DM발송!"
+                },
+                {
+                  "label": "Zorcha 자동 DM 문구 (확정 4줄 · 무스포 별칭)",
+                  "note": "Zorcha 키워드 '나도' 설정용",
+                  "text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 4in1 차량용 점프스타터 무선 에어펌프\n🔗 https://tolog.kr/realism/10"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (초단문 + 해시태그 딱 5개!)",
+                  "text": "화력 줄었다고 비웃더니 뚜껑 열자 미국 해군까지 기겁한 韓 정조대왕함 실체ㄷㄷ 반값에 3년 10개월 만에 뽑아낸 K-조선 클래스🔥\n\n#정조대왕함 #이지스함 #K방산 #밀리터리 #리얼리즘"
+                },
+                {
+                  "label": "틱톡 · 네이버 클립 고정 댓글 (외부 URL 금지)",
+                  "text": "권총 40발 빼고 대포 24문 박아 넣은 데다 가격까지 반값이라니 미국 조선소가 고개 숙일 만하네요ㄷㄷ"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
           "episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
@@ -7870,6 +7988,22 @@
       "capcut_queue": []
     },
     {
+      "id": "07_imsua",
+      "name": "임수아",
+      "handle": "@im.suaa_",
+      "avatar": "./avatars/imsua.webp",
+      "mono": "수",
+      "color": "#be185d",
+      "dm_tools": [
+        {
+          "name": "Zorcha",
+          "url": "https://zorcha.com/"
+        }
+      ],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
+      "episodes": []
+    },
+    {
       "id": "08_armor_cutaway",
       "name": "Armor Cutaway",
       "handle": "@ArmorCutaway",
@@ -10108,218 +10242,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 22:42:23 KST",
-  "platform_missing": {
-    "updated_at": "2026-12-16 20:42",
-    "scanned_at": "2026-12-16T02:43:26.407Z",
-    "total_missing": 4,
-    "channels": [
-      {
-        "hub_ch_id": "01_realism",
-        "ct_key": "realism",
-        "name": "리얼리즘",
-        "avatar": "./avatars/realism.webp",
-        "color": "#1e3a8a",
-        "mono": "리",
-        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
-        "has_lf": true,
-        "youtube_sf": {
-          "id": "l46HZIMt6k8",
-          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
-          "date": "12/16",
-          "date_ymd": "2026-12-16",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
-          "is_scheduled": false,
-          "duration_sec": 60,
-          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
-        },
-        "youtube_lf": {
-          "id": "x44hlWELUfQ",
-          "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
-          "is_scheduled": false,
-          "duration_sec": 995,
-          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
-        },
-        "scheduled_sf": [
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "realism:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
-            "scanned_date": "12/16"
-          },
-          {
-            "id": "facebook",
-            "key": "realism:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "realism:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 2
-      },
-      {
-        "hub_ch_id": "06_beastmode",
-        "ct_key": "beastmode",
-        "name": "비스트모드",
-        "avatar": "./avatars/beastmode.webp",
-        "color": "#991b1b",
-        "mono": "BM",
-        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "J30p6M9NE3A",
-          "title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts",
-          "thumb": "https://i.ytimg.com/vi/J30p6M9NE3A/maxresdefault.jpg",
-          "date": "12/16",
-          "date_ymd": "2026-12-16",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=J30p6M9NE3A",
-          "is_scheduled": false,
-          "duration_sec": 51,
-          "hub_episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
-          "hub_episode_title": "SF01(L) — A-10 앞바퀴가 오른쪽으로 삐딱하게 달린 진짜 이유 (50초)",
-          "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/17",
-          "12/18"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "beastmode:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "tiktok",
-            "key": "beastmode:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 0
-      },
-      {
-        "hub_ch_id": "02_kimdaehan",
-        "ct_key": "kimdaehan",
-        "name": "건축천재 김대한",
-        "avatar": "./avatars/kimdaehan.webp",
-        "color": "#0369a1",
-        "mono": "김",
-        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "MutQ4DFixQw",
-          "title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패",
-          "thumb": "https://i.ytimg.com/vi/MutQ4DFixQw/maxresdefault.jpg",
-          "date": "12/16",
-          "date_ymd": "2026-12-16",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=MutQ4DFixQw",
-          "is_scheduled": false,
-          "duration_sec": 73,
-          "hub_episode_id": "20261211_13_평화의_댐",
-          "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
-          "video_filename": "EP13_김대한_평화의_댐.mp4"
-        },
-        "youtube_lf": null,
-        "scheduled_sf": [
-          "12/17"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "kimdaehan:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reel/Dg7FR2elQ6C/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까 두바이 초호화 랜드마크 '아틀란티스 더 로열'을 완성한 한국 건설사의 미친 작전. 1️⃣ ",
-            "scanned_date": "12/14"
-          },
-          {
-            "id": "facebook",
-            "key": "kimdaehan:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/reel/1557356193112753/?s=fb_shorts_profile&stack_idx=0",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호",
-            "scanned_date": ""
-          },
-          {
-            "id": "tiktok",
-            "key": "kimdaehan:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
-            "status": "missing",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
-            "scanned_date": "12/16"
-          }
-        ],
-        "missing_count": 2
-      }
-    ]
-  }
+  "ct_synced_at": "2026-12-16 22:42:23 KST"
 }
