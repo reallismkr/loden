@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 09:56 KST",
+  "updated_at": "2026-12-16 09:59 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9290,6 +9290,136 @@
       "dm_tools": [],
       "drive_folder_url": "https://drive.google.com/drive/folders/14yeN_3VZXtS9bQtl47Mj9KSrnlFSD2q2",
       "episodes": [
+        {
+          "episode_id": "EP02_몸속3D_쇼츠03_야식후_왼쪽눕기",
+          "episode_title": "EP02 파생 쇼츠 03 — 야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 이유",
+          "track": "shorts",
+          "is_short": true,
+          "updated_at": "2026-12-16",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-19(토)] [EP02 본편 2일 차 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
+          "videos": [
+            {
+              "name": "EP02_몸속3D_쇼츠03_야식후_왼쪽눕기.mp4",
+              "filename": "EP02_몸속3D_쇼츠03_야식후_왼쪽눕기.mp4",
+              "sizeMB": 16.5,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1NkNdTXIhwjgrH2wMC6r9nDKAr6r0A7Ea&export=download&confirm=t",
+              "directUrl": "./media/09_body3d_EP02_몸속3D_쇼츠03_야식후_왼쪽눕기_22980b81.mp4",
+              "sha256_8": "22980b81"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 (관련 동영상 → EP02 본편 연결 필수)",
+                  "text": "야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 의학적 이유 3D #shorts"
+                },
+                {
+                  "label": "설명란",
+                  "text": "※ 일반 건강 정보이며 개인 상태에 따라 전문의 상담이 필요합니다.\n\n우리 위장은 몸의 왼쪽으로 볼록하게 치우쳐 있어, 오른쪽으로 누우면 식도 입구가 아래로 향해 위산이 역류하기 쉽고 왼쪽으로 누우면 위산 역류를 훨씬 줄일 수 있습니다.\n\n👉 야식 라면 응급 방어 3단계 풀버전은 아래 관련 영상에서 확인하세요!\n\n#몸속3D #왼쪽으로눕기 #좌측와위 #역류성식도염 #야식 #시니어건강"
+                },
+                {
+                  "label": "태그",
+                  "text": "몸속3D, 왼쪽으로눕기, 좌측와위, 역류성식도염, 야식, 위장건강, 시니어건강"
+                },
+                {
+                  "label": "고정댓글",
+                  "text": "가족이나 배우자분께도 꼭 알려주세요! 라면 먹고 몸을 지키는 나머지 2가지 응급 처방은 아래 관련 영상에서 바로 확인하실 수 있습니다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "EP02_몸속3D_쇼츠02_밤라면_야간혈압",
+          "episode_title": "EP02 파생 쇼츠 02 — 밤에 라면 먹고 자면 새벽 혈압 안 떨어지는 이유",
+          "track": "shorts",
+          "is_short": true,
+          "updated_at": "2026-12-16",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-18(금)] [EP02 본편 다음 날 오전 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
+          "videos": [
+            {
+              "name": "EP02_몸속3D_쇼츠02_밤라면_야간혈압.mp4",
+              "filename": "EP02_몸속3D_쇼츠02_밤라면_야간혈압.mp4",
+              "sizeMB": 41.23,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1btbzxXRFtNt0A5Zsc6bHeHnzYJYMz-2w&export=download&confirm=t",
+              "sha256_8": "c948e31a"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 (관련 동영상 → EP02 본편 연결 필수)",
+                  "text": "밤에 라면 먹고 자면 새벽 혈압이 안 떨어지는 진짜 이유 3D #shorts"
+                },
+                {
+                  "label": "설명란",
+                  "text": "※ 일반 건강 정보이며 개인 상태에 따라 전문의 상담이 필요합니다.\n\n라면 국물 속 나트륨이 혈관으로 대량 유입되면 삼투압으로 수분이 몰려 혈장량이 팽창하고, 밤새 떨어져야 할 혈압이 내려오지 않는 야간 혈압 논디퍼(Non-dipper) 현상이 나타납니다.\n\n👉 60대가 꼭 알아야 할 아침 모닝 서지 예방 3단계는 아래 관련 영상에서 확인하세요!\n\n#몸속3D #시니어건강 #야간혈압 #논디퍼혈압 #밤라면 #혈관건강"
+                },
+                {
+                  "label": "태그",
+                  "text": "몸속3D, 야간혈압, 논디퍼혈압, 밤라면, 나트륨, 고혈압, 혈관건강, 시니어건강"
+                },
+                {
+                  "label": "고정댓글",
+                  "text": "잠든 사이 혈압이 안 떨어지는 논디퍼 현상, 처음 들어보셨나요? 아래 관련 영상에서 6시간 혈관 변화와 예방법을 3D로 확인하세요!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "EP02_몸속3D_쇼츠01_라면후_위장역류",
+          "episode_title": "EP02 파생 쇼츠 01 — 라면 먹고 바로 누우면 20분 뒤 위장 충격 변화",
+          "track": "shorts",
+          "is_short": true,
+          "updated_at": "2026-12-16",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-17(목)] [EP02 본편 발행 2시간 후 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
+          "videos": [
+            {
+              "name": "EP02_몸속3D_쇼츠01_라면후_위장역류.mp4",
+              "filename": "EP02_몸속3D_쇼츠01_라면후_위장역류.mp4",
+              "sizeMB": 44.63,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1pFHn5wTBrJsEt8qCz2Xh4T6o_7GEoQFv&export=download&confirm=t",
+              "sha256_8": "7bb8d8e9"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 (관련 동영상 → EP02 본편 연결 필수)",
+                  "text": "라면 먹고 바로 누우면 20분 뒤 위장에서 벌어지는 일 3D #shorts"
+                },
+                {
+                  "label": "설명란",
+                  "text": "※ 일반 건강 정보이며 개인 상태에 따라 전문의 상담이 필요합니다.\n\n라면 먹고 바로 누우면 중력이 사라지고 지방 성분이 하부식도괄약근을 느슨하게 만들어, 20~30분 만에 위산과 라면 국물이 식도로 밀려 올라오기 시작합니다.\n\n👉 새벽 3시 혈관·혈압·야간뇨까지 이어지는 15분 풀버전 3D는 아래 관련 영상을 눌러 확인하세요!\n\n#몸속3D #시니어건강 #밤라면 #역류성식도염 #위산역류 #60대건강"
+                },
+                {
+                  "label": "태그",
+                  "text": "몸속3D, 라면먹고자면, 역류성식도염, 하부식도괄약근, 위산역류, 시니어건강, 60대건강"
+                },
+                {
+                  "label": "고정댓글",
+                  "text": "밤에 라면 먹고 바로 누웠다가 다음 날 목이 칼칼했던 적 있으신가요? 아래 관련 영상에서 15분 풀버전 3D와 응급 방어 3단계를 확인해 보세요!"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "EP02_몸속3D_밤라면_수면6시간",
           "episode_title": "EP02 — 60대 밤에 라면 먹고 바로 자면, 새벽 3시 위장·혈관에서 벌어지는 6시간 3D (롱폼)",
