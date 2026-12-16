@@ -2962,8 +2962,12 @@
 
     function launchMissingPlatform(btn, hubChId, hubEpId, videoFname, launchList, profileUrl) {
       if (!hubEpId) {
-        if (profileUrl) window.open(profileUrl, '_blank', 'noopener');
-        else showToast('매칭된 허브 에피소드가 없습니다');
+        const list = Array.isArray(launchList) ? launchList : [];
+        let targetUrl = profileUrl || '';
+        if (list.includes('tiktok')) targetUrl = 'https://www.tiktok.com/tiktokstudio/upload';
+        else if (list.includes('meta_business')) targetUrl = 'https://business.facebook.com/latest/composer';
+        if (targetUrl) window.open(targetUrl, '_blank', 'noopener');
+        showToast('📦 허브 미등록 영상 — 업로드 스튜디오를 직접 열었습니다');
         return;
       }
       // Also select in Action Dock so captions & thumbnails are ready right below
@@ -3151,7 +3155,7 @@
                 + '<span class="miss-tile-ico">' + ico + '</span>'
                 + '<span class="miss-tile-name">' + esc(p.name) + '</span>'
                 + '<span class="miss-tile-st">' + (isOk ? '✓ 올림' : '⚠️ 누락') + '</span>'
-                + '<span class="miss-tile-cta">' + (isOk ? '재열기' : '원클릭 넣기 →') + '</span>'
+                + '<span class="miss-tile-cta">' + (isOk ? '재열기' : (yt.hub_episode_id ? '원클릭 넣기 →' : '업로드 창 열기 →')) + '</span>'
                 + '</div>';
             });
             html += '</div>';
