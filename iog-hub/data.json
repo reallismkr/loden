@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 06:41 (파타야)",
+  "updated_at": "2026-12-17 06:44 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5200,7 +5200,8 @@
               "sha256_8": "3e1d50d2"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-17 18:30"
         },
         {
           "episode_id": "EP148_G_겨울차량공조기공식_261217",
@@ -10674,7 +10675,7 @@
   ],
   "ct_synced_at": "2026-12-17 08:31:35 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 06:41",
+    "updated_at": "2026-12-17 06:44",
     "scanned_at": "2026-12-16T23:32:23.616Z",
     "total_missing": 10,
     "channels": [
