@@ -9291,7 +9291,7 @@
           "is_short": true,
           "updated_at": "2026-12-16",
           "publish_status": "ready",
-          "schedule_note": "[2026-12-22(화)] [EP02 본편 2일 차 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "schedule_note": "[2026-12-18(금) 한국 저녁 7시 / 파타야 오후 5시 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -9326,7 +9326,19 @@
                 }
               ]
             }
-          ]
+          ],
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-18",
+            "date_label": "2026-12-18(금)",
+            "time_pattaya": "오후 5시 (파타야) · 한국 저녁 7시",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "금요일 밤 야식 직전 골든타임 #2",
+            "recommended_at": "한국 저녁 7시 (파타야 오후 5시)",
+            "reason": "금요일 저녁 야식 직전 시점 · 가족 카톡 공유 1티어 주제로 본편 3차 역주행 유도"
+          }
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠02_밤라면_야간혈압",
@@ -9335,7 +9347,7 @@
           "is_short": true,
           "updated_at": "2026-12-16",
           "publish_status": "ready",
-          "schedule_note": "[2026-12-21(월)] [EP02 본편 다음 날 오전 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "schedule_note": "[2026-12-17(목) 한국 저녁 7시 / 파타야 오후 5시 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -9370,7 +9382,19 @@
                 }
               ]
             }
-          ]
+          ],
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-17",
+            "date_label": "2026-12-17(목)",
+            "time_pattaya": "오후 5시 (파타야) · 한국 저녁 7시",
+            "rank": 1,
+            "emoji": "🔥",
+            "signal": "READY",
+            "headline": "EP02 본편+쇼츠01 익일 골든타임 #1",
+            "recommended_at": "한국 저녁 7시 (파타야 오후 5시)",
+            "reason": "본편+쇼츠01 발행 24시간 후 2차 유입 파동 (시니어 저녁 식사 후 시청 피크)"
+          }
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠01_라면후_위장역류",
@@ -9378,8 +9402,8 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "ready",
-          "schedule_note": "[2026-12-20(일)] [EP02 본편 발행 2시간 후 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "publish_status": "published",
+          "schedule_note": "[2026-12-16(수)] 게시 완료",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -9422,7 +9446,7 @@
           "is_short": false,
           "updated_at": "2026-12-16",
           "publish_status": "published",
-          "schedule_note": "[2026-12-16(수)] EP02 2K 마스터 + 대표님 최종 썸네일 + 정식 한국어 SRT 자막 완비 · 파생 쇼츠 3편 관련 동영상 직결용 본편",
+          "schedule_note": "[2026-12-16(수)] 게시 완료",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
