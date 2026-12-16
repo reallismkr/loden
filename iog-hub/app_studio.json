@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16 23:15 (파타야)",
+  "updated_at": "2026-12-17 05:43 (파타야)",
   "apps": [
     {
       "id": "oneclip",
@@ -15,7 +15,7 @@
           "id": "uptime",
           "label": "서버·공홈 24h 생존 신호등",
           "state": "live",
-          "note": "공홈 OK(760ms) · 서버 OK(4574ms) · Supabase OK(1227ms)"
+          "note": "공홈 OK(869ms) · 서버 OK(3623ms) · Supabase OK(1248ms)"
         },
         {
           "id": "supabase",
@@ -186,7 +186,7 @@
         }
       ],
       "ai_briefing": {
-        "generated_at": "2026-12-16 23:15 (파타야)",
+        "generated_at": "2026-12-17 05:43 (파타야)",
         "well_done": [
           "v4.3.0 CWS 1차 심사 접수 완료 (fklggpomheobogokankecjmboeponoge · 코덱스 1~7차 PASS · 4개국어 20장 에셋)",
           "Google OAuth 프로덕션 + OneClip Studio 브랜딩 인증 접수 및 공홈 9개국어·SmartScreen SHA-256·인웹 문의·24h 생존신호등 연동 완료"
@@ -230,19 +230,19 @@
           "id": "uptime",
           "label": "서버·공홈 24h 생존 신호등",
           "state": "live",
-          "note": "공홈 OK(686ms) · Worker OK(104ms)"
+          "note": "공홈 OK(1541ms) · Worker OK(83ms)"
         },
         {
           "id": "d1_api",
           "label": "Cloudflare Workers · D1 실사용량",
           "state": "live",
-          "note": "talktou-db 실시간 집계 (30일 활성기기 0대 · 월 FUP 번역 113회 · TTS 0자)"
+          "note": "talktou-db 실시간 집계 (30일 활성기기 1대 · 월 FUP 번역 170회 · TTS 686자)"
         },
         {
           "id": "desktop_dl",
           "label": "Windows PC 앱(.exe) 다운로드",
           "state": "live",
-          "note": "GitHub Releases 누적 6회 (v3.6.7)"
+          "note": "GitHub Releases 누적 7회 (v3.6.7)"
         },
         {
           "id": "feedback_cs",
@@ -270,9 +270,9 @@
         }
       ],
       "kpi": {
-        "total_installs": 7,
+        "total_installs": 8,
         "installs_delta_7d": 1,
-        "dau": 0,
+        "dau": 1,
         "mau": 1,
         "mrr_krw": 0,
         "total_revenue_krw": 0,
@@ -292,13 +292,13 @@
         },
         {
           "step": "2. 실시간 번역 호출 (IP 중복 제외)",
-          "count": 113,
+          "count": 172,
           "rate": 100
         },
         {
           "step": "3. AI 코치·요약·복습 호출",
-          "count": 0,
-          "rate": 0.0
+          "count": 1,
+          "rate": 0.6
         },
         {
           "step": "4. 유료 PRO 실결제 (VIP 1명 별도)",
@@ -326,29 +326,29 @@
           "success_rate": null,
           "attempts": 0,
           "fails": 0,
-          "note": "GitHub Releases 누적 6회 다운로드 (v3.6.7) · 방 연결 시 최근 10문장 번역"
+          "note": "GitHub Releases 누적 7회 다운로드 (v3.6.7) · 방 연결 시 최근 10문장 번역"
         }
       ],
       "top_features": [
         {
           "feature": "실시간 DM · 쇼핑몰 채팅 자동 번역",
-          "uses": 113,
-          "share": 100
+          "uses": 172,
+          "share": 99
         },
         {
           "feature": "AI 코치 · 비서 · 공부방 (5종 AI)",
-          "uses": 0,
-          "share": 0
+          "uses": 1,
+          "share": 1
         },
         {
-          "feature": "원어민 Neural AI 보이스 (월 FUP 0자)",
+          "feature": "원어민 Neural AI 보이스 (월 FUP 686자)",
           "uses": 0,
           "share": 0
         },
         {
           "feature": "공부방 암기 게임 주간 랭킹 (2026-W51)",
-          "uses": 0,
-          "share": 0
+          "uses": 1,
+          "share": 1
         }
       ],
       "churn_reasons": [
@@ -429,17 +429,17 @@
         }
       ],
       "ai_briefing": {
-        "generated_at": "2026-12-16 23:15 (파타야)",
+        "generated_at": "2026-12-17 05:43 (파타야)",
         "well_done": [
           "v3.5.3 Chrome Web Store 정식 출시 완료(2026-12-16) + Polar.sh 정산 계좌·신분증·계정 승인(Account approved) 100% 개통",
-          "API v3.6.7(주간 랭킹 보상 자동 정산) + PC 앱 v3.6.7 GitHub Releases(누적 6회) + 24h 생존신호등·D1 실사용량 가동 중"
+          "API v3.6.7(주간 랭킹 보상 자동 정산) + PC 앱 v3.6.7 GitHub Releases(누적 7회) + 24h 생존신호등·D1 실사용량 가동 중"
         ],
         "weak_points": [
           "1번방 v3.5.4(6색 팔레트·미니바·setUninstallURL) 업데이트 제출 대기 중",
           "CLOUDFLARE_API_TOKEN 미등록으로 국가별 접속·WAF 차단 로그 대기 중"
         ],
         "user_favorites": [
-          "Cloudflare D1 실사용 카운터 기반 번역·AI 코치·TTS·주간 게임 랭킹 실시간 자동 집계 중"
+          "공부방 주간 랭킹(2026-W51): 1명 참여 · 인기 언어 TH(1명)"
         ],
         "next_actions": [
           {
