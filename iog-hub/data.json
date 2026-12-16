@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 16:40 (파타야)",
+  "updated_at": "2026-12-16 17:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -251,10 +251,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "l46HZIMt6k8",
-          "yt_views": 0
+          "yt_views": 270
         },
         {
           "episode_id": "SF11_천광_레이저발진기",
@@ -346,7 +346,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 19250
+          "yt_views": 19504
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -443,7 +443,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 165023
+          "yt_views": 165381
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -530,7 +530,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 59999
+          "yt_views": 60339
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -627,7 +627,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 361797
+          "yt_views": 361838
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -720,7 +720,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 25544
+          "yt_views": 25580
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -929,13 +929,22 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "l46HZIMt6k8",
+          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-16 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 270
+        },
+        {
           "video_id": "IeVLIr46c9E",
           "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 19250
+          "views": 19504
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -947,22 +956,13 @@
           "views": 0
         },
         {
-          "video_id": "l46HZIMt6k8",
-          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
-          "status": "scheduled",
-          "published_at": "2026-12-16 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
-        },
-        {
           "video_id": "x44hlWELUfQ",
           "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
           "status": "published",
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 12048
+          "views": 12200
         },
         {
           "video_id": "UKw805NMnPo",
@@ -971,7 +971,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 165023
+          "views": 165381
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -980,7 +980,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 59999
+          "views": 60339
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -989,7 +989,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 25544
+          "views": 25580
         },
         {
           "video_id": "5rM53phEF6o",
@@ -998,7 +998,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 361797
+          "views": 361838
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1016,7 +1016,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 82165
+          "views": 82216
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1070,7 +1070,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 60131
+          "views": 60167
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -1088,7 +1088,7 @@
           "published_at": "2026-11-27 21:43",
           "is_short": true,
           "track": "shorts",
-          "views": 10404
+          "views": 10406
         },
         {
           "video_id": "LWeGBI3M25w",
@@ -1106,7 +1106,7 @@
           "published_at": "2026-11-27 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17423
+          "views": 17425
         },
         {
           "video_id": "Ma09syQ_gFo",
@@ -1115,7 +1115,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40191
+          "views": 40193
         },
         {
           "video_id": "yPy11CQUX9I",
@@ -1133,7 +1133,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2993
+          "views": 2994
         },
         {
           "video_id": "NhJMuV0subc",
@@ -1574,7 +1574,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 0
+          "yt_views": 30
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -2324,7 +2324,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 30
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -2423,7 +2423,7 @@
           "published_at": "2026-11-28 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4050
+          "views": 4051
         },
         {
           "video_id": "2h9yBkYlPIk",
@@ -2620,7 +2620,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "YK9yYRLwBYE",
           "yt_views": 0
@@ -2738,7 +2738,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 19:00",
           "yt_video_id": "vk6QNpErc0g",
-          "yt_views": 8017
+          "yt_views": 8022
         },
         {
           "schema_version": "1.0",
@@ -3084,7 +3084,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 5412
+          "yt_views": 5530
         },
         {
           "schema_version": "1.0",
@@ -3646,6 +3646,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "YK9yYRLwBYE",
+          "title": "すでに14m沈み続けている海上空港で、なぜ1.7kmの建物が全く傾かないのか",
+          "status": "published",
+          "published_at": "2026-12-16 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "DE9EC0I9RaA",
           "title": "エアコンも扇風機もないのに、真夏の京都で家に風を生んだ「2つの穴」の正体",
           "status": "scheduled",
@@ -3664,15 +3673,6 @@
           "views": 1302
         },
         {
-          "video_id": "YK9yYRLwBYE",
-          "title": "すでに14m沈み続けている海上空港で、なぜ1.7kmの建物が全く傾かないのか",
-          "status": "scheduled",
-          "published_at": "2026-12-16 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
-        },
-        {
           "video_id": "i5lIjzJ7ngc",
           "title": "海面下60mの泥の海底に、なぜ直径14mのトンネルが崩れず通っているのか",
           "status": "published",
@@ -3688,7 +3688,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 5412
+          "views": 5530
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -3697,7 +3697,7 @@
           "published_at": "2026-12-12 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8017
+          "views": 8022
         },
         {
           "video_id": "G0mcPvSV6oc",
@@ -3836,19 +3836,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-17",
-            "date_label": "2026-12-17(목)",
-            "time_pattaya": "오전 5시~오전 7시 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오전 5시~오전 7시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-17 08:00",
+          "yt_video_id": "5sQ7S15IRfY",
+          "yt_views": 0
         },
         {
           "episode_id": "EP09_Hoover_Dam_Cooling",
@@ -3941,7 +3932,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 08:00",
           "yt_video_id": "Uy7CrZeqc_I",
-          "yt_views": 890
+          "yt_views": 933
         },
         {
           "episode_id": "EP08_Windowless_Skyscraper",
@@ -4691,6 +4682,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "5sQ7S15IRfY",
+          "title": "Why This $100M New York Skyscraper Has 5 Completely Empty Floors",
+          "status": "scheduled",
+          "published_at": "2026-12-17 08:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "8kjOqqFpPAM",
           "title": "How the Burj Khalifa Confuses the Wind at 2,700 Feet",
           "status": "published",
@@ -4706,7 +4706,7 @@
           "published_at": "2026-12-15 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 890
+          "views": 933
         },
         {
           "video_id": "3PgzSuSy-So",
@@ -7157,7 +7157,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 4065
+          "yt_views": 4069
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -7694,7 +7694,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 4065
+          "views": 4069
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -7793,7 +7793,7 @@
           "published_at": "2026-06-18 14:15",
           "is_short": true,
           "track": "shorts",
-          "views": 586575
+          "views": 586579
         },
         {
           "video_id": "hx6Oz4qW1jc",
@@ -8154,7 +8154,7 @@
           "is_short": false,
           "published_at": "2026-12-14 08:00",
           "yt_video_id": "j5pRIJx62XQ",
-          "yt_views": 160
+          "yt_views": 170
         },
         {
           "episode_id": "EP10_Carrier_Full_Throttle_Mk7",
@@ -8252,7 +8252,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 823
+          "yt_views": 899
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -8840,7 +8840,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 22:00",
           "yt_video_id": "X5M-omJLlfI",
-          "yt_views": 1282
+          "yt_views": 1283
         },
         {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
@@ -9036,7 +9036,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 22:00",
           "yt_video_id": "QSd01vDARSw",
-          "yt_views": 1299
+          "yt_views": 1300
         },
         {
           "episode_id": "EP01_Submarine_Propeller",
@@ -9172,7 +9172,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 823
+          "views": 899
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -9190,7 +9190,7 @@
           "published_at": "2026-12-14 08:00",
           "is_short": false,
           "track": "longform",
-          "views": 160
+          "views": 170
         },
         {
           "video_id": "MGFnPwpHYUY",
@@ -9226,7 +9226,7 @@
           "published_at": "2026-12-10 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1282
+          "views": 1283
         },
         {
           "video_id": "Iise1vyA9WE",
@@ -9244,7 +9244,7 @@
           "published_at": "2026-12-06 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1299
+          "views": 1300
         },
         {
           "video_id": "qehwO3RUmC8",
@@ -9274,7 +9274,7 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "schedule_note": "[2026-12-19(토)] [EP02 본편 2일 차 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
@@ -9311,18 +9311,9 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-19",
-            "date_label": "2026-12-19(토)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 4,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #4",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-16 20:00",
+          "yt_video_id": "jvHIsGb4kWc",
+          "yt_views": 0
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠02_밤라면_야간혈압",
@@ -9330,7 +9321,7 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "schedule_note": "[2026-12-18(금)] [EP02 본편 다음 날 오전 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
@@ -9366,18 +9357,9 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 3,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-17 19:00",
+          "yt_video_id": "-Rmk0cQ28YU",
+          "yt_views": 0
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠01_라면후_위장역류",
@@ -9386,7 +9368,7 @@
           "is_short": true,
           "updated_at": "2026-12-16",
           "publish_status": "ready",
-          "schedule_note": "[2026-12-17(목)] [EP02 본편 발행 2시간 후 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "schedule_note": "[2026-12-18(금)] [EP02 본편 발행 2시간 후 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -9423,13 +9405,13 @@
           ],
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-17",
-            "date_label": "2026-12-17(목)",
+            "date": "2026-12-18",
+            "date_label": "2026-12-18(금)",
             "time_pattaya": "오후 5시 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 5시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -9440,7 +9422,7 @@
           "track": "longform",
           "is_short": false,
           "updated_at": "2026-12-16",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2026-12-16(수)] EP02 2K 마스터 + 대표님 최종 썸네일 + 정식 한국어 SRT 자막 완비 · 파생 쇼츠 3편 관련 동영상 직결용 본편",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
@@ -9496,18 +9478,9 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-16",
-            "date_label": "2026-12-16(수)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-16 19:19",
+          "yt_video_id": "5z0mPkjS7yI",
+          "yt_views": 0
         },
         {
           "episode_id": "EP01_몸속3D_공복커피_vs_물",
@@ -9600,7 +9573,7 @@
           ],
           "published_at": "2026-12-14 19:30",
           "yt_video_id": "0kyl6357RoA",
-          "yt_views": 1180
+          "yt_views": 1215
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠03_아침찬물_혈관수축",
@@ -9631,10 +9604,37 @@
           ],
           "yt_video_id": "Lar34mpA-DY",
           "published_at": "2026-12-15 19:30",
-          "yt_views": 249
+          "yt_views": 253
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "5z0mPkjS7yI",
+          "title": "60대 밤에 라면 먹고 바로 자면 — 새벽 3시 위장과 혈관에서 벌어지는 충격 변화 3D",
+          "status": "published",
+          "published_at": "2026-12-16 19:19",
+          "is_short": false,
+          "track": "longform",
+          "views": 0
+        },
+        {
+          "video_id": "-Rmk0cQ28YU",
+          "title": "밤에 라면 먹고 자면 새벽 혈압이 안 떨어지는 진짜 이유 3D #shorts",
+          "status": "scheduled",
+          "published_at": "2026-12-17 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
+          "video_id": "jvHIsGb4kWc",
+          "title": "야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 의학적 이유 3D #shorts",
+          "status": "scheduled",
+          "published_at": "2026-12-16 20:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
         {
           "video_id": "Lar34mpA-DY",
           "title": "아침에 '찬물' 벌컥벌컥 마시면 60대 혈관에 생기는 일 3D #shorts",
@@ -9642,7 +9642,7 @@
           "published_at": "2026-12-15 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 249
+          "views": 253
         },
         {
           "video_id": "0kyl6357RoA",
@@ -9651,7 +9651,7 @@
           "published_at": "2026-12-14 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1180
+          "views": 1215
         },
         {
           "video_id": "EZVD_cbx8Qg",
@@ -9765,7 +9765,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "c90uym9ahSg",
-          "yt_views": 57
+          "yt_views": 61
         },
         {
           "episode_id": "EP01_SH02_포도불덩이",
@@ -10075,7 +10075,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 57
+          "views": 61
         },
         {
           "video_id": "lWSP5im1DK4",
@@ -10099,11 +10099,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 18:40:37 KST",
+  "ct_synced_at": "2026-12-16 19:41:01 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 16:40",
+    "updated_at": "2026-12-16 17:41",
     "scanned_at": "2026-12-16T02:43:26.407Z",
-    "total_missing": 2,
+    "total_missing": 4,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -10115,18 +10115,18 @@
         "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
         "has_lf": true,
         "youtube_sf": {
-          "id": "IeVLIr46c9E",
-          "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/IeVLIr46c9E/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=IeVLIr46c9E",
+          "id": "l46HZIMt6k8",
+          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
+          "date": "12/16",
+          "date_ymd": "2026-12-16",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
           "is_scheduled": false,
-          "duration_sec": 57,
-          "hub_episode_id": "SF11_천광_레이저발진기",
-          "hub_episode_title": "SF11 (1M_09) — 한국이 '2,000원 레이저 무기' 심장 독자 개발하자, 미국·이스라엘이 경악한 진짜 이유ㄷㄷ",
-          "video_filename": "SF11_천광_레이저발진기.mp4"
+          "duration_sec": 60,
+          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
+          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
+          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
         },
         "youtube_lf": {
           "id": "x44hlWELUfQ",
@@ -10143,7 +10143,6 @@
           "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
         },
         "scheduled_sf": [
-          "12/16",
           "12/17"
         ],
         "scheduled_lf": [],
@@ -10154,7 +10153,7 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
@@ -10166,7 +10165,7 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
@@ -10185,7 +10184,7 @@
             "scanned_date": "12/16"
           }
         ],
-        "missing_count": 0
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
