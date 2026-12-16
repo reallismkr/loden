@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-16 09:37 (파타야)",
+  "updated_at": "2026-12-16 09:39 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1016,7 +1016,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 81636
+          "views": 81639
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1088,7 +1088,7 @@
           "published_at": "2026-11-27 21:43",
           "is_short": true,
           "track": "shorts",
-          "views": 10398
+          "views": 10403
         },
         {
           "video_id": "LWeGBI3M25w",
@@ -1133,7 +1133,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2991
+          "views": 2993
         },
         {
           "video_id": "NhJMuV0subc",
@@ -1668,7 +1668,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 390
+          "yt_views": 397
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -2342,7 +2342,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 390
+          "views": 397
         },
         {
           "video_id": "tTsnZShIugs",
@@ -2738,7 +2738,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 19:00",
           "yt_video_id": "vk6QNpErc0g",
-          "yt_views": 8348
+          "yt_views": 8016
         },
         {
           "schema_version": "1.0",
@@ -3697,7 +3697,7 @@
           "published_at": "2026-12-12 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8348
+          "views": 8016
         },
         {
           "video_id": "G0mcPvSV6oc",
@@ -7163,7 +7163,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 4040
+          "yt_views": 4054
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -7700,7 +7700,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 4040
+          "views": 4054
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -7799,7 +7799,7 @@
           "published_at": "2026-06-18 14:15",
           "is_short": true,
           "track": "shorts",
-          "views": 586572
+          "views": 586575
         },
         {
           "video_id": "hx6Oz4qW1jc",
@@ -8356,7 +8356,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 08:00",
           "yt_video_id": "T5gS3mURtSk",
-          "yt_views": 168
+          "yt_views": 174
         },
         {
           "episode_id": "EP05_Canopy_Explosive_Cord_MDC",
@@ -9151,7 +9151,7 @@
           "published_at": "2026-12-16 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 168
+          "views": 174
         },
         {
           "video_id": "6SchU1Wb9fQ",
@@ -9396,7 +9396,7 @@
           ],
           "yt_video_id": "Lar34mpA-DY",
           "published_at": "2026-12-15 19:30",
-          "yt_views": 193
+          "yt_views": 238
         }
       ],
       "ct_schedule": [
@@ -9407,7 +9407,7 @@
           "published_at": "2026-12-15 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 193
+          "views": 238
         },
         {
           "video_id": "0kyl6357RoA",
@@ -9530,7 +9530,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "c90uym9ahSg",
-          "yt_views": 45
+          "yt_views": 49
         },
         {
           "episode_id": "EP01_SH02_포도불덩이",
@@ -9831,7 +9831,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 45
+          "views": 49
         },
         {
           "video_id": "lWSP5im1DK4",
@@ -9864,10 +9864,10 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-16 11:37:57 KST",
+  "ct_synced_at": "2026-12-16 11:39:14 KST",
   "platform_missing": {
-    "updated_at": "2026-12-16 09:37",
-    "scanned_at": "2026-12-16T02:13:56.000Z",
+    "updated_at": "2026-12-16 09:39",
+    "scanned_at": "2026-12-16T02:39:14.000Z",
     "total_missing": 2,
     "channels": [
       {
