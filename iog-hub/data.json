@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 02:44 (파타야)",
+  "updated_at": "2026-12-17 02:50 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10661,9 +10661,9 @@
   ],
   "ct_synced_at": "2026-12-17 04:44:45 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 02:44",
-    "scanned_at": "2026-12-16T19:39:07.491Z",
-    "total_missing": 11,
+    "updated_at": "2026-12-17 02:50",
+    "scanned_at": "2026-12-16T19:50:24.000Z",
+    "total_missing": 12,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11339,15 +11339,15 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718326323956944180",
-                "status": "ok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10",
-                "scanned_date": "12/12"
+                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+                "scanned_date": "12/14"
               }
             ],
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "yt": {
@@ -11600,10 +11600,10 @@
             "scanned_ok": true,
             "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
             "scanned_date": "12/14",
-            "missing_count": 1
+            "missing_count": 2
           }
         ],
-        "missing_count": 3
+        "missing_count": 4
       },
       {
         "hub_ch_id": "02_kimdaehan",
