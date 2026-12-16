@@ -2130,7 +2130,7 @@
       if (w) { w.location.href = url; } else { window.open(url, '_blank'); }
     }
 
-    async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms, schedOverride) {
+    async function launchMultiUpload(btn, chId, epId, videoFilename, onlyPlatforms, schedOverride, extraPayload) {
       if (IS_MOBILE_UA) {
         showToast('📱 PC 전용 기능입니다 (집 PC에서 실행하세요)');
         return;
@@ -2150,6 +2150,9 @@
         }
         if (schedOverride) {
           payload.schedule_override = schedOverride;
+        }
+        if (extraPayload && typeof extraPayload === 'object') {
+          Object.assign(payload, extraPayload);
         }
         const res = await fetch(YMT_BRIDGE_URL + '/api/launch-upload', {
           method: 'POST',
@@ -2960,14 +2963,71 @@
       }, 60);
     }
 
-    function launchMissingPlatform(btn, hubChId, hubEpId, videoFname, launchList, profileUrl) {
+    function computeMissingRecSchedule(chId, missRank) {
+      // 채널별 파타야(UTC+7) 골든타임 기본값 (upload_bridge_server.py와 통일)
+      const GOLDEN = {
+        '01_realism': [18, 0],
+        '02_kimdaehan': [16, 0],
+        '03_danmen_jp': [17, 0],
+        '04_why_engineers': [6, 0],
+        '05_loden': [20, 0],
+        '06_beastmode': [18, 30],
+        '07_imsua': [18, 0],
+        '08_armor_cutaway': [6, 0],
+        '09_body3d': [17, 0],
+        '10_bricklab': [16, 0]
+      };
+      const [gh, gm] = GOLDEN[chId] || [18, 0];
+      // 현재 시각을 파타야(UTC+7) 기준 연월일시분으로 계산
+      const nowMs = Date.now();
+      const patNow = new Date(nowMs + 7 * 3600000);
+      let y = patNow.getUTCFullYear();
+      let mo = patNow.getUTCMonth();
+      let d = patNow.getUTCDate();
+      // 오늘 골든타임의 UTC ms
+      let candUtc = Date.UTC(y, mo, d, gh - 7, gm, 0, 0);
+      // 이미 지났거나 30분 이내면 내일부터 시작
+      if (candUtc <= nowMs + 30 * 60000) {
+        candUtc += 86400000;
+      }
+      // 같은 채널에 누락이 여러 편이면 +1일씩 자동 분산
+      candUtc += (missRank || 0) * 86400000;
+      const patDt = new Date(candUtc + 7 * 3600000);
+      const yy = patDt.getUTCFullYear();
+      const mm = String(patDt.getUTCMonth() + 1).padStart(2, '0');
+      const dd = String(patDt.getUTCDate()).padStart(2, '0');
+      const wds = ['일', '월', '화', '수', '목', '금', '토'];
+      const wd = wds[patDt.getUTCDay()];
+      const ap = gh < 12 ? '오전' : '오후';
+      const h12 = gh % 12 === 0 ? 12 : (gh % 12);
+      const krTime = `${ap} ${h12}시` + (gm > 0 ? ` ${gm}분` : '');
+      const hh24 = String(gh).padStart(2, '0');
+      const mm24 = String(gm).padStart(2, '0');
+      return {
+        schedStr: `${yy}-${mm}-${dd}(${wd}) ${krTime} (파타야)`,
+        shortLabel: `${mm}/${dd}(${wd}) ${hh24}:${mm24}`
+      };
+    }
+
+    function launchMissingPlatform(btn, hubChId, hubEpId, videoFname, launchList, profileUrl, schedOverride, rawTitle, isLong) {
+      const list = Array.isArray(launchList) ? launchList : [];
       if (!hubEpId) {
-        const list = Array.isArray(launchList) ? launchList : [];
-        let targetUrl = profileUrl || '';
-        if (list.includes('tiktok')) targetUrl = 'https://www.tiktok.com/tiktokstudio/upload';
-        else if (list.includes('meta_business')) targetUrl = 'https://business.facebook.com/latest/composer';
-        if (targetUrl) window.open(targetUrl, '_blank', 'noopener');
-        showToast('📦 허브 미등록 영상 — 업로드 스튜디오를 직접 열었습니다');
+        if (!IS_MOBILE_UA) {
+          launchMultiUpload(btn, hubChId, '', '', list, schedOverride || '', {
+            unmatched_mode: true,
+            raw_title: rawTitle || '',
+            is_long: !!isLong
+          });
+          return;
+        }
+        const urls = [];
+        if (list.includes('tiktok')) urls.push('https://www.tiktok.com/tiktokstudio/upload');
+        if (list.includes('meta_business')) {
+          urls.push(isLong ? 'https://business.facebook.com/latest/composer' : 'https://business.facebook.com/latest/reels_composer');
+        }
+        if (!urls.length && profileUrl) urls.push(profileUrl);
+        urls.forEach(u => window.open(u, '_blank', 'noopener'));
+        showToast('📦 허브 미등록 영상 — 업로드 스튜디오를 열었습니다');
         return;
       }
       // Also select in Action Dock so captions & thumbnails are ready right below
@@ -2979,7 +3039,7 @@
         dayLabel: '누락 재업로드',
         time: ''
       };
-      launchMultiUpload(btn, hubChId, hubEpId, videoFname || '', launchList);
+      launchMultiUpload(btn, hubChId, hubEpId, videoFname || '', list, schedOverride || '');
     }
 
     function setMissingOnlyMode(flag) {
@@ -3102,9 +3162,14 @@
             + '</div></div>';
 
           const rowsToShow = missingOnlyMode ? missEps : epRows;
+          let chMissRank = 0;
           rowsToShow.forEach(({ yt, ytId, plats, missPlats }, rowIdx) => {
             if (!yt) return;
             const epHasMiss = missPlats.length > 0;
+            const recSched = epHasMiss ? computeMissingRecSchedule(ch.hub_ch_id, chMissRank++) : null;
+            const recArg = JSON.stringify(recSched ? recSched.schedStr : '');
+            const titleArg = JSON.stringify(yt.title || '').replace(/'/g, '\\u0027');
+            const isLongArg = yt.is_long ? 'true' : 'false';
             const dPlus = (yt.days_ago !== null && yt.days_ago !== undefined)
               ? (yt.days_ago <= 0 ? '오늘' : ('D+' + yt.days_ago))
               : '';
@@ -3130,6 +3195,9 @@
               + (yt.hub_episode_id
                 ? '<div class="miss-ep-ref">📦 ' + esc(yt.hub_episode_id) + (yt.video_filename ? ' · 🎬 MP4 장전됨' : '') + '</div>'
                 : '<div class="miss-ep-ref" style="color:#dc2626;">⚠️ 허브 에피소드 미매칭</div>')
+              + (recSched
+                ? '<div class="miss-ep-ref" style="color:#0369a1;margin-top:2px;">⏰ 추천 예약: ' + esc(recSched.shortLabel) + ' (파타야)</div>'
+                : '')
               + '</div></div>';
 
             const tilesToShow = missingOnlyMode ? missPlats : plats;
@@ -3146,8 +3214,8 @@
               const ytIdArg = JSON.stringify(ytId);
 
               html += '<div class="miss-tile ' + (isOk ? 'is-ok' : 'is-miss') + '" '
-                + 'onclick=\'launchMissingPlatform(this, ' + chArg + ', ' + epArg + ', ' + vidArg + ', ' + launchArr + ', ' + urlArg + ')\' '
-                + 'title="' + esc(isOk ? (p.name + ' 올림 완료 (클릭 시 재열기)') : (p.name + ' 누락 — 클릭하면 영상·캡션 장전해서 바로 업로드 창 열기')) + '">'
+                + 'onclick=\'launchMissingPlatform(this, ' + chArg + ', ' + epArg + ', ' + vidArg + ', ' + launchArr + ', ' + urlArg + ', ' + recArg + ', ' + titleArg + ', ' + isLongArg + ')\' '
+                + 'title="' + esc(isOk ? (p.name + ' 올림 완료 (클릭 시 재열기)') : (p.name + ' 누락 — 클릭하면 추천 예약시간과 함께 바로 업로드 창 열기')) + '">'
                 + (p.profile_url ? '<a class="miss-tile-ext" href="' + esc(p.profile_url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="프로필 페이지 확인">↗</a>' : '')
                 + '<button type="button" class="miss-tile-chk' + (isOk ? ' checked' : '') + '" '
                 + 'onclick=\'togglePlatformDone(' + keyArg + ', ' + ytIdArg + ', ' + (!isOk) + ', event)\' '
@@ -3160,18 +3228,26 @@
             });
             html += '</div>';
 
-            if (epHasMiss && yt.hub_episode_id) {
+            if (epHasMiss) {
               const uniqueLaunch = [];
               missPlats.forEach(p => {
                 if (p.launch && uniqueLaunch.indexOf(p.launch) === -1) uniqueLaunch.push(p.launch);
               });
-              const batchLabel = uniqueLaunch.map(l => l === 'meta_business' ? '메타' : (l === 'tiktok' ? '틱톡' : l)).join('+');
-              html += '<div class="miss-card-foot" style="margin-top:8px;">'
-                + '<button class="miss-btn-oneclick" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ', ' + JSON.stringify(yt.video_filename || '') + ', ' + JSON.stringify(uniqueLaunch) + ', "")\'>'
-                + '🚀 누락만 원클릭 열기 (' + esc(batchLabel) + ')'
-                + '</button>'
-                + '<button class="miss-btn-dock" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·썸네일</button>'
-                + '</div>';
+              const batchLabel = uniqueLaunch.map(l => l === 'meta_business' ? (yt.is_long ? '페북' : '메타') : (l === 'tiktok' ? '틱톡' : l)).join('+');
+              if (yt.hub_episode_id) {
+                html += '<div class="miss-card-foot" style="margin-top:8px;">'
+                  + '<button class="miss-btn-oneclick" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ', ' + JSON.stringify(yt.video_filename || '') + ', ' + JSON.stringify(uniqueLaunch) + ', "", ' + recArg + ', ' + titleArg + ', ' + isLongArg + ')\'>'
+                  + '🚀 누락만 원클릭 열기 (' + esc(batchLabel) + ')'
+                  + '</button>'
+                  + '<button class="miss-btn-dock" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·썸네일</button>'
+                  + '</div>';
+              } else {
+                html += '<div class="miss-card-foot" style="margin-top:8px;">'
+                  + '<button class="miss-btn-oneclick" style="flex:1;" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', "", "", ' + JSON.stringify(uniqueLaunch) + ', "", ' + recArg + ', ' + titleArg + ', ' + isLongArg + ')\'>'
+                  + '🚀 누락 창 한번에 열기 (' + esc(batchLabel) + ')'
+                  + '</button>'
+                  + '</div>';
+              }
             } else if (yt.hub_episode_id) {
               html += '<div class="miss-card-foot" style="margin-top:8px;">'
                 + '<button class="miss-btn-dock" style="flex:1;" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·영상 패널 열기</button>'
