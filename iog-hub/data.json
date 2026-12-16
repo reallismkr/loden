@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 06:57 (파타야)",
+  "updated_at": "2026-12-17 06:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10675,9 +10675,9 @@
   ],
   "ct_synced_at": "2026-12-17 08:48:50 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 06:57",
-    "scanned_at": "2026-12-16T23:51:55.000Z",
-    "total_missing": 5,
+    "updated_at": "2026-12-17 06:58",
+    "scanned_at": "2026-12-16T23:58:51.000Z",
+    "total_missing": 3,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11346,14 +11346,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-                "scanned_date": "12/14"
+                "scanned_title": "오직 총을 똑바로 쏘기 위해 앞바퀴를 옆으로 30cm 치워버린 A-10의 변태 설계",
+                "scanned_date": "12/17 20:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -11402,14 +11402,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-                "scanned_date": "12/14"
+                "scanned_title": "총 먼저 만들고 비행기를 억지로 끼워 넣은 괴물 A-10 썬더볼트 II 내부 완전 해부",
+                "scanned_date": "12/17 10:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -11657,15 +11657,15 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@beastmode_kr",
-            "status": "missing",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-            "scanned_date": "12/14",
-            "missing_count": 2
+            "scanned_title": "오직 총을 똑바로 쏘기 위해 앞바퀴를 옆으로 30cm 치워버린 A-10의 변태 설계",
+            "scanned_date": "12/17 20:00",
+            "missing_count": 0
           }
         ],
-        "missing_count": 2
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
