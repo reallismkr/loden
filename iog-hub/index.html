@@ -3115,7 +3115,9 @@
               + '<div class="miss-yt-meta">'
               + '<div class="miss-yt-tags">'
               + '<span class="miss-tag">유튜브</span>'
-              + '<span class="miss-tag sf">SF</span>'
+              + (yt.is_long
+                ? '<span class="miss-tag" style="background:#dbeafe;color:#1d4ed8;">LF 롱폼</span>'
+                : '<span class="miss-tag sf">SF</span>')
               + (yt.date ? '<span class="miss-tag dt">' + esc(yt.date) + '</span>' : '')
               + (schedTxt ? '<span class="miss-tag sched">' + esc(schedTxt) + '</span>' : '')
               + (dPlus ? '<span class="miss-tag dplus">' + esc(dPlus) + '</span>' : '')
@@ -3745,18 +3747,19 @@
       const isLong = isLongformEp(ep);
       let actHtml = '<div class="dock-actions">';
       const ymtCfg = YMT_CHANNELS[ch.id];
+      const allowLongSocial = (ch.id === '01_realism' || ch.id === '06_beastmode');
       if (ymtCfg && !isMobile) {
         const eCh = esc(ch.id), eEp = esc(ep.episode_id), eVn = esc(primaryVideoName), eSc = esc(schedOverride);
-        if (!isLong && ymtCfg.platforms.length > 1) {
-          actHtml += '<button class="btn-ymt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', null, \'' + eSc + '\')">🚀 전체 열기</button>';
+        if ((!isLong || allowLongSocial) && ymtCfg.platforms.length > 1) {
+          actHtml += '<button class="btn-ymt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', null, \'' + eSc + '\')">' + (isLong ? '🚀 유·페·틱 열기' : '🚀 전체 열기') + '</button>';
         }
         if (ymtCfg.platforms.includes('youtube')) {
           actHtml += '<button class="btn-plat yt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'youtube\'], \'' + eSc + '\')">' + ICON_YT + '유튜브</button>';
         }
-        if (!isLong && ymtCfg.platforms.includes('meta_business')) {
-          actHtml += '<button class="btn-plat meta" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'meta_business\'], \'' + eSc + '\')">' + ICON_META + '메타</button>';
+        if ((!isLong || allowLongSocial) && ymtCfg.platforms.includes('meta_business')) {
+          actHtml += '<button class="btn-plat meta" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'meta_business\'], \'' + eSc + '\')">' + ICON_META + (isLong ? '페북' : '메타') + '</button>';
         }
-        if (!isLong && ymtCfg.platforms.includes('tiktok')) {
+        if ((!isLong || allowLongSocial) && ymtCfg.platforms.includes('tiktok')) {
           actHtml += '<button class="btn-plat tt" onclick="launchMultiUpload(this, \'' + eCh + '\', \'' + eEp + '\', \'' + eVn + '\', [\'tiktok\'], \'' + eSc + '\')">' + ICON_TT + '틱톡</button>';
         }
       }
