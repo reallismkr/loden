@@ -2838,7 +2838,12 @@
       if (p.status === 'ok') return true;
       if (!ytSfId) return false;
       const m = getPlatManualMap();
-      return m[p.key] === ytSfId;
+      return m[p.key + '::' + ytSfId] === true || m[p.key] === ytSfId;
+    }
+
+    function getChannelEpisodes(ch) {
+      if (Array.isArray(ch.episodes) && ch.episodes.length) return ch.episodes;
+      return ch.youtube_sf ? [{ yt: ch.youtube_sf, platforms: ch.platforms || [], missing_count: ch.missing_count || 0 }] : [];
     }
 
     function countEffectiveMissing() {
@@ -2846,9 +2851,11 @@
       if (!pm || !Array.isArray(pm.channels)) return 0;
       let cnt = 0;
       pm.channels.forEach(ch => {
-        const ytId = ch.youtube_sf && ch.youtube_sf.id;
-        (ch.platforms || []).forEach(p => {
-          if (ytId && !isPlatformEffectivelyOk(p, ytId)) cnt += 1;
+        getChannelEpisodes(ch).forEach(epRow => {
+          const ytId = epRow.yt && epRow.yt.id;
+          (epRow.platforms || []).forEach(p => {
+            if (ytId && !isPlatformEffectivelyOk(p, ytId)) cnt += 1;
+          });
         });
       });
       return cnt;
@@ -2857,19 +2864,36 @@
     async function togglePlatformDone(key, ytVid, markDone, ev) {
       if (ev) { ev.preventDefault(); ev.stopPropagation(); }
       const m = getPlatManualMap();
-      if (markDone) m[key] = ytVid;
-      else delete m[key];
+      const epKey = key + '::' + ytVid;
+      if (markDone) {
+        m[epKey] = true;
+      } else {
+        delete m[epKey];
+        if (m[key] === ytVid) delete m[key];
+      }
       setPlatManualMap(m);
       // Optimistic local state update
       const pm = HUB && HUB.platform_missing;
       if (pm && Array.isArray(pm.channels)) {
         pm.channels.forEach(ch => {
-          (ch.platforms || []).forEach(p => {
-            if (p.key === key) {
-              p.status = markDone ? 'ok' : 'missing';
-              p.manual_ok = markDone;
+          getChannelEpisodes(ch).forEach(epRow => {
+            if (epRow.yt && epRow.yt.id === ytVid) {
+              (epRow.platforms || []).forEach(p => {
+                if (p.key === key) {
+                  p.status = markDone ? 'ok' : 'missing';
+                  p.manual_ok = markDone;
+                }
+              });
             }
           });
+          if (ch.youtube_sf && ch.youtube_sf.id === ytVid) {
+            (ch.platforms || []).forEach(p => {
+              if (p.key === key) {
+                p.status = markDone ? 'ok' : 'missing';
+                p.manual_ok = markDone;
+              }
+            });
+          }
         });
       }
       render();
@@ -2970,34 +2994,42 @@
       const channels = pm.channels;
       let totalMissing = 0;
       let missChCount = 0;
+      let totalMissEps = 0;
       let matchedReadyCount = 0;
-      let totalChWithMiss = 0;
 
       const enriched = channels.map(ch => {
-        const yt = ch.youtube_sf || null;
-        const ytId = yt ? yt.id : '';
-        const plats = (ch.platforms || []).map(p => ({
-          ...p,
-          effectiveOk: isPlatformEffectivelyOk(p, ytId)
-        }));
-        const missPlats = ytId ? plats.filter(p => !p.effectiveOk) : [];
-        if (missPlats.length > 0) {
-          totalMissing += missPlats.length;
+        const epRows = getChannelEpisodes(ch).map(epRow => {
+          const yt = epRow.yt || null;
+          const ytId = yt ? yt.id : '';
+          const plats = (epRow.platforms || []).map(p => ({
+            ...p,
+            effectiveOk: isPlatformEffectivelyOk(p, ytId)
+          }));
+          const missPlats = ytId ? plats.filter(p => !p.effectiveOk) : [];
+          return { yt, ytId, plats, missPlats };
+        });
+        const missEps = epRows.filter(e => e.missPlats.length > 0);
+        const chMissCnt = missEps.reduce((s, e) => s + e.missPlats.length, 0);
+        if (chMissCnt > 0) {
+          totalMissing += chMissCnt;
           missChCount += 1;
-          totalChWithMiss += 1;
-          if (yt && yt.hub_episode_id) matchedReadyCount += 1;
+          totalMissEps += missEps.length;
+          missEps.forEach(e => {
+            if (e.yt && e.yt.hub_episode_id) matchedReadyCount += 1;
+          });
         }
-        return { ch, yt, ytId, plats, missPlats };
+        return { ch, epRows, missEps, chMissCnt };
       });
 
       // Auto-select first missing episode in bottom dock if nothing selected or current slot isn't from missing list
-      if ((!selectedSlot || selectedSlot.dayLabel !== '누락 재업로드') && enriched.some(x => x.missPlats.length > 0 && x.yt && x.yt.hub_episode_id)) {
-        const first = enriched.find(x => x.missPlats.length > 0 && x.yt && x.yt.hub_episode_id);
+      const firstReadyCh = enriched.find(x => x.missEps.some(e => e.yt && e.yt.hub_episode_id));
+      const firstReadyEp = firstReadyCh ? firstReadyCh.missEps.find(e => e.yt && e.yt.hub_episode_id) : null;
+      if ((!selectedSlot || selectedSlot.dayLabel !== '누락 재업로드') && firstReadyCh && firstReadyEp) {
         selectedSlot = {
           mode: 'ep',
-          chId: first.ch.hub_ch_id,
-          epId: first.yt.hub_episode_id,
-          dayYmd: first.yt.date_ymd || '',
+          chId: firstReadyCh.ch.hub_ch_id,
+          epId: firstReadyEp.yt.hub_episode_id,
+          dayYmd: firstReadyEp.yt.date_ymd || '',
           dayLabel: '누락 재업로드',
           time: ''
         };
@@ -3020,38 +3052,38 @@
           else if (hrs >= 6) scanFreshTxt += ' · ' + hrs + '시간 전 스캔';
         }
       }
-      const scanSub = '최근 EGO 스캔: <strong style="color:' + (scanStale ? '#c2410c' : '#15803d') + '">' + esc(scanFreshTxt) + '</strong> · 캘린더에서 지난 날짜 영상도 여기서 원클릭 재업로드';
+      const scanSub = '최근 스캔: <strong style="color:' + (scanStale ? '#c2410c' : '#15803d') + '">' + esc(scanFreshTxt) + '</strong> · 최근 공개 쇼츠 8편 전체 교차 비교 (빠진 에피소드 전부 표시)';
 
       let html = '';
       html += '<div class="miss-top">'
         + '<div>'
-        + '<div class="miss-top-title">⚠️ 크로스포스팅 누락 관리 <span style="font-size:12px;font-weight:700;color:#64748b;">(유튜브 최신 발행 기준)</span></div>'
+        + '<div class="miss-top-title">⚠️ 크로스포스팅 누락 관리 <span style="font-size:12px;font-weight:700;color:#64748b;">(최근 공개 쇼츠 8편 전수 비교)</span></div>'
         + '<div class="miss-top-sub">' + scanSub + '</div>'
         + '</div>'
         + '<div class="miss-top-actions">'
         + '<button class="sched-fbtn' + (missingOnlyMode ? ' active' : '') + '" onclick="setMissingOnlyMode(true)">⚠️ 누락만 보기 (' + totalMissing + ')</button>'
-        + '<button class="sched-fbtn' + (!missingOnlyMode ? ' active' : '') + '" onclick="setMissingOnlyMode(false)">📋 전체 플랫폼 보기</button>'
+        + '<button class="sched-fbtn' + (!missingOnlyMode ? ' active' : '') + '" onclick="setMissingOnlyMode(false)">📋 최근 8편 전체 보기</button>'
         + '<button class="miss-btn-scan" onclick="triggerScanPlatforms(this)">🔍 실시간 감지 (EGO)</button>'
         + '</div>'
         + '</div>';
 
       html += '<div class="miss-kpis">'
         + '<div class="sched-kpi"><div class="k-lbl">재업로드 필요한 누락 플랫폼</div><div class="k-val" style="color:' + (totalMissing > 0 ? '#ea580c' : '#16a34a') + '">' + totalMissing + '건' + (totalMissing === 0 ? ' 🎉' : '') + '</div></div>'
-        + '<div class="sched-kpi"><div class="k-lbl">누락 있는 채널</div><div class="k-val" style="color:' + (missChCount > 0 ? '#d97706' : '#16a34a') + '">' + missChCount + ' / ' + channels.length + ' 채널</div></div>'
-        + '<div class="sched-kpi"><div class="k-lbl">원클릭 재업로드 장전</div><div class="k-val" style="color:#2563eb">' + matchedReadyCount + ' / ' + totalChWithMiss + '편 매칭</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">누락 있는 채널 · 편수</div><div class="k-val" style="color:' + (missChCount > 0 ? '#d97706' : '#16a34a') + '">' + missChCount + '채널 · ' + totalMissEps + '편</div></div>'
+        + '<div class="sched-kpi"><div class="k-lbl">원클릭 재업로드 장전</div><div class="k-val" style="color:#2563eb">' + matchedReadyCount + ' / ' + totalMissEps + '편 매칭</div></div>'
         + '</div>';
 
-      const visibleCards = missingOnlyMode ? enriched.filter(x => x.missPlats.length > 0) : enriched;
+      const visibleCards = missingOnlyMode ? enriched.filter(x => x.chMissCnt > 0) : enriched;
 
       if (visibleCards.length === 0) {
         html += '<div class="miss-empty-ok">'
           + '<h3>🎉 모든 플랫폼 누락 0건 — 완벽합니다!</h3>'
-          + '<p>리얼리즘 · 비스트모드 · 건축천재 김대한 최신 쇼츠가 인스타/페북/틱톡에 모두 반영되었습니다.</p>'
+          + '<p>리얼리즘 · 비스트모드 · 건축천재 김대한 최근 쇼츠가 인스타/페북/틱톡에 모두 반영되었습니다.</p>'
           + '</div>';
       } else {
         html += '<div class="miss-grid">';
-        visibleCards.forEach(({ ch, yt, ytId, plats, missPlats }) => {
-          const hasMiss = missPlats.length > 0;
+        visibleCards.forEach(({ ch, epRows, missEps, chMissCnt }) => {
+          const hasMiss = chMissCnt > 0;
           const avHtml = ch.avatar
             ? '<span class="miss-ch-av"><img src="' + esc(ch.avatar) + '" alt=""></span>'
             : '<span class="miss-ch-av" style="background:' + esc(ch.color || '#2563eb') + '">' + esc(ch.mono || 'IO') + '</span>';
@@ -3061,18 +3093,23 @@
           html += '<div class="miss-card-head">'
             + '<div class="miss-ch-info">' + avHtml + '<span class="miss-ch-name">' + esc(ch.name) + '</span></div>'
             + '<div style="display:flex;align-items:center;gap:5px;">'
-            + '<span class="miss-badge ' + (hasMiss ? 'warn' : 'ok') + '">' + (hasMiss ? ('⚠️ ' + missPlats.length + '건 누락') : '✓ 완료') + '</span>'
+            + '<span class="miss-badge ' + (hasMiss ? 'warn' : 'ok') + '">' + (hasMiss ? ('⚠️ ' + chMissCnt + '건 누락 · ' + missEps.length + '편') : '✓ 완료') + '</span>'
             + (ch.yt_url ? '<a href="' + esc(ch.yt_url) + '" target="_blank" rel="noopener" style="font-size:11px;font-weight:800;color:#64748b;text-decoration:none;border:1px solid #e2e8f0;border-radius:6px;padding:2px 6px;background:#fff;">YT</a>' : '')
             + '</div></div>';
 
-          // Latest YouTube Video Box
-          if (yt) {
+          const rowsToShow = missingOnlyMode ? missEps : epRows;
+          rowsToShow.forEach(({ yt, ytId, plats, missPlats }, rowIdx) => {
+            if (!yt) return;
+            const epHasMiss = missPlats.length > 0;
             const dPlus = (yt.days_ago !== null && yt.days_ago !== undefined)
               ? (yt.days_ago <= 0 ? '오늘' : ('D+' + yt.days_ago))
               : '';
-            const schedTxt = (ch.scheduled_sf && ch.scheduled_sf.length)
+            const schedTxt = (rowIdx === 0 && ch.scheduled_sf && ch.scheduled_sf.length)
               ? ('예약 ' + ch.scheduled_sf.slice(0, 3).join(' '))
               : '';
+            const sepStyle = rowIdx > 0 ? 'margin-top:12px;padding-top:12px;border-top:1.5px dashed #e2e8f0;' : '';
+
+            html += '<div class="miss-ep-block" style="' + sepStyle + '">';
             html += '<div class="miss-yt-box">'
               + (yt.thumb ? '<img class="miss-yt-thumb" src="' + esc(yt.thumb) + '" alt="">' : '')
               + '<div class="miss-yt-meta">'
@@ -3088,55 +3125,54 @@
                 ? '<div class="miss-ep-ref">📦 ' + esc(yt.hub_episode_id) + (yt.video_filename ? ' · 🎬 MP4 장전됨' : '') + '</div>'
                 : '<div class="miss-ep-ref" style="color:#dc2626;">⚠️ 허브 에피소드 미매칭</div>')
               + '</div></div>';
-          }
 
-          // Platform Tiles
-          const tilesToShow = missingOnlyMode ? missPlats : plats;
-          html += '<div class="miss-tiles">';
-          tilesToShow.forEach(p => {
-            const isOk = p.effectiveOk;
-            const ico = p.id === 'instagram' ? ICON_IG : (p.id === 'facebook' ? ICON_META : ICON_TT);
-            const launchArr = JSON.stringify([p.launch]);
-            const chArg = JSON.stringify(ch.hub_ch_id);
-            const epArg = JSON.stringify((yt && yt.hub_episode_id) || '');
-            const vidArg = JSON.stringify((yt && yt.video_filename) || '');
-            const urlArg = JSON.stringify(p.profile_url || '');
-            const keyArg = JSON.stringify(p.key);
-            const ytIdArg = JSON.stringify(ytId);
+            const tilesToShow = missingOnlyMode ? missPlats : plats;
+            html += '<div class="miss-tiles">';
+            tilesToShow.forEach(p => {
+              const isOk = p.effectiveOk;
+              const ico = p.id === 'instagram' ? ICON_IG : (p.id === 'facebook' ? ICON_META : ICON_TT);
+              const launchArr = JSON.stringify([p.launch]);
+              const chArg = JSON.stringify(ch.hub_ch_id);
+              const epArg = JSON.stringify(yt.hub_episode_id || '');
+              const vidArg = JSON.stringify(yt.video_filename || '');
+              const urlArg = JSON.stringify(p.profile_url || '');
+              const keyArg = JSON.stringify(p.key);
+              const ytIdArg = JSON.stringify(ytId);
 
-            html += '<div class="miss-tile ' + (isOk ? 'is-ok' : 'is-miss') + '" '
-              + 'onclick=\'launchMissingPlatform(this, ' + chArg + ', ' + epArg + ', ' + vidArg + ', ' + launchArr + ', ' + urlArg + ')\' '
-              + 'title="' + esc(isOk ? (p.name + ' 올림 완료 (클릭 시 재열기)') : (p.name + ' 누락 — 클릭하면 영상·캡션 장전해서 바로 업로드 창 열기')) + '">'
-              + (p.profile_url ? '<a class="miss-tile-ext" href="' + esc(p.profile_url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="프로필 페이지 확인">↗</a>' : '')
-              + '<button type="button" class="miss-tile-chk' + (isOk ? ' checked' : '') + '" '
-              + 'onclick=\'togglePlatformDone(' + keyArg + ', ' + ytIdArg + ', ' + (!isOk) + ', event)\' '
-              + 'title="' + (isOk ? '누락으로 되돌리기' : '올림 완료로 체크') + '">✓</button>'
-              + '<span class="miss-tile-ico">' + ico + '</span>'
-              + '<span class="miss-tile-name">' + esc(p.name) + '</span>'
-              + '<span class="miss-tile-st">' + (isOk ? '✓ 올림' : '⚠️ 누락') + '</span>'
-              + '<span class="miss-tile-cta">' + (isOk ? '재열기' : '원클릭 넣기 →') + '</span>'
-              + '</div>';
-          });
-          html += '</div>';
-
-          // Footer One-Click Batch Bar
-          if (hasMiss && yt && yt.hub_episode_id) {
-            const uniqueLaunch = [];
-            missPlats.forEach(p => {
-              if (p.launch && uniqueLaunch.indexOf(p.launch) === -1) uniqueLaunch.push(p.launch);
+              html += '<div class="miss-tile ' + (isOk ? 'is-ok' : 'is-miss') + '" '
+                + 'onclick=\'launchMissingPlatform(this, ' + chArg + ', ' + epArg + ', ' + vidArg + ', ' + launchArr + ', ' + urlArg + ')\' '
+                + 'title="' + esc(isOk ? (p.name + ' 올림 완료 (클릭 시 재열기)') : (p.name + ' 누락 — 클릭하면 영상·캡션 장전해서 바로 업로드 창 열기')) + '">'
+                + (p.profile_url ? '<a class="miss-tile-ext" href="' + esc(p.profile_url) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="프로필 페이지 확인">↗</a>' : '')
+                + '<button type="button" class="miss-tile-chk' + (isOk ? ' checked' : '') + '" '
+                + 'onclick=\'togglePlatformDone(' + keyArg + ', ' + ytIdArg + ', ' + (!isOk) + ', event)\' '
+                + 'title="' + (isOk ? '누락으로 되돌리기' : '올림 완료로 체크') + '">✓</button>'
+                + '<span class="miss-tile-ico">' + ico + '</span>'
+                + '<span class="miss-tile-name">' + esc(p.name) + '</span>'
+                + '<span class="miss-tile-st">' + (isOk ? '✓ 올림' : '⚠️ 누락') + '</span>'
+                + '<span class="miss-tile-cta">' + (isOk ? '재열기' : '원클릭 넣기 →') + '</span>'
+                + '</div>';
             });
-            const batchLabel = uniqueLaunch.map(l => l === 'meta_business' ? '메타' : (l === 'tiktok' ? '틱톡' : l)).join('+');
-            html += '<div class="miss-card-foot">'
-              + '<button class="miss-btn-oneclick" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ', ' + JSON.stringify(yt.video_filename || '') + ', ' + JSON.stringify(uniqueLaunch) + ', "")\'>'
-              + '🚀 누락만 원클릭 열기 (' + esc(batchLabel) + ')'
-              + '</button>'
-              + '<button class="miss-btn-dock" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·썸네일</button>'
-              + '</div>';
-          } else if (yt && yt.hub_episode_id) {
-            html += '<div class="miss-card-foot">'
-              + '<button class="miss-btn-dock" style="flex:1;" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·영상 패널 열기</button>'
-              + '</div>';
-          }
+            html += '</div>';
+
+            if (epHasMiss && yt.hub_episode_id) {
+              const uniqueLaunch = [];
+              missPlats.forEach(p => {
+                if (p.launch && uniqueLaunch.indexOf(p.launch) === -1) uniqueLaunch.push(p.launch);
+              });
+              const batchLabel = uniqueLaunch.map(l => l === 'meta_business' ? '메타' : (l === 'tiktok' ? '틱톡' : l)).join('+');
+              html += '<div class="miss-card-foot" style="margin-top:8px;">'
+                + '<button class="miss-btn-oneclick" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ', ' + JSON.stringify(yt.video_filename || '') + ', ' + JSON.stringify(uniqueLaunch) + ', "")\'>'
+                + '🚀 누락만 원클릭 열기 (' + esc(batchLabel) + ')'
+                + '</button>'
+                + '<button class="miss-btn-dock" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·썸네일</button>'
+                + '</div>';
+            } else if (yt.hub_episode_id) {
+              html += '<div class="miss-card-foot" style="margin-top:8px;">'
+                + '<button class="miss-btn-dock" style="flex:1;" onclick=\'selectMissingEpDock(' + JSON.stringify(ch.hub_ch_id) + ', ' + JSON.stringify(yt.hub_episode_id) + ')\'>📋 캡션·영상 패널 열기</button>'
+                + '</div>';
+            }
+            html += '</div>';
+          });
 
           html += '</div>';
         });

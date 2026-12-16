@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 02:24 KST",
+  "updated_at": "2026-12-17 02:27 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5186,7 +5186,8 @@
               "sizeMB": 0.43,
               "sha256_8": "6883b950"
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "EP148_G_겨울차량공조기공식_261217",
@@ -5325,7 +5326,8 @@
               "sizeMB": 0.29,
               "sha256_8": "475cafd2"
             }
-          ]
+          ],
+          "publish_status": "ready"
         },
         {
           "episode_id": "EP147_G_130도고온스팀청소기_261216",
@@ -8140,22 +8142,6 @@
       "capcut_queue": []
     },
     {
-      "id": "07_imsua",
-      "name": "임수아",
-      "handle": "@im.suaa_",
-      "avatar": "./avatars/imsua.webp",
-      "mono": "수",
-      "color": "#be185d",
-      "dm_tools": [
-        {
-          "name": "Zorcha",
-          "url": "https://zorcha.com/"
-        }
-      ],
-      "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
-      "episodes": []
-    },
-    {
       "id": "08_armor_cutaway",
       "name": "Armor Cutaway",
       "handle": "@ArmorCutaway",
@@ -10394,5 +10380,1456 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-17 03:44:21 KST"
+  "ct_synced_at": "2026-12-17 03:44:21 KST",
+  "platform_missing": {
+    "updated_at": "2026-12-17 02:27",
+    "scanned_at": "2026-12-16T19:27:56.000Z",
+    "total_missing": 13,
+    "channels": [
+      {
+        "hub_ch_id": "01_realism",
+        "ct_key": "realism",
+        "name": "리얼리즘",
+        "avatar": "./avatars/realism.webp",
+        "color": "#1e3a8a",
+        "mono": "리",
+        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
+        "has_lf": true,
+        "youtube_sf": {
+          "id": "l46HZIMt6k8",
+          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
+          "date": "12/16",
+          "date_ymd": "2026-12-16",
+          "days_ago": 1,
+          "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
+          "is_scheduled": false,
+          "duration_sec": 60,
+          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
+          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
+          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
+        },
+        "youtube_lf": {
+          "id": "x44hlWELUfQ",
+          "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
+          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
+          "date": "12/15",
+          "date_ymd": "2026-12-15",
+          "days_ago": 2,
+          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
+          "is_scheduled": false,
+          "duration_sec": 995,
+          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
+          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
+          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
+        },
+        "episodes": [
+          {
+            "yt": {
+              "id": "l46HZIMt6k8",
+              "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
+              "date": "12/16",
+              "date_ymd": "2026-12-16",
+              "days_ago": 1,
+              "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
+              "is_scheduled": false,
+              "duration_sec": 60,
+              "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
+              "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
+              "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 3
+          },
+          {
+            "yt": {
+              "id": "IeVLIr46c9E",
+              "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/IeVLIr46c9E/maxresdefault.jpg",
+              "date": "12/15",
+              "date_ymd": "2026-12-15",
+              "days_ago": 2,
+              "url": "https://www.youtube.com/watch?v=IeVLIr46c9E",
+              "is_scheduled": false,
+              "duration_sec": 57,
+              "hub_episode_id": "SF11_천광_레이저발진기",
+              "hub_episode_title": "SF11 (1M_09) — 한국이 '2,000원 레이저 무기' 심장 독자 개발하자, 미국·이스라엘이 경악한 진짜 이유ㄷㄷ",
+              "video_filename": "SF11_천광_레이저발진기.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 1
+          },
+          {
+            "yt": {
+              "id": "UKw805NMnPo",
+              "title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/UKw805NMnPo/maxresdefault.jpg",
+              "date": "12/13",
+              "date_ymd": "2026-12-13",
+              "days_ago": 4,
+              "url": "https://www.youtube.com/watch?v=UKw805NMnPo",
+              "is_scheduled": false,
+              "duration_sec": 120,
+              "hub_episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
+              "hub_episode_title": "SF09 (2M_09) — “고작 4.5세대” 비웃던 한국, KF-21에 AI 무인기 12대+국산 AI 반도체까지 × 양면 55도 조약돌 손난로",
+              "video_filename": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "cV7Qa-yUcL4",
+              "title": "美만 만든다던 괴물 전자전기, 한국이 직접 개발하자 전세계가 경악한 진짜 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/cV7Qa-yUcL4/maxresdefault.jpg",
+              "date": "12/12",
+              "date_ymd": "2026-12-12",
+              "days_ago": 5,
+              "url": "https://www.youtube.com/watch?v=cV7Qa-yUcL4",
+              "is_scheduled": false,
+              "duration_sec": 59,
+              "hub_episode_id": "SF10_KF21EJ_전자전기",
+              "hub_episode_title": "SF10 (1M_08) — 한국이 미·중만 가진 'KF-21 전자전기' 공개하자, 전 세계 공군이 경악한 진짜 이유ㄷㄷ",
+              "video_filename": "SF10_KF21EJ_전자전기.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "ok",
+                "manual_ok": true,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": true,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718072747301063954",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "미·중 2개국만 독점하던 초음속 호위 전자전기, 한국이 KF-21EJ로 뚫어버림ㄷㄷ 포드 3개 떼면 전투기로 변신까지?! #...",
+                "scanned_date": "12/11"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "5rM53phEF6o",
+              "title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
+              "thumb": "https://i.ytimg.com/vi/5rM53phEF6o/maxresdefault.jpg",
+              "date": "12/7",
+              "date_ymd": "2026-12-07",
+              "days_ago": 10,
+              "url": "https://www.youtube.com/watch?v=5rM53phEF6o",
+              "is_scheduled": false,
+              "duration_sec": 127,
+              "hub_episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
+              "hub_episode_title": "SF07 (2M_07) — “찍어내는 수준입니다” KF-21 벌써 6대 인도 × KAI FASS 0.025mm × 100% 국내산 충전드릴",
+              "video_filename": "SF07_KF21_6호기_FASS.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 1
+          },
+          {
+            "yt": {
+              "id": "_Sfylzbu5-4",
+              "title": "중동, 천궁 또 실전 대박… “세계최고” 대놓고 극찬하자 사우디가 한국에 매달린 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/_Sfylzbu5-4/maxresdefault.jpg",
+              "date": "12/4",
+              "date_ymd": "2026-12-04",
+              "days_ago": 13,
+              "url": "https://www.youtube.com/watch?v=_Sfylzbu5-4",
+              "is_scheduled": false,
+              "duration_sec": 97,
+              "hub_episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
+              "hub_episode_title": "2M_06 — 중동, 천궁 또 실전 대박 “세계최고” 대놓고 극찬 (3중 차단 실리콘 틈새 문풍지)",
+              "video_filename": "리얼리즘 2분쇼츠(1).mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7715398986773073172",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "중동, 천궁 또 실전 대박ㄷㄷ 실전 요격률 96% 찍자 사우디 조기인도 급구 + UAE L-SAM까지 통째 계약! 대한민국 ...",
+                "scanned_date": "12/4"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "8Wd24E9N7M0",
+              "title": "외신 '마하 15, TNT 2.4톤' 경악…한국 극초음속 미사일이 현무-5 결합하면 벌어지는 일ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/8Wd24E9N7M0/maxresdefault.jpg",
+              "date": "12/3",
+              "date_ymd": "2026-12-03",
+              "days_ago": 14,
+              "url": "https://www.youtube.com/watch?v=8Wd24E9N7M0",
+              "is_scheduled": false,
+              "duration_sec": 125,
+              "hub_episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
+              "hub_episode_title": "2M_05 — 외신 ‘마하 15, TNT 2.4톤’ 한국 극초음속 미사일 × 현무-5 결합 (세라믹 미니 온풍기)",
+              "video_filename": "리얼리즘 2분쇼츠 1203.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 1
+          },
+          {
+            "yt": {
+              "id": "NtxwxHv8ARM",
+              "title": "겨우 1톤짜리 극초음속이라 무시했다가 북·중·러 초비상 걸린 이유",
+              "thumb": "https://i.ytimg.com/vi/NtxwxHv8ARM/maxresdefault.jpg",
+              "date": "12/2",
+              "date_ymd": "2026-12-02",
+              "days_ago": 15,
+              "url": "https://www.youtube.com/watch?v=NtxwxHv8ARM",
+              "is_scheduled": false,
+              "duration_sec": 96,
+              "hub_episode_id": "",
+              "hub_episode_title": "",
+              "video_filename": ""
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 1
+          }
+        ],
+        "scheduled_sf": [
+          "12/17"
+        ],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "realism:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/realism.kr/reel/Dg_bX0SH99F/",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한",
+            "scanned_date": "12/16",
+            "missing_count": 1
+          },
+          {
+            "id": "facebook",
+            "key": "realism:facebook",
+            "name": "페북",
+            "launch": "meta_business",
+            "profile_url": "https://www.facebook.com/reel/1731723718669735/?s=fb_shorts_profile&stack_idx=0",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰… 더 보기",
+            "scanned_date": "",
+            "missing_count": 1
+          },
+          {
+            "id": "tiktok",
+            "key": "realism:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
+            "scanned_date": "12/13",
+            "missing_count": 5
+          }
+        ],
+        "missing_count": 7
+      },
+      {
+        "hub_ch_id": "06_beastmode",
+        "ct_key": "beastmode",
+        "name": "비스트모드",
+        "avatar": "./avatars/beastmode.webp",
+        "color": "#991b1b",
+        "mono": "BM",
+        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
+        "has_lf": false,
+        "youtube_sf": {
+          "id": "J30p6M9NE3A",
+          "title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts",
+          "thumb": "https://i.ytimg.com/vi/J30p6M9NE3A/maxresdefault.jpg",
+          "date": "12/16",
+          "date_ymd": "2026-12-16",
+          "days_ago": 1,
+          "url": "https://www.youtube.com/watch?v=J30p6M9NE3A",
+          "is_scheduled": false,
+          "duration_sec": 51,
+          "hub_episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
+          "hub_episode_title": "SF01(L) — A-10 앞바퀴가 오른쪽으로 삐딱하게 달린 진짜 이유 (50초)",
+          "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4"
+        },
+        "youtube_lf": null,
+        "episodes": [
+          {
+            "yt": {
+              "id": "J30p6M9NE3A",
+              "title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts",
+              "thumb": "https://i.ytimg.com/vi/J30p6M9NE3A/maxresdefault.jpg",
+              "date": "12/16",
+              "date_ymd": "2026-12-16",
+              "days_ago": 1,
+              "url": "https://www.youtube.com/watch?v=J30p6M9NE3A",
+              "is_scheduled": false,
+              "duration_sec": 51,
+              "hub_episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
+              "hub_episode_title": "SF01(L) — A-10 앞바퀴가 오른쪽으로 삐딱하게 달린 진짜 이유 (50초)",
+              "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+                "scanned_date": "12/14"
+              }
+            ],
+            "missing_count": 2
+          },
+          {
+            "yt": {
+              "id": "NR7L5T3L1B8",
+              "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
+              "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
+              "date": "12/14",
+              "date_ymd": "2026-12-14",
+              "days_ago": 3,
+              "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
+              "is_scheduled": false,
+              "duration_sec": 55,
+              "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
+              "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
+              "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+                "scanned_date": "12/14"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "-MYIbwJ7DU4",
+              "title": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽",
+              "thumb": "https://i.ytimg.com/vi/-MYIbwJ7DU4/maxresdefault.jpg",
+              "date": "12/13",
+              "date_ymd": "2026-12-13",
+              "days_ago": 4,
+              "url": "https://www.youtube.com/watch?v=-MYIbwJ7DU4",
+              "is_scheduled": false,
+              "duration_sec": 52,
+              "hub_episode_id": "BM_09_AC130_건쉽_105mm_하늘의사신",
+              "hub_episode_title": "BM_09 — 하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 (AC-130 건쉽 105mm)",
+              "video_filename": "EP09_BM_09_AC_130_건쉽_105mm_곡사포_.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718336448587468050",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "TpqoOou34Mc",
+              "title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10",
+              "thumb": "https://i.ytimg.com/vi/TpqoOou34Mc/maxresdefault.jpg",
+              "date": "12/12",
+              "date_ymd": "2026-12-12",
+              "days_ago": 5,
+              "url": "https://www.youtube.com/watch?v=TpqoOou34Mc",
+              "is_scheduled": false,
+              "duration_sec": 51,
+              "hub_episode_id": "BM_08_A10_GAU8_30mm_어벤저기관포",
+              "hub_episode_title": "BM_08 — 총에 날개를 달아놨다는 1초 65발 괴물 기관포 (A-10 GAU-8 30mm)",
+              "video_filename": "EP08_BM_08_A_10_썬더볼트_GAU_8_30mm.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "ok",
+                "manual_ok": true,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718326323956944180",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10",
+                "scanned_date": "12/12"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "wy30_NTMHSE",
+              "title": "세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 #MP5 #기관단총",
+              "thumb": "https://i.ytimg.com/vi/wy30_NTMHSE/maxresdefault.jpg",
+              "date": "12/11",
+              "date_ymd": "2026-12-11",
+              "days_ago": 6,
+              "url": "https://www.youtube.com/watch?v=wy30_NTMHSE",
+              "is_scheduled": false,
+              "duration_sec": 51,
+              "hub_episode_id": "BM_07_HK_MP5_9mm_기관단총",
+              "hub_episode_title": "BM_07 — 세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 (HK MP5 9mm)",
+              "video_filename": "EP07_BM_07_HK_MP5_9mm_기관단총.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+                "scanned_date": "12/14"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "RxV8W4FGMUE",
+              "title": "히틀러가 가장 사랑했던 총 #MG42",
+              "thumb": "https://i.ytimg.com/vi/RxV8W4FGMUE/maxresdefault.jpg",
+              "date": "12/9",
+              "date_ymd": "2026-12-09",
+              "days_ago": 8,
+              "url": "https://www.youtube.com/watch?v=RxV8W4FGMUE",
+              "is_scheduled": false,
+              "duration_sec": 50,
+              "hub_episode_id": "BM_06_MG42_히틀러의_전기톱",
+              "hub_episode_title": "BM_06 — 총소리만 들어도 적군이 얼어붙었다는 1초 20발 괴물 기관총 (MG42 히틀러의 전기톱)",
+              "video_filename": "EP06_BM_06_MG42_히틀러의_전기톱_7_92mm.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+                "scanned_date": "12/14"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "xphxgILcOfk",
+              "title": "여자들이 보면 좋아 죽는다는 1초 7발 괴물 샷건 #베넬리M4 #샷건",
+              "thumb": "https://i.ytimg.com/vi/xphxgILcOfk/maxresdefault.jpg",
+              "date": "12/8",
+              "date_ymd": "2026-12-08",
+              "days_ago": 9,
+              "url": "https://www.youtube.com/watch?v=xphxgILcOfk",
+              "is_scheduled": false,
+              "duration_sec": 48,
+              "hub_episode_id": "BM_05_베넬리_M4_12게이지_전술샷건",
+              "hub_episode_title": "BM_05 — 여자들이 보면 좋아 죽는다는 1초 7발 괴물 샷건 (베넬리 M4 / M1014)",
+              "video_filename": "BM_05_베넬리_M4_12게이지_전술샷건_US_94.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7716613884626373908",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물ㄷㄷ 1초 쏠 때마다 300만 원씩 녹아내리는 팰렁스 C-RAM🔥 #...",
+                "scanned_date": "12/8"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "gzMtqvk8qRI",
+              "title": "1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물 #CIWS #CRAM",
+              "thumb": "https://i.ytimg.com/vi/gzMtqvk8qRI/maxresdefault.jpg",
+              "date": "12/6",
+              "date_ymd": "2026-12-06",
+              "days_ago": 11,
+              "url": "https://www.youtube.com/watch?v=gzMtqvk8qRI",
+              "is_scheduled": false,
+              "duration_sec": 53,
+              "hub_episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
+              "hub_episode_title": "BM_04 — 1초에 75발씩 퍼부어 미사일을 공중에서 갈아버리는 괴물 (팰렁스 CIWS / C-RAM)",
+              "video_filename": "BM_04_팰렁스_CIWS_V2_FINAL.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "beastmode:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+                "scanned_date": "12/14"
+              },
+              {
+                "id": "tiktok",
+                "key": "beastmode:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+                "scanned_date": "12/14"
+              }
+            ],
+            "missing_count": 0
+          }
+        ],
+        "scheduled_sf": [
+          "12/17",
+          "12/18"
+        ],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "beastmode:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reel/Dg7WfygD2KG/",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리",
+            "scanned_date": "12/14",
+            "missing_count": 1
+          },
+          {
+            "id": "tiktok",
+            "key": "beastmode:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
+            "scanned_date": "12/14",
+            "missing_count": 1
+          }
+        ],
+        "missing_count": 2
+      },
+      {
+        "hub_ch_id": "02_kimdaehan",
+        "ct_key": "kimdaehan",
+        "name": "건축천재 김대한",
+        "avatar": "./avatars/kimdaehan.webp",
+        "color": "#0369a1",
+        "mono": "김",
+        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
+        "has_lf": false,
+        "youtube_sf": {
+          "id": "MutQ4DFixQw",
+          "title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패",
+          "thumb": "https://i.ytimg.com/vi/MutQ4DFixQw/maxresdefault.jpg",
+          "date": "12/16",
+          "date_ymd": "2026-12-16",
+          "days_ago": 1,
+          "url": "https://www.youtube.com/watch?v=MutQ4DFixQw",
+          "is_scheduled": false,
+          "duration_sec": 73,
+          "hub_episode_id": "20261211_13_평화의_댐",
+          "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
+          "video_filename": "EP13_김대한_평화의_댐.mp4"
+        },
+        "youtube_lf": null,
+        "episodes": [
+          {
+            "yt": {
+              "id": "MutQ4DFixQw",
+              "title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패",
+              "thumb": "https://i.ytimg.com/vi/MutQ4DFixQw/maxresdefault.jpg",
+              "date": "12/16",
+              "date_ymd": "2026-12-16",
+              "days_ago": 1,
+              "url": "https://www.youtube.com/watch?v=MutQ4DFixQw",
+              "is_scheduled": false,
+              "duration_sec": 73,
+              "hub_episode_id": "20261211_13_평화의_댐",
+              "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
+              "video_filename": "EP13_김대한_평화의_댐.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7719461782640741650",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "북한 26억 톤 물폭탄 막으려고 125m 높이에 1.5m 콘크리트 갑옷까지 두른 한국 괴물 댐 ㄷㄷ 🇰🇷 #평화의댐 #임남댐...",
+                "scanned_date": "12/16"
+              }
+            ],
+            "missing_count": 2
+          },
+          {
+            "yt": {
+              "id": "FSc3a55U-M0",
+              "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
+              "thumb": "https://i.ytimg.com/vi/FSc3a55U-M0/maxresdefault.jpg",
+              "date": "12/15",
+              "date_ymd": "2026-12-15",
+              "days_ago": 2,
+              "url": "https://www.youtube.com/watch?v=FSc3a55U-M0",
+              "is_scheduled": false,
+              "duration_sec": 74,
+              "hub_episode_id": "20261211_12_시화호_조력발전소",
+              "hub_episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
+              "video_filename": "EP12_김대한_시화호_조력발전소.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
+                "scanned_date": "12/15"
+              }
+            ],
+            "missing_count": 2
+          },
+          {
+            "yt": {
+              "id": "tTsnZShIugs",
+              "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
+              "thumb": "https://i.ytimg.com/vi/tTsnZShIugs/maxresdefault.jpg",
+              "date": "12/14",
+              "date_ymd": "2026-12-14",
+              "days_ago": 3,
+              "url": "https://www.youtube.com/watch?v=tTsnZShIugs",
+              "is_scheduled": false,
+              "duration_sec": 110,
+              "hub_episode_id": "20261206_09_두바이_아틀란티스_더_로열",
+              "hub_episode_title": "9호 — 두바이 아틀란티스 더 로열 (1박 1억 두바이 레고 호텔에 1,300톤 다리 띄운 한국 공법)",
+              "video_filename": "EP09_김대한_두바이_아틀란티스_더_로열.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7716289733957094657",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇰🇷 왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까  #아틀란티스더로열 #쌍용건설 #두바이호텔 #한국건설사 ...",
+                "scanned_date": "12/14"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "KmaEkQxkBdg",
+              "title": "논밭에 여의도 5배 세계최고 기지를 세운 한국",
+              "thumb": "https://i.ytimg.com/vi/KmaEkQxkBdg/maxresdefault.jpg",
+              "date": "12/13",
+              "date_ymd": "2026-12-13",
+              "days_ago": 4,
+              "url": "https://www.youtube.com/watch?v=KmaEkQxkBdg",
+              "is_scheduled": false,
+              "duration_sec": 52,
+              "hub_episode_id": "20261207_11_평택_캠프_험프리스",
+              "hub_episode_title": "11호(콜라보 2호) — 평택 캠프 험프리스 (평택 논밭에 여의도 5배 미국 도시를 세운 한국)",
+              "video_filename": "EP11_김대한_평택_캠프_험프리스.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7718740667333152007",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "평택 논밭 밑을 걷어내니 여의도 5배 크기 세계 최대 해외 미군기지가 숨어 있었다 ㄷㄷ 🇰🇷🇺🇸 1,100만㎥ 성토 + 51...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "u6uqCbYLwDQ",
+              "title": "1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국",
+              "thumb": "https://i.ytimg.com/vi/u6uqCbYLwDQ/maxresdefault.jpg",
+              "date": "12/12",
+              "date_ymd": "2026-12-12",
+              "days_ago": 5,
+              "url": "https://www.youtube.com/watch?v=u6uqCbYLwDQ",
+              "is_scheduled": false,
+              "duration_sec": 111,
+              "hub_episode_id": "20261205_08_남극_장보고_과학기지",
+              "hub_episode_title": "8호 — 남극 장보고 과학기지 (1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국)",
+              "video_filename": "EP08_김대한_남극_장보고_과학기지.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7718471804020444422",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국 건설사의 미친 작전 🇰🇷 #장보고과학기지 #현대건설 #아라...",
+                "scanned_date": "12/13"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "SfzyTHsRYzY",
+              "title": "중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리",
+              "thumb": "https://i.ytimg.com/vi/SfzyTHsRYzY/maxresdefault.jpg",
+              "date": "12/11",
+              "date_ymd": "2026-12-11",
+              "days_ago": 6,
+              "url": "https://www.youtube.com/watch?v=SfzyTHsRYzY",
+              "is_scheduled": false,
+              "duration_sec": 74,
+              "hub_episode_id": "20261207_10_카중굴라_대교",
+              "hub_episode_title": "10호 — 보츠와나·잠비아 카중굴라 대교 (중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리)",
+              "video_filename": "EP10_김대한_카중굴라_대교(v3).mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717438965057375509",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "중국 일본 꺾고 아프리카 4개국 국경 135m 틈새에 곡선 다리 놔버린 한국 건설사 🇰🇷 #카중굴라대교 #대우건설 #한국건설...",
+                "scanned_date": "12/16"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "SVdIgLRmxJ4",
+              "title": "철벽 없이 '물'로 바닷속 130m에 기름 900만 배럴 가둔 한국 공법",
+              "thumb": "https://i.ytimg.com/vi/SVdIgLRmxJ4/maxresdefault.jpg",
+              "date": "12/10",
+              "date_ymd": "2026-12-10",
+              "days_ago": 7,
+              "url": "https://www.youtube.com/watch?v=SVdIgLRmxJ4",
+              "is_scheduled": false,
+              "duration_sec": 102,
+              "hub_episode_id": "20261204_07_주롱_해저_유류비축기지",
+              "hub_episode_title": "7호 — 싱가포르 주롱 해저 유류비축기지 (철벽 없이 '물'로 기름 900만 배럴 가둔 한국 공법)",
+              "video_filename": "김대한_7호_주롱_해저_유류비축기지.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7719461782640741650",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "북한 26억 톤 물폭탄 막으려고 125m 높이에 1.5m 콘크리트 갑옷까지 두른 한국 괴물 댐 ㄷㄷ 🇰🇷 #평화의댐 #임남댐...",
+                "scanned_date": "12/16"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "MurE3cN79T4",
+              "title": "프랑스는 17년에 1기, 한국이 3년만에 끝냈던 이유",
+              "thumb": "https://i.ytimg.com/vi/MurE3cN79T4/maxresdefault.jpg",
+              "date": "12/8",
+              "date_ymd": "2026-12-08",
+              "days_ago": 9,
+              "url": "https://www.youtube.com/watch?v=MurE3cN79T4",
+              "is_scheduled": false,
+              "duration_sec": 94,
+              "hub_episode_id": "20261203_06_UAE_바라카_원전",
+              "hub_episode_title": "6호 — UAE 바라카 원전 (프랑스 1기 17년 vs 한국 50도 사막 12년 4기)",
+              "video_filename": "김대한_6호_UAE_바라카_원전.mp4"
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+                "scanned_date": "12/16"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+                "scanned_date": ""
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7712314195118673160",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "50도 사막에 물 대신 얼음 수천 톤 갈아 넣어 세계 1위 828m 빌딩 세운 한국 건설사 🇰🇷🧊 세계 1위 부르즈 할리파,...",
+                "scanned_date": "11/26"
+              }
+            ],
+            "missing_count": 0
+          }
+        ],
+        "scheduled_sf": [
+          "12/17"
+        ],
+        "scheduled_lf": [],
+        "platforms": [
+          {
+            "id": "instagram",
+            "key": "kimdaehan:instagram",
+            "name": "인스타",
+            "launch": "meta_business",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reel/DhAcpF3QBxI/",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대",
+            "scanned_date": "12/16",
+            "missing_count": 2
+          },
+          {
+            "id": "facebook",
+            "key": "kimdaehan:facebook",
+            "name": "페북",
+            "launch": "meta_business",
+            "profile_url": "https://www.facebook.com/reel/4236729296463762/?s=fb_shorts_profile&stack_idx=0",
+            "status": "missing",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일… 더 보기",
+            "scanned_date": "",
+            "missing_count": 2
+          },
+          {
+            "id": "tiktok",
+            "key": "kimdaehan:tiktok",
+            "name": "틱톡",
+            "launch": "tiktok",
+            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7719461782640741650",
+            "status": "ok",
+            "manual_ok": false,
+            "scanned_ok": true,
+            "scanned_title": "북한 26억 톤 물폭탄 막으려고 125m 높이에 1.5m 콘크리트 갑옷까지 두른 한국 괴물 댐 ㄷㄷ 🇰🇷 #평화의댐 #임남댐...",
+            "scanned_date": "12/16",
+            "missing_count": 0
+          }
+        ],
+        "missing_count": 4
+      }
+    ]
+  }
 }
