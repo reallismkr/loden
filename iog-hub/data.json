@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 20:35 (파타야)",
+  "updated_at": "2026-12-17 20:36 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -11006,9 +11006,9 @@
   ],
   "ct_synced_at": "2026-12-17 22:00:52 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 20:35",
-    "scanned_at": "2026-12-17T13:35:06.000Z",
-    "total_missing": 5,
+    "updated_at": "2026-12-17 20:36",
+    "scanned_at": "2026-12-17T13:36:34.000Z",
+    "total_missing": 4,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11099,15 +11099,15 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에...",
-                "scanned_date": "12/18"
+                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/17 20:36"
               }
             ],
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "yt": {
@@ -11274,8 +11274,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에...",
-                "scanned_date": "12/18"
+                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/17"
               }
             ],
             "missing_count": 3
@@ -11559,8 +11559,8 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에...",
-                "scanned_date": "12/18"
+                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/17"
               }
             ],
             "missing_count": 0
@@ -11600,16 +11600,16 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에...",
-            "scanned_date": "12/18",
-            "missing_count": 2
+            "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
+            "scanned_date": "12/17 20:36",
+            "missing_count": 1
           }
         ],
-        "missing_count": 5
+        "missing_count": 4
       },
       {
         "hub_ch_id": "06_beastmode",
