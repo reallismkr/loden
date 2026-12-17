@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 03:44 KST",
+  "updated_at": "2026-12-18 03:46 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -22,7 +22,17 @@
           "episode_id": "SF15_KF21_링크K_전술통신망",
           "episode_title": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
           "updated_at": "2026-12-18",
+          "folder_url": "https://drive.google.com/drive/folders/1Hzr3TxObe_UpOepB2lIJylgP4WfWGKw3",
           "schedule_note": "[2026-12-18(금)] 권장 예약: 12/20(일) 20:00 KST (12/18 PPL 보호 버퍼 이후 · 트랙 A 1분 역주행 연금 전용 · 57.66초 · 광고 0초)",
+          "videos": [
+            {
+              "name": "SF15_KF21_링크K_전술통신망.mp4",
+              "filename": "SF15_KF21_링크K_전술통신망.mp4",
+              "sizeMB": 65.35,
+              "viewUrl": "https://drive.google.com/file/d/1sRJOiEe9aV6-cnuPfniJJzk559vEZMIV/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1sRJOiEe9aV6-cnuPfniJJzk559vEZMIV&export=download&confirm=t"
+            }
+          ],
           "platforms": [
             {
               "id": "youtube",
