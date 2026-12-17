@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 20:00 (파타야)",
+  "updated_at": "2026-12-17 20:33 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -11006,9 +11006,9 @@
   ],
   "ct_synced_at": "2026-12-17 22:00:52 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 20:00",
-    "scanned_at": "2026-12-17T00:12:39.000Z",
-    "total_missing": 7,
+    "updated_at": "2026-12-17 20:33",
+    "scanned_at": "2026-12-17T13:33:53.000Z",
+    "total_missing": 6,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11688,15 +11688,15 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "오직 총을 똑바로 쏘기 위해 앞바퀴를 옆으로 30cm 치워버린 A-10의 변태 설계",
-                "scanned_date": "12/17"
+                "scanned_title": "K2 탄피 회수 뺨치는 A-10의 100% 빈 탄피 자동 회수 시스템! 근데 방아쇠 당기면 엔진이 꺼진다? 🔥 #A10 #탄피회수 #GAU8 #전투기 #밀리터리",
+                "scanned_date": "12/17 20:33"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -12004,16 +12004,16 @@
             "key": "beastmode:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "오직 총을 똑바로 쏘기 위해 앞바퀴를 옆으로 30cm 치워버린 A-10의 변태 설계",
-            "scanned_date": "12/17",
-            "missing_count": 1
+            "scanned_title": "K2 탄피 회수 뺨치는 A-10의 100% 빈 탄피 자동 회수 시스템! 근데 방아쇠 당기면 엔진이 꺼진다? 🔥 #A10 #탄피회수 #GAU8 #전투기 #밀리터리",
+            "scanned_date": "12/17 20:33",
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
