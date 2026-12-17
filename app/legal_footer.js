@@ -12,7 +12,7 @@
     email: "reallismkr@gmail.com",
     bizRegNo: "713-27-00909",
     mailOrderNo: "통신판매업 신고 진행 중",
-    address: "사업장 소재지 등록 예정 (대한민국)",
+    address: "대전광역시 서구 배재로 55, 203동 204호(도마동, 한화포레나 대전월평공원 2단지)",
     phone: "010-4059-5060",
   };
 

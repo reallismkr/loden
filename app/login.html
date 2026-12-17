@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdn.portone.io https://*.portone.io https://*.iamport.co https://*.tosspayments.com https://*.paypal.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data: https://*.portone.io https://*.iamport.co https://*.tosspayments.com https://*.paypal.com; media-src 'self'; connect-src 'self' https://*.supabase.co https://*.portone.io https://*.iamport.co https://*.tosspayments.com https://*.paypal.com; frame-src 'self' https://*.portone.io https://*.iamport.co https://*.tosspayments.com https://*.paypal.com; object-src 'none'; base-uri 'self'; form-action 'self' https://*.portone.io https://*.iamport.co https://*.tosspayments.com https://*.paypal.com;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdn.portone.io https://*.portone.io https://*.iamport.co https://*.inicis.com https://*.tosspayments.com https://*.paypal.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://*.inicis.com; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data: https://*.portone.io https://*.iamport.co https://*.inicis.com https://*.tosspayments.com https://*.paypal.com; media-src 'self'; connect-src 'self' https://*.supabase.co https://*.portone.io https://*.iamport.co https://*.inicis.com https://*.tosspayments.com https://*.paypal.com; frame-src 'self' https://*.portone.io https://*.iamport.co https://*.inicis.com https://*.tosspayments.com https://*.paypal.com; object-src 'none'; base-uri 'self'; form-action 'self' https://*.portone.io https://*.iamport.co https://*.inicis.com https://*.tosspayments.com https://*.paypal.com;" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>1초 시작하기 (로그인 · 가입 · PRO) — OneClip Studio</title>
   <link rel="icon" type="image/png" href="./favicon.png" />
@@ -741,7 +741,11 @@
 
         <input id="inpEmail" class="inp" type="email" placeholder="name@example.com" autocomplete="email" />
         <div id="otpWrap" style="display:none;"><input id="inpOtp" class="inp" type="text" inputmode="numeric" maxlength="6" placeholder="이메일로 받은 6자리 코드 입력" /></div>
+        <div id="pwWrap" style="display:none;"><input id="inpPassword" class="inp" type="password" placeholder="비밀번호 입력" autocomplete="current-password" /></div>
         <button id="btnEmailOtp" class="btn-sub" type="button">이메일 6자리 로그인 코드 받기</button>
+        <div style="text-align:right;margin-top:7px;">
+          <button id="btnTogglePwLogin" type="button" style="background:none;border:none;padding:0;font-size:12px;color:var(--muted);cursor:pointer;text-decoration:underline;font-family:inherit;">비밀번호로 로그인</button>
+        </div>
         <div id="authMsg" class="msg"></div>
 
         <div class="perks">
@@ -1005,7 +1009,7 @@
 
     <footer class="biz-footer">
       <div data-oc-biz-line1>상호: 아이오지(IOG) · 대표자: 박남주 · 사업자등록번호: 713-27-00909 · 통신판매업신고번호: 통신판매업 신고 진행 중</div>
-      <div data-oc-biz-line2>사업장 소재지: 사업장 소재지 등록 예정 (대한민국) · 고객센터: 010-4059-5060 · 이메일: reallismkr@gmail.com</div>
+      <div data-oc-biz-line2>사업장 소재지: 대전광역시 서구 배재로 55, 203동 204호(도마동, 한화포레나 대전월평공원 2단지) · 고객센터: 010-4059-5060 · 이메일: reallismkr@gmail.com</div>
       <div class="biz-footer-links">
         <a href="./">OneClip Studio 홈</a>
         <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer">Chrome 웹 스토어 ↗</a>
@@ -1195,11 +1199,15 @@
       const inpEmail = document.getElementById("inpEmail");
       const inpOtp = document.getElementById("inpOtp");
       const otpWrap = document.getElementById("otpWrap");
+      const inpPassword = document.getElementById("inpPassword");
+      const pwWrap = document.getElementById("pwWrap");
+      const btnTogglePwLogin = document.getElementById("btnTogglePwLogin");
       const btnOtp = document.getElementById("btnEmailOtp");
 
       const isConfigured = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase);
       const sb = isConfigured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
       let otpSent = false;
+      let pwLoginMode = false;
       let currentSession = null;
 
       function showMsg(text, kind) { msgEl.textContent = text; msgEl.className = "msg " + (kind || "info"); }
@@ -1657,6 +1665,13 @@
           }
 
           const order = cData.order;
+          const userMeta = currentSession.user.user_metadata || {};
+          const rawBuyerName = String(
+            userMeta.full_name || userMeta.name || (currentSession.user.email || "OneClip").split("@")[0] || "OneClip"
+          ).trim();
+          const buyerName = rawBuyerName.slice(0, 15) || "OneClip";
+          const buyerPhone = String(userMeta.phone || "010-0000-0000").trim();
+
           showBillingMsg("💳 안전 결제창을 여는 중입니다...", "info");
           const resp = await window.PortOne.requestPayment({
             storeId: order.storeId,
@@ -1670,6 +1685,8 @@
             customData: order.customData,
             customer: {
               customerId: currentSession.user.id,
+              fullName: buyerName,
+              phoneNumber: buyerPhone,
               email: currentSession.user.email,
             },
           });
@@ -1723,12 +1740,34 @@
         if (error) showMsg("Google 로그인 오류: " + error.message, "info");
       });
 
+      if (btnTogglePwLogin) {
+        btnTogglePwLogin.addEventListener("click", () => {
+          pwLoginMode = !pwLoginMode;
+          otpSent = false;
+          if (otpWrap) otpWrap.style.display = "none";
+          if (pwWrap) pwWrap.style.display = pwLoginMode ? "block" : "none";
+          btnOtp.textContent = pwLoginMode ? "이메일 · 비밀번호로 로그인" : "이메일 6자리 로그인 코드 받기";
+          btnTogglePwLogin.textContent = pwLoginMode ? "이메일 6자리 코드로 로그인" : "비밀번호로 로그인";
+          msgEl.className = "msg";
+          msgEl.textContent = "";
+          if (pwLoginMode && inpPassword) inpPassword.focus();
+        });
+      }
+
       btnOtp.addEventListener("click", async () => {
         if (!requireTermsConsent()) return;
         const email = (inpEmail.value || "").trim();
         if (!email || !email.includes("@")) { showMsg("올바른 이메일 주소를 입력해 주세요.", "info"); return; }
         if (!sb) {
-          showMsg("🔧 [미리보기 모드] Supabase 키 연결 후 실제 6자리 코드가 메일로 발송됩니다.", "info");
+          showMsg("🔧 [미리보기 모드] Supabase 키 연결 후 로그인할 수 있습니다.", "info");
+          return;
+        }
+        if (pwLoginMode) {
+          const password = inpPassword ? inpPassword.value : "";
+          if (!password) { showMsg("비밀번호를 입력해 주세요.", "info"); if (inpPassword) inpPassword.focus(); return; }
+          const { data, error } = await sb.auth.signInWithPassword({ email, password });
+          if (error) { showMsg("로그인 오류: " + error.message, "info"); return; }
+          if (data?.session) loadAndRenderProfile(data.session);
           return;
         }
         if (!otpSent) {
@@ -1807,7 +1846,7 @@
       }
     })();
   </script>
-  <script src="./legal_footer.js?v=4.4.5" defer></script>
+  <script src="./legal_footer.js?v=4.4.6" defer></script>
   <script src="./install_guide_modal.js?v=4.4.5" defer></script>
 </body>
 </html>

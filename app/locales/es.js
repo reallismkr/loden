@@ -1062,7 +1062,7 @@ window.ONECLIP_LOCALES["es"] = {
   "빈 여백 기준 스마트 A4 분할 후 즉시 PDF 저장": "División inteligente A4 según márgenes en blanco y guardado inmediato en PDF",
   "빈 여백 줄 감지 → 글자 안 잘림 ↓": "Detección de líneas en blanco → Sin cortar texto ↓",
   "빨간 ✕ 버튼 클릭 → 패널 숨김": "Clic en el botón rojo ✕ → oculta el panel",
-  "사업장 소재지: 사업장 소재지 등록 예정 (대한민국) · 고객센터: 010-4059-5060 · 이메일: reallismkr@gmail.com": "Dirección: República de Corea (en actualización) · Tel: +82-10-4059-5060 · Email: reallismkr@gmail.com",
+  "사업장 소재지: 대전광역시 서구 배재로 55, 203동 204호(도마동, 한화포레나 대전월평공원 2단지) · 고객센터: 010-4059-5060 · 이메일: reallismkr@gmail.com": "Dirección: 203-204, 55 Baejae-ro, Seo-gu, Daejeon, República de Corea · Tel: +82-10-4059-5060 · Email: reallismkr@gmail.com",
   "사용 개시 후 환불:": "Tras iniciar el uso:",
   "사용 완료": "Canjeado",
   "사용기능법": "Guía de funciones",
