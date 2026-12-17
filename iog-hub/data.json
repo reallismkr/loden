@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 16:59 (파타야)",
+  "updated_at": "2026-12-17 18:00 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -80,7 +80,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 13999
+          "yt_views": 14066
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -330,10 +330,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 0
+          "yt_views": 652
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
@@ -449,7 +449,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "l46HZIMt6k8",
-          "yt_views": 5795
+          "yt_views": 5864
         },
         {
           "episode_id": "SF11_천광_레이저발진기",
@@ -541,7 +541,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 22627
+          "yt_views": 22697
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -638,7 +638,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 170355
+          "yt_views": 170532
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -725,7 +725,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 64530
+          "yt_views": 64666
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -822,7 +822,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 363286
+          "yt_views": 363318
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -915,7 +915,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 25933
+          "yt_views": 25947
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -1124,13 +1124,22 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "sw25OvSLX1U",
+          "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-17 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 652
+        },
+        {
           "video_id": "l46HZIMt6k8",
           "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 5795
+          "views": 5864
         },
         {
           "video_id": "IeVLIr46c9E",
@@ -1139,16 +1148,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 22627
-        },
-        {
-          "video_id": "sw25OvSLX1U",
-          "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
-          "status": "scheduled",
-          "published_at": "2026-12-17 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
+          "views": 22697
         },
         {
           "video_id": "x44hlWELUfQ",
@@ -1157,7 +1157,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 13999
+          "views": 14066
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1166,7 +1166,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 170355
+          "views": 170532
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1175,7 +1175,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 64530
+          "views": 64666
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1184,7 +1184,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 25933
+          "views": 25947
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1193,7 +1193,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 363286
+          "views": 363318
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1211,7 +1211,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 84691
+          "views": 84729
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1238,7 +1238,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14308
+          "views": 14312
         },
         {
           "video_id": "YUld9UKFaLs",
@@ -1274,7 +1274,7 @@
           "published_at": "2026-11-28 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 120541
+          "views": 120549
         },
         {
           "video_id": "S6jt2h-40_w",
@@ -1310,7 +1310,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40220
+          "views": 40221
         },
         {
           "video_id": "yPy11CQUX9I",
@@ -1567,7 +1567,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 0
+          "yt_views": 53
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1765,7 +1765,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 2163
+          "yt_views": 2203
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -2146,7 +2146,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "tTsnZShIugs",
-          "yt_views": 1418
+          "yt_views": 1420
         },
         {
           "episode_id": "20261205_08_남극_장보고_과학기지",
@@ -2515,7 +2515,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 53
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -2533,7 +2533,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2163
+          "views": 2203
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -2551,7 +2551,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1418
+          "views": 1420
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -2820,7 +2820,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "G9JPGhpTyx4",
           "yt_views": 0
@@ -3168,7 +3168,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 9518
+          "yt_views": 9579
         },
         {
           "schema_version": "1.0",
@@ -3284,7 +3284,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
           "yt_video_id": "DB1JZA4epU4",
-          "yt_views": 1337
+          "yt_views": 1340
         },
         {
           "schema_version": "1.0",
@@ -3399,7 +3399,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 6289
+          "yt_views": 6713
         },
         {
           "schema_version": "1.0",
@@ -3975,7 +3975,7 @@
         {
           "video_id": "G9JPGhpTyx4",
           "title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか",
-          "status": "scheduled",
+          "status": "published",
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
@@ -3997,7 +3997,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1337
+          "views": 1340
         },
         {
           "video_id": "i5lIjzJ7ngc",
@@ -4006,7 +4006,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9518
+          "views": 9579
         },
         {
           "video_id": "2XuMathNBb4",
@@ -4015,7 +4015,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 6289
+          "views": 6713
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -8581,7 +8581,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472408
+          "views": 472412
         },
         {
           "video_id": "LwhojAltQPk",
@@ -8935,7 +8935,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1256
+          "yt_views": 1258
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
@@ -9156,7 +9156,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1243
+          "yt_views": 1250
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -9254,7 +9254,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 08:00",
           "yt_video_id": "T5gS3mURtSk",
-          "yt_views": 1266
+          "yt_views": 1268
         },
         {
           "episode_id": "EP05_Canopy_Explosive_Cord_MDC",
@@ -10049,7 +10049,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1256
+          "views": 1258
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -10058,7 +10058,7 @@
           "published_at": "2026-12-16 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1266
+          "views": 1268
         },
         {
           "video_id": "6SchU1Wb9fQ",
@@ -10076,7 +10076,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1243
+          "views": 1250
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -10500,7 +10500,7 @@
           ],
           "yt_video_id": "Lar34mpA-DY",
           "published_at": "2026-12-15 19:30",
-          "yt_views": 308
+          "yt_views": 309
         }
       ],
       "ct_schedule": [
@@ -10547,7 +10547,7 @@
           "published_at": "2026-12-15 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 308
+          "views": 309
         },
         {
           "video_id": "0kyl6357RoA",
@@ -11004,11 +11004,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-17 18:59:39 KST",
+  "ct_synced_at": "2026-12-17 20:00:03 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 16:59",
+    "updated_at": "2026-12-17 18:00",
     "scanned_at": "2026-12-17T00:12:39.000Z",
-    "total_missing": 3,
+    "total_missing": 6,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11020,19 +11020,19 @@
         "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
         "has_lf": true,
         "youtube_sf": {
-          "id": "l46HZIMt6k8",
-          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
-          "date": "12/16",
-          "date_ymd": "2026-12-16",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
+          "id": "sw25OvSLX1U",
+          "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/sw25OvSLX1U/maxresdefault.jpg",
+          "date": "12/17",
+          "date_ymd": "2026-12-17",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=sw25OvSLX1U",
           "is_scheduled": false,
           "is_long": false,
-          "duration_sec": 60,
-          "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-          "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4",
+          "duration_sec": 118,
+          "hub_episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
+          "hub_episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
+          "video_filename": "SF14_LF04파생2_2분_K9중국SH15비교.mp4",
           "local_mp4_matched": false
         },
         "youtube_lf": {
@@ -11052,6 +11052,63 @@
           "local_mp4_matched": false
         },
         "episodes": [
+          {
+            "yt": {
+              "id": "sw25OvSLX1U",
+              "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/sw25OvSLX1U/maxresdefault.jpg",
+              "date": "12/17",
+              "date_ymd": "2026-12-17",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=sw25OvSLX1U",
+              "is_scheduled": false,
+              "is_long": false,
+              "duration_sec": 118,
+              "hub_episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
+              "hub_episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
+              "video_filename": "SF14_LF04파생2_2분_K9중국SH15비교.mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
+                "scanned_date": "12/18"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
+                "scanned_date": "12/18"
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에...",
+                "scanned_date": "12/18"
+              }
+            ],
+            "missing_count": 3
+          },
           {
             "yt": {
               "id": "l46HZIMt6k8",
@@ -11507,68 +11564,9 @@
               }
             ],
             "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "_Sfylzbu5-4",
-              "title": "중동, 천궁 또 실전 대박… “세계최고” 대놓고 극찬하자 사우디가 한국에 매달린 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/_Sfylzbu5-4/maxresdefault.jpg",
-              "date": "12/4",
-              "date_ymd": "2026-12-04",
-              "days_ago": 13,
-              "url": "https://www.youtube.com/watch?v=_Sfylzbu5-4",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 97,
-              "hub_episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
-              "hub_episode_title": "2M_06 — 중동, 천궁 또 실전 대박 “세계최고” 대놓고 극찬 (3중 차단 실리콘 틈새 문풍지)",
-              "video_filename": "리얼리즘 2분쇼츠(1).mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중동, 천궁 또 실전 대박… “세계최고” 대놓고 극찬 쏟아진 이유ㄷㄷ 지난 11월 24일, 사우디가 2028년 받기로 한 한국 '천궁-2'를 내년으로 앞당겨 달라고 한국에 매달리고 있다는 소식이 전해졌습니다. 아랍권 유력 군사매체 '디펜스 아랍'까지 세계 11대 방공체계에 동아시아 유일하게 한국 '천궁-2'와 'L-SAM'을 나란히 올려버렸는데요. ✔️ 패트리엇 1/3 가격이라 무시받다 UAE 실전 96% 요격률로 전 세계 충격 ✔️ 발사관 압축가스 360도 '콜드론치' + 마하 5 측추력기 정면 직격 파괴(Hit-to-Kill) ✔️ 상층 L-SAM · 중층 천궁-2 · 저고도 천광 레이저까지 독자 3중 다층 방공망 완성 하늘은 3중 방공망으로 철벽같이 막았는데, 올겨울 우리 집 창틀 칼바람은 어떻게 막고 계신가요? 댓글로 의견 남겨주세요! #천궁2 #LSAM #K방산 #중동방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/4"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중동, 천궁 또 실전 대박… “세계최고” 대놓고 극찬 쏟아진 이유ㄷㄷ 지난 11월 24일, 사우디가 2028년 받기로 한 한국 '천궁-2'를 내년으로 앞당겨 달라고 한국에 매달리고 있다는 소식이 전해졌습니다. 아랍권 유력 군사매체 '디펜스 아랍'까지 세계 11대 방공체계에 동아시아 유일하게 한국 '천궁-2'와 'L-SAM'을 나란히 올려버렸는데요. ✔️ 패트리엇 1/3 가격이라 무시받다 UAE 실전 96% 요격률로 전 세계 충격 ✔️ 발사관 압축가스 360도 '콜드론치' + 마하 5 측추력기 정면 직격 파괴(Hit-to-Kill) ✔️ 상층 L-SAM · 중층 천궁-2 · 저고도 천광 레이저까지 독자 3중 다층 방공망 완성 하늘은 3중 방공망으로 철벽같이 막았는데, 올겨울 우리 집 창틀 칼바람은 어떻게 막고 계신가요? 댓글로 의견 남겨주세요! #천궁2 #LSAM #K방산 #중동방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/4"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7715398986773073172",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중동, 천궁 또 실전 대박ㄷㄷ 실전 요격률 96% 찍자 사우디 조기인도 급구 + UAE L-SAM까지 통째 계약! 대한민국 ...",
-                "scanned_date": "12/4"
-              }
-            ],
-            "missing_count": 0
           }
         ],
-        "scheduled_sf": [
-          "12/17"
-        ],
+        "scheduled_sf": [],
         "scheduled_lf": [],
         "platforms": [
           {
@@ -11577,12 +11575,12 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "scheduled",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 대신, 1억짜리 유도포탄을 10분의 1 가격에 명중률 6배로 끌어올리는 국산 탄도수정신관으로 정면 돌파해 버렸습니다. 심지어 다음 단계는 포탄 자체가 마하 3 초소형 제트엔진으로 변신해 100~120km를 날아가는 155mm 램제트 포탄. 대한민국 방산 연구진의 역발상, 진짜 소름 돋지 않나요? 응원 한마디 댓글로 남겨주세요!",
-            "scanned_date": "12/18 6:00",
-            "missing_count": 1
+            "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
+            "scanned_date": "12/18",
+            "missing_count": 2
           },
           {
             "id": "facebook",
@@ -11590,12 +11588,12 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "scheduled",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 대신, 1억짜리 유도포탄을 10분의 1 가격에 명중률 6배로 끌어올리는 국산 탄도수정신관으로 정면 돌파해 버렸습니다. 심지어 다음 단계는 포탄 자체가 마하 3 초소형 제트엔진으로 변신해 100~120km를 날아가는 155mm 램제트 포탄. 대한민국 방산 연구진의 역발상, 진짜 소름 돋지 않나요? 응원 한마디 댓글로 남겨주세요!",
-            "scanned_date": "12/18 6:00",
-            "missing_count": 1
+            "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
+            "scanned_date": "12/18",
+            "missing_count": 2
           },
           {
             "id": "tiktok",
@@ -11603,15 +11601,15 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@reallismkr",
-            "status": "scheduled",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에...",
-            "scanned_date": "12/18 6:00",
-            "missing_count": 1
+            "scanned_date": "12/18",
+            "missing_count": 2
           }
         ],
-        "missing_count": 3
+        "missing_count": 6
       },
       {
         "hub_ch_id": "06_beastmode",
