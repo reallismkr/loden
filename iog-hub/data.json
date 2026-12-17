@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 16:30 (파타야)",
+  "updated_at": "2026-12-17 16:59 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -80,7 +80,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 13935
+          "yt_views": 13999
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -541,7 +541,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 22570
+          "yt_views": 22627
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -638,7 +638,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 170175
+          "yt_views": 170355
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -725,7 +725,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 64389
+          "yt_views": 64530
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -822,7 +822,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 363240
+          "yt_views": 363286
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -915,7 +915,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 25915
+          "yt_views": 25933
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -1139,7 +1139,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 22570
+          "views": 22627
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1157,7 +1157,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 13935
+          "views": 13999
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1166,7 +1166,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 170175
+          "views": 170355
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1175,7 +1175,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 64389
+          "views": 64530
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1184,7 +1184,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 25915
+          "views": 25933
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1193,7 +1193,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 363240
+          "views": 363286
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1202,7 +1202,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 13184
+          "views": 13207
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -1211,7 +1211,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 84667
+          "views": 84691
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1319,7 +1319,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74742
+          "views": 74749
         },
         {
           "video_id": "-40e_1CtaNs",
@@ -1564,7 +1564,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
           "yt_views": 0
@@ -1765,7 +1765,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 2162
+          "yt_views": 2163
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -2509,6 +2509,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "rJRglB2NsH8",
+          "title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국",
+          "status": "published",
+          "published_at": "2026-12-17 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "Qc5mRihGAs4",
           "title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창",
           "status": "scheduled",
@@ -2524,16 +2533,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2162
-        },
-        {
-          "video_id": "rJRglB2NsH8",
-          "title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국",
-          "status": "scheduled",
-          "published_at": "2026-12-17 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
+          "views": 2163
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -2677,7 +2677,7 @@
           "published_at": "2026-11-19 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2036
+          "views": 2037
         },
         {
           "video_id": "qMUlDvNW26I",
@@ -2938,7 +2938,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "YK9yYRLwBYE",
-          "yt_views": 1244
+          "yt_views": 1248
         },
         {
           "schema_version": "1.0",
@@ -3168,7 +3168,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 9477
+          "yt_views": 9518
         },
         {
           "schema_version": "1.0",
@@ -3284,7 +3284,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
           "yt_video_id": "DB1JZA4epU4",
-          "yt_views": 1335
+          "yt_views": 1337
         },
         {
           "schema_version": "1.0",
@@ -3988,7 +3988,7 @@
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1244
+          "views": 1248
         },
         {
           "video_id": "DB1JZA4epU4",
@@ -3997,7 +3997,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1335
+          "views": 1337
         },
         {
           "video_id": "i5lIjzJ7ngc",
@@ -4006,7 +4006,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9477
+          "views": 9518
         },
         {
           "video_id": "2XuMathNBb4",
@@ -7831,7 +7831,7 @@
           "schedule_note": "[2026-12-15(화)]",
           "published_at": "2026-12-15 20:30",
           "yt_video_id": "vFEsc83j5r4",
-          "yt_views": 8
+          "yt_views": 9
         },
         {
           "episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
@@ -8339,7 +8339,7 @@
           "publish_status": "published",
           "published_at": "2026-12-08 20:30",
           "yt_video_id": "xphxgILcOfk",
-          "yt_views": 1904
+          "yt_views": 1905
         },
         {
           "episode_id": "BM_04_팰렁스_CIWS_CRAM_자동방공기관포",
@@ -8473,7 +8473,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 8
+          "views": 9
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -8527,7 +8527,7 @@
           "published_at": "2026-12-08 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1904
+          "views": 1905
         },
         {
           "video_id": "gzMtqvk8qRI",
@@ -8572,7 +8572,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1600
+          "views": 1602
         },
         {
           "video_id": "askhJ63vkOQ",
@@ -8935,7 +8935,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1219
+          "yt_views": 1256
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
@@ -9058,7 +9058,7 @@
           "is_short": false,
           "published_at": "2026-12-14 08:00",
           "yt_video_id": "j5pRIJx62XQ",
-          "yt_views": 202
+          "yt_views": 203
         },
         {
           "episode_id": "EP10_Carrier_Full_Throttle_Mk7",
@@ -9744,7 +9744,7 @@
           "publish_status": "published",
           "published_at": "2026-12-10 22:00",
           "yt_video_id": "X5M-omJLlfI",
-          "yt_views": 1284
+          "yt_views": 1285
         },
         {
           "episode_id": "EP03_F35_Engine_Melting_Paradox",
@@ -10049,7 +10049,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1219
+          "views": 1256
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -10094,7 +10094,7 @@
           "published_at": "2026-12-14 08:00",
           "is_short": false,
           "track": "longform",
-          "views": 202
+          "views": 203
         },
         {
           "video_id": "MGFnPwpHYUY",
@@ -10130,7 +10130,7 @@
           "published_at": "2026-12-10 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1284
+          "views": 1285
         },
         {
           "video_id": "Iise1vyA9WE",
@@ -10832,7 +10832,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "002sbS7hjww",
           "yt_views": 0
@@ -10965,6 +10965,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "002sbS7hjww",
+          "title": "전자레인지에 은박지 넣으면 딱 3초 만에 벌어지는 일 ⚡ #shorts",
+          "status": "published",
+          "published_at": "2026-12-17 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "SAHNbDxVqw0",
           "title": "전자레인지에 포도 두 알 넣으면 미니 태양이 만들어지는 이유 🍇🔥 #shorts",
           "status": "published",
@@ -10990,23 +10999,14 @@
           "is_short": false,
           "track": "longform",
           "views": 2
-        },
-        {
-          "video_id": "002sbS7hjww",
-          "title": "전자레인지에 은박지 넣으면 딱 3초 만에 벌어지는 일 ⚡ #shorts",
-          "status": "scheduled",
-          "published_at": "2026-12-17 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
         }
       ],
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-17 17:59:15 KST",
+  "ct_synced_at": "2026-12-17 18:59:39 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 16:30",
+    "updated_at": "2026-12-17 16:59",
     "scanned_at": "2026-12-17T00:12:39.000Z",
     "total_missing": 3,
     "channels": [
@@ -12028,23 +12028,80 @@
         "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
         "has_lf": false,
         "youtube_sf": {
-          "id": "MutQ4DFixQw",
-          "title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패",
-          "thumb": "https://i.ytimg.com/vi/MutQ4DFixQw/maxresdefault.jpg",
-          "date": "12/16",
-          "date_ymd": "2026-12-16",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=MutQ4DFixQw",
+          "id": "rJRglB2NsH8",
+          "title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국",
+          "thumb": "https://i.ytimg.com/vi/rJRglB2NsH8/maxresdefault.jpg",
+          "date": "12/17",
+          "date_ymd": "2026-12-17",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=rJRglB2NsH8",
           "is_scheduled": false,
           "is_long": false,
-          "duration_sec": 73,
-          "hub_episode_id": "20261211_13_평화의_댐",
-          "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
-          "video_filename": "EP13_김대한_평화의_댐.mp4",
+          "duration_sec": 79,
+          "hub_episode_id": "20261211_14_브루나이_템부롱_대교",
+          "hub_episode_title": "14호 — 브루나이 템부롱 대교 (중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국)",
+          "video_filename": "EP14_김대한_브루나이_템부롱_대교.mp4",
           "local_mp4_matched": false
         },
         "youtube_lf": null,
         "episodes": [
+          {
+            "yt": {
+              "id": "rJRglB2NsH8",
+              "title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국",
+              "thumb": "https://i.ytimg.com/vi/rJRglB2NsH8/maxresdefault.jpg",
+              "date": "12/17",
+              "date_ymd": "2026-12-17",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=rJRglB2NsH8",
+              "is_scheduled": false,
+              "is_long": false,
+              "duration_sec": 79,
+              "hub_episode_id": "20261211_14_브루나이_템부롱_대교",
+              "hub_episode_title": "14호 — 브루나이 템부롱 대교 (중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국)",
+              "video_filename": "EP14_김대한_브루나이_템부롱_대교.mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "중국 헐값 입찰을 꺾고 가장 비싼 가격을 써내고도 30km 바다 대교 핵심 구간을 따낸 한국 건설사 🇰🇷 1️⃣ 얕은 갯벌 대형 크레인 진입 불가 → 공장 사전제작 + 바다 위 공중 조립 역발상 2️⃣ 유럽 맞춤 제작 '쌍둥이 런칭 갠트리' → 길이 50m·870톤 상판 양쪽 두 개씩(1,700톤) 동시 인양·시공 속도 4배 3️⃣ 아파트 35층 높이 사장교 주탑 + 핵심 해상 구간 14.5km 완성 → 4시간 바닷길을 단 20분으로 단축 가장 비싼 가격을 부르고도 결국 한국한테 맡긴 걸 보면, 브루나이도 싸구려보다 제대로 된 실력을 알아본 셈이네요.",
+                "scanned_date": "12/17 4:00"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "중국 헐값 입찰을 꺾고 가장 비싼 가격을 써내고도 30km 바다 대교 핵심 구간을 따낸 한국 건설사 🇰🇷 1️⃣ 얕은 갯벌 대형 크레인 진입 불가 → 공장 사전제작 + 바다 위 공중 조립 역발상 2️⃣ 유럽 맞춤 제작 '쌍둥이 런칭 갠트리' → 길이 50m·870톤 상판 양쪽 두 개씩(1,700톤) 동시 인양·시공 속도 4배 3️⃣ 아파트 35층 높이 사장교 주탑 + 핵심 해상 구간 14.5km 완성 → 4시간 바닷길을 단 20분으로 단축 가장 비싼 가격을 부르고도 결국 한국한테 맡긴 걸 보면, 브루나이도 싸구려보다 제대로 된 실력을 알아본 셈이네요.",
+                "scanned_date": "12/17 4:00"
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "중국 헐값 꺾고 최고가 써내고도 1,700톤 상판 두 개씩 찍어낸 한국 건설사 🇰🇷 #템부롱대교 #DL이앤씨 #한국건설사 #토목공학 #건축천재김대한",
+                "scanned_date": "12/17 16:00"
+              }
+            ],
+            "missing_count": 0
+          },
           {
             "yt": {
               "id": "MutQ4DFixQw",
@@ -12329,67 +12386,9 @@
               }
             ],
             "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "SfzyTHsRYzY",
-              "title": "중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리",
-              "thumb": "https://i.ytimg.com/vi/SfzyTHsRYzY/maxresdefault.jpg",
-              "date": "12/11",
-              "date_ymd": "2026-12-11",
-              "days_ago": 6,
-              "url": "https://www.youtube.com/watch?v=SfzyTHsRYzY",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 74,
-              "hub_episode_id": "20261207_10_카중굴라_대교",
-              "hub_episode_title": "10호 — 보츠와나·잠비아 카중굴라 대교 (중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리)",
-              "video_filename": "EP10_김대한_카중굴라_대교(v3).mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대우건설이 둘 다 꺾고 단독으로 끝냈습니다. 1️⃣ 4개국 국경 맞물린 135m 틈새 → 영해 침범 피하려 923m 곡선 설계 2️⃣ 도로 + 무거운 화물 열차 동시 통과 → 사장교+일반교 하이브리드 '엑스트라도즈드' 6주탑 3️⃣ 1,800km 육로 수송 + 잠베지강 한복판 강철 물막이 암반 기초 → 통관 1주일에서 2시간 이내 단축 남의 나라 땅은 1cm도 안 밟고 깔끔하게 비켜 간 걸 보니, 눈치도 실력도 참 한국답긴 하네요.",
-                "scanned_date": "12/16"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "강을 건너는 다리를 왜 일부러 휘어서 지었을까요? 🇰🇷 일본이 돈을 대고 중국이 저가로 밀어붙였던 아프리카 4개국 국경의 40년 숙원, 결국 한국 대우건설이 둘 다 꺾고 단독으로 끝냈습니다. 1️⃣ 4개국 국경 맞물린 135m 틈새 → 영해 침범 피하려 923m 곡선 설계 2️⃣ 도로 + 무거운 화물 열차 동시 통과 → 사장교+일반교 하이브리드 '엑스트라도즈드' 6주탑 3️⃣ 1,800km 육로 수송 + 잠베지강 한복판 강철 물막이 암반 기초 → 통관 1주일에서 2시간 이내 단축 남의 나라 땅은 1cm도 안 밟고 깔끔하게 비켜 간 걸 보니, 눈치도 실력도 참 한국답긴 하네요.",
-                "scanned_date": "12/16"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중국 일본 꺾고 아프리카 4개국 국경 135m 틈새에 곡선 다리 놔버린 한국 건설사 🇰🇷 #카중굴라대교 #대우건설 #한국건설사 #토목공학 #건축천재김대한EP10_김대한_카중굴라_대교(1)",
-                "scanned_date": "12/16"
-              }
-            ],
-            "missing_count": 0
           }
         ],
         "scheduled_sf": [
-          "12/17",
           "12/18"
         ],
         "scheduled_lf": [],
@@ -12399,12 +12398,12 @@
             "key": "kimdaehan:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
             "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "북한이 26억 톤 물폭탄을 터뜨려도 끝까지 버텨내는 대한민국의 괴물 방패 🇰🇷 2002년 북한 임남댐 꼭대기가 갈라진 모습이 위성에 포착되자, 한국 토목이 강원도 화천에 완성해 낸 '불사신 댐'의 3단계 비밀. 1️⃣ 거대한 돌산으로 충격을 흡수하고 앞면만 콘크리트 방패로 감싼 석괴댐(CFRD) 공법 2️⃣ 댐 밑 화강암 암반에 지름 10m 초대형 배수터널 4개를 뚫어 물폭탄 초고속 방출 3️⃣ 북한보다 더 높은 125m",
-            "scanned_date": "12/17 16:00",
+            "scanned_title": "중국 헐값 입찰을 꺾고 가장 비싼 가격을 써내고도 30km 바다 대교 핵심 구간을 따낸 한국 건설사 🇰🇷 1️⃣ 얕은 갯벌 대형 크레인 진입 불가 → 공장 사전제작 + 바다 위 공중 조립 역발상 2️⃣ 유럽 맞춤 제작 '쌍둥이 런칭 갠트리' → 길이 50m·870톤 상판 양쪽 두 개씩(1,700톤) 동시 인양·시공 속도 4배 3️⃣ 아파트 35층 높이 사장교 주탑 + 핵심 해상 구간 14.5km 완성 → 4시간 바닷길을 단 20분으로 단축 가장 비싼 가격을 부르고도 결국 한국한테 맡긴 걸 보면, 브루나이도 싸구려보다 제대로 된 실력을 알아본 셈이네요.",
+            "scanned_date": "12/17 4:00",
             "missing_count": 0
           },
           {
@@ -12412,12 +12411,12 @@
             "key": "kimdaehan:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+            "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
             "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "북한이 26억 톤 물폭탄을 터뜨려도 끝까지 버텨내는 대한민국의 괴물 방패 🇰🇷 2002년 북한 임남댐 꼭대기가 갈라진 모습이 위성에 포착되자, 한국 토목이 강원도 화천에 완성해 낸 '불사신 댐'의 3단계 비밀. 1️⃣ 거대한 돌산으로 충격을 흡수하고 앞면만 콘크리트 방패로 감싼 석괴댐(CFRD) 공법 2️⃣ 댐 밑 화강암 암반에 지름 10m 초대형 배수터널 4개를 뚫어 물폭탄 초고속 방출 3️⃣ 북한보다 더 높은 125m",
-            "scanned_date": "12/17 16:00",
+            "scanned_title": "중국 헐값 입찰을 꺾고 가장 비싼 가격을 써내고도 30km 바다 대교 핵심 구간을 따낸 한국 건설사 🇰🇷 1️⃣ 얕은 갯벌 대형 크레인 진입 불가 → 공장 사전제작 + 바다 위 공중 조립 역발상 2️⃣ 유럽 맞춤 제작 '쌍둥이 런칭 갠트리' → 길이 50m·870톤 상판 양쪽 두 개씩(1,700톤) 동시 인양·시공 속도 4배 3️⃣ 아파트 35층 높이 사장교 주탑 + 핵심 해상 구간 14.5km 완성 → 4시간 바닷길을 단 20분으로 단축 가장 비싼 가격을 부르고도 결국 한국한테 맡긴 걸 보면, 브루나이도 싸구려보다 제대로 된 실력을 알아본 셈이네요.",
+            "scanned_date": "12/17 4:00",
             "missing_count": 0
           },
           {
@@ -12426,11 +12425,11 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@archgenius.kr",
-            "status": "ok",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "북한 26억 톤 물폭탄 막으려고 125m 높이에 1.5m 콘크리트 갑옷까지 두른 한국 괴물 댐 ㄷㄷ 🇰🇷 #평화의댐 #임남댐 #한국기술력 #토목공학 #건축천재김대한",
-            "scanned_date": "12/16",
+            "scanned_title": "중국 헐값 꺾고 최고가 써내고도 1,700톤 상판 두 개씩 찍어낸 한국 건설사 🇰🇷 #템부롱대교 #DL이앤씨 #한국건설사 #토목공학 #건축천재김대한",
+            "scanned_date": "12/17 16:00",
             "missing_count": 0
           }
         ],
