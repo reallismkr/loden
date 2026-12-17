@@ -94,7 +94,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "unlisted",
           "zack_rec": {
             "mode": "daily_shorts",
             "date": "2026-12-19",
@@ -106,7 +106,10 @@
             "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 3시 24분 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          },
+          "published_at": "2026-12-18 05:01",
+          "yt_video_id": "ONzapLrl4Hc",
+          "yt_views": 0
         },
         {
           "episode_id": "LF04_K9_탄도수정신관_슈퍼포탄",
@@ -170,7 +173,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 14605
+          "yt_views": 14606
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -414,7 +417,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 4717
+          "yt_views": 4723
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
@@ -719,7 +722,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 172507
+          "yt_views": 172519
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -806,7 +809,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 66138
+          "yt_views": 66140
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -1220,7 +1223,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4717
+          "views": 4723
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1247,7 +1250,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 14605
+          "views": 14606
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1256,7 +1259,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 172507
+          "views": 172519
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1265,7 +1268,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 66138
+          "views": 66140
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1301,7 +1304,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 86023
+          "views": 86042
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1419,15 +1422,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 3002
-        },
-        {
-          "video_id": "NhJMuV0subc",
-          "title": "도면 '빌려준' 독일도 당황하게 만든 정신나간 한국 기갑부대 근황;",
-          "status": "published",
-          "published_at": "2026-11-26 08:37",
-          "is_short": true,
-          "track": "shorts",
-          "views": 11497
         }
       ],
       "capcut_queue": [
@@ -1935,7 +1929,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 1027
+          "yt_views": 1025
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -2316,7 +2310,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 18:00",
           "yt_video_id": "u6uqCbYLwDQ",
-          "yt_views": 2763
+          "yt_views": 2762
         },
         {
           "episode_id": "20261204_07_주롱_해저_유류비축기지",
@@ -2618,7 +2612,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1027
+          "views": 1025
         },
         {
           "video_id": "tTsnZShIugs",
@@ -2645,7 +2639,7 @@
           "published_at": "2026-12-12 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2763
+          "views": 2762
         },
         {
           "video_id": "SfzyTHsRYzY",
@@ -2899,7 +2893,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "G9JPGhpTyx4",
-          "yt_views": 1333
+          "yt_views": 1414
         },
         {
           "schema_version": "1.0",
@@ -4055,7 +4049,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1333
+          "views": 1414
         },
         {
           "video_id": "YK9yYRLwBYE",
@@ -4716,7 +4710,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 08:00",
           "yt_video_id": "8kjOqqFpPAM",
-          "yt_views": 144
+          "yt_views": 146
         },
         {
           "episode_id": "EP05_Roman_vs_Modern_Concrete",
@@ -5201,7 +5195,7 @@
           "published_at": "2026-12-16 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 144
+          "views": 146
         },
         {
           "video_id": "Uy7CrZeqc_I",
@@ -7893,7 +7887,7 @@
           "schedule_note": "[2026-12-15(화)]",
           "published_at": "2026-12-15 20:30",
           "yt_video_id": "vFEsc83j5r4",
-          "yt_views": 10
+          "yt_views": 12
         },
         {
           "episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
@@ -8112,7 +8106,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 20:30",
           "yt_video_id": "-MYIbwJ7DU4",
-          "yt_views": 4128
+          "yt_views": 4133
         },
         {
           "episode_id": "BM_07_HK_MP5_9mm_기관단총",
@@ -8544,7 +8538,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 10
+          "views": 12
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -8562,7 +8556,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 4128
+          "views": 4133
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -8643,7 +8637,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1608
+          "views": 1610
         },
         {
           "video_id": "askhJ63vkOQ",
@@ -8652,7 +8646,7 @@
           "published_at": "2026-07-02 18:54",
           "is_short": true,
           "track": "shorts",
-          "views": 472422
+          "views": 472427
         },
         {
           "video_id": "LwhojAltQPk",
@@ -9006,7 +9000,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1371
+          "yt_views": 1436
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
@@ -9129,7 +9123,7 @@
           "is_short": false,
           "published_at": "2026-12-14 08:00",
           "yt_video_id": "j5pRIJx62XQ",
-          "yt_views": 204
+          "yt_views": 209
         },
         {
           "episode_id": "EP10_Carrier_Full_Throttle_Mk7",
@@ -9227,7 +9221,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1255
+          "yt_views": 1257
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -10120,7 +10114,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1371
+          "views": 1436
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -10147,7 +10141,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1255
+          "views": 1257
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -10165,7 +10159,7 @@
           "published_at": "2026-12-14 08:00",
           "is_short": false,
           "track": "longform",
-          "views": 204
+          "views": 209
         },
         {
           "video_id": "MGFnPwpHYUY",
@@ -10824,7 +10818,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "SAHNbDxVqw0",
-          "yt_views": 334
+          "yt_views": 342
         },
         {
           "episode_id": "EP01_SH01_은박지3초",
@@ -11051,7 +11045,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 334
+          "views": 342
         },
         {
           "video_id": "c90uym9ahSg",
@@ -11075,7 +11069,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-18 05:00:41 KST",
+  "ct_synced_at": "2026-12-18 05:03:40 KST",
   "platform_missing": {
     "updated_at": "2026-12-18 03:03",
     "scanned_at": "2026-12-17T20:03:10.000Z",
