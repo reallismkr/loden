@@ -11086,7 +11086,7 @@
   "ct_synced_at": "2026-12-18 03:38:46 KST",
   "platform_missing": {
     "updated_at": "2026-12-18 01:39",
-    "scanned_at": "2026-12-17T18:39:41.000Z",
+    "scanned_at": "2026-12-17T18:39:46.000Z",
     "total_missing": 0,
     "channels": [
       {
@@ -11768,11 +11768,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "K2 탄피 회수 뺨치는 A-10의 100% 빈 탄피 자동 회수 시스템! 근데 방아쇠 당기면 엔진이 꺼진다? 🔥 #A10 #탄피회수 #GAU8 #전투기 #밀리터리",
-                "scanned_date": "12/17 20:50"
+                "scanned_date": "12/17"
               }
             ],
             "missing_count": 0
@@ -12086,11 +12086,11 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@beastmode_kr",
-            "status": "scheduled",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "K2 탄피 회수 뺨치는 A-10의 100% 빈 탄피 자동 회수 시스템! 근데 방아쇠 당기면 엔진이 꺼진다? 🔥 #A10 #탄피회수 #GAU8 #전투기 #밀리터리",
-            "scanned_date": "12/17 20:50",
+            "scanned_date": "12/17",
             "missing_count": 0
           }
         ],
