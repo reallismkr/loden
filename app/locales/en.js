@@ -1092,7 +1092,7 @@ window.ONECLIP_LOCALES["en"] = {
   "상단 헤더 · 스마트 PDF 자동 분할": "Top Header · Smart PDF Auto-Pagination",
   "상단 헤더 드래그로 이동, 좌측·하단·좌하단 그립(": "Drag top header to move; left/bottom/corner grips (",
   "상호:": "Company:",
-  "상호: 아이오지(IOG) · 대표자: 박남주 · 사업자등록번호: 713-27-00909 · 통신판매업신고번호: 통신판매업 신고 진행 중": "Company: IOG · CEO: Namju Park · Business Reg.: 713-27-00909 · E-Commerce Reg.: Filing in progress",
+  "상호: 아이오지(IOG) · 대표자: 박남주 · 사업자등록번호: 713-27-00909 · 통신판매업신고번호: 통신판매업 신고 면제 (간이과세자)": "Company: IOG · CEO: Namju Park · Business Reg.: 713-27-00909 · E-Commerce Reg.: Exempt (Simplified Taxpayer)",
   "서버 결제 검증 오류:": "Server payment verification error:",
   "서비스 URL:": "Service URL:",
   "서비스 장애 보상:": "Service Failure Compensation:",
