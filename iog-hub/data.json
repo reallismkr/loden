@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 12:59 KST",
+  "updated_at": "2026-12-17 13:57 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5127,6 +5127,284 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP151_G_이마트33주년반값대란_261218",
+          "episode_title": "딱 이번 주 일요일(12/20)까지만! 이마트 33주년 반값 대란 총정리 (기간한정 1호)",
+          "updated_at": "2026-12-18",
+          "schedule_note": "12/18(금) 12:30 KST 점심 슬롯 · 기간 한정 브랜드 할인 1호 (12/17~20 한정 반값 대란) · IOG 통합 가이드 (https://tolog.kr/loden/emart-33/)",
+          "music_picks": [
+            {
+              "title": "Joakim Karud - Vibes",
+              "note": "주말 장보기·홈파티 특가 정보에 어울리는 경쾌한 비트"
+            },
+            {
+              "title": "Ikson - Buddy",
+              "note": "할인 꿀팁 카드뉴스 넘김 템포를 살려주는 밝은 사운드"
+            },
+            {
+              "title": "LAKEY INSPIRED - Better Days",
+              "note": "금요일 점심·퇴근 전 기분 좋게 들리는 칠 비트"
+            },
+            {
+              "title": "Bensound - Sunny",
+              "note": "가족 외식·마트 장보기 무드에 산뜻한 어쿠스틱"
+            },
+            {
+              "title": "Lofi Fruits Music - Weekend Chill",
+              "note": "3040 부부·직장인 타겟에게 부담 없는 주말 로파이"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (2026-12-16 신양식 · 마감 긴박감 후킹 · 20~25자 줄바꿈 · 해시태그 0개)",
+                  "text": "이번 주말 마트 장보기 전,\n이거 모르고 가시면 최소 3만 원 손해예요 🛒\n\n이마트 창립 33주년 고객감사제가\n딱 이번 주 일요일(12/20)까지 터졌거든요.\n\n국산 겨울 방어회 50% 반값(19,900원)부터\n33 순살치킨 파티팩·38cm 대형 피자,\n삼겹살 40%·올리브유 2개 반값까지 싹 풀렸습니다 🔥\n\n품목별 마감일 체크리스트와\n포인트 즉시 할인 받는 법(+집에서 바로 시키는 대체 특가),\n궁금하시면 댓글에 '나도' 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글 (긴박감 1줄 + CTA)",
+                  "text": "방어회 50% 반값은 딱 12/20(일) 마감이라 토요일 오전에 오픈런 추천해요 🐟\n댓글에 \"나도\" 남기시면 정리표 바로 DM 드려요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                },
+                {
+                  "label": "InstantDM 4줄 브릿지 문구 (All comments)",
+                  "text": "요청하신 이마트 33주년 반값 대란 총정리표 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 12/20 마감 반값 체크리스트 + 주말 홈파티 특가\n🔗 https://tolog.kr/loden/emart-33/"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 딱 5개)",
+                  "text": "딱 이번 주 일요일(12/20)까지만! 이마트 33주년 반값 대란 총정리 🛒\n방어회 50% 19,900원 · 순살치킨 파티팩 14,980원 · 38cm 피자 12,980원!\n저장해두고 주말 장보기 챙기세요 🔥\n\n#이마트할인 #주말장보기 #방어회반값 #할인꿀팁 #생활비절약"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "신세계포인트 적립 시 적용되는 할인이 많으니 계산 전 앱 바코드 꼭 챙기세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "딱 이번 주 일요일(12/20)까지만! 이마트 33주년 반값 대란 🛒\n\n① 국산 방어회(240g) 50% 반값 → 19,900원 (12/17~20 한정!)\n② 33 순살치킨 파티팩 14,980원 / 38cm 대형 피자 12,980원\n③ 삼겹살·목심 40% 할인 + 수입 올리브유·아보카도유 2개 이상 50% 반값!\n\n품목별 기간 체크리스트와 할인 받는 법은 첫 번째 댓글에 정리해 두었습니다!"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (브릿지 링크)",
+                  "text": "🛒 12/20 마감 이마트 33주년 반값 체크리스트 & 주말 특가\n👉 https://tolog.kr/loden/emart-33/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "딱 12/20(일)까지! 이마트 33주년 방어회 50% 반값·치킨·피자·삼겹살 할인 총정리 🛒\n#이마트할인 #주말장보기 #방어회반값 #할인꿀팁 #생활비절약"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티 본문",
+                  "text": "딱 이번 주 일요일(12/20)까지만! 이마트 33주년 반값 대란 총정리 🛒\n방어회 50% 반값(19,900원)·순살치킨·38cm 피자·삼겹살 40% 할인 체크리스트 👉 https://tolog.kr/loden/emart-33/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "trigger": "All comments",
+            "link": "https://tolog.kr/loden/emart-33/",
+            "note": "기간 한정 브랜드 할인 1호 (템덕 스타일 업그레이드 · IOG 통합 가이드 + 하단 쿠팡 로켓프레시/홈파티 대체 특가 3종 + IOG 앱 배너)"
+          },
+          "videos": [
+            {
+              "name": "EP151_G_이마트33주년반값대란_261218_01.jpg",
+              "directUrl": "./media/05_loden_EP151_G_이마트33주년반값대란_261218_01_f79bb874.jpg",
+              "filename": "EP151_G_이마트33주년반값대란_261218_01.jpg",
+              "sizeMB": 0.37,
+              "sha256_8": "f79bb874"
+            },
+            {
+              "name": "EP151_G_이마트33주년반값대란_261218_02.jpg",
+              "directUrl": "./media/05_loden_EP151_G_이마트33주년반값대란_261218_02_c7138745.jpg",
+              "filename": "EP151_G_이마트33주년반값대란_261218_02.jpg",
+              "sizeMB": 0.3,
+              "sha256_8": "c7138745"
+            },
+            {
+              "name": "EP151_G_이마트33주년반값대란_261218_03.jpg",
+              "directUrl": "./media/05_loden_EP151_G_이마트33주년반값대란_261218_03_61e45221.jpg",
+              "filename": "EP151_G_이마트33주년반값대란_261218_03.jpg",
+              "sizeMB": 0.41,
+              "sha256_8": "61e45221"
+            },
+            {
+              "name": "EP151_G_이마트33주년반값대란_261218_04.jpg",
+              "directUrl": "./media/05_loden_EP151_G_이마트33주년반값대란_261218_04_3b337b0f.jpg",
+              "filename": "EP151_G_이마트33주년반값대란_261218_04.jpg",
+              "sizeMB": 0.29,
+              "sha256_8": "3b337b0f"
+            },
+            {
+              "name": "EP151_G_이마트33주년반값대란_261218_05.jpg",
+              "directUrl": "./media/05_loden_EP151_G_이마트33주년반값대란_261218_05_f30b2b8d.jpg",
+              "filename": "EP151_G_이마트33주년반값대란_261218_05.jpg",
+              "sizeMB": 0.24,
+              "sha256_8": "f30b2b8d"
+            }
+          ]
+        },
+        {
+          "episode_id": "EP150_G_겨울창문결로우풍차단_261218",
+          "episode_title": "겨울철 창문 결로·곰팡이 & 우풍 10초 차단 공식 (반반 브릿지 2호)",
+          "updated_at": "2026-12-18",
+          "schedule_note": "12/18(금) 08:00 KST 아침 슬롯 · 반반 구조(2~3장 무료 꿀팁 + 4장 실물 단열템 떡밥 + 5장 히든 팁 & DM) · IOG 통합 브릿지 (https://tolog.kr/loden/window-winter/)",
+          "music_picks": [
+            {
+              "title": "Lofi Fruits Music - Winter Morning",
+              "note": "겨울 아침 집안 살림 꿀팁 캐러셀에 어울리는 담백한 로파이"
+            },
+            {
+              "title": "Joakim Karud - Classic",
+              "note": "인포그래픽 넘김 리듬을 깔끔하게 살려주는 칠 비트"
+            },
+            {
+              "title": "Ikson - Early Hours",
+              "note": "아침 출근 전 3040 타겟이 편하게 듣는 어쿠스틱 일렉"
+            },
+            {
+              "title": "LAKEY INSPIRED - Warm Nights",
+              "note": "따뜻한 집안 난방·단열 무드에 잘 붙는 잔잔한 비트"
+            },
+            {
+              "title": "Kevin MacLeod - Daily Beetle",
+              "note": "생활 꿀팁 정보 전달력을 높여주는 경쾌한 배경음"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (2026-12-16 신양식 · 첫 줄 후킹 · 20~25자 줄바꿈 · 해시태그 0개)",
+                  "text": "아침마다 창문에 물이 줄줄 흐른다고\n수건으로만 닦고 계셨다면\n일주일 만에 곰팡이 바로 올라옵니다 😱\n\n게다가 창틀 틈새 1mm만 열려 있어도\n우리 집 보일러 난방비의\n30%가 그대로 밖으로 새고 있거든요.\n\n2~3장에 정리한 환기·곰팡이 공식만\n먼저 따라 해보셔도 확 달라집니다 ✨\n\n마지막 난방비 절약 히든 습관과\n4장에서 보신 '3초 단열·결로 필수템 3종',\n궁금하시면 댓글에 '나도' 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글 (공감 1줄 + CTA)",
+                  "text": "저도 창문 곰팡이 락스로 빡빡 닦았다가 2주 만에 다시 번져서 엄청 고생했거든요... 😅\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                },
+                {
+                  "label": "InstantDM 4줄 브릿지 문구 (All comments)",
+                  "text": "요청하신 겨울 창문 결로·단열 요약표 & 필수템 3종 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 겨울 창문 결로·우풍 10초 차단 공식 + 단열템 3종\n🔗 https://tolog.kr/loden/window-winter/"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 딱 5개)",
+                  "text": "겨울철 창문 결로·곰팡이 & 우풍 10초 차단 공식 🥶\n① 아침·저녁 5분 맞통풍 ② 락스 대신 에탄올/과탄산 ③ 틈새 1mm 단열 필수템!\n저장해두고 올겨울 난방비 아끼세요 ✨\n\n#창문결로 #겨울단열 #난방비절약 #살림꿀팁 #곰팡이제거"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "창문 결로는 방치하면 벽지 곰팡이로 번집니다! 저장하고 가족에게도 공유해주세요 🙌"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "아침마다 창문에 물이 줄줄 흐른다고 수건으로만 닦고 계셨나요? 😱\n\n① 아침·저녁 딱 5분 맞통풍 (실내 습도 40~50% 유지)\n② 실리콘 곰팡이는 락스 남발 금지 → 건조 후 에탄올/젤형 전용 제거\n③ 창틀 틈새 1mm 차단만으로 체감온도 +3°C & 난방비 절감!\n\n저장용 요약표와 겨울철 창문 단열·결로 필수템 3종은 첫 번째 댓글에 정리해 두었습니다!"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (브릿지 링크)",
+                  "text": "❄️ 겨울 창문 결로·우풍 차단 요약표 + 단열 필수템 3종\n👉 https://tolog.kr/loden/window-winter/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "겨울철 창문 결로·곰팡이 & 우풍 10초 차단 공식 🥶 5분 맞통풍 + 틈새 1mm 단열로 난방비 확 아끼세요!\n#창문결로 #겨울단열 #난방비절약 #살림꿀팁 #곰팡이제거"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티 본문",
+                  "text": "겨울철 창문 결로·곰팡이 & 우풍 10초 차단 공식 🥶\n아침 5분 맞통풍 + 틈새 1mm 차단만 해도 집 안 온도가 확 달라집니다!\n요약표 & 겨울 창문 단열 필수템 3종 👉 https://tolog.kr/loden/window-winter/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "trigger": "All comments",
+            "link": "https://tolog.kr/loden/window-winter/",
+            "note": "반반(50:50) 브릿지 2호 첫 테스트 — 2~3장 꿀팁 공개 + 4장 실물 단열템 떡밥 + 5장 히든 팁 & IOG 통합 페이지 DM"
+          },
+          "videos": [
+            {
+              "name": "EP150_G_겨울창문결로우풍차단_261218_01.jpg",
+              "directUrl": "./media/05_loden_EP150_G_겨울창문결로우풍차단_261218_01_35ab22b0.jpg",
+              "filename": "EP150_G_겨울창문결로우풍차단_261218_01.jpg",
+              "sizeMB": 0.28,
+              "sha256_8": "35ab22b0"
+            },
+            {
+              "name": "EP150_G_겨울창문결로우풍차단_261218_02.jpg",
+              "directUrl": "./media/05_loden_EP150_G_겨울창문결로우풍차단_261218_02_6b414689.jpg",
+              "filename": "EP150_G_겨울창문결로우풍차단_261218_02.jpg",
+              "sizeMB": 0.39,
+              "sha256_8": "6b414689"
+            },
+            {
+              "name": "EP150_G_겨울창문결로우풍차단_261218_03.jpg",
+              "directUrl": "./media/05_loden_EP150_G_겨울창문결로우풍차단_261218_03_e4783514.jpg",
+              "filename": "EP150_G_겨울창문결로우풍차단_261218_03.jpg",
+              "sizeMB": 0.28,
+              "sha256_8": "e4783514"
+            },
+            {
+              "name": "EP150_G_겨울창문결로우풍차단_261218_04.jpg",
+              "directUrl": "./media/05_loden_EP150_G_겨울창문결로우풍차단_261218_04_3af7e9ad.jpg",
+              "filename": "EP150_G_겨울창문결로우풍차단_261218_04.jpg",
+              "sizeMB": 0.2,
+              "sha256_8": "3af7e9ad"
+            },
+            {
+              "name": "EP150_G_겨울창문결로우풍차단_261218_05.jpg",
+              "directUrl": "./media/05_loden_EP150_G_겨울창문결로우풍차단_261218_05_7f4dd1de.jpg",
+              "filename": "EP150_G_겨울창문결로우풍차단_261218_05.jpg",
+              "sizeMB": 0.21,
+              "sha256_8": "7f4dd1de"
+            }
+          ]
+        },
+        {
           "episode_id": "EP149_G_이재용올블랙운동화_261217",
           "episode_title": "(147번) 올블랙 아치 서포트 니트 슬립온 (이재용 회장 수년째 착용 운동화)",
           "updated_at": "2026-12-17",
@@ -6709,234 +6987,6 @@
               "viewUrl": "https://drive.google.com/file/d/1QYcidgLHIUotayWQv4TTHG8iqZjTT_K0/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1QYcidgLHIUotayWQv4TTHG8iqZjTT_K0&export=download&confirm=t",
               "directUrl": "./media/05_loden_EP136_G_차량용360원형테이블_261214.mp4"
-            }
-          ],
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "EP130_G_수면마그네슘_261209",
-          "episode_title": "스탠퍼드 교수 추천 숙면·회복 치트키",
-          "updated_at": "2026-12-13",
-          "schedule_note": "[2026-12-31(목)] 9:16 릴스 (30.8초 · 2K) · 직행 링크: https://tolog.kr/loden/130/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "music_picks": [
-            {
-              "title": "※ 영상 원본 내레이션·BGM 유지 권장 (인스타 음악 Mix 8~12% 이하)",
-              "note": "자체 보이스·BGM이 이미 세팅되어 있으므로, 인스타 트렌딩 음원 버프가 필요할 때만 볼륨 8~12%로 아주 얇게 깔아주세요."
-            },
-            {
-              "title": "Masego & FKJ - Tadow (Instrumental)",
-              "note": "심야 숙면·고급 웰니스 루틴 릴스에 세련되고 차분한 그루브"
-            },
-            {
-              "title": "Men I Trust - Show Me How (Instrumental)",
-              "note": "밤 시간대 몽환적이고 편안한 수면·힐링 무드 연출에 최적"
-            },
-            {
-              "title": "Jinsang - Affection",
-              "note": "뇌 피로 회복·숙면 정보 릴스에 몰입감을 높여주는 Lo-Fi Chillhop"
-            },
-            {
-              "title": "Cigarettes After Sex - Apocalypse (Instrumental)",
-              "note": "새벽 뒤척임·불면 공감 후킹 구간과 자연스럽게 어울리는 딥 앰비언트"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n누워서 30분 넘게 뒤척이거나 자고 일어나도 몸이 천근만근이라면 무조건 이것부터 챙겨보세요 😴\n\n스탠퍼드 의대 교수가 깊은 숙면을 위해 딱 하나 꼽은 핵심 성분인데, 일반 영양제와 달리 뇌 장벽을 직접 통과해 긴장된 신경을 부드럽게 풀어준대요 ✨\n\n수면제처럼 억지로 기절시키는 게 아니라 다음 날 몽롱함 없이 개운하게 눈이 떠지고, 뇌 피로 회복과 집중력까지 챙겨줘서 직장인·운동하시는 분들 사이에서 입소문 난 제품이에요! 사이트 싹 뒤져 정품 최저가 찾아뒀으니 궁금하신 분은 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "수면제처럼 몽롱한 게 아니라 아침에 개운하게 눈 떠진다는 게 진짜 핵심이네요…😴\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "누워서 30분 넘게 뒤척이면 무조건 이것부터 드세요 😴 스탠퍼드 의대 교수가 깊은 숙면을 위해 꼽은 단 하나의 핵심 성분!\n정품 최저가는 프로필 링크 130번 ✨\n\n#숙면꿀팁 #불면증해결 #꿀잠루틴 #영양제추천 #직장인피로회복"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "스탠퍼드 교수 추천 숙면·회복 치트키 최저가 정보는 프로필 링크 '130번'에서 바로 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "누워서 30분 넘게 뒤척이거나 자고 일어나도 피곤하다면 무조건 이것부터 챙겨보세요! 😴✨\n\n스탠퍼드 의대 교수가 깊은 숙면을 위해 꼽은 핵심 성분으로, 일반 영양제와 다르게 뇌 장벽을 직접 통과해 긴장된 신경을 부드럽게 풀어주고 다음 날 몽롱함 없이 개운한 아침과 뇌 피로 회복까지 도와줍니다.\n\n👇 정품 최저가는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 스탠퍼드 교수 추천 숙면·회복 치트키 (130번)\n🔗 https://tolog.kr/loden/130/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "누워서 30분 넘게 뒤척이면 무조건 이것부터! 스탠퍼드 의대 교수 추천 숙면·뇌 피로 회복 치트키 😴\n#숙면영양제 #꿀잠루틴 #불면증 #피로회복 #직장인건강"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 쇼츠 본문",
-                  "text": "스탠퍼드 의대 교수가 깊은 숙면을 위해 꼽은 단 하나의 핵심 성분 (다음 날 몽롱함 없이 개운한 아침 + 뇌 피로 회복) 😴\n✨ 정품 최저가: https://tolog.kr/loden/130/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": 130,
-            "product_name": "스탠퍼드 교수 추천 숙면·회복 치트키",
-            "tolog_url": "https://tolog.kr/loden/130/"
-          },
-          "drive_folder_url": "https://drive.google.com/drive/folders/1UQJ6iCXE3d86EM3uvRLS4GWMndgQpzZ5",
-          "folder_url": "https://drive.google.com/drive/folders/1UQJ6iCXE3d86EM3uvRLS4GWMndgQpzZ5",
-          "videos": [
-            {
-              "name": "EP130_G_수면마그네슘_261209.mp4",
-              "filename": "EP130_G_수면마그네슘_261209.mp4",
-              "sizeMB": 53.39,
-              "viewUrl": "https://drive.google.com/file/d/1wIX7whOAGBnV3SKwjlmMuL_BeM5oPA_U/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1wIX7whOAGBnV3SKwjlmMuL_BeM5oPA_U&export=download&confirm=t"
-            }
-          ],
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "EP133_G_고약사원픽단백질_261212",
-          "episode_title": "고약사 원픽 순도 90% 단백질 보충제",
-          "updated_at": "2026-12-13",
-          "schedule_note": "[2026-12-30(수)] 4:5 2장 영상캐러셀 (표지 1 + 고약사 실명 검증 영상 1) · 직행 링크: https://tolog.kr/loden/133/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행) · ※ 캐러셀 영상 자체 오디오 유지 (인스타 음악 추가 OFF)",
-          "music_picks": [
-            {
-              "title": "※ 캐러셀 영상 자체 오디오 권장 (인스타 음악 추가 OFF)",
-              "note": "인스타 캐러셀에서 음악을 추가하면 2번 슬라이드 약사 설명 오디오가 음소거되므로, 음악 추가 없이 영상 원본 오디오 그대로 발행하세요!"
-            },
-            {
-              "title": "KAYTRANADA - 10% (Instrumental)",
-              "note": "단독 릴스/스토리 보조용 깔끔하고 세련된 헬스·피트니스 그루브"
-            },
-            {
-              "title": "Tom Misch - South of the River (Instrumental)",
-              "note": "건강·자기관리 루틴 스토리에 신뢰감 있는 트렌디 펑크 비트"
-            },
-            {
-              "title": "HONNE - Day 1 (Instrumental)",
-              "note": "아침 운동·단백질 쉐이크 루틴과 자연스럽게 어울리는 경쾌한 팝"
-            },
-            {
-              "title": "FKJ - Ylang Ylang (Instrumental)",
-              "note": "전문가 추천·성분 분석 카드 스토리에 차분한 프리미엄 무드"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Feed",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n단백질 보충제 먹을 때마다 속 더부룩하거나 배 아팠던 분들, 이거 하나로 종결입니다 😳\n\n204만 명이 본 약사 실명 검증에서 당당히 원픽 1위 꼽힌 이 제품, 한 스푼 31g에 순수 단백질만 무려 27g(순도 약 90%)에 유당까지 쫙 빼서 우유 못 드시는 분들도 속 편하게 마실 수 있대요 ✨\n\n인공 향료 없이 깔끔한 무맛·무향이라 물이나 두유 어디에 타도 고소하게 넘어가는데 단위 함량당 가성비까지 끝판왕! 후기 검증된 정품 최저가 찾아뒀으니 궁금하신 분은 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "한 스푼 31g에 단백질 27g이면 진짜 90% 가까이 순수 단백질이네요…😳\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "204만 명이 본 약사 원픽 1위 단백질 😳 한 스푼 31g에 단백질 27g, 순도 90% 육박에 유당까지 쫙 뺀 가성비 끝판왕!\n정품 최저가는 프로필 링크 133번 ✨\n\n#단백질보충제 #프로틴추천 #분리유청단백질 #오운완 #근성장"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "약사 원픽 순도 90% 단백질 보충제 최저가 정보는 프로필 링크 '133번'에서 바로 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "204만 명이 본 약사 실명 검증 원픽 1위 단백질 보충제! 😳✨\n\n한 스푼 31g 중 순수 단백질이 무려 27g(순도 약 90%)에 유당까지 최소화해 우유 소화 안 되는 분들도 속 편하게 챙길 수 있고, 인공 향 없는 깔끔한 무맛·무향에 단위 함량당 가성비까지 가장 뛰어나다고 꼽힌 제품입니다.\n\n👇 정품 최저가는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 고약사 원픽 순도 90% 단백질 보충제 (133번)\n🔗 https://tolog.kr/loden/133/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "204만 명이 본 약사 원픽 1위! 순도 90% 육박 · 유당 걱정 없는 가성비 단백질 보충제 😳\n#단백질보충제 #WPI프로틴 #프로틴추천 #헬스식단 #건강관리"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 커뮤니티/쇼츠 본문",
-                  "text": "204만 명이 본 약사 원픽 1위 순도 90% 단백질 보충제 (한 스푼 31g에 단백질 27g · 무맛무향) 😳\n✨ 정품 최저가: https://tolog.kr/loden/133/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": 133,
-            "product_name": "고약사 원픽 순도 90% 단백질 보충제",
-            "tolog_url": "https://tolog.kr/loden/133/"
-          },
-          "drive_folder_url": "https://drive.google.com/drive/folders/1-Pzmy01J_xlBQOf9JQfgSopOBDvx6Cut",
-          "folder_url": "https://drive.google.com/drive/folders/1-Pzmy01J_xlBQOf9JQfgSopOBDvx6Cut",
-          "videos": [
-            {
-              "name": "EP133_G_고약사원픽단백질_261212_01_thumb_4x5.jpg (1번 4:5 캐러셀 표지)",
-              "filename": "EP133_G_고약사원픽단백질_261212_01_thumb_4x5.jpg",
-              "sizeMB": 0.22,
-              "viewUrl": "https://drive.google.com/file/d/1C7XR5EyQC0qY8iphtkB_NbUH-fMgEvzg/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1C7XR5EyQC0qY8iphtkB_NbUH-fMgEvzg&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP133_G_고약사원픽단백질_261212_01.jpg"
-            },
-            {
-              "name": "EP133_G_고약사원픽단백질_261212_02_video_4x5.mp4 (2번 4:5 캐러셀 영상)",
-              "filename": "EP133_G_고약사원픽단백질_261212_02_video_4x5.mp4",
-              "sizeMB": 46.92,
-              "viewUrl": "https://drive.google.com/file/d/1ddnucRFrArc16Ok3vQ6syinqTCj2bqWC/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1ddnucRFrArc16Ok3vQ6syinqTCj2bqWC&export=download&confirm=t"
             }
           ],
           "publish_status": "published"
