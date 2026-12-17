@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 06:58 (파타야)",
+  "updated_at": "2026-12-17 07:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -18,6 +18,70 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1eMLOGUwMSIUH0MTAZc6LZUeLm3AY5ewk",
       "episodes": [
+        {
+          "episode_id": "LF04_K9_탄도수정신관_슈퍼포탄",
+          "episode_title": "LF04 (롱폼) — “K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
+          "updated_at": "2026-12-17",
+          "track": "longform",
+          "is_short": false,
+          "yt_video_id": "x44hlWELUfQ",
+          "status": "published",
+          "schedule_note": "유튜브 12/15 발행 완료 (x44hlWELUfQ) · 로컬 MP4 장전됨 (메타 릴스·틱톡 크로스포스팅)",
+          "videos": [
+            {
+              "name": "LF04_K9_탄도수정신관_슈퍼포탄.mp4",
+              "filename": "LF04_K9_탄도수정신관_슈퍼포탄.mp4",
+              "sizeMB": 1155.47,
+              "viewUrl": "https://www.youtube.com/watch?v=x44hlWELUfQ",
+              "downloadUrl": ""
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "유튜브",
+              "items": [
+                {
+                  "label": "제목",
+                  "text": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "인스타그램",
+              "items": [
+                {
+                  "label": "본문",
+                  "text": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유\n\n미국도 10년 하다 포기한 100km 제트포탄을 한국 K9 자주포로 뚫어버린 비하인드 풀영상입니다."
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "페이스북",
+              "items": [
+                {
+                  "label": "본문",
+                  "text": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유\n\n미국도 10년 하다 포기한 100km 제트포탄을 한국 K9 자주포로 뚫어버린 비하인드 풀영상입니다."
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "틱톡",
+              "items": [
+                {
+                  "label": "본문",
+                  "text": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 #K9자주포 #제트포탄 #한국군 #밀리터리 #리얼리즘"
+                }
+              ]
+            }
+          ],
+          "publish_status": "published",
+          "published_at": "2026-12-15 19:00",
+          "yt_views": 13416
+        },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
           "episode_title": "SF12 (2분 커머스) — “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ × 4in1 차량용 점프스타터 무선 에어펌프",
@@ -385,7 +449,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "l46HZIMt6k8",
-          "yt_views": 4561
+          "yt_views": 4596
         },
         {
           "episode_id": "SF11_천광_레이저발진기",
@@ -477,7 +541,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 21685
+          "yt_views": 21709
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -574,7 +638,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 168662
+          "yt_views": 168692
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -661,7 +725,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 63367
+          "yt_views": 63388
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -758,7 +822,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 362643
+          "yt_views": 362749
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -1055,7 +1119,7 @@
           "publish_status": "published",
           "published_at": "2026-12-03 22:00",
           "yt_video_id": "8Wd24E9N7M0",
-          "yt_views": 17694
+          "yt_views": 17698
         }
       ],
       "ct_schedule": [
@@ -1066,7 +1130,7 @@
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4561
+          "views": 4596
         },
         {
           "video_id": "IeVLIr46c9E",
@@ -1075,7 +1139,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 21685
+          "views": 21709
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1093,7 +1157,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 13399
+          "views": 13416
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1102,7 +1166,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 168662
+          "views": 168692
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1111,7 +1175,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 63367
+          "views": 63388
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1129,7 +1193,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 362643
+          "views": 362749
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1147,7 +1211,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 84176
+          "views": 84191
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1165,7 +1229,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17694
+          "views": 17698
         },
         {
           "video_id": "NtxwxHv8ARM",
@@ -1174,7 +1238,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14302
+          "views": 14303
         },
         {
           "video_id": "YUld9UKFaLs",
@@ -1237,7 +1301,7 @@
           "published_at": "2026-11-27 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17443
+          "views": 17444
         },
         {
           "video_id": "Ma09syQ_gFo",
@@ -1273,7 +1337,7 @@
           "published_at": "2026-11-26 08:37",
           "is_short": true,
           "track": "shorts",
-          "views": 11491
+          "views": 11492
         },
         {
           "video_id": "NOYgVzMifGw",
@@ -1710,7 +1774,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 1639
+          "yt_views": 1651
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -2460,7 +2524,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1639
+          "views": 1651
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -3104,7 +3168,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 8991
+          "yt_views": 8989
         },
         {
           "schema_version": "1.0",
@@ -3942,7 +4006,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8991
+          "views": 8989
         },
         {
           "video_id": "2XuMathNBb4",
@@ -4102,7 +4166,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "5sQ7S15IRfY",
-          "yt_views": 2
+          "yt_views": 0
         },
         {
           "episode_id": "EP09_Hoover_Dam_Cooling",
@@ -4195,7 +4259,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 08:00",
           "yt_video_id": "Uy7CrZeqc_I",
-          "yt_views": 1096
+          "yt_views": 1101
         },
         {
           "episode_id": "EP08_Windowless_Skyscraper",
@@ -4951,7 +5015,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2
+          "views": 0
         },
         {
           "video_id": "8kjOqqFpPAM",
@@ -4969,7 +5033,7 @@
           "published_at": "2026-12-15 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1096
+          "views": 1101
         },
         {
           "video_id": "3PgzSuSy-So",
@@ -8604,7 +8668,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 12
+          "yt_views": 16
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
@@ -8825,7 +8889,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1203
+          "yt_views": 1208
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -9718,7 +9782,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 12
+          "views": 16
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -9745,7 +9809,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1203
+          "views": 1208
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -9979,7 +10043,7 @@
           ],
           "published_at": "2026-12-16 19:46",
           "yt_video_id": "g20Ky8M5gAE",
-          "yt_views": 1142
+          "yt_views": 1157
         },
         {
           "episode_id": "EP02_몸속3D_밤라면_수면6시간",
@@ -10198,7 +10262,7 @@
           "published_at": "2026-12-16 19:46",
           "is_short": true,
           "track": "shorts",
-          "views": 1142
+          "views": 1157
         },
         {
           "video_id": "5z0mPkjS7yI",
@@ -10673,9 +10737,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-17 08:48:50 KST",
+  "ct_synced_at": "2026-12-17 09:00:09 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 06:58",
+    "updated_at": "2026-12-17 07:05",
     "scanned_at": "2026-12-16T23:58:51.000Z",
     "total_missing": 3,
     "channels": [
@@ -10701,7 +10765,8 @@
           "duration_sec": 60,
           "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
           "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
+          "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4",
+          "local_mp4_matched": false
         },
         "youtube_lf": {
           "id": "x44hlWELUfQ",
@@ -10714,9 +10779,10 @@
           "is_scheduled": false,
           "is_long": true,
           "duration_sec": 995,
-          "hub_episode_id": "",
-          "hub_episode_title": "",
-          "video_filename": ""
+          "hub_episode_id": "LF04_K9_탄도수정신관_슈퍼포탄",
+          "hub_episode_title": "LF04 (롱폼) — “K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
+          "video_filename": "LF04_K9_탄도수정신관_슈퍼포탄.mp4",
+          "local_mp4_matched": false
         },
         "episodes": [
           {
@@ -10733,7 +10799,8 @@
               "duration_sec": 60,
               "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
               "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-              "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4"
+              "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -10789,7 +10856,8 @@
               "duration_sec": 57,
               "hub_episode_id": "SF11_천광_레이저발진기",
               "hub_episode_title": "SF11 (1M_09) — 한국이 '2,000원 레이저 무기' 심장 독자 개발하자, 미국·이스라엘이 경악한 진짜 이유ㄷㄷ",
-              "video_filename": "SF11_천광_레이저발진기.mp4"
+              "video_filename": "SF11_천광_레이저발진기.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -10843,9 +10911,10 @@
               "is_scheduled": false,
               "is_long": true,
               "duration_sec": 995,
-              "hub_episode_id": "",
-              "hub_episode_title": "",
-              "video_filename": ""
+              "hub_episode_id": "LF04_K9_탄도수정신관_슈퍼포탄",
+              "hub_episode_title": "LF04 (롱폼) — “K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
+              "video_filename": "LF04_K9_탄도수정신관_슈퍼포탄.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -10901,7 +10970,8 @@
               "duration_sec": 120,
               "hub_episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
               "hub_episode_title": "SF09 (2M_09) — “고작 4.5세대” 비웃던 한국, KF-21에 AI 무인기 12대+국산 AI 반도체까지 × 양면 55도 조약돌 손난로",
-              "video_filename": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4"
+              "video_filename": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -10957,7 +11027,8 @@
               "duration_sec": 59,
               "hub_episode_id": "SF10_KF21EJ_전자전기",
               "hub_episode_title": "SF10 (1M_08) — 한국이 미·중만 가진 'KF-21 전자전기' 공개하자, 전 세계 공군이 경악한 진짜 이유ㄷㄷ",
-              "video_filename": "SF10_KF21EJ_전자전기.mp4"
+              "video_filename": "SF10_KF21EJ_전자전기.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11013,7 +11084,8 @@
               "duration_sec": 755,
               "hub_episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
               "hub_episode_title": "LF03 — KF-21 양산 5호기 출고 & 항공우주 티타늄 국산화 대역전극 (모두닥 PPL · 12/9 예정)",
-              "video_filename": "LF03_KF21_티타늄_임플란트__모두닥.mp4"
+              "video_filename": "LF03_KF21_티타늄_임플란트__모두닥.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11069,7 +11141,8 @@
               "duration_sec": 127,
               "hub_episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
               "hub_episode_title": "SF07 (2M_07) — “찍어내는 수준입니다” KF-21 벌써 6대 인도 × KAI FASS 0.025mm × 100% 국내산 충전드릴",
-              "video_filename": "SF07_KF21_6호기_FASS.mp4"
+              "video_filename": "SF07_KF21_6호기_FASS.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11125,7 +11198,8 @@
               "duration_sec": 2667,
               "hub_episode_id": "",
               "hub_episode_title": "",
-              "video_filename": ""
+              "video_filename": "",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11181,7 +11255,8 @@
               "duration_sec": 97,
               "hub_episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
               "hub_episode_title": "2M_06 — 중동, 천궁 또 실전 대박 “세계최고” 대놓고 극찬 (3중 차단 실리콘 틈새 문풍지)",
-              "video_filename": "리얼리즘 2분쇼츠(1).mp4"
+              "video_filename": "리얼리즘 2분쇼츠(1).mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11293,7 +11368,8 @@
           "duration_sec": 51,
           "hub_episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
           "hub_episode_title": "SF01(L) — A-10 앞바퀴가 오른쪽으로 삐딱하게 달린 진짜 이유 (50초)",
-          "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4"
+          "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4",
+          "local_mp4_matched": false
         },
         "youtube_lf": {
           "id": "vFEsc83j5r4",
@@ -11308,7 +11384,8 @@
           "duration_sec": 613,
           "hub_episode_id": "LF01_A10_GAU8_어벤저_261214",
           "hub_episode_title": "LF01 — 총 먼저 만들고 비행기를 끼웠다! A-10 썬더볼트 II & 30mm GAU-8 어벤저 내부 완전 해부 (10분 2K 롱폼)",
-          "video_filename": "LF01_A10_GAU8_어벤저_261214_FINAL_2K.mp4 (2K 본편 · 10분 13초)"
+          "video_filename": "LF01_A10_GAU8_어벤저_261214_FINAL_2K.mp4 (2K 본편 · 10분 13초)",
+          "local_mp4_matched": false
         },
         "episodes": [
           {
@@ -11325,7 +11402,8 @@
               "duration_sec": 51,
               "hub_episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
               "hub_episode_title": "SF01(L) — A-10 앞바퀴가 오른쪽으로 삐딱하게 달린 진짜 이유 (50초)",
-              "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4"
+              "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11369,7 +11447,8 @@
               "duration_sec": 613,
               "hub_episode_id": "LF01_A10_GAU8_어벤저_261214",
               "hub_episode_title": "LF01 — 총 먼저 만들고 비행기를 끼웠다! A-10 썬더볼트 II & 30mm GAU-8 어벤저 내부 완전 해부 (10분 2K 롱폼)",
-              "video_filename": "LF01_A10_GAU8_어벤저_261214_FINAL_2K.mp4 (2K 본편 · 10분 13초)"
+              "video_filename": "LF01_A10_GAU8_어벤저_261214_FINAL_2K.mp4 (2K 본편 · 10분 13초)",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11425,7 +11504,8 @@
               "duration_sec": 55,
               "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
               "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
-              "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4"
+              "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11469,7 +11549,8 @@
               "duration_sec": 52,
               "hub_episode_id": "BM_09_AC130_건쉽_105mm_하늘의사신",
               "hub_episode_title": "BM_09 — 하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 (AC-130 건쉽 105mm)",
-              "video_filename": "EP09_BM_09_AC_130_건쉽_105mm_곡사포_.mp4"
+              "video_filename": "EP09_BM_09_AC_130_건쉽_105mm_곡사포_.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11513,7 +11594,8 @@
               "duration_sec": 51,
               "hub_episode_id": "BM_08_A10_GAU8_30mm_어벤저기관포",
               "hub_episode_title": "BM_08 — 총에 날개를 달아놨다는 1초 65발 괴물 기관포 (A-10 GAU-8 30mm)",
-              "video_filename": "EP08_BM_08_A_10_썬더볼트_GAU_8_30mm.mp4"
+              "video_filename": "EP08_BM_08_A_10_썬더볼트_GAU_8_30mm.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11557,7 +11639,8 @@
               "duration_sec": 51,
               "hub_episode_id": "BM_07_HK_MP5_9mm_기관단총",
               "hub_episode_title": "BM_07 — 세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 (HK MP5 9mm)",
-              "video_filename": "EP07_BM_07_HK_MP5_9mm_기관단총.mp4"
+              "video_filename": "EP07_BM_07_HK_MP5_9mm_기관단총.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11601,7 +11684,8 @@
               "duration_sec": 50,
               "hub_episode_id": "BM_06_MG42_히틀러의_전기톱",
               "hub_episode_title": "BM_06 — 총소리만 들어도 적군이 얼어붙었다는 1초 20발 괴물 기관총 (MG42 히틀러의 전기톱)",
-              "video_filename": "EP06_BM_06_MG42_히틀러의_전기톱_7_92mm.mp4"
+              "video_filename": "EP06_BM_06_MG42_히틀러의_전기톱_7_92mm.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11689,7 +11773,8 @@
           "duration_sec": 73,
           "hub_episode_id": "20261211_13_평화의_댐",
           "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
-          "video_filename": "EP13_김대한_평화의_댐.mp4"
+          "video_filename": "EP13_김대한_평화의_댐.mp4",
+          "local_mp4_matched": false
         },
         "youtube_lf": null,
         "episodes": [
@@ -11707,7 +11792,8 @@
               "duration_sec": 73,
               "hub_episode_id": "20261211_13_평화의_댐",
               "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
-              "video_filename": "EP13_김대한_평화의_댐.mp4"
+              "video_filename": "EP13_김대한_평화의_댐.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11763,7 +11849,8 @@
               "duration_sec": 74,
               "hub_episode_id": "20261211_12_시화호_조력발전소",
               "hub_episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
-              "video_filename": "EP12_김대한_시화호_조력발전소.mp4"
+              "video_filename": "EP12_김대한_시화호_조력발전소.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11819,7 +11906,8 @@
               "duration_sec": 110,
               "hub_episode_id": "20261206_09_두바이_아틀란티스_더_로열",
               "hub_episode_title": "9호 — 두바이 아틀란티스 더 로열 (1박 1억 두바이 레고 호텔에 1,300톤 다리 띄운 한국 공법)",
-              "video_filename": "EP09_김대한_두바이_아틀란티스_더_로열.mp4"
+              "video_filename": "EP09_김대한_두바이_아틀란티스_더_로열.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11875,7 +11963,8 @@
               "duration_sec": 52,
               "hub_episode_id": "20261207_11_평택_캠프_험프리스",
               "hub_episode_title": "11호(콜라보 2호) — 평택 캠프 험프리스 (평택 논밭에 여의도 5배 미국 도시를 세운 한국)",
-              "video_filename": "EP11_김대한_평택_캠프_험프리스.mp4"
+              "video_filename": "EP11_김대한_평택_캠프_험프리스.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11931,7 +12020,8 @@
               "duration_sec": 111,
               "hub_episode_id": "20261205_08_남극_장보고_과학기지",
               "hub_episode_title": "8호 — 남극 장보고 과학기지 (1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국)",
-              "video_filename": "EP08_김대한_남극_장보고_과학기지.mp4"
+              "video_filename": "EP08_김대한_남극_장보고_과학기지.mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {
@@ -11987,7 +12077,8 @@
               "duration_sec": 74,
               "hub_episode_id": "20261207_10_카중굴라_대교",
               "hub_episode_title": "10호 — 보츠와나·잠비아 카중굴라 대교 (중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리)",
-              "video_filename": "EP10_김대한_카중굴라_대교(v3).mp4"
+              "video_filename": "EP10_김대한_카중굴라_대교(v3).mp4",
+              "local_mp4_matched": false
             },
             "platforms": [
               {

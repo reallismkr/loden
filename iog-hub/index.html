@@ -3013,7 +3013,7 @@
       const list = Array.isArray(launchList) ? launchList : [];
       if (!hubEpId) {
         if (!IS_MOBILE_UA) {
-          launchMultiUpload(btn, hubChId, '', '', list, schedOverride || '', {
+          launchMultiUpload(btn, hubChId, '', videoFname || '', list, schedOverride || '', {
             unmatched_mode: true,
             raw_title: rawTitle || '',
             is_long: !!isLong
@@ -3194,7 +3194,9 @@
               + '<div class="miss-yt-title" title="' + esc(yt.title) + '">' + esc(yt.title) + '</div>'
               + (yt.hub_episode_id
                 ? '<div class="miss-ep-ref">📦 ' + esc(yt.hub_episode_id) + (yt.video_filename ? ' · 🎬 MP4 장전됨' : '') + '</div>'
-                : '<div class="miss-ep-ref" style="color:#dc2626;">⚠️ 허브 에피소드 미매칭</div>')
+                : (yt.video_filename
+                  ? '<div class="miss-ep-ref" style="color:#0369a1;">🎬 로컬 MP4 자동매칭 · ' + esc(yt.video_filename) + '</div>'
+                  : '<div class="miss-ep-ref" style="color:#dc2626;">⚠️ 허브 에피소드 미매칭</div>'))
               + (recSched
                 ? '<div class="miss-ep-ref" style="color:#0369a1;margin-top:2px;">⏰ 추천 예약: ' + esc(recSched.shortLabel) + ' (파타야)</div>'
                 : '')
@@ -3223,7 +3225,7 @@
                 + '<span class="miss-tile-ico">' + ico + '</span>'
                 + '<span class="miss-tile-name">' + esc(p.name) + '</span>'
                 + '<span class="miss-tile-st">' + (p.status === 'scheduled' ? ('⏰ 예약' + (p.scanned_date ? ' ' + esc(p.scanned_date) : '')) : (isOk ? '✓ 올림' : '⚠️ 누락')) + '</span>'
-                + '<span class="miss-tile-cta">' + (isOk ? '재열기' : (yt.hub_episode_id ? '원클릭 넣기 →' : '업로드 창 열기 →')) + '</span>'
+                + '<span class="miss-tile-cta">' + (isOk ? '재열기' : ((yt.hub_episode_id || yt.video_filename) ? '원클릭 넣기 →' : '업로드 창 열기 →')) + '</span>'
                 + '</div>';
             });
             html += '</div>';
@@ -3243,8 +3245,8 @@
                   + '</div>';
               } else {
                 html += '<div class="miss-card-foot" style="margin-top:8px;">'
-                  + '<button class="miss-btn-oneclick" style="flex:1;" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', "", "", ' + JSON.stringify(uniqueLaunch) + ', "", ' + recArg + ', ' + titleArg + ', ' + isLongArg + ')\'>'
-                  + '🚀 누락 창 한번에 열기 (' + esc(batchLabel) + ')'
+                  + '<button class="miss-btn-oneclick" style="flex:1;" onclick=\'launchMissingPlatform(this, ' + JSON.stringify(ch.hub_ch_id) + ', "", ' + JSON.stringify(yt.video_filename || '') + ', ' + JSON.stringify(uniqueLaunch) + ', "", ' + recArg + ', ' + titleArg + ', ' + isLongArg + ')\'>'
+                  + (yt.video_filename ? '🚀 로컬 MP4 원클릭 열기 (' + esc(batchLabel) + ')' : '🚀 누락 창 한번에 열기 (' + esc(batchLabel) + ')')
                   + '</button>'
                   + '</div>';
               }
