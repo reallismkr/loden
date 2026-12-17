@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>TalktoU — 설치 완료 · 3초 만에 핀 고정하고 시작하세요</title>
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: rgba(255, 255, 255, 0.78);
+      --card-solid: #ffffff;
+      --border: rgba(255, 255, 255, 0.88);
+      --line: rgba(15, 23, 42, 0.08);
+      --text-1: #111827;
+      --text-2: #4b5563;
+      --text-3: #6b7280;
+      --blue: #0071e3;
+      --blue-soft: rgba(0, 113, 227, 0.10);
+      --grad-brand: linear-gradient(135deg, #fb923c 0%, #ec4899 50%, #7c3aed 100%);
+      --shadow-card: 0 24px 64px rgba(31, 38, 135, 0.10), 0 4px 16px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 6px 20px rgba(15, 23, 42, 0.07);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-1);
+      background:
+        radial-gradient(62% 58% at 12% 10%, rgba(255, 168, 198, 0.34), transparent 62%),
+        radial-gradient(56% 52% at 88% 12%, rgba(140, 175, 255, 0.34), transparent 60%),
+        radial-gradient(50% 50% at 50% 95%, rgba(196, 165, 255, 0.28), transparent 62%),
+        var(--bg);
+      padding: 24px 20px 48px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Top-right Chrome Toolbar Pointer */
+    .pin-pointer {
+      position: fixed;
+      top: 14px;
+      right: 22px;
+      z-index: 20;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(0, 113, 227, 0.25);
+      box-shadow: 0 10px 28px rgba(0, 113, 227, 0.16);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--blue);
+      animation: floatUp 1.8s ease-in-out infinite;
+    }
+    .pin-pointer .arrow {
+      font-size: 15px;
+      line-height: 1;
+    }
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    /* Main Welcome Shell */
+    .shell {
+      max-width: 980px;
+      margin: 42px auto 0;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding: 0 4px;
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brand-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .app-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--grad-brand);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 16px rgba(236, 72, 153, 0.28);
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      color: var(--text-1);
+    }
+    .tt-sunset {
+      background: var(--grad-brand);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .installed-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.22);
+      color: #15803d;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .lang-chip-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.80);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-2);
+    }
+    .lang-select {
+      appearance: none;
+      -webkit-appearance: none;
+      padding: 5px 28px 5px 11px;
+      border-radius: 999px;
+      background:
+        rgba(255, 255, 255, 0.88)
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234b5563' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E")
+        no-repeat right 10px center;
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-1);
+      cursor: pointer;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    html[dir="rtl"] .lang-select {
+      padding: 5px 11px 5px 28px;
+      background-position: left 10px center;
+    }
+    .lang-select:hover { border-color: rgba(0, 113, 227, 0.45); }
+    .lang-select:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.14); }
+
+    /* Glass Main Card */
+    .main-card {
+      background: var(--card);
+      backdrop-filter: blur(26px);
+      -webkit-backdrop-filter: blur(26px);
+      border: 1.5px solid var(--border);
+      border-radius: 28px;
+      box-shadow: var(--shadow-card);
+      padding: 36px 36px 26px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.02fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    /* Left Illustration Stage */
+    .visual-stage {
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.88) 0%, rgba(240, 244, 255, 0.78) 100%);
+      border: 1px solid rgba(15, 23, 42, 0.06);
+      border-radius: 22px;
+      padding: 22px 20px;
+      position: relative;
+      direction: ltr;
+      text-align: left;
+    }
+    .mock-browser {
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.10);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+      overflow: visible;
+      position: relative;
+    }
+    .mock-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 12px;
+      background: #f3f4f6;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+      border-radius: 14px 14px 0 0;
+    }
+    .dots { display: flex; gap: 5px; }
+    .dots span { width: 8px; height: 8px; border-radius: 50%; background: #d1d5db; }
+    .dots span:nth-child(1) { background: #ff5f56; }
+    .dots span:nth-child(2) { background: #ffbd2e; }
+    .dots span:nth-child(3) { background: #27c93f; }
+    .url-bar {
+      flex: 1;
+      margin: 0 12px;
+      height: 20px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.07);
+    }
+    .toolbar-icons {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .tb-pinned-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--grad-brand);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 2px 8px rgba(236, 72, 153, 0.35);
+    }
+    .tb-puzzle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: rgba(0, 113, 227, 0.14);
+      border: 2px solid var(--blue);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      position: relative;
+    }
+    .step-tag {
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+    }
+
+    /* Extensions Dropdown Mock */
+    .ext-dropdown {
+      margin: 12px 12px 14px auto;
+      width: 226px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.10);
+      border-radius: 12px;
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12);
+      padding: 10px 12px;
+    }
+    .ext-dd-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-3);
+      margin-bottom: 8px;
+    }
+    .ext-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 8px;
+      border-radius: 9px;
+      background: rgba(0, 113, 227, 0.07);
+      border: 1px solid rgba(0, 113, 227, 0.22);
+    }
+    .ext-row-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+    .pin-btn-mock {
+      position: relative;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.18);
+    }
+    .ext-row-muted {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 8px;
+      margin-top: 4px;
+      opacity: 0.42;
+      font-size: 11.5px;
+    }
+
+    /* Mini TalktoU Live Chat Preview with 6-Color Tint Dots */
+    .mini-panel-mock {
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.90);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: 0 10px 26px rgba(31, 38, 135, 0.09);
+    }
+    .mp-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+    }
+    .mp-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--text-1);
+    }
+    .mp-live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+    }
+    .mp-dots {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .mp-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-grid;
+      place-items: center;
+    }
+    .mp-dot-pink {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 3.5px #ec4899;
+    }
+    .mp-dot-custom {
+      background: #ffffff;
+      border: 1px solid #94a3b8;
+      color: #475569;
+      font-size: 8px;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .mp-bubble {
+      background: #f3f4f6;
+      border-radius: 12px;
+      padding: 9px 11px;
+      font-size: 12px;
+      margin-bottom: 8px;
+      color: var(--text-2);
+    }
+    .mp-bubble .tr {
+      margin-top: 3px;
+      color: var(--text-1);
+      font-weight: 800;
+      font-size: 12.5px;
+    }
+    .mp-out {
+      background: var(--grad-brand);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 9px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .mp-out .sub {
+      margin-top: 2px;
+      font-size: 11px;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    /* Right Content Column */
+    .hero-title {
+      margin: 0 0 10px;
+      font-size: 27px;
+      font-weight: 800;
+      line-height: 1.26;
+      letter-spacing: -0.03em;
+      word-break: keep-all;
+    }
+    .hero-sub {
+      margin: 0 0 20px;
+      font-size: 14px;
+      color: var(--text-2);
+      line-height: 1.56;
+      word-break: keep-all;
+    }
+
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 20px;
+    }
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 11px 13px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.74);
+      border: 1px solid rgba(15, 23, 42, 0.06);
+    }
+    .step-num {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      margin-top: 1px;
+    }
+    .step-txt {
+      font-size: 13.5px;
+      color: var(--text-1);
+      line-height: 1.48;
+      word-break: keep-all;
+    }
+    .kbd {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.16);
+      box-shadow: 0 1px 0 rgba(15, 23, 42, 0.12);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-1);
+    }
+
+    /* Interactive Try-It Box */
+    .try-box {
+      background: rgba(255, 255, 255, 0.90);
+      border: 1.5px solid rgba(0, 113, 227, 0.22);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 8px 24px rgba(0, 113, 227, 0.07);
+    }
+    .try-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+    }
+    .try-row {
+      display: flex;
+      gap: 8px;
+    }
+    .try-input {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 13px;
+      font-family: inherit;
+      outline: none;
+      background: #fff;
+      color: var(--text-1);
+    }
+    .try-input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.14); }
+    .try-btn {
+      flex-shrink: 0;
+      border: none;
+      border-radius: 10px;
+      background: var(--blue);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 0 14px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .try-btn:hover { background: #0077ed; }
+    .try-result {
+      margin-top: 9px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      background: rgba(0, 113, 227, 0.07);
+      border: 1px solid rgba(0, 113, 227, 0.14);
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--text-1);
+      display: none;
+    }
+    .try-result.show { display: block; }
+    .try-result .tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--blue);
+      margin-inline-end: 6px;
+    }
+
+    /* Bottom Slim Glass Quota Tip Bar */
+    .bottom-strip {
+      margin-top: 24px;
+      padding: 13px 18px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.68);
+      border: 1px solid rgba(15, 23, 42, 0.07);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--text-2);
+    }
+    .bottom-strip strong { color: var(--text-1); }
+    .bottom-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .bottom-links a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .bottom-links a:hover { text-decoration: underline; }
+
+    @media (max-width: 820px) {
+      .shell { margin-top: 8px; }
+      .grid { grid-template-columns: 1fr; gap: 24px; }
+      .main-card { padding: 24px 18px 20px; border-radius: 22px; }
+      .hero-title { font-size: 22px; }
+      .pin-pointer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating top-right Chrome toolbar pointer -->
+  <div class="pin-pointer" id="pinPointer">
+    <span id="txtPointer">우측 상단 🧩 퍼즐 클릭 → 📌 TalktoU 고정</span>
+    <span class="arrow" aria-hidden="true">↗</span>
+  </div>
+
+  <div class="shell">
+    <!-- Top Brand Bar -->
+    <header class="brand-row">
+      <div class="brand-left">
+        <div class="app-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 64 64" fill="none">
+            <path d="M25 14H44C48.42 14 52 17.58 52 22V30C52 34.42 48.42 38 44 38H42V42.4C42 43.35 40.92 43.9 40.15 43.34L33 38H25C20.58 38 17 34.42 17 30V22C17 17.58 20.58 14 25 14Z" fill="#ffffff" fill-opacity="0.42" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.6"/>
+            <path d="M20 24H39C43.42 24 47 27.58 47 32V39C47 43.42 43.42 47 39 47H28.5L20.8 52.3C19.95 52.88 18.8 52.27 18.8 51.24V46.8C14.85 46.1 12 42.9 12 39V32C12 27.58 15.58 24 20 24Z" fill="#ffffff"/>
+            <circle cx="22.5" cy="35.5" r="2.7" fill="#db2777"/>
+            <circle cx="29.5" cy="35.5" r="2.7" fill="#db2777" fill-opacity="0.72"/>
+            <circle cx="36.5" cy="35.5" r="2.7" fill="#db2777" fill-opacity="0.44"/>
+          </svg>
+        </div>
+        <span class="brand-name"><span class="tt-sunset">Talk</span>to<span class="tt-sunset">U</span></span>
+        <span class="installed-badge" id="txtInstalled">✓ 설치 완료</span>
+      </div>
+      <div class="brand-right">
+        <span class="lang-chip-pill">🌐 EN · JA · +100</span>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="ko">한국어</option>
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+          <option value="th">ไทย</option>
+          <option value="es">Español</option>
+          <option value="zh-TW">繁體中文</option>
+          <option value="pt">Português</option>
+          <option value="de">Deutsch</option>
+          <option value="ar">العربية</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="main-card">
+      <div class="grid">
+        <!-- Left: 3-Step Visual Illustration + Mini Live Preview -->
+        <div class="visual-stage">
+          <div class="mock-browser">
+            <div class="mock-topbar">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <div class="url-bar"></div>
+              <div class="toolbar-icons">
+                <div class="tb-pinned-icon" title="TalktoU">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="#fff"><path d="M4 6.5C4 5.12 5.12 4 6.5 4h11C18.88 4 20 5.12 20 6.5v7c0 1.38-1.12 2.5-2.5 2.5H10l-4.2 3.2c-.5.38-1.2.02-1.2-.6V16H6.5C5.12 16 4 14.88 4 13.5v-7z"/></svg>
+                </div>
+                <div class="tb-puzzle">
+                  🧩
+                  <span class="step-tag">1</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ext-dropdown">
+              <div class="ext-dd-title" id="txtExtTitle">확장 프로그램</div>
+              <div class="ext-row">
+                <div class="ext-row-left">
+                  <div class="tb-pinned-icon" style="width:20px;height:20px;border-radius:6px;">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="#fff"><path d="M4 6.5C4 5.12 5.12 4 6.5 4h11C18.88 4 20 5.12 20 6.5v7c0 1.38-1.12 2.5-2.5 2.5H10l-4.2 3.2c-.5.38-1.2.02-1.2-.6V16H6.5C5.12 16 4 14.88 4 13.5v-7z"/></svg>
+                  </div>
+                  <span>TalktoU</span>
+                </div>
+                <div class="pin-btn-mock">
+                  📌
+                  <span class="step-tag" style="top:-8px;right:-8px;">2</span>
+                </div>
+              </div>
+              <div class="ext-row-muted"><span id="txtOtherExt">다른 확장 프로그램</span><span>📌</span></div>
+            </div>
+          </div>
+
+          <!-- Mini TalktoU Live Chat Preview (6-Color Tint Dots + EN/JA Bubbles) -->
+          <div class="mini-panel-mock">
+            <div class="mp-head">
+              <span class="mp-live"><span class="mp-live-dot"></span>TalktoU LIVE</span>
+              <div class="mp-dots" aria-label="6-color glass themes">
+                <span style="background:#ffffff;border:1px solid #cbd5e1;" title="White"></span>
+                <span style="background:#f4823c;" title="Orange"></span>
+                <span style="background:#9d7bfa;" title="Violet"></span>
+                <span class="mp-dot-pink" style="background:#f472b6;" title="Pink"></span>
+                <span style="background:linear-gradient(135deg,#fb923c,#ec4899,#8b5cf6,#38bdf8);" title="Prism"></span>
+                <span class="mp-dot-custom" title="Custom">+</span>
+              </div>
+            </div>
+            <div class="mp-bubble">
+              <div id="txtMockInSrc">Free tonight for dinner?</div>
+              <div class="tr" id="txtMockInTr">오늘 저녁 시간 괜찮아?</div>
+            </div>
+            <div class="mp-out">
+              <div id="txtMockOutSrc">응! 7시에 시부야에서 보자</div>
+              <div class="sub" id="txtMockOutTr">うん！7時に渋谷で会おう ✨</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: 3 Steps + Interactive Ctrl+Enter Try-It -->
+        <div>
+          <h1 class="hero-title" id="txtHeroTitle">3초 만에 핀 고정하고<br/>원어민처럼 바로 대화하세요</h1>
+          <p class="hero-sub" id="txtHeroSub">복사·붙여넣기 없이 글로벌 웹 채팅·DM·쇼핑몰 상담을 실시간 번역하고, <strong>Ctrl+Enter</strong>로 자연스러운 원어민 답장으로 바꿔줍니다.</p>
+
+          <div class="steps">
+            <div class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-txt" id="txtStep1">브라우저 우측 상단의 <strong>🧩 퍼즐 아이콘</strong>을 클릭하세요.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-txt" id="txtStep2">목록에서 <strong>TalktoU</strong> 옆 <strong>📌 핀 아이콘</strong>을 눌러 상단에 고정하세요.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-txt" id="txtStep3">상단 <strong>TalktoU 아이콘</strong>을 눌러 켜거나, 채팅 입력창에서 <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span>로 바로 시작하세요!</div>
+            </div>
+          </div>
+
+          <div class="try-box">
+            <div class="try-head">
+              <span id="txtTryHead">⚡ 지금 여기서 Ctrl+Enter 체험해 보기</span>
+              <span style="font-weight:600;opacity:0.75;">EN / JA Demo</span>
+            </div>
+            <div class="try-row">
+              <input id="tryInput" class="try-input" type="text" value="오늘 저녁에 시간 괜찮아?" />
+              <button type="button" id="tryBtn" class="try-btn">Ctrl+Enter</button>
+            </div>
+            <div id="tryResult" class="try-result"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Slim Glass Bar -->
+      <div class="bottom-strip">
+        <span id="txtBottomQuota">✨ <strong>무료 플랜 즉시 활성화됨</strong> — 매일 번역 100회 + AI 코치·보이스 5회</span>
+        <div class="bottom-links">
+          <a href="./guide.html?lang=ko" id="lnkGuide">사용 가이드 →</a>
+          <a href="./?lang=ko#pricing" id="lnkPro">Pro 혜택 보기 →</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const SUPPORTED = ["ko", "en", "ja", "th", "es", "zh-TW", "pt", "de", "ar"];
+
+    const COPY = {
+      ko: {
+        pageTitle: "TalktoU — 설치 완료 · 3초 만에 핀 고정하고 시작하세요",
+        pointer: "우측 상단 🧩 퍼즐 클릭 → 📌 TalktoU 고정",
+        installed: "✓ 설치 완료",
+        extTitle: "확장 프로그램",
+        otherExt: "다른 확장 프로그램",
+        mockInSrc: "Free tonight for dinner?",
+        mockInTr: "오늘 저녁 시간 괜찮아?",
+        mockOutSrc: "응! 7시에 시부야에서 보자",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "3초 만에 핀 고정하고<br/>원어민처럼 바로 대화하세요",
+        sub: "복사·붙여넣기 없이 글로벌 웹 채팅·DM·쇼핑몰 상담을 실시간 번역하고, <strong>Ctrl+Enter</strong>로 자연스러운 원어민 답장으로 바꿔줍니다.",
+        s1: "브라우저 우측 상단의 <strong>🧩 퍼즐 아이콘</strong>을 클릭하세요.",
+        s2: "목록에서 <strong>TalktoU</strong> 옆 <strong>📌 핀 아이콘</strong>을 눌러 상단에 고정하세요.",
+        s3: '상단 <strong>TalktoU 아이콘</strong>을 눌러 켜거나, 채팅 입력창에서 <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span>로 바로 시작하세요!',
+        tryHead: "⚡ 지금 여기서 Ctrl+Enter 체험해 보기",
+        tryVal: "오늘 저녁에 시간 괜찮아?",
+        demoTag: "원어민 변환 ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
+        demoCustomHint: "실제 채팅창에서 Ctrl+Enter를 누르면 방금 적은 문장이 원어민 표현으로 즉시 바뀝니다.",
+        bottom: "✨ <strong>무료 플랜 즉시 활성화됨</strong> — 매일 번역 100회 + AI 코치·보이스 5회",
+        guide: "사용 가이드 →",
+        pro: "Pro 혜택 보기 →",
+      },
+      en: {
+        pageTitle: "TalktoU — Installed · Pin in 3 Seconds & Start Chatting",
+        pointer: "Click 🧩 top-right → 📌 Pin TalktoU",
+        installed: "✓ Installed",
+        extTitle: "Extensions",
+        otherExt: "Other Extension",
+        mockInSrc: "今夜ごはん一緒にどう？",
+        mockInTr: "Free for dinner tonight?",
+        mockOutSrc: "Yes! Meet at 7 in Shibuya",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "Pin TalktoU in 3 seconds<br/>and chat like a true native",
+        sub: "Translate global DMs &amp; web chats in real time with zero copy-paste, and press <strong>Ctrl+Enter</strong> to rewrite replies naturally in 100+ languages.",
+        s1: "Click the <strong>🧩 puzzle icon</strong> in the top-right corner of Chrome.",
+        s2: "Click the <strong>📌 pin icon</strong> next to <strong>TalktoU</strong> to keep it visible.",
+        s3: 'Click the <strong>TalktoU icon</strong> or press <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> in any chat box to start!',
+        tryHead: "⚡ Try Ctrl+Enter right here",
+        tryVal: "Are you free for dinner tonight?",
+        demoTag: "Native Reply ✓",
+        demoOut: '<strong>JA:</strong> 今夜、ディナーの時間ある？ &nbsp;|&nbsp; <strong>ES:</strong> ¿Estás libre para cenar esta noche?',
+        demoCustomHint: "In any real web chat, pressing Ctrl+Enter rewrites your message into natural native phrasing instantly.",
+        bottom: "✨ <strong>Free plan active now</strong> — 100 daily translations + 5 AI Coach &amp; Voice daily",
+        guide: "Quick Guide →",
+        pro: "Explore Pro →",
+      },
+      ja: {
+        pageTitle: "TalktoU — インストール完了 · 3秒でピン留めして開始",
+        pointer: "右上の 🧩 パズルをクリック → 📌 TalktoU を固定",
+        installed: "✓ インストール完了",
+        extTitle: "拡張機能",
+        otherExt: "その他の拡張機能",
+        mockInSrc: "Free tonight for dinner?",
+        mockInTr: "今夜、ごはん一緒にどう？",
+        mockOutSrc: "うん！7時に渋谷で会おう",
+        mockOutTr: "Yes! Let's meet at 7 in Shibuya ✨",
+        title: "3秒でピン留めして<br/>ネイティブのように会話しよう",
+        sub: "コピペ不要で海外DM・ショップチャットをリアルタイム翻訳。<strong>Ctrl+Enter</strong>一発で自然な現地表現に変換します。",
+        s1: "ブラウザ右上の <strong>🧩 パズルアイコン</strong> をクリックします。",
+        s2: "一覧の <strong>TalktoU</strong> 横の <strong>📌 ピンアイコン</strong> を押して固定します。",
+        s3: '右上の <strong>TalktoU アイコン</strong> を押すか、チャット欄で <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> で今すぐ開始！',
+        tryHead: "⚡ ここで Ctrl+Enter を体験",
+        tryVal: "今夜、ディナーの時間ある？",
+        demoTag: "ネイティブ変換 ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>ES:</strong> ¿Tienes tiempo para cenar hoy?',
+        demoCustomHint: "実際のチャット入力欄で Ctrl+Enter を押すと、入力した文章が自然な現地表現に即座に変換されます。",
+        bottom: "✨ <strong>無料プランが有効になりました</strong> — 毎日翻訳100回 + AIコーチ・音声5回",
+        guide: "使い方ガイド →",
+        pro: "Pro 特典を見る →",
+      },
+      th: {
+        pageTitle: "TalktoU — ติดตั้งเสร็จแล้ว · ปักหมุดใน 3 วินาทีแล้วเริ่มแชทเลย",
+        pointer: "คลิก 🧩 มุมขวาบน → 📌 ปักหมุด TalktoU",
+        installed: "✓ ติดตั้งเสร็จแล้ว",
+        extTitle: "ส่วนขยาย",
+        otherExt: "ส่วนขยายอื่น",
+        mockInSrc: "Free tonight for dinner?",
+        mockInTr: "เย็นนี้ว่างกินข้าวด้วยกันไหม?",
+        mockOutSrc: "ว่างเลย! เจอกันทุ่มนึงที่ชิบูย่านะ",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "ปักหมุด TalktoU ใน 3 วินาที<br/>แล้วแชทอย่างเป็นธรรมชาติเหมือนเจ้าของภาษา",
+        sub: "แปลแชทเว็บและ DM ทั่วโลกแบบเรียลไทม์โดยไม่ต้องก๊อปวาง และกด <strong>Ctrl+Enter</strong> เพื่อเปลี่ยนคำตอบให้เป็นภาษาธรรมชาติทันที",
+        s1: "คลิกที่ <strong>🧩 ไอคอนจิ๊กซอว์</strong> บริเวณมุมขวาบนของเบราว์เซอร์",
+        s2: "คลิก <strong>📌 ไอคอนหมุด</strong> ข้าง <strong>TalktoU</strong> เพื่อปักหมุดไว้บนแถบเครื่องมือ",
+        s3: 'คลิก <strong>ไอคอน TalktoU</strong> หรือกด <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> ในช่องแชทเพื่อเริ่มใช้งานทันที!',
+        tryHead: "⚡ ลองกด Ctrl+Enter ที่นี่ได้เลย",
+        tryVal: "เย็นนี้ว่างกินข้าวด้วยกันไหม?",
+        demoTag: "แปลงเป็นภาษาธรรมชาติ ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
+        demoCustomHint: "ในหน้าแชทจริง เพียงกด Ctrl+Enter ข้อความที่คุณพิมพ์จะถูกแปลงเป็นสำนวนเจ้าของภาษาทันที",
+        bottom: "✨ <strong>เปิดใช้งานแพ็กเกจฟรีทันที</strong> — แปลฟรีวันละ 100 ครั้ง + AI โค้ช·เสียง 5 ครั้ง",
+        guide: "คู่มือการใช้งาน →",
+        pro: "ดูสิทธิพิเศษ Pro →",
+      },
+      es: {
+        pageTitle: "TalktoU — Instalado · Fíjalo en 3 segundos y empieza a chatear",
+        pointer: "Clic en 🧩 arriba a la derecha → 📌 Fijar TalktoU",
+        installed: "✓ Instalado",
+        extTitle: "Extensiones",
+        otherExt: "Otra extensión",
+        mockInSrc: "今夜ごはん一緒にどう？",
+        mockInTr: "¿Estás libre para cenar esta noche?",
+        mockOutSrc: "¡Sí! Nos vemos a las 7 en Shibuya",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "Fija TalktoU en 3 segundos<br/>y chatea como un nativo",
+        sub: "Traduce chats web y DMs globales en tiempo real sin copiar ni pegar, y pulsa <strong>Ctrl+Enter</strong> para responder de forma natural en más de 100 idiomas.",
+        s1: "Haz clic en el <strong>🧩 icono de rompecabezas</strong> arriba a la derecha de Chrome.",
+        s2: "Haz clic en el <strong>📌 icono de chincheta</strong> junto a <strong>TalktoU</strong> para fijarlo.",
+        s3: 'Haz clic en el <strong>icono de TalktoU</strong> o pulsa <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> en cualquier chat para empezar.',
+        tryHead: "⚡ Prueba Ctrl+Enter aquí mismo",
+        tryVal: "¿Estás libre para cenar esta noche?",
+        demoTag: "Respuesta nativa ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
+        demoCustomHint: "En cualquier chat real, pulsar Ctrl+Enter transforma tu frase en una expresión natural al instante.",
+        bottom: "✨ <strong>Plan gratuito activo ahora</strong> — 100 traducciones diarias + 5 usos de AI Coach y Voz",
+        guide: "Guía rápida →",
+        pro: "Ver beneficios Pro →",
+      },
+      "zh-TW": {
+        pageTitle: "TalktoU — 安裝完成 · 3 秒釘選工具列立即開始對話",
+        pointer: "點右上角 🧩 拼圖 → 📌 釘選 TalktoU",
+        installed: "✓ 安裝完成",
+        extTitle: "擴充功能",
+        otherExt: "其他擴充功能",
+        mockInSrc: "Free tonight for dinner?",
+        mockInTr: "今晚有空一起吃晚餐嗎？",
+        mockOutSrc: "好呀！7 點在澀谷見",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "3 秒釘選 TalktoU<br/>像母語人士一樣即時對話",
+        sub: "免複製貼上即可即時翻譯全球網頁聊天、私訊與電商客服，按下 <strong>Ctrl+Enter</strong> 一秒轉換為道地外語回覆。",
+        s1: "點擊瀏覽器右上角的 <strong>🧩 拼圖圖示</strong>。",
+        s2: "在清單中點擊 <strong>TalktoU</strong> 旁的 <strong>📌 釘選圖示</strong>固定於工具列。",
+        s3: '點擊右上角 <strong>TalktoU 圖示</strong>，或在任何聊天輸入框按 <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> 立即開始！',
+        tryHead: "⚡ 立刻在這裡體驗 Ctrl+Enter",
+        tryVal: "今晚有空一起吃晚餐嗎？",
+        demoTag: "母語轉換完成 ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
+        demoCustomHint: "在實際聊天視窗按下 Ctrl+Enter，您輸入的句子會立即轉換為自然的母語表達。",
+        bottom: "✨ <strong>免費方案已立即啟用</strong> — 每日翻譯 100 次 + AI 教練與語音 5 次",
+        guide: "使用指南 →",
+        pro: "查看 Pro 方案 →",
+      },
+      pt: {
+        pageTitle: "TalktoU — Instalado · Fixe em 3 segundos e comece a conversar",
+        pointer: "Clique em 🧩 no topo direito → 📌 Fixar TalktoU",
+        installed: "✓ Instalado",
+        extTitle: "Extensões",
+        otherExt: "Outra extensão",
+        mockInSrc: "今夜ごはん一緒にどう？",
+        mockInTr: "Você está livre para jantar hoje?",
+        mockOutSrc: "Sim! Vamos nos ver às 19h em Shibuya",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "Fixe o TalktoU em 3 segundos<br/>e converse como um nativo",
+        sub: "Traduza DMs e chats globais em tempo real sem copiar e colar, e pressione <strong>Ctrl+Enter</strong> para responder naturalmente em mais de 100 idiomas.",
+        s1: "Clique no <strong>🧩 ícone de quebra-cabeça</strong> no canto superior direito do Chrome.",
+        s2: "Clique no <strong>📌 ícone de alfinete</strong> ao lado de <strong>TalktoU</strong> para fixá-lo.",
+        s3: 'Clique no <strong>ícone do TalktoU</strong> ou pressione <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> em qualquer chat para começar!',
+        tryHead: "⚡ Teste Ctrl+Enter agora mesmo",
+        tryVal: "Você está livre para jantar hoje?",
+        demoTag: "Resposta nativa ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
+        demoCustomHint: "Em qualquer chat real, pressionar Ctrl+Enter reescreve sua mensagem com naturalidade na hora.",
+        bottom: "✨ <strong>Plano gratuito ativado</strong> — 100 traduções por dia + 5 usos de AI Coach e Voz",
+        guide: "Guia rápido →",
+        pro: "Ver benefícios Pro →",
+      },
+      de: {
+        pageTitle: "TalktoU — Installiert · In 3 Sekunden anpinnen und loslegen",
+        pointer: "Oben rechts auf 🧩 klicken → 📌 TalktoU anpinnen",
+        installed: "✓ Installiert",
+        extTitle: "Erweiterungen",
+        otherExt: "Weitere Erweiterung",
+        mockInSrc: "今夜ごはん一緒にどう？",
+        mockInTr: "Hast du heute Abend Zeit zum Essen?",
+        mockOutSrc: "Ja! Treffen wir uns um 19 Uhr in Shibuya",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "TalktoU in 3 Sekunden anpinnen<br/>und wie ein Muttersprachler chatten",
+        sub: "Übersetze globale Web-Chats und DMs in Echtzeit ohne Kopieren und drücke <strong>Ctrl+Enter</strong> für natürliche Antworten in über 100 Sprachen.",
+        s1: "Klicke oben rechts in Chrome auf das <strong>🧩 Puzzle-Symbol</strong>.",
+        s2: "Klicke neben <strong>TalktoU</strong> auf das <strong>📌 Pin-Symbol</strong>, um es anzuheften.",
+        s3: 'Klicke auf das <strong>TalktoU-Symbol</strong> oder drücke <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> in einem Chatfeld!',
+        tryHead: "⚡ Hier direkt Ctrl+Enter testen",
+        tryVal: "Hast du heute Abend Zeit zum Essen?",
+        demoTag: "Muttersprachlich ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
+        demoCustomHint: "In jedem echten Web-Chat verwandelt Ctrl+Enter deinen Text sofort in eine natürliche Formulierung.",
+        bottom: "✨ <strong>Gratis-Tarif sofort aktiv</strong> — 100 Übersetzungen täglich + 5× KI-Coach &amp; Stimme",
+        guide: "Kurzanleitung →",
+        pro: "Pro-Vorteile ansehen →",
+      },
+      ar: {
+        pageTitle: "TalktoU — تم التثبيت · ثبّت الأيقونة في 3 ثوانٍ وابدأ المحادثة",
+        pointer: "انقر 🧩 في الأعلى → 📌 ثبّت TalktoU",
+        installed: "✓ تم التثبيت",
+        extTitle: "الإضافات",
+        otherExt: "إضافة أخرى",
+        mockInSrc: "Free tonight for dinner?",
+        mockInTr: "هل أنت متفرغ للعشاء الليلة؟",
+        mockOutSrc: "نعم! لنلتقِ الساعة 7 في شيبويا",
+        mockOutTr: "うん！7時に渋谷で会おう ✨",
+        title: "ثبّت TalktoU في 3 ثوانٍ<br/>وتحدث بطلاقة كأهل اللغة",
+        sub: "ترجم محادثات الويب والرسائل العالمية فورياً دون نسخ ولصق، واضغط <strong>Ctrl+Enter</strong> لتحويل ردّك إلى صياغة طبيعية بأكثر من 100 لغة.",
+        s1: "انقر على <strong>🧩 أيقونة الإضافات</strong> في الزاوية العلوية من المتصفح.",
+        s2: "انقر على <strong>📌 أيقونة التثبيت</strong> بجانب <strong>TalktoU</strong> لإبقائها ظاهرة.",
+        s3: 'انقر على <strong>أيقونة TalktoU</strong> أو اضغط <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> داخل أي مربع محادثة للبدء فوراً!',
+        tryHead: "⚡ جرّب Ctrl+Enter هنا الآن",
+        tryVal: "هل أنت متفرغ للعشاء الليلة؟",
+        demoTag: "صياغة طبيعية ✓",
+        demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
+        demoCustomHint: "في أي محادثة ويب حقيقية، يؤدي الضغط على Ctrl+Enter إلى تحويل جملتك فوراً إلى تعبير طبيعي.",
+        bottom: "✨ <strong>الخطة المجانية مفعّلة الآن</strong> — 100 ترجمة يومياً + 5 مرات لمدرب الذكاء الاصطناعي والصوت",
+        guide: "دليل الاستخدام ←",
+        pro: "استكشف مزايا Pro ←",
+      },
+    };
+
+    function normalizeLang(raw) {
+      if (!raw || typeof raw !== "string") return "";
+      const s = raw.trim().toLowerCase().replace(/_/g, "-");
+      if (!s) return "";
+      if (s === "zh-tw" || s === "zh-hk" || s === "zh-mo" || s.startsWith("zh-hant")) return "zh-TW";
+      const base = s.split("-")[0];
+      if (SUPPORTED.includes(base)) return base;
+      return "";
+    }
+
+    function detectInitialLang() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const q = normalizeLang(params.get("lang") || "");
+        if (q) return q;
+      } catch (_) {}
+      const navList = Array.isArray(navigator.languages) && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+      for (const candidate of navList) {
+        const mapped = normalizeLang(candidate);
+        if (mapped) return mapped;
+      }
+      return "en";
+    }
+
+    let curLang = "ko";
+    function applyLang(lang, updateUrl) {
+      curLang = COPY[lang] ? lang : "en";
+      const c = COPY[curLang];
+      document.documentElement.lang = curLang;
+      document.documentElement.dir = curLang === "ar" ? "rtl" : "ltr";
+      document.title = c.pageTitle;
+
+      document.getElementById("txtPointer").textContent = c.pointer;
+      document.getElementById("txtInstalled").textContent = c.installed;
+      document.getElementById("txtExtTitle").textContent = c.extTitle;
+      document.getElementById("txtOtherExt").textContent = c.otherExt;
+      document.getElementById("txtMockInSrc").textContent = c.mockInSrc;
+      document.getElementById("txtMockInTr").textContent = c.mockInTr;
+      document.getElementById("txtMockOutSrc").textContent = c.mockOutSrc;
+      document.getElementById("txtMockOutTr").textContent = c.mockOutTr;
+      document.getElementById("txtHeroTitle").innerHTML = c.title;
+      document.getElementById("txtHeroSub").innerHTML = c.sub;
+      document.getElementById("txtStep1").innerHTML = c.s1;
+      document.getElementById("txtStep2").innerHTML = c.s2;
+      document.getElementById("txtStep3").innerHTML = c.s3;
+      document.getElementById("txtTryHead").textContent = c.tryHead;
+      document.getElementById("tryInput").value = c.tryVal;
+      document.getElementById("txtBottomQuota").innerHTML = c.bottom;
+
+      const qLang = encodeURIComponent(curLang);
+      const lnkGuide = document.getElementById("lnkGuide");
+      const lnkPro = document.getElementById("lnkPro");
+      lnkGuide.textContent = c.guide;
+      lnkGuide.href = `./guide.html?lang=${qLang}`;
+      lnkPro.textContent = c.pro;
+      lnkPro.href = `./?lang=${qLang}#pricing`;
+
+      document.getElementById("langSelect").value = curLang;
+      document.getElementById("tryResult").classList.remove("show");
+
+      if (updateUrl && window.history && window.history.replaceState) {
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.set("lang", curLang);
+          window.history.replaceState({}, "", url.toString());
+        } catch (_) {}
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function runDemo() {
+      const c = COPY[curLang];
+      const box = document.getElementById("tryResult");
+      const val = (document.getElementById("tryInput").value || "").trim();
+      if (!val || val === c.tryVal) {
+        box.innerHTML = `<span class="tag">${c.demoTag}</span> ${c.demoOut}`;
+      } else {
+        box.innerHTML = `<span class="tag">${c.demoTag}</span> &ldquo;${escapeHtml(val)}&rdquo;<br/><span style="opacity:0.82;">${c.demoCustomHint}</span>`;
+      }
+      box.classList.add("show");
+    }
+
+    document.getElementById("langSelect").addEventListener("change", (e) => {
+      applyLang(e.target.value, true);
+    });
+    document.getElementById("tryBtn").addEventListener("click", runDemo);
+    document.getElementById("tryInput").addEventListener("keydown", (e) => {
+      if (e.ctrlKey && e.key === "Enter") {
+        e.preventDefault();
+        runDemo();
+      }
+    });
+
+    applyLang(detectInitialLang(), false);
+  </script>
+</body>
+</html>
