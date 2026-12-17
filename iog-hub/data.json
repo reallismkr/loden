@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 01:39 (파타야)",
+  "updated_at": "2026-12-18 01:40 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5584,7 +5584,8 @@
               "sha256_8": "7f4dd1de"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-18 05:40"
         },
         {
           "episode_id": "EP149_G_이재용올블랙운동화_261217",
@@ -11085,7 +11086,7 @@
   ],
   "ct_synced_at": "2026-12-18 03:38:46 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 01:39",
+    "updated_at": "2026-12-18 01:40",
     "scanned_at": "2026-12-17T18:39:46.000Z",
     "total_missing": 0,
     "channels": [
