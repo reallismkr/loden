@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 03:13 (파타야)",
+  "updated_at": "2026-12-18 03:14 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5956,7 +5956,8 @@
               "sha256_8": "00c39d40"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-18 12:30"
         },
         {
           "episode_id": "EP146_G_세이코크로노시계_261216",
@@ -11068,7 +11069,7 @@
   ],
   "ct_synced_at": "2026-12-18 05:12:42 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 03:13",
+    "updated_at": "2026-12-18 03:14",
     "scanned_at": "2026-12-17T20:13:45.381Z",
     "total_missing": 1,
     "channels": [
