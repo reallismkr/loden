@@ -11008,7 +11008,7 @@
   "platform_missing": {
     "updated_at": "2026-12-17 20:36",
     "scanned_at": "2026-12-17T13:36:34.000Z",
-    "total_missing": 4,
+    "total_missing": 3,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11076,8 +11076,8 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
                 "scanned_date": "12/18"
@@ -11107,7 +11107,7 @@
                 "scanned_date": "12/17 20:36"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -11575,12 +11575,12 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "missing",
-            "manual_ok": false,
+            "status": "ok",
+            "manual_ok": true,
             "scanned_ok": true,
             "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
             "scanned_date": "12/18",
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "id": "facebook",
@@ -11609,7 +11609,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 4
+        "missing_count": 3
       },
       {
         "hub_ch_id": "06_beastmode",
