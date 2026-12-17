@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 05:04 (파타야)",
+  "updated_at": "2026-12-18 06:00 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -4225,7 +4225,13 @@
           "views": 1467
         }
       ],
-      "capcut_queue": []
+      "capcut_queue": [
+        {
+          "draft_name": "EP12_JP_Porous_Asphalt_720p",
+          "ep_num": 12,
+          "track": "shorts"
+        }
+      ]
     },
     {
       "id": "04_why_engineers",
@@ -5779,7 +5785,7 @@
               "sha256_8": "7f4dd1de"
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-18 08:00"
         },
         {
@@ -11171,7 +11177,7 @@
   ],
   "ct_synced_at": "2026-12-18 07:04:29 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 05:04",
+    "updated_at": "2026-12-18 06:00",
     "scanned_at": "2026-12-17T20:13:45.381Z",
     "total_missing": 1,
     "channels": [
