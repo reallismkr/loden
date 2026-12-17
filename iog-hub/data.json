@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 03:14 (파타야)",
+  "updated_at": "2026-12-18 03:16 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5426,7 +5426,8 @@
               "sha256_8": "f30b2b8d"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-18 18:30"
         },
         {
           "episode_id": "EP150_G_겨울창문결로우풍차단_261218",
@@ -11069,7 +11070,7 @@
   ],
   "ct_synced_at": "2026-12-18 05:12:42 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 03:14",
+    "updated_at": "2026-12-18 03:16",
     "scanned_at": "2026-12-17T20:13:45.381Z",
     "total_missing": 1,
     "channels": [
