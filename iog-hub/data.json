@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 07:46 (파타야)",
+  "updated_at": "2026-12-17 11:59 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5849,7 +5849,7 @@
               "directUrl": "./media/05_loden_EP145_G_TV화면연동LED백라이트_261216.mp4"
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-17 12:30"
         },
         {
@@ -10739,7 +10739,7 @@
   ],
   "ct_synced_at": "2026-12-17 09:46:42 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 07:46",
+    "updated_at": "2026-12-17 11:59",
     "scanned_at": "2026-12-17T00:12:39.000Z",
     "total_missing": 3,
     "channels": [
