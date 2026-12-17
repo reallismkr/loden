@@ -25,7 +25,7 @@
           "track": "longform",
           "is_short": false,
           "status": "ready",
-          "schedule_note": "[2026-12-18(금)] 롱폼 본편 (17:24 · 1.23GB) · 썸네일 포함 · 유튜브 19:00 KST 예약 발행 권장",
+          "schedule_note": "[2026-12-19(토)] 롱폼 본편 (17:24 · 1.23GB) · 썸네일 포함 · 유튜브 19:00 KST 예약 발행 권장",
           "videos": [
             {
               "name": "LF05_KF21_장거리공대공미사일.mp4",
@@ -97,15 +97,15 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
+            "date": "2026-12-19",
+            "date_label": "2026-12-19(토)",
             "time_pattaya": "오후 3시 24분 (파타야)",
             "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 3시 24분 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
         },
         {
@@ -170,7 +170,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 14599
+          "yt_views": 14605
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -289,19 +289,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-19",
-            "date_label": "2026-12-19(토)",
-            "time_pattaya": "오후 6시~오후 7시 (파타야)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
-            "recommended_at": "오후 6시~오후 7시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-18 19:00",
+          "yt_video_id": "xZuoISsX2NE",
+          "yt_views": 0
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -423,7 +414,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 4665
+          "yt_views": 4717
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
@@ -728,7 +719,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 172487
+          "yt_views": 172507
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -815,7 +806,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 66123
+          "yt_views": 66138
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -1214,13 +1205,22 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "xZuoISsX2NE",
+          "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
+          "status": "scheduled",
+          "published_at": "2026-12-18 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "sw25OvSLX1U",
           "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4665
+          "views": 4717
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1247,7 +1247,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 14599
+          "views": 14605
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1256,7 +1256,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 172487
+          "views": 172507
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1265,7 +1265,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 66123
+          "views": 66138
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1301,7 +1301,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 85984
+          "views": 86023
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1428,15 +1428,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 11497
-        },
-        {
-          "video_id": "NOYgVzMifGw",
-          "title": "2차 세계대전 美 B-17 폭격기에서 쓰던 물통에 전세계 난리난 이유",
-          "status": "published",
-          "published_at": "2026-11-25 05:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 6529
         }
       ],
       "capcut_queue": [
@@ -1652,7 +1643,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 1720
+          "yt_views": 1757
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1944,7 +1935,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 1025
+          "yt_views": 1027
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -2325,7 +2316,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 18:00",
           "yt_video_id": "u6uqCbYLwDQ",
-          "yt_views": 2762
+          "yt_views": 2763
         },
         {
           "episode_id": "20261204_07_주롱_해저_유류비축기지",
@@ -2600,7 +2591,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1720
+          "views": 1757
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -2627,7 +2618,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1025
+          "views": 1027
         },
         {
           "video_id": "tTsnZShIugs",
@@ -2654,7 +2645,7 @@
           "published_at": "2026-12-12 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2762
+          "views": 2763
         },
         {
           "video_id": "SfzyTHsRYzY",
@@ -7902,7 +7893,7 @@
           "schedule_note": "[2026-12-15(화)]",
           "published_at": "2026-12-15 20:30",
           "yt_video_id": "vFEsc83j5r4",
-          "yt_views": 12
+          "yt_views": 10
         },
         {
           "episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
@@ -8553,7 +8544,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 12
+          "views": 10
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -9015,7 +9006,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1436
+          "yt_views": 1371
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
@@ -9138,7 +9129,7 @@
           "is_short": false,
           "published_at": "2026-12-14 08:00",
           "yt_video_id": "j5pRIJx62XQ",
-          "yt_views": 209
+          "yt_views": 204
         },
         {
           "episode_id": "EP10_Carrier_Full_Throttle_Mk7",
@@ -9236,7 +9227,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1257
+          "yt_views": 1255
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -10129,7 +10120,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1436
+          "views": 1371
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -10156,7 +10147,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1257
+          "views": 1255
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -10174,7 +10165,7 @@
           "published_at": "2026-12-14 08:00",
           "is_short": false,
           "track": "longform",
-          "views": 209
+          "views": 204
         },
         {
           "video_id": "MGFnPwpHYUY",
@@ -11084,11 +11075,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-18 04:46:16 KST",
+  "ct_synced_at": "2026-12-18 05:00:41 KST",
   "platform_missing": {
     "updated_at": "2026-12-18 03:00",
-    "scanned_at": "2026-12-17T20:00:16.000Z",
-    "total_missing": 0,
+    "scanned_at": "2026-12-17T20:00:40.000Z",
+    "total_missing": 1,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11237,14 +11228,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "scheduled",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에 뚫고 포탄 속 제트엔진까지ㄷㄷ #K9자주포 #램제트포탄 #탄도수정신관 #K방산 #리얼리즘",
-                "scanned_date": "12/18 20:00"
+                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/18"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -11294,11 +11285,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "강대국 독점 레이저 무기 심장, 한국이 출력 50% 더 세게 국산화 성공ㄷㄷ 드론 1~2초 컷에 전기료 단돈 2,000원⚡ #천광 #레이저무기 #K방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/18 8:00"
+                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/18"
               }
             ],
             "missing_count": 0
@@ -11350,11 +11341,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720059401331100946",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 #K9자주포 #제트포탄 #한국군 #밀리터리 #리얼리즘",
+                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 #K...",
                 "scanned_date": "12/17"
               }
             ],
@@ -11407,11 +11398,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF21 #카일럿 #K방산 #밀리터리 #리얼리즘",
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
                 "scanned_date": "12/13"
               }
             ],
@@ -11464,11 +11455,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718072747301063954",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미·중 2개국만 독점하던 초음속 호위 전자전기, 한국이 KF-21EJ로 뚫어버림ㄷㄷ 포드 3개 떼면 전투기로 변신까지?! #KF21 #KF21EJ #전자전기 #K방산 #리얼리즘",
+                "scanned_title": "미·중 2개국만 독점하던 초음속 호위 전자전기, 한국이 KF-21EJ로 뚫어버림ㄷㄷ 포드 3개 떼면 전투기로 변신까지?! #...",
                 "scanned_date": "12/11"
               }
             ],
@@ -11521,11 +11512,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719989147972160786",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "에어버스 CEO까지 진땀 뺀 항공우주급 티타늄, 한국이 전투기부터 세계 1위 임플란트까지 싹 다 뒤집은 이유 #KF21 #티타늄 #K방산 #국산화 #리얼리즘",
+                "scanned_title": "에어버스 CEO까지 진땀 뺀 항공우주급 티타늄, 한국이 전투기부터 세계 1위 임플란트까지 싹 다 뒤집은 이유 #KF21 #티...",
                 "scanned_date": "12/17"
               }
             ],
@@ -11578,11 +11569,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719988732140457217",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "“찍어내는 수준입니다” KF-21 벌써 6호기 포착ㄷㄷ 0.025mm 레이저 자동결합 FASS vs 중국 나무망치 전투기 공장 실화냐🔥 #KF21 #보라매 #K방산 #밀리터리 #리얼리즘",
+                "scanned_title": "“찍어내는 수준입니다” KF-21 벌써 6호기 포착ㄷㄷ 0.025mm 레이저 자동결합 FASS vs 중국 나무망치 전투기 공...",
                 "scanned_date": "12/17"
               }
             ],
@@ -11639,14 +11630,16 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에 뚫고 포탄 속 제트엔진까지ㄷㄷ #K9자주포 #램제트포탄 #탄도수정신관 #K방산 #리얼리즘",
+                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
                 "scanned_date": "12/18"
               }
             ],
             "missing_count": 0
           }
         ],
-        "scheduled_sf": [],
+        "scheduled_sf": [
+          "12/18"
+        ],
         "scheduled_lf": [],
         "platforms": [
           {
@@ -11686,10 +11679,10 @@
             "scanned_ok": true,
             "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
             "scanned_date": "12/18 18:00",
-            "missing_count": 0
+            "missing_count": 1
           }
         ],
-        "missing_count": 0
+        "missing_count": 1
       },
       {
         "hub_ch_id": "06_beastmode",
