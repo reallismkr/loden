@@ -94,20 +94,8 @@
               ]
             }
           ],
-          "publish_status": "unlisted",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-19",
-            "date_label": "2026-12-19(토)",
-            "time_pattaya": "오후 3시 24분 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 3시 24분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "published_at": "2026-12-18 05:01",
+          "publish_status": "scheduled",
+          "published_at": "2026-12-18 20:30",
           "yt_video_id": "ONzapLrl4Hc",
           "yt_views": 0
         },
@@ -173,7 +161,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 14606
+          "yt_views": 14608
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -417,7 +405,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 4723
+          "yt_views": 4730
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
@@ -722,7 +710,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 172519
+          "yt_views": 172524
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -809,7 +797,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 66140
+          "yt_views": 66146
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -1208,6 +1196,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "ONzapLrl4Hc",
+          "title": "“공대공 미사일도 없는게 4.5세대 전투기?” 비웃던 中, 예상못한 KF-21의 마하4 괴물 국산 미사일에 초비상사태ㄷㄷ 외신 실전 지켜보더니··· “역대급 미사일”극찬한 단 1초",
+          "status": "scheduled",
+          "published_at": "2026-12-18 20:30",
+          "is_short": false,
+          "track": "longform",
+          "views": 0
+        },
+        {
           "video_id": "xZuoISsX2NE",
           "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
           "status": "scheduled",
@@ -1223,7 +1220,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4723
+          "views": 4730
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1250,7 +1247,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 14606
+          "views": 14608
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1259,7 +1256,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 172519
+          "views": 172524
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1268,7 +1265,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 66140
+          "views": 66146
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1304,7 +1301,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 86042
+          "views": 86052
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1637,7 +1634,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 1757
+          "yt_views": 1772
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1929,7 +1926,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 1025
+          "yt_views": 1027
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -2310,7 +2307,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 18:00",
           "yt_video_id": "u6uqCbYLwDQ",
-          "yt_views": 2762
+          "yt_views": 2763
         },
         {
           "episode_id": "20261204_07_주롱_해저_유류비축기지",
@@ -2585,7 +2582,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1757
+          "views": 1772
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -2612,7 +2609,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1025
+          "views": 1027
         },
         {
           "video_id": "tTsnZShIugs",
@@ -2639,7 +2636,7 @@
           "published_at": "2026-12-12 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2762
+          "views": 2763
         },
         {
           "video_id": "SfzyTHsRYzY",
@@ -4232,19 +4229,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
-            "time_pattaya": "오전 5시~오전 7시 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오전 5시~오전 7시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-18 08:00",
+          "yt_video_id": "RbT75XB9_ZI",
+          "yt_views": 0
         },
         {
           "episode_id": "EP10_NYC_Empty_Floors",
@@ -5179,6 +5167,15 @@
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "RbT75XB9_ZI",
+          "title": "Why This $350M San Francisco Skyscraper Is Leaning 2.5 Feet",
+          "status": "scheduled",
+          "published_at": "2026-12-18 08:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
         {
           "video_id": "5sQ7S15IRfY",
           "title": "Why This $100M New York Skyscraper Has 5 Completely Empty Floors",
@@ -7702,7 +7699,7 @@
           "schedule_note": "[2026-12-17(목)]",
           "published_at": "2026-12-17 20:30",
           "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 1012
+          "yt_views": 1425
         },
         {
           "episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
@@ -8511,7 +8508,7 @@
           "published_at": "2026-12-17 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1012
+          "views": 1425
         },
         {
           "video_id": "J30p6M9NE3A",
@@ -8637,7 +8634,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1610
+          "views": 1608
         },
         {
           "video_id": "askhJ63vkOQ",
@@ -9221,7 +9218,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1257
+          "yt_views": 1255
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
@@ -10141,7 +10138,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1257
+          "views": 1255
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -11069,11 +11066,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-18 05:03:40 KST",
+  "ct_synced_at": "2026-12-18 05:12:42 KST",
   "platform_missing": {
     "updated_at": "2026-12-18 03:12",
-    "scanned_at": "2026-12-17T20:11:09.000Z",
-    "total_missing": 0,
+    "scanned_at": "2026-12-17T20:12:42.000Z",
+    "total_missing": 1,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11222,14 +11219,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "scheduled",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에 뚫고 포탄 속 제트엔진까지ㄷㄷ #K9자주포 #램제트포탄 #탄도수정신관 #K방산 #리얼리즘",
-                "scanned_date": "12/18 20:00"
+                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 #국산미사일 #한국방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/18"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -11279,11 +11276,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "강대국 독점 레이저 무기 심장, 한국이 출력 50% 더 세게 국산화 성공ㄷㄷ 드론 1~2초 컷에 전기료 단돈 2,000원⚡ #천광 #레이저무기 #K방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/18 8:00"
+                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 #국산미사일 #한국방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/18"
               }
             ],
             "missing_count": 0
@@ -11335,11 +11332,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720059401331100946",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 #K9자주포 #제트포탄 #한국군 #밀리터리 #리얼리즘",
+                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 #K...",
                 "scanned_date": "12/17"
               }
             ],
@@ -11392,11 +11389,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718739962601999623",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF21 #카일럿 #K방산 #밀리터리 #리얼리즘",
+                "scanned_title": "“고작 4.5세대” 비웃더니 KF-21에 AI 무인기 12대+국산 AI 반도체까지ㄷㄷ 미국·중국 경악한 진짜 이유🔥 #KF2...",
                 "scanned_date": "12/13"
               }
             ],
@@ -11449,11 +11446,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7718072747301063954",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미·중 2개국만 독점하던 초음속 호위 전자전기, 한국이 KF-21EJ로 뚫어버림ㄷㄷ 포드 3개 떼면 전투기로 변신까지?! #KF21 #KF21EJ #전자전기 #K방산 #리얼리즘",
+                "scanned_title": "미·중 2개국만 독점하던 초음속 호위 전자전기, 한국이 KF-21EJ로 뚫어버림ㄷㄷ 포드 3개 떼면 전투기로 변신까지?! #...",
                 "scanned_date": "12/11"
               }
             ],
@@ -11506,11 +11503,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719989147972160786",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "에어버스 CEO까지 진땀 뺀 항공우주급 티타늄, 한국이 전투기부터 세계 1위 임플란트까지 싹 다 뒤집은 이유 #KF21 #티타늄 #K방산 #국산화 #리얼리즘",
+                "scanned_title": "에어버스 CEO까지 진땀 뺀 항공우주급 티타늄, 한국이 전투기부터 세계 1위 임플란트까지 싹 다 뒤집은 이유 #KF21 #티...",
                 "scanned_date": "12/17"
               }
             ],
@@ -11563,11 +11560,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719988732140457217",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "“찍어내는 수준입니다” KF-21 벌써 6호기 포착ㄷㄷ 0.025mm 레이저 자동결합 FASS vs 중국 나무망치 전투기 공장 실화냐🔥 #KF21 #보라매 #K방산 #밀리터리 #리얼리즘",
+                "scanned_title": "“찍어내는 수준입니다” KF-21 벌써 6호기 포착ㄷㄷ 0.025mm 레이저 자동결합 FASS vs 중국 나무망치 전투기 공...",
                 "scanned_date": "12/17"
               }
             ],
@@ -11624,7 +11621,7 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에 뚫고 포탄 속 제트엔진까지ㄷㄷ #K9자주포 #램제트포탄 #탄도수정신관 #K방산 #리얼리즘",
+                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 #국산미사일 #한국방산 #밀리터리 #리얼리즘",
                 "scanned_date": "12/18"
               }
             ],
@@ -11634,7 +11631,9 @@
         "scheduled_sf": [
           "12/18"
         ],
-        "scheduled_lf": [],
+        "scheduled_lf": [
+          "12/18"
+        ],
         "platforms": [
           {
             "id": "instagram",
@@ -11673,10 +11672,10 @@
             "scanned_ok": true,
             "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
             "scanned_date": "12/18 18:00",
-            "missing_count": 0
+            "missing_count": 1
           }
         ],
-        "missing_count": 0
+        "missing_count": 1
       },
       {
         "hub_ch_id": "06_beastmode",
