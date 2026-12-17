@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; object-src 'none'; base-uri 'self';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>OneClip Studio — Welcome</title>
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --mesh-bg:
+        radial-gradient(circle at 12% 18%, rgba(186, 230, 253, 0.72) 0%, transparent 45%),
+        radial-gradient(circle at 86% 16%, rgba(254, 215, 170, 0.58) 0%, transparent 44%),
+        radial-gradient(circle at 74% 84%, rgba(221, 214, 254, 0.65) 0%, transparent 48%),
+        linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
+      --text-main: #0f172a;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --accent: #2563eb;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+
+    body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+      background: var(--mesh-bg);
+      color: var(--text-main);
+      padding: 18px 14px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 896px;
+    }
+
+    /* Top-right browser toolbar hint */
+    .top-hint-row {
+      display: flex;
+      justify-content: flex-end;
+      padding-right: 8px;
+      margin-bottom: 8px;
+    }
+
+    .top-hint-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+      animation: floatUp 1.6s ease-in-out infinite;
+    }
+
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    /* Main Liquid Glass shell */
+    .glass-shell {
+      background: rgba(255, 255, 255, 0.74);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      border-radius: 24px;
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Header */
+    .hdr {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-name {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+    }
+
+    .badge-done {
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: #d1fae5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .hdr-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ver-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: #94a3b8;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 10px;
+      background: rgba(241, 245, 249, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.26);
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #64748b;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .lang-btn:hover { color: #0f172a; }
+
+    .lang-btn.active {
+      background: #ffffff;
+      color: #0f172a;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Center 2-column grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    /* Left visual guide card */
+    .glass-sub {
+      background: rgba(255, 255, 255, 0.68);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.05);
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mock-browser {
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid rgba(203, 213, 225, 0.9);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+      overflow: hidden;
+    }
+
+    .mock-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      background: rgba(241, 245, 249, 0.9);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+    }
+
+    .mock-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .dot.r { background: #fb7185; }
+    .dot.y { background: #fbbf24; }
+    .dot.g { background: #34d399; }
+
+    .mock-url {
+      margin-left: 8px;
+      height: 16px;
+      width: 136px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+    }
+
+    .mock-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mock-oc-ico {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.22);
+      display: block;
+    }
+
+    .mock-puzzle {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #eff6ff;
+      border: 2px solid #3b82f6;
+      color: #2563eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .pin-pulse {
+      animation: pinPulse 2.1s infinite;
+    }
+
+    @keyframes pinPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.35); }
+      50% { box-shadow: 0 0 0 8px rgba(37, 99, 235, 0); }
+    }
+
+    .mock-body {
+      padding: 12px;
+      background: rgba(248, 250, 252, 0.72);
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .mock-menu {
+      width: 242px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .mock-menu-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      padding: 0 4px;
+    }
+
+    .mock-menu-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 9px;
+      background: rgba(239, 246, 255, 0.92);
+      border: 1px solid #bfdbfe;
+      padding: 8px 10px;
+    }
+
+    .mock-menu-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .mock-menu-left span {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1e293b;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mock-pin-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: #2563eb;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+
+    .mock-menu-ghost {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px 10px;
+      opacity: 0.4;
+    }
+
+    .ghost-left { display: flex; align-items: center; gap: 8px; }
+    .ghost-sq { width: 20px; height: 20px; border-radius: 5px; background: #e2e8f0; }
+    .ghost-ln { width: 82px; height: 10px; border-radius: 5px; background: #e2e8f0; }
+
+    .caption {
+      margin: 0;
+      font-size: 11.5px;
+      text-align: center;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Right steps column */
+    .steps-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 850;
+      letter-spacing: -0.025em;
+      line-height: 1.32;
+      color: var(--text-main);
+    }
+
+    .steps-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .step-txt {
+      font-size: 14px;
+      color: #334155;
+      line-height: 1.58;
+    }
+
+    .step-txt strong { color: #0f172a; font-weight: 800; }
+    .step-txt .hl-blue { color: #2563eb; font-weight: 800; }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 4px;
+    }
+
+    .chip {
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(203, 213, 225, 0.9);
+      color: #334155;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+      white-space: nowrap;
+    }
+
+    /* Bottom single CTA banner */
+    .cta-card {
+      border-radius: 18px;
+      background: linear-gradient(95deg, #0f172a 0%, #1e293b 52%, #172554 100%);
+      color: #ffffff;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 16px 34px rgba(15, 23, 42, 0.16);
+    }
+
+    .cta-left {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .cta-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cta-tag {
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(56, 189, 248, 0.18);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      white-space: nowrap;
+    }
+
+    .cta-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: #ffffff;
+    }
+
+    .cta-desc {
+      margin: 0;
+      font-size: 12.2px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      padding: 11px 18px;
+      border-radius: 12px;
+      background: linear-gradient(95deg, #38bdf8 0%, #3b82f6 100%);
+      color: #020617;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.28);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    @media (max-width: 768px) {
+      .glass-shell { padding: 20px 18px; gap: 20px; }
+      .main-grid { grid-template-columns: 1fr; gap: 18px; }
+      .hero-title { font-size: 22px; }
+      .mock-url { width: 100px; }
+      .cta-card { flex-direction: column; align-items: stretch; }
+      .cta-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Top-right browser toolbar position hint -->
+    <div class="top-hint-row">
+      <div class="top-hint-pill">
+        <span id="txtTopHint">여기 오른쪽 위 퍼즐(🧩)을 눌러 고정하세요</span>
+        <span>↗</span>
+      </div>
+    </div>
+
+    <!-- Main onboarding shell -->
+    <main class="glass-shell">
+      <!-- Header -->
+      <header class="hdr">
+        <a href="https://tolog.kr/app/" class="brand">
+          <img src="./logo.svg" alt="OneClip Studio" class="brand-icon" width="40" height="40" />
+          <div>
+            <div class="brand-title-row">
+              <span class="brand-name">OneClip Studio</span>
+              <span id="txtBadge" class="badge-done">설치 완료</span>
+            </div>
+            <p id="txtSub" class="brand-sub">1클릭 저장 · 슈퍼 캡처 · AI 리무버 · 위젯 올인원</p>
+          </div>
+        </a>
+
+        <div class="hdr-right">
+          <span class="ver-tag">v4.3.2</span>
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" id="lg-ko" data-lang="ko">KO</button>
+            <button type="button" class="lang-btn" id="lg-en" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" id="lg-ja" data-lang="ja">JA</button>
+            <button type="button" class="lang-btn" id="lg-es" data-lang="es">ES</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Center 2 columns: left visual guide + right 3 steps -->
+      <section class="main-grid">
+        <!-- Left: Chrome toolbar pin visual guide -->
+        <div class="glass-sub">
+          <div class="mock-browser" aria-hidden="true">
+            <div class="mock-bar">
+              <div class="mock-dots">
+                <span class="dot r"></span>
+                <span class="dot y"></span>
+                <span class="dot g"></span>
+                <div class="mock-url"></div>
+              </div>
+              <div class="mock-actions">
+                <img src="./logo.svg" alt="" class="mock-oc-ico" width="24" height="24" />
+                <div class="mock-puzzle pin-pulse">🧩</div>
+              </div>
+            </div>
+
+            <div class="mock-body">
+              <div class="mock-menu">
+                <div class="mock-menu-hdr">
+                  <span id="txtExtTitle">확장 프로그램</span>
+                  <span style="color:#cbd5e1;">×</span>
+                </div>
+                <div class="mock-menu-item">
+                  <div class="mock-menu-left">
+                    <img src="./logo.svg" alt="" width="22" height="22" style="border-radius:6px;flex-shrink:0;" />
+                    <span>OneClip Studio</span>
+                  </div>
+                  <span class="mock-pin-btn pin-pulse">📌</span>
+                </div>
+                <div class="mock-menu-ghost">
+                  <div class="ghost-left">
+                    <span class="ghost-sq"></span>
+                    <span class="ghost-ln"></span>
+                  </div>
+                  <span style="font-size:12px;">📌</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p id="txtCaption" class="caption">
+            툴바에 고정해 두면 어떤 웹페이지에서도 1클릭으로 바로 열 수 있습니다.
+          </p>
+        </div>
+
+        <!-- Right: 3-step text guide -->
+        <div class="steps-col">
+          <h1 id="txtTitle" class="hero-title">
+            3초 만에 툴바에 고정하고<br />바로 시작하세요
+          </h1>
+
+          <ol class="steps-list">
+            <li class="step-row">
+              <span class="step-num">1</span>
+              <span id="txtStep1" class="step-txt">크롬 우측 상단의 <strong>퍼즐 아이콘 (🧩)</strong>을 클릭하세요.</span>
+            </li>
+            <li class="step-row">
+              <span class="step-num">2</span>
+              <span id="txtStep2" class="step-txt"><strong>OneClip Studio</strong> 옆의 <strong class="hl-blue">압정 (📌)</strong>을 눌러 툴바에 고정하세요.</span>
+            </li>
+            <li class="step-row">
+              <span class="step-num">3</span>
+              <span id="txtStep3" class="step-txt">고정된 <strong>OneClip 아이콘</strong>을 누르면 모든 기능을 바로 쓸 수 있습니다.</span>
+            </li>
+          </ol>
+
+          <div class="chips">
+            <span id="chip1" class="chip">⚡ 1클릭 저장</span>
+            <span id="chip2" class="chip">✂️ 슈퍼 캡처 · OCR</span>
+            <span id="chip3" class="chip">✨ AI 리무버 · 누끼</span>
+            <span id="chip4" class="chip">🔓 복사허용 · 위젯</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom single CTA banner card -->
+      <section class="cta-card">
+        <div class="cta-left">
+          <div class="cta-top">
+            <span id="ctaTag" class="cta-tag">신규 설치 혜택</span>
+            <span id="ctaTitle" class="cta-title">1초 로그인하고 무료 AI 체험 바로 받기</span>
+          </div>
+          <p id="ctaDesc" class="cta-desc">
+            가입 즉시 AI 리무버 30초 · 원클릭 AI 누끼 3장 · 자동 컷분할 1회 무료 제공 (카드 등록 불필요)
+          </p>
+        </div>
+        <a id="ctaBtn" href="https://tolog.kr/app/login.html" class="cta-btn">무료 체험 시작하기 ↗</a>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const COPY = {
+        ko: {
+          pageTitle: "OneClip Studio — 설치 완료 · 3초 시작 가이드",
+          topHint: "여기 오른쪽 위 퍼즐(🧩)을 눌러 고정하세요",
+          badge: "설치 완료",
+          subStore: "1클릭 저장 · 슈퍼 캡처 · AI 리무버 · 위젯 올인원",
+          subDirect: "Windows PC 풀버전 · 1클릭 고속 저장 · 슈퍼 캡처 · AI 스튜디오",
+          extTitle: "확장 프로그램",
+          caption: "툴바에 고정해 두면 어떤 웹페이지에서도 1클릭으로 바로 열 수 있습니다.",
+          title: "3초 만에 툴바에 고정하고<br/>바로 시작하세요",
+          s1: '크롬 우측 상단의 <strong>퍼즐 아이콘 (🧩)</strong>을 클릭하세요.',
+          s2: '<strong>OneClip Studio</strong> 옆의 <strong class="hl-blue">압정 (📌)</strong>을 눌러 툴바에 고정하세요.',
+          s3: '고정된 <strong>OneClip 아이콘</strong>을 누르면 모든 기능을 바로 쓸 수 있습니다.',
+          chips: ["⚡ 1클릭 저장", "✂️ 슈퍼 캡처 · OCR", "✨ AI 리무버 · 누끼", "🔓 복사허용 · 위젯"],
+          ctaTagStore: "신규 설치 혜택",
+          ctaTitleStore: "1초 로그인하고 무료 AI 체험 바로 받기",
+          ctaDescStore: "가입 즉시 AI 리무버 30초 · 원클릭 AI 누끼 3장 · 자동 컷분할 1회 무료 제공 (카드 등록 불필요)",
+          ctaBtnStore: "무료 체험 시작하기 ↗",
+          ctaTagDirect: "PC 풀버전 안내",
+          ctaTitleDirect: "데스크톱 헬퍼 실행 + 1초 로그인 무료 체험",
+          ctaDescDirect: "OneClip_Media_Helper.exe를 실행하면 4K/8K 초고속 저장과 로컬 FFmpeg 내보내기까지 즉시 활성화됩니다.",
+          ctaBtnDirect: "공홈 · 무료 체험 열기 ↗",
+        },
+        en: {
+          pageTitle: "OneClip Studio — Installed · Quick Start",
+          topHint: "Click the puzzle icon (🧩) top-right to pin",
+          badge: "Installed",
+          subStore: "1-Click Save · Super Capture · AI Remover · Desk Widget",
+          subDirect: "PC Full Edition · Ultra-Fast Saver · Super Capture · AI Studio",
+          extTitle: "Extensions",
+          caption: "Pin OneClip to your toolbar to open it in 1 click on any webpage.",
+          title: "Pin OneClip to your toolbar<br/>in 3 quick steps",
+          s1: 'Click the <strong>puzzle icon (🧩)</strong> in the top-right of Chrome.',
+          s2: 'Click the <strong class="hl-blue">pin icon (📌)</strong> next to <strong>OneClip Studio</strong>.',
+          s3: 'Click the pinned <strong>OneClip icon</strong> anytime to start instantly.',
+          chips: ["⚡ 1-Click Save", "✂️ Capture & OCR", "✨ AI Remover & Cutout", "🔓 Allow Copy & Widget"],
+          ctaTagStore: "Welcome Gift",
+          ctaTitleStore: "Sign in in 1 sec to unlock Free AI Trials",
+          ctaDescStore: "Get 30s AI Remover · 3 AI Background Cutouts · 1 Auto Scene Split free (no credit card required).",
+          ctaBtnStore: "Claim Free Trial ↗",
+          ctaTagDirect: "PC Full Guide",
+          ctaTitleDirect: "Run Desktop Helper + Claim Free AI Trials",
+          ctaDescDirect: "Launch OneClip_Media_Helper.exe to enable 4K/8K ultra-fast downloads and local FFmpeg exports.",
+          ctaBtnDirect: "Open App & Sign In ↗",
+        },
+        ja: {
+          pageTitle: "OneClip Studio — インストール完了・クイックスタート",
+          topHint: "右上のパズルアイコン(🧩)から固定してください",
+          badge: "インストール完了",
+          subStore: "ワンクリック保存 · スーパーキャプチャ · AIリムーバー · ウィジェット",
+          subDirect: "PCフル版 · 高速メディア保存 · スーパーキャプチャ · AIスタジオ",
+          extTitle: "拡張機能",
+          caption: "ツールバーに固定すると、どのページでも1クリックですぐ開けます。",
+          title: "3秒でツールバーに固定して<br/>すぐ使い始めましょう",
+          s1: 'Chrome右上の<strong>パズルアイコン (🧩)</strong>をクリックします。',
+          s2: '<strong>OneClip Studio</strong>の横の<strong class="hl-blue">ピン (📌)</strong>を押して固定します。',
+          s3: '固定された<strong>OneClipアイコン</strong>を押せばすぐ起動できます。',
+          chips: ["⚡ 1クリック保存", "✂️ キャプチャ・OCR", "✨ AIリムーバー・切り抜き", "🔓 コピー許可・時計"],
+          ctaTagStore: "初回特典",
+          ctaTitleStore: "1秒ログインで無料AI体験をすぐ受け取る",
+          ctaDescStore: "AIリムーバー30秒・AI背景切り抜き3枚・自動カット分割1回を無料提供（カード不要）。",
+          ctaBtnStore: "無料体験を始める ↗",
+          ctaTagDirect: "PCフル版ガイド",
+          ctaTitleDirect: "PCヘルパー起動＋1秒ログイン無料体験",
+          ctaDescDirect: "OneClip_Media_Helper.exeを起動すると4K/8K高速保存とローカル書き出しが有効になります。",
+          ctaBtnDirect: "公式サイトを開く ↗",
+        },
+        es: {
+          pageTitle: "OneClip Studio — Instalado · Inicio rápido",
+          topHint: "Haz clic en el icono de puzle (🧩) arriba a la derecha",
+          badge: "Instalado",
+          subStore: "Guardado 1-Clic · Super Captura · AI Remover · Widget",
+          subDirect: "Edición PC Completa · Guardado Rápido · Captura · Estudio IA",
+          extTitle: "Extensiones",
+          caption: "Fija OneClip en la barra para abrirlo con 1 clic en cualquier web.",
+          title: "Fija OneClip en tu barra<br/>en 3 pasos rápidos",
+          s1: 'Haz clic en el <strong>icono de puzle (🧩)</strong> arriba a la derecha.',
+          s2: 'Pulsa la <strong class="hl-blue">chincheta (📌)</strong> junto a <strong>OneClip Studio</strong>.',
+          s3: 'Haz clic en el <strong>icono de OneClip</strong> para empezar al instante.',
+          chips: ["⚡ Guardado 1-Clic", "✂️ Captura y OCR", "✨ AI Remover y Recorte", "🔓 Permitir Copia"],
+          ctaTagStore: "Regalo de Bienvenida",
+          ctaTitleStore: "Inicia sesión en 1 seg y activa tu prueba IA gratis",
+          ctaDescStore: "30s de AI Remover · 3 recortes de fondo IA · 1 corte automático gratis (sin tarjeta).",
+          ctaBtnStore: "Activar prueba gratis ↗",
+          ctaTagDirect: "Guía PC Completa",
+          ctaTitleDirect: "Ejecuta el Helper de PC + Prueba IA gratis",
+          ctaDescDirect: "Abre OneClip_Media_Helper.exe para activar descargas 4K/8K y exportación local FFmpeg.",
+          ctaBtnDirect: "Abrir web oficial ↗",
+        },
+      };
+
+      const SUPPORTED = ["ko", "en", "ja", "es"];
+      const sp = new URLSearchParams(window.location.search);
+      const srcParam = (sp.get("src") || "store").trim().toLowerCase();
+      const curMode = srcParam === "direct" ? "direct" : "store";
+
+      function detectInitialLang() {
+        const qLang = (sp.get("lang") || "").trim().toLowerCase().slice(0, 2);
+        if (SUPPORTED.includes(qLang)) return qLang;
+        const navList = Array.isArray(navigator.languages) && navigator.languages.length
+          ? navigator.languages
+          : [navigator.language || "en"];
+        for (const raw of navList) {
+          const code = String(raw || "").toLowerCase().slice(0, 2);
+          if (SUPPORTED.includes(code)) return code;
+        }
+        return "en";
+      }
+
+      let curLang = detectInitialLang();
+
+      function render() {
+        const c = COPY[curLang] || COPY.en;
+        const isStore = curMode === "store";
+        document.documentElement.lang = curLang;
+        document.title = c.pageTitle;
+        document.getElementById("txtTopHint").textContent = c.topHint;
+        document.getElementById("txtBadge").textContent = c.badge;
+        document.getElementById("txtSub").textContent = isStore ? c.subStore : c.subDirect;
+        document.getElementById("txtExtTitle").textContent = c.extTitle;
+        document.getElementById("txtCaption").textContent = c.caption;
+        document.getElementById("txtTitle").innerHTML = c.title;
+        document.getElementById("txtStep1").innerHTML = c.s1;
+        document.getElementById("txtStep2").innerHTML = c.s2;
+        document.getElementById("txtStep3").innerHTML = c.s3;
+        document.getElementById("chip1").textContent = c.chips[0];
+        document.getElementById("chip2").textContent = c.chips[1];
+        document.getElementById("chip3").textContent = c.chips[2];
+        document.getElementById("chip4").textContent = c.chips[3];
+        document.getElementById("ctaTag").textContent = isStore ? c.ctaTagStore : c.ctaTagDirect;
+        document.getElementById("ctaTitle").textContent = isStore ? c.ctaTitleStore : c.ctaTitleDirect;
+        document.getElementById("ctaDesc").textContent = isStore ? c.ctaDescStore : c.ctaDescDirect;
+        const ctaBtn = document.getElementById("ctaBtn");
+        ctaBtn.textContent = isStore ? c.ctaBtnStore : c.ctaBtnDirect;
+        ctaBtn.href = isStore
+          ? "https://tolog.kr/app/login.html?from=welcome_store"
+          : "https://tolog.kr/app/login.html?from=welcome_direct";
+
+        SUPPORTED.forEach((k) => {
+          const btn = document.getElementById("lg-" + k);
+          if (btn) btn.classList.toggle("active", k === curLang);
+        });
+      }
+
+      document.querySelectorAll("[data-lang]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const next = btn.dataset.lang;
+          if (SUPPORTED.includes(next)) {
+            curLang = next;
+            try { localStorage.setItem("oneclip_site_lang", next); } catch (_) {}
+            render();
+          }
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
