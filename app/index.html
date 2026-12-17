@@ -1020,7 +1020,7 @@
       .sup-cats { grid-template-columns: 1fr; }
     }
   </style>
-  <script src="./i18n.js?v=4.4.8"></script>
+  <script src="./i18n.js?v=4.4.9"></script>
 </head>
 <body>
   <nav>
@@ -1081,25 +1081,23 @@
       <div class="trust-item"><strong>광고·트래커 0%</strong><span>외부 서버 전송 없음 · OTT/금융 68곳 보호</span></div>
     </div>
 
-    <!-- Download: Primary Chrome Web Store 1-Click + Secondary Desktop Helper / PC Full Track -->
+    <!-- Download: Situation-Based 3-Card Selection UX (Zero Cross-Wiring) -->
     <section id="download" style="padding-top:34px;">
-      <h2 class="sec-title">설치하기 (Chrome 웹 스토어 1클릭 · 데스크톱 헬퍼)</h2>
-      <p class="sec-sub">Chrome 웹 스토어에서 1클릭으로 즉시 설치하고 자동 업데이트를 받으세요. 고화질·일괄 저장용 무료 Windows 데스크톱 헬퍼·풀버전도 함께 제공합니다.</p>
+      <h2 class="sec-title">어떻게 시작하시겠어요? 내 상황에 맞게 딱 1개만 받으세요</h2>
+      <p class="sec-sub">어려운 설정 없이 지금 내 상태에 맞는 카드의 버튼 1개만 누르면 바로 시작할 수 있습니다.</p>
 
-      <!-- Track 1 (Primary): Chrome Web Store Official 1-Click -->
+      <!-- Situation 1 (Primary): First-Time Visitors — Chrome Web Store 1-Click -->
       <div class="dl-card featured" style="max-width:860px;margin:0 auto;">
         <div>
           <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
-            <span class="dl-tag" style="margin:0;">CHROME WEB STORE · 공식 출시 (권장)</span>
+            <span class="dl-tag" style="margin:0;">STEP 1 · 가장 쉬운 3초 시작</span>
             <span class="pill hl" style="padding:4px 11px;font-size:11.5px;">1클릭 설치 · 자동 업데이트</span>
           </div>
-          <h3>OneClip Studio 공식 크롬 확장 프로그램 (단 190KB)</h3>
-          <ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 18px;margin:14px 0 18px;">
-            <li><strong>1클릭 즉시 설치:</strong> 압축 해제나 개발자 모드 없이 Chrome 웹 스토어에서 3초 설치</li>
-            <li><strong>올인원 핵심 도구:</strong> 캡처·스마트 PDF·화면 녹화·팝업/쿠키 차단·요소 지우개·캘린더·시계 위젯</li>
-            <li><strong>AI 클라우드 스튜디오:</strong> AI 워터마크·자막 리무버 &amp; 원본 무손실 AI 누끼 즉시 연동</li>
-            <li><strong>철통보안 · 자동 업데이트:</strong> 신규 기능과 보안 패치가 항상 자동으로 최신 유지</li>
-          </ul>
+          <h3>처음 오셨나요? (아직 아무것도 안 깔았어요 · 가장 추천)</h3>
+          <p style="margin:10px 0 18px;font-size:14px;color:var(--muted);line-height:1.65;">
+            압축 풀기나 복잡한 설정 없이 Chrome 웹 스토어에서 1클릭 설치하세요.
+            캡처·스마트 PDF·화면 녹화·팝업/쿠키 차단·요소 지우개·AI 워터마크/누끼·일반 영상 저장까지 바로 사용할 수 있습니다.
+          </p>
         </div>
         <div>
           <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;padding:15px 24px;font-size:16px;">🧩 Chrome 웹 스토어에서 무료 설치 (1클릭) ↗</a>
@@ -1110,32 +1108,42 @@
         </div>
       </div>
 
-      <!-- Track 2 (Secondary): Desktop Helper & PC Full Edition for Creators -->
-      <div class="dl-card" style="max-width:860px;margin:16px auto 0;">
-        <div>
-          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
-            <span class="dl-tag" style="margin:0;">DESKTOP HELPER · PC FULL EDITION (크리에이터 · 고화질/일괄 저장용)</span>
-            <span class="pill" style="padding:4px 11px;font-size:11.5px;">Windows 무료 로컬 엔진</span>
+      <!-- Situation 2 & 3 (2-Column Independent Cards: Description + 1 Matching Button inside Each Card) -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;max-width:860px;margin:16px auto 0;">
+        <!-- Left Card: Already installed Chrome extension -> Helper only -->
+        <div class="dl-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:16px;">
+          <div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+              <span class="dl-tag" style="margin:0;">스토어판 사용자용</span>
+              <span class="pill" style="padding:4px 10px;font-size:11.5px;">Windows 무료</span>
+            </div>
+            <h3 style="font-size:18px;line-height:1.38;">이미 크롬 확장을 까셨나요? (4K·고속 업그레이드)</h3>
+            <p style="margin:10px 0 0;font-size:13.5px;color:var(--muted);line-height:1.65;">
+              크롬 확장은 이미 깔았고, 4K/8K 초고화질·URL 일괄 저장·60fps 녹화·캡컷 연동을 켜고 싶은 분을 위한 보조 앱입니다.
+              파일 실행 한 번만 하면 깔려 있는 크롬 확장과 알아서 자동 연결됩니다.
+            </p>
           </div>
-          <h3>⚡ 데스크톱 헬퍼 · 풀버전 다운로드</h3>
-          <ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 18px;margin:12px 0 14px;">
-            <li><strong>OneClip_Media_Helper.exe:</strong> 4K/8K 초고화질 병합·12분할 고속 URL 일괄 저장·구간 트림·1프레임 컷분할</li>
-            <li><strong>로컬 변환 &amp; 편집 연동:</strong> 60fps 녹화·로컬 MP4/GIF 인코딩·캡컷 바로 열기·폰 QR 오프라인 전송</li>
-          </ul>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-bottom:16px;">
-            <div style="padding:11px 14px;border-radius:13px;background:rgba(127,127,127,0.07);border:1px solid var(--card-border);font-size:12.5px;color:var(--muted);line-height:1.5;">
-              <strong style="color:var(--accent);display:block;margin-bottom:2px;">스토어판 사용자 (헬퍼만 추가)</strong>
-              <code>OneClip_Media_Helper.exe</code>만 실행하면 스토어판 확장과 <code>127.0.0.1</code>로 자동 연결됩니다.
-            </div>
-            <div style="padding:11px 14px;border-radius:13px;background:rgba(127,127,127,0.07);border:1px solid var(--card-border);font-size:12.5px;color:var(--muted);line-height:1.5;">
-              <strong style="color:var(--accent);display:block;margin-bottom:2px;">PC 풀버전 통합 설치 (수동 로드)</strong>
-              압축 해제 → 헬퍼 실행 → <code>chrome://extensions</code> 개발자 모드에서 <code>OneClip_Extension</code> 선택
-            </div>
+          <div>
+            <a href="./downloads/OneClip_Media_Helper_Setup.zip" download class="btn btn-glass" style="width:100%;padding:13px 16px;font-size:14.5px;border-color:var(--accent);color:var(--accent);font-weight:850;">⚡ 고화질 보조 앱(헬퍼)만 받기 (.zip)</a>
           </div>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;">
-          <a href="./downloads/OneClip_Studio_PC_Full_v4.3.zip" class="btn btn-glass" style="width:100%;padding:13px 18px;font-size:14.5px;border-color:var(--accent);color:var(--accent);font-weight:850;">⚡ PC 풀버전 통합 다운로드 (.zip)</a>
-          <a href="./downloads/OneClip_Media_Helper_Setup.zip" download class="btn btn-glass" style="width:100%;padding:13px 18px;font-size:14.5px;font-weight:800;">🖥️ 무료 데스크톱 헬퍼만 받기 (.zip)</a>
+
+        <!-- Right Card: All-in-one PC Full Edition -->
+        <div class="dl-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:16px;">
+          <div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+              <span class="dl-tag" style="margin:0;">크리에이터 통합팩</span>
+              <span class="pill" style="padding:4px 10px;font-size:11.5px;">한 번에 설치</span>
+            </div>
+            <h3 style="font-size:18px;line-height:1.38;">아무것도 안 깔고 한 번에 풀버전으로 설치할게요</h3>
+            <p style="margin:10px 0 0;font-size:13.5px;color:var(--muted);line-height:1.65;">
+              스토어 없이 확장 프로그램 + 고화질 보조 앱(헬퍼)을 한 폴더로 한 번에 설치하고 싶은 크리에이터용입니다.
+              압축 해제 후 동봉된 10초 설치 가이드만 따라 하면 완료됩니다.
+            </p>
+          </div>
+          <div>
+            <a href="./downloads/OneClip_Studio_PC_Full_v4.3.zip" download class="btn btn-glass" style="width:100%;padding:13px 16px;font-size:14.5px;font-weight:800;">📦 PC 풀버전 통합팩 받기 (.zip)</a>
+          </div>
         </div>
       </div>
 

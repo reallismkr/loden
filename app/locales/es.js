@@ -2022,5 +2022,20 @@ window.ONECLIP_LOCALES["es"] = {
   "🪄 1클릭 요소 지우개": "🪄 Borrador de elementos 1 clic",
   "🪄 1클릭 요소 지우개 (Zapper)": "🪄 Borrador de elementos en 1 clic (Zapper)",
   "🪄 1클릭 요소 지우개 (Zapper) & ↺ 복원": "🪄 Borrador de elementos 1 clic (Zapper) y ↺ Restaurar",
-  "🪄 지우개": "🪄 Borrador"
+  "🪄 지우개": "🪄 Borrador",
+  "어떻게 시작하시겠어요? 내 상황에 맞게 딱 1개만 받으세요": "¿Cómo quieres empezar? Elige solo 1 opción según tu caso",
+  "어려운 설정 없이 지금 내 상태에 맞는 카드의 버튼 1개만 누르면 바로 시작할 수 있습니다.": "Sin configuraciones complicadas: solo pulsa el botón de la tarjeta que mejor se adapte a tu situación actual.",
+  "STEP 1 · 가장 쉬운 3초 시작": "PASO 1 · Inicio rápido en 3 s",
+  "처음 오셨나요? (아직 아무것도 안 깔았어요 · 가장 추천)": "¿Es tu primera vez? (Aún no has instalado nada · Más recomendado)",
+  "압축 풀기나 복잡한 설정 없이 Chrome 웹 스토어에서 1클릭 설치하세요. 캡처·스마트 PDF·화면 녹화·팝업/쿠키 차단·요소 지우개·AI 워터마크/누끼·일반 영상 저장까지 바로 사용할 수 있습니다.": "Instala en 1 clic desde Chrome Web Store sin descomprimir ni configurar nada. Usa al instante Captura, PDF inteligente, Grabación de pantalla, Bloqueador de popups/cookies, Borrador de elementos, Limpieza/Recorte IA y guardado de vídeo estándar.",
+  "스토어판 사용자용": "Para usuarios de la tienda",
+  "Windows 무료": "Gratis para Windows",
+  "이미 크롬 확장을 까셨나요? (4K·고속 업그레이드)": "¿Ya instalaste la extensión de Chrome? (Mejora 4K y alta velocidad)",
+  "크롬 확장은 이미 깔았고, 4K/8K 초고화질·URL 일괄 저장·60fps 녹화·캡컷 연동을 켜고 싶은 분을 위한 보조 앱입니다. 파일 실행 한 번만 하면 깔려 있는 크롬 확장과 알아서 자동 연결됩니다.": "App complementaria gratuita para quienes ya tienen la extensión y quieren activar 4K/8K UHD, guardado por lotes de URL, grabación a 60fps y exportación a CapCut. Ejecútala una vez y se conectará automáticamente.",
+  "⚡ 고화질 보조 앱(헬퍼)만 받기 (.zip)": "⚡ Descargar solo la app auxiliar (Helper) (.zip)",
+  "크리에이터 통합팩": "Pack integral para creadores",
+  "한 번에 설치": "Todo en uno",
+  "아무것도 안 깔고 한 번에 풀버전으로 설치할게요": "Quiero instalar la versión completa de una sola vez",
+  "스토어 없이 확장 프로그램 + 고화질 보조 앱(헬퍼)을 한 폴더로 한 번에 설치하고 싶은 크리에이터용입니다. 압축 해제 후 동봉된 10초 설치 가이드만 따라 하면 완료됩니다.": "Para creadores que desean instalar la extensión y la app auxiliar en una sola carpeta sin usar la tienda. Descomprime y sigue la guía de instalación de 10 segundos incluida.",
+  "📦 PC 풀버전 통합팩 받기 (.zip)": "📦 Descargar Pack Completo para PC (.zip)"
 };

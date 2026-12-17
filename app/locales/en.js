@@ -2022,5 +2022,20 @@ window.ONECLIP_LOCALES["en"] = {
   "🪄 1클릭 요소 지우개": "🪄 1-Click Element Zapper",
   "🪄 1클릭 요소 지우개 (Zapper)": "🪄 1-Click Element Eraser (Zapper)",
   "🪄 1클릭 요소 지우개 (Zapper) & ↺ 복원": "🪄 1-Click Element Zapper & ↺ Restore",
-  "🪄 지우개": "🪄 Zapper"
+  "🪄 지우개": "🪄 Zapper",
+  "어떻게 시작하시겠어요? 내 상황에 맞게 딱 1개만 받으세요": "How would you like to start? Pick just 1 option that fits you",
+  "어려운 설정 없이 지금 내 상태에 맞는 카드의 버튼 1개만 누르면 바로 시작할 수 있습니다.": "No complicated setup — just click the single button on the card that matches where you are right now.",
+  "STEP 1 · 가장 쉬운 3초 시작": "STEP 1 · Easiest 3-Sec Start",
+  "처음 오셨나요? (아직 아무것도 안 깔았어요 · 가장 추천)": "New here? (Nothing installed yet · Most Recommended)",
+  "압축 풀기나 복잡한 설정 없이 Chrome 웹 스토어에서 1클릭 설치하세요. 캡처·스마트 PDF·화면 녹화·팝업/쿠키 차단·요소 지우개·AI 워터마크/누끼·일반 영상 저장까지 바로 사용할 수 있습니다.": "Install in 1 click from the Chrome Web Store with no unzipping or setup. Start using Capture, Smart PDF, Screen Recorder, Popup/Cookie Blocker, Element Zapper, AI Cleanup/Cutout, and standard video saving right away.",
+  "스토어판 사용자용": "For Store Extension Users",
+  "Windows 무료": "Free for Windows",
+  "이미 크롬 확장을 까셨나요? (4K·고속 업그레이드)": "Already installed the Chrome extension? (4K & High-Speed Upgrade)",
+  "크롬 확장은 이미 깔았고, 4K/8K 초고화질·URL 일괄 저장·60fps 녹화·캡컷 연동을 켜고 싶은 분을 위한 보조 앱입니다. 파일 실행 한 번만 하면 깔려 있는 크롬 확장과 알아서 자동 연결됩니다.": "A free companion app for Chrome extension users who want 4K/8K UHD, Batch URL Save, 60fps Recording, and CapCut export. Just run the file once and it connects to your extension automatically.",
+  "⚡ 고화질 보조 앱(헬퍼)만 받기 (.zip)": "⚡ Get Companion Helper App Only (.zip)",
+  "크리에이터 통합팩": "Creator All-in-One Pack",
+  "한 번에 설치": "All-in-One Install",
+  "아무것도 안 깔고 한 번에 풀버전으로 설치할게요": "Install the full version all at once (Nothing installed yet)",
+  "스토어 없이 확장 프로그램 + 고화질 보조 앱(헬퍼)을 한 폴더로 한 번에 설치하고 싶은 크리에이터용입니다. 압축 해제 후 동봉된 10초 설치 가이드만 따라 하면 완료됩니다.": "For creators who want both the Chrome extension and the high-speed Companion Helper in one folder without the store. Just unzip and follow the included 10-second setup guide.",
+  "📦 PC 풀버전 통합팩 받기 (.zip)": "📦 Download PC Full All-in-One Pack (.zip)"
 };
