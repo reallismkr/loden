@@ -757,6 +757,10 @@
       function detectInitialLang() {
         const qLang = (sp.get("lang") || "").trim().toLowerCase().slice(0, 2);
         if (SUPPORTED.includes(qLang)) return qLang;
+        try {
+          const saved = String(localStorage.getItem("oneclip_lang") || "").trim().toLowerCase().slice(0, 2);
+          if (SUPPORTED.includes(saved)) return saved;
+        } catch (_) {}
         const navList = Array.isArray(navigator.languages) && navigator.languages.length
           ? navigator.languages
           : [navigator.language || "en"];
@@ -807,7 +811,7 @@
           const next = btn.dataset.lang;
           if (SUPPORTED.includes(next)) {
             curLang = next;
-            try { localStorage.setItem("oneclip_site_lang", next); } catch (_) {}
+            try { localStorage.setItem("oneclip_lang", next); } catch (_) {}
             render();
           }
         });
