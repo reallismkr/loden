@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 19:00 (파타야)",
+  "updated_at": "2026-12-17 19:31 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6000,7 +6000,7 @@
               "sha256_8": "c2e1198b"
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-17 21:30"
         },
         {
@@ -11006,7 +11006,7 @@
   ],
   "ct_synced_at": "2026-12-17 21:00:28 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 19:00",
+    "updated_at": "2026-12-17 19:31",
     "scanned_at": "2026-12-17T00:12:39.000Z",
     "total_missing": 7,
     "channels": [
