@@ -2037,5 +2037,10 @@ window.ONECLIP_LOCALES["en"] = {
   "한 번에 설치": "All-in-One Install",
   "아무것도 안 깔고 한 번에 풀버전으로 설치할게요": "Install the full version all at once (Nothing installed yet)",
   "스토어 없이 확장 프로그램 + 고화질 보조 앱(헬퍼)을 한 폴더로 한 번에 설치하고 싶은 크리에이터용입니다. 압축 해제 후 동봉된 10초 설치 가이드만 따라 하면 완료됩니다.": "For creators who want both the Chrome extension and the high-speed Companion Helper in one folder without the store. Just unzip and follow the included 10-second setup guide.",
-  "📦 PC 풀버전 통합팩 받기 (.zip)": "📦 Download PC Full All-in-One Pack (.zip)"
+  "📦 PC 풀버전 통합팩 받기 (.zip)": "📦 Download PC Full All-in-One Pack (.zip)",
+  "비밀번호 입력": "Enter password",
+  "비밀번호로 로그인": "Sign in with password",
+  "이메일 · 비밀번호로 로그인": "Sign in with Email & Password",
+  "이메일 6자리 코드로 로그인": "Sign in with 6-digit email code",
+  "비밀번호를 입력해 주세요.": "Please enter your password."
 };

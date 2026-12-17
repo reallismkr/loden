@@ -2037,5 +2037,10 @@ window.ONECLIP_LOCALES["es"] = {
   "한 번에 설치": "Todo en uno",
   "아무것도 안 깔고 한 번에 풀버전으로 설치할게요": "Quiero instalar la versión completa de una sola vez",
   "스토어 없이 확장 프로그램 + 고화질 보조 앱(헬퍼)을 한 폴더로 한 번에 설치하고 싶은 크리에이터용입니다. 압축 해제 후 동봉된 10초 설치 가이드만 따라 하면 완료됩니다.": "Para creadores que desean instalar la extensión y la app auxiliar en una sola carpeta sin usar la tienda. Descomprime y sigue la guía de instalación de 10 segundos incluida.",
-  "📦 PC 풀버전 통합팩 받기 (.zip)": "📦 Descargar Pack Completo para PC (.zip)"
+  "📦 PC 풀버전 통합팩 받기 (.zip)": "📦 Descargar Pack Completo para PC (.zip)",
+  "비밀번호 입력": "Ingresa tu contraseña",
+  "비밀번호로 로그인": "Iniciar sesión con contraseña",
+  "이메일 · 비밀번호로 로그인": "Iniciar sesión con correo y contraseña",
+  "이메일 6자리 코드로 로그인": "Iniciar sesión con código de 6 dígitos",
+  "비밀번호를 입력해 주세요.": "Por favor, ingresa tu contraseña."
 };

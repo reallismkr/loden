@@ -172,6 +172,7 @@
             ["서버 결제 검증 오류: ", { en: "Server payment verification error: ", ja: "サーバー決済検証エラー: ", es: "Error de verificación de pago: " }],
             ["결제창 오류: ", { en: "Checkout error: ", ja: "決済画面エラー: ", es: "Error en la ventana de pago: " }],
             ["Google 로그인 오류: ", { en: "Google sign-in error: ", ja: "Googleログインエラー: ", es: "Error de inicio con Google: " }],
+            ["로그인 오류: ", { en: "Sign-in error: ", ja: "ログインエラー: ", es: "Error de inicio de sesión: " }],
             ["발송 오류: ", { en: "Send error: ", ja: "送信エラー: ", es: "Error de envío: " }],
             ["코드가 올바르지 않습니다: ", { en: "Invalid verification code: ", ja: "認証コードが正しくありません: ", es: "Código de verificación inválido: " }],
             ["탈퇴 오류: ", { en: "Account deletion error: ", ja: "退会エラー: ", es: "Error al eliminar cuenta: " }],
@@ -305,7 +306,7 @@
 
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.9`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.10`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {
