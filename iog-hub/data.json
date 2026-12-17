@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 07:12 (파타야)",
+  "updated_at": "2026-12-17 07:46 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -80,7 +80,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 13416
+          "yt_views": 13469
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -449,7 +449,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "l46HZIMt6k8",
-          "yt_views": 4596
+          "yt_views": 4754
         },
         {
           "episode_id": "SF11_천광_레이저발진기",
@@ -541,7 +541,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 21709
+          "yt_views": 21807
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -638,7 +638,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 168692
+          "yt_views": 168772
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -725,7 +725,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 63388
+          "yt_views": 63494
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -822,7 +822,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 362749
+          "yt_views": 362794
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -1130,7 +1130,7 @@
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4596
+          "views": 4754
         },
         {
           "video_id": "IeVLIr46c9E",
@@ -1139,7 +1139,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 21709
+          "views": 21807
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1157,7 +1157,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 13416
+          "views": 13469
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1166,7 +1166,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 168692
+          "views": 168772
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1175,7 +1175,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 63388
+          "views": 63494
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1193,7 +1193,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 362749
+          "views": 362794
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1211,7 +1211,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 84191
+          "views": 84263
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1310,7 +1310,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40212
+          "views": 40213
         },
         {
           "video_id": "yPy11CQUX9I",
@@ -1467,10 +1467,10 @@
             "date": "2026-12-19",
             "date_label": "2026-12-19(토)",
             "time_pattaya": "오후 4시 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 4시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -1663,19 +1663,10 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
-            "time_pattaya": "오후 4시 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 4시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "published_at": "2026-12-18 18:00",
+          "yt_video_id": "Qc5mRihGAs4",
+          "yt_views": 0
         },
         {
           "episode_id": "20261211_13_평화의_댐",
@@ -1774,7 +1765,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 1651
+          "yt_views": 1746
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -2513,10 +2504,19 @@
           "publish_status": "published",
           "published_at": "2026-12-08 18:00",
           "yt_video_id": "MurE3cN79T4",
-          "yt_views": 1058
+          "yt_views": 1060
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "Qc5mRihGAs4",
+          "title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창",
+          "status": "scheduled",
+          "published_at": "2026-12-18 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
         {
           "video_id": "MutQ4DFixQw",
           "title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패",
@@ -2524,7 +2524,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1651
+          "views": 1746
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -2596,7 +2596,7 @@
           "published_at": "2026-12-08 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1058
+          "views": 1060
         },
         {
           "video_id": "ZlWMRxPOfJ0",
@@ -3168,7 +3168,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 8989
+          "yt_views": 8991
         },
         {
           "schema_version": "1.0",
@@ -3399,7 +3399,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 5899
+          "yt_views": 5977
         },
         {
           "schema_version": "1.0",
@@ -4006,7 +4006,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8989
+          "views": 8991
         },
         {
           "video_id": "2XuMathNBb4",
@@ -4015,7 +4015,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 5899
+          "views": 5977
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -8668,7 +8668,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 16
+          "yt_views": 68
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
@@ -9782,7 +9782,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 16
+          "views": 68
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -10043,7 +10043,7 @@
           ],
           "published_at": "2026-12-16 19:46",
           "yt_video_id": "g20Ky8M5gAE",
-          "yt_views": 1157
+          "yt_views": 1195
         },
         {
           "episode_id": "EP02_몸속3D_밤라면_수면6시간",
@@ -10171,7 +10171,7 @@
           ],
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "EZVD_cbx8Qg",
-          "yt_views": 686
+          "yt_views": 684
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠02_빈속커피_위장10분",
@@ -10262,7 +10262,7 @@
           "published_at": "2026-12-16 19:46",
           "is_short": true,
           "track": "shorts",
-          "views": 1157
+          "views": 1195
         },
         {
           "video_id": "5z0mPkjS7yI",
@@ -10298,7 +10298,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 686
+          "views": 684
         },
         {
           "video_id": "uFicIvKV5VA",
@@ -10737,9 +10737,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-17 09:00:09 KST",
+  "ct_synced_at": "2026-12-17 09:46:42 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 07:12",
+    "updated_at": "2026-12-17 07:46",
     "scanned_at": "2026-12-17T00:12:39.000Z",
     "total_missing": 3,
     "channels": [
@@ -12122,7 +12122,8 @@
           }
         ],
         "scheduled_sf": [
-          "12/17"
+          "12/17",
+          "12/18"
         ],
         "scheduled_lf": [],
         "platforms": [
