@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-17 20:33 (파타야)",
+  "updated_at": "2026-12-17 20:34 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -11006,9 +11006,9 @@
   ],
   "ct_synced_at": "2026-12-17 22:00:52 KST",
   "platform_missing": {
-    "updated_at": "2026-12-17 20:33",
-    "scanned_at": "2026-12-17T13:33:58.000Z",
-    "total_missing": 6,
+    "updated_at": "2026-12-17 20:34",
+    "scanned_at": "2026-12-17T13:34:53.000Z",
+    "total_missing": 5,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11087,12 +11087,12 @@
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
-                "scanned_date": "12/18"
+                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 과속방지턱에서도 절대 안 떨어지는 초강력 자석 차량용 고속충전 거치대 정보 바로 보내드려요! 🇨🇳 \"이건 반칙이지;;\" 🇰🇷 \"? 포탄 맞잖아ㅋ\" 가성비 최고라던 중국 SH-15, 막상 실사격 영상을 까보니 곡괭이로 땅부터 파고 확성기로 소리쳐 가며 포를 쏘고 있었습니다. 반면 한국 K9은 30초 만에 쏘고 이탈하는 압도적 기술력으로 이집트 2조 원대 계약에 이어 마침내 스페인까지 뚫으며",
+                "scanned_date": "12/17 20:34"
               },
               {
                 "id": "tiktok",
@@ -11107,7 +11107,7 @@
                 "scanned_date": "12/18"
               }
             ],
-            "missing_count": 3
+            "missing_count": 2
           },
           {
             "yt": {
@@ -11587,13 +11587,13 @@
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "missing",
+            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 ",
-            "scanned_date": "12/18",
-            "missing_count": 2
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 과속방지턱에서도 절대 안 떨어지는 초강력 자석 차량용 고속충전 거치대 정보 바로 보내드려요! 🇨🇳 \"이건 반칙이지;;\" 🇰🇷 \"? 포탄 맞잖아ㅋ\" 가성비 최고라던 중국 SH-15, 막상 실사격 영상을 까보니 곡괭이로 땅부터 파고 확성기로 소리쳐 가며 포를 쏘고 있었습니다. 반면 한국 K9은 30초 만에 쏘고 이탈하는 압도적 기술력으로 이집트 2조 원대 계약에 이어 마침내 스페인까지 뚫으며",
+            "scanned_date": "12/17 20:34",
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -11609,7 +11609,7 @@
             "missing_count": 2
           }
         ],
-        "missing_count": 6
+        "missing_count": 5
       },
       {
         "hub_ch_id": "06_beastmode",
