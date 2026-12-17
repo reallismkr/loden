@@ -306,7 +306,7 @@
 
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.4.10`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=4.5.0`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {
@@ -579,7 +579,7 @@
     const navInner = document.querySelector(".nav-inner");
     if (navInner) {
       const themeBar = navInner.querySelector(".theme-bar");
-      if (themeBar && themeBar.parentNode === navInner) {
+      if (themeBar && themeBar.parentNode) {
         themeBar.insertAdjacentElement("afterend", switcher);
       } else {
         navInner.appendChild(switcher);

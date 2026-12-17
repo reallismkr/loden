@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="gray">
+<html lang="ko" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -135,6 +135,7 @@
       word-break: keep-all;
       transition: background 0.3s ease, color 0.3s ease;
     }
+    html[lang="ja"] body { word-break: normal; overflow-wrap: anywhere; }
     a { color: inherit; text-decoration: none; }
     button { font-family: inherit; }
     .container { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
@@ -382,7 +383,7 @@
       .foot-links { flex-wrap: wrap; gap: 10px 16px; max-width: 100%; }
     }
   </style>
-  <script src="./i18n.js?v=4.4.8"></script>
+  <script src="./i18n.js?v=4.5.0"></script>
 </head>
 <body>
   <nav class="top-nav">
@@ -733,24 +734,33 @@
 
   <script>
     (function () {
-      // Theme sync (with legacy migration)
-      const THEME_KEY = "oneclip_site_theme";
+      // Theme sync (Default: "dark", synced across both keys; persist only on user click)
+      const THEME_KEY = "oneclip_theme";
+      const LEGACY_SITE_KEY = "oneclip_site_theme";
       const VALID_THEMES = ["gray", "dark", "orange", "violet", "pink", "aurora"];
       const LEGACY_MAP = { rose: "pink", blue: "aurora", mint: "aurora" };
-      function applyTheme(t) {
+      function applyTheme(t, persist) {
         const mapped = LEGACY_MAP[t] || t;
-        const valid = VALID_THEMES.includes(mapped) ? mapped : "gray";
+        const valid = VALID_THEMES.includes(mapped) ? mapped : "dark";
         document.documentElement.setAttribute("data-theme", valid);
         document.querySelectorAll(".t-dot").forEach((b) => {
           b.classList.toggle("active", b.dataset.setTheme === valid);
         });
-        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        if (persist) {
+          try {
+            localStorage.setItem(THEME_KEY, valid);
+            localStorage.setItem(LEGACY_SITE_KEY, valid);
+          } catch (_) {}
+        }
       }
-      let saved = "gray";
-      try { saved = localStorage.getItem(THEME_KEY) || "gray"; } catch (_) {}
-      applyTheme(saved);
+      try {
+        const saved = localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_SITE_KEY);
+        applyTheme(saved || "dark", false);
+      } catch (_) {
+        applyTheme("dark", false);
+      }
       document.querySelectorAll(".t-dot").forEach((b) => {
-        b.addEventListener("click", () => applyTheme(b.dataset.setTheme));
+        b.addEventListener("click", () => applyTheme(b.dataset.setTheme, true));
       });
 
       // One-click copy chrome://extensions

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="gray">
+<html lang="ko" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -52,6 +52,7 @@
       font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg); color: var(--text); line-height: 1.72; padding: 40px 20px 80px;
     }
+    html[lang="ja"] body { word-break: normal; overflow-wrap: anywhere; }
     .wrap { max-width: 780px; margin: 0 auto; }
     .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
     .topbar-links { display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap; }
@@ -92,7 +93,7 @@
       code, a { overflow-wrap: anywhere; }
     }
   </style>
-  <script src="./i18n.js?v=4.4.8"></script>
+  <script src="./i18n.js?v=4.5.0"></script>
 </head>
 <body>
   <div class="wrap">
@@ -278,18 +279,29 @@
   </div>
   <script>
     (function () {
-      const THEME_KEY = "oneclip_site_theme";
+      const THEME_KEY = "oneclip_theme";
+      const LEGACY_SITE_KEY = "oneclip_site_theme";
       const VALID_THEMES = ["gray", "dark", "orange", "violet", "pink", "aurora"];
       const LEGACY_MAP = { rose: "pink", blue: "aurora", mint: "aurora" };
-      function applyTheme(t) {
+      function applyTheme(t, persist) {
         const mapped = LEGACY_MAP[t] || t;
-        const valid = VALID_THEMES.includes(mapped) ? mapped : "gray";
+        const valid = VALID_THEMES.includes(mapped) ? mapped : "dark";
         document.documentElement.setAttribute("data-theme", valid);
-        try { localStorage.setItem(THEME_KEY, valid); } catch (_) {}
+        if (persist) {
+          try {
+            localStorage.setItem(THEME_KEY, valid);
+            localStorage.setItem(LEGACY_SITE_KEY, valid);
+          } catch (_) {}
+        }
         document.querySelectorAll(".t-dot").forEach((d) => d.classList.toggle("active", d.dataset.setTheme === valid));
       }
-      try { applyTheme(localStorage.getItem(THEME_KEY) || "gray"); } catch (_) { applyTheme("gray"); }
-      document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+      try {
+        const saved = localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_SITE_KEY);
+        applyTheme(saved || "dark", false);
+      } catch (_) {
+        applyTheme("dark", false);
+      }
+      document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme, true)));
     })();
   </script>
   <script src="./legal_footer.js?v=4.4.7" defer></script>
