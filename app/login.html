@@ -1608,7 +1608,7 @@
         }
       }
 
-      function showAuth() {
+      function showAuth(broadcastLogout = false) {
         currentSession = null;
         currentIsPro = false;
         didRecoverPending = false;
@@ -1616,9 +1616,11 @@
         updateProductPrices();
         dashView.style.display = "none";
         authView.style.display = "block";
-        try { localStorage.removeItem("oneclip_auth_session"); } catch (_) {}
-        if (window.location.origin === TRUSTED_ORIGIN) {
-          try { window.postMessage({ type: "ONECLIP_AUTH_LOGOUT" }, TRUSTED_ORIGIN); } catch (_) {}
+        if (broadcastLogout === true) {
+          try { localStorage.removeItem("oneclip_auth_session"); } catch (_) {}
+          if (window.location.origin === TRUSTED_ORIGIN) {
+            try { window.postMessage({ type: "ONECLIP_AUTH_LOGOUT" }, TRUSTED_ORIGIN); } catch (_) {}
+          }
         }
       }
 
@@ -1923,7 +1925,13 @@
 
       if (sb) {
         sb.auth.getSession().then(({ data }) => { if (data?.session?.user) loadAndRenderProfile(data.session); });
-        sb.auth.onAuthStateChange((_ev, session) => { if (session?.user) loadAndRenderProfile(session); else showAuth(); });
+        sb.auth.onAuthStateChange((ev, session) => {
+          if (session?.user) {
+            loadAndRenderProfile(session);
+          } else {
+            showAuth(ev === "SIGNED_OUT");
+          }
+        });
       }
 
       const chkAgreeTerms = document.getElementById("chkAgreeTerms");
@@ -1996,7 +2004,7 @@
         }
       });
 
-      document.getElementById("btnLogout").addEventListener("click", async () => { if (sb) await sb.auth.signOut(); showAuth(); });
+      document.getElementById("btnLogout").addEventListener("click", async () => { if (sb) await sb.auth.signOut(); showAuth(true); });
 
       // 2-Step Account Deletion Flow
       const delModal = document.getElementById("deleteAccountModal");
@@ -2046,7 +2054,7 @@
             }
             try { await sb.auth.signOut(); } catch (_) {}
             closeDelModal();
-            showAuth();
+            showAuth(true);
             showMsg("✓ 회원 탈퇴 및 계정 데이터 삭제가 완료되었습니다.", "ok");
           } catch (err) {
             if (delModalMsg) {
