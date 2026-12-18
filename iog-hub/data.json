@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 18:21 (파타야)",
+  "updated_at": "2026-12-18 18:23 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9272,6 +9272,10 @@
               "name": "YouTube Shorts",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "EP11 — Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies"
+                },
+                {
                   "label": "제목 1안 (추천 · 앞 5단어 미국 정체성 + 임페리얼 단위)",
                   "note": "미 공군 F-22 랩터에 0.75인치 황금 코팅 캐노피를 씌우는 이유",
                   "text": "Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies"
@@ -9356,7 +9360,8 @@
             "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오전 6시~오전 7시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          },
+          "yt_title": "EP11 — Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies"
         },
         {
           "episode_id": "SF02(L)_SR71_4000_Missiles_Manual_261215",
@@ -12001,7 +12006,7 @@
   ],
   "ct_synced_at": "2026-12-18 20:09:53 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 18:21",
+    "updated_at": "2026-12-18 18:23",
     "scanned_at": "2026-12-18T10:45:50.108Z",
     "total_missing": 1,
     "channels": [
