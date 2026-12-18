@@ -6,23 +6,23 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>TalktoU 사용기능법 — 실제 UI 인터랙티브 가이드</title>
-  <meta name="description" content="실제 TalktoU v3.5.3 패널 UI 그대로 버튼과 아이콘을 클릭하며 배우는 공식 사용기능법. 5대 DM 자동 번역, Ctrl+Enter 변환, 🔊 자동 음성·AI 코치, 공부방 암기 게임, AI 비서 사입 풀세트, 일자 미니바까지." />
+  <meta name="description" content="실제 TalktoU v3.5.4 패널 UI 그대로 버튼과 아이콘을 클릭하며 배우는 공식 사용기능법. 5대 DM 자동 번역, Ctrl+Enter 변환, 🔊 자동 음성·AI 코치, 공부방 암기 게임, AI 비서 사입 풀세트, 일자 미니바까지." />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="apple-touch-icon" href="./favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TalktoU" />
   <meta property="og:url" content="https://tolog.kr/talktou/guide.html" />
   <meta property="og:title" content="TalktoU 사용기능법 — 실제 UI 인터랙티브 가이드" />
-  <meta property="og:description" content="실제 TalktoU v3.5.3 UI를 직접 클릭하고 체험하며 배우는 공식 인터랙티브 사용기능법 및 Windows SmartScreen 실행 안내." />
+  <meta property="og:description" content="실제 TalktoU v3.5.4 UI를 직접 클릭하고 체험하며 배우는 공식 인터랙티브 사용기능법 및 Windows SmartScreen 실행 안내." />
   <meta property="og:image" content="https://tolog.kr/talktou/og-cover.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="TalktoU 사용기능법 — 실제 UI 인터랙티브 가이드" />
-  <meta name="twitter:description" content="실제 TalktoU v3.5.3 UI를 직접 클릭하고 체험하며 배우는 공식 인터랙티브 사용기능법." />
+  <meta name="twitter:description" content="실제 TalktoU v3.5.4 UI를 직접 클릭하고 체험하며 배우는 공식 인터랙티브 사용기능법." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261218b" />
-  <script src="./talktou_shell.js?v=20261218b"></script>
-  <script src="./i18n.js?v=20261218b"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261219a" />
+  <script src="./talktou_shell.js?v=20261219a"></script>
+  <script src="./i18n.js?v=20261219a"></script>
   <style>
     .m-tint-custom { background: conic-gradient(#f4823c, #f472b6, #9d7bfa, #38bdf8, #34d399, #f4823c); overflow: hidden; }
     .m-tint-custom input[type="color"] { position: absolute; inset: -4px; width: 24px; height: 24px; opacity: 0; cursor: pointer; border: 0; padding: 0; }
@@ -75,7 +75,7 @@
       display: grid; grid-template-columns: minmax(0, 540px) minmax(0, 1fr);
       gap: 24px; align-items: start; margin-bottom: 42px;
     }
-    @media (max-width: 980px) { .anatomy-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 980px) { .anatomy-grid { grid-template-columns: minmax(0, 1fr); } }
 
     /* === Left Interactive TalktoU Mock Shell === */
     .ui-stage-wrap {
@@ -91,7 +91,7 @@
       border-radius: 12px; padding: 5px 12px; transition: opacity 0.2s ease;
     }
 
-    /* Authentic TalktoU v3.5.3 Liquid Glass Mockup Surface */
+    /* Authentic TalktoU v3.5.4 Liquid Glass Mockup Surface */
     .tt-mock {
       --m-bg: linear-gradient(145deg, rgba(238,244,255,0.96) 0%, rgba(248,250,252,0.96) 50%, rgba(233,240,255,0.96) 100%);
       --m-card: rgba(255,255,255,0.62);
@@ -160,7 +160,7 @@
 
     /* === Mode 1: Main Panel Elements (Matching popup.html) === */
     .m-hdr {
-      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap;
       padding-bottom: 9px; margin-bottom: 9px; border-bottom: 1px solid var(--m-border);
     }
     .m-tints { display: inline-flex; align-items: center; gap: 6px; padding: 3px 5px; border-radius: 999px; }
@@ -565,7 +565,7 @@
     <div class="hero-aurora" aria-hidden="true"></div>
     <main class="container" style="position:relative;z-index:1;">
     <header class="guide-hero">
-      <div class="hero-pill">✨ TalktoU v3.5.3 실제 UI 100% 인터랙티브 체험</div>
+      <div class="hero-pill">✨ TalktoU v3.5.4 실제 UI 100% 인터랙티브 체험</div>
       <h1>실제 앱 UI를 눌러보며 배우는 사용기능법</h1>
       <p>상단 5가지 모드를 전환하고 왼쪽 TalktoU 실제 패널의 원하는 버튼·탭·게임을 직접 클릭해 보세요. 오른쪽 카드에서 정확한 사용법과 꿀팁을 1초 만에 확인할 수 있습니다.</p>
     </header>
@@ -588,7 +588,7 @@
     </div>
 
     <section class="anatomy-grid">
-      <!-- LEFT: Actual TalktoU v3.5.3 Interactive UI Replica -->
+      <!-- LEFT: Actual TalktoU v3.5.4 Interactive UI Replica -->
       <div class="ui-stage-wrap">
         <div class="tt-mock" id="ttMock">
 
@@ -1071,7 +1071,7 @@
 
     <section id="sec-platforms" class="guide-sec">
       <h2>4. 지원 플랫폼 &amp; Windows PC 데스크탑 앱 (v3.6.8)</h2>
-      <p>크롬 확장(v3.5.3)으로 글로벌 웹 DM 및 해외 커머스·소싱 채팅을 지원하며, Windows PC 앱(v3.6.8)으로 PC 데스크탑 메신저까지 바로 사용할 수 있습니다.</p>
+      <p>크롬 확장(v3.5.4)으로 글로벌 웹 DM 및 해외 커머스·소싱 채팅을 지원하며, Windows PC 앱(v3.6.8)으로 PC 데스크탑 메신저까지 바로 사용할 수 있습니다.</p>
       <div class="guide-grid">
         <div class="g-card"><h3>💬 글로벌 SNS 웹 DM · 해외 소싱 채팅</h3><p>주요 글로벌 웹 메신저와 해외 도매·커머스 셀러 채팅 실시간 번역 + 마진 계산기·견적 비교표 지원.</p></div>
         <div class="g-card"><h3>🌐 웹 메일 · 커뮤니티 · 크리에이터 소통</h3><p>해외 팬·바이어 소통이 많은 웹 채팅창 완벽 대응 + 공부방(24개 언어 552쌍 암기 게임·언어별 글로벌 TOP 10 랭킹).</p></div>
@@ -1494,7 +1494,7 @@
         showToast("➖ 초슬림 일자 유리 캡슐 미니바로 축소했습니다!");
       });
 
-      document.getElementById("mockBtnRefresh").addEventListener("click", () => showToast("✓ TalktoU v3.5.3 최신 버전 · 클라우드 엔진 정상 연동!"));
+      document.getElementById("mockBtnRefresh").addEventListener("click", () => showToast("✓ TalktoU v3.5.4 최신 버전 · 클라우드 엔진 정상 연동!"));
       document.getElementById("mockBtnBug").addEventListener("click", () => showToast("🐞 인앱 버그 제보 모달: AI 빠른 해결 가이드 + 개발팀 즉시 접수!"));
       document.getElementById("mockBtnClose").addEventListener("click", () => showToast("✕ 창을 닫아도 Ctrl+Enter는 유지됩니다. (복구: Ctrl+Alt+B)"));
 

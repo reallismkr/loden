@@ -22,9 +22,9 @@
   <meta name="twitter:description" content="24개 언어 UI · 100+ 자동 번역 · Ctrl+Enter 0.5초 원어민 변환 · AI 보이스·공부방·AI 비서." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261218b" />
-  <script src="./talktou_shell.js?v=20261218b"></script>
-  <script src="./i18n.js?v=20261218b"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261219a" />
+  <script src="./talktou_shell.js?v=20261219a"></script>
+  <script src="./i18n.js?v=20261219a"></script>
   <style>
     /* === 1. Hero (Google AI Rhythm) === */
     .hero {
@@ -811,7 +811,7 @@
           <div>
             <div class="dl-top">
               <span class="dl-tag">CHROME EXTENSION</span>
-              <span class="dl-pill">v3.5.3 정식 출시</span>
+              <span class="dl-pill">v3.5.4 정식 출시</span>
             </div>
             <h3>Chrome 웹 스토어 1클릭 설치</h3>
             <p>글로벌 웹 DM, 해외 커머스·소싱 채팅, 웹메일 등 모든 HTTPS 웹사이트에서 설치 즉시 실시간 번역을 시작합니다.</p>
@@ -1100,13 +1100,18 @@
 
       /* 4. SHA-256 Copy + SmartScreen Modal */
       function copySha(btn) {
-        const prev = btn.textContent;
+        if (!btn.dataset.origLabel) {
+          btn.dataset.origLabel = btn.textContent;
+        }
+        const origLabel = btn.dataset.origLabel;
         const done = () => {
           btn.textContent = "✓ 복사 완료";
           if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
-          setTimeout(() => {
-            btn.textContent = prev;
+          if (btn._copyTimer) clearTimeout(btn._copyTimer);
+          btn._copyTimer = setTimeout(() => {
+            btn.textContent = origLabel;
             if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+            btn._copyTimer = null;
           }, 1600);
         };
         const fallbackCopy = () => {
