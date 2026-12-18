@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 06:04 (파타야)",
+  "updated_at": "2026-12-18 07:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -262,7 +262,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 14664
+          "yt_views": 14710
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -381,10 +381,10 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 0
+          "yt_views": 19
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -506,7 +506,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 5121
+          "yt_views": 5351
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
@@ -714,7 +714,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "IeVLIr46c9E",
-          "yt_views": 23746
+          "yt_views": 23758
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -811,7 +811,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 172702
+          "yt_views": 172774
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -995,7 +995,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 363778
+          "yt_views": 363791
         },
         {
           "episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
@@ -1088,7 +1088,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 26078
+          "yt_views": 26094
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -1190,7 +1190,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "_Sfylzbu5-4",
-          "yt_views": 23503
+          "yt_views": 23504
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -1297,6 +1297,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "xZuoISsX2NE",
+          "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-18 09:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 19
+        },
+        {
           "video_id": "ONzapLrl4Hc",
           "title": "“공대공 미사일도 없는게 4.5세대 전투기?” 비웃던 中, 예상못한 KF-21의 마하4 괴물 국산 미사일에 초비상사태ㄷㄷ 외신 실전 지켜보더니··· “역대급 미사일”극찬한 단 1초",
           "status": "scheduled",
@@ -1306,22 +1315,13 @@
           "views": 0
         },
         {
-          "video_id": "xZuoISsX2NE",
-          "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
-          "status": "scheduled",
-          "published_at": "2026-12-18 09:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
-        },
-        {
           "video_id": "sw25OvSLX1U",
           "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 5121
+          "views": 5351
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1339,7 +1339,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 23746
+          "views": 23758
         },
         {
           "video_id": "x44hlWELUfQ",
@@ -1348,7 +1348,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 14664
+          "views": 14710
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1357,7 +1357,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 172702
+          "views": 172774
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1375,7 +1375,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 26078
+          "views": 26094
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1384,7 +1384,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 363778
+          "views": 363791
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1393,7 +1393,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 13311
+          "views": 13320
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -1402,7 +1402,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 86424
+          "views": 86540
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1411,7 +1411,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23503
+          "views": 23504
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -1456,7 +1456,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 60573
+          "views": 60571
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -1483,7 +1483,7 @@
           "published_at": "2026-11-27 13:19",
           "is_short": true,
           "track": "shorts",
-          "views": 3828
+          "views": 3829
         },
         {
           "video_id": "r-joABhUO0k",
@@ -1519,7 +1519,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3002
+          "views": 3004
         }
       ],
       "capcut_queue": []
@@ -1729,7 +1729,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 2694
+          "yt_views": 3303
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1927,7 +1927,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 2402
+          "yt_views": 2400
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -2214,7 +2214,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 18:00",
           "yt_video_id": "KmaEkQxkBdg",
-          "yt_views": 1926
+          "yt_views": 1925
         },
         {
           "episode_id": "20261206_09_두바이_아틀란티스_더_로열",
@@ -2677,7 +2677,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2694
+          "views": 3303
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -2695,7 +2695,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2402
+          "views": 2400
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -2722,7 +2722,7 @@
           "published_at": "2026-12-13 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1926
+          "views": 1925
         },
         {
           "video_id": "u6uqCbYLwDQ",
@@ -3330,7 +3330,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 9993
+          "yt_views": 10061
         },
         {
           "schema_version": "1.0",
@@ -3561,7 +3561,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 7453
+          "yt_views": 7563
         },
         {
           "schema_version": "1.0",
@@ -4168,7 +4168,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9993
+          "views": 10061
         },
         {
           "video_id": "2XuMathNBb4",
@@ -4177,7 +4177,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7453
+          "views": 7563
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -4333,7 +4333,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 08:00",
           "yt_video_id": "RbT75XB9_ZI",
-          "yt_views": 0
+          "yt_views": 8
         },
         {
           "episode_id": "EP10_NYC_Empty_Floors",
@@ -4799,7 +4799,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 08:00",
           "yt_video_id": "8kjOqqFpPAM",
-          "yt_views": 146
+          "yt_views": 154
         },
         {
           "episode_id": "EP05_Roman_vs_Modern_Concrete",
@@ -5275,7 +5275,7 @@
           "published_at": "2026-12-18 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 8
         },
         {
           "video_id": "5sQ7S15IRfY",
@@ -5293,7 +5293,7 @@
           "published_at": "2026-12-16 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 146
+          "views": 154
         },
         {
           "video_id": "Uy7CrZeqc_I",
@@ -7808,7 +7808,7 @@
           "schedule_note": "[2026-12-17(목)]",
           "published_at": "2026-12-17 20:30",
           "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 1598
+          "yt_views": 1671
         },
         {
           "episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
@@ -8617,7 +8617,7 @@
           "published_at": "2026-12-17 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1598
+          "views": 1671
         },
         {
           "video_id": "J30p6M9NE3A",
@@ -9025,7 +9025,7 @@
           ],
           "published_at": "2026-12-18 08:00",
           "yt_video_id": "6SchU1Wb9fQ",
-          "yt_views": 0
+          "yt_views": 35
         },
         {
           "episode_id": "SF01(L)_SR71_CIA_Soviet_Titanium_261215",
@@ -9106,7 +9106,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1436
+          "yt_views": 1491
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
@@ -10220,7 +10220,7 @@
           "published_at": "2026-12-18 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 35
         },
         {
           "video_id": "Gc1QjpQktkE",
@@ -10229,7 +10229,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1436
+          "views": 1491
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -10547,7 +10547,7 @@
           ],
           "published_at": "2026-12-16 19:19",
           "yt_video_id": "5z0mPkjS7yI",
-          "yt_views": 1
+          "yt_views": 2
         },
         {
           "episode_id": "EP01_몸속3D_공복커피_vs_물",
@@ -10709,7 +10709,7 @@
           "published_at": "2026-12-16 19:19",
           "is_short": false,
           "track": "longform",
-          "views": 1
+          "views": 2
         },
         {
           "video_id": "Lar34mpA-DY",
@@ -11131,7 +11131,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "lWSP5im1DK4",
-          "yt_views": 2
+          "yt_views": 3
         }
       ],
       "ct_schedule": [
@@ -11169,15 +11169,15 @@
           "published_at": "2026-12-14 18:00",
           "is_short": false,
           "track": "longform",
-          "views": 2
+          "views": 3
         }
       ],
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-18 08:04:53 KST",
+  "ct_synced_at": "2026-12-18 09:05:17 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 06:04",
+    "updated_at": "2026-12-18 07:05",
     "scanned_at": "2026-12-17T20:13:45.381Z",
     "total_missing": 1,
     "channels": [
@@ -11191,19 +11191,19 @@
         "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
         "has_lf": true,
         "youtube_sf": {
-          "id": "sw25OvSLX1U",
-          "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/sw25OvSLX1U/maxresdefault.jpg",
-          "date": "12/17",
-          "date_ymd": "2026-12-17",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=sw25OvSLX1U",
+          "id": "xZuoISsX2NE",
+          "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/xZuoISsX2NE/maxresdefault.jpg",
+          "date": "12/18",
+          "date_ymd": "2026-12-18",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=xZuoISsX2NE",
           "is_scheduled": false,
           "is_long": false,
-          "duration_sec": 118,
-          "hub_episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
-          "hub_episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
-          "video_filename": "SF14_LF04파생2_2분_K9중국SH15비교.mp4",
+          "duration_sec": 108,
+          "hub_episode_id": "SF12_정조대왕함_점프스타터에어펌프",
+          "hub_episode_title": "SF12 (2분 커머스) — “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ × 4in1 차량용 점프스타터 무선 에어펌프",
+          "video_filename": "SF12_정조대왕함_점프스타터에어펌프(1).mp4",
           "local_mp4_matched": false
         },
         "youtube_lf": {
@@ -11223,6 +11223,63 @@
           "local_mp4_matched": false
         },
         "episodes": [
+          {
+            "yt": {
+              "id": "xZuoISsX2NE",
+              "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/xZuoISsX2NE/maxresdefault.jpg",
+              "date": "12/18",
+              "date_ymd": "2026-12-18",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=xZuoISsX2NE",
+              "is_scheduled": false,
+              "is_long": false,
+              "duration_sec": 108,
+              "hub_episode_id": "SF12_정조대왕함_점프스타터에어펌프",
+              "hub_episode_title": "SF12 (2분 커머스) — “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ × 4in1 차량용 점프스타터 무선 에어펌프",
+              "video_filename": "SF12_정조대왕함_점프스타터에어펌프(1).mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+                "scanned_date": "12/18 5:00"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+                "scanned_date": "12/18 5:00"
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "화력 줄었다고 비웃더니 뚜껑 열자 미국 해군까지 기겁한 韓 정조대왕함 실체ㄷㄷ 반값에 3년 10개월 만에 뽑아낸 K-조선 클래스🔥 #정조대왕함 #이지스함 #K방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/18 17:00"
+              }
+            ],
+            "missing_count": 0
+          },
           {
             "yt": {
               "id": "sw25OvSLX1U",
@@ -11589,11 +11646,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/18 5:00"
+                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공",
+                "scanned_date": "12/18"
               },
               {
                 "id": "facebook",
@@ -11617,63 +11674,6 @@
                 "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "에어버스 CEO까지 진땀 뺀 항공우주급 티타늄, 한국이 전투기부터 세계 1위 임플란트까지 싹 다 뒤집은 이유 #KF21 #티...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "5rM53phEF6o",
-              "title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
-              "thumb": "https://i.ytimg.com/vi/5rM53phEF6o/maxresdefault.jpg",
-              "date": "12/7",
-              "date_ymd": "2026-12-07",
-              "days_ago": 11,
-              "url": "https://www.youtube.com/watch?v=5rM53phEF6o",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 127,
-              "hub_episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
-              "hub_episode_title": "SF07 (2M_07) — “찍어내는 수준입니다” KF-21 벌써 6대 인도 × KAI FASS 0.025mm × 100% 국내산 충전드릴",
-              "video_filename": "SF07_KF21_6호기_FASS.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“찍어내는 수준입니다” KF-21 벌써 6호기 실물 포착… KAI 사천공장 0.025mm 비밀ㄷㄷ 지난 3월 양산 1호기 출고에 이어 불과 몇 달 만에 양산 4·5·6호기까지 연달아 하늘을 날아올랐습니다. 해외 군사 매체들이 “한국은 초음속 전투기를 자동차처럼 뽑아낸다”며 놀라는 결정적 이유 3가지입니다. ✔️ 경남 사천 KAI 공장, 올해 초도 양산 20대의 절반을 동시 조립 라인 가동 ✔️ 무인운반차량 AGV + 레이저 트래커 ‘패스(FASS)’로 머리카락 1/3 굵기(0.025mm) 오차 내 초정밀 자동 결합 ✔️ “종이호랑이”라 억까하던 중국 전투기 공장의 나무망치·인력밀기 근황과 극명한 기술 격차 0.025mm로 전투기를 깎아내는 한국 제조업 클라스, 여러분은 어떻게 보시나요? 영상 후반부 100% 국내산 초경량 충전드릴 정보는 고정 댓글 링크에서 바로 확인해 보세요! #KF21 #보라매 #KAI #K방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/7"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“찍어내는 수준입니다” KF-21 벌써 6호기 실물 포착… KAI 사천공장 0.025mm 비밀ㄷㄷ 지난 3월 양산 1호기 출고에 이어 불과 몇 달 만에 양산 4·5·6호기까지 연달아 하늘을 날아올랐습니다. 해외 군사 매체들이 “한국은 초음속 전투기를 자동차처럼 뽑아낸다”며 놀라는 결정적 이유 3가지입니다. ✔️ 경남 사천 KAI 공장, 올해 초도 양산 20대의 절반을 동시 조립 라인 가동 ✔️ 무인운반차량 AGV + 레이저 트래커 ‘패스(FASS)’로 머리카락 1/3 굵기(0.025mm) 오차 내 초정밀 자동 결합 ✔️ “종이호랑이”라 억까하던 중국 전투기 공장의 나무망치·인력밀기 근황과 극명한 기술 격차 0.025mm로 전투기를 깎아내는 한국 제조업 클라스, 여러분은 어떻게 보시나요? 영상 후반부 100% 국내산 초경량 충전드릴 정보는 고정 댓글 링크에서 바로 확인해 보세요! #KF21 #보라매 #KAI #K방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/7"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719988732140457217",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "“찍어내는 수준입니다” KF-21 벌써 6호기 포착ㄷㄷ 0.025mm 레이저 자동결합 FASS vs 중국 나무망치 전투기 공...",
                 "scanned_date": "12/17"
               }
             ],
@@ -11737,9 +11737,7 @@
             "missing_count": 0
           }
         ],
-        "scheduled_sf": [
-          "12/18"
-        ],
+        "scheduled_sf": [],
         "scheduled_lf": [
           "12/18"
         ],
@@ -11751,10 +11749,10 @@
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
             "status": "scheduled",
-            "manual_ok": true,
+            "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 과속방지턱에서도 절대 안 떨어지는 초강력 자석 차량용 고속충전 거치대 정보 바로 보내드려요! 🇨🇳 \"이건 반칙이지;;\" 🇰🇷 \"? 포탄 맞잖아ㅋ\" 가성비 최고라던 중국 SH-15, 막상 실사격 영상을 까보니 곡괭이로 땅부터 파고 확성기로 소리쳐 가며 포를 쏘고 있었습니다. 반면 한국 K9은 30초 만에 쏘고 이탈하는 압도적 기술력으로 이집트 2조 원대 계약에 이어 마침내 스페인까지 뚫으며 서유럽 철벽을 넘어섰죠. 중국 자주포처럼 반동을 못 잡으면 결국 다 망가집니다. 급브레이크 밟을 때마다 폰 떨어져 액정 깨졌던 분들, 갖다 대면 착 붙어 고속충전 되는 자석 거치대 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-            "scanned_date": "12/18 6:00",
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+            "scanned_date": "12/18 5:00",
             "missing_count": 0
           },
           {
@@ -11766,8 +11764,8 @@
             "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 과속방지턱에서도 절대 안 떨어지는 초강력 자석 차량용 고속충전 거치대 정보 바로 보내드려요! 🇨🇳 \"이건 반칙이지;;\" 🇰🇷 \"? 포탄 맞잖아ㅋ\" 가성비 최고라던 중국 SH-15, 막상 실사격 영상을 까보니 곡괭이로 땅부터 파고 확성기로 소리쳐 가며 포를 쏘고 있었습니다. 반면 한국 K9은 30초 만에 쏘고 이탈하는 압도적 기술력으로 이집트 2조 원대 계약에 이어 마침내 스페인까지 뚫으며 서유럽 철벽을 넘어섰죠. 중국 자주포처럼 반동을 못 잡으면 결국 다 망가집니다. 급브레이크 밟을 때마다 폰 떨어져 액정 깨졌던 분들, 갖다 대면 착 붙어 고속충전 되는 자석 거치대 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-            "scanned_date": "12/18 6:00",
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+            "scanned_date": "12/18 5:00",
             "missing_count": 0
           },
           {
@@ -11779,8 +11777,8 @@
             "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
-            "scanned_date": "12/18 18:00",
+            "scanned_title": "화력 줄었다고 비웃더니 뚜껑 열자 미국 해군까지 기겁한 韓 정조대왕함 실체ㄷㄷ 반값에 3년 10개월 만에 뽑아낸 K-조선 클래스🔥 #정조대왕함 #이지스함 #K방산 #밀리터리 #리얼리즘",
+            "scanned_date": "12/18 17:00",
             "missing_count": 1
           }
         ],
