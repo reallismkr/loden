@@ -166,7 +166,7 @@
   // Apply theme attributes early before first paint when loaded in <head>
   initThemeImmediately();
 
-  window.TalktoUShell = { applyMode, applyTint, applyCustomColor, renderBusinessFooter };
+  window.TalktoUShell = { applyMode, applyTint, applyCustomColor, renderBusinessFooter, hexToRgb };
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", bindShellUI);

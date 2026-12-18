@@ -20,9 +20,9 @@
   <meta name="twitter:description" content="실제 TalktoU v3.5.3 UI를 직접 클릭하고 체험하며 배우는 공식 인터랙티브 사용기능법." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261218a" />
-  <script src="./talktou_shell.js?v=20261218a"></script>
-  <script src="./i18n.js?v=20261218a"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261218b" />
+  <script src="./talktou_shell.js?v=20261218b"></script>
+  <script src="./i18n.js?v=20261218b"></script>
   <style>
     .m-tint-custom { background: conic-gradient(#f4823c, #f472b6, #9d7bfa, #38bdf8, #34d399, #f4823c); overflow: hidden; }
     .m-tint-custom input[type="color"] { position: absolute; inset: -4px; width: 24px; height: 24px; opacity: 0; cursor: pointer; border: 0; padding: 0; }
@@ -489,11 +489,6 @@
     .g-card h3 { font-size: 14.5px; font-weight: 800; margin-bottom: 5px; }
     .g-card p { font-size: 13px; margin: 0; }
 
-    footer { margin-top: 44px; padding: 26px 0 42px; border-top: 1px solid var(--card-border); color: var(--muted); font-size: 13px; }
-    .foot-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-    .foot-links { display: flex; gap: 16px; }
-    .foot-links a:hover { color: var(--text); text-decoration: underline; }
-
     /* === Mobile Responsive Only (<= 768px) === */
     @media (max-width: 768px) {
       .toc-strip { top: 63px; }
@@ -630,7 +625,7 @@
                   <img src="./logo.svg" alt="TalktoU" />
                   <div>
                     <div class="m-brand-title"><span class="tt-sunset">Talk</span>to<span class="tt-sunset">U</span></div>
-                    <div class="m-brand-sub">DM · 쇼피·1688·쇼핑몰 채팅 · Ctrl+↵</div>
+                    <div class="m-brand-sub">DM · 해외 도매·커머스 채팅 · Ctrl+↵</div>
                   </div>
                 </div>
                 <button type="button" class="m-switch" id="mockMasterSwitch" aria-label="실시간 자동 번역 토글"><span class="m-switch-knob"></span></button>
@@ -929,10 +924,10 @@
             <div class="m-card" data-guide-id="asst_summary">
               <div class="m-feed-head">
                 <span class="m-sec-lbl" style="margin:0;">스마트 대화 요약 (일반 / 거래·쇼핑)</span>
-                <button type="button" class="m-mini-btn primary" data-toast="✨ 최근 1688 사입 대화를 구조화 카드로 요약했습니다!">✨ 요약하기</button>
+                <button type="button" class="m-mini-btn primary" data-toast="✨ 최근 해외 소싱 대화를 구조화 카드로 요약했습니다!">✨ 요약하기</button>
               </div>
               <div class="coach-card" style="font-size:11px;">
-                <strong>📦 1688 광저우 린넨 셔츠 공장</strong><br />
+                <strong>📦 광저우 린넨 셔츠 공장</strong><br />
                 • 단가: <b>¥48</b> (≈ ₩9,360) · MOQ: <b>50벌</b> · 납기: <b>5영업일</b><br />
                 • 결정사항: 샘플 2벌 선주문 후 본발주 100벌 네고 진행
               </div>
@@ -1108,7 +1103,7 @@
             SHA-256: <code>1943523BCE3729D627756567EFFF487E65F99F5158A4FBB15774590F2BAE5D67</code>
           </p>
         </div>
-        <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="nav-login" style="padding:10px 18px;font-size:13.5px;white-space:nowrap;">🖥️ TalktoU_Desktop.exe 다운로드</a>
+        <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="nav-login" style="padding:10px 18px;font-size:13.5px;text-align:center;line-height:1.35;">🖥️ TalktoU_Desktop.exe 다운로드</a>
       </div>
     </section>
     </main>
@@ -1172,7 +1167,7 @@
           title: "오늘 무료 잔여량 & 선셋 PRO 배지",
           desc: "매일 자정 리셋되는 무료 번역 100회·AI 기능 5회 잔여량을 실시간 확인하고, 선셋 PRO 버튼을 눌러 Pro 무제한 업그레이드 또는 라이선스 키 활성화를 진행합니다.",
           steps: ["Free 플랜은 매일 일반 번역 100회 + AI 꿀기능 5회 + 원어민 보이스 5회가 자동 충전됩니다.", "48자 이하 자주 쓰는 짧은 표현은 익명 캐시로 0원 처리되어 횟수가 아껴집니다.", "PRO 버튼을 누르면 월 $4.99 / 연 $39.99(33% OFF) 안내 및 키 활성화 창이 열립니다."],
-          tip: "Pro 키 1개로 크롬 확장 + Windows PC 카톡 앱까지 최대 3대 기기에서 함께 쓸 수 있습니다."
+          tip: "Pro 키 1개로 크롬 확장 + Windows PC 메신저 앱까지 최대 3대 기기에서 함께 쓸 수 있습니다."
         },
         {
           id: "floating_mode", mode: "panel", badge: "화면 모드", tier: "free", tierLabel: "무료",
@@ -1302,7 +1297,7 @@
         {
           id: "asst_summary", mode: "assistant", badge: "📋 AI 비서", tier: "taste", tierLabel: "무료 맛보기",
           title: "스마트 일반 · 거래/쇼핑 구조화 요약",
-          desc: "길어진 해외 바이어·1688·쇼피 상담 내용을 버튼 1번으로 품목·단가(원화 환산)·MOQ·납기·결정사항까지 깔끔한 구조화 카드로 요약합니다.",
+          desc: "길어진 해외 바이어·커머스 상담 내용을 버튼 1번으로 품목·단가(원화 환산)·MOQ·납기·결정사항까지 깔끔한 구조화 카드로 요약합니다.",
           steps: ["[✨ 요약하기] 버튼을 누르면 일반 대화인지 거래·쇼핑 상담인지 AI가 자동 판별합니다.", "단가·수량·배송 조건 등 놓치기 쉬운 숫자를 표 형태로 핵심만 뽑아줍니다.", "상담이 끝난 직후 1초 만에 미팅록을 완성할 수 있습니다."],
           tip: "여러 공장과 동시에 상담할 때 채팅방마다 요약해 두면 조건이 헷갈리지 않습니다."
         },
@@ -1316,7 +1311,7 @@
         {
           id: "asst_calc", mode: "assistant", badge: "사입 킬러", tier: "free", tierLabel: "무료",
           title: "💰 사입 단가·마진 실시간 환율 계산기",
-          desc: "1688 위안화(CNY)·달러(USD)·바트(THB)·엔화(JPY) 현지 단가와 희망 판매가를 입력하면 실시간 환율 기준 개당 원화 입고가와 마진율을 1초 만에 계산합니다.",
+          desc: "위안화(CNY)·달러(USD)·바트(THB)·엔화(JPY) 현지 단가와 희망 판매가를 입력하면 실시간 환율 기준 개당 원화 입고가와 마진율을 1초 만에 계산합니다.",
           steps: ["지금 왼쪽 계산기의 통화·단가·희망 판매가 숫자를 직접 바꿔보세요!", "개당 원화 입고가와 예상 마진 금액·마진율(%)이 실시간으로 자동 갱신됩니다.", "실제 앱에서는 [📝 메모저장] 버튼으로 계산 결과를 해당 업체 장기 메모에 바로 기록합니다."],
           tip: "계산기 앱이나 네이버 환율을 따로 켤 필요 없이 채팅방 옆에서 바로 수익성을 판단하세요."
         },
@@ -1474,7 +1469,7 @@
       const mockCustomInput = document.getElementById("mockCustomColor");
       if (mockCustomInput) {
         mockCustomInput.addEventListener("input", (e) => {
-          const [r, g, b] = hexToRgb(e.target.value);
+          const [r, g, b] = window.TalktoUShell.hexToRgb(e.target.value);
           ttMock.style.setProperty("--m-custom-r", String(r));
           ttMock.style.setProperty("--m-custom-g", String(g));
           ttMock.style.setProperty("--m-custom-b", String(b));

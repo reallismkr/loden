@@ -1141,7 +1141,7 @@ window.TALKTOU_LOCALES["en"] = {
   "원어민 감성으로 대화합니다. 자동화 없이 직접 확인 후 안전하게 사용할 수 있습니다.": "chat like a true native—review and send every message safely with zero automation.",
   "자동 발송 기능을 설계 단계부터 배제해 계정 보호를 최우선으로 설계했습니다.": "Auto-send is excluded from day one—designed with account safety first.",
   "자동 발송이나 매크로 기능을 일절 사용하지 않는 100% 수동 전송 방식이므로, 일반 사용자가 직접 입력해 보내는 것과 동일하게 안전하게 사용할 수 있습니다.": "TalktoU uses a 100% manual-send workflow with zero auto-send or macro features, so you can use it just as safely as typing and sending messages yourself.",
-  "시행일: 2026년 12월 9일 · 최종 개정일: 2026년 12월 14일 · 운영사: IOG (대표: 박남주) · 문의: talktou@tolog.kr · 홈페이지: https://tolog.kr/talktou/": "Effective: Dec 9, 2026 · Last Updated: Dec 14, 2026 · Operator: IOG (CEO: Namjoo Park) · Contact: talktou@tolog.kr · Website: https://tolog.kr/talktou/",
+  "시행일: 2026년 12월 9일 · 최종 개정일: 2026년 12월 14일 · 운영사: IOG (대표: 박남주) · 문의: talktou@tolog.kr · 홈페이지: https://tolog.kr/talktou/": "Effective: Dec 9, 2026 · Last Updated: Dec 14, 2026 · Operator: IOG (CEO: Namju Park) · Contact: talktou@tolog.kr · Website: https://tolog.kr/talktou/",
   "실시간 번역·OCR 이미지·요약/복습 처리 및 단문·학습 익명 캐시 (최대 7일)": "Real-Time Translation, OCR Images, Summary/Review & 7-Day Anonymous Short-Phrase/Study Cache",
   "오늘의 복습": "Daily Review",
   "AI 비서 스마트 요약": "AI Assistant Smart Summary",
@@ -1399,5 +1399,12 @@ window.TALKTOU_LOCALES["en"] = {
   "전송에 실패했습니다. talktou@tolog.kr로 직접 메일 보내실 수 있습니다.": "Failed to send. You can email talktou@tolog.kr directly.",
   "글로벌 웹 DM과 해외 커머스·소싱 채팅방의 수신 메시지 자동 번역을 스위치 하나로 즉시 켜고 끌 수 있습니다.": "Toggle automatic incoming message translation on or off with a single switch across global web DMs and sourcing chats.",
   "글로벌 웹 DM 및 해외 커머스·소싱 채팅방에서 상대방이 보낸 외국어 말풍선 바로 아래에 깔끔한 원어민 번역 카드가 자동으로 붙습니다.": "A clean native translation card automatically appears right beneath incoming foreign-language bubbles in web DM and sourcing chats.",
-  "URL이 바뀌는 SPA 웹 채팅방에서도 방을 옮길 때마다 해당 방 메모가 자동 복원됩니다.": "Even in SPA web chat apps where URLs change dynamically, each room's memo restores automatically when switching chats."
+  "URL이 바뀌는 SPA 웹 채팅방에서도 방을 옮길 때마다 해당 방 메모가 자동 복원됩니다.": "Even in SPA web chat apps where URLs change dynamically, each room's memo restores automatically when switching chats.",
+  "DM · 해외 도매·커머스 채팅 · Ctrl+↵": "DM · Global Commerce Chat · Ctrl+↵",
+  "✨ 최근 해외 소싱 대화를 구조화 카드로 요약했습니다!": "✨ Summarized recent global sourcing chat into a structured card!",
+  "📦 광저우 린넨 셔츠 공장": "📦 Guangzhou Linen Shirt Factory",
+  "Pro 키 1개로 크롬 확장 + Windows PC 메신저 앱까지 최대 3대 기기에서 함께 쓸 수 있습니다.": "Use one Pro key across up to 3 devices, including Chrome Extension and the Windows PC Messenger App.",
+  "길어진 해외 바이어·커머스 상담 내용을 버튼 1번으로 품목·단가(원화 환산)·MOQ·납기·결정사항까지 깔끔한 구조화 카드로 요약합니다.": "Summarize long global buyer & commerce chats in 1 click into a structured card with item, unit price, MOQ, lead time, and key decisions.",
+  "위안화(CNY)·달러(USD)·바트(THB)·엔화(JPY) 현지 단가와 희망 판매가를 입력하면 실시간 환율 기준 개당 원화 입고가와 마진율을 1초 만에 계산합니다.": "Enter local unit prices in CNY, USD, THB, or JPY and your target selling price to calculate landed unit cost and profit margin in 1 second using live rates.",
+  "오늘 저녁 7시에 시부야에서 보자!": "Let's meet in Shibuya at 7 tonight!",
 };

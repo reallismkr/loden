@@ -22,9 +22,9 @@
   <meta name="twitter:description" content="24개 언어 UI · 100+ 자동 번역 · Ctrl+Enter 0.5초 원어민 변환 · AI 보이스·공부방·AI 비서." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261218a" />
-  <script src="./talktou_shell.js?v=20261218a"></script>
-  <script src="./i18n.js?v=20261218a"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261218b" />
+  <script src="./talktou_shell.js?v=20261218b"></script>
+  <script src="./i18n.js?v=20261218b"></script>
   <style>
     /* === 1. Hero (Google AI Rhythm) === */
     .hero {
@@ -567,7 +567,7 @@
         </div>
 
         <div class="hp-composer">
-          <input id="heroTryInput" class="hp-input" type="text" value="오늘 저녁 7시에 시부야에서 보자!" aria-label="원어민 답장 체험 입력창" />
+          <input id="heroTryInput" class="hp-input" type="text" value="오늘 저녁 7시에 시부야에서 보자!" data-i18n-value="오늘 저녁 7시에 시부야에서 보자!" aria-label="원어민 답장 체험 입력창" />
           <button type="button" id="btnHeroTry" class="hp-send">Ctrl+Enter 변환</button>
         </div>
       </div>
@@ -1103,11 +1103,32 @@
         const prev = btn.textContent;
         const done = () => {
           btn.textContent = "✓ 복사 완료";
-          setTimeout(() => { btn.textContent = prev; }, 1600);
+          if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+          setTimeout(() => {
+            btn.textContent = prev;
+            if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+          }, 1600);
+        };
+        const fallbackCopy = () => {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = WIN_SHA256;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.top = "-9999px";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            const ok = document.execCommand("copy");
+            document.body.removeChild(ta);
+            if (ok) done();
+          } catch (_) {}
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(WIN_SHA256).then(done).catch(done);
-        } else { done(); }
+          navigator.clipboard.writeText(WIN_SHA256).then(done).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
       }
       document.getElementById("btnCopySha").addEventListener("click", (e) => copySha(e.currentTarget));
       document.getElementById("btnModalCopySha").addEventListener("click", (e) => copySha(e.currentTarget));

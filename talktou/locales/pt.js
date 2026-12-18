@@ -1386,5 +1386,12 @@ window.TALKTOU_LOCALES["pt"] = {
   "전송에 실패했습니다. talktou@tolog.kr로 직접 메일 보내실 수 있습니다.": "Falha no envio. Você pode enviar email direto para talktou@tolog.kr.",
   "글로벌 웹 DM과 해외 커머스·소싱 채팅방의 수신 메시지 자동 번역을 스위치 하나로 즉시 켜고 끌 수 있습니다.": "Ative ou desative a tradução automática de mensagens recebidas com um único botão em DMs web e chats comerciais.",
   "글로벌 웹 DM 및 해외 커머스·소싱 채팅방에서 상대방이 보낸 외국어 말풍선 바로 아래에 깔끔한 원어민 번역 카드가 자동으로 붙습니다.": "Um cartão de tradução natural aparece automaticamente sob cada bolha recebida em DMs web e chats comerciais.",
-  "URL이 바뀌는 SPA 웹 채팅방에서도 방을 옮길 때마다 해당 방 메모가 자동 복원됩니다.": "Mesmo em chats SPA com URL dinâmica, as notas de cada sala são restauradas automaticamente."
+  "URL이 바뀌는 SPA 웹 채팅방에서도 방을 옮길 때마다 해당 방 메모가 자동 복원됩니다.": "Mesmo em chats SPA com URL dinâmica, as notas de cada sala são restauradas automaticamente.",
+  "DM · 해외 도매·커머스 채팅 · Ctrl+↵": "DM · Chat comercial global · Ctrl+↵",
+  "✨ 최근 해외 소싱 대화를 구조화 카드로 요약했습니다!": "✨ Chat recente de compras globais resumido em cartão estruturado!",
+  "📦 광저우 린넨 셔츠 공장": "📦 Fábrica de Camisas de Linho de Guangzhou",
+  "Pro 키 1개로 크롬 확장 + Windows PC 메신저 앱까지 최대 3대 기기에서 함께 쓸 수 있습니다.": "Use uma chave Pro em até 3 dispositivos, incluindo a extensão do Chrome e o app mensageiro para Windows PC.",
+  "길어진 해외 바이어·커머스 상담 내용을 버튼 1번으로 품목·단가(원화 환산)·MOQ·납기·결정사항까지 깔끔한 구조화 카드로 요약합니다.": "Resuma longas conversas comerciais globais em 1 clique com item, preço unitário, MOQ, prazo e decisões-chave.",
+  "위안화(CNY)·달러(USD)·바트(THB)·엔화(JPY) 현지 단가와 희망 판매가를 입력하면 실시간 환율 기준 개당 원화 입고가와 마진율을 1초 만에 계산합니다.": "Insira o preço local em CNY, USD, THB ou JPY e o preço de venda desejado para calcular custo unitário e margem em 1 segundo com câmbio ao vivo.",
+  "오늘 저녁 7시에 시부야에서 보자!": "Vamos nos ver hoje às 19h em Shibuya!",
 };

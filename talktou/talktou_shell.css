@@ -408,6 +408,9 @@ footer.site-footer {
   .brand span { font-size: 15px; }
   .nav-cta { height: 32px; padding: 0 12px; font-size: 12.2px; }
 }
+@media (max-width: 480px) {
+  .btn { white-space: normal; text-align: center; line-height: 1.35; }
+}
 @media (max-width: 420px) {
   .nav-inner { gap: 6px; padding: 0 12px; }
   .nav-right { gap: 5px; }

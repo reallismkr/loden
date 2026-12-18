@@ -32,6 +32,7 @@
 
   const origTextMap = new WeakMap();
   const origAttrMap = new WeakMap();
+  const origValMap = new WeakMap();
   let origTitle = null;
   let origMetaDesc = null;
   let currentLang = "ko";
@@ -368,6 +369,18 @@
         entry.rendered = nextVal;
         if (cur !== nextVal) el.setAttribute(attr, nextVal);
       }
+      if (el.hasAttribute("data-i18n-value") && "value" in el) {
+        const srcVal = el.getAttribute("data-i18n-value") || "";
+        if (srcVal) {
+          const prevRendered = origValMap.get(el);
+          const curVal = el.value;
+          if (curVal === srcVal || (prevRendered !== undefined && curVal === prevRendered)) {
+            const nextVal = lang === "ko" ? srcVal : translateStr(srcVal, dict, lang);
+            origValMap.set(el, nextVal);
+            if (curVal !== nextVal) el.value = nextVal;
+          }
+        }
+      }
     }
   }
 
@@ -397,7 +410,7 @@
     if (loadingPromises.has(lang)) return loadingPromises.get(lang);
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=20261218a`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=20261218b`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {
