@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 13:07 (파타야)",
+  "updated_at": "2026-12-18 14:08 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -196,7 +196,7 @@
             }
           ],
           "publish_status": "scheduled",
-          "published_at": "2026-12-18 21:00",
+          "published_at": "2026-12-18 21:30",
           "yt_video_id": "ONzapLrl4Hc",
           "yt_views": 0
         },
@@ -262,7 +262,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 14906
+          "yt_views": 14937
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
@@ -384,7 +384,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 4173
+          "yt_views": 4720
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -506,7 +506,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 6250
+          "yt_views": 6368
         },
         {
           "episode_id": "SF13_LF04파생1_1분_K9제트포탄",
@@ -811,7 +811,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 173302
+          "yt_views": 173382
         },
         {
           "episode_id": "SF10_KF21EJ_전자전기",
@@ -1088,7 +1088,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 26153
+          "yt_views": 26163
         },
         {
           "episode_id": "2M_06_천궁2_LSAM_리브문3중문풍지",
@@ -1190,7 +1190,7 @@
           "publish_status": "published",
           "published_at": "2026-12-04 19:39",
           "yt_video_id": "_Sfylzbu5-4",
-          "yt_views": 23514
+          "yt_views": 23530
         },
         {
           "episode_id": "2M_05_현무5_HGV_신일PTC온풍기",
@@ -1303,13 +1303,13 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4173
+          "views": 4720
         },
         {
           "video_id": "ONzapLrl4Hc",
           "title": "“공대공 미사일도 없는게 4.5세대 전투기?” 비웃던 中, 예상못한 KF-21의 마하4 괴물 국산 미사일에 초비상사태ㄷㄷ 외신 실전 지켜보더니··· “역대급 미사일”극찬한 단 1초",
           "status": "scheduled",
-          "published_at": "2026-12-18 21:00",
+          "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
           "views": 0
@@ -1321,7 +1321,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 6250
+          "views": 6368
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1348,7 +1348,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 14906
+          "views": 14937
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1357,7 +1357,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 173302
+          "views": 173382
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1370,12 +1370,12 @@
         },
         {
           "video_id": "coOvbS8IVXw",
-          "title": "KF-21 초비상(?), 유럽 “티타늄 못준다” 오히려 韓, 딱 5개월 6호기 끝낸 충격이유100년 독점깬 꿈의 물질 개발에 中 경악 #KF21 #해외반응 #리얼리즘",
+          "title": "KF-21 전투기 초비상(?), 유럽 “티타늄 못준다” 하자 KAI 단 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 中 경악",
           "status": "published",
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 26153
+          "views": 26163
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1393,7 +1393,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 13353
+          "views": 13370
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -1402,7 +1402,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 87028
+          "views": 87091
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1411,7 +1411,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23514
+          "views": 23530
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -1438,7 +1438,7 @@
           "published_at": "2026-12-01 22:01",
           "is_short": true,
           "track": "shorts",
-          "views": 9102
+          "views": 9110
         },
         {
           "video_id": "ThGod25_mJc",
@@ -1447,7 +1447,7 @@
           "published_at": "2026-12-01 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 84477
+          "views": 84490
         },
         {
           "video_id": "rstNOzWN4tA",
@@ -1456,7 +1456,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 60589
+          "views": 60604
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -1519,7 +1519,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3004
+          "views": 3007
         }
       ],
       "capcut_queue": []
@@ -1729,7 +1729,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 11918
+          "yt_views": 13890
         },
         {
           "episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
@@ -1927,7 +1927,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 2430
+          "yt_views": 2431
         },
         {
           "episode_id": "20261211_12_시화호_조력발전소",
@@ -2021,7 +2021,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 1055
+          "yt_views": 1068
         },
         {
           "episode_id": "20261207_10_카중굴라_대교",
@@ -2308,7 +2308,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "tTsnZShIugs",
-          "yt_views": 1429
+          "yt_views": 1430
         },
         {
           "episode_id": "20261205_08_남극_장보고_과학기지",
@@ -2580,7 +2580,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "ZlWMRxPOfJ0",
-          "yt_views": 9050
+          "yt_views": 9051
         },
         {
           "episode_id": "20261203_06_UAE_바라카_원전",
@@ -2677,7 +2677,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 11918
+          "views": 13890
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -2695,7 +2695,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2430
+          "views": 2431
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -2704,7 +2704,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1055
+          "views": 1068
         },
         {
           "video_id": "tTsnZShIugs",
@@ -2713,7 +2713,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1429
+          "views": 1430
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -2767,7 +2767,7 @@
           "published_at": "2026-12-06 06:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9050
+          "views": 9051
         },
         {
           "video_id": "oeftvx6F4Lc",
@@ -2794,7 +2794,7 @@
           "published_at": "2026-11-27 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2527
+          "views": 2528
         },
         {
           "video_id": "QyjTytiyR1s",
@@ -2821,7 +2821,7 @@
           "published_at": "2026-11-23 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 42239
+          "views": 42240
         },
         {
           "video_id": "huiLxmutpnM",
@@ -2848,7 +2848,7 @@
           "published_at": "2026-11-18 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2535
+          "views": 2537
         },
         {
           "video_id": "bkqg9njTC4s",
@@ -2857,7 +2857,7 @@
           "published_at": "2026-11-16 20:39",
           "is_short": true,
           "track": "shorts",
-          "views": 2485
+          "views": 2486
         }
       ],
       "capcut_queue": []
@@ -2985,7 +2985,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "G9JPGhpTyx4",
-          "yt_views": 1453
+          "yt_views": 1486
         },
         {
           "schema_version": "1.0",
@@ -3330,7 +3330,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 10151
+          "yt_views": 10206
         },
         {
           "schema_version": "1.0",
@@ -3446,7 +3446,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
           "yt_video_id": "DB1JZA4epU4",
-          "yt_views": 1365
+          "yt_views": 1366
         },
         {
           "schema_version": "1.0",
@@ -3561,7 +3561,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 7682
+          "yt_views": 7805
         },
         {
           "schema_version": "1.0",
@@ -4141,7 +4141,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1453
+          "views": 1486
         },
         {
           "video_id": "YK9yYRLwBYE",
@@ -4159,7 +4159,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1365
+          "views": 1366
         },
         {
           "video_id": "i5lIjzJ7ngc",
@@ -4168,7 +4168,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 10151
+          "views": 10206
         },
         {
           "video_id": "2XuMathNBb4",
@@ -4177,7 +4177,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7682
+          "views": 7805
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -4420,7 +4420,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "5sQ7S15IRfY",
-          "yt_views": 82
+          "yt_views": 83
         },
         {
           "episode_id": "EP09_Hoover_Dam_Cooling",
@@ -5278,7 +5278,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 82
+          "views": 83
         },
         {
           "video_id": "8kjOqqFpPAM",
@@ -7802,7 +7802,7 @@
           "schedule_note": "[2026-12-17(목)]",
           "published_at": "2026-12-17 20:30",
           "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 2015
+          "yt_views": 2194
         },
         {
           "episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
@@ -8611,7 +8611,7 @@
           "published_at": "2026-12-17 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2015
+          "views": 2194
         },
         {
           "video_id": "J30p6M9NE3A",
@@ -9019,7 +9019,7 @@
           ],
           "published_at": "2026-12-18 08:00",
           "yt_video_id": "6SchU1Wb9fQ",
-          "yt_views": 383
+          "yt_views": 445
         },
         {
           "episode_id": "SF01(L)_SR71_CIA_Soviet_Titanium_261215",
@@ -10214,7 +10214,7 @@
           "published_at": "2026-12-18 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 383
+          "views": 445
         },
         {
           "video_id": "Gc1QjpQktkE",
@@ -11175,9 +11175,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2026-12-18 15:07:45 KST",
+  "ct_synced_at": "2026-12-18 16:08:09 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 13:07",
+    "updated_at": "2026-12-18 14:08",
     "scanned_at": "2026-12-17T20:13:45.381Z",
     "total_missing": 1,
     "channels": [
@@ -11625,7 +11625,7 @@
           {
             "yt": {
               "id": "coOvbS8IVXw",
-              "title": "KF-21 초비상(?), 유럽 “티타늄 못준다” 오히려 韓, 딱 5개월 6호기 끝낸 충격이유100년 독점깬 꿈의 물질 개발에 中 경악 #KF21 #해외반응 #리얼리즘",
+              "title": "KF-21 전투기 초비상(?), 유럽 “티타늄 못준다” 하자 KAI 단 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 中 경악",
               "thumb": "https://i.ytimg.com/vi/coOvbS8IVXw/maxresdefault.jpg",
               "date": "12/9",
               "date_ymd": "2026-12-09",
