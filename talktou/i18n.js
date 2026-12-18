@@ -397,7 +397,7 @@
     if (loadingPromises.has(lang)) return loadingPromises.get(lang);
     const p = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = `./locales/${encodeURIComponent(lang)}.js?v=20261217a`;
+      s.src = `./locales/${encodeURIComponent(lang)}.js?v=20261218a`;
       s.async = true;
       s.onload = () => resolve();
       s.onerror = () => {
@@ -557,6 +557,20 @@
   function mountSwitcher() {
     if (document.querySelector(".oc-lang-wrap")) return;
     const switcher = buildSwitcher();
+
+    const navRight = document.querySelector(".nav-right");
+    if (navRight) {
+      const themeBar = navRight.querySelector(".theme-bar");
+      const menuBtn = navRight.querySelector(".nav-menu-btn");
+      if (themeBar) {
+        themeBar.insertAdjacentElement("afterend", switcher);
+      } else if (menuBtn) {
+        navRight.insertBefore(switcher, menuBtn);
+      } else {
+        navRight.appendChild(switcher);
+      }
+      return;
+    }
 
     const navInner = document.querySelector(".nav-inner");
     if (navInner) {
