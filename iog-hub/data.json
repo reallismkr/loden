@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 03:14 KST",
+  "updated_at": "2026-12-19 03:39 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5877,6 +5877,145 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP155_G_전기장판멀티탭화재_261219",
+          "episode_title": "현직 소방관 경고 · 전기장판 멀티탭 화재 (5장 브릿지)",
+          "updated_at": "2026-12-19",
+          "schedule_note": "12/19(토) 08:00 KST 정보성 브릿지 캐러셀 · 4:5 5장 · 쿠팡 '생활꿀팁 필수템' 하이라이트 링크 3종 (https://tolog.kr/loden/winter-fire/)",
+          "music_picks": [
+            {
+              "title": "Øneheart & reidenshi - Snowfall (Slowed)",
+              "note": "겨울 밤 안전·경고성 정보 캐러셀 저장률 높은 차분한 앰비언트"
+            },
+            {
+              "title": "Nujabes - Aruarian Dance (Instrumental)",
+              "note": "정보 전달에 집중되면서도 5장까지 스와이프 리듬감을 살려주는 비트"
+            },
+            {
+              "title": "Epidemic Sound - Newsroom Pulse",
+              "note": "현직 소방관 경고 권위·신뢰감을 끌어올리는 미니멀 펄스 트랙"
+            },
+            {
+              "title": "Lofi Girl - Warm Fireplace",
+              "note": "과도한 불안감 대신 실용 생활 꿀팁으로 중화해 주는 겨울 로파이"
+            },
+            {
+              "title": "FKJ - Ylang Ylang (Instrumental)",
+              "note": "35~54세 가장·부부 피드에서 세련되게 저장을 유도하는 잔잔한 피아노"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Feed",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (2026-12-16 신양식 · 첫 줄 후킹 · 20~25자 줄바꿈 · 해시태그 0개 · 무스포)",
+                  "text": "집에 전기장판이랑 히터,\n멀티탭에 같이 꽂아두셨다면\n오늘 밤 당장 뽑으셔야 해요.\n\n현직 소방관들이 겨울 주택 화재\n1위로 꼽는 게 전열기기 문어발이랑\n2년 넘은 먼지 낀 멀티탭이거든요.\n\n10초 진단표랑 벽 콘센트 없을 때 쓰는\n4,000W 자동 차단 안전 필수템 3종까지\n한 번에 정리해 뒀어요 🛡️\n\n궁금하시면 댓글에 '나도' 남겨주세요!"
+                },
+                {
+                  "label": "인스타그램 고정 댓글 (유머 1줄 + CTA)",
+                  "text": "오늘 밤 침대 옆 멀티탭 뒤집어보고 2019년 적혀있으면 바로 당근도 하지 말고 버리세요 😂\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
+                },
+                {
+                  "label": "InstantDM 4줄 무스포 문구 (All comments)",
+                  "text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 겨울 전기장판·멀티탭 화재 10초 진단표 + 안전 필수템 3종\n🔗 https://tolog.kr/loden/winter-fire/"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 딱 5개)",
+                  "text": "현직 소방관이 당장 뽑으라 경고한 전기장판 멀티탭 화재 10초 진단표 🛡️\n벽 콘센트 없을 때 쓰는 4,000W 자동 차단 안전 필수템 3종까지 정리!\n\n#전기장판화재 #멀티탭수명 #겨울화재예방 #생활꿀팁 #자취필수템"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "오늘 밤 침대 옆 멀티탭 뒷면 제조일자 꼭 확인해 보세요! 🔥"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문",
+                  "text": "집에 전기장판이랑 히터, 일반 멀티탭에 같이 꽂아두셨다면 오늘 밤 당장 뽑으셔야 합니다.\n\n현직 소방관들이 겨울 주택 화재 1위로 꼽는 전열기기 문어발과 2년 넘은 먼지 낀 멀티탭! 우리 집 10초 화재 진단표와 4,000W 과부하 자동 차단 안전 필수템 3종을 한 번에 정리했습니다.\n\n상세 진단표와 안전 필수템 링크는 첫 번째 댓글에 남겨두었습니다!"
+                },
+                {
+                  "label": "페이스북 첫 번째 댓글 (링크)",
+                  "text": "🔥 전기장판·멀티탭 화재 10초 진단표 + 안전 필수템 3종 보기\n👉 https://tolog.kr/loden/winter-fire/"
+                }
+              ]
+            },
+            {
+              "id": "naver_clip",
+              "name": "네이버 클립",
+              "items": [
+                {
+                  "label": "네이버 클립 본문",
+                  "text": "현직 소방관이 당장 뽑으라 경고한 전기장판 멀티탭 화재 예방법 🛡️ 멀티탭 수명 2년 체크법과 4,000W 자동 차단 안전 필수템 3종!\n#전기장판화재 #멀티탭수명 #겨울화재예방 #생활꿀팁 #안전멀티탭"
+                }
+              ]
+            },
+            {
+              "id": "youtube",
+              "name": "YouTube",
+              "items": [
+                {
+                  "label": "유튜브 커뮤니티 본문",
+                  "text": "전기장판 멀티탭에 꽂으면 집 통째로 탑니다 🔥 현직 소방관 경고 10초 화재 진단표와 4,000W 자동 차단 안전 필수템 3종!\n바로 확인하기 👉 https://tolog.kr/loden/winter-fire/"
+                }
+              ]
+            }
+          ],
+          "dm_automation": {
+            "platform": "instantdm",
+            "trigger": "All comments",
+            "link": "https://tolog.kr/loden/winter-fire/",
+            "note": "EP155 겨울 전기장판·멀티탭 화재 10초 진단표 + 안전 필수템 3종"
+          },
+          "videos": [
+            {
+              "name": "EP155_G_전기장판멀티탭화재_261219_01.jpg",
+              "directUrl": "./media/05_loden_EP155_G_전기장판멀티탭화재_261219_01_25a89869.jpg",
+              "filename": "EP155_G_전기장판멀티탭화재_261219_01.jpg",
+              "sizeMB": 0.34,
+              "sha256_8": "25a89869"
+            },
+            {
+              "name": "EP155_G_전기장판멀티탭화재_261219_02.jpg",
+              "directUrl": "./media/05_loden_EP155_G_전기장판멀티탭화재_261219_02_4b008dc0.jpg",
+              "filename": "EP155_G_전기장판멀티탭화재_261219_02.jpg",
+              "sizeMB": 0.38,
+              "sha256_8": "4b008dc0"
+            },
+            {
+              "name": "EP155_G_전기장판멀티탭화재_261219_03.jpg",
+              "directUrl": "./media/05_loden_EP155_G_전기장판멀티탭화재_261219_03_14ba29d0.jpg",
+              "filename": "EP155_G_전기장판멀티탭화재_261219_03.jpg",
+              "sizeMB": 0.33,
+              "sha256_8": "14ba29d0"
+            },
+            {
+              "name": "EP155_G_전기장판멀티탭화재_261219_04.jpg",
+              "directUrl": "./media/05_loden_EP155_G_전기장판멀티탭화재_261219_04_0f3ea803.jpg",
+              "filename": "EP155_G_전기장판멀티탭화재_261219_04.jpg",
+              "sizeMB": 0.18,
+              "sha256_8": "0f3ea803"
+            },
+            {
+              "name": "EP155_G_전기장판멀티탭화재_261219_05.jpg",
+              "directUrl": "./media/05_loden_EP155_G_전기장판멀티탭화재_261219_05_cc43f3f1.jpg",
+              "filename": "EP155_G_전기장판멀티탭화재_261219_05.jpg",
+              "sizeMB": 0.21,
+              "sha256_8": "cc43f3f1"
+            }
+          ]
+        },
+        {
           "episode_id": "EP154_G_오타니수면베개_261219",
           "episode_title": "(149번) 오타니 수면 높이조절 통세탁 베개",
           "updated_at": "2026-12-18",
@@ -7659,117 +7798,6 @@
               "filename": "EP137_G_오후3시피로활성비타민B_261215_05.jpg",
               "directUrl": "./media/05_loden_EP137_G_오후3시피로활성비타민B_261215_05.jpg",
               "sizeMB": 0.38
-            }
-          ],
-          "publish_status": "published"
-        },
-        {
-          "episode_id": "EP140_G_휴대용순간온열정수기_261215",
-          "episode_title": "휴대용 3초 순간 온열정수기",
-          "updated_at": "2026-12-15",
-          "schedule_note": "[2027-01-03(일)] 9:16 밤 21:30 남녀공용·가족 고단가 주력템 · 직행 링크: https://tolog.kr/loden/140/ · 자동 DM: InstantDM (All comments + 스토리 동시 발행)",
-          "music_picks": [
-            {
-              "title": "Khruangbin - Time (You and I) (Instrumental)",
-              "note": "해외여행·호텔·캠핑 라이프스타일 릴스에 고급스럽고 여유로운 무드를 더하는 그루브 (인스타 앱 Mix 12~15%)"
-            },
-            {
-              "title": "Men I Trust - Show Me How (Instrumental)",
-              "note": "아침 따뜻한 커피·야식 컵라면 장면에 감성적으로 어우러지는 소프트 팝"
-            },
-            {
-              "title": "Toro y Moi - Freelance (Instrumental)",
-              "note": "3초 순간 가열·생수병 장착 디테일에 세련된 테크 감성을 더하는 비트"
-            },
-            {
-              "title": "Masego - Navajo (Instrumental)",
-              "note": "출장·여행 필수템 소개 릴스에서 클릭·저장 전환이 잘 나오는 칠한 힙합 그루브"
-            },
-            {
-              "title": "Franc Moody - Dream in Colour (Instrumental)",
-              "note": "캐리어 수납·와이프 극찬 엔딩까지 밝고 경쾌하게 끌어주는 펑키 비트"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (무스포 · 해시태그 0개)",
-                  "text": "💬 댓글에 \"나도\" 남겨주시면 최저가 정보 바로 보내드려요!\n\n해외여행이나 출장 갈 때마다 호텔 커피포트는 찝찝해서 쓰기가 영 꺼려지더라고요.\n\n승무원 지인이 추천해 준 이건 생수병만 꽂고 버튼 누르면 3초 만에 90도 넘는 뜨거운 물이 바로 나오는데, 아침엔 따뜻한 커피 한 잔에 밤엔 컵라면까지 깔끔하게 해결되는 거 있죠? ✨\n\n한 손에 들어오는 미니 사이즈라 캐리어에 쏙 들어가서 와이프도 진짜 잘 샀다고 극찬해요. 궁금하시면 댓글에 \"나도\" 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "이제 해외 호텔 가서 커피포트 안쪽 들여다보며 의심할 일은 끝났네요… 😂✈️\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "호텔 커피포트 찝찝해서 챙겼더니 ✈️ 생수병 꽂고 3초 만에 90도 끓는 물이 나와요! 아침 커피부터 야식 신라면 컵라면까지 끝판왕 ✨\n최저가 정보는 프로필 링크 140번 🙌\n\n#여행필수템 #해외여행준비물 #휴대용온수기 #출장필수템 #캠핑용품"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "휴대용 3초 순간 온열정수기 최저가 정보는 프로필 링크 '140번'에서 바로 확인해 주세요 🙌"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문",
-                  "text": "해외여행·출장 갈 때 호텔 커피포트 쓰기 찝찝하셨죠? ✈️✨\n\n생수병만 그대로 꽂아 버튼 한 번 누르면 단 3초 만에 90도 넘는 끓는 물이 바로 나오는 초소형 휴대용 순간 온열정수기입니다. 아침 모닝커피부터 밤에 컵라면·분유까지 위생 걱정 없이 깔끔하게 해결되고, 캐리어 한쪽에 쏙 들어가는 사이즈라 여행 필수템으로 강력 추천해요!\n\n👇 최저가 링크는 첫 번째 댓글에서 바로 확인하세요!\n\n*쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "페이스북 첫 번째 댓글 (링크)",
-                  "text": "✨ 휴대용 3초 순간 온열정수기 (140번)\n🔗 https://tolog.kr/loden/140/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "호텔 커피포트 찝찝함 종결! 생수병 꽂고 3초 만에 90도 끓는 물 나오는 초소형 휴대용 순간 온열정수기 ✈️\n#여행필수템 #해외여행꿀템 #휴대용온수기 #순간온수기 #캠핑꿀템"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube",
-              "items": [
-                {
-                  "label": "유튜브 쇼츠/커뮤니티 본문",
-                  "text": "호텔 커피포트 찝찝해서 챙겼더니 생수병 꽂고 3초 만에 90도 끓는 물이 나와요 ✈️ (해외여행·출장·캠핑 필수템)\n✨ 최저가 정보: https://tolog.kr/loden/140/"
-                }
-              ]
-            }
-          ],
-          "dm_automation": {
-            "platform": "instantdm",
-            "product_number": 140,
-            "product_name": "휴대용 3초 순간 온열정수기",
-            "tolog_url": "https://tolog.kr/loden/140/"
-          },
-          "drive_folder_url": "https://drive.google.com/drive/folders/1J9Dzlk8elKZZk2juya7GYYUaam9l4GpR",
-          "folder_url": "https://drive.google.com/drive/folders/1J9Dzlk8elKZZk2juya7GYYUaam9l4GpR",
-          "videos": [
-            {
-              "name": "EP140_G_휴대용순간온열정수기_261215.mp4 (9:16 릴스 완성본)",
-              "filename": "EP140_G_휴대용순간온열정수기_261215.mp4",
-              "sizeMB": 35.65,
-              "viewUrl": "https://drive.google.com/file/d/14RCNyanB_BnILdoeeK15H1rfMSJ_62MA/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=14RCNyanB_BnILdoeeK15H1rfMSJ_62MA&export=download&confirm=t",
-              "directUrl": "./media/05_loden_EP140_G_휴대용순간온열정수기_261215.mp4"
             }
           ],
           "publish_status": "published"
