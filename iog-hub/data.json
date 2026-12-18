@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 19:10 (파타야)",
+  "updated_at": "2026-12-18 19:32 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -195,7 +195,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
           "yt_views": 0,
@@ -263,7 +263,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 15112,
+          "yt_views": 15159,
           "yt_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
         },
         {
@@ -386,7 +386,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 7567,
+          "yt_views": 7721,
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
         },
         {
@@ -509,7 +509,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 6958,
+          "yt_views": 6990,
           "yt_title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ"
         },
         {
@@ -817,7 +817,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 173780,
+          "yt_views": 173808,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -905,7 +905,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 66997,
+          "yt_views": 67066,
           "yt_title": "美만 만든다던 괴물 전자전기, 한국이 직접 개발하자 전세계가 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1003,7 +1003,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 364148,
+          "yt_views": 364176,
           "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유"
         },
         {
@@ -1097,7 +1097,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 26233,
+          "yt_views": 26242,
           "yt_title": "KF-21 전투기 초비상(?), 유럽 “티타늄 못준다” 하자 KAI 단 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 中 경악"
         },
         {
@@ -1311,7 +1311,7 @@
         {
           "video_id": "dVtN-63z7jE",
           "title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초",
-          "status": "scheduled",
+          "status": "published",
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
@@ -1324,7 +1324,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7567
+          "views": 7721
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1333,7 +1333,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 6958
+          "views": 6990
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1360,7 +1360,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 15112
+          "views": 15159
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1369,7 +1369,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 173780
+          "views": 173808
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1378,7 +1378,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 66997
+          "views": 67066
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1387,7 +1387,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 26233
+          "views": 26242
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1396,7 +1396,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 364148
+          "views": 364176
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1468,7 +1468,7 @@
           "published_at": "2026-11-29 00:25",
           "is_short": true,
           "track": "shorts",
-          "views": 60621
+          "views": 60646
         },
         {
           "video_id": "UI5QjoLZbOQ",
@@ -1522,7 +1522,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": false,
           "track": "longform",
-          "views": 74796
+          "views": 74801
         },
         {
           "video_id": "-40e_1CtaNs",
@@ -1949,7 +1949,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 26858,
+          "yt_views": 27420,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2049,7 +2049,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 1025,
+          "yt_views": 1115,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -2629,7 +2629,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 18:00",
           "yt_video_id": "u6uqCbYLwDQ",
-          "yt_views": 2767,
+          "yt_views": 2775,
           "yt_title": "1년 중 65일만 공사 가능한 영하 40도 남극에 기지 세운 한국"
         },
         {
@@ -2908,7 +2908,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1025
+          "views": 1115
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -2917,7 +2917,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 26858
+          "views": 27420
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -2962,7 +2962,7 @@
           "published_at": "2026-12-12 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2767
+          "views": 2775
         },
         {
           "video_id": "SfzyTHsRYzY",
@@ -3216,7 +3216,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:42",
           "yt_video_id": "jgqtWUA8opQ",
-          "yt_views": 887,
+          "yt_views": 955,
           "yt_title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造"
         },
         {
@@ -3332,7 +3332,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "G9JPGhpTyx4",
-          "yt_views": 1522,
+          "yt_views": 1524,
           "yt_title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか"
         },
         {
@@ -3913,7 +3913,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 8175,
+          "yt_views": 8195,
           "yt_title": "釘ゼロで、2本の木を何百年も外れなくする日本の最強木組み「金輪継ぎ」"
         },
         {
@@ -4499,7 +4499,7 @@
           "published_at": "2026-12-18 18:42",
           "is_short": true,
           "track": "shorts",
-          "views": 887
+          "views": 955
         },
         {
           "video_id": "G9JPGhpTyx4",
@@ -4508,7 +4508,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1522
+          "views": 1524
         },
         {
           "video_id": "YK9yYRLwBYE",
@@ -4544,7 +4544,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8175
+          "views": 8195
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -6015,7 +6015,7 @@
             }
           ],
           "published_at": "2026-12-18 21:30",
-          "publish_status": "scheduled"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP151_G_이마트33주년반값대란_261218",
@@ -8717,7 +8717,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 20:30",
           "yt_video_id": "wy30_NTMHSE",
-          "yt_views": 71,
+          "yt_views": 72,
           "yt_title": "세게 한 대 찰싹 때려줘야 입을 여는 특수부대 괴물 총 #MP5 #기관단총"
         },
         {
@@ -9092,7 +9092,7 @@
           "published_at": "2026-12-11 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 71
+          "views": 72
         },
         {
           "video_id": "RxV8W4FGMUE",
@@ -9433,7 +9433,7 @@
           ],
           "published_at": "2026-12-18 08:00",
           "yt_video_id": "6SchU1Wb9fQ",
-          "yt_views": 796,
+          "yt_views": 838,
           "yt_title": "Why the U.S. SR-71 Blackbird's Missile Evasion Manual Was Just 1 Step #shorts"
         },
         {
@@ -9515,7 +9515,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1617,
+          "yt_views": 1650,
           "yt_title": "How the CIA Secretly Bought Soviet Titanium to Build the U.S. SR-71 #shorts"
         },
         {
@@ -9738,7 +9738,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 21:00",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1282,
+          "yt_views": 1285,
           "yt_title": "Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land"
         },
         {
@@ -10650,7 +10650,7 @@
           "published_at": "2026-12-18 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 796
+          "views": 838
         },
         {
           "video_id": "Gc1QjpQktkE",
@@ -10659,7 +10659,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1617
+          "views": 1650
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -10677,7 +10677,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1282
+          "views": 1285
         },
         {
           "video_id": "OtTm_MYvHTw",
@@ -12007,9 +12007,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-18 21:10:18 KST",
+  "ct_synced_at": "2026-12-18 21:31:23 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 19:10",
+    "updated_at": "2026-12-18 19:32",
     "scanned_at": "2026-12-18T10:45:50.108Z",
     "total_missing": 1,
     "channels": [
@@ -12039,19 +12039,19 @@
           "local_mp4_matched": false
         },
         "youtube_lf": {
-          "id": "x44hlWELUfQ",
-          "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-          "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
-          "date": "12/15",
-          "date_ymd": "2026-12-15",
-          "days_ago": 3,
-          "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
+          "id": "dVtN-63z7jE",
+          "title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초",
+          "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
+          "date": "12/18",
+          "date_ymd": "2026-12-18",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=dVtN-63z7jE",
           "is_scheduled": false,
           "is_long": true,
-          "duration_sec": 995,
-          "hub_episode_id": "LF04_K9_탄도수정신관_슈퍼포탄",
-          "hub_episode_title": "LF04 (롱폼) — “K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-          "video_filename": "LF04_K9_탄도수정신관_슈퍼포탄.mp4",
+          "duration_sec": 1054,
+          "hub_episode_id": "LF05_KF21_장거리공대공미사일",
+          "hub_episode_title": "LF05 (롱폼) — “한 발 40억, 안 팔아” 유럽 6개국 배짱에 1조 9천억 쏟아부어 KF-21 국산 미사일 만들자 中·유럽 경악한 진짜 이유",
+          "video_filename": "LF05_KF21_장거리공대공미사일.mp4",
           "local_mp4_matched": false
         },
         "episodes": [
@@ -12107,6 +12107,63 @@
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "화력 줄었다고 비웃더니 뚜껑 열자 미국 해군까지 기겁한 韓 정조대왕함 실체ㄷㄷ 반값에 3년 10개월 만에 뽑아낸 K-조선 클...",
+                "scanned_date": "12/18"
+              }
+            ],
+            "missing_count": 0
+          },
+          {
+            "yt": {
+              "id": "dVtN-63z7jE",
+              "title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초",
+              "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
+              "date": "12/18",
+              "date_ymd": "2026-12-18",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=dVtN-63z7jE",
+              "is_scheduled": false,
+              "is_long": true,
+              "duration_sec": 1054,
+              "hub_episode_id": "LF05_KF21_장거리공대공미사일",
+              "hub_episode_title": "LF05 (롱폼) — “한 발 40억, 안 팔아” 유럽 6개국 배짱에 1조 9천억 쏟아부어 KF-21 국산 미사일 만들자 中·유럽 경악한 진짜 이유",
+              "video_filename": "LF05_KF21_장거리공대공미사일.mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공 미사일의 진짜 비밀, 풀버전으로 공개합니다.",
+                "scanned_date": "12/18"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공 미사일의 진짜 비밀, 풀버전으로 공개합니다.",
+                "scanned_date": "12/18"
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720307918792609032",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 ...",
                 "scanned_date": "12/18"
               }
             ],
@@ -12510,69 +12567,10 @@
               }
             ],
             "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "ti3-nGVCwRk",
-              "title": "“오직 美 그리고 韓” 마하 6 괴물엔진에 中 초비상사태!! 28조 핵잠까지 터지자 생방송 방송중단위기 EU 의원 “한국의 모든것을 우리는 보고 배워야한다”",
-              "thumb": "https://i.ytimg.com/vi/ti3-nGVCwRk/maxresdefault.jpg",
-              "date": "12/7",
-              "date_ymd": "2026-12-07",
-              "days_ago": 11,
-              "url": "https://www.youtube.com/watch?v=ti3-nGVCwRk",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 2667,
-              "hub_episode_id": "",
-              "hub_episode_title": "",
-              "video_filename": "",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/videos",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주포 #SH15 #K방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
           }
         ],
         "scheduled_sf": [],
-        "scheduled_lf": [
-          "12/18"
-        ],
+        "scheduled_lf": [],
         "platforms": [
           {
             "id": "instagram",
