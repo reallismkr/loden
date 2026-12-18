@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 14:14 (파타야)",
+  "updated_at": "2026-12-18 14:15 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -11177,9 +11177,9 @@
   ],
   "ct_synced_at": "2026-12-18 16:13:57 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 14:14",
-    "scanned_at": "2026-12-18T07:14:46.416Z",
-    "total_missing": 1,
+    "updated_at": "2026-12-18 14:15",
+    "scanned_at": "2026-12-18T07:15:23.000Z",
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -11385,14 +11385,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "missing",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 #국산미사일 #한국방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/18"
+                "scanned_title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
+                "scanned_date": "12/18 20:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -11730,7 +11730,7 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 #국산미사일 #한국방산 #밀리터리 #리얼리즘",
+                "scanned_title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
                 "scanned_date": "12/18"
               }
             ],
@@ -11779,10 +11779,10 @@
             "scanned_ok": true,
             "scanned_title": "화력 줄었다고 비웃더니 뚜껑 열자 미국 해군까지 기겁한 韓 정조대왕함 실체ㄷㄷ 반값에 3년 10개월 만에 뽑아낸 K-조선 클래스🔥 #정조대왕함 #이지스함 #K방산 #밀리터리 #리얼리즘",
             "scanned_date": "12/18 17:00",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
