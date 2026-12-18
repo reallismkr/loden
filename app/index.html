@@ -264,6 +264,71 @@
     .cal-mini-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; width: 100%; text-align: center; font-size: 10px; color: var(--oc-muted); }
     .cal-today { background: var(--accent); color: #fff; border-radius: 50%; font-weight: 800; }
 
+    /* Audio & Editing Studio Demo Player (Chapter 5) */
+    .aud-seg {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px;
+      margin-bottom: 10px; padding: 4px; border-radius: 12px;
+      background: var(--oc-surface); border: 1px solid var(--oc-border);
+    }
+    .aud-seg-btn {
+      border: 1px solid transparent; border-radius: 9px; padding: 7px 6px;
+      background: transparent; color: var(--oc-muted); font-size: 12px; font-weight: 800;
+      cursor: pointer; font-family: inherit; transition: all 0.15s ease; white-space: nowrap;
+    }
+    .aud-seg-btn:hover { color: var(--oc-text); }
+    .aud-seg-btn.active {
+      background: var(--accent); color: #fff; border-color: transparent;
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+    .aud-ctrl { display: flex; align-items: center; gap: 11px; }
+    .aud-play-btn {
+      width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0; border: none;
+      background: var(--accent); color: #fff; font-size: 13px; font-weight: 900;
+      display: grid; place-items: center; cursor: pointer;
+      box-shadow: 0 6px 16px var(--accent-glow); transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+    .aud-play-btn:hover { transform: scale(1.05); opacity: 0.94; }
+    .aud-track { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+    .aud-meta-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-size: 11.5px; font-weight: 750;
+    }
+    .aud-bars {
+      display: inline-flex; align-items: flex-end; gap: 2.5px; height: 14px;
+    }
+    .aud-bars i {
+      display: block; width: 3px; height: 4px; border-radius: 999px;
+      background: var(--accent-2); opacity: 0.55; transition: height 0.18s ease, opacity 0.18s ease;
+    }
+    .aud-bars.playing i { opacity: 1; animation: audEq 0.72s infinite ease-in-out alternate; }
+    .aud-bars.playing i:nth-child(2) { animation-delay: 0.14s; }
+    .aud-bars.playing i:nth-child(3) { animation-delay: 0.28s; }
+    .aud-bars.playing i:nth-child(4) { animation-delay: 0.42s; }
+    .aud-bars.playing i:nth-child(5) { animation-delay: 0.20s; }
+    @keyframes audEq { 0% { height: 4px; } 100% { height: 14px; } }
+    .aud-time { font-variant-numeric: tabular-nums; color: var(--oc-muted); font-size: 11px; font-weight: 700; }
+    .aud-seek {
+      width: 100%; height: 6px; border-radius: 999px; appearance: none; -webkit-appearance: none;
+      background: rgba(127, 127, 127, 0.24); outline: none; cursor: pointer;
+    }
+    .aud-seek::-webkit-slider-thumb {
+      -webkit-appearance: none; width: 13px; height: 13px; border-radius: 50%;
+      background: var(--accent-2); border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.32);
+    }
+    .aud-seek::-moz-range-thumb {
+      width: 13px; height: 13px; border-radius: 50%;
+      background: var(--accent-2); border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.32);
+    }
+    .aud-hint {
+      margin-top: 8px; font-size: 11px; color: var(--oc-muted); line-height: 1.45;
+    }
+    .aud-pipe {
+      margin-top: 10px; padding: 8px 11px; border-radius: 11px;
+      background: var(--accent-soft); border: 1px solid var(--oc-border);
+      font-size: 11.2px; font-weight: 750; color: var(--accent-2); text-align: center;
+      line-height: 1.45; word-break: keep-all;
+    }
+
     .features-more { text-align: center; margin-top: 28px; }
     .features-more a {
       display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 750;
@@ -445,9 +510,10 @@
       .sec-strip { grid-template-columns: 1fr; padding: 14px; }
       .ss-steps, .ss-actions { grid-template-columns: 1fr; }
       .ba-hint { font-size: 9.5px; padding: 2px 8px; }
+      .aud-seg-btn { font-size: 11px; padding: 6px 4px; white-space: normal; line-height: 1.25; }
     }
   </style>
-  <script src="./i18n.js?v=4.5.1"></script>
+  <script src="./i18n.js?v=4.5.2"></script>
 </head>
 <body>
   <!-- 1. Ultra-Slim 1-Line Header -->
@@ -551,14 +617,15 @@
             <span class="plan-num">₩14,900</span>
             <span class="plan-unit">/ 30일 패스</span>
           </div>
-          <p class="plan-summary">AI 자막·워터마크 제거 30분(영구 이월), 무손실 누끼·URL 일괄·컷분할 무제한, 친구 1+1 Lite 선물권까지.</p>
+          <p class="plan-summary">AI 자막·워터마크 제거 30분(영구 이월), AI 보컬·MR 분리·빈틈 0ms AI 자막(SRT)(시간 차감 0초), 무음 자동 컷편집·URL 일괄·누끼 무제한, 친구 1+1 Lite 선물권까지.</p>
           <a href="./login.html" class="btn btn-primary plan-btn">PRO 시작하기 →</a>
           <details class="plan-details">
             <summary><span>혜택 자세히 보기</span><span class="plus" aria-hidden="true">+</span></summary>
             <ul class="plan-ul">
               <li><strong>Free 전체 기능 무제한</strong> 포함</li>
               <li><strong>AI 자막·워터마크 제거 30분</strong> (1,800초 · 미사용 시 영구 이월)</li>
-              <li><strong>URL 일괄 저장 · 4K/8K 초고화질 · 무손실 AI 누끼</strong> 무제한</li>
+              <li><strong>AI 보컬·MR 분리 · 빈틈 0ms AI 자막(SRT)</strong> (AI 시간 차감 0초 · 월 60회 / 150회)</li>
+              <li><strong>무음 자동 컷편집 · URL 일괄 저장 · 4K/8K · 무손실 AI 누끼</strong> 무제한</li>
               <li><strong>자동 컷분할 · AI 대본 · 프리미엄 위젯 4종 &amp; 다중 알람</strong> 무제한</li>
               <li><strong>친구 1+1 Lite 30일 선물권</strong> 자동 발급</li>
             </ul>
@@ -596,11 +663,11 @@
   </div>
 
   <main class="container">
-    <!-- 3. Features: 4 Visual Chapters -->
+    <!-- 3. Features: 5 Visual Chapters -->
     <section id="features" class="sec">
       <div class="sec-head">
         <span class="sec-eyebrow">ALL-IN-ONE STUDIO</span>
-        <h2 class="sec-title">복잡한 확장 6개 대신, 딱 4가지 핵심 워크플로우</h2>
+        <h2 class="sec-title">복잡한 확장 6개 대신, 5가지 핵심 워크플로우</h2>
         <p class="sec-sub">저장부터 AI 편집·캡처·위젯까지 단 190KB 하나로 끊김 없이 이어집니다.</p>
       </div>
 
@@ -742,6 +809,51 @@
             </div>
           </div>
         </article>
+
+        <!-- Chapter 5: Audio & Editing Studio (10s Real-Time Sync Demo) -->
+        <article class="chapter">
+          <div class="ch-visual">
+            <div class="vis-box" id="ch5AudioDemo"
+                 data-audio-ready="0"
+                 data-src-orig="./assets/demo_audio_orig.mp3"
+                 data-src-mr="./assets/demo_audio_mr.mp3"
+                 data-src-vocals="./assets/demo_audio_vocals.mp3">
+              <div class="vis-top">
+                <span>🎧 10초 실시간 싱크 청취 데모</span>
+                <span class="vis-badge" id="ch5StemBadge">원곡</span>
+              </div>
+              <div class="aud-seg" role="group" aria-label="오디오 트랙 전환">
+                <button type="button" class="aud-seg-btn active" data-aud-stem="orig" aria-pressed="true">원곡</button>
+                <button type="button" class="aud-seg-btn" data-aud-stem="mr" aria-pressed="false">MR (반주)</button>
+                <button type="button" class="aud-seg-btn" data-aud-stem="vocals" aria-pressed="false">보컬</button>
+              </div>
+              <div class="vis-card" style="margin-bottom:0;">
+                <div class="aud-ctrl">
+                  <button type="button" id="ch5PlayBtn" class="aud-play-btn" aria-label="샘플 재생">▶</button>
+                  <div class="aud-track">
+                    <div class="aud-meta-row">
+                      <span class="aud-bars" id="ch5Bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                      <span class="aud-time" id="ch5Time" data-i18n-skip="1">0:00 / 0:10</span>
+                    </div>
+                    <input type="range" id="ch5Seek" class="aud-seek" min="0" max="10" step="0.05" value="0" aria-label="오디오 재생 위치" />
+                  </div>
+                </div>
+                <div class="aud-hint" id="ch5Hint">재생 중 탭을 눌러 원곡·MR·보컬을 끊김 없이 즉시 비교해 보세요.</div>
+              </div>
+              <div class="aud-pipe">1. 정밀 분리 → 2. 잔향·잡음 정제 → 3. 방송 표준 음압 마감</div>
+            </div>
+          </div>
+          <div class="ch-copy">
+            <span class="ch-num">05 · AUDIO &amp; EDITING STUDIO</span>
+            <h3>AI 보컬·MR 분리 · 빈틈 0ms AI 자막 · 무음 컷편집</h3>
+            <p>스튜디오급 AI 보컬·MR 분리(BGM 제거 MP4 지원)와 빈틈 0ms AI 자막(SRT)은 Creator PRO에 기본 포함되어 AI 시간 차감 0초로 사용할 수 있습니다(월 60회 / 150회 · Free 3분 1회 체험). 무음 자동 컷편집은 자동 상대 음량·3프리셋·기존 SRT 0ms 리타이밍까지 로컬 무제한으로 지원합니다.</p>
+            <div class="ch-chips">
+              <span class="ch-chip">🎤 보컬·MR 분리 (차감 0초 · 월 60회)</span>
+              <span class="ch-chip">📝 빈틈 0ms AI 자막 SRT (차감 0초 · 월 150회)</span>
+              <span class="ch-chip">✂️ 무음 자동 컷편집 (로컬 무제한)</span>
+            </div>
+          </div>
+        </article>
       </div>
 
       <div class="features-more">
@@ -789,7 +901,7 @@
               <span class="dl-pill">Windows 무료</span>
             </div>
             <h3>데스크톱 헬퍼만 추가</h3>
-            <p>이미 확장을 설치했고 4K/8K 초고화질·URL 일괄 저장·60fps 녹화·캡컷 연동을 켜고 싶다면 실행 한 번으로 자동 연결됩니다.</p>
+            <p>이미 확장을 설치했고 4K/8K 초고화질·URL 일괄 저장·60fps 녹화·무음 자동 컷편집을 켜고 싶다면 실행 한 번으로 자동 연결됩니다.</p>
           </div>
           <a href="./downloads/OneClip_Media_Helper_Setup.zip" download class="btn btn-glass dl-btn">⚡ 데스크톱 헬퍼 받기 (.zip)</a>
         </article>
@@ -852,12 +964,17 @@
 
         <details class="faq-item">
           <summary><span>확장 단독 설치와 Windows 데스크톱 헬퍼의 차이는 무엇인가요?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
-          <div class="faq-a">확장 단독만으로도 캡처·스마트 PDF·팝업 차단·위젯·AI 리무버·일반 영상 저장이 작동합니다. 무료 데스크톱 헬퍼를 함께 켜면 <strong>4K/8K 초고화질·8분할 고속 저장·URL 일괄 저장·60fps 녹화·자동 컷분할·캡컷 연동</strong>까지 모두 열립니다.</div>
+          <div class="faq-a">확장 단독만으로도 캡처·스마트 PDF·팝업 차단·위젯·AI 리무버·일반 영상 저장이 작동합니다. 무료 데스크톱 헬퍼를 함께 켜면 <strong>4K/8K 초고화질·8분할 고속 저장·URL 일괄 저장·60fps 녹화·자동 컷분할·무음 자동 컷편집</strong>까지 모두 열립니다.</div>
         </details>
 
         <details class="faq-item">
           <summary><span>평생 무료 범위와 Creator PRO·시간 충전팩의 차이는?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
-          <div class="faq-a">단일 저장(최대 1080p)·캡처·스마트 PDF·60fps 녹화·팝업 차단·기본 위젯은 <strong>평생 무료</strong>입니다. Creator PRO(₩14,900 / 30일 단건 패스)는 URL 일괄·4K/8K·무손실 누끼·컷분할 무제한과 AI 제거 30분(영구 이월)을 제공하며, AI 시간 충전팩(25분 ₩9,900 · 125분 ₩39,000)은 패스 없이 필요할 때만 충전해 평생 보관할 수 있습니다.</div>
+          <div class="faq-a">단일 저장(최대 1080p)·캡처·스마트 PDF·60fps 녹화·팝업 차단·기본 위젯은 <strong>평생 무료</strong>입니다. Creator PRO(₩14,900 / 30일 단건 패스)는 URL 일괄·4K/8K·무손실 누끼·무음 자동 컷편집 무제한과 AI 제거 30분(영구 이월), 그리고 AI 보컬·MR 분리(월 60회)·빈틈 0ms AI 자막(SRT, 월 150회)을 AI 시간 차감 0초로 기본 제공합니다. AI 시간 충전팩(25분 ₩9,900 · 125분 ₩39,000)은 패스 없이 필요할 때만 충전해 평생 보관할 수 있습니다.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary><span>보컬·MR 분리와 AI 자막(SRT)도 AI 시간을 차감하나요?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
+          <div class="faq-a">아니요. <strong>Creator PRO 기본 포함 혜택으로 AI 시간 차감 0초</strong>입니다(월 60회 / 150회 소프트캡 · 건당 최대 15분 / 20분 · Free 각 3분 1회 체험). 무음 자동 컷편집은 로컬 처리로 무제한 사용할 수 있으며(Free 1회 체험), 기존 SRT 0ms 리타이밍도 함께 지원합니다.</div>
         </details>
 
         <details class="faq-item">
@@ -1070,6 +1187,187 @@
           else if (act === "rec" && ch3Badge) ch3Badge.textContent = on ? "● REC 00:18 · 60fps MP4" : "Alt+S 즉시 실행";
         });
       });
+
+      // 5.5) Chapter 5 Real-Time Sync Audio Demo Player (Zero-404 lazy load)
+      (function initCh5AudioDemo() {
+        const box = document.getElementById("ch5AudioDemo");
+        const playBtn = document.getElementById("ch5PlayBtn");
+        const seekEl = document.getElementById("ch5Seek");
+        const timeEl = document.getElementById("ch5Time");
+        const barsEl = document.getElementById("ch5Bars");
+        const badgeEl = document.getElementById("ch5StemBadge");
+        const hintEl = document.getElementById("ch5Hint");
+        if (!box || !playBtn || !seekEl || !timeEl) return;
+
+        const DEMO_DURATION = 10;
+        const SOURCES = {
+          orig: box.dataset.srcOrig || "./assets/demo_audio_orig.mp3",
+          mr: box.dataset.srcMr || "./assets/demo_audio_mr.mp3",
+          vocals: box.dataset.srcVocals || "./assets/demo_audio_vocals.mp3",
+        };
+        const STEM_LABELS = { orig: "원곡", mr: "MR (반주)", vocals: "보컬" };
+        const audioReady = box.dataset.audioReady === "1";
+        const audios = { orig: null, mr: null, vocals: null };
+        let activeStem = "orig";
+        let isPlaying = false;
+        let previewMode = false;
+        let previewTime = 0;
+        let previewTimer = null;
+        let playSeq = 0;
+
+        function fmtSec(sec) {
+          const s = Math.max(0, Math.floor(Number.isFinite(sec) ? sec : 0));
+          return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+        }
+        function getDuration() {
+          const a = audios[activeStem];
+          if (!previewMode && a && Number.isFinite(a.duration) && a.duration > 0) {
+            return Math.min(a.duration, DEMO_DURATION);
+          }
+          return DEMO_DURATION;
+        }
+        function updateUI(curSec) {
+          const dur = getDuration();
+          const clamped = Math.max(0, Math.min(curSec, dur));
+          seekEl.max = String(dur);
+          seekEl.value = String(clamped);
+          timeEl.textContent = fmtSec(clamped) + " / " + fmtSec(dur);
+          playBtn.textContent = isPlaying ? "❚❚" : "▶";
+          if (barsEl) barsEl.classList.toggle("playing", isPlaying);
+        }
+        function ensureAudio(stem) {
+          if (audios[stem]) return audios[stem];
+          const a = new Audio();
+          a.preload = "auto";
+          a.src = SOURCES[stem];
+          a.addEventListener("timeupdate", () => {
+            if (previewMode || stem !== activeStem) return;
+            if (a.currentTime >= DEMO_DURATION) {
+              a.currentTime = 0;
+            }
+            updateUI(a.currentTime);
+          });
+          a.addEventListener("ended", () => {
+            if (previewMode || stem !== activeStem) return;
+            a.currentTime = 0;
+            if (isPlaying) a.play().catch(() => { pauseAll(); });
+          });
+          audios[stem] = a;
+          return a;
+        }
+        function stopAllReal() {
+          Object.values(audios).forEach((a) => {
+            if (a) { try { a.pause(); } catch (_) {} }
+          });
+        }
+        function tDemo(ko) {
+          try {
+            const lang = (window.OneClipI18n && typeof window.OneClipI18n.getLanguage === "function")
+              ? window.OneClipI18n.getLanguage()
+              : (document.documentElement.lang || "ko");
+            const dict = window.ONECLIP_LOCALES && window.ONECLIP_LOCALES[lang];
+            if (dict && dict[ko]) return dict[ko];
+          } catch (_) {}
+          return ko;
+        }
+        function startPreviewFallback() {
+          previewMode = true;
+          stopAllReal();
+          if (hintEl) hintEl.textContent = tDemo("샘플 음원 준비 중 · OneClip 앱에서 내 파일로 3분 무료 체험할 수 있습니다.");
+          if (previewTimer) clearInterval(previewTimer);
+          isPlaying = true;
+          previewTimer = setInterval(() => {
+            if (!isPlaying) return;
+            previewTime = (previewTime + 0.1) % DEMO_DURATION;
+            updateUI(previewTime);
+          }, 100);
+          updateUI(previewTime);
+        }
+        function pauseAll() {
+          ++playSeq;
+          isPlaying = false;
+          stopAllReal();
+          if (previewTimer) { clearInterval(previewTimer); previewTimer = null; }
+          const cur = previewMode
+            ? previewTime
+            : (audios[activeStem] ? audios[activeStem].currentTime : parseFloat(seekEl.value) || 0);
+          updateUI(cur);
+        }
+        async function playActive(syncTime) {
+          const mySeq = ++playSeq;
+          const stem = activeStem;
+          if (previewMode || !audioReady) {
+            if (typeof syncTime === "number" && Number.isFinite(syncTime)) previewTime = syncTime % DEMO_DURATION;
+            startPreviewFallback();
+            return;
+          }
+          const a = ensureAudio(stem);
+          stopAllReal();
+          if (typeof syncTime === "number" && Number.isFinite(syncTime)) {
+            const setPos = () => {
+              try {
+                const maxT = Number.isFinite(a.duration) && a.duration > 0 ? Math.min(a.duration - 0.05, syncTime) : syncTime;
+                a.currentTime = Math.max(0, maxT);
+              } catch (_) {}
+            };
+            if (a.readyState >= 1) setPos();
+            else a.addEventListener("loadedmetadata", setPos, { once: true });
+          }
+          isPlaying = true;
+          try {
+            await a.play();
+            if (mySeq !== playSeq || !isPlaying || stem !== activeStem) {
+              try { a.pause(); } catch (_) {}
+              return;
+            }
+            updateUI(a.currentTime);
+          } catch (err) {
+            if ((err && err.name === "AbortError") || mySeq !== playSeq) return;
+            isPlaying = false;
+            startPreviewFallback();
+          }
+        }
+
+        playBtn.addEventListener("click", () => {
+          if (isPlaying) pauseAll();
+          else playActive(parseFloat(seekEl.value) || 0);
+        });
+
+        box.querySelectorAll("[data-aud-stem]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const nextStem = btn.dataset.audStem;
+            if (!nextStem || !SOURCES[nextStem] || nextStem === activeStem) return;
+            const prevTime = previewMode
+              ? previewTime
+              : (isPlaying && audios[activeStem] ? audios[activeStem].currentTime : parseFloat(seekEl.value) || 0);
+            activeStem = nextStem;
+            box.querySelectorAll("[data-aud-stem]").forEach((b) => {
+              const on = b.dataset.audStem === activeStem;
+              b.classList.toggle("active", on);
+              b.setAttribute("aria-pressed", on ? "true" : "false");
+            });
+            if (badgeEl) badgeEl.textContent = btn.textContent.trim() || tDemo(STEM_LABELS[activeStem] || activeStem);
+            if (isPlaying) {
+              playActive(prevTime);
+            } else {
+              if (previewMode) previewTime = prevTime;
+              updateUI(prevTime);
+            }
+          });
+        });
+
+        seekEl.addEventListener("input", () => {
+          const val = parseFloat(seekEl.value) || 0;
+          if (previewMode) {
+            previewTime = val;
+          } else if (audios[activeStem]) {
+            try { audios[activeStem].currentTime = val; } catch (_) {}
+          }
+          updateUI(val);
+        });
+
+        updateUI(0);
+      })();
 
       // 6) SmartScreen Safe Guide Modal
       const ssModal = document.getElementById("smartscreenModal");
