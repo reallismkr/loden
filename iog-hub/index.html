@@ -2056,6 +2056,9 @@
     }
 
     function epDisplayName(e) {
+      if (e && (e.publish_status === 'published' || e.publish_status === 'scheduled') && e.yt_title && String(e.yt_title).trim()) {
+        return String(e.yt_title).trim();
+      }
       const v0 = (e && e.videos && e.videos[0]) ? e.videos[0] : null;
       const fname = v0 ? String(v0.name || v0.filename || '').trim() : '';
       return fname || String((e && (e.episode_title || e.episode_id)) || '');
