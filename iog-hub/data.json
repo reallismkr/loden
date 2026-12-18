@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 18:09 (파타야)",
+  "updated_at": "2026-12-18 18:21 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -11235,6 +11235,10 @@
               "name": "YouTube (16:9 롱폼)",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "EP02 — 콜라에 멘토스 넣는 순간 3초 만에 벌어지는 충격 대폭발 (2K 롱폼)"
+                },
+                {
                   "label": "제목 1안 (추천 1순위 · 앞 30자 핵심 훅 + 괄호 없음)",
                   "note": "썸네일 '7m 대폭발!'과 100% 시너지",
                   "text": "콜라에 멘토스 넣는 순간 3초 만에 벌어지는 충격 대폭발"
@@ -11321,7 +11325,8 @@
             "headline": "1일 1쇼츠 빈칸 채우기 #4",
             "recommended_at": "오후 4시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          },
+          "yt_title": "EP02 — 콜라에 멘토스 넣는 순간 3초 만에 벌어지는 충격 대폭발 (2K 롱폼)"
         },
         {
           "episode_id": "EP02_SH01_제로콜라2배폭발",
@@ -11996,7 +12001,7 @@
   ],
   "ct_synced_at": "2026-12-18 20:09:53 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 18:09",
+    "updated_at": "2026-12-18 18:21",
     "scanned_at": "2026-12-18T10:45:50.108Z",
     "total_missing": 1,
     "channels": [
