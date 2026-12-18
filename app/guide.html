@@ -7,164 +7,10 @@
   <meta name="description" content="OneClip Studio 설치 3단계부터 영상·일괄 저장, AI 워터마크·자막 리무버, 원본 무손실 AI 누끼, 사진 변환, 캡처·위젯까지 3초 만에 익히는 시각 가이드." />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./oneclip_shell.css?v=4.5.1" />
   <style>
-    :root, html[data-theme="gray"] {
-      --bg-base: #eef1f5;
-      --bg-grad1: rgba(59, 130, 246, 0.14);
-      --bg-grad2: rgba(139, 92, 246, 0.11);
-      --nav-bg: rgba(238, 241, 245, 0.84);
-      --card-bg: rgba(255, 255, 255, 0.78);
-      --card-hover: rgba(255, 255, 255, 0.96);
-      --card-border: rgba(15, 23, 42, 0.09);
-      --surface-soft: rgba(15, 23, 42, 0.045);
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #2563eb;
-      --accent-soft: rgba(37, 99, 235, 0.11);
-      --accent-glow: rgba(37, 99, 235, 0.28);
-      --green: #059669;
-      --shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
-    }
-    html[data-theme="dark"] {
-      --bg-base: #090d16;
-      --bg-grad1: rgba(59, 130, 246, 0.20);
-      --bg-grad2: rgba(168, 85, 247, 0.16);
-      --nav-bg: rgba(9, 13, 22, 0.84);
-      --card-bg: rgba(255, 255, 255, 0.06);
-      --card-hover: rgba(255, 255, 255, 0.11);
-      --card-border: rgba(255, 255, 255, 0.12);
-      --surface-soft: rgba(255, 255, 255, 0.06);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #3b82f6;
-      --accent-soft: rgba(59, 130, 246, 0.20);
-      --accent-glow: rgba(59, 130, 246, 0.36);
-      --green: #34d399;
-      --shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
-    }
-    html[data-theme="orange"] {
-      --bg-base: #fff6ef;
-      --bg-grad1: rgba(242, 133, 56, 0.24);
-      --bg-grad2: rgba(251, 146, 60, 0.18);
-      --nav-bg: rgba(255, 246, 239, 0.84);
-      --card-bg: rgba(255, 255, 255, 0.82);
-      --card-hover: rgba(255, 255, 255, 0.97);
-      --card-border: rgba(234, 88, 12, 0.16);
-      --surface-soft: rgba(234, 88, 12, 0.06);
-      --text: #27150a;
-      --muted: #6b4e3d;
-      --accent: #ea580c;
-      --accent-soft: rgba(234, 88, 12, 0.12);
-      --accent-glow: rgba(234, 88, 12, 0.28);
-      --green: #059669;
-      --shadow: 0 14px 36px rgba(234, 88, 12, 0.09);
-    }
-    html[data-theme="violet"] {
-      --bg-base: #f5f3ff;
-      --bg-grad1: rgba(167, 139, 250, 0.24);
-      --bg-grad2: rgba(192, 132, 252, 0.20);
-      --nav-bg: rgba(245, 243, 255, 0.84);
-      --card-bg: rgba(255, 255, 255, 0.82);
-      --card-hover: rgba(255, 255, 255, 0.97);
-      --card-border: rgba(124, 58, 237, 0.16);
-      --surface-soft: rgba(124, 58, 237, 0.06);
-      --text: #1b1130;
-      --muted: #5b4d78;
-      --accent: #7c3aed;
-      --accent-soft: rgba(124, 58, 237, 0.12);
-      --accent-glow: rgba(124, 58, 237, 0.28);
-      --green: #059669;
-      --shadow: 0 14px 36px rgba(124, 58, 237, 0.10);
-    }
-    html[data-theme="pink"] {
-      --bg-base: #fdf2f8;
-      --bg-grad1: rgba(244, 114, 182, 0.24);
-      --bg-grad2: rgba(251, 113, 133, 0.18);
-      --nav-bg: rgba(253, 242, 248, 0.84);
-      --card-bg: rgba(255, 255, 255, 0.82);
-      --card-hover: rgba(255, 255, 255, 0.97);
-      --card-border: rgba(219, 39, 119, 0.16);
-      --surface-soft: rgba(219, 39, 119, 0.06);
-      --text: #22101d;
-      --muted: #6e4a62;
-      --accent: #db2777;
-      --accent-soft: rgba(219, 39, 119, 0.12);
-      --accent-glow: rgba(219, 39, 119, 0.28);
-      --green: #059669;
-      --shadow: 0 14px 36px rgba(219, 39, 119, 0.09);
-    }
-    html[data-theme="aurora"] {
-      --bg-base: #f7f4ff;
-      --bg-grad1: rgba(244, 114, 182, 0.22);
-      --bg-grad2: rgba(56, 189, 248, 0.20);
-      --nav-bg: rgba(249, 246, 255, 0.82);
-      --card-bg: rgba(255, 255, 255, 0.78);
-      --card-hover: rgba(255, 255, 255, 0.96);
-      --card-border: rgba(139, 92, 246, 0.16);
-      --surface-soft: rgba(139, 92, 246, 0.06);
-      --text: #16132b;
-      --muted: #524c6e;
-      --accent: #7c3aed;
-      --accent-soft: rgba(124, 58, 237, 0.12);
-      --accent-glow: rgba(124, 58, 237, 0.30);
-      --green: #059669;
-      --shadow: 0 14px 36px rgba(124, 58, 237, 0.10);
-    }
-    html[data-theme="aurora"] body {
-      background:
-        radial-gradient(circle at 12% 14%, rgba(220, 38, 38, 0.22), transparent 44%),
-        radial-gradient(circle at 36% 10%, rgba(249, 115, 22, 0.20), transparent 44%),
-        radial-gradient(circle at 64% 18%, rgba(236, 72, 153, 0.22), transparent 46%),
-        radial-gradient(circle at 88% 36%, rgba(139, 92, 246, 0.24), transparent 48%),
-        radial-gradient(circle at 22% 76%, rgba(6, 182, 212, 0.22), transparent 48%),
-        var(--bg-base);
-      background-attachment: fixed;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background:
-        radial-gradient(circle at 14% 0%, var(--bg-grad1), transparent 46%),
-        radial-gradient(circle at 86% 10%, var(--bg-grad2), transparent 44%),
-        var(--bg-base);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-      word-break: keep-all;
-      transition: background 0.3s ease, color 0.3s ease;
-    }
-    html[lang="ja"] body { word-break: normal; overflow-wrap: anywhere; }
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
-
-    /* Sticky Header */
-    nav.top-nav {
-      position: sticky; top: 0; z-index: 60;
-      backdrop-filter: blur(22px) saturate(165%);
-      -webkit-backdrop-filter: blur(22px) saturate(165%);
-      background: var(--nav-bg);
-      border-bottom: 1px solid var(--card-border);
-    }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 62px; gap: 12px; flex-wrap: wrap; padding: 8px 0; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 850; font-size: 16.5px; letter-spacing: -0.02em; }
-    .brand-badge { width: 30px; height: 30px; border-radius: 9px; }
-    .theme-bar {
-      display: inline-flex; align-items: center; gap: 7px;
-      padding: 5px 11px; border-radius: 999px;
-      background: var(--card-bg); border: 1px solid var(--card-border);
-    }
-    .theme-bar span { font-size: 11px; font-weight: 700; color: var(--muted); }
-    .t-dot { width: 14px; height: 14px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; transition: transform 0.15s ease; }
-    .t-dot:hover { transform: scale(1.2); }
-    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
-    .nav-links { display: flex; align-items: center; gap: 14px; font-size: 13.5px; color: var(--muted); font-weight: 600; }
-    .nav-links a:hover { color: var(--text); }
-    .nav-login { padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; background: var(--accent); color: #fff !important; box-shadow: 0 4px 14px var(--accent-glow); }
-
     /* Hero */
+    .guide-main { position: relative; z-index: 1; }
     .guide-hero { text-align: center; padding: 48px 0 32px; }
     .hero-pill {
       display: inline-flex; align-items: center; gap: 6px;
@@ -339,39 +185,23 @@
     /* =====================================================================
        MOBILE-ONLY RESPONSIVE POLISH (<= 768px · Desktop >768px untouched)
        ===================================================================== */
+    .guide-store-cta { white-space: normal; text-align: center; line-height: 1.35; }
     @media (max-width: 768px) {
-      html, body { overflow-x: clip; }
-      body { word-break: keep-all; overflow-wrap: break-word; }
-      .container { padding: 0 16px; }
-
-      .brand { font-size: 15px; gap: 7px; min-width: 0; }
-      .brand-badge { width: 26px; height: 26px; flex-shrink: 0; }
-      .brand small { display: none; }
-      .theme-bar span { display: none; }
-      .theme-bar { padding: 4px 8px; gap: 5px; }
-      .nav-inner { gap: 8px; padding: 8px 0 6px; min-height: auto; }
-      .nav-links {
-        width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
-        scrollbar-width: none; gap: 12px; padding-bottom: 2px; flex-wrap: nowrap;
-      }
-      .nav-links::-webkit-scrollbar { display: none; }
-      .nav-links a { white-space: nowrap; flex-shrink: 0; font-size: 13px; }
-      .nav-login { padding: 6px 12px; font-size: 12.5px; white-space: nowrap; flex-shrink: 0; }
-
       .guide-hero { padding: 28px 0 22px; }
       .guide-hero h1 { font-size: 26px; }
       .guide-hero p { font-size: 14.5px; }
       .g-sec { margin-bottom: 36px; }
       .g-sec-head h2 { font-size: 20px; }
+      .guide-store-cta { width: 100%; padding: 12px 16px; font-size: 13.5px; }
 
-      .step-grid { grid-template-columns: 1fr; gap: 12px; }
-      .step-card { padding: 20px 18px; }
+      .step-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+      .step-card { padding: 20px 18px; min-width: 0; }
 
-      .seg-bar { grid-template-columns: repeat(2, 1fr); gap: 6px; padding: 6px; }
+      .seg-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 6px; }
       .seg-btn { font-size: 12.5px; padding: 10px 8px; white-space: normal; line-height: 1.3; }
 
-      .feat-grid { grid-template-columns: 1fr; gap: 12px; }
-      .feat-card { padding: 18px 16px; gap: 13px; }
+      .feat-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+      .feat-card { padding: 18px 16px; gap: 13px; min-width: 0; }
       .feat-ico { width: 42px; height: 42px; font-size: 20px; }
       .feat-txt h3 { font-size: 16px; }
       .feat-txt p { font-size: 13.5px; }
@@ -383,37 +213,57 @@
       .foot-links { flex-wrap: wrap; gap: 10px 16px; max-width: 100%; }
     }
   </style>
-  <script src="./i18n.js?v=4.5.0"></script>
+  <script src="./i18n.js?v=4.5.1"></script>
 </head>
 <body>
-  <nav class="top-nav">
+  <nav class="site-nav" aria-label="주 메뉴">
     <div class="container nav-inner">
       <a href="./" class="brand">
-        <img class="brand-badge" src="./logo.svg" alt="OneClip Studio" />
-        <span>OneClip Studio <small style="font-weight:700;color:var(--accent);font-size:12px;">사용기능법</small></span>
+        <img src="./logo.svg" alt="OneClip Studio" width="26" height="26" />
+        <span>OneClip Studio</span>
       </a>
-
-      <div class="theme-bar" title="OneClip 시그니처 6가지 스타일 전환">
-        <span>테마</span>
-        <button class="t-dot active" data-set-theme="gray" style="background:#ffffff;border-color:rgba(15,23,42,0.22)" title="화이트 (기본)"></button>
-        <button class="t-dot" data-set-theme="dark" style="background:#111827" title="미드나잇 다크"></button>
-        <button class="t-dot" data-set-theme="orange" style="background:#F28538" title="코스믹 오렌지"></button>
-        <button class="t-dot" data-set-theme="violet" style="background:#a78bfa" title="바이올렛"></button>
-        <button class="t-dot" data-set-theme="pink" style="background:#f472b6" title="핑크"></button>
-        <button class="t-dot" data-set-theme="aurora" style="background:conic-gradient(from 210deg,#dc2626,#f97316,#ec4899,#8b5cf6,#06b6d4,#dc2626)" title="오로라 혼합"></button>
-      </div>
-
       <div class="nav-links">
-        <a href="./">← 홈으로</a>
-        <a href="#sec-start">설치 3단계</a>
-        <a href="#sec-features">핵심 기능</a>
-        <a href="#sec-faq">FAQ</a>
-        <a href="./login.html" class="nav-login">Google 1초 로그인</a>
+        <a href="./#features">기능</a>
+        <a href="./#pricing">요금제</a>
+        <a href="./#download">다운로드</a>
+        <a href="./guide.html" class="active">가이드</a>
+      </div>
+      <div class="nav-right">
+        <div class="theme-bar" title="6가지 시그니처 테마">
+          <button type="button" class="t-dot" data-set-theme="gray" title="화이트"></button>
+          <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크"></button>
+          <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지"></button>
+          <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛"></button>
+          <button type="button" class="t-dot" data-set-theme="pink" title="핑크"></button>
+          <button type="button" class="t-dot" data-set-theme="aurora" title="오로라"></button>
+        </div>
+        <a href="./login.html" class="nav-cta">시작하기</a>
+        <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
       </div>
     </div>
   </nav>
 
-  <main class="container">
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="./#features" data-drawer-link>기능</a>
+    <a href="./#pricing" data-drawer-link>요금제</a>
+    <a href="./#download" data-drawer-link>다운로드</a>
+    <a href="./guide.html" class="active" data-drawer-link>가이드</a>
+    <div class="mobile-drawer-themes">
+      <span>테마</span>
+      <div class="theme-bar">
+        <button type="button" class="t-dot" data-set-theme="gray" title="화이트"></button>
+        <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크"></button>
+        <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지"></button>
+        <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛"></button>
+        <button type="button" class="t-dot" data-set-theme="pink" title="핑크"></button>
+        <button type="button" class="t-dot" data-set-theme="aurora" title="오로라"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-aurora-wrap">
+    <div class="hero-aurora" aria-hidden="true"></div>
+    <main class="container guide-main">
     <header class="guide-hero">
       <div class="hero-pill">✨ 3초 컷 빠른 가이드</div>
       <h1>OneClip Studio 사용기능법</h1>
@@ -432,7 +282,7 @@
           <div style="font-size:15px;font-weight:900;margin-bottom:4px;">🧩 가장 빠른 설치 · Chrome 웹 스토어 (1클릭)</div>
           <div style="font-size:13px;color:var(--muted);line-height:1.5;">압축 해제나 개발자 모드 없이 Chrome 웹 스토어에서 1클릭으로 즉시 설치되고 자동 업데이트됩니다.</div>
         </div>
-        <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="white-space:nowrap;">🧩 Chrome 웹 스토어에서 무료 설치 (1클릭) ↗</a>
+        <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer" class="btn btn-primary guide-store-cta">🧩 Chrome 웹 스토어에서 무료 설치 (1클릭) ↗</a>
       </div>
 
       <div style="font-size:13px;font-weight:800;color:var(--muted);margin-bottom:10px;">⚡ 크리에이터용 데스크톱 헬퍼 · PC 풀버전 수동 설치 (3단계 · 30초)</div>
@@ -731,6 +581,7 @@
       </div>
     </footer>
   </main>
+  </div>
 
   <script>
     (function () {
@@ -761,6 +612,23 @@
       }
       document.querySelectorAll(".t-dot").forEach((b) => {
         b.addEventListener("click", () => applyTheme(b.dataset.setTheme, true));
+      });
+
+      // Mobile Drawer Toggle
+      const navMenuBtn = document.getElementById("navMenuBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      function setDrawer(open) {
+        if (!mobileDrawer || !navMenuBtn) return;
+        mobileDrawer.classList.toggle("open", open);
+        mobileDrawer.setAttribute("aria-hidden", open ? "false" : "true");
+        navMenuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        navMenuBtn.textContent = open ? "✕" : "☰";
+      }
+      if (navMenuBtn) {
+        navMenuBtn.addEventListener("click", () => setDrawer(!mobileDrawer.classList.contains("open")));
+      }
+      document.querySelectorAll("[data-drawer-link]").forEach((a) => {
+        a.addEventListener("click", () => setDrawer(false));
       });
 
       // One-click copy chrome://extensions

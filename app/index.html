@@ -22,320 +22,8 @@
   <meta name="twitter:description" content="단 190KB 올인원 크리에이터 스튜디오. 1클릭 고속 저장, AI 자막·워터마크 제거, 무손실 누끼, 슈퍼 캡처·녹화까지." />
   <meta name="twitter:image" content="https://tolog.kr/app/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./oneclip_shell.css?v=4.5.1" />
   <style>
-    /* === 6 Signature Themes (Default: Deep Dark Aurora) === */
-    :root, html[data-theme="dark"] {
-      --bg: #06080f;
-      --bg-elev: #0b1020;
-      --nav-bg: rgba(6, 8, 15, 0.76);
-      --surface: rgba(255, 255, 255, 0.04);
-      --surface-hover: rgba(255, 255, 255, 0.075);
-      --surface-strong: rgba(15, 23, 42, 0.88);
-      --border: rgba(255, 255, 255, 0.10);
-      --border-glow: rgba(96, 165, 250, 0.45);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #3b82f6;
-      --accent-2: #60a5fa;
-      --accent-soft: rgba(59, 130, 246, 0.16);
-      --accent-glow: rgba(59, 130, 246, 0.36);
-      --hero-glow-1: rgba(59, 130, 246, 0.30);
-      --hero-glow-2: rgba(139, 92, 246, 0.24);
-      --hero-glow-3: rgba(16, 185, 129, 0.18);
-      --green: #34d399;
-      --red: #f87171;
-      --shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
-      /* Compatibility vars for shared modals & i18n switcher */
-      --card-bg: var(--surface);
-      --card-hover: var(--surface-hover);
-      --card-border: var(--border);
-      --oc-bg: rgba(13, 18, 32, 0.94);
-      --oc-surface: rgba(255, 255, 255, 0.06);
-      --oc-border: rgba(255, 255, 255, 0.12);
-      --oc-text: #f8fafc;
-      --oc-muted: #94a3b8;
-    }
-    html[data-theme="gray"] {
-      --bg: #f4f6fa;
-      --bg-elev: #ffffff;
-      --nav-bg: rgba(244, 246, 250, 0.82);
-      --surface: rgba(255, 255, 255, 0.78);
-      --surface-hover: rgba(255, 255, 255, 0.96);
-      --surface-strong: rgba(255, 255, 255, 0.96);
-      --border: rgba(15, 23, 42, 0.10);
-      --border-glow: rgba(37, 99, 235, 0.45);
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #2563eb;
-      --accent-2: #1d4ed8;
-      --accent-soft: rgba(37, 99, 235, 0.10);
-      --accent-glow: rgba(37, 99, 235, 0.24);
-      --hero-glow-1: rgba(59, 130, 246, 0.16);
-      --hero-glow-2: rgba(139, 92, 246, 0.14);
-      --hero-glow-3: rgba(16, 185, 129, 0.12);
-      --green: #059669;
-      --red: #dc2626;
-      --shadow: 0 18px 46px rgba(15, 23, 42, 0.08);
-      --card-bg: var(--surface);
-      --card-hover: var(--surface-hover);
-      --card-border: var(--border);
-      --oc-bg: rgba(255, 255, 255, 0.94);
-      --oc-surface: rgba(241, 245, 249, 0.92);
-      --oc-border: rgba(15, 23, 42, 0.11);
-      --oc-text: #0f172a;
-      --oc-muted: #64748b;
-    }
-    html[data-theme="orange"] {
-      --bg: #fff7f0;
-      --bg-elev: #ffffff;
-      --nav-bg: rgba(255, 247, 240, 0.84);
-      --surface: rgba(255, 255, 255, 0.78);
-      --surface-hover: rgba(255, 255, 255, 0.96);
-      --surface-strong: rgba(255, 255, 255, 0.96);
-      --border: rgba(234, 88, 12, 0.16);
-      --border-glow: rgba(234, 88, 12, 0.48);
-      --text: #27150a;
-      --muted: #6b4e3d;
-      --accent: #ea580c;
-      --accent-2: #f97316;
-      --accent-soft: rgba(234, 88, 12, 0.11);
-      --accent-glow: rgba(234, 88, 12, 0.25);
-      --hero-glow-1: rgba(249, 115, 22, 0.22);
-      --hero-glow-2: rgba(244, 63, 94, 0.14);
-      --hero-glow-3: rgba(234, 179, 8, 0.14);
-      --green: #059669;
-      --red: #dc2626;
-      --shadow: 0 18px 46px rgba(234, 88, 12, 0.09);
-      --card-bg: var(--surface);
-      --card-hover: var(--surface-hover);
-      --card-border: var(--border);
-      --oc-bg: rgba(255, 255, 255, 0.95);
-      --oc-surface: rgba(255, 247, 237, 0.94);
-      --oc-border: rgba(234, 88, 12, 0.16);
-      --oc-text: #27150a;
-      --oc-muted: #6b4e3d;
-    }
-    html[data-theme="violet"] {
-      --bg: #f6f3ff;
-      --bg-elev: #ffffff;
-      --nav-bg: rgba(246, 243, 255, 0.84);
-      --surface: rgba(255, 255, 255, 0.78);
-      --surface-hover: rgba(255, 255, 255, 0.96);
-      --surface-strong: rgba(255, 255, 255, 0.96);
-      --border: rgba(124, 58, 237, 0.16);
-      --border-glow: rgba(124, 58, 237, 0.48);
-      --text: #1b1130;
-      --muted: #5b4d78;
-      --accent: #7c3aed;
-      --accent-2: #8b5cf6;
-      --accent-soft: rgba(124, 58, 237, 0.11);
-      --accent-glow: rgba(124, 58, 237, 0.26);
-      --hero-glow-1: rgba(139, 92, 246, 0.22);
-      --hero-glow-2: rgba(59, 130, 246, 0.14);
-      --hero-glow-3: rgba(236, 72, 153, 0.14);
-      --green: #059669;
-      --red: #dc2626;
-      --shadow: 0 18px 46px rgba(124, 58, 237, 0.10);
-      --card-bg: var(--surface);
-      --card-hover: var(--surface-hover);
-      --card-border: var(--border);
-      --oc-bg: rgba(255, 255, 255, 0.95);
-      --oc-surface: rgba(245, 243, 255, 0.94);
-      --oc-border: rgba(124, 58, 237, 0.16);
-      --oc-text: #1b1130;
-      --oc-muted: #5b4d78;
-    }
-    html[data-theme="pink"] {
-      --bg: #fdf2f8;
-      --bg-elev: #ffffff;
-      --nav-bg: rgba(253, 242, 248, 0.84);
-      --surface: rgba(255, 255, 255, 0.78);
-      --surface-hover: rgba(255, 255, 255, 0.96);
-      --surface-strong: rgba(255, 255, 255, 0.96);
-      --border: rgba(219, 39, 119, 0.16);
-      --border-glow: rgba(219, 39, 119, 0.45);
-      --text: #22101d;
-      --muted: #6e4a62;
-      --accent: #db2777;
-      --accent-2: #ec4899;
-      --accent-soft: rgba(219, 39, 119, 0.11);
-      --accent-glow: rgba(219, 39, 119, 0.25);
-      --hero-glow-1: rgba(244, 114, 182, 0.22);
-      --hero-glow-2: rgba(168, 85, 247, 0.14);
-      --hero-glow-3: rgba(251, 146, 60, 0.14);
-      --green: #059669;
-      --red: #dc2626;
-      --shadow: 0 18px 46px rgba(219, 39, 119, 0.09);
-      --card-bg: var(--surface);
-      --card-hover: var(--surface-hover);
-      --card-border: var(--border);
-      --oc-bg: rgba(255, 255, 255, 0.95);
-      --oc-surface: rgba(253, 242, 248, 0.94);
-      --oc-border: rgba(219, 39, 119, 0.16);
-      --oc-text: #22101d;
-      --oc-muted: #6e4a62;
-    }
-    html[data-theme="aurora"] {
-      --bg: #f6f4ff;
-      --bg-elev: #ffffff;
-      --nav-bg: rgba(246, 244, 255, 0.80);
-      --surface: rgba(255, 255, 255, 0.74);
-      --surface-hover: rgba(255, 255, 255, 0.94);
-      --surface-strong: rgba(255, 255, 255, 0.95);
-      --border: rgba(124, 58, 237, 0.16);
-      --border-glow: rgba(124, 58, 237, 0.45);
-      --text: #141129;
-      --muted: #4f496c;
-      --accent: #6d28d9;
-      --accent-2: #0ea5e9;
-      --accent-soft: rgba(109, 40, 217, 0.11);
-      --accent-glow: rgba(109, 40, 217, 0.26);
-      --hero-glow-1: rgba(236, 72, 153, 0.20);
-      --hero-glow-2: rgba(139, 92, 246, 0.22);
-      --hero-glow-3: rgba(14, 165, 233, 0.20);
-      --green: #059669;
-      --red: #dc2626;
-      --shadow: 0 18px 46px rgba(109, 40, 217, 0.10);
-      --card-bg: var(--surface);
-      --card-hover: var(--surface-hover);
-      --card-border: var(--border);
-      --oc-bg: rgba(255, 255, 255, 0.94);
-      --oc-surface: rgba(248, 245, 255, 0.94);
-      --oc-border: rgba(124, 58, 237, 0.16);
-      --oc-text: #141129;
-      --oc-muted: #4f496c;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; overflow-x: clip; }
-    body {
-      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-      overflow-x: clip;
-      word-break: keep-all;
-      transition: background-color 0.28s ease, color 0.28s ease;
-    }
-    html[lang="ja"] body { word-break: normal; overflow-wrap: anywhere; }
-    html[data-theme="aurora"] body {
-      background:
-        radial-gradient(circle at 12% 14%, rgba(220, 38, 38, 0.16), transparent 44%),
-        radial-gradient(circle at 38% 10%, rgba(249, 115, 22, 0.14), transparent 44%),
-        radial-gradient(circle at 66% 18%, rgba(236, 72, 153, 0.16), transparent 46%),
-        radial-gradient(circle at 88% 36%, rgba(139, 92, 246, 0.18), transparent 48%),
-        radial-gradient(circle at 22% 76%, rgba(6, 182, 212, 0.16), transparent 48%),
-        var(--bg);
-      background-attachment: fixed;
-    }
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
-
-    /* === Ambient Top Aurora Glow (Google AI Style) === */
-    .hero-aurora-wrap { position: relative; overflow: hidden; }
-    .hero-aurora {
-      position: absolute; top: -180px; left: 50%; transform: translateX(-50%);
-      width: min(1160px, 130vw); height: 520px; pointer-events: none; z-index: 0;
-      background:
-        radial-gradient(ellipse 46% 52% at 32% 48%, var(--hero-glow-1), transparent 72%),
-        radial-gradient(ellipse 44% 50% at 54% 40%, var(--hero-glow-2), transparent 72%),
-        radial-gradient(ellipse 42% 48% at 72% 52%, var(--hero-glow-3), transparent 74%);
-      filter: blur(44px);
-    }
-
-    /* === 1. Ultra-Slim 1-Line Sticky Header (60px) === */
-    nav.site-nav {
-      position: sticky; top: 0; z-index: 60; height: 60px;
-      background: var(--nav-bg);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(22px) saturate(165%);
-      -webkit-backdrop-filter: blur(22px) saturate(165%);
-    }
-    .nav-inner {
-      height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 14px;
-    }
-    .brand {
-      display: inline-flex; align-items: center; gap: 9px;
-      font-weight: 850; font-size: 16px; letter-spacing: -0.02em; white-space: nowrap; flex-shrink: 0;
-    }
-    .brand img {
-      width: 26px; height: 26px; border-radius: 8px;
-      box-shadow: 0 4px 12px var(--accent-glow);
-    }
-    .nav-links {
-      display: flex; align-items: center; gap: 26px;
-      font-size: 13.5px; font-weight: 600; color: var(--muted);
-    }
-    .nav-links a { transition: color 0.16s ease; white-space: nowrap; }
-    .nav-links a:hover { color: var(--text); }
-    .nav-right {
-      display: flex; align-items: center; gap: 8px; flex-shrink: 0;
-    }
-    .theme-bar {
-      display: inline-flex; align-items: center; gap: 5px;
-      height: 32px; padding: 0 9px; border-radius: 999px;
-      background: var(--surface); border: 1px solid var(--border);
-    }
-    .t-dot {
-      width: 13px; height: 13px; border-radius: 50%; cursor: pointer;
-      border: 1.5px solid transparent; transition: transform 0.15s ease, border-color 0.15s ease;
-      padding: 0;
-    }
-    .t-dot[data-set-theme="gray"] { background: #ffffff; border-color: rgba(15, 23, 42, 0.28); }
-    .t-dot[data-set-theme="dark"] { background: #0f172a; border-color: rgba(255, 255, 255, 0.35); }
-    .t-dot:hover { transform: scale(1.18); }
-    .t-dot.active { border-color: var(--text); transform: scale(1.15); }
-    .nav-cta {
-      display: inline-flex; align-items: center; justify-content: center;
-      height: 34px; padding: 0 15px; border-radius: 999px;
-      background: var(--accent); color: #fff; font-size: 13px; font-weight: 750;
-      box-shadow: 0 4px 16px var(--accent-glow); white-space: nowrap;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-    .nav-cta:hover { transform: translateY(-1px); opacity: 0.94; }
-    .nav-menu-btn {
-      display: none; width: 34px; height: 34px; border-radius: 999px;
-      border: 1px solid var(--border); background: var(--surface); color: var(--text);
-      align-items: center; justify-content: center; cursor: pointer; font-size: 16px;
-    }
-    .mobile-drawer {
-      display: none; position: fixed; top: 60px; left: 0; right: 0; z-index: 55;
-      background: var(--oc-bg); border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
-      padding: 14px 20px 18px; flex-direction: column; gap: 10px;
-      box-shadow: var(--shadow);
-    }
-    .mobile-drawer.open { display: flex; }
-    .mobile-drawer a {
-      padding: 10px 12px; border-radius: 12px; font-size: 14.5px; font-weight: 700;
-      color: var(--text); background: var(--surface); border: 1px solid var(--border);
-    }
-    .mobile-drawer-themes {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 8px 12px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border);
-      font-size: 12.5px; font-weight: 700; color: var(--muted);
-    }
-
-    /* === Common Buttons === */
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 13px 24px; border-radius: 999px; font-weight: 750; font-size: 14.5px;
-      cursor: pointer; border: 1px solid transparent; white-space: nowrap;
-      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-    }
-    .btn:hover { transform: translateY(-1px); }
-    .btn-primary {
-      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #4f46e5 100%);
-      color: #fff; box-shadow: 0 10px 28px var(--accent-glow);
-    }
-    .btn-glass {
-      background: var(--surface); border-color: var(--border); color: var(--text);
-      backdrop-filter: blur(14px);
-    }
-    .btn-glass:hover { background: var(--surface-hover); border-color: var(--border-glow); }
-
     /* === 2. Hero + 3-Column Plan Cards (Google AI Rhythm) === */
     .hero {
       position: relative; z-index: 1; text-align: center;
@@ -594,7 +282,13 @@
     .dl-card.featured {
       border: 1.5px solid var(--border-glow);
       background: linear-gradient(175deg, var(--accent-soft) 0%, var(--surface) 52%);
+      box-shadow: 0 18px 46px rgba(37, 99, 235, 0.14);
     }
+    .dl-card.featured-alt {
+      border: 1.5px solid var(--border-glow);
+      background: linear-gradient(175deg, rgba(16, 185, 129, 0.10) 0%, var(--surface) 52%);
+    }
+    .dl-btn-glow { border-color: var(--border-glow); }
     .dl-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
     .dl-tag { font-size: 11.5px; font-weight: 800; color: var(--accent-2); }
     .dl-pill {
@@ -744,11 +438,6 @@
       .sec-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 768px) {
-      .container { padding: 0 16px; }
-      .nav-links, .nav-right .theme-bar { display: none; }
-      .nav-menu-btn { display: inline-flex; }
-      .brand span { font-size: 15px; }
-      .nav-cta { height: 32px; padding: 0 12px; font-size: 12.2px; }
       .hero { padding: 44px 0 28px; }
       .hero h1 { font-size: 30px; margin-bottom: 20px; }
       .hero-cta-main { width: 100%; max-width: 340px; padding: 14px 20px; font-size: 14.5px; }
@@ -757,15 +446,8 @@
       .ss-steps, .ss-actions { grid-template-columns: 1fr; }
       .ba-hint { font-size: 9.5px; padding: 2px 8px; }
     }
-    @media (max-width: 420px) {
-      .nav-inner { gap: 6px; padding: 0 12px; }
-      .nav-right { gap: 6px; }
-      .brand { gap: 7px; }
-      .brand span { font-size: 14px; }
-      .nav-cta { padding: 0 10px; font-size: 11.8px; }
-    }
   </style>
-  <script src="./i18n.js?v=4.5.0"></script>
+  <script src="./i18n.js?v=4.5.1"></script>
 </head>
 <body>
   <!-- 1. Ultra-Slim 1-Line Header -->
@@ -785,10 +467,10 @@
         <div class="theme-bar" title="6가지 시그니처 테마">
           <button type="button" class="t-dot" data-set-theme="gray" title="화이트"></button>
           <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크"></button>
-          <button type="button" class="t-dot" data-set-theme="orange" style="background:#F28538" title="코스믹 오렌지"></button>
-          <button type="button" class="t-dot" data-set-theme="violet" style="background:#a78bfa" title="바이올렛"></button>
-          <button type="button" class="t-dot" data-set-theme="pink" style="background:#f472b6" title="핑크"></button>
-          <button type="button" class="t-dot" data-set-theme="aurora" style="background:conic-gradient(from 210deg,#dc2626,#f97316,#ec4899,#8b5cf6,#06b6d4,#dc2626)" title="오로라"></button>
+          <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지"></button>
+          <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛"></button>
+          <button type="button" class="t-dot" data-set-theme="pink" title="핑크"></button>
+          <button type="button" class="t-dot" data-set-theme="aurora" title="오로라"></button>
         </div>
         <a href="./login.html" class="nav-cta">시작하기</a>
         <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
@@ -807,10 +489,10 @@
       <div class="theme-bar">
         <button type="button" class="t-dot" data-set-theme="gray" title="화이트"></button>
         <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크"></button>
-        <button type="button" class="t-dot" data-set-theme="orange" style="background:#F28538" title="코스믹 오렌지"></button>
-        <button type="button" class="t-dot" data-set-theme="violet" style="background:#a78bfa" title="바이올렛"></button>
-        <button type="button" class="t-dot" data-set-theme="pink" style="background:#f472b6" title="핑크"></button>
-        <button type="button" class="t-dot" data-set-theme="aurora" style="background:conic-gradient(from 210deg,#dc2626,#f97316,#ec4899,#8b5cf6,#06b6d4,#dc2626)" title="오로라"></button>
+        <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지"></button>
+        <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛"></button>
+        <button type="button" class="t-dot" data-set-theme="pink" title="핑크"></button>
+        <button type="button" class="t-dot" data-set-theme="aurora" title="오로라"></button>
       </div>
     </div>
   </div>
@@ -1079,13 +761,25 @@
         <article class="dl-card featured">
           <div>
             <div class="dl-top">
-              <span class="dl-tag">가장 추천</span>
+              <span class="dl-tag">🔥 크리에이터 추천</span>
+              <span class="dl-pill">전체 기능 · 한 번에 설치</span>
+            </div>
+            <h3>PC 풀버전 통합팩</h3>
+            <p>확장 프로그램과 고화질 데스크톱 헬퍼를 한 폴더로 한 번에 설치합니다. 4K/8K 초고화질·URL 일괄 저장·60fps 녹화·자동 컷분할까지 처음부터 모두 열립니다.</p>
+          </div>
+          <a href="./downloads/OneClip_Studio_PC_Full_v4.3.zip" download class="btn btn-primary dl-btn">📦 PC 풀버전 받기 (.zip)</a>
+        </article>
+
+        <article class="dl-card featured-alt">
+          <div>
+            <div class="dl-top">
+              <span class="dl-tag">⚡ 3초 간편 설치</span>
               <span class="dl-pill">1클릭 · 자동 업데이트</span>
             </div>
             <h3>Chrome 웹 스토어 설치</h3>
             <p>압축 풀기 없이 3초 만에 시작하세요. 캡처·스마트 PDF·팝업 차단·위젯·AI 리무버·일반 영상 저장까지 바로 작동합니다.</p>
           </div>
-          <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer" class="btn btn-primary dl-btn">🧩 Chrome 웹 스토어 설치 ↗</a>
+          <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer" class="btn btn-glass dl-btn dl-btn-glow">🧩 Chrome 웹 스토어 설치 ↗</a>
         </article>
 
         <article class="dl-card">
@@ -1098,18 +792,6 @@
             <p>이미 확장을 설치했고 4K/8K 초고화질·URL 일괄 저장·60fps 녹화·캡컷 연동을 켜고 싶다면 실행 한 번으로 자동 연결됩니다.</p>
           </div>
           <a href="./downloads/OneClip_Media_Helper_Setup.zip" download class="btn btn-glass dl-btn">⚡ 데스크톱 헬퍼 받기 (.zip)</a>
-        </article>
-
-        <article class="dl-card">
-          <div>
-            <div class="dl-top">
-              <span class="dl-tag">크리에이터 통합팩</span>
-              <span class="dl-pill">한 번에 설치</span>
-            </div>
-            <h3>PC 풀버전 통합팩</h3>
-            <p>스토어 없이 확장 프로그램과 고화질 데스크톱 헬퍼를 한 폴더로 한 번에 설치합니다. 동봉된 30초 가이드로 즉시 완료됩니다.</p>
-          </div>
-          <a href="./downloads/OneClip_Studio_PC_Full_v4.3.zip" download class="btn btn-glass dl-btn">📦 PC 풀버전 받기 (.zip)</a>
         </article>
       </div>
 

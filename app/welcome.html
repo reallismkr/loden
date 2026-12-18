@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,43 +8,56 @@
   <title>OneClip Studio — Welcome</title>
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./oneclip_shell.css?v=4.5.1" />
   <style>
-    :root {
-      --mesh-bg:
-        radial-gradient(circle at 12% 18%, rgba(186, 230, 253, 0.72) 0%, transparent 45%),
-        radial-gradient(circle at 86% 16%, rgba(254, 215, 170, 0.58) 0%, transparent 44%),
-        radial-gradient(circle at 74% 84%, rgba(221, 214, 254, 0.65) 0%, transparent 48%),
-        linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
-      --text-main: #0f172a;
-      --text-sub: #475569;
-      --text-muted: #64748b;
-      --accent: #2563eb;
+    .welcome-nav-links {
+      display: flex; align-items: center; gap: 16px;
+      font-size: 13.5px; font-weight: 600; color: var(--muted);
+    }
+    .welcome-nav-links a:hover { color: var(--text); }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      gap: 2px;
+      height: 32px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 750;
+      padding: 4px 8px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .lang-btn:hover { color: var(--text); }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      min-height: 100vh;
-    }
-
-    body {
-      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
-      background: var(--mesh-bg);
-      color: var(--text-main);
-      padding: 18px 14px 28px;
+    .welcome-stage {
+      position: relative;
+      z-index: 1;
+      padding: 22px 16px 44px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      word-break: keep-all;
-      overflow-wrap: break-word;
+      min-height: calc(100vh - 60px);
     }
 
     .wrap {
       width: 100%;
-      max-width: 896px;
+      max-width: 920px;
     }
 
     /* Top-right browser toolbar hint */
@@ -52,23 +65,21 @@
       display: flex;
       justify-content: flex-end;
       padding-right: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
-
     .top-hint-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 13px;
+      padding: 6px 14px;
       border-radius: 999px;
-      background: #2563eb;
+      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 60%, #4f46e5 100%);
       color: #ffffff;
       font-size: 12px;
-      font-weight: 700;
-      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+      font-weight: 750;
+      box-shadow: 0 8px 22px var(--accent-glow);
       animation: floatUp 1.6s ease-in-out infinite;
     }
-
     @keyframes floatUp {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-5px); }
@@ -76,19 +87,19 @@
 
     /* Main Liquid Glass shell */
     .glass-shell {
-      background: rgba(255, 255, 255, 0.74);
+      background: var(--surface);
       backdrop-filter: blur(22px) saturate(160%);
       -webkit-backdrop-filter: blur(22px) saturate(160%);
-      border: 1px solid rgba(255, 255, 255, 0.85);
-      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
       border-radius: 24px;
-      padding: 28px 32px;
+      padding: 28px 30px;
       display: flex;
       flex-direction: column;
       gap: 24px;
     }
 
-    /* Header */
+    /* Shell Header */
     .hdr {
       display: flex;
       flex-wrap: wrap;
@@ -96,571 +107,481 @@
       justify-content: space-between;
       gap: 12px;
     }
-
-    .brand {
+    .shell-brand {
       display: flex;
       align-items: center;
       gap: 12px;
       text-decoration: none;
       color: inherit;
+      min-width: 0;
     }
-
     .brand-icon {
       width: 40px;
       height: 40px;
-      border-radius: 14px;
-      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
+      border-radius: 13px;
+      box-shadow: 0 8px 20px var(--accent-glow);
       flex-shrink: 0;
       display: block;
     }
-
     .brand-title-row {
       display: flex;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap;
     }
-
     .brand-name {
       font-size: 18px;
-      font-weight: 800;
+      font-weight: 850;
       letter-spacing: -0.025em;
-      color: var(--text-main);
+      color: var(--text);
     }
-
     .badge-done {
       padding: 2px 9px;
       border-radius: 999px;
       font-size: 11px;
-      font-weight: 700;
-      background: #d1fae5;
-      color: #047857;
-      border: 1px solid #a7f3d0;
+      font-weight: 800;
+      background: rgba(16, 185, 129, 0.16);
+      color: var(--green);
+      border: 1px solid rgba(52, 211, 153, 0.32);
       white-space: nowrap;
     }
-
     .brand-sub {
       margin: 2px 0 0;
-      font-size: 12px;
-      color: var(--text-muted);
-      line-height: 1.4;
+      font-size: 12.2px;
+      color: var(--muted);
+      line-height: 1.45;
     }
-
     .hdr-right {
       display: flex;
       align-items: center;
       gap: 10px;
     }
-
     .ver-tag {
       font-size: 11px;
-      font-weight: 600;
-      color: #94a3b8;
-    }
-
-    .lang-switch {
-      display: inline-flex;
-      align-items: center;
-      padding: 3px;
-      border-radius: 10px;
-      background: rgba(241, 245, 249, 0.85);
-      border: 1px solid rgba(148, 163, 184, 0.26);
-      gap: 2px;
-    }
-
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: #64748b;
-      font-size: 11px;
       font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 7px;
-      cursor: pointer;
-      font-family: inherit;
-      transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+      color: var(--muted);
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
     }
-
-    .lang-btn:hover { color: #0f172a; }
-
-    .lang-btn.active {
-      background: #ffffff;
-      color: #0f172a;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    .mobile-theme-row {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
     }
 
     /* Center 2-column grid */
     .main-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       gap: 24px;
       align-items: center;
     }
 
     /* Left visual guide card */
     .glass-sub {
-      background: rgba(255, 255, 255, 0.68);
-      border: 1px solid rgba(148, 163, 184, 0.22);
-      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.05);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
       border-radius: 18px;
       padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 12px;
+      min-width: 0;
     }
-
     .mock-browser {
       border-radius: 12px;
-      background: #ffffff;
-      border: 1px solid rgba(203, 213, 225, 0.9);
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
       overflow: hidden;
     }
-
     .mock-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       padding: 8px 12px;
-      background: rgba(241, 245, 249, 0.9);
-      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
     }
-
-    .mock-dots {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
+    .mock-dots { display: flex; align-items: center; gap: 6px; }
     .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
     .dot.r { background: #fb7185; }
     .dot.y { background: #fbbf24; }
     .dot.g { background: #34d399; }
-
     .mock-url {
       margin-left: 8px;
-      height: 16px;
-      width: 136px;
+      height: 15px;
+      width: 128px;
       border-radius: 999px;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
     }
-
-    .mock-actions {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
+    .mock-actions { display: flex; align-items: center; gap: 6px; }
     .mock-oc-ico {
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.22);
-      display: block;
+      width: 24px; height: 24px; border-radius: 7px;
+      box-shadow: 0 2px 8px var(--accent-glow); display: block;
     }
-
     .mock-puzzle {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: #eff6ff;
-      border: 2px solid #3b82f6;
-      color: #2563eb;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
+      width: 28px; height: 28px; border-radius: 8px;
+      background: var(--accent-soft); border: 1.5px solid var(--accent);
+      color: var(--accent-2); display: flex; align-items: center; justify-content: center; font-size: 14px;
     }
-
-    .pin-pulse {
-      animation: pinPulse 2.1s infinite;
-    }
-
+    .pin-pulse { animation: pinPulse 2.1s infinite; }
     @keyframes pinPulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.35); }
-      50% { box-shadow: 0 0 0 8px rgba(37, 99, 235, 0); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.42); }
+      50% { box-shadow: 0 0 0 8px rgba(59, 130, 246, 0); }
     }
-
     .mock-body {
       padding: 12px;
-      background: rgba(248, 250, 252, 0.72);
+      background: var(--bg-elev);
       display: flex;
       justify-content: flex-end;
     }
-
     .mock-menu {
       width: 242px;
+      max-width: 100%;
       border-radius: 12px;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
       padding: 10px;
       display: flex;
       flex-direction: column;
       gap: 8px;
     }
-
     .mock-menu-hdr {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 11px;
-      font-weight: 700;
-      color: #64748b;
-      padding: 0 4px;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11px; font-weight: 700; color: var(--muted); padding: 0 4px;
     }
-
     .mock-menu-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-radius: 9px;
-      background: rgba(239, 246, 255, 0.92);
-      border: 1px solid #bfdbfe;
-      padding: 8px 10px;
+      display: flex; align-items: center; justify-content: space-between;
+      border-radius: 9px; background: var(--accent-soft);
+      border: 1px solid var(--border-glow); padding: 8px 10px;
     }
-
-    .mock-menu-left {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      min-width: 0;
-    }
-
+    .mock-menu-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
     .mock-menu-left span {
-      font-size: 12px;
-      font-weight: 700;
-      color: #1e293b;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      font-size: 12px; font-weight: 750; color: var(--text);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
-
     .mock-pin-btn {
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      background: #2563eb;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      flex-shrink: 0;
+      width: 24px; height: 24px; border-radius: 7px;
+      background: var(--accent); color: #ffffff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; flex-shrink: 0;
     }
-
     .mock-menu-ghost {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 4px 10px;
-      opacity: 0.4;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 4px 10px; opacity: 0.35;
     }
-
     .ghost-left { display: flex; align-items: center; gap: 8px; }
-    .ghost-sq { width: 20px; height: 20px; border-radius: 5px; background: #e2e8f0; }
-    .ghost-ln { width: 82px; height: 10px; border-radius: 5px; background: #e2e8f0; }
-
+    .ghost-sq { width: 20px; height: 20px; border-radius: 5px; background: var(--border); }
+    .ghost-ln { width: 82px; height: 10px; border-radius: 5px; background: var(--border); }
     .caption {
-      margin: 0;
-      font-size: 11.5px;
-      text-align: center;
-      color: var(--text-muted);
-      line-height: 1.45;
+      margin: 0; font-size: 11.8px; text-align: center;
+      color: var(--muted); line-height: 1.48;
     }
 
     /* Right steps column */
     .steps-col {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
+      display: flex; flex-direction: column; gap: 16px; min-width: 0;
     }
-
     .hero-title {
-      margin: 0;
-      font-size: 26px;
-      font-weight: 850;
-      letter-spacing: -0.025em;
-      line-height: 1.32;
-      color: var(--text-main);
+      margin: 0; font-size: 26px; font-weight: 850;
+      letter-spacing: -0.025em; line-height: 1.32; color: var(--text);
     }
-
     .steps-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+      list-style: none; margin: 0; padding: 0;
+      display: flex; flex-direction: column; gap: 12px;
     }
-
-    .step-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
+    .step-row { display: flex; align-items: flex-start; gap: 12px; }
     .step-num {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: #2563eb;
-      color: #ffffff;
-      font-size: 12px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 2px;
+      width: 24px; height: 24px; border-radius: 50%;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #ffffff; font-size: 12px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 2px;
+      box-shadow: 0 4px 12px var(--accent-glow);
     }
+    .step-txt { font-size: 14px; color: var(--muted); line-height: 1.58; }
+    .step-txt strong { color: var(--text); font-weight: 800; }
+    .step-txt .hl-blue { color: var(--accent-2); font-weight: 800; }
 
-    .step-txt {
-      font-size: 14px;
-      color: #334155;
-      line-height: 1.58;
-    }
-
-    .step-txt strong { color: #0f172a; font-weight: 800; }
-    .step-txt .hl-blue { color: #2563eb; font-weight: 800; }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      padding-top: 4px;
-    }
-
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px; }
     .chip {
-      padding: 5px 10px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      background: rgba(255, 255, 255, 0.92);
-      border: 1px solid rgba(203, 213, 225, 0.9);
-      color: #334155;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
-      white-space: nowrap;
+      padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 650;
+      background: var(--surface-soft); border: 1px solid var(--border);
+      color: var(--text); white-space: nowrap;
     }
 
     /* Bottom single CTA banner */
     .cta-card {
       border-radius: 18px;
-      background: linear-gradient(95deg, #0f172a 0%, #1e293b 52%, #172554 100%);
-      color: #ffffff;
+      background: linear-gradient(135deg, var(--accent-soft) 0%, var(--surface-strong) 100%);
+      border: 1.5px solid var(--border-glow);
       padding: 18px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      box-shadow: 0 16px 34px rgba(15, 23, 42, 0.16);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.20);
     }
-
-    .cta-left {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-      min-width: 0;
-    }
-
-    .cta-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
+    .cta-left { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+    .cta-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .cta-tag {
-      padding: 2px 9px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 700;
-      background: rgba(56, 189, 248, 0.18);
-      color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, 0.34);
-      white-space: nowrap;
+      padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 800;
+      background: var(--accent-soft); color: var(--accent-2);
+      border: 1px solid var(--border-glow); white-space: nowrap;
     }
-
-    .cta-title {
-      font-size: 15.5px;
-      font-weight: 800;
-      letter-spacing: -0.015em;
-      color: #ffffff;
-    }
-
-    .cta-desc {
-      margin: 0;
-      font-size: 12.2px;
-      color: #cbd5e1;
-      line-height: 1.5;
-    }
-
+    .cta-title { font-size: 15.5px; font-weight: 850; letter-spacing: -0.015em; color: var(--text); }
+    .cta-desc { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
     .cta-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      padding: 11px 18px;
-      border-radius: 12px;
-      background: linear-gradient(95deg, #38bdf8 0%, #3b82f6 100%);
-      color: #020617;
-      font-size: 13.5px;
-      font-weight: 800;
-      text-decoration: none;
-      white-space: nowrap;
-      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.28);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+      padding: 12px 20px; border-radius: 999px;
+      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #4f46e5 100%);
+      color: #ffffff; font-size: 13.5px; font-weight: 800;
+      text-decoration: none; white-space: nowrap;
+      box-shadow: 0 10px 24px var(--accent-glow);
       transition: transform 0.15s ease, filter 0.15s ease;
     }
-
-    .cta-btn:hover {
-      transform: translateY(-1px);
-      filter: brightness(1.06);
-    }
+    .cta-btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
 
     @media (max-width: 768px) {
-      .glass-shell { padding: 20px 18px; gap: 20px; }
-      .main-grid { grid-template-columns: 1fr; gap: 18px; }
+      .welcome-nav-links { display: none; }
+      .mobile-theme-row { display: flex; }
+      .welcome-stage { padding: 14px 12px 32px; justify-content: flex-start; }
+      .glass-shell { padding: 20px 16px; gap: 18px; }
+      .main-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
       .hero-title { font-size: 22px; }
-      .mock-url { width: 100px; }
+      .mock-url { width: 92px; }
       .cta-card { flex-direction: column; align-items: stretch; }
       .cta-btn { width: 100%; }
+    }
+    @media (max-width: 420px) {
+      .lang-btn { padding: 3px 6px; font-size: 10.5px; }
+      .nav-cta { display: none; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <!-- Top-right browser toolbar position hint -->
-    <div class="top-hint-row">
-      <div class="top-hint-pill">
-        <span id="txtTopHint">여기 오른쪽 위 퍼즐(🧩)을 눌러 고정하세요</span>
-        <span>↗</span>
+  <nav class="site-nav" aria-label="OneClip Studio">
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <img src="./logo.svg" alt="OneClip Studio" width="26" height="26" />
+        <span>OneClip Studio</span>
+      </a>
+      <div class="welcome-nav-links">
+        <a id="navHomeLink" href="./">홈으로</a>
+        <a id="navGuideLink" href="./guide.html">가이드</a>
+      </div>
+      <div class="nav-right">
+        <div class="theme-bar" title="6 Signature Themes">
+          <button type="button" class="t-dot" data-set-theme="gray" title="White"></button>
+          <button type="button" class="t-dot active" data-set-theme="dark" title="Midnight Dark"></button>
+          <button type="button" class="t-dot" data-set-theme="orange" title="Cosmic Orange"></button>
+          <button type="button" class="t-dot" data-set-theme="violet" title="Violet"></button>
+          <button type="button" class="t-dot" data-set-theme="pink" title="Pink"></button>
+          <button type="button" class="t-dot" data-set-theme="aurora" title="Aurora"></button>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" id="lg-ko" data-lang="ko">KO</button>
+          <button type="button" class="lang-btn" id="lg-en" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" id="lg-ja" data-lang="ja">JA</button>
+          <button type="button" class="lang-btn" id="lg-es" data-lang="es">ES</button>
+        </div>
+        <a id="navStartCta" href="./login.html" class="nav-cta">시작하기</a>
       </div>
     </div>
+  </nav>
 
-    <!-- Main onboarding shell -->
-    <main class="glass-shell">
-      <!-- Header -->
-      <header class="hdr">
-        <a href="https://tolog.kr/app/" class="brand">
-          <img src="./logo.svg" alt="OneClip Studio" class="brand-icon" width="40" height="40" />
-          <div>
-            <div class="brand-title-row">
-              <span class="brand-name">OneClip Studio</span>
-              <span id="txtBadge" class="badge-done">설치 완료</span>
-            </div>
-            <p id="txtSub" class="brand-sub">1클릭 저장 · 슈퍼 캡처 · AI 리무버 · 위젯 올인원</p>
-          </div>
-        </a>
-
-        <div class="hdr-right">
-          <span class="ver-tag">v4.3.2</span>
-          <div class="lang-switch" role="group" aria-label="Language switcher">
-            <button type="button" class="lang-btn" id="lg-ko" data-lang="ko">KO</button>
-            <button type="button" class="lang-btn" id="lg-en" data-lang="en">EN</button>
-            <button type="button" class="lang-btn" id="lg-ja" data-lang="ja">JA</button>
-            <button type="button" class="lang-btn" id="lg-es" data-lang="es">ES</button>
+  <div class="page-aurora-wrap">
+    <div class="hero-aurora" aria-hidden="true"></div>
+    <div class="welcome-stage">
+      <div class="wrap">
+        <!-- Top-right browser toolbar position hint -->
+        <div class="top-hint-row">
+          <div class="top-hint-pill">
+            <span id="txtTopHint">여기 오른쪽 위 퍼즐(🧩)을 눌러 고정하세요</span>
+            <span>↗</span>
           </div>
         </div>
-      </header>
 
-      <!-- Center 2 columns: left visual guide + right 3 steps -->
-      <section class="main-grid">
-        <!-- Left: Chrome toolbar pin visual guide -->
-        <div class="glass-sub">
-          <div class="mock-browser" aria-hidden="true">
-            <div class="mock-bar">
-              <div class="mock-dots">
-                <span class="dot r"></span>
-                <span class="dot y"></span>
-                <span class="dot g"></span>
-                <div class="mock-url"></div>
-              </div>
-              <div class="mock-actions">
-                <img src="./logo.svg" alt="" class="mock-oc-ico" width="24" height="24" />
-                <div class="mock-puzzle pin-pulse">🧩</div>
-              </div>
-            </div>
-
-            <div class="mock-body">
-              <div class="mock-menu">
-                <div class="mock-menu-hdr">
-                  <span id="txtExtTitle">확장 프로그램</span>
-                  <span style="color:#cbd5e1;">×</span>
+        <!-- Main onboarding shell -->
+        <main class="glass-shell">
+          <!-- Header -->
+          <header class="hdr">
+            <a href="./" class="shell-brand">
+              <img src="./logo.svg" alt="OneClip Studio" class="brand-icon" width="40" height="40" />
+              <div>
+                <div class="brand-title-row">
+                  <span class="brand-name">OneClip Studio</span>
+                  <span id="txtBadge" class="badge-done">설치 완료</span>
                 </div>
-                <div class="mock-menu-item">
-                  <div class="mock-menu-left">
-                    <img src="./logo.svg" alt="" width="22" height="22" style="border-radius:6px;flex-shrink:0;" />
-                    <span>OneClip Studio</span>
+                <p id="txtSub" class="brand-sub">1클릭 저장 · 슈퍼 캡처 · AI 리무버 · 위젯 올인원</p>
+              </div>
+            </a>
+
+            <div class="hdr-right">
+              <span class="ver-tag">v4.4</span>
+            </div>
+          </header>
+
+          <!-- Mobile Theme Bar -->
+          <div class="mobile-theme-row">
+            <span id="txtThemeLabel">테마</span>
+            <div class="theme-bar">
+              <button type="button" class="t-dot" data-set-theme="gray" title="White"></button>
+              <button type="button" class="t-dot active" data-set-theme="dark" title="Midnight Dark"></button>
+              <button type="button" class="t-dot" data-set-theme="orange" title="Cosmic Orange"></button>
+              <button type="button" class="t-dot" data-set-theme="violet" title="Violet"></button>
+              <button type="button" class="t-dot" data-set-theme="pink" title="Pink"></button>
+              <button type="button" class="t-dot" data-set-theme="aurora" title="Aurora"></button>
+            </div>
+          </div>
+
+          <!-- Center 2 columns: left visual guide + right 3 steps -->
+          <section class="main-grid">
+            <!-- Left: Chrome toolbar pin visual guide -->
+            <div class="glass-sub">
+              <div class="mock-browser" aria-hidden="true">
+                <div class="mock-bar">
+                  <div class="mock-dots">
+                    <span class="dot r"></span>
+                    <span class="dot y"></span>
+                    <span class="dot g"></span>
+                    <div class="mock-url"></div>
                   </div>
-                  <span class="mock-pin-btn pin-pulse">📌</span>
-                </div>
-                <div class="mock-menu-ghost">
-                  <div class="ghost-left">
-                    <span class="ghost-sq"></span>
-                    <span class="ghost-ln"></span>
+                  <div class="mock-actions">
+                    <img src="./logo.svg" alt="" class="mock-oc-ico" width="24" height="24" />
+                    <div class="mock-puzzle pin-pulse">🧩</div>
                   </div>
-                  <span style="font-size:12px;">📌</span>
+                </div>
+
+                <div class="mock-body">
+                  <div class="mock-menu">
+                    <div class="mock-menu-hdr">
+                      <span id="txtExtTitle">확장 프로그램</span>
+                      <span style="opacity:0.6;">×</span>
+                    </div>
+                    <div class="mock-menu-item">
+                      <div class="mock-menu-left">
+                        <img src="./logo.svg" alt="" width="22" height="22" style="border-radius:6px;flex-shrink:0;" />
+                        <span>OneClip Studio</span>
+                      </div>
+                      <span class="mock-pin-btn pin-pulse">📌</span>
+                    </div>
+                    <div class="mock-menu-ghost">
+                      <div class="ghost-left">
+                        <span class="ghost-sq"></span>
+                        <span class="ghost-ln"></span>
+                      </div>
+                      <span style="font-size:12px;">📌</span>
+                    </div>
+                  </div>
                 </div>
               </div>
+
+              <p id="txtCaption" class="caption">
+                툴바에 고정해 두면 어떤 웹페이지에서도 1클릭으로 바로 열 수 있습니다.
+              </p>
             </div>
-          </div>
 
-          <p id="txtCaption" class="caption">
-            툴바에 고정해 두면 어떤 웹페이지에서도 1클릭으로 바로 열 수 있습니다.
-          </p>
-        </div>
+            <!-- Right: 3-step text guide -->
+            <div class="steps-col">
+              <h1 id="txtTitle" class="hero-title">
+                3초 만에 툴바에 고정하고<br />바로 시작하세요
+              </h1>
 
-        <!-- Right: 3-step text guide -->
-        <div class="steps-col">
-          <h1 id="txtTitle" class="hero-title">
-            3초 만에 툴바에 고정하고<br />바로 시작하세요
-          </h1>
+              <ol class="steps-list">
+                <li class="step-row">
+                  <span class="step-num">1</span>
+                  <span id="txtStep1" class="step-txt">크롬 우측 상단의 <strong>퍼즐 아이콘 (🧩)</strong>을 클릭하세요.</span>
+                </li>
+                <li class="step-row">
+                  <span class="step-num">2</span>
+                  <span id="txtStep2" class="step-txt"><strong>OneClip Studio</strong> 옆의 <strong class="hl-blue">압정 (📌)</strong>을 눌러 툴바에 고정하세요.</span>
+                </li>
+                <li class="step-row">
+                  <span class="step-num">3</span>
+                  <span id="txtStep3" class="step-txt">고정된 <strong>OneClip 아이콘</strong>을 누르면 모든 기능을 바로 쓸 수 있습니다.</span>
+                </li>
+              </ol>
 
-          <ol class="steps-list">
-            <li class="step-row">
-              <span class="step-num">1</span>
-              <span id="txtStep1" class="step-txt">크롬 우측 상단의 <strong>퍼즐 아이콘 (🧩)</strong>을 클릭하세요.</span>
-            </li>
-            <li class="step-row">
-              <span class="step-num">2</span>
-              <span id="txtStep2" class="step-txt"><strong>OneClip Studio</strong> 옆의 <strong class="hl-blue">압정 (📌)</strong>을 눌러 툴바에 고정하세요.</span>
-            </li>
-            <li class="step-row">
-              <span class="step-num">3</span>
-              <span id="txtStep3" class="step-txt">고정된 <strong>OneClip 아이콘</strong>을 누르면 모든 기능을 바로 쓸 수 있습니다.</span>
-            </li>
-          </ol>
+              <div class="chips">
+                <span id="chip1" class="chip">⚡ 1클릭 저장</span>
+                <span id="chip2" class="chip">✂️ 슈퍼 캡처 · OCR</span>
+                <span id="chip3" class="chip">✨ AI 리무버 · 누끼</span>
+                <span id="chip4" class="chip">🔓 복사허용 · 위젯</span>
+              </div>
+            </div>
+          </section>
 
-          <div class="chips">
-            <span id="chip1" class="chip">⚡ 1클릭 저장</span>
-            <span id="chip2" class="chip">✂️ 슈퍼 캡처 · OCR</span>
-            <span id="chip3" class="chip">✨ AI 리무버 · 누끼</span>
-            <span id="chip4" class="chip">🔓 복사허용 · 위젯</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- Bottom single CTA banner card -->
-      <section class="cta-card">
-        <div class="cta-left">
-          <div class="cta-top">
-            <span id="ctaTag" class="cta-tag">신규 설치 혜택</span>
-            <span id="ctaTitle" class="cta-title">1초 로그인하고 무료 AI 체험 바로 받기</span>
-          </div>
-          <p id="ctaDesc" class="cta-desc">
-            가입 즉시 AI 리무버 30초 · 원클릭 AI 누끼 3장 · 자동 컷분할 1회 무료 제공 (카드 등록 불필요)
-          </p>
-        </div>
-        <a id="ctaBtn" href="https://tolog.kr/app/login.html" class="cta-btn">무료 체험 시작하기 ↗</a>
-      </section>
-    </main>
+          <!-- Bottom single CTA banner card -->
+          <section class="cta-card">
+            <div class="cta-left">
+              <div class="cta-top">
+                <span id="ctaTag" class="cta-tag">신규 설치 혜택</span>
+                <span id="ctaTitle" class="cta-title">1초 로그인하고 무료 AI 체험 바로 받기</span>
+              </div>
+              <p id="ctaDesc" class="cta-desc">
+                가입 즉시 AI 리무버 30초 · 원클릭 AI 누끼 3장 · 자동 컷분할 1회 무료 제공 (카드 등록 불필요)
+              </p>
+            </div>
+            <a id="ctaBtn" href="./login.html" class="cta-btn">무료 체험 시작하기 ↗</a>
+          </section>
+        </main>
+      </div>
+    </div>
   </div>
 
   <script>
     (function () {
+      // 1) Shared 6-Style Theme Switcher (Default: "dark", dual-key synced, persist only on click)
+      const THEME_KEY = "oneclip_theme";
+      const LEGACY_SITE_KEY = "oneclip_site_theme";
+      const VALID_THEMES = ["gray", "dark", "orange", "violet", "pink", "aurora"];
+      const LEGACY_MAP = { rose: "pink", blue: "aurora", mint: "aurora" };
+      function applyTheme(t, persist) {
+        const mapped = LEGACY_MAP[t] || t;
+        const valid = VALID_THEMES.includes(mapped) ? mapped : "dark";
+        document.documentElement.setAttribute("data-theme", valid);
+        if (persist) {
+          try {
+            localStorage.setItem(THEME_KEY, valid);
+            localStorage.setItem(LEGACY_SITE_KEY, valid);
+          } catch (_) {}
+        }
+        document.querySelectorAll(".t-dot").forEach((d) => {
+          d.classList.toggle("active", d.dataset.setTheme === valid);
+        });
+      }
+      try {
+        const saved = localStorage.getItem(THEME_KEY) || localStorage.getItem(LEGACY_SITE_KEY);
+        applyTheme(saved || "dark", false);
+      } catch (_) {
+        applyTheme("dark", false);
+      }
+      document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+        btn.addEventListener("click", () => applyTheme(btn.dataset.setTheme, true));
+      });
+
+      // 2) 4-Language Onboarding Copy (synced with oneclip_lang)
       const COPY = {
         ko: {
           pageTitle: "OneClip Studio — 설치 완료 · 3초 시작 가이드",
+          navHome: "홈으로",
+          navGuide: "가이드",
+          navStart: "시작하기",
+          themeLabel: "테마",
           topHint: "여기 오른쪽 위 퍼즐(🧩)을 눌러 고정하세요",
           badge: "설치 완료",
           subStore: "1클릭 저장 · 슈퍼 캡처 · AI 리무버 · 위젯 올인원",
@@ -683,6 +604,10 @@
         },
         en: {
           pageTitle: "OneClip Studio — Installed · Quick Start",
+          navHome: "Home",
+          navGuide: "Guide",
+          navStart: "Get Started",
+          themeLabel: "Theme",
           topHint: "Click the puzzle icon (🧩) top-right to pin",
           badge: "Installed",
           subStore: "1-Click Save · Super Capture · AI Remover · Desk Widget",
@@ -705,6 +630,10 @@
         },
         ja: {
           pageTitle: "OneClip Studio — インストール完了・クイックスタート",
+          navHome: "ホーム",
+          navGuide: "ガイド",
+          navStart: "はじめる",
+          themeLabel: "テーマ",
           topHint: "右上のパズルアイコン(🧩)から固定してください",
           badge: "インストール完了",
           subStore: "ワンクリック保存 · スーパーキャプチャ · AIリムーバー · ウィジェット",
@@ -727,6 +656,10 @@
         },
         es: {
           pageTitle: "OneClip Studio — Instalado · Inicio rápido",
+          navHome: "Inicio",
+          navGuide: "Guía",
+          navStart: "Empezar",
+          themeLabel: "Tema",
           topHint: "Haz clic en el icono de puzle (🧩) arriba a la derecha",
           badge: "Instalado",
           subStore: "Guardado 1-Clic · Super Captura · AI Remover · Widget",
@@ -778,6 +711,10 @@
         const isStore = curMode === "store";
         document.documentElement.lang = curLang;
         document.title = c.pageTitle;
+        document.getElementById("navHomeLink").textContent = c.navHome;
+        document.getElementById("navGuideLink").textContent = c.navGuide;
+        document.getElementById("navStartCta").textContent = c.navStart;
+        document.getElementById("txtThemeLabel").textContent = c.themeLabel;
         document.getElementById("txtTopHint").textContent = c.topHint;
         document.getElementById("txtBadge").textContent = c.badge;
         document.getElementById("txtSub").textContent = isStore ? c.subStore : c.subDirect;
@@ -797,8 +734,8 @@
         const ctaBtn = document.getElementById("ctaBtn");
         ctaBtn.textContent = isStore ? c.ctaBtnStore : c.ctaBtnDirect;
         ctaBtn.href = isStore
-          ? "https://tolog.kr/app/login.html?from=welcome_store"
-          : "https://tolog.kr/app/login.html?from=welcome_direct";
+          ? "./login.html?from=welcome_store"
+          : "./login.html?from=welcome_direct";
 
         SUPPORTED.forEach((k) => {
           const btn = document.getElementById("lg-" + k);
