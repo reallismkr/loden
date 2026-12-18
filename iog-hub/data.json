@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-18 21:11 (파타야)",
+  "updated_at": "2026-12-18 22:11 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -112,11 +112,11 @@
             "date_label": "2026-12-19(토)",
             "time_pattaya": "오후 6시 (파타야)",
             "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오후 6시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
           }
         },
         {
@@ -198,7 +198,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
-          "yt_views": 1149,
+          "yt_views": 2309,
           "yt_title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초"
         },
         {
@@ -263,7 +263,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 15326,
+          "yt_views": 15415,
           "yt_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
         },
         {
@@ -386,7 +386,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 8667,
+          "yt_views": 9287,
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
         },
         {
@@ -509,7 +509,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 7120,
+          "yt_views": 7137,
           "yt_title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ"
         },
         {
@@ -626,7 +626,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "l46HZIMt6k8",
-          "yt_views": 6350,
+          "yt_views": 6381,
           "yt_title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -817,7 +817,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 173971,
+          "yt_views": 174104,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -905,7 +905,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 67210,
+          "yt_views": 67261,
           "yt_title": "美만 만든다던 괴물 전자전기, 한국이 직접 개발하자 전세계가 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1003,7 +1003,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 364331,
+          "yt_views": 364482,
           "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유"
         },
         {
@@ -1097,7 +1097,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 26242,
+          "yt_views": 26283,
           "yt_title": "KF-21 전투기 초비상(?), 유럽 “티타늄 못준다” 하자 KAI 단 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 中 경악"
         },
         {
@@ -1315,7 +1315,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 1149
+          "views": 2309
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1324,7 +1324,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8667
+          "views": 9287
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1333,7 +1333,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7120
+          "views": 7137
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1342,7 +1342,7 @@
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 6350
+          "views": 6381
         },
         {
           "video_id": "IeVLIr46c9E",
@@ -1360,7 +1360,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 15326
+          "views": 15415
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1369,7 +1369,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 173971
+          "views": 174104
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1378,7 +1378,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 67210
+          "views": 67261
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1387,7 +1387,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 26242
+          "views": 26283
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1396,7 +1396,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 364331
+          "views": 364482
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1405,7 +1405,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 13412
+          "views": 13441
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -1414,7 +1414,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 87494
+          "views": 87610
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1504,7 +1504,7 @@
           "published_at": "2026-11-27 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17460
+          "views": 17465
         },
         {
           "video_id": "Ma09syQ_gFo",
@@ -1513,7 +1513,7 @@
           "published_at": "2026-11-26 20:46",
           "is_short": true,
           "track": "shorts",
-          "views": 40244
+          "views": 40247
         },
         {
           "video_id": "yPy11CQUX9I",
@@ -1531,7 +1531,7 @@
           "published_at": "2026-11-26 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3012
+          "views": 3013
         }
       ],
       "capcut_queue": [
@@ -1743,11 +1743,11 @@
             "date_label": "2026-12-19(토)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오후 4시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
           }
         },
         {
@@ -1949,7 +1949,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 29267,
+          "yt_views": 30122,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2049,7 +2049,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 1766,
+          "yt_views": 2188,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -2908,7 +2908,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1766
+          "views": 2188
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -2917,7 +2917,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 29267
+          "views": 30122
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3216,7 +3216,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:42",
           "yt_video_id": "jgqtWUA8opQ",
-          "yt_views": 1363,
+          "yt_views": 1476,
           "yt_title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造"
         },
         {
@@ -3680,7 +3680,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 19:00",
           "yt_video_id": "i5lIjzJ7ngc",
-          "yt_views": 10334,
+          "yt_views": 10354,
           "yt_title": "海面下60mの泥の海底に、なぜ直径14mのトンネルが崩れず通っているのか"
         },
         {
@@ -3913,7 +3913,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 8307,
+          "yt_views": 8315,
           "yt_title": "釘ゼロで、2本の木を何百年も外れなくする日本の最強木組み「金輪継ぎ」"
         },
         {
@@ -4152,11 +4152,11 @@
             "date_label": "2026-12-19(토)",
             "time_pattaya": "오후 5시 (파타야)",
             "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
           },
           "yt_title": "エアコンも扇風機もないのに、真夏の京都で家に風を生んだ「2つの穴」の正体"
         },
@@ -4499,7 +4499,7 @@
           "published_at": "2026-12-18 18:42",
           "is_short": true,
           "track": "shorts",
-          "views": 1363
+          "views": 1476
         },
         {
           "video_id": "G9JPGhpTyx4",
@@ -4535,7 +4535,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 10334
+          "views": 10354
         },
         {
           "video_id": "2XuMathNBb4",
@@ -4544,7 +4544,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8307
+          "views": 8315
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -9433,7 +9433,7 @@
           ],
           "published_at": "2026-12-18 08:00",
           "yt_video_id": "6SchU1Wb9fQ",
-          "yt_views": 992,
+          "yt_views": 1102,
           "yt_title": "Why the U.S. SR-71 Blackbird's Missile Evasion Manual Was Just 1 Step #shorts"
         },
         {
@@ -9639,7 +9639,7 @@
           "is_short": false,
           "published_at": "2026-12-14 08:00",
           "yt_video_id": "j5pRIJx62XQ",
-          "yt_views": 215,
+          "yt_views": 216,
           "yt_title": "Inside the SR-71 Blackbird: How Engineers Solved Mach 3.2"
         },
         {
@@ -10650,7 +10650,7 @@
           "published_at": "2026-12-18 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 992
+          "views": 1102
         },
         {
           "video_id": "Gc1QjpQktkE",
@@ -10695,7 +10695,7 @@
           "published_at": "2026-12-14 08:00",
           "is_short": false,
           "track": "longform",
-          "views": 215
+          "views": 216
         },
         {
           "video_id": "MGFnPwpHYUY",
@@ -10818,7 +10818,7 @@
           ],
           "published_at": "2026-12-18 19:00",
           "yt_video_id": "_iauHeuMQLg",
-          "yt_views": 9,
+          "yt_views": 69,
           "yt_title": "야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 의학적 이유 3D #shorts"
         },
         {
@@ -11124,7 +11124,7 @@
           "published_at": "2026-12-18 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9
+          "views": 69
         },
         {
           "video_id": "5eYD-O90ZXg",
@@ -11209,7 +11209,7 @@
           "track": "longform",
           "is_short": false,
           "folder_url": "https://drive.google.com/drive/folders/1loTcLMo2ef9YXAFibEg13j-IbDtezO8l",
-          "schedule_note": "[2026-12-21(월)] ★유튜브 필수 설정: 시청자층 '아동용 아님(Not Made for Kids)' 반드시 선택 · 썸네일 EP02_브릭연구소_콜라멘토스_썸네일.jpg(0.41MB) 직통 업로드 · 자막 탭에 EP02_캡컷자막_A안.srt 등록 · 유튜브 태그 수동 복붙 필수 · 파생 쇼츠는 롱폼 공개 +6~12시간(또는 익일 18:00) 후 SH01→SH02→SH03 순차 배포",
+          "schedule_note": "[2026-12-22(화)] ★유튜브 필수 설정: 시청자층 '아동용 아님(Not Made for Kids)' 반드시 선택 · 썸네일 EP02_브릭연구소_콜라멘토스_썸네일.jpg(0.41MB) 직통 업로드 · 자막 탭에 EP02_캡컷자막_A안.srt 등록 · 유튜브 태그 수동 복붙 필수 · 파생 쇼츠는 롱폼 공개 +6~12시간(또는 익일 18:00) 후 SH01→SH02→SH03 순차 배포",
           "thumbnail_guide": "확정 메인 썸네일: EP02_브릭연구소_콜라멘토스_썸네일.jpg (1280×720 · 0.41MB · 7m 대폭발! 2톤 볼드 + 빨간 화살표 + 박사님 방패·토비 도주).",
           "videos": [
             {
@@ -11321,8 +11321,8 @@
           "publish_status": "unlisted",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-21",
-            "date_label": "2026-12-21(월)",
+            "date": "2026-12-22",
+            "date_label": "2026-12-22(화)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 4,
             "emoji": "📅",
@@ -11343,7 +11343,7 @@
           "track": "shorts",
           "is_short": true,
           "folder_url": "https://drive.google.com/drive/folders/1gG54_QjFbgAmMlKTNEr9jIc7TVMlU4JG",
-          "schedule_note": "[2026-12-18(금)] ★배포 1순위 (롱폼 공개 +6~12시간 또는 익일 18:00) · 하단 '관련 동영상' → EP02 본편 연결 필수 · 시청자층 '아동용 아님' · 태그 수동 복붙 필수",
+          "schedule_note": "[2026-12-19(토)] ★배포 1순위 (롱폼 공개 +6~12시간 또는 익일 18:00) · 하단 '관련 동영상' → EP02 본편 연결 필수 · 시청자층 '아동용 아님' · 태그 수동 복붙 필수",
           "videos": [
             {
               "name": "EP02_SH01_브릭연구소_제로콜라2배폭발.mp4 (9:16 쇼츠)",
@@ -11410,8 +11410,8 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-18",
-            "date_label": "2026-12-18(금)",
+            "date": "2026-12-19",
+            "date_label": "2026-12-19(토)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 1,
             "emoji": "🔥",
@@ -11428,7 +11428,7 @@
           "track": "shorts",
           "is_short": true,
           "folder_url": "https://drive.google.com/drive/folders/1o8p6hBJOSkGdRPyho9RarswrbvuTvmcb",
-          "schedule_note": "[2026-12-19(토)] ★배포 2순위 (SH01 익일) · 하단 '관련 동영상' → EP02 본편 연결 필수 · 시청자층 '아동용 아님' · 태그 수동 복붙 필수",
+          "schedule_note": "[2026-12-20(일)] ★배포 2순위 (SH01 익일) · 하단 '관련 동영상' → EP02 본편 연결 필수 · 시청자층 '아동용 아님' · 태그 수동 복붙 필수",
           "videos": [
             {
               "name": "EP02_SH02_브릭연구소_따뜻한콜라반전.mp4 (9:16 쇼츠)",
@@ -11495,8 +11495,8 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-19",
-            "date_label": "2026-12-19(토)",
+            "date": "2026-12-20",
+            "date_label": "2026-12-20(일)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 2,
             "emoji": "📅",
@@ -11513,7 +11513,7 @@
           "track": "shorts",
           "is_short": true,
           "folder_url": "https://drive.google.com/drive/folders/1UbhZpplaHYJYCNIZw-PNsTjrlF-cMSZS",
-          "schedule_note": "[2026-12-20(일)] ★배포 3순위 (SH02 익일) · 하단 '관련 동영상' → EP02 본편 연결 필수 · 시청자층 '아동용 아님' · 태그 수동 복붙 필수",
+          "schedule_note": "[2026-12-21(월)] ★배포 3순위 (SH02 익일) · 하단 '관련 동영상' → EP02 본편 연결 필수 · 시청자층 '아동용 아님' · 태그 수동 복붙 필수",
           "videos": [
             {
               "name": "EP02_SH03_브릭연구소_같이먹으면배터질까.mp4 (9:16 쇼츠)",
@@ -11579,8 +11579,8 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-20",
-            "date_label": "2026-12-20(일)",
+            "date": "2026-12-21",
+            "date_label": "2026-12-21(월)",
             "time_pattaya": "오후 4시 (파타야)",
             "rank": 3,
             "emoji": "📅",
@@ -12007,9 +12007,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-18 23:11:05 KST",
+  "ct_synced_at": "2026-12-19 00:11:30 KST",
   "platform_missing": {
-    "updated_at": "2026-12-18 21:11",
+    "updated_at": "2026-12-18 22:11",
     "scanned_at": "2026-12-18T10:45:50.108Z",
     "total_missing": 1,
     "channels": [
@@ -12028,7 +12028,7 @@
           "thumb": "https://i.ytimg.com/vi/xZuoISsX2NE/maxresdefault.jpg",
           "date": "12/18",
           "date_ymd": "2026-12-18",
-          "days_ago": 0,
+          "days_ago": 1,
           "url": "https://www.youtube.com/watch?v=xZuoISsX2NE",
           "is_scheduled": false,
           "is_long": false,
@@ -12044,7 +12044,7 @@
           "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
           "date": "12/18",
           "date_ymd": "2026-12-18",
-          "days_ago": 0,
+          "days_ago": 1,
           "url": "https://www.youtube.com/watch?v=dVtN-63z7jE",
           "is_scheduled": false,
           "is_long": true,
@@ -12062,7 +12062,7 @@
               "thumb": "https://i.ytimg.com/vi/xZuoISsX2NE/maxresdefault.jpg",
               "date": "12/18",
               "date_ymd": "2026-12-18",
-              "days_ago": 0,
+              "days_ago": 1,
               "url": "https://www.youtube.com/watch?v=xZuoISsX2NE",
               "is_scheduled": false,
               "is_long": false,
@@ -12119,7 +12119,7 @@
               "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
               "date": "12/18",
               "date_ymd": "2026-12-18",
-              "days_ago": 0,
+              "days_ago": 1,
               "url": "https://www.youtube.com/watch?v=dVtN-63z7jE",
               "is_scheduled": false,
               "is_long": true,
@@ -12176,7 +12176,7 @@
               "thumb": "https://i.ytimg.com/vi/sw25OvSLX1U/maxresdefault.jpg",
               "date": "12/17",
               "date_ymd": "2026-12-17",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=sw25OvSLX1U",
               "is_scheduled": false,
               "is_long": false,
@@ -12233,7 +12233,7 @@
               "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
               "date": "12/16",
               "date_ymd": "2026-12-16",
-              "days_ago": 2,
+              "days_ago": 3,
               "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
               "is_scheduled": false,
               "is_long": false,
@@ -12290,7 +12290,7 @@
               "thumb": "https://i.ytimg.com/vi/IeVLIr46c9E/maxresdefault.jpg",
               "date": "12/15",
               "date_ymd": "2026-12-15",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=IeVLIr46c9E",
               "is_scheduled": false,
               "is_long": false,
@@ -12347,7 +12347,7 @@
               "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
               "date": "12/15",
               "date_ymd": "2026-12-15",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
               "is_scheduled": false,
               "is_long": true,
@@ -12404,7 +12404,7 @@
               "thumb": "https://i.ytimg.com/vi/UKw805NMnPo/maxresdefault.jpg",
               "date": "12/13",
               "date_ymd": "2026-12-13",
-              "days_ago": 5,
+              "days_ago": 6,
               "url": "https://www.youtube.com/watch?v=UKw805NMnPo",
               "is_scheduled": false,
               "is_long": false,
@@ -12461,7 +12461,7 @@
               "thumb": "https://i.ytimg.com/vi/cV7Qa-yUcL4/maxresdefault.jpg",
               "date": "12/12",
               "date_ymd": "2026-12-12",
-              "days_ago": 6,
+              "days_ago": 7,
               "url": "https://www.youtube.com/watch?v=cV7Qa-yUcL4",
               "is_scheduled": false,
               "is_long": false,
@@ -12518,7 +12518,7 @@
               "thumb": "https://i.ytimg.com/vi/coOvbS8IVXw/maxresdefault.jpg",
               "date": "12/9",
               "date_ymd": "2026-12-09",
-              "days_ago": 9,
+              "days_ago": 10,
               "url": "https://www.youtube.com/watch?v=coOvbS8IVXw",
               "is_scheduled": false,
               "is_long": true,
@@ -12629,7 +12629,7 @@
           "thumb": "https://i.ytimg.com/vi/AocNOGYjYKE/maxresdefault.jpg",
           "date": "12/18",
           "date_ymd": "2026-12-18",
-          "days_ago": 0,
+          "days_ago": 1,
           "url": "https://www.youtube.com/watch?v=AocNOGYjYKE",
           "is_scheduled": false,
           "is_long": false,
@@ -12645,7 +12645,7 @@
           "thumb": "https://i.ytimg.com/vi/vFEsc83j5r4/maxresdefault.jpg",
           "date": "12/15",
           "date_ymd": "2026-12-15",
-          "days_ago": 3,
+          "days_ago": 4,
           "url": "https://www.youtube.com/watch?v=vFEsc83j5r4",
           "is_scheduled": false,
           "is_long": true,
@@ -12663,7 +12663,7 @@
               "thumb": "https://i.ytimg.com/vi/AocNOGYjYKE/maxresdefault.jpg",
               "date": "12/18",
               "date_ymd": "2026-12-18",
-              "days_ago": 0,
+              "days_ago": 1,
               "url": "https://www.youtube.com/watch?v=AocNOGYjYKE",
               "is_scheduled": false,
               "is_long": false,
@@ -12708,7 +12708,7 @@
               "thumb": "https://i.ytimg.com/vi/6lxDYD2iDBg/maxresdefault.jpg",
               "date": "12/17",
               "date_ymd": "2026-12-17",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=6lxDYD2iDBg",
               "is_scheduled": false,
               "is_long": false,
@@ -12753,7 +12753,7 @@
               "thumb": "https://i.ytimg.com/vi/J30p6M9NE3A/maxresdefault.jpg",
               "date": "12/16",
               "date_ymd": "2026-12-16",
-              "days_ago": 2,
+              "days_ago": 3,
               "url": "https://www.youtube.com/watch?v=J30p6M9NE3A",
               "is_scheduled": false,
               "is_long": false,
@@ -12798,7 +12798,7 @@
               "thumb": "https://i.ytimg.com/vi/vFEsc83j5r4/maxresdefault.jpg",
               "date": "12/15",
               "date_ymd": "2026-12-15",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=vFEsc83j5r4",
               "is_scheduled": false,
               "is_long": true,
@@ -12855,7 +12855,7 @@
               "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
               "date": "12/14",
               "date_ymd": "2026-12-14",
-              "days_ago": 4,
+              "days_ago": 5,
               "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
               "is_scheduled": false,
               "is_long": false,
@@ -12900,7 +12900,7 @@
               "thumb": "https://i.ytimg.com/vi/-MYIbwJ7DU4/maxresdefault.jpg",
               "date": "12/13",
               "date_ymd": "2026-12-13",
-              "days_ago": 5,
+              "days_ago": 6,
               "url": "https://www.youtube.com/watch?v=-MYIbwJ7DU4",
               "is_scheduled": false,
               "is_long": false,
@@ -12945,7 +12945,7 @@
               "thumb": "https://i.ytimg.com/vi/TpqoOou34Mc/maxresdefault.jpg",
               "date": "12/12",
               "date_ymd": "2026-12-12",
-              "days_ago": 6,
+              "days_ago": 7,
               "url": "https://www.youtube.com/watch?v=TpqoOou34Mc",
               "is_scheduled": false,
               "is_long": false,
@@ -13033,7 +13033,7 @@
           "thumb": "https://i.ytimg.com/vi/Qc5mRihGAs4/maxresdefault.jpg",
           "date": "12/18",
           "date_ymd": "2026-12-18",
-          "days_ago": 0,
+          "days_ago": 1,
           "url": "https://www.youtube.com/watch?v=Qc5mRihGAs4",
           "is_scheduled": false,
           "is_long": false,
@@ -13052,7 +13052,7 @@
               "thumb": "https://i.ytimg.com/vi/Qc5mRihGAs4/maxresdefault.jpg",
               "date": "12/18",
               "date_ymd": "2026-12-18",
-              "days_ago": 0,
+              "days_ago": 1,
               "url": "https://www.youtube.com/watch?v=Qc5mRihGAs4",
               "is_scheduled": false,
               "is_long": false,
@@ -13109,7 +13109,7 @@
               "thumb": "https://i.ytimg.com/vi/rJRglB2NsH8/maxresdefault.jpg",
               "date": "12/17",
               "date_ymd": "2026-12-17",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=rJRglB2NsH8",
               "is_scheduled": false,
               "is_long": false,
@@ -13166,7 +13166,7 @@
               "thumb": "https://i.ytimg.com/vi/MutQ4DFixQw/maxresdefault.jpg",
               "date": "12/16",
               "date_ymd": "2026-12-16",
-              "days_ago": 2,
+              "days_ago": 3,
               "url": "https://www.youtube.com/watch?v=MutQ4DFixQw",
               "is_scheduled": false,
               "is_long": false,
@@ -13223,7 +13223,7 @@
               "thumb": "https://i.ytimg.com/vi/FSc3a55U-M0/maxresdefault.jpg",
               "date": "12/15",
               "date_ymd": "2026-12-15",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=FSc3a55U-M0",
               "is_scheduled": false,
               "is_long": false,
@@ -13280,7 +13280,7 @@
               "thumb": "https://i.ytimg.com/vi/tTsnZShIugs/maxresdefault.jpg",
               "date": "12/14",
               "date_ymd": "2026-12-14",
-              "days_ago": 4,
+              "days_ago": 5,
               "url": "https://www.youtube.com/watch?v=tTsnZShIugs",
               "is_scheduled": false,
               "is_long": false,
@@ -13337,7 +13337,7 @@
               "thumb": "https://i.ytimg.com/vi/KmaEkQxkBdg/maxresdefault.jpg",
               "date": "12/13",
               "date_ymd": "2026-12-13",
-              "days_ago": 5,
+              "days_ago": 6,
               "url": "https://www.youtube.com/watch?v=KmaEkQxkBdg",
               "is_scheduled": false,
               "is_long": false,
