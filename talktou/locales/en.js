@@ -1489,4 +1489,10 @@ window.TALKTOU_LOCALES["en"] = {
   "즉시 발급": "issued immediately",
   "• 체험 종료 후에도 매일 일반 번역": "• Even after trial, daily free reset of",
   "+ AI": "+ AI",
+  "요금제 비교": "Compare Plans",
+  "실시간 번역": "Live Translate",
+  "원어민 답장": "Native Reply",
+  "보이스·공부방": "Voice & Study",
+  "AI 비서·사입": "AI Assistant",
+  "섹션 빠른 이동": "Quick section navigation",
 };

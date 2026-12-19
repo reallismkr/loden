@@ -22,11 +22,11 @@
   <meta name="twitter:description" content="24개 언어 UI · 100+ 자동 번역 · Ctrl+Enter 0.5초 원어민 변환 · AI 보이스·공부방·AI 비서." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261219e" />
-  <script src="./talktou_shell.js?v=20261219e"></script>
-  <script src="./i18n.js?v=20261219e"></script>
-  <script defer src="./install_guide_modal.js?v=20261219e"></script>
-  <script defer src="./trial_otp.js?v=20261219e"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261219f" />
+  <script src="./talktou_shell.js?v=20261219f"></script>
+  <script src="./i18n.js?v=20261219f"></script>
+  <script defer src="./install_guide_modal.js?v=20261219f"></script>
+  <script defer src="./trial_otp.js?v=20261219f"></script>
   <style>
     /* === 1. Hero (Google AI Rhythm) === */
     .hero {
@@ -297,7 +297,7 @@
       overflow: visible;
     }
     .cmp-sticky-head {
-      position: sticky; top: 60px; z-index: 20;
+      position: sticky; top: 124px; z-index: 20;
       display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr);
       gap: 12px; align-items: center; padding: 16px 22px;
       background: var(--oc-bg); border-bottom: 1px solid var(--border);
@@ -354,7 +354,8 @@
     .cmp-foot-cta .btn { width: 100%; padding: 10px 14px; font-size: 13px; }
 
     /* === Section Headings === */
-    section.sec, #compare, #pricing, #features, #download { scroll-margin-top: 72px; }
+    main.container { position: relative; z-index: 1; }
+    section.sec, #compare, #pricing, #features, #download, .chapter[id] { scroll-margin-top: 132px; }
     section.sec { padding: 62px 0; }
     .sec-head { text-align: center; max-width: 680px; margin: 0 auto 40px; }
     .sec-eyebrow {
@@ -605,6 +606,7 @@
         grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr) minmax(0, 0.9fr);
         padding: 12px 13px; gap: 8px;
       }
+      .cmp-sticky-head { top: 112px; }
       .cmp-group summary { padding: 13px 14px; font-size: 13.2px; }
       .cmp-feat-link { font-size: 12px; }
       .cmp-val { font-size: 11.5px; }
@@ -616,6 +618,22 @@
   </style>
 </head>
 <body>
+  <!-- Scroll-Reactive Fixed Ambient Glow & Floating Section Pill Bar -->
+  <div class="tt-scroll-ambient" id="ttScrollAmbient" data-sec="1" aria-hidden="true">
+    <div class="tt-amb-orb-a"></div>
+    <div class="tt-amb-orb-b"></div>
+  </div>
+  <nav class="tt-float-nav" id="floatingSectionNav" data-sec="1" aria-label="섹션 빠른 이동" aria-hidden="true">
+    <div class="tt-float-pill">
+      <a href="#compare" class="tt-float-tab active" data-sec-target="compare" data-sec-idx="1">요금제 비교</a>
+      <a href="#ch-translate" class="tt-float-tab" data-sec-target="ch-translate" data-sec-idx="2">실시간 번역</a>
+      <a href="#ch-reply" class="tt-float-tab" data-sec-target="ch-reply" data-sec-idx="3">원어민 답장</a>
+      <a href="#ch-study" class="tt-float-tab" data-sec-target="ch-study" data-sec-idx="4">보이스·공부방</a>
+      <a href="#ch-sourcing" class="tt-float-tab" data-sec-target="ch-sourcing" data-sec-idx="5">AI 비서·사입</a>
+      <a href="#download" class="tt-float-tab" data-sec-target="download" data-sec-idx="6">다운로드</a>
+    </div>
+  </nav>
+
   <!-- Sticky 60px 1-Line Header -->
   <nav class="site-nav" aria-label="주 메뉴">
     <div class="container nav-inner">
@@ -948,7 +966,7 @@
         </details>
 
         <!-- Category 3 -->
-        <details class="cmp-group">
+        <details class="cmp-group" open>
           <summary>
             <span>📋 AI 비서 · 사입 · 내보내기</span>
             <span class="cmp-tog"><span class="lbl-hide">숨기기 ∧</span><span class="lbl-show">보기 ∨</span></span>
@@ -981,7 +999,7 @@
         </details>
 
         <!-- Category 4 -->
-        <details class="cmp-group">
+        <details class="cmp-group" open>
           <summary>
             <span>💻 기기 연동 · 테마 · 지원</span>
             <span class="cmp-tog"><span class="lbl-hide">숨기기 ∧</span><span class="lbl-show">보기 ∨</span></span>
@@ -1025,7 +1043,7 @@
 
       <div class="chapters">
         <!-- Chapter 1: Real-time Web & DM Translation -->
-        <article class="chapter">
+        <article class="chapter" id="ch-translate">
           <div class="ch-visual">
             <div class="vis-box">
               <div class="vis-top">
@@ -1061,7 +1079,7 @@
         </article>
 
         <!-- Chapter 2: Ctrl+Enter Native Reply & Tone -->
-        <article class="chapter rev">
+        <article class="chapter rev" id="ch-reply">
           <div class="ch-visual">
             <div class="vis-box">
               <div class="vis-top">
@@ -1093,7 +1111,7 @@
         </article>
 
         <!-- Chapter 3: Native AI Voice & Study Room -->
-        <article class="chapter">
+        <article class="chapter" id="ch-study">
           <div class="ch-visual">
             <div class="vis-box">
               <div class="vis-top">
@@ -1132,7 +1150,7 @@
         </article>
 
         <!-- Chapter 4: AI Assistant & Global Sourcing -->
-        <article class="chapter rev">
+        <article class="chapter rev" id="ch-sourcing">
           <div class="ch-visual">
             <div class="vis-box">
               <div class="vis-top">

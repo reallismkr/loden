@@ -71,9 +71,47 @@
     return [cr, cg, cb];
   }
 
+  function rgbToHsl(r, g, b) {
+    const rn = r / 255, gn = g / 255, bn = b / 255;
+    const max = Math.max(rn, gn, bn), min = Math.min(rn, gn, bn);
+    let h = 0, s = 0;
+    const l = (max + min) / 2;
+    if (max !== min) {
+      const d = max - min;
+      s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+      if (max === rn) h = ((gn - bn) / d + (gn < bn ? 6 : 0)) * 60;
+      else if (max === gn) h = ((bn - rn) / d + 2) * 60;
+      else h = ((rn - gn) / d + 4) * 60;
+    }
+    return [h, s * 100, l * 100];
+  }
+
+  function hslToHex(h, s, l) {
+    const hh = ((h % 360) + 360) % 360;
+    const sn = Math.max(0, Math.min(100, s)) / 100;
+    const ln = Math.max(0, Math.min(100, l)) / 100;
+    const c = (1 - Math.abs(2 * ln - 1)) * sn;
+    const x = c * (1 - Math.abs(((hh / 60) % 2) - 1));
+    const m = ln - c / 2;
+    let r = 0, g = 0, b = 0;
+    if (hh < 60) { r = c; g = x; }
+    else if (hh < 120) { r = x; g = c; }
+    else if (hh < 180) { g = c; b = x; }
+    else if (hh < 240) { g = x; b = c; }
+    else if (hh < 300) { r = x; b = c; }
+    else { r = c; b = x; }
+    const toHex = (v) => Math.round((v + m) * 255).toString(16).padStart(2, "0");
+    return "#" + toHex(r) + toHex(g) + toHex(b);
+  }
+
   function applyCustomColor(hex, persist = true) {
     const safe = /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(String(hex || "")) ? hex : "#38bdf8";
     const [r, g, b] = hexToRgb(safe);
+    const [h, s, l] = rgbToHsl(r, g, b);
+    const ambS = Math.max(58, Math.min(88, s < 18 ? 72 : s));
+    const ambL = Math.max(46, Math.min(58, l < 30 || l > 72 ? 54 : l));
+    const offsets = [0, 28, -32, 115, -95, 18];
+    const ambColors = offsets.map((off) => hslToHex(h + off, ambS, ambL));
     const dr = Math.round(6 + r * 0.085);
     const dg = Math.round(8 + g * 0.085);
     const db = Math.round(14 + b * 0.085);
@@ -96,6 +134,10 @@
     root.setProperty("--custom-btn-b", btnB);
     root.setProperty("--custom-btn-grad", `linear-gradient(135deg, ${btnA} 0%, ${btnB} 100%)`);
     root.setProperty("--custom-accent-light", accentLight);
+    root.setProperty("--custom-ceil-1", ambColors[0]);
+    root.setProperty("--custom-ceil-2", ambColors[1]);
+    root.setProperty("--custom-ceil-3", ambColors[2]);
+    ambColors.forEach((col, i) => root.setProperty(`--custom-amb-${i + 1}`, col));
     document.querySelectorAll('input[type="color"][data-custom-tint]').forEach((inp) => {
       if (inp.value.toLowerCase() !== safe.toLowerCase()) inp.value = safe;
     });
@@ -141,49 +183,131 @@
 
   function mountWaveAurora() {
     document.querySelectorAll(".hero-aurora").forEach((el, idx) => {
-      if (el.querySelector(".tt-wave-svg")) return;
-      const pfx = "ttw" + idx + "_";
+      if (el.querySelector(".tt-ceil-orb")) return;
+      const pfx = "ttc" + idx + "_";
       el.innerHTML =
-        `<svg class="tt-wave-svg" viewBox="0 0 1600 540" preserveAspectRatio="none" aria-hidden="true">` +
+        `<div class="tt-ceil-orb o1" aria-hidden="true"></div>` +
+        `<div class="tt-ceil-orb o2" aria-hidden="true"></div>` +
+        `<div class="tt-ceil-orb o3" aria-hidden="true"></div>` +
+        `<svg class="tt-silk-svg" viewBox="0 0 1600 210" preserveAspectRatio="xMidYMin slice" aria-hidden="true">` +
           `<defs>` +
-            `<filter id="${pfx}blurSoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="24" /></filter>` +
-            `<filter id="${pfx}blurSilk" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="11" /></filter>` +
+            `<filter id="${pfx}silk" x="-15%" y="-40%" width="130%" height="180%"><feGaussianBlur stdDeviation="5" /></filter>` +
             `<linearGradient id="${pfx}g1" x1="0%" y1="0%" x2="100%" y2="0%">` +
               `<stop offset="0%" style="stop-color:var(--wave-c1);stop-opacity:0" />` +
-              `<stop offset="16%" style="stop-color:var(--wave-c1);stop-opacity:0.95" />` +
-              `<stop offset="38%" style="stop-color:var(--wave-c2);stop-opacity:0.90" />` +
-              `<stop offset="60%" style="stop-color:var(--wave-c3);stop-opacity:0.92" />` +
-              `<stop offset="82%" style="stop-color:var(--wave-c4);stop-opacity:0.86" />` +
-              `<stop offset="100%" style="stop-color:var(--wave-c5);stop-opacity:0" />` +
+              `<stop offset="22%" style="stop-color:var(--wave-c1);stop-opacity:0.9" />` +
+              `<stop offset="52%" style="stop-color:var(--wave-c2);stop-opacity:0.95" />` +
+              `<stop offset="80%" style="stop-color:var(--wave-c3);stop-opacity:0.85" />` +
+              `<stop offset="100%" style="stop-color:var(--wave-c3);stop-opacity:0" />` +
             `</linearGradient>` +
             `<linearGradient id="${pfx}g2" x1="100%" y1="0%" x2="0%" y2="0%">` +
-              `<stop offset="0%" style="stop-color:var(--wave-c5);stop-opacity:0" />` +
-              `<stop offset="18%" style="stop-color:var(--wave-c5);stop-opacity:0.82" />` +
-              `<stop offset="44%" style="stop-color:var(--wave-c4);stop-opacity:0.88" />` +
-              `<stop offset="68%" style="stop-color:var(--wave-c3);stop-opacity:0.86" />` +
-              `<stop offset="88%" style="stop-color:var(--wave-c1);stop-opacity:0.78" />` +
+              `<stop offset="0%" style="stop-color:var(--wave-c3);stop-opacity:0" />` +
+              `<stop offset="28%" style="stop-color:var(--wave-c3);stop-opacity:0.8" />` +
+              `<stop offset="65%" style="stop-color:var(--wave-c1);stop-opacity:0.85" />` +
               `<stop offset="100%" style="stop-color:var(--wave-c2);stop-opacity:0" />` +
             `</linearGradient>` +
-            `<linearGradient id="${pfx}g3" x1="0%" y1="0%" x2="100%" y2="0%">` +
-              `<stop offset="0%" style="stop-color:var(--wave-c2);stop-opacity:0" />` +
-              `<stop offset="25%" style="stop-color:var(--wave-c2);stop-opacity:0.72" />` +
-              `<stop offset="52%" style="stop-color:var(--wave-c4);stop-opacity:0.78" />` +
-              `<stop offset="78%" style="stop-color:var(--wave-c5);stop-opacity:0.76" />` +
-              `<stop offset="100%" style="stop-color:var(--wave-c1);stop-opacity:0" />` +
-            `</linearGradient>` +
           `</defs>` +
-          `<g class="tt-wave-band w1" filter="url(#${pfx}blurSoft)">` +
-            `<path d="M-120 220 C 160 75, 420 355, 760 195 C 1080 45, 1340 310, 1720 155" fill="none" stroke="url(#${pfx}g1)" stroke-width="86" stroke-linecap="round" opacity="0.62" />` +
+          `<g class="tt-silk-band s1" filter="url(#${pfx}silk)">` +
+            `<path d="M-80 68 C 280 24, 580 112, 920 56 C 1220 12, 1420 96, 1680 48" fill="none" stroke="url(#${pfx}g1)" stroke-width="10" stroke-linecap="round" />` +
           `</g>` +
-          `<g class="tt-wave-band w2" filter="url(#${pfx}blurSoft)">` +
-            `<path d="M-140 150 C 220 315, 520 65, 860 230 C 1180 370, 1420 110, 1740 245" fill="none" stroke="url(#${pfx}g2)" stroke-width="74" stroke-linecap="round" opacity="0.54" />` +
-          `</g>` +
-          `<g class="tt-wave-band w3" filter="url(#${pfx}blurSilk)">` +
-            `<path d="M-100 190 C 200 105, 480 295, 820 170 C 1120 60, 1380 265, 1700 140" fill="none" stroke="url(#${pfx}g3)" stroke-width="26" stroke-linecap="round" opacity="0.78" />` +
-            `<path d="M-120 245 C 240 165, 560 320, 880 205 C 1180 100, 1440 280, 1720 190" fill="none" stroke="url(#${pfx}g1)" stroke-width="14" stroke-linecap="round" opacity="0.65" />` +
+          `<g class="tt-silk-band s2" filter="url(#${pfx}silk)">` +
+            `<path d="M-60 94 C 320 132, 660 36, 1020 88 C 1280 124, 1460 52, 1660 82" fill="none" stroke="url(#${pfx}g2)" stroke-width="6" stroke-linecap="round" opacity="0.82" />` +
           `</g>` +
         `</svg>`;
     });
+  }
+
+  function initScrollPillAndAmbient() {
+    const floatNav = document.getElementById("floatingSectionNav");
+    const ambient = document.getElementById("ttScrollAmbient");
+    if (!floatNav && !ambient) return;
+
+    const tabs = floatNav ? Array.from(floatNav.querySelectorAll(".tt-float-tab[data-sec-target]")) : [];
+    const sections = tabs.map((tab) => ({
+      tab,
+      idx: tab.getAttribute("data-sec-idx") || "1",
+      el: document.getElementById(tab.getAttribute("data-sec-target") || ""),
+    })).filter((s) => s.el);
+    if (!sections.length) return;
+
+    let activeIdx = "1";
+    let isVisible = false;
+
+    function setActive(idx, scrollTab) {
+      if (activeIdx === idx && ambient && ambient.getAttribute("data-sec") === idx) return;
+      activeIdx = idx;
+      if (ambient) ambient.setAttribute("data-sec", idx);
+      if (floatNav) floatNav.setAttribute("data-sec", idx);
+      tabs.forEach((t) => {
+        const hit = (t.getAttribute("data-sec-idx") || "") === idx;
+        t.classList.toggle("active", hit);
+        if (hit && scrollTab && window.innerWidth <= 768) {
+          try { t.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" }); } catch (_) {}
+        }
+      });
+    }
+
+    function updateVisibilityAndFallback() {
+      const firstRect = sections[0].el.getBoundingClientRect();
+      const show = firstRect.top < window.innerHeight * 0.72;
+      if (show !== isVisible) {
+        isVisible = show;
+        if (floatNav) {
+          floatNav.classList.toggle("visible", show);
+          floatNav.setAttribute("aria-hidden", String(!show));
+        }
+        if (ambient) ambient.classList.toggle("visible", show);
+      }
+      if (!show) return;
+      const mid = window.innerHeight * 0.42;
+      let best = sections[0];
+      let bestDist = Infinity;
+      for (const s of sections) {
+        const r = s.el.getBoundingClientRect();
+        if (r.top <= mid && r.bottom >= mid) { best = s; bestDist = 0; break; }
+        const dist = Math.min(Math.abs(r.top - mid), Math.abs(r.bottom - mid));
+        if (dist < bestDist) { bestDist = dist; best = s; }
+      }
+      setActive(best.idx, true);
+    }
+
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        let pick = null;
+        let topScore = -1;
+        entries.forEach((ent) => {
+          if (ent.isIntersecting && ent.intersectionRatio >= topScore) {
+            topScore = ent.intersectionRatio;
+            pick = ent.target;
+          }
+        });
+        if (pick) {
+          const found = sections.find((s) => s.el === pick);
+          if (found) setActive(found.idx, true);
+        }
+      }, { rootMargin: "-30% 0px -46% 0px", threshold: [0, 0.15, 0.4] });
+      sections.forEach((s) => io.observe(s.el));
+    }
+
+    tabs.forEach((t) => {
+      t.addEventListener("click", () => {
+        const idx = t.getAttribute("data-sec-idx") || "1";
+        setActive(idx, false);
+      });
+    });
+
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        updateVisibilityAndFallback();
+      });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    setActive("1", false);
+    updateVisibilityAndFallback();
   }
 
   function initThemeImmediately() {
@@ -207,6 +331,7 @@
     initThemeImmediately();
     renderBusinessFooter();
     mountWaveAurora();
+    initScrollPillAndAmbient();
 
     document.querySelectorAll("[data-set-tint]").forEach((el) => {
       el.addEventListener("click", (e) => {

@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  const VERSION = "20261219e";
+  const VERSION = "20261219f";
   const WIN_DL_URL = "https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe";
   const WIN_SHA256 = "1943523BCE3729D627756567EFFF487E65F99F5158A4FBB15774590F2BAE5D67";
   const CHROME_STORE_URL = "https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp";
