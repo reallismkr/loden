@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 16:03 KST",
+  "updated_at": "2026-12-19 16:25 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -18,6 +18,81 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1eMLOGUwMSIUH0MTAZc6LZUeLm3AY5ewk",
       "episodes": [
+        {
+          "episode_id": "SF17_1600도_전투기엔진",
+          "episode_title": "SF17 (1M · 역주행 연금) — 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ",
+          "updated_at": "2026-12-19",
+          "folder_url": "https://drive.google.com/drive/folders/1gZ7NCDFL_dTWC0WGab_mH9T9_oPSTIt6",
+          "schedule_note": "[2026-12-20(일) 20:00 KST (파타야 18:00)] 이후 또는 정규 [2026-12-22(화) 09:00 KST (파타야 07:00)] 트랙 A 1분 역주행 연금 (58.70초 · 광고 0초 · 아웃트로 0초 · 유튜브 [관련 동영상] LF05 본편 연결 권장)",
+          "videos": [
+            {
+              "name": "SF17_1600도_전투기엔진.mp4",
+              "filename": "SF17_1600도_전투기엔진.mp4",
+              "sizeMB": 67.73,
+              "viewUrl": "https://drive.google.com/file/d/1j9EuIMyYmayyAvmcioZoILx4yaf_HI83/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1j9EuIMyYmayyAvmcioZoILx4yaf_HI83&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (확정 · 35자 모바일 무잘림)",
+                  "note": "최종 0초 배너(🇨🇳 30년 걸릴텐데? / 🇰🇷 개발함..더 좋게ㅋ) 100% 싱크",
+                  "text": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 2026-12-11 역주행 완전 공백 규칙)",
+                  "text": ""
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 절대 금지 · 토론 유도)",
+                  "text": "전 세계 5개국만 쥔 1,600도 단결정 터빈 블레이드까지 국내 독자 개발로 뚫어낸 한국 기술진… 심장까지 완전히 국산화되는 날, KF-21이 세계 하늘을 어디까지 뒤집어 놓을지 여러분 생각은 어떠신가요?"
+                },
+                {
+                  "label": "유튜브 태그 (2026-12-11 역주행 완전 공백 규칙)",
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (45~65세 팩트 요약 · 토론 유도형)",
+                  "text": "한국이 '24,000파운드' 차세대 전투기 엔진 독자 개발 계획을 발표하자 중국이 발칵 뒤집혔습니다.\n\n✔️ 미국 F414와 크기는 똑같은데 최대 출력 24,000파운드, 기본 추력 15% 이상 상향 목표\n✔️ 쇳물도 녹는 1,600도 단결정 날개 — 이미 세계 5번째 대형 가스터빈 독자 개발 완료\n✔️ 45년간 항공엔진 1만 대 생산 + 미국 핵심 부품 납품하던 실전 공장 인프라 완비\n✔️ 심장까지 국산화되면 미국 수출 승인 족쇄 해제 → KF-21 글로벌 직수출 폭발\n\n이제는 진짜 만들 것 같아서 무섭기까지 하다는 평가, 여러분 생각은 어떠신가요?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (노광고 역주행 · 해시태그 0개 엄수)",
+                  "text": "한국이 '24,000파운드' 차세대 전투기 엔진 계획을 발표하자 중국이 발칵 뒤집힌 진짜 이유.\n\n기존 미국 F414와 크기는 같은데 초고온 소재와 연소 효율을 극한으로 끌어올려 최대 24,000파운드, 기본 추력 15% 이상 상향.\n게다가 이미 세계 5번째로 1,600도 대형 가스터빈을 독자 개발한 기술력에 45년 1만 대 생산 공장까지 깔려 있습니다.\n\n이제는 진짜 만들 것 같아서 무섭기까지 하네요."
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 + 해시태그 딱 5개)",
+                  "text": "한국이 '24,000파운드' 엔진 발표하자 중국이 경악한 진짜 이유ㄷㄷ #KF21 #전투기엔진 #K방산 #국산화 #밀리터리"
+                },
+                {
+                  "label": "틱톡 · 네이버 클립 고정 댓글 (외부 URL 금지)",
+                  "text": "1,600도 단결정 날개까지 뚫어낸 한국 기술진… 심장까지 국산화되면 KF-21이 어디까지 갈까요?"
+                }
+              ]
+            }
+          ]
+        },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
           "episode_title": "SF16 (2M · 리얼11) — 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
