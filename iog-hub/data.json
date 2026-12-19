@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 01:05 KST",
+  "updated_at": "2026-12-20 01:06 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5041,7 +5041,15 @@
         {
           "episode_id": "EP13_Trans_Alaska_Pipeline",
           "episode_title": "EP13 · Why This $8B Alaska Pipeline Secretly Freezes the Ground",
-          "duration_sec": 43.14,
+          "duration_sec": 43.19,
+          "drive_url": "https://drive.google.com/drive/folders/1h-AoAaSw7cHX1OCjqnL2XdQO1gh6or0L",
+          "videos": [
+            {
+              "filename": "EP13_Trans_Alaska_Pipeline_720p.mp4",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZAA4nrojt8yIjLWxbI2ne-gLhgiD3-Xm&export=download&confirm=t",
+              "sizeMB": 49.79
+            }
+          ],
           "schedule_kst": "2026-12-21 22:00 KST (13:00 UTC / 20:00 ICT)",
           "language": "English (United States)",
           "thumbnail_guide": "0.8s (Bright Alaskan snowy tundra + elevated silver zigzag pipeline + bold 3D floating '800 MILES · 145°F' banner) or 19.8s (X-Ray cutaway glowing gold ammonia heat pipe freezing underground permafrost)",
