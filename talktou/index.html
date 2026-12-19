@@ -22,9 +22,10 @@
   <meta name="twitter:description" content="24개 언어 UI · 100+ 자동 번역 · Ctrl+Enter 0.5초 원어민 변환 · AI 보이스·공부방·AI 비서." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261219c" />
-  <script src="./talktou_shell.js?v=20261219c"></script>
-  <script src="./i18n.js?v=20261219c"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261219d" />
+  <script src="./talktou_shell.js?v=20261219d"></script>
+  <script src="./i18n.js?v=20261219d"></script>
+  <script defer src="./install_guide_modal.js?v=20261219d"></script>
   <style>
     /* === 1. Hero (Google AI Rhythm) === */
     .hero {
@@ -32,15 +33,15 @@
       padding: 64px 0 36px;
     }
     .hero-icon {
-      width: 56px; height: 56px; margin: 0 auto 20px; border-radius: 17px;
+      width: 64px; height: 64px; margin: 0 auto 22px; border-radius: 19px;
       padding: 6px; background: var(--surface); border: 1px solid var(--border-glow);
-      box-shadow: 0 0 38px rgba(236, 72, 153, 0.30); display: grid; place-items: center;
+      box-shadow: 0 0 42px rgba(236, 72, 153, 0.34); display: grid; place-items: center;
     }
-    .hero-icon img { width: 100%; height: 100%; border-radius: 11px; display: block; }
+    .hero-icon img { width: 100%; height: 100%; border-radius: 13px; display: block; }
     .hero h1 {
-      font-size: clamp(30px, 4.8vw, 56px); font-weight: 850;
-      letter-spacing: -0.035em; line-height: 1.16; margin: 0 auto 16px;
-      max-width: 860px;
+      font-size: clamp(36px, 6vw, 72px); font-weight: 850;
+      letter-spacing: -0.04em; line-height: 1.12; margin: 0 auto 18px;
+      max-width: 980px;
     }
     .grad-text {
       background: linear-gradient(95deg, #fb923c 0%, #ec4899 42%, #a78bfa 74%, #64d2ff 100%);
@@ -58,13 +59,59 @@
     }
     .hero-cta-main { padding: 14px 28px; font-size: 15px; }
     .hero-subline {
-      font-size: 12.8px; color: var(--muted);
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 10px;
+      font-size: 13.2px; color: var(--muted);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 10px;
       margin-bottom: 34px;
+    }
+    .hero-free-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 12px; border-radius: 999px; font-weight: 800; font-size: 12.8px;
+      background: var(--accent-soft); border: 1px solid var(--border-glow); color: var(--text);
     }
     .hero-subline a { color: var(--accent-2); font-weight: 750; }
     .hero-subline a:hover { text-decoration: underline; }
     .hero-dot { opacity: 0.45; }
+
+    /* Unlimited Glow Badge + FUP Accessible Info Tooltip */
+    .unlim-wrap {
+      display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; position: relative;
+    }
+    .unlim-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 2px 9px; border-radius: 999px; font-weight: 850; font-size: 0.92em; line-height: 1.35;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(139, 92, 246, 0.26));
+      border: 1px solid rgba(100, 210, 255, 0.46); color: #7dd3fc;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.22); white-space: nowrap;
+    }
+    html[data-theme="light"] .unlim-badge {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.13), rgba(124, 58, 237, 0.13));
+      border-color: rgba(37, 99, 235, 0.34); color: #1d4ed8;
+      box-shadow: 0 2px 10px rgba(37, 99, 235, 0.14);
+    }
+    .fup-info-btn {
+      position: relative; display: inline-flex; align-items: center; justify-content: center;
+      width: 19px; height: 19px; border-radius: 50%; padding: 0; border: 1px solid var(--border);
+      background: var(--surface-soft); color: var(--muted); font-size: 11px; font-weight: 800; line-height: 1;
+      cursor: pointer; flex-shrink: 0; transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .fup-info-btn:hover, .fup-info-btn:focus-visible, .fup-info-btn.open {
+      color: var(--accent-2); border-color: var(--border-glow); background: var(--accent-soft); outline: none;
+    }
+    .fup-tooltip {
+      position: absolute; bottom: calc(100% + 9px); right: -8px; width: 262px; max-width: min(262px, 76vw);
+      padding: 10px 12px; border-radius: 12px; background: rgba(11, 16, 30, 0.97); color: #f8fafc;
+      border: 1px solid rgba(100, 210, 255, 0.36); font-size: 11.6px; font-weight: 550; line-height: 1.5;
+      text-align: left; white-space: normal; word-break: keep-all; pointer-events: none;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48); z-index: 80;
+      opacity: 0; visibility: hidden; transform: translateY(4px);
+      transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+    }
+    html[dir="rtl"] .fup-tooltip { right: auto; left: -8px; text-align: right; }
+    .fup-info-btn:hover .fup-tooltip,
+    .fup-info-btn:focus-visible .fup-tooltip,
+    .fup-info-btn.open .fup-tooltip {
+      opacity: 1; visibility: visible; transform: translateY(0);
+    }
 
     /* Hero Live Interactive Glass Preview */
     .hero-preview {
@@ -246,13 +293,14 @@
       max-width: 960px; margin: 0 auto;
       border-radius: 26px; background: var(--surface); border: 1px solid var(--border);
       backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      overflow: clip;
+      overflow: visible;
     }
     .cmp-sticky-head {
       position: sticky; top: 60px; z-index: 20;
       display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr);
       gap: 12px; align-items: center; padding: 16px 22px;
       background: var(--oc-bg); border-bottom: 1px solid var(--border);
+      border-radius: 25px 25px 0 0;
       backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
     }
     .cmp-col-title { font-size: 13px; font-weight: 800; color: var(--muted); }
@@ -299,6 +347,7 @@
       display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr);
       gap: 12px; align-items: center; padding: 16px 22px;
       background: var(--surface-soft); border-top: 1px solid var(--border);
+      border-radius: 0 0 25px 25px;
     }
     .cmp-foot-hint { font-size: 12.2px; color: var(--muted); }
     .cmp-foot-cta .btn { width: 100%; padding: 10px 14px; font-size: 13px; }
@@ -543,7 +592,7 @@
     }
     @media (max-width: 768px) {
       .hero { padding: 42px 0 26px; }
-      .hero h1 { font-size: 29px; margin-bottom: 14px; }
+      .hero h1 { font-size: clamp(32px, 8.2vw, 42px); margin-bottom: 14px; }
       .hero-sub { font-size: 14px; }
       .hero-cta-row .btn { width: 100%; max-width: 340px; }
       .hero-preview { padding: 14px; border-radius: 20px; }
@@ -621,20 +670,20 @@
 
     <header class="hero container">
       <div class="hero-icon">
-        <img src="./logo.svg" alt="TalktoU" width="44" height="44" />
+        <img src="./logo.svg" alt="TalktoU" width="52" height="52" />
       </div>
       <h1>복사·붙여넣기 없이,<br /><span class="grad-text">전 세계 모든 채팅을 원어민처럼</span></h1>
       <p class="hero-sub">24개 언어 UI · 100+ 실시간 자동 번역 · Ctrl+Enter 0.5초 원어민 답장 · 원어민 AI 보이스·공부방·AI 비서까지.</p>
 
       <div class="hero-cta-row">
-        <a href="https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp" target="_blank" rel="noopener noreferrer" class="btn btn-primary hero-cta-main">🧩 Chrome 웹 스토어 1클릭 무료 설치 →</a>
-        <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="btn btn-glass hero-cta-main">🖥️ Windows PC 앱 v3.6.8 다운로드</a>
+        <a href="https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp" target="_blank" rel="noopener noreferrer" class="btn btn-primary hero-cta-main" data-install-modal="chrome">🧩 Chrome 웹 스토어 1클릭 무료 설치 →</a>
+        <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="btn btn-primary hero-cta-main" data-install-modal="windows">🖥️ Windows PC 앱 v3.6.8 다운로드</a>
       </div>
 
       <p class="hero-subline">
-        <span>자동 발송 0% · 100% 수동 전송 안전 모드</span>
+        <span class="hero-free-pill">✨ 가입·카드 등록 없이 매일 번역 100회 + AI 5회 무료</span>
         <span class="hero-dot">·</span>
-        <span>매일 번역 100회 + AI 5회 무료 리셋</span>
+        <span>자동 발송 0% · 100% 수동 전송 안전 모드</span>
         <span class="hero-dot">·</span>
         <a href="#download">SmartScreen 안내 ↓</a>
       </p>
@@ -766,7 +815,7 @@
           <ul class="plan-ul">
             <li>
               <span class="plan-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></span>
-              <span><strong>프리미엄 AI 실시간 번역 · AI 5종 무제한</strong> (FUP 적용)</span>
+              <span><strong>프리미엄 AI 실시간 번역 · AI 5종</strong> <span class="unlim-wrap"><span class="unlim-badge">무제한</span><button type="button" class="fup-info-btn" aria-label="공정 사용 정책(FUP) 안내" data-fup-tip="1">ⓘ<span class="fup-tooltip" role="tooltip">공정 사용 정책(FUP): 일반 개인 사용은 사실상 무제한이며, 자동화·비정상 과부하 시에만 서비스 보호를 위해 일시 제한될 수 있습니다.</span></button></span></span>
             </li>
             <li>
               <span class="plan-ico ico-pink" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg></span>
@@ -844,7 +893,7 @@
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=master_toggle" data-guide-mode="panel" data-guide-feat="master_toggle" target="_blank" rel="noopener noreferrer"><span>일반 번역 일 한도</span><span class="cmp-arr">↗</span></a>
             <div class="cmp-val">매일 100회 리셋</div>
-            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+            <div class="cmp-val pro"><span class="unlim-wrap"><span class="unlim-badge">무제한</span><button type="button" class="fup-info-btn" aria-label="공정 사용 정책(FUP) 안내" data-fup-tip="1">ⓘ<span class="fup-tooltip" role="tooltip">공정 사용 정책(FUP): 일반 개인 사용은 사실상 무제한이며, 자동화·비정상 과부하 시에만 서비스 보호를 위해 일시 제한될 수 있습니다.</span></button></span></div>
           </div>
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=lang_select" data-guide-mode="panel" data-guide-feat="lang_select" target="_blank" rel="noopener noreferrer"><span>100+ 언어 자동 번역 &amp; 24언어 UI</span><span class="cmp-arr">↗</span></a>
@@ -877,7 +926,7 @@
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=tts_rate" data-guide-mode="panel" data-guide-feat="tts_rate" target="_blank" rel="noopener noreferrer"><span>원어민 남/여 AI 보이스</span><span class="cmp-arr">↗</span></a>
             <div class="cmp-val">일 5회 맛보기 (+무료 TTS)</div>
-            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+            <div class="cmp-val pro"><span class="unlim-wrap"><span class="unlim-badge">무제한</span><button type="button" class="fup-info-btn" aria-label="공정 사용 정책(FUP) 안내" data-fup-tip="1">ⓘ<span class="fup-tooltip" role="tooltip">공정 사용 정책(FUP): 일반 개인 사용은 사실상 무제한이며, 자동화·비정상 과부하 시에만 서비스 보호를 위해 일시 제한될 수 있습니다.</span></button></span></div>
           </div>
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=auto_speak" data-guide-mode="panel" data-guide-feat="auto_speak" target="_blank" rel="noopener noreferrer"><span>0.8x/1.0x 속도 &amp; 자동 음성 공부 모드</span><span class="cmp-arr">↗</span></a>
@@ -905,12 +954,12 @@
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=quick_chips" data-guide-mode="panel" data-guide-feat="quick_chips" target="_blank" rel="noopener noreferrer"><span>사진 클릭 · 화면 드래그 영역 캡처 OCR</span><span class="cmp-arr">↗</span></a>
             <div class="cmp-val">AI 일 5회 통합</div>
-            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+            <div class="cmp-val pro"><span class="unlim-wrap"><span class="unlim-badge">무제한</span><button type="button" class="fup-info-btn" aria-label="공정 사용 정책(FUP) 안내" data-fup-tip="1">ⓘ<span class="fup-tooltip" role="tooltip">공정 사용 정책(FUP): 일반 개인 사용은 사실상 무제한이며, 자동화·비정상 과부하 시에만 서비스 보호를 위해 일시 제한될 수 있습니다.</span></button></span></div>
           </div>
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=quick_chips" data-guide-mode="panel" data-guide-feat="quick_chips" target="_blank" rel="noopener noreferrer"><span>/? AI 원어민 답장 추천</span><span class="cmp-arr">↗</span></a>
             <div class="cmp-val">AI 일 5회 통합</div>
-            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+            <div class="cmp-val pro"><span class="unlim-wrap"><span class="unlim-badge">무제한</span><button type="button" class="fup-info-btn" aria-label="공정 사용 정책(FUP) 안내" data-fup-tip="1">ⓘ<span class="fup-tooltip" role="tooltip">공정 사용 정책(FUP): 일반 개인 사용은 사실상 무제한이며, 자동화·비정상 과부하 시에만 서비스 보호를 위해 일시 제한될 수 있습니다.</span></button></span></div>
           </div>
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=assistant&feat=asst_export" data-guide-mode="assistant" data-guide-feat="asst_export" target="_blank" rel="noopener noreferrer"><span>스마트 요약 &amp; 노션(MD)/구글시트(TSV·CSV) 내보내기</span><span class="cmp-arr">↗</span></a>
@@ -925,7 +974,7 @@
           <div class="cmp-row">
             <a class="cmp-feat-link" href="./guide.html?mode=assistant&feat=asst_nego_tpl" data-guide-mode="assistant" data-guide-feat="asst_nego_tpl" target="_blank" rel="noopener noreferrer"><span>자주 쓰는 단골 문구 템플릿</span><span class="cmp-arr">↗</span></a>
             <div class="cmp-val">최대 3개</div>
-            <div class="cmp-val pro">무제한</div>
+            <div class="cmp-val pro"><span class="unlim-badge">무제한</span></div>
           </div>
         </details>
 
@@ -968,7 +1017,7 @@
     <section id="features" class="sec">
       <div class="sec-head">
         <span class="sec-eyebrow">CORE WORKFLOWS</span>
-        <h2 class="sec-title">번역부터 원어민 답장·음성 공부·사입 정리까지, 딱 4가지</h2>
+        <h2 class="sec-title">번역부터 원어민 답장·음성 공부·사입 정리까지,<br /><span style="white-space:nowrap;">딱 4가지</span></h2>
         <p class="sec-sub">채팅창을 벗어나지 않고 필요한 모든 언어 작업을 0.5초 만에 끝내세요.</p>
       </div>
 
@@ -1141,7 +1190,7 @@
             <p>글로벌 웹 DM, 해외 커머스·소싱 채팅, 웹메일 등 모든 HTTPS 웹사이트에서 설치 즉시 실시간 번역을 시작합니다.</p>
           </div>
           <div>
-            <a href="https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp" target="_blank" rel="noopener noreferrer" class="btn btn-primary dl-btn">🧩 Chrome 웹 스토어에서 설치 →</a>
+            <a href="https://chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp" target="_blank" rel="noopener noreferrer" class="btn btn-primary dl-btn" data-install-modal="chrome">🧩 Chrome 웹 스토어에서 설치 →</a>
             <div class="dl-meta-row">
               <span>최소 권한 3종 · 무료 자동 업데이트</span>
               <a href="./welcome.html" style="color:var(--accent-2);font-weight:750;">설치 후 3초 가이드 →</a>
@@ -1150,7 +1199,7 @@
         </article>
 
         <!-- Card 2: Windows PC App v3.6.8 -->
-        <article class="dl-card">
+        <article class="dl-card featured">
           <div>
             <div class="dl-top">
               <span class="dl-tag">WINDOWS DESKTOP APP</span>
@@ -1160,7 +1209,7 @@
             <p>PC 메신저 채팅창 옆에 붙는 동일 Liquid Glass 오버레이 앱입니다. 무설치 단일 실행 파일(<code>.exe</code>)로 바로 실행됩니다.</p>
           </div>
           <div>
-            <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="btn btn-glass dl-btn" style="border-color:var(--border-glow);">🖥️ TalktoU_Desktop.exe 다운로드 (v3.6.8)</a>
+            <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="btn btn-primary dl-btn" data-install-modal="windows">🖥️ TalktoU_Desktop.exe 다운로드 (v3.6.8)</a>
             <div class="dl-meta-row">
               <button type="button" class="dl-link-btn" id="btnOpenSmartscreen">🛡️ SmartScreen 안심 실행 안내</button>
               <button type="button" class="dl-link-btn" id="btnCopySha" data-orig-label="SHA-256 복사">SHA-256 복사</button>
@@ -1676,7 +1725,26 @@
       document.getElementById("btnFooterSupport").addEventListener("click", openSup);
       document.getElementById("btnCloseSupport").addEventListener("click", closeSup);
       supModal.addEventListener("click", (e) => { if (e.target === supModal) closeSup(); });
-      document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeSs(); closeSup(); } });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeSs();
+          closeSup();
+          document.querySelectorAll(".fup-info-btn.open").forEach((b) => b.classList.remove("open"));
+        }
+      });
+
+      /* 5.5 FUP Info Tooltip Click/Touch Toggle */
+      document.querySelectorAll("[data-fup-tip]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const wasOpen = btn.classList.contains("open");
+          document.querySelectorAll(".fup-info-btn.open").forEach((b) => b.classList.remove("open"));
+          if (!wasOpen) btn.classList.add("open");
+        });
+      });
+      document.addEventListener("click", () => {
+        document.querySelectorAll(".fup-info-btn.open").forEach((b) => b.classList.remove("open"));
+      });
 
       let supCat = "bug";
       document.querySelectorAll("[data-sup-cat]").forEach((b) => {

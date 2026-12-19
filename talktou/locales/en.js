@@ -1474,4 +1474,11 @@ window.TALKTOU_LOCALES["en"] = {
   "언제든 1클릭 해지 가능 · 7일 이내 미사용 전액 환불": "Cancel anytime in 1 click · Full refund within 7 days if unused",
   "Free 무료 시작": "Start Free",
   "Pro 시작하기 →": "Start Pro →",
+
+  "✨ 가입·카드 등록 없이 매일 번역 100회 + AI 5회 무료": "✨ 100 free translations + 5 AI uses daily · No sign-up or card",
+  "프리미엄 AI 실시간 번역 · AI 5종": "Premium AI real-time translation · All 5 AI tools",
+  "공정 사용 정책(FUP) 안내": "Fair Usage Policy (FUP) Info",
+  "공정 사용 정책(FUP): 일반 개인 사용은 사실상 무제한이며, 자동화·비정상 과부하 시에만 서비스 보호를 위해 일시 제한될 수 있습니다.": "Fair Usage Policy (FUP): Virtually unlimited for normal personal use. Temporary limits apply only to automated abuse or extreme overload to protect service stability.",
+  "번역부터 원어민 답장·음성 공부·사입 정리까지,": "From translation to native replies, voice study & sourcing,",
+  "딱 4가지": "just 4 workflows",
 };

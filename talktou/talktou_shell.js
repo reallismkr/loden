@@ -139,6 +139,53 @@
     document.querySelectorAll("[data-tt-biz-line2]").forEach((el) => { el.textContent = line2; });
   }
 
+  function mountWaveAurora() {
+    document.querySelectorAll(".hero-aurora").forEach((el, idx) => {
+      if (el.querySelector(".tt-wave-svg")) return;
+      const pfx = "ttw" + idx + "_";
+      el.innerHTML =
+        `<svg class="tt-wave-svg" viewBox="0 0 1600 540" preserveAspectRatio="none" aria-hidden="true">` +
+          `<defs>` +
+            `<filter id="${pfx}blurSoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="24" /></filter>` +
+            `<filter id="${pfx}blurSilk" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="11" /></filter>` +
+            `<linearGradient id="${pfx}g1" x1="0%" y1="0%" x2="100%" y2="0%">` +
+              `<stop offset="0%" style="stop-color:var(--wave-c1);stop-opacity:0" />` +
+              `<stop offset="16%" style="stop-color:var(--wave-c1);stop-opacity:0.95" />` +
+              `<stop offset="38%" style="stop-color:var(--wave-c2);stop-opacity:0.90" />` +
+              `<stop offset="60%" style="stop-color:var(--wave-c3);stop-opacity:0.92" />` +
+              `<stop offset="82%" style="stop-color:var(--wave-c4);stop-opacity:0.86" />` +
+              `<stop offset="100%" style="stop-color:var(--wave-c5);stop-opacity:0" />` +
+            `</linearGradient>` +
+            `<linearGradient id="${pfx}g2" x1="100%" y1="0%" x2="0%" y2="0%">` +
+              `<stop offset="0%" style="stop-color:var(--wave-c5);stop-opacity:0" />` +
+              `<stop offset="18%" style="stop-color:var(--wave-c5);stop-opacity:0.82" />` +
+              `<stop offset="44%" style="stop-color:var(--wave-c4);stop-opacity:0.88" />` +
+              `<stop offset="68%" style="stop-color:var(--wave-c3);stop-opacity:0.86" />` +
+              `<stop offset="88%" style="stop-color:var(--wave-c1);stop-opacity:0.78" />` +
+              `<stop offset="100%" style="stop-color:var(--wave-c2);stop-opacity:0" />` +
+            `</linearGradient>` +
+            `<linearGradient id="${pfx}g3" x1="0%" y1="0%" x2="100%" y2="0%">` +
+              `<stop offset="0%" style="stop-color:var(--wave-c2);stop-opacity:0" />` +
+              `<stop offset="25%" style="stop-color:var(--wave-c2);stop-opacity:0.72" />` +
+              `<stop offset="52%" style="stop-color:var(--wave-c4);stop-opacity:0.78" />` +
+              `<stop offset="78%" style="stop-color:var(--wave-c5);stop-opacity:0.76" />` +
+              `<stop offset="100%" style="stop-color:var(--wave-c1);stop-opacity:0" />` +
+            `</linearGradient>` +
+          `</defs>` +
+          `<g class="tt-wave-band w1" filter="url(#${pfx}blurSoft)">` +
+            `<path d="M-120 220 C 160 75, 420 355, 760 195 C 1080 45, 1340 310, 1720 155" fill="none" stroke="url(#${pfx}g1)" stroke-width="86" stroke-linecap="round" opacity="0.62" />` +
+          `</g>` +
+          `<g class="tt-wave-band w2" filter="url(#${pfx}blurSoft)">` +
+            `<path d="M-140 150 C 220 315, 520 65, 860 230 C 1180 370, 1420 110, 1740 245" fill="none" stroke="url(#${pfx}g2)" stroke-width="74" stroke-linecap="round" opacity="0.54" />` +
+          `</g>` +
+          `<g class="tt-wave-band w3" filter="url(#${pfx}blurSilk)">` +
+            `<path d="M-100 190 C 200 105, 480 295, 820 170 C 1120 60, 1380 265, 1700 140" fill="none" stroke="url(#${pfx}g3)" stroke-width="26" stroke-linecap="round" opacity="0.78" />` +
+            `<path d="M-120 245 C 240 165, 560 320, 880 205 C 1180 100, 1440 280, 1720 190" fill="none" stroke="url(#${pfx}g1)" stroke-width="14" stroke-linecap="round" opacity="0.65" />` +
+          `</g>` +
+        `</svg>`;
+    });
+  }
+
   function initThemeImmediately() {
     let savedMode = "dark";
     let savedTint = "default";
@@ -159,6 +206,7 @@
   function bindShellUI() {
     initThemeImmediately();
     renderBusinessFooter();
+    mountWaveAurora();
 
     document.querySelectorAll("[data-set-tint]").forEach((el) => {
       el.addEventListener("click", (e) => {
