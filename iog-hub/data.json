@@ -12260,7 +12260,7 @@
   "ct_synced_at": "2026-12-19 16:54:43 KST",
   "platform_missing": {
     "updated_at": "2026-12-19 15:35",
-    "scanned_at": "2026-12-19T08:35:37.000Z",
+    "scanned_at": "2026-12-19T08:35:54.000Z",
     "total_missing": 0,
     "channels": [
       {
@@ -12943,12 +12943,12 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7716378645857635605",
-                "status": "ok",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "세게 한 대 찰싹 때려줘야 입 여는 60년 전설의 특수부대 괴물 총 MP5🔥 반동이 너무 순해서 처음 쏴봐도 광대 승천ㄷㄷ ...",
-                "scanned_date": "12/11"
+                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리 #비스트모드",
+                "scanned_date": "12/19 18:00"
               }
             ],
             "missing_count": 0
@@ -13259,12 +13259,12 @@
             "key": "beastmode:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7716378645857635605",
-            "status": "ok",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "세게 한 대 찰싹 때려줘야 입 여는 60년 전설의 특수부대 괴물 총 MP5🔥 반동이 너무 순해서 처음 쏴봐도 광대 승천ㄷㄷ ...",
-            "scanned_date": "12/11",
+            "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리 #비스트모드",
+            "scanned_date": "12/19 18:00",
             "missing_count": 0
           }
         ],
