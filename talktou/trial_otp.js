@@ -42,6 +42,10 @@
       errOtpRemain: (n) => `인증 코드가 일치하지 않습니다. (남은 시도 횟수: ${n}회)`,
       errOtpExpired: "인증 코드가 만료되었거나 잠겼습니다. [다시 보내기]를 눌러 새 코드를 받아 주세요.",
       errRateLimit: "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요.",
+      errRateLimitSec: (sec) => `요청이 너무 많습니다. 약 ${sec}초 후 다시 시도해 주세요.`,
+      errEmailSendFailed: "인증 메일 발송에 실패했습니다. 이메일 주소를 확인한 뒤 잠시 후 다시 시도해 주세요.",
+      errServiceUnavailable: "현재 인증 서버가 일시 점검 중입니다. 잠시 후 다시 시도해 주세요.",
+      errCopyFailed: "자동 복사에 실패했습니다. 위 라이선스 키를 직접 선택해 복사해 주세요.",
       errNetwork: "서버 연결에 실패했습니다. 잠시 후 다시 시도하거나 talktou@tolog.kr로 문의해 주세요.",
     },
     en: {
@@ -75,6 +79,10 @@
       errOtpRemain: (n) => `The verification code does not match. (${n} attempts remaining)`,
       errOtpExpired: "The code has expired or been locked. Please click [Resend code] for a new one.",
       errRateLimit: "Too many requests. Please wait a moment and try again.",
+      errRateLimitSec: (sec) => `Too many requests. Please wait about ${sec}s and try again.`,
+      errEmailSendFailed: "Failed to send the verification email. Please check your address and try again shortly.",
+      errServiceUnavailable: "The verification service is temporarily unavailable. Please try again in a moment.",
+      errCopyFailed: "Automatic copy failed. Please select and copy the license key above manually.",
       errNetwork: "Could not reach the server. Please try again shortly or contact talktou@tolog.kr.",
     },
     ja: {
@@ -108,6 +116,10 @@
       errOtpRemain: (n) => `認証コードが一致しません。（残り試行回数：${n}回）`,
       errOtpExpired: "認証コードの期限が切れたかロックされました。「再送信」から新しいコードを取得してください。",
       errRateLimit: "リクエストが多すぎます。しばらくしてからもう一度お試しください。",
+      errRateLimitSec: (sec) => `リクエストが多すぎます。約${sec}秒後にもう一度お試しください。`,
+      errEmailSendFailed: "認証メールの送信に失敗しました。メールアドレスを確認のうえ、しばらくしてから再度お試しください。",
+      errServiceUnavailable: "現在認証サービスが一時的に利用できません。しばらくしてからもう一度お試しください。",
+      errCopyFailed: "自動コピーに失敗しました。上のライセンスキーを手動で選択してコピーしてください。",
       errNetwork: "サーバーに接続できませんでした。しばらくしてからお試しいただくか talktou@tolog.kr までご連絡ください。",
     },
     th: {
@@ -141,6 +153,10 @@
       errOtpRemain: (n) => `รหัสยืนยันไม่ถูกต้อง (เหลือโอกาสอีก ${n} ครั้ง)`,
       errOtpExpired: "รหัสหมดอายุหรือถูกล็อก กรุณากด [ส่งรหัสอีกครั้ง]",
       errRateLimit: "มีการส่งคำขอมากเกินไป กรุณารอสักครู่แล้วลองใหม่",
+      errRateLimitSec: (sec) => `มีการส่งคำขอมากเกินไป กรุณารอประมาณ ${sec} วินาทีแล้วลองใหม่`,
+      errEmailSendFailed: "ส่งอีเมลยืนยันไม่สำเร็จ กรุณาตรวจสอบที่อยู่อีเมลแล้วลองใหม่ในอีกสักครู่",
+      errServiceUnavailable: "ระบบยืนยันไม่พร้อมใช้งานชั่วคราว กรุณาลองใหม่อีกครั้งในอีกสักครู่",
+      errCopyFailed: "คัดลอกอัตโนมัติไม่สำเร็จ กรุณาเลือกและคัดลอกคีย์ด้านบนด้วยตนเอง",
       errNetwork: "เชื่อมต่อเซิร์ฟเวอร์ไม่สำเร็จ กรุณาลองใหม่หรือติดต่อ talktou@tolog.kr",
     },
     es: {
@@ -174,6 +190,10 @@
       errOtpRemain: (n) => `El código no coincide. (Intentos restantes: ${n})`,
       errOtpExpired: "El código expiró o se bloqueó. Pulsa [Reenviar código] para pedir uno nuevo.",
       errRateLimit: "Demasiadas solicitudes. Espera un momento e inténtalo de nuevo.",
+      errRateLimitSec: (sec) => `Demasiadas solicitudes. Espera unos ${sec} s e inténtalo de nuevo.`,
+      errEmailSendFailed: "No se pudo enviar el correo de verificación. Revisa tu dirección e inténtalo de nuevo.",
+      errServiceUnavailable: "El servicio de verificación no está disponible temporalmente. Inténtalo más tarde.",
+      errCopyFailed: "Error al copiar automáticamente. Selecciona y copia la clave de licencia manualmente.",
       errNetwork: "Error de conexión con el servidor. Inténtalo de nuevo o escribe a talktou@tolog.kr.",
     },
     "zh-TW": {
@@ -207,6 +227,10 @@
       errOtpRemain: (n) => `驗證碼不正確。（剩餘嘗試次數：${n} 次）`,
       errOtpExpired: "驗證碼已過期或鎖定，請點擊「重新寄送」取得新驗證碼。",
       errRateLimit: "請求過於頻繁，請稍後再試。",
+      errRateLimitSec: (sec) => `請求過於頻繁，請於約 ${sec} 秒後再試。`,
+      errEmailSendFailed: "驗證郵件寄送失敗，請確認信箱地址後稍後再試。",
+      errServiceUnavailable: "驗證服務暫時無法使用，請稍後再試。",
+      errCopyFailed: "自動複製失敗，請手動選取上方的授權序號進行複製。",
       errNetwork: "無法連線至伺服器，請稍後再試或來信 talktou@tolog.kr。",
     },
     pt: {
@@ -240,6 +264,10 @@
       errOtpRemain: (n) => `Código incorreto. (Tentativas restantes: ${n})`,
       errOtpExpired: "Código expirado ou bloqueado. Clique em [Reenviar código] para solicitar um novo.",
       errRateLimit: "Muitas solicitações. Aguarde um momento e tente novamente.",
+      errRateLimitSec: (sec) => `Muitas solicitações. Aguarde cerca de ${sec}s e tente novamente.`,
+      errEmailSendFailed: "Falha ao enviar o e-mail de verificação. Verifique o endereço e tente novamente.",
+      errServiceUnavailable: "O serviço de verificação está temporariamente indisponível. Tente novamente em breve.",
+      errCopyFailed: "Falha na cópia automática. Selecione e copie a chave de licença acima manualmente.",
       errNetwork: "Falha ao conectar ao servidor. Tente novamente ou escreva para talktou@tolog.kr.",
     },
     de: {
@@ -273,6 +301,10 @@
       errOtpRemain: (n) => `Falscher Code. (Verbleibende Versuche: ${n})`,
       errOtpExpired: "Der Code ist abgelaufen oder gesperrt. Klicke auf [Code erneut senden].",
       errRateLimit: "Zu viele Anfragen. Bitte warte kurz und versuche es erneut.",
+      errRateLimitSec: (sec) => `Zu viele Anfragen. Bitte warte ca. ${sec} Sek. und versuche es erneut.`,
+      errEmailSendFailed: "Bestätigungs-E-Mail konnte nicht gesendet werden. Bitte prüfe deine Adresse und versuche es erneut.",
+      errServiceUnavailable: "Der Bestätigungsdienst ist vorübergehend nicht verfügbar. Bitte versuche es gleich erneut.",
+      errCopyFailed: "Automatisches Kopieren fehlgeschlagen. Bitte markiere und kopiere den Lizenzschlüssel oben manuell.",
       errNetwork: "Verbindung zum Server fehlgeschlagen. Bitte versuche es später oder schreibe an talktou@tolog.kr.",
     },
     ar: {
@@ -306,6 +338,10 @@
       errOtpRemain: (n) => `رمز التحقق غير متطابق. (المحاولات المتبقية: ${n})`,
       errOtpExpired: "انتهت صلاحية الرمز أو تم قفله. اضغط على [إعادة الإرسال] لطلب رمز جديد.",
       errRateLimit: "طلبات كثيرة جداً. يرجى الانتظار قليلاً ثم المحاولة مجدداً.",
+      errRateLimitSec: (sec) => `طلبات كثيرة جداً. يرجى الانتظار نحو ${sec} ثانية ثم المحاولة مجدداً.`,
+      errEmailSendFailed: "تعذر إرسال بريد التحقق. يرجى التأكد من صحة البريد الإلكتروني والمحاولة لاحقاً.",
+      errServiceUnavailable: "خدمة التحقق غير متاحة مؤقتاً. يرجى المحاولة بعد قليل.",
+      errCopyFailed: "فشل النسخ التلقائي. يرجى تحديد مفتاح الترخيص أعلاه ونسخه يدوياً.",
       errNetwork: "تعذر الاتصال بالخادم. يرجى المحاولة لاحقاً أو مراسلتنا عبر talktou@tolog.kr.",
     },
   };
@@ -339,7 +375,7 @@
   }
 
   function mapError(t, status, data) {
-    const code = String((data && (data.code || data.error_code)) || "").toUpperCase();
+    const code = String((data && (data.code || data.error_code || (typeof data.error === "string" ? data.error : ""))) || "").toUpperCase();
     if (code === "DISPOSABLE_EMAIL") return t.errDisposable;
     if (code === "ALREADY_CLAIMED" || code === "ALREADY_USED") return t.errClaimed;
     if (code === "OTP_EXPIRED" || code === "OTP_LOCKED") return t.errOtpExpired;
@@ -348,12 +384,18 @@
       if (typeof rem === "number" && rem >= 0) return t.errOtpRemain(rem);
       return t.errOtpInvalid;
     }
-    if (code === "RATE_LIMITED" || status === 429) return t.errRateLimit;
+    if (code === "EMAIL_SEND_FAILED") return t.errEmailSendFailed;
+    if (code === "SERVICE_UNAVAILABLE" || status === 503) return t.errServiceUnavailable;
+    if (code === "RATE_LIMITED" || status === 429) {
+      const retry = Number(data && data.retry_after);
+      if (Number.isFinite(retry) && retry > 0) return t.errRateLimitSec(Math.ceil(retry));
+      return t.errRateLimit;
+    }
     if (code === "INVALID_EMAIL") return t.errInvalidEmail;
     return (data && data.message) || t.errNetwork;
   }
 
-  function copyText(text, onOk) {
+  function copyText(text, onOk, onFail) {
     const fallback = () => {
       try {
         const ta = document.createElement("textarea");
@@ -361,17 +403,29 @@
         ta.setAttribute("readonly", "");
         ta.style.cssText = "position:fixed;top:-9999px;opacity:0;";
         document.body.appendChild(ta);
+        ta.focus();
         ta.select();
+        ta.setSelectionRange(0, text.length);
         const ok = document.execCommand("copy");
         ta.remove();
-        if (ok) onOk();
-      } catch (_) {}
+        if (ok) {
+          if (onOk) onOk();
+          return true;
+        }
+        if (onFail) onFail();
+        return false;
+      } catch (_) {
+        if (onFail) onFail();
+        return false;
+      }
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(onOk).catch(fallback);
-    } else {
-      fallback();
+      return navigator.clipboard.writeText(text).then(() => {
+        if (onOk) onOk();
+        return true;
+      }).catch(() => fallback());
     }
+    return Promise.resolve(fallback());
   }
 
   function injectStyles() {
@@ -585,6 +639,7 @@
     }
 
     async function requestOtp(isResend) {
+      if (state.busy) return;
       const lang = getLang();
       const t = I18N[lang] || I18N.ko;
       const email = (isResend ? state.email : q("emailInp").value).trim();
@@ -596,6 +651,7 @@
       state.busy = true;
       q("btnSend").disabled = true;
       q("btnResend").disabled = true;
+      q("btnChangeEmail").disabled = true;
       setMsg("", "");
       renderTexts();
       try {
@@ -620,11 +676,13 @@
         state.busy = false;
         q("btnSend").disabled = false;
         q("btnResend").disabled = false;
+        q("btnChangeEmail").disabled = false;
         renderTexts();
       }
     }
 
     async function verifyOtp() {
+      if (state.busy) return;
       const lang = getLang();
       const t = I18N[lang] || I18N.ko;
       const code = (q("codeInp").value || "").replace(/\D/g, "").trim();
@@ -634,6 +692,8 @@
       }
       state.busy = true;
       q("btnVerify").disabled = true;
+      q("btnResend").disabled = true;
+      q("btnChangeEmail").disabled = true;
       setMsg("", "");
       renderTexts();
       try {
@@ -657,6 +717,8 @@
       } finally {
         state.busy = false;
         q("btnVerify").disabled = false;
+        q("btnResend").disabled = false;
+        q("btnChangeEmail").disabled = false;
         renderTexts();
       }
     }
@@ -668,6 +730,7 @@
     q("codeInp").addEventListener("input", () => { q("codeInp").value = q("codeInp").value.replace(/\D/g, "").slice(0, 6); });
     q("btnResend").addEventListener("click", () => requestOtp(true));
     q("btnChangeEmail").addEventListener("click", () => {
+      if (state.busy) return;
       state.step = 1;
       setMsg("", "");
       renderTexts();
@@ -680,11 +743,15 @@
         const t = I18N[getLang()] || I18N.ko;
         btn.classList.add("copied");
         btn.textContent = t.btnCopied;
+        setMsg("", "");
         if (state.copyTimer) clearTimeout(state.copyTimer);
         state.copyTimer = setTimeout(() => {
           btn.classList.remove("copied");
           btn.textContent = (I18N[getLang()] || I18N.ko).btnCopy;
         }, 2200);
+      }, () => {
+        const t = I18N[getLang()] || I18N.ko;
+        setMsg("err", t.errCopyFailed);
       });
     });
 
