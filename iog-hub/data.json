@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 08:29 (파타야)",
+  "updated_at": "2026-12-19 08:30 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -8252,6 +8252,10 @@
               "name": "YouTube Shorts",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "SF04(L) — 출격 전 활주로에 기름을 줄줄 흘리는 SR-71 블랙버드의 소름 돋는 비밀 (59초)"
+                },
+                {
                   "label": "제목 (끝에 #shorts)",
                   "text": "출격 전 활주로에 기름을 줄줄 흘리는 미군 전투기의 소름 돋는 비밀 #shorts"
                 },
@@ -8327,7 +8331,8 @@
             "recommended_at": "오후 6시 30분 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-20(일)]"
+          "schedule_note": "[2026-12-20(일)]",
+          "yt_title": "SF04(L) — 출격 전 활주로에 기름을 줄줄 흘리는 SR-71 블랙버드의 소름 돋는 비밀 (59초)"
         },
         {
           "episode_id": "SF03(L)_A10_킴캠벨바그다드_261215",
@@ -12287,8 +12292,8 @@
   ],
   "ct_synced_at": "2026-12-19 10:26:56 KST",
   "platform_missing": {
-    "updated_at": "2026-12-19 08:29",
-    "scanned_at": "2026-12-19T01:29:05.000Z",
+    "updated_at": "2026-12-19 08:30",
+    "scanned_at": "2026-12-19T01:29:10.000Z",
     "total_missing": 0,
     "channels": [
       {
