@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 20:59 (파타야)",
+  "updated_at": "2026-12-19 21:20 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -12336,8 +12336,8 @@
   ],
   "ct_synced_at": "2026-12-19 22:53:21 KST",
   "platform_missing": {
-    "updated_at": "2026-12-19 20:59",
-    "scanned_at": "2026-12-19T08:38:21.000Z",
+    "updated_at": "2026-12-19 21:20",
+    "scanned_at": "2026-12-19T14:20:39.000Z",
     "total_missing": 1,
     "channels": [
       {
@@ -13031,11 +13031,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "활주로에 기름이 줄줄 새야만 날 수 있었던 마하 3.2 괴물 SR-71 블랙버드 내부 완전 해부 🚀 #SR71 #블랙버드 #전투기 #밀리터리 #비스트모드",
-                "scanned_date": "12/19 18:30"
+                "scanned_date": "12/19"
               }
             ],
             "missing_count": 0
