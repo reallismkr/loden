@@ -2274,5 +2274,11 @@ window.ONECLIP_LOCALES["en"] = {
   "결제 지역 선택": "Select Billing Region",
   "추가 기능 및 안내": "More Features and Resources",
   "★ Creator PRO 30일 패스": "★ Creator PRO 30-Day Pass",
-  "✓ Creator PRO 이용 중 (30일 연장)": "✓ Creator PRO Active (Extend 30 Days)"
+  "✓ Creator PRO 이용 중 (30일 연장)": "✓ Creator PRO Active (Extend 30 Days)",
+  "2026년 12월 19일": "December 19, 2026",
+  "2026년 12월 19일 ·": "December 19, 2026 ·",
+  ")에만 자동 기록됩니다(외부 미전송 · 68개 보호 사이트 제외 · 패널 내 원클릭 버튼으로 언제든 삭제 가능).": ") and never transmitted externally (68+ protected domains excluded · clearable anytime in 1 click).",
+  "사용자가 AI 자막·텍스트·오버레이 클린업, AI 배경 제거(누끼), AI 보컬·MR 분리 또는 AI 자막 SRT 생성 작업을 명시적으로 실행한 경우에 한해 해당 영상·음성·이미지 파일이 암호화된 HTTPS 구간을 통해": "Only when you explicitly run AI subtitle/text/overlay cleanup, lossless AI background removal, AI vocal/instrumental (MR) separation, or AI subtitle (SRT) generation is the video, audio, or image file transmitted over encrypted HTTPS to",
+  "68개 이상의 보호 도메인": "68+ protected domains",
+  "(AI 자막·텍스트·오버레이 클린업, AI 배경 제거(누끼), AI 보컬·MR 분리, AI 자막 SRT 생성 GPU 임시 처리 / 미국 등 글로벌 GPU 리전): 사용자가 명시적으로 요청한 영상·음성·이미지 파일.": "(Temporary GPU processing for AI subtitle/text/overlay cleanup, lossless AI background removal, AI vocal/MR separation, and AI subtitle SRT generation / US & global GPU regions): Video, audio, or image files explicitly submitted by the user."
 };

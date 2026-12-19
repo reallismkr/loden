@@ -2274,5 +2274,11 @@ window.ONECLIP_LOCALES["es"] = {
   "결제 지역 선택": "Seleccionar región de pago",
   "추가 기능 및 안내": "Más funciones y recursos",
   "★ Creator PRO 30일 패스": "★ Pase Creator PRO de 30 días",
-  "✓ Creator PRO 이용 중 (30일 연장)": "✓ Creator PRO activo (Extender 30 días)"
+  "✓ Creator PRO 이용 중 (30일 연장)": "✓ Creator PRO activo (Extender 30 días)",
+  "2026년 12월 19일": "19 de diciembre de 2026",
+  "2026년 12월 19일 ·": "19 de diciembre de 2026 ·",
+  ")에만 자동 기록됩니다(외부 미전송 · 68개 보호 사이트 제외 · 패널 내 원클릭 버튼으로 언제든 삭제 가능).": ") y nunca se transmiten externamente (más de 68 dominios protegidos excluidos · borrables en 1 clic en cualquier momento).",
+  "사용자가 AI 자막·텍스트·오버레이 클린업, AI 배경 제거(누끼), AI 보컬·MR 분리 또는 AI 자막 SRT 생성 작업을 명시적으로 실행한 경우에 한해 해당 영상·음성·이미지 파일이 암호화된 HTTPS 구간을 통해": "Solo cuando ejecutas explícitamente la limpieza IA de subtítulos/texto/superposiciones, eliminación de fondo IA sin pérdida, separación IA de voz/instrumental (MR) o generación IA de subtítulos (SRT), el archivo de video, audio o imagen se transmite por HTTPS cifrado a",
+  "68개 이상의 보호 도메인": "más de 68 dominios protegidos",
+  "(AI 자막·텍스트·오버레이 클린업, AI 배경 제거(누끼), AI 보컬·MR 분리, AI 자막 SRT 생성 GPU 임시 처리 / 미국 등 글로벌 GPU 리전): 사용자가 명시적으로 요청한 영상·음성·이미지 파일.": "(Procesamiento GPU temporal para limpieza IA de subtítulos/texto/superposiciones, eliminación de fondo IA sin pérdida, separación IA de voz/MR y generación IA de subtítulos SRT / regiones GPU de EE. UU. y globales): Archivos de video, audio o imagen enviados explícitamente por el usuario."
 };
