@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 08:15 (파타야)",
+  "updated_at": "2026-12-19 08:16 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -163,6 +163,10 @@
               "id": "youtube",
               "name": "YouTube Shorts",
               "items": [
+                {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
+                },
                 {
                   "label": "제목 1안 (확정 · 총괄 93점 · 39자 모바일 무잘림)",
                   "note": "날짜 0% + '비밀 단톡방' 비유 + 미국 경악 직구 훅",
@@ -12279,7 +12283,7 @@
   ],
   "ct_synced_at": "2026-12-19 10:15:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-19 08:15",
+    "updated_at": "2026-12-19 08:16",
     "scanned_at": "2026-12-19T00:57:41.000Z",
     "total_missing": 0,
     "channels": [
