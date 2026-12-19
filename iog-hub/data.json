@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 08:21 (파타야)",
+  "updated_at": "2026-12-19 08:24 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1791,6 +1791,10 @@
               "name": "YouTube Shorts",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "16호 (콜라보 5호) — 이순신 거북선 (철판 없이 일본 함대 박살 낸 이순신 거북선 미친 공학)"
+                },
+                {
                   "label": "제목 1안 (추천 · 28자 · 대결+반전 직격형)",
                   "text": "철판 없이 일본 함대 박살 낸 이순신 거북선 미친 공학"
                 },
@@ -1872,7 +1876,8 @@
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오후 4시 (파타야)",
             "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          },
+          "yt_title": "16호 (콜라보 5호) — 이순신 거북선 (철판 없이 일본 함대 박살 낸 이순신 거북선 미친 공학)"
         },
         {
           "episode_id": "20261213_17_이순신대교",
@@ -12288,7 +12293,7 @@
   ],
   "ct_synced_at": "2026-12-19 10:15:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-19 08:21",
+    "updated_at": "2026-12-19 08:24",
     "scanned_at": "2026-12-19T00:57:41.000Z",
     "total_missing": 0,
     "channels": [
