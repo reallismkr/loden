@@ -44,15 +44,45 @@
     return raw === "light" ? "light" : "dark";
   }
 
+  function relLuminance(r, g, b) {
+    const lin = (v) => {
+      const s = v / 255;
+      return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+    };
+    return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+  }
+
+  function contrastRatio(l1, l2) {
+    const hi = Math.max(l1, l2);
+    const lo = Math.min(l1, l2);
+    return (hi + 0.05) / (lo + 0.05);
+  }
+
+  function darkenForContrast(r, g, b, bgLum, minRatio) {
+    let cr = r;
+    let cg = g;
+    let cb = b;
+    for (let i = 0; i < 28; i++) {
+      if (contrastRatio(relLuminance(cr, cg, cb), bgLum) >= minRatio) break;
+      cr = Math.floor(cr * 0.88);
+      cg = Math.floor(cg * 0.88);
+      cb = Math.floor(cb * 0.88);
+    }
+    return [cr, cg, cb];
+  }
+
   function applyCustomColor(hex, persist = true) {
-    const safe = /^#[0-9a-fA-F]{3,6}$/.test(String(hex || "")) ? hex : "#38bdf8";
+    const safe = /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(String(hex || "")) ? hex : "#38bdf8";
     const [r, g, b] = hexToRgb(safe);
     const dr = Math.round(6 + r * 0.085);
     const dg = Math.round(8 + g * 0.085);
     const db = Math.round(14 + b * 0.085);
-    const br = Math.max(0, Math.round(r * 0.72));
-    const bg = Math.max(0, Math.round(g * 0.72));
-    const bb = Math.max(0, Math.round(b * 0.72));
+    const [b2r, b2g, b2b] = darkenForContrast(r, g, b, 1.0, 4.65);
+    const [b1r, b1g, b1b] = darkenForContrast(Math.round(b2r * 0.84), Math.round(b2g * 0.84), Math.round(b2b * 0.84), 1.0, 5.4);
+    const [lr, lg, lb] = darkenForContrast(r, g, b, 0.941, 4.75);
+    const btnA = `rgb(${b1r}, ${b1g}, ${b1b})`;
+    const btnB = `rgb(${b2r}, ${b2g}, ${b2b})`;
+    const accentLight = `rgb(${lr}, ${lg}, ${lb})`;
     const root = document.documentElement.style;
     root.setProperty("--custom-hex", safe);
     root.setProperty("--custom-r", String(r));
@@ -62,7 +92,10 @@
     root.setProperty("--custom-dark-elev", `rgb(${Math.min(255, dr + 8)}, ${Math.min(255, dg + 8)}, ${Math.min(255, db + 10)})`);
     root.setProperty("--custom-dark-nav", `rgba(${dr}, ${dg}, ${db}, 0.82)`);
     root.setProperty("--custom-dark-oc", `rgba(${Math.min(255, dr + 6)}, ${Math.min(255, dg + 6)}, ${Math.min(255, db + 8)}, 0.94)`);
-    root.setProperty("--custom-btn-grad", `linear-gradient(135deg, rgb(${br}, ${bg}, ${bb}) 0%, ${safe} 100%)`);
+    root.setProperty("--custom-btn-a", btnA);
+    root.setProperty("--custom-btn-b", btnB);
+    root.setProperty("--custom-btn-grad", `linear-gradient(135deg, ${btnA} 0%, ${btnB} 100%)`);
+    root.setProperty("--custom-accent-light", accentLight);
     document.querySelectorAll('input[type="color"][data-custom-tint]').forEach((inp) => {
       if (inp.value.toLowerCase() !== safe.toLowerCase()) inp.value = safe;
     });

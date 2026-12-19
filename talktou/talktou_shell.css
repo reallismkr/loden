@@ -181,7 +181,7 @@ html[data-theme="dark"][data-tint="custom"] {
   --oc-bg: var(--custom-dark-oc, rgba(15, 23, 38, 0.94));
   --accent: var(--custom-hex, #38bdf8);
   --accent-2: var(--custom-hex, #64d2ff);
-  --accent-btn-grad: var(--custom-btn-grad, linear-gradient(135deg, var(--custom-hex, #0284c7) 0%, #3b82f6 100%));
+  --accent-btn-grad: var(--custom-btn-grad, linear-gradient(135deg, var(--custom-btn-a, #0369a1) 0%, var(--custom-btn-b, #0284c7) 100%));
   --border-glow: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.56);
   --accent-soft: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.18);
   --accent-glow: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.38);
@@ -241,9 +241,9 @@ html[data-theme="light"][data-tint="custom"] {
   --bg: #f6f8fc; --bg-base: #f6f8fc; --nav-bg: rgba(255, 255, 255, 0.84);
   --border: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.22);
   --border-glow: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.50);
-  --accent: var(--custom-hex, #0284c7);
-  --accent-2: var(--custom-hex, #0284c7);
-  --accent-btn-grad: var(--custom-btn-grad, linear-gradient(135deg, var(--custom-hex, #0284c7) 0%, #2563eb 100%));
+  --accent: var(--custom-accent-light, #0369a1);
+  --accent-2: var(--custom-accent-light, #0369a1);
+  --accent-btn-grad: var(--custom-btn-grad, linear-gradient(135deg, var(--custom-btn-a, #0369a1) 0%, var(--custom-btn-b, #0284c7) 100%));
   --accent-soft: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.15);
   --accent-glow: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.28);
   --hero-glow-1: rgba(var(--custom-r, 56), var(--custom-g, 189), var(--custom-b, 248), 0.24);

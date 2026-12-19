@@ -11,9 +11,9 @@
   <link rel="apple-touch-icon" href="./favicon.png" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261219b" />
-  <script src="./talktou_shell.js?v=20261219b"></script>
-  <script src="./i18n.js?v=20261219b"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261219c" />
+  <script src="./talktou_shell.js?v=20261219c"></script>
+  <script src="./i18n.js?v=20261219c"></script>
   <style>
     :root {
       --card-solid: var(--bg-elev);
@@ -92,9 +92,8 @@
     html[data-theme="dark"][data-tint="custom"] .step-num,
     html[data-theme="dark"][data-tint="custom"] .step-tag,
     html[data-theme="dark"][data-tint="custom"] .pin-btn-mock {
-      background: var(--custom-btn-grad, #0369a1);
+      background: var(--custom-btn-grad, linear-gradient(135deg, var(--custom-btn-a, #0369a1) 0%, var(--custom-btn-b, #0284c7) 100%));
       color: #ffffff;
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
     }
     html[data-theme="dark"] .try-btn:hover {
       filter: brightness(1.12);
@@ -136,6 +135,9 @@
     @keyframes floatUp {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-5px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pin-pointer { animation: none !important; }
     }
 
     /* Main Welcome Shell */
