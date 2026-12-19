@@ -1481,4 +1481,12 @@ window.TALKTOU_LOCALES["en"] = {
   "공정 사용 정책(FUP): 일반 개인 사용은 사실상 무제한이며, 자동화·비정상 과부하 시에만 서비스 보호를 위해 일시 제한될 수 있습니다.": "Fair Usage Policy (FUP): Virtually unlimited for normal personal use. Temporary limits apply only to automated abuse or extreme overload to protect service stability.",
   "번역부터 원어민 답장·음성 공부·사입 정리까지,": "From translation to native replies, voice study & sourcing,",
   "딱 4가지": "just 4 workflows",
+
+  "🎁 1초 가입 · Pro 3일 무료": "🎁 1-Sec Sign Up · Free 3-Day Pro",
+  "✓ 3일 Pro 무료 체험 + 평생 Free 혜택": "✓ 3-Day Free Pro Trial + Forever Free Plan",
+  "• 이메일 1초 인증으로": "• Instant 1-sec email verification for",
+  "Pro 3일 무제한 키(최대 3대)": "Unlimited 3-Day Pro Key (up to 3 devices)",
+  "즉시 발급": "issued immediately",
+  "• 체험 종료 후에도 매일 일반 번역": "• Even after trial, daily free reset of",
+  "+ AI": "+ AI",
 };
