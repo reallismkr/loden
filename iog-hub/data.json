@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 07:57 (파타야)",
+  "updated_at": "2026-12-19 08:15 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -230,7 +230,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "unlisted",
           "zack_rec": {
             "mode": "daily_shorts",
             "date": "2026-12-19",
@@ -242,7 +242,11 @@
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오후 6시 (파타야)",
             "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          },
+          "published_at": "2026-12-19 09:58",
+          "yt_video_id": "VbrOBXeosPw",
+          "yt_views": 0,
+          "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
           "episode_id": "LF05_KF21_장거리공대공미사일",
@@ -323,7 +327,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
-          "yt_views": 11974,
+          "yt_views": 12652,
           "yt_title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초"
         },
         {
@@ -388,7 +392,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 16123,
+          "yt_views": 16224,
           "yt_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
         },
         {
@@ -511,7 +515,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 12068,
+          "yt_views": 12309,
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
         },
         {
@@ -751,7 +755,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 19:00",
           "yt_video_id": "l46HZIMt6k8",
-          "yt_views": 6422,
+          "yt_views": 6431,
           "yt_title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -942,7 +946,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 174677,
+          "yt_views": 174765,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1030,7 +1034,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 67613,
+          "yt_views": 67649,
           "yt_title": "美만 만든다던 괴물 전자전기, 한국이 직접 개발하자 전세계가 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1222,7 +1226,7 @@
           "publish_status": "published",
           "published_at": "2026-12-09 19:00",
           "yt_video_id": "coOvbS8IVXw",
-          "yt_views": 26350,
+          "yt_views": 26388,
           "yt_title": "KF-21 전투기 초비상(?), 유럽 “티타늄 못준다” 하자 KAI 단 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 中 경악"
         },
         {
@@ -1440,7 +1444,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 11974
+          "views": 12652
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1449,7 +1453,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 12068
+          "views": 12309
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1467,7 +1471,7 @@
           "published_at": "2026-12-16 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 6422
+          "views": 6431
         },
         {
           "video_id": "IeVLIr46c9E",
@@ -1485,7 +1489,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 16123
+          "views": 16224
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1494,7 +1498,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 174677
+          "views": 174765
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1503,7 +1507,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 67613
+          "views": 67649
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1512,7 +1516,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 26350
+          "views": 26388
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1530,7 +1534,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 13463
+          "views": 13469
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -1539,7 +1543,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 88869
+          "views": 88958
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1584,7 +1588,7 @@
           "published_at": "2026-12-01 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 84678
+          "views": 84691
         },
         {
           "video_id": "rstNOzWN4tA",
@@ -1602,7 +1606,7 @@
           "published_at": "2026-11-28 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 120586
+          "views": 120587
         },
         {
           "video_id": "S6jt2h-40_w",
@@ -1629,7 +1633,7 @@
           "published_at": "2026-11-27 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17464
+          "views": 17465
         },
         {
           "video_id": "Ma09syQ_gFo",
@@ -1648,18 +1652,15 @@
           "is_short": false,
           "track": "longform",
           "views": 74822
-        },
-        {
-          "video_id": "-40e_1CtaNs",
-          "title": "군인 총 뜯던 군용 칼이 지갑속 카드로 바뀐 충격 이유",
-          "status": "published",
-          "published_at": "2026-11-26 12:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 3014
         }
       ],
-      "capcut_queue": []
+      "capcut_queue": [
+        {
+          "draft_name": "SF17_1600도_전투기엔진",
+          "ep_num": 17,
+          "track": "shorts"
+        }
+      ]
     },
     {
       "id": "02_kimdaehan",
@@ -2068,7 +2069,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 34631,
+          "yt_views": 35108,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2168,7 +2169,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 7225,
+          "yt_views": 8725,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -2268,7 +2269,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 4377,
+          "yt_views": 4458,
           "yt_title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패"
         },
         {
@@ -2363,7 +2364,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 1131,
+          "yt_views": 1144,
           "yt_title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소"
         },
         {
@@ -2558,7 +2559,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 18:00",
           "yt_video_id": "KmaEkQxkBdg",
-          "yt_views": 2012,
+          "yt_views": 2016,
           "yt_title": "논밭에 여의도 5배 세계최고 기지를 세운 한국"
         },
         {
@@ -2928,7 +2929,7 @@
           "publish_status": "published",
           "published_at": "2026-12-06 06:00",
           "yt_video_id": "ZlWMRxPOfJ0",
-          "yt_views": 9053,
+          "yt_views": 9059,
           "yt_title": "일본 공항 11m 가라앉는데 인천공항만 멀쩡한 이유"
         },
         {
@@ -3027,7 +3028,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7225
+          "views": 8725
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -3036,7 +3037,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 34631
+          "views": 35108
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3045,7 +3046,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4377
+          "views": 4458
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -3054,7 +3055,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1131
+          "views": 1144
         },
         {
           "video_id": "tTsnZShIugs",
@@ -3072,7 +3073,7 @@
           "published_at": "2026-12-13 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2012
+          "views": 2016
         },
         {
           "video_id": "u6uqCbYLwDQ",
@@ -3117,7 +3118,7 @@
           "published_at": "2026-12-06 06:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9053
+          "views": 9059
         },
         {
           "video_id": "oeftvx6F4Lc",
@@ -3144,7 +3145,7 @@
           "published_at": "2026-11-27 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2528
+          "views": 2534
         },
         {
           "video_id": "QyjTytiyR1s",
@@ -3171,7 +3172,7 @@
           "published_at": "2026-11-23 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 42240
+          "views": 42244
         },
         {
           "video_id": "huiLxmutpnM",
@@ -3180,7 +3181,7 @@
           "published_at": "2026-11-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1599
+          "views": 1605
         },
         {
           "video_id": "8zkaIGo66jw",
@@ -3189,7 +3190,7 @@
           "published_at": "2026-11-19 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2040
+          "views": 2047
         },
         {
           "video_id": "qMUlDvNW26I",
@@ -3198,7 +3199,7 @@
           "published_at": "2026-11-18 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2538
+          "views": 2546
         },
         {
           "video_id": "bkqg9njTC4s",
@@ -3207,7 +3208,7 @@
           "published_at": "2026-11-16 20:39",
           "is_short": true,
           "track": "shorts",
-          "views": 2487
+          "views": 2496
         }
       ],
       "capcut_queue": []
@@ -3336,20 +3337,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-20",
-            "date_label": "2026-12-20(일)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "yt_title": "EP13 — 시부야역 100년 대개조 · 300만명 무정지 시부야가와 이설 & B2F 천장의 강 · 역타공법 & 지하 25m 4,000t 저류조 (2.0 첫 시험작)"
+          "publish_status": "scheduled",
+          "yt_title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
+          "published_at": "2026-12-19 19:00",
+          "yt_video_id": "kqVMtD6af84",
+          "yt_views": 0
         },
         {
           "schema_version": "1.0",
@@ -3464,7 +3456,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:42",
           "yt_video_id": "jgqtWUA8opQ",
-          "yt_views": 1649,
+          "yt_views": 1738,
           "yt_title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造"
         },
         {
@@ -3580,7 +3572,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "G9JPGhpTyx4",
-          "yt_views": 2288,
+          "yt_views": 2372,
           "yt_title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか"
         },
         {
@@ -4045,7 +4037,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
           "yt_video_id": "DB1JZA4epU4",
-          "yt_views": 1430,
+          "yt_views": 1446,
           "yt_title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか"
         },
         {
@@ -4161,7 +4153,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "2XuMathNBb4",
-          "yt_views": 8552,
+          "yt_views": 8680,
           "yt_title": "釘ゼロで、2本の木を何百年も外れなくする日本の最強木組み「金輪継ぎ」"
         },
         {
@@ -4287,7 +4279,7 @@
           "episode_title": "EP04 — 교토 마치야「坪庭・通り庭・火袋」무동력 냉방과 연돌효과",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1QI7JN1Bh2sTxaVcweXRjhv3YHP4Eitgz",
-          "schedule_note": "[2026-12-19(토)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 40.5초 (교토 마치야 X-Ray 단면 + 0W + 파란 냉기→빨간 열기 대류 펌프)",
+          "schedule_note": "[2026-12-20(일)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 40.5초 (교토 마치야 X-Ray 단면 + 0W + 파란 냉기→빨간 열기 대류 펌프)",
           "thumbnail_guide": [
             {
               "rank": "1순위 (강력 추천)",
@@ -4396,15 +4388,15 @@
           "yt_views": 0,
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-19",
-            "date_label": "2026-12-19(토)",
+            "date": "2026-12-20",
+            "date_label": "2026-12-20(일)",
             "time_pattaya": "오후 5시 (파타야)",
             "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 5시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
           "yt_title": "エアコンも扇風機もないのに、真夏の京都で家に風を生んだ「2つの穴」の正体"
         },
@@ -4741,13 +4733,22 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "kqVMtD6af84",
+          "title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
+          "status": "scheduled",
+          "published_at": "2026-12-19 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "jgqtWUA8opQ",
           "title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造",
           "status": "published",
           "published_at": "2026-12-18 18:42",
           "is_short": true,
           "track": "shorts",
-          "views": 1649
+          "views": 1738
         },
         {
           "video_id": "G9JPGhpTyx4",
@@ -4756,7 +4757,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2288
+          "views": 2372
         },
         {
           "video_id": "YK9yYRLwBYE",
@@ -4774,7 +4775,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1430
+          "views": 1446
         },
         {
           "video_id": "i5lIjzJ7ngc",
@@ -4792,7 +4793,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8552
+          "views": 8680
         },
         {
           "video_id": "vk6QNpErc0g",
@@ -5036,7 +5037,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "5sQ7S15IRfY",
-          "yt_views": 114,
+          "yt_views": 116,
           "yt_title": "Why This $100M New York Skyscraper Has 5 Completely Empty Floors"
         },
         {
@@ -5904,7 +5905,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 114
+          "views": 116
         },
         {
           "video_id": "8kjOqqFpPAM",
@@ -9787,7 +9788,7 @@
           ],
           "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1718,
+          "yt_views": 1724,
           "yt_title": "How the CIA Secretly Bought Soviet Titanium to Build the U.S. SR-71 #shorts"
         },
         {
@@ -10931,7 +10932,7 @@
           "published_at": "2026-12-17 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1718
+          "views": 1724
         },
         {
           "video_id": "T5gS3mURtSk",
@@ -11090,7 +11091,7 @@
           ],
           "published_at": "2026-12-18 19:00",
           "yt_video_id": "_iauHeuMQLg",
-          "yt_views": 288,
+          "yt_views": 300,
           "yt_title": "야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 의학적 이유 3D #shorts"
         },
         {
@@ -11396,7 +11397,7 @@
           "published_at": "2026-12-18 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 288
+          "views": 300
         },
         {
           "video_id": "5eYD-O90ZXg",
@@ -12276,9 +12277,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-19 09:15:13 KST",
+  "ct_synced_at": "2026-12-19 10:15:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-19 07:57",
+    "updated_at": "2026-12-19 08:15",
     "scanned_at": "2026-12-19T00:57:41.000Z",
     "total_missing": 0,
     "channels": [
