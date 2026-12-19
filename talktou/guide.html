@@ -20,9 +20,9 @@
   <meta name="twitter:description" content="실제 TalktoU v3.5.4 UI를 직접 클릭하고 체험하며 배우는 공식 인터랙티브 사용기능법." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261219a" />
-  <script src="./talktou_shell.js?v=20261219a"></script>
-  <script src="./i18n.js?v=20261219a"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261219b" />
+  <script src="./talktou_shell.js?v=20261219b"></script>
+  <script src="./i18n.js?v=20261219b"></script>
   <style>
     .m-tint-custom { background: conic-gradient(#f4823c, #f472b6, #9d7bfa, #38bdf8, #34d399, #f4823c); overflow: hidden; }
     .m-tint-custom input[type="color"] { position: absolute; inset: -4px; width: 24px; height: 24px; opacity: 0; cursor: pointer; border: 0; padding: 0; }
@@ -152,6 +152,14 @@
       box-shadow: 0 0 0 5px rgba(37,99,235,0.22) !important;
       position: relative;
       z-index: 4;
+    }
+    @keyframes ttDeeplinkGlow {
+      0%   { box-shadow: 0 0 0 0 var(--accent-glow), 0 0 28px var(--accent-glow); border-color: var(--accent-2); }
+      50%  { box-shadow: 0 0 0 8px var(--accent-soft), 0 0 38px var(--accent-glow); border-color: var(--accent); }
+      100% { box-shadow: 0 0 0 0 transparent; }
+    }
+    .deeplink-glow {
+      animation: ttDeeplinkGlow 2s ease-out 1;
     }
 
     .mode-view { display: none; }
@@ -510,6 +518,12 @@
       .nego-grid { grid-template-columns: repeat(2, 1fr); }
       .mini-capsule { gap: 4px; padding: 5px 8px; }
       .mini-pill-cta { padding: 4px 7px; font-size: 10.5px; }
+    }
+    @media (max-width: 440px) {
+      .m-hdr { row-gap: 7px; }
+      .m-hdr-acts { flex-wrap: wrap; row-gap: 4px; gap: 5px; justify-content: flex-end; max-width: 100%; }
+      .m-bridge { padding: 3px 6px; font-size: 10px; }
+      .m-win-group { gap: 2px; }
     }
   </style>
 </head>
@@ -1826,10 +1840,52 @@
         showToast("⤢ 기본 번역 패널로 펼쳤습니다!");
       });
 
-      /* Initialize */
+      /* Initialize (+ Deep-Link ?mode=...&feat=... Parser) */
       renderGameBoard();
       updateCalc();
-      renderInspector(0, { fromNav: false });
+
+      let initIdx = 0;
+      let hasDeepLink = false;
+      try {
+        const qs = new URLSearchParams(window.location.search);
+        const qFeat = (qs.get("feat") || "").trim();
+        const qMode = (qs.get("mode") || "").trim();
+        if (qFeat) {
+          const foundFeat = GUIDE_ITEMS.findIndex((x) => x.id === qFeat);
+          if (foundFeat >= 0) {
+            initIdx = foundFeat;
+            hasDeepLink = true;
+          }
+        }
+        if (!hasDeepLink && qMode) {
+          const foundMode = GUIDE_ITEMS.findIndex((x) => x.mode === qMode);
+          if (foundMode >= 0) {
+            initIdx = foundMode;
+            hasDeepLink = true;
+          }
+        }
+      } catch (_) {}
+
+      renderInspector(initIdx, { fromNav: hasDeepLink });
+
+      if (hasDeepLink) {
+        const targetItem = GUIDE_ITEMS[initIdx];
+        requestAnimationFrame(() => {
+          const anatomyEl = document.getElementById("sec-anatomy");
+          if (anatomyEl) {
+            anatomyEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+          const insCard = document.querySelector(".inspector-card");
+          const hlEl = targetItem ? document.querySelector(`[data-guide-id="${targetItem.id}"]`) : null;
+          [insCard, hlEl].forEach((el) => {
+            if (!el) return;
+            el.classList.remove("deeplink-glow");
+            void el.offsetWidth;
+            el.classList.add("deeplink-glow");
+            setTimeout(() => el.classList.remove("deeplink-glow"), 2100);
+          });
+        });
+      }
     })();
   </script>
 </body>

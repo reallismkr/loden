@@ -47,10 +47,22 @@
   function applyCustomColor(hex, persist = true) {
     const safe = /^#[0-9a-fA-F]{3,6}$/.test(String(hex || "")) ? hex : "#38bdf8";
     const [r, g, b] = hexToRgb(safe);
-    document.documentElement.style.setProperty("--custom-hex", safe);
-    document.documentElement.style.setProperty("--custom-r", String(r));
-    document.documentElement.style.setProperty("--custom-g", String(g));
-    document.documentElement.style.setProperty("--custom-b", String(b));
+    const dr = Math.round(6 + r * 0.085);
+    const dg = Math.round(8 + g * 0.085);
+    const db = Math.round(14 + b * 0.085);
+    const br = Math.max(0, Math.round(r * 0.72));
+    const bg = Math.max(0, Math.round(g * 0.72));
+    const bb = Math.max(0, Math.round(b * 0.72));
+    const root = document.documentElement.style;
+    root.setProperty("--custom-hex", safe);
+    root.setProperty("--custom-r", String(r));
+    root.setProperty("--custom-g", String(g));
+    root.setProperty("--custom-b", String(b));
+    root.setProperty("--custom-dark-bg", `rgb(${dr}, ${dg}, ${db})`);
+    root.setProperty("--custom-dark-elev", `rgb(${Math.min(255, dr + 8)}, ${Math.min(255, dg + 8)}, ${Math.min(255, db + 10)})`);
+    root.setProperty("--custom-dark-nav", `rgba(${dr}, ${dg}, ${db}, 0.82)`);
+    root.setProperty("--custom-dark-oc", `rgba(${Math.min(255, dr + 6)}, ${Math.min(255, dg + 6)}, ${Math.min(255, db + 8)}, 0.94)`);
+    root.setProperty("--custom-btn-grad", `linear-gradient(135deg, rgb(${br}, ${bg}, ${bb}) 0%, ${safe} 100%)`);
     document.querySelectorAll('input[type="color"][data-custom-tint]').forEach((inp) => {
       if (inp.value.toLowerCase() !== safe.toLowerCase()) inp.value = safe;
     });
@@ -117,16 +129,29 @@
 
     document.querySelectorAll("[data-set-tint]").forEach((el) => {
       el.addEventListener("click", (e) => {
+        const t = el.getAttribute("data-set-tint");
+        if (t === "custom") {
+          const inp = el.querySelector('input[type="color"][data-custom-tint]');
+          if (inp && inp.value) applyCustomColor(inp.value, true);
+          applyTint("custom", true);
+          return;
+        }
         if (e.target && e.target.tagName === "INPUT") return;
-        applyTint(el.getAttribute("data-set-tint"), true);
+        applyTint(t, true);
       });
     });
 
     document.querySelectorAll('input[type="color"][data-custom-tint]').forEach((inp) => {
-      inp.addEventListener("input", (e) => {
+      const onPick = (e) => {
         applyCustomColor(e.target.value, true);
         applyTint("custom", true);
+      };
+      inp.addEventListener("click", () => {
+        if (inp.value) applyCustomColor(inp.value, true);
+        applyTint("custom", true);
       });
+      inp.addEventListener("input", onPick);
+      inp.addEventListener("change", onPick);
     });
 
     document.querySelectorAll("[data-toggle-mode]").forEach((btn) => {

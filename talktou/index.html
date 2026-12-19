@@ -22,9 +22,9 @@
   <meta name="twitter:description" content="24개 언어 UI · 100+ 자동 번역 · Ctrl+Enter 0.5초 원어민 변환 · AI 보이스·공부방·AI 비서." />
   <meta name="twitter:image" content="https://tolog.kr/talktou/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./talktou_shell.css?v=20261219a" />
-  <script src="./talktou_shell.js?v=20261219a"></script>
-  <script src="./i18n.js?v=20261219a"></script>
+  <link rel="stylesheet" href="./talktou_shell.css?v=20261219b" />
+  <script src="./talktou_shell.js?v=20261219b"></script>
+  <script src="./i18n.js?v=20261219b"></script>
   <style>
     /* === 1. Hero (Google AI Rhythm) === */
     .hero {
@@ -124,9 +124,12 @@
     }
     .hp-send {
       padding: 7px 14px; border-radius: 999px; border: none; cursor: pointer;
-      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #4f46e5 100%);
+      background: var(--accent-btn-grad, linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #4f46e5 100%));
+      box-shadow: 0 6px 18px var(--accent-glow);
       color: #fff; font-size: 12px; font-weight: 800; white-space: nowrap;
+      transition: transform 0.14s ease, box-shadow 0.2s ease, background 0.24s ease;
     }
+    .hp-send:hover { transform: translateY(-1px); }
 
     /* === 2. Google AI Plans Pricing (#pricing) === */
     .pricing-section { position: relative; z-index: 1; padding: 28px 0 64px; }
@@ -141,7 +144,7 @@
       display: inline-flex; align-items: center; gap: 6px; transition: all 0.16s ease;
     }
     .bill-btn.active {
-      background: var(--accent); color: #fff; box-shadow: 0 6px 18px var(--accent-glow);
+      background: var(--accent-btn-grad, var(--accent)); color: #fff; box-shadow: 0 6px 18px var(--accent-glow);
     }
     .bill-save {
       font-size: 10.5px; font-weight: 900; padding: 2px 7px; border-radius: 999px;
@@ -186,24 +189,119 @@
     .plan-summary { font-size: 13.8px; color: var(--muted); line-height: 1.58; }
     .plan-btn { width: 100%; padding: 13px 18px; font-size: 14.5px; }
     .plan-ul {
-      list-style: none; display: flex; flex-direction: column; gap: 10px;
+      list-style: none; display: flex; flex-direction: column; gap: 11px;
       font-size: 13.2px; color: var(--muted); line-height: 1.5;
       border-top: 1px solid var(--border); padding-top: 16px;
     }
-    .plan-ul li { display: flex; align-items: flex-start; gap: 9px; }
-    .plan-check {
-      width: 18px; height: 18px; border-radius: 50%; flex-shrink: 0; margin-top: 1px;
-      background: rgba(52, 211, 153, 0.16); color: var(--green);
-      display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 900;
-    }
-    .plan-card.pro-aurora .plan-check {
+    .plan-ul li { display: flex; align-items: flex-start; gap: 10px; }
+    .plan-ico {
+      width: 24px; height: 24px; border-radius: 8px; flex-shrink: 0; margin-top: 0;
+      display: inline-flex; align-items: center; justify-content: center;
       background: var(--accent-soft); color: var(--accent-2);
     }
+    .plan-ico svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
+    .plan-ico.ico-green { background: rgba(52, 211, 153, 0.16); color: var(--green); }
+    .plan-ico.ico-amber { background: rgba(251, 191, 36, 0.16); color: var(--amber); }
+    .plan-ico.ico-pink  { background: rgba(236, 72, 153, 0.16); color: #f472b6; }
+    .plan-ico.ico-violet{ background: rgba(139, 92, 246, 0.18); color: #c4b5fd; }
+    html[data-theme="light"] .plan-ico.ico-pink { color: #db2777; }
+    html[data-theme="light"] .plan-ico.ico-violet { color: #7c3aed; }
     .plan-ul strong { color: var(--text); }
+    .plan-extra {
+      display: grid; grid-template-rows: 0fr; opacity: 0;
+      transition: grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, margin-top 0.22s ease;
+    }
+    .plan-extra.open { grid-template-rows: 1fr; opacity: 1; margin-top: 2px; }
+    .plan-extra-inner { overflow: hidden; }
+    .plan-extra .plan-ul { border-top: 1px dashed var(--border); padding-top: 12px; margin-top: 0; }
+    .plan-more-btn {
+      margin-top: auto; width: 100%; padding: 9px 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface-soft);
+      color: var(--text); font-size: 12.6px; font-weight: 750; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+    .plan-more-btn:hover { background: var(--surface-hover); border-color: var(--border-glow); }
+    .compare-jump-wrap { display: flex; justify-content: center; margin-top: 24px; }
+    .compare-jump-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 26px; border-radius: 999px; font-size: 14px; font-weight: 800;
+      background: #f8fafc; color: #0f172a; border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+    }
+    .compare-jump-btn:hover { transform: translateY(-2px); background: #ffffff; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.36); }
+    html[data-theme="light"] .compare-jump-btn {
+      background: #0f172a; color: #ffffff; border-color: transparent;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18);
+    }
+    html[data-theme="light"] .compare-jump-btn:hover { background: #1e293b; }
     .pricing-footnote {
       margin-top: 18px; text-align: center; font-size: 12.2px; color: var(--muted); line-height: 1.65;
     }
     .pricing-footnote a { color: var(--accent-2); text-decoration: underline; font-weight: 700; }
+
+    /* === 2.5 Plan Comparison Accordion Table (#compare) === */
+    .compare-wrap {
+      max-width: 960px; margin: 0 auto;
+      border-radius: 26px; background: var(--surface); border: 1px solid var(--border);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      overflow: clip;
+    }
+    .cmp-sticky-head {
+      position: sticky; top: 60px; z-index: 20;
+      display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px; align-items: center; padding: 16px 22px;
+      background: var(--oc-bg); border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    }
+    .cmp-col-title { font-size: 13px; font-weight: 800; color: var(--muted); }
+    .cmp-col-plan { text-align: center; }
+    .cmp-col-plan strong { display: block; font-size: 15px; font-weight: 850; color: var(--text); }
+    .cmp-col-plan span { display: block; font-size: 11.8px; font-weight: 700; color: var(--muted); margin-top: 2px; }
+    .cmp-col-plan.pro strong { color: var(--accent-2); }
+    .cmp-group { border-bottom: 1px solid var(--border); }
+    .cmp-group:last-of-type { border-bottom: none; }
+    .cmp-group summary {
+      list-style: none; cursor: pointer; user-select: none;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 15px 22px; background: var(--surface-soft);
+      font-size: 14.2px; font-weight: 850; color: var(--text);
+      transition: background 0.16s ease;
+    }
+    .cmp-group summary::-webkit-details-marker { display: none; }
+    .cmp-group summary:hover { background: var(--surface-hover); }
+    .cmp-tog {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 12px; font-weight: 750; color: var(--muted); flex-shrink: 0;
+    }
+    .cmp-tog .lbl-show { display: inline; }
+    .cmp-tog .lbl-hide { display: none; }
+    .cmp-group[open] .cmp-tog .lbl-show { display: none; }
+    .cmp-group[open] .cmp-tog .lbl-hide { display: inline; }
+    .cmp-row {
+      display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px; align-items: center; padding: 13px 22px;
+      border-top: 1px solid var(--border); font-size: 13px;
+    }
+    .cmp-feat-link {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-weight: 700; color: var(--text); transition: color 0.15s ease;
+    }
+    .cmp-feat-link:hover { color: var(--accent-2); text-decoration: underline; }
+    .cmp-arr { font-size: 11.5px; color: var(--accent-2); opacity: 0.55; transition: opacity 0.15s ease, transform 0.15s ease; }
+    .cmp-feat-link:hover .cmp-arr { opacity: 1; transform: translate(2px, -2px); }
+    .cmp-val { text-align: center; color: var(--muted); font-weight: 600; font-size: 12.6px; line-height: 1.45; }
+    .cmp-val.pro { color: var(--text); font-weight: 750; }
+    .cmp-val.yes { color: var(--green); font-weight: 850; }
+    .cmp-val.no { opacity: 0.45; }
+    .cmp-foot-cta {
+      display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px; align-items: center; padding: 16px 22px;
+      background: var(--surface-soft); border-top: 1px solid var(--border);
+    }
+    .cmp-foot-hint { font-size: 12.2px; color: var(--muted); }
+    .cmp-foot-cta .btn { width: 100%; padding: 10px 14px; font-size: 13px; }
 
     /* === Section Headings === */
     section.sec { padding: 62px 0; }
@@ -452,6 +550,17 @@
       section.sec { padding: 44px 0; }
       .sec-strip { grid-template-columns: 1fr; padding: 14px; }
       .ss-steps, .ss-actions { grid-template-columns: 1fr; }
+      .cmp-sticky-head, .cmp-row, .cmp-foot-cta {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr) minmax(0, 0.9fr);
+        padding: 12px 13px; gap: 8px;
+      }
+      .cmp-group summary { padding: 13px 14px; font-size: 13.2px; }
+      .cmp-feat-link { font-size: 12px; }
+      .cmp-val { font-size: 11.5px; }
+      .cmp-col-plan strong { font-size: 13px; }
+      .cmp-col-plan span { font-size: 10.5px; }
+      .cmp-foot-cta { grid-template-columns: 1fr 1fr; }
+      .cmp-foot-hint { grid-column: 1 / -1; text-align: center; }
     }
   </style>
 </head>
@@ -549,25 +658,25 @@
 
         <div class="hp-chat" id="heroChat">
           <div class="hp-msg in">
-            <div class="hp-orig" data-i18n-skip="1">Are you free for dinner tonight? Let's meet near Shibuya!</div>
-            <div class="hp-tr">오늘 저녁 식사 시간 괜찮아? 시부야 근처에서 만나자!</div>
+            <div class="hp-orig" id="heroInOrig" data-i18n-skip="1">Are you free for dinner tonight? Let's meet near Shibuya!</div>
+            <div class="hp-tr" id="heroInTr" data-i18n-skip="1">오늘 저녁 식사 시간 괜찮아? 시부야 근처에서 만나자!</div>
             <div class="hp-msg-meta">
-              <span>EN → 자동 번역</span>
+              <span id="heroInMeta" data-i18n-skip="1">EN → 자동 번역</span>
               <button type="button" class="hp-mini-btn" id="btnHeroToggle1">원문/번역</button>
             </div>
           </div>
           <div class="hp-msg out">
-            <div class="hp-orig">응! 7시에 역 앞에서 보자, 기대된다!</div>
+            <div class="hp-orig" id="heroOutOrig" data-i18n-skip="1">응! 7시에 역 앞에서 보자, 기대된다!</div>
             <div class="hp-tr" id="heroReplyOut" data-i18n-skip="1">うん！7時に駅前で会おう、楽しみにしてるね ✨</div>
             <div class="hp-msg-meta">
-              <span>Ctrl+Enter · 원어민 변환 (JA)</span>
-              <button type="button" class="hp-mini-btn" id="btnHeroLangSwitch">EN / JA 전환</button>
+              <span id="heroOutMeta" data-i18n-skip="1">Ctrl+Enter · 원어민 변환 (JA)</span>
+              <button type="button" class="hp-mini-btn" id="btnHeroLangSwitch" data-i18n-skip="1">JA / EN 전환</button>
             </div>
           </div>
         </div>
 
         <div class="hp-composer">
-          <input id="heroTryInput" class="hp-input" type="text" value="오늘 저녁 7시에 시부야에서 보자!" data-i18n-value="오늘 저녁 7시에 시부야에서 보자!" aria-label="원어민 답장 체험 입력창" />
+          <input id="heroTryInput" class="hp-input" type="text" value="오늘 저녁 7시에 시부야에서 보자!" data-i18n-skip="1" aria-label="원어민 답장 체험 입력창" />
           <button type="button" id="btnHeroTry" class="hp-send">Ctrl+Enter 변환</button>
         </div>
       </div>
@@ -602,12 +711,42 @@
           <p class="plan-summary">신용카드 없이 설치 즉시 시작하세요. 매일 무료 쿼터가 자동으로 충전됩니다.</p>
           <a href="#download" class="btn btn-glass plan-btn">무료로 시작하기 →</a>
           <ul class="plan-ul">
-            <li><span class="plan-check">✓</span><span><strong>매일 일반 번역 100회</strong> 자동 리셋 (100+ 언어)</span></li>
-            <li><span class="plan-check">✓</span><span><strong>AI 5종 통합 일 5회</strong> (답장 추천 · 이미지 OCR · 요약 · 복습)</span></li>
-            <li><span class="plan-check">✓</span><span><strong>원어민 AI 보이스 일 5회 맛보기</strong> (초과 시 무료 음성 전환)</span></li>
-            <li><span class="plan-check">✓</span><span><strong>자주 쓰는 템플릿 3개</strong> · 24개 언어 UI · 6색 테마</span></li>
-            <li><span class="plan-check">✓</span><span><strong>자동 발송 0%</strong> · 100% 수동 전송 안전 모드</span></li>
+            <li>
+              <span class="plan-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></span>
+              <span><strong>매일 일반 번역 100회</strong> 자동 리셋 (100+ 언어)</span>
+            </li>
+            <li>
+              <span class="plan-ico ico-violet" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 10h8M8 14h5"/></svg></span>
+              <span><strong>AI 5종 통합 일 5회</strong> (답장 추천 · 이미지 OCR · 요약 · 복습)</span>
+            </li>
+            <li>
+              <span class="plan-ico ico-pink" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg></span>
+              <span><strong>원어민 AI 보이스 일 5회 맛보기</strong> (초과 시 무료 음성 전환)</span>
+            </li>
+            <li>
+              <span class="plan-ico ico-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+              <span><strong>자동 발송 0%</strong> · 100% 수동 전송 안전 모드</span>
+            </li>
           </ul>
+          <div class="plan-extra" data-plan-extra>
+            <div class="plan-extra-inner">
+              <ul class="plan-ul">
+                <li>
+                  <span class="plan-ico ico-amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span>
+                  <span><strong>자주 쓰는 템플릿 3개</strong> · 24개 언어 UI · 6색 테마</span>
+                </li>
+                <li>
+                  <span class="plan-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5h5v5h-5z"/></svg></span>
+                  <span><strong>공부방 암기 게임</strong> (0원 즉발 발음 · 1~10단계)</span>
+                </li>
+                <li>
+                  <span class="plan-ico ico-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+                  <span><strong>Chrome 확장 + Windows PC 앱</strong> 무료 이용</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <button type="button" class="plan-more-btn" data-toggle-benefits aria-expanded="false">전체 혜택 보기 (+)</button>
         </article>
 
         <!-- Pro Plan (Google AI Aurora Border) -->
@@ -624,13 +763,47 @@
           <p class="plan-summary">글로벌 연인·크리에이터·해외 소싱 셀러를 위한 무제한 AI 번역·보이스·학습·비서 풀세트.</p>
           <a id="btnProCheckout" href="https://buy.polar.sh/polar_cl_46fnGPzdlhbvCaZ0Y9Dfku6mSIjFjD9PJ6BtN42rI4e" target="_blank" rel="noopener noreferrer" class="btn btn-sunset plan-btn">✨ TalktoU Pro 시작하기 →</a>
           <ul class="plan-ul">
-            <li><span class="plan-check">✓</span><span><strong>프리미엄 AI 실시간 번역 · AI 5종 무제한</strong> (FUP 적용)</span></li>
-            <li><span class="plan-check">✓</span><span><strong>원어민 남/여 AI 보이스 · 0.8x · 자동 음성 공부 모드</strong></span></li>
-            <li><span class="plan-check">✓</span><span><strong>AI 코치 · 공부방(552쌍 암기 게임) · 사입 AI 비서 풀세트</strong></span></li>
-            <li><span class="plan-check">✓</span><span><strong>단골 문구 템플릿 무제한</strong> · 노션/엑셀 원클릭 내보내기</span></li>
-            <li><span class="plan-check">✓</span><span><strong>라이선스 1키로 최대 3대</strong> (Chrome 확장 + Windows PC 앱 통합)</span></li>
+            <li>
+              <span class="plan-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></span>
+              <span><strong>프리미엄 AI 실시간 번역 · AI 5종 무제한</strong> (FUP 적용)</span>
+            </li>
+            <li>
+              <span class="plan-ico ico-pink" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg></span>
+              <span><strong>원어민 남/여 AI 보이스 · 0.8x · 자동 음성 공부 모드</strong></span>
+            </li>
+            <li>
+              <span class="plan-ico ico-violet" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
+              <span><strong>AI 코치 · 공부방(552쌍 암기 게임) · 사입 AI 비서 풀세트</strong></span>
+            </li>
+            <li>
+              <span class="plan-ico ico-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+              <span><strong>라이선스 1키로 최대 3대</strong> (Chrome 확장 + Windows PC 앱 통합)</span>
+            </li>
           </ul>
+          <div class="plan-extra" data-plan-extra>
+            <div class="plan-extra-inner">
+              <ul class="plan-ul">
+                <li>
+                  <span class="plan-ico ico-amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span>
+                  <span><strong>단골 문구 템플릿 무제한</strong> · 노션/엑셀 원클릭 내보내기</span>
+                </li>
+                <li>
+                  <span class="plan-ico ico-violet" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/></svg></span>
+                  <span><strong>사입 킬러 4종</strong> (환율·마진 계산기 · 네고 6종 · CRM · 비교표)</span>
+                </li>
+                <li>
+                  <span class="plan-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                  <span><strong>공정 사용(FUP) 보호 · 24시간 우선 지원</strong></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <button type="button" class="plan-more-btn" data-toggle-benefits aria-expanded="false">전체 혜택 보기 (+)</button>
         </article>
+      </div>
+
+      <div class="compare-jump-wrap">
+        <a href="#compare" class="compare-jump-btn">요금제 비교하기 ↓</a>
       </div>
 
       <p class="pricing-footnote">
@@ -640,6 +813,156 @@
   </div>
 
   <main class="container">
+    <!-- 2.5 Plan Comparison Accordion Table (#compare) -->
+    <section id="compare" class="sec" aria-label="요금제 상세 비교">
+      <div class="sec-head" style="margin-bottom:28px;">
+        <span class="sec-eyebrow">COMPARE PLANS</span>
+        <h2 class="sec-title">나에게 맞는 TalktoU 요금제 찾기</h2>
+        <p class="sec-sub">왼쪽 기능 이름을 클릭하면 실제 UI 가이드에서 동작 방식을 바로 확인할 수 있습니다.</p>
+      </div>
+
+      <div class="compare-wrap">
+        <div class="cmp-sticky-head">
+          <div class="cmp-col-title">기능 비교 (클릭 시 가이드 열기 ↗)</div>
+          <div class="cmp-col-plan">
+            <strong>Free</strong>
+            <span>₩0 / 평생 무료</span>
+          </div>
+          <div class="cmp-col-plan pro">
+            <strong>TalktoU Pro</strong>
+            <span id="cmpProSub">$39.99/연 · $4.99/월</span>
+          </div>
+        </div>
+
+        <!-- Category 1 -->
+        <details class="cmp-group" open>
+          <summary>
+            <span>💬 실시간 번역 · 말투 · 안전</span>
+            <span class="cmp-tog"><span class="lbl-hide">숨기기 ∧</span><span class="lbl-show">보기 ∨</span></span>
+          </summary>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=master_toggle" data-guide-mode="panel" data-guide-feat="master_toggle" target="_blank" rel="noopener noreferrer"><span>일반 번역 일 한도</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">매일 100회 리셋</div>
+            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=lang_select" data-guide-mode="panel" data-guide-feat="lang_select" target="_blank" rel="noopener noreferrer"><span>100+ 언어 자동 번역 &amp; 24언어 UI</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val yes">✓ 지원</div>
+            <div class="cmp-val yes">✓ 지원</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=coach&feat=ctrl_enter_sim" data-guide-mode="coach" data-guide-feat="ctrl_enter_sim" target="_blank" rel="noopener noreferrer"><span>Ctrl+Enter 0.5초 원어민 변환</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val yes">✓ 지원</div>
+            <div class="cmp-val yes">✓ 지원</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=gender_tone" data-guide-mode="panel" data-guide-feat="gender_tone" target="_blank" rel="noopener noreferrer"><span>내 답장 말투 3종 &amp; 화자 성별 맞춤</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val yes">✓ 지원</div>
+            <div class="cmp-val yes">✓ 지원</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=coach&feat=ctrl_enter_sim" data-guide-mode="coach" data-guide-feat="ctrl_enter_sim" target="_blank" rel="noopener noreferrer"><span>100% 수동 전송 안전 모드 (자동 발송 0%)</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val yes">✓ 기본 적용</div>
+            <div class="cmp-val yes">✓ 기본 적용</div>
+          </div>
+        </details>
+
+        <!-- Category 2 -->
+        <details class="cmp-group" open>
+          <summary>
+            <span>🎙️ AI 보이스 · AI 코치 · 공부방</span>
+            <span class="cmp-tog"><span class="lbl-hide">숨기기 ∧</span><span class="lbl-show">보기 ∨</span></span>
+          </summary>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=tts_rate" data-guide-mode="panel" data-guide-feat="tts_rate" target="_blank" rel="noopener noreferrer"><span>원어민 남/여 AI 보이스</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">일 5회 맛보기 (+무료 TTS)</div>
+            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=auto_speak" data-guide-mode="panel" data-guide-feat="auto_speak" target="_blank" rel="noopener noreferrer"><span>0.8x/1.0x 속도 &amp; 자동 음성 공부 모드</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">0.8x/1.0x 수동 재생</div>
+            <div class="cmp-val pro">🔊 자동 음성 공부 포함</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=coach&feat=coach_pron" data-guide-mode="coach" data-guide-feat="coach_pron" target="_blank" rel="noopener noreferrer"><span>AI 코치 (발음 · 핵심 표현 · 뉘앙스 경고)</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">AI 일 5회 통합 맛보기</div>
+            <div class="cmp-val pro">무제한 풀세트</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=study&feat=study_game_board" data-guide-mode="study" data-guide-feat="study_game_board" target="_blank" rel="noopener noreferrer"><span>단어 쪼개기 · 552조합 암기 게임 · 오늘의 복습</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">게임 무료 · AI 일 5회</div>
+            <div class="cmp-val pro">전 기능 무제한</div>
+          </div>
+        </details>
+
+        <!-- Category 3 -->
+        <details class="cmp-group">
+          <summary>
+            <span>📋 AI 비서 · 사입 · 내보내기</span>
+            <span class="cmp-tog"><span class="lbl-hide">숨기기 ∧</span><span class="lbl-show">보기 ∨</span></span>
+          </summary>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=quick_chips" data-guide-mode="panel" data-guide-feat="quick_chips" target="_blank" rel="noopener noreferrer"><span>사진 클릭 · 화면 드래그 영역 캡처 OCR</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">AI 일 5회 통합</div>
+            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=quick_chips" data-guide-mode="panel" data-guide-feat="quick_chips" target="_blank" rel="noopener noreferrer"><span>/? AI 원어민 답장 추천</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">AI 일 5회 통합</div>
+            <div class="cmp-val pro">무제한 (FUP 적용)</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=assistant&feat=asst_export" data-guide-mode="assistant" data-guide-feat="asst_export" target="_blank" rel="noopener noreferrer"><span>스마트 요약 &amp; 노션(MD)/구글시트(TSV·CSV) 내보내기</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">요약 일 5회 맛보기</div>
+            <div class="cmp-val pro">무제한 + 원클릭 내보내기</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=assistant&feat=asst_calc" data-guide-mode="assistant" data-guide-feat="asst_calc" target="_blank" rel="noopener noreferrer"><span>사입 4종 (실시간 환율·네고 6종·CRM·견적 비교표)</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">환율 계산기 기본</div>
+            <div class="cmp-val pro">사입 4종 풀세트</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=assistant&feat=asst_nego_tpl" data-guide-mode="assistant" data-guide-feat="asst_nego_tpl" target="_blank" rel="noopener noreferrer"><span>자주 쓰는 단골 문구 템플릿</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">최대 3개</div>
+            <div class="cmp-val pro">무제한</div>
+          </div>
+        </details>
+
+        <!-- Category 4 -->
+        <details class="cmp-group">
+          <summary>
+            <span>💻 기기 연동 · 테마 · 지원</span>
+            <span class="cmp-tog"><span class="lbl-hide">숨기기 ∧</span><span class="lbl-show">보기 ∨</span></span>
+          </summary>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=quota_pro" data-guide-mode="panel" data-guide-feat="quota_pro" target="_blank" rel="noopener noreferrer"><span>Chrome 확장 + Windows PC 앱 통합</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val yes">✓ 지원</div>
+            <div class="cmp-val yes">✓ 1키 통합 연동</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=quota_pro" data-guide-mode="panel" data-guide-feat="quota_pro" target="_blank" rel="noopener noreferrer"><span>동시 사용 기기 수</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">기기별 무료 리셋</div>
+            <div class="cmp-val pro">1키 최대 3대 동시</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=tint_dots" data-guide-mode="panel" data-guide-feat="tint_dots" target="_blank" rel="noopener noreferrer"><span>6색 Liquid Glass 테마 &amp; 다크모드</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val yes">✓ 전체 지원</div>
+            <div class="cmp-val yes">✓ 전체 지원</div>
+          </div>
+          <div class="cmp-row">
+            <a class="cmp-feat-link" href="./guide.html?mode=panel&feat=bridge_status" data-guide-mode="panel" data-guide-feat="bridge_status" target="_blank" rel="noopener noreferrer"><span>고객 지원 · 인앱 빠른 해결 가이드</span><span class="cmp-arr">↗</span></a>
+            <div class="cmp-val">표준 지원</div>
+            <div class="cmp-val pro">24시간 우선 지원</div>
+          </div>
+        </details>
+
+        <div class="cmp-foot-cta">
+          <div class="cmp-foot-hint">언제든 1클릭 해지 가능 · 7일 이내 미사용 전액 환불</div>
+          <a href="#download" class="btn btn-glass">Free 무료 시작</a>
+          <a id="btnCompareProCta" href="https://buy.polar.sh/polar_cl_46fnGPzdlhbvCaZ0Y9Dfku6mSIjFjD9PJ6BtN42rI4e" target="_blank" rel="noopener noreferrer" class="btn btn-sunset">Pro 시작하기 →</a>
+        </div>
+      </div>
+    </section>
     <!-- 3. Features: 4 Visual Chapters -->
     <section id="features" class="sec">
       <div class="sec-head">
@@ -839,7 +1162,7 @@
             <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="btn btn-glass dl-btn" style="border-color:var(--border-glow);">🖥️ TalktoU_Desktop.exe 다운로드 (v3.6.8)</a>
             <div class="dl-meta-row">
               <button type="button" class="dl-link-btn" id="btnOpenSmartscreen">🛡️ SmartScreen 안심 실행 안내</button>
-              <button type="button" class="dl-link-btn" id="btnCopySha">SHA-256 복사</button>
+              <button type="button" class="dl-link-btn" id="btnCopySha" data-orig-label="SHA-256 복사">SHA-256 복사</button>
             </div>
           </div>
         </article>
@@ -978,7 +1301,7 @@
       </div>
       <div class="ss-actions">
         <a href="https://github.com/reallismkr/loden/releases/download/talktou-desktop-v3.6.8/TalktoU_Desktop.exe" download="TalktoU_Desktop.exe" class="btn btn-primary" style="padding:11px 14px;font-size:13px;">🖥️ 지금 다운로드</a>
-        <button type="button" class="btn btn-glass" id="btnModalCopySha" style="padding:11px 14px;font-size:13px;">SHA-256 복사</button>
+        <button type="button" class="btn btn-glass" id="btnModalCopySha" data-orig-label="SHA-256 복사" style="padding:11px 14px;font-size:13px;">SHA-256 복사</button>
       </div>
     </div>
   </div>
@@ -1017,47 +1340,221 @@
       const POLAR_YEARLY  = "https://buy.polar.sh/polar_cl_46fnGPzdlhbvCaZ0Y9Dfku6mSIjFjD9PJ6BtN42rI4e";
       const FEEDBACK_API  = "https://iog-dm-translator-api.iog-dm-translator-api.workers.dev/api/feedback";
 
-      /* 1. Hero Live Preview Interactions */
-      const heroInOrig = document.querySelector("#heroChat .hp-msg.in .hp-orig");
-      const heroInTr   = document.querySelector("#heroChat .hp-msg.in .hp-tr");
+      /* 1. Hero Live Preview Interactions (9-Language Native-to-Foreign Matrix) */
+      const HERO_DEMO_BY_LANG = {
+        ko: {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "오늘 저녁 식사 시간 괜찮아? 시부야 근처에서 만나자!",
+          inMeta: "EN → 자동 번역",
+          outOrig: "응! 7시에 역 앞에서 보자, 기대된다!",
+          inputDefault: "오늘 저녁 7시에 시부야에서 보자!",
+          outMeta: (c) => `Ctrl+Enter · 원어민 변환 (${c})`,
+          switchLabel: "JA / EN 전환",
+          targets: [
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" },
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" }
+          ]
+        },
+        ja: {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "今夜ごはん空いてる？渋谷の近くで会おう！",
+          inMeta: "EN → 自動翻訳",
+          outOrig: "うん！7時に駅前で会おう、楽しみにしてるね！",
+          inputDefault: "今夜7時に渋谷で会おう！",
+          outMeta: (c) => `Ctrl+Enter · ネイティブ変換 (${c})`,
+          switchLabel: "EN / KO 切替",
+          targets: [
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" },
+            { code: "KO", out: "응! 7시에 역 앞에서 보자, 완전 기대된다 ✨", thanks: "정말 고마워! 덕분에 엄청 도움이 됐어 🙏", quote: "이 수량 기준으로 단가랑 납기 일정을 알려주실 수 있을까요?" }
+          ]
+        },
+        en: {
+          inOrig: "今夜ごはん空いてる？渋谷の近くで会おう！",
+          inTr: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inMeta: "JA → Auto-translated",
+          outOrig: "Sure! Let's meet in front of the station at 7, can't wait!",
+          inputDefault: "Let's meet at Shibuya at 7 tonight!",
+          outMeta: (c) => `Ctrl+Enter · Native Reply (${c})`,
+          switchLabel: "JA / ES Switch",
+          targets: [
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" },
+            { code: "ES", out: "¡Claro! Nos vemos frente a la estación a las 7, ¡qué ganas! ✨", thanks: "¡Muchas gracias! De verdad me ayudaste mucho 🙏", quote: "¿Podrías compartir el precio unitario y el plazo de entrega para esta cantidad?" }
+          ]
+        },
+        th: {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "คืนนี้ว่างทานข้าวเย็นไหม? เจอกันแถวชิบูย่านะ!",
+          inMeta: "EN → แปลอัตโนมัติ",
+          outOrig: "ได้สิ! เจอกันหน้าสถานีตอน 1 ทุ่มนะ ตื่นเต้นจัง!",
+          inputDefault: "เจอกันที่ชิบูย่าตอน 1 ทุ่มคืนนี้นะ!",
+          outMeta: (c) => `Ctrl+Enter · แปลงแบบเจ้าของภาษา (${c})`,
+          switchLabel: "สลับ EN / JA",
+          targets: [
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" },
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" }
+          ]
+        },
+        es: {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "¿Estás libre para cenar hoy? ¡Quedemos cerca de Shibuya!",
+          inMeta: "EN → Traducción automática",
+          outOrig: "¡Claro! Nos vemos frente a la estación a las 7, ¡qué ganas!",
+          inputDefault: "¡Nos vemos en Shibuya a las 7 hoy!",
+          outMeta: (c) => `Ctrl+Enter · Conversión nativa (${c})`,
+          switchLabel: "Cambiar EN / JA",
+          targets: [
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" },
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" }
+          ]
+        },
+        "zh-TW": {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "今晚有空一起吃晚餐嗎？我們在澀谷附近見吧！",
+          inMeta: "EN → 自動翻譯",
+          outOrig: "好啊！7點在車站前見，好期待！",
+          inputDefault: "今晚7點在澀谷見吧！",
+          outMeta: (c) => `Ctrl+Enter · 道地轉換 (${c})`,
+          switchLabel: "切換 EN / JA",
+          targets: [
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" },
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" }
+          ]
+        },
+        pt: {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "Você está livre para jantar hoje? Vamos nos encontrar perto de Shibuya!",
+          inMeta: "EN → Tradução automática",
+          outOrig: "Claro! Nos vemos em frente à estação às 7, mal posso esperar!",
+          inputDefault: "Nos vemos em Shibuya às 7 hoje!",
+          outMeta: (c) => `Ctrl+Enter · Conversão nativa (${c})`,
+          switchLabel: "Trocar EN / JA",
+          targets: [
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" },
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" }
+          ]
+        },
+        de: {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "Hast du heute Abend Zeit zum Essen? Treffen wir uns bei Shibuya!",
+          inMeta: "EN → Automatisch übersetzt",
+          outOrig: "Klar! Treffen wir uns um 19 Uhr vor dem Bahnhof, ich freue mich!",
+          inputDefault: "Treffen wir uns heute um 19 Uhr in Shibuya!",
+          outMeta: (c) => `Ctrl+Enter · Muttersprachlich (${c})`,
+          switchLabel: "EN / JA wechseln",
+          targets: [
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" },
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" }
+          ]
+        },
+        ar: {
+          inOrig: "Are you free for dinner tonight? Let's meet near Shibuya!",
+          inTr: "هل أنت متفرغ للعشاء الليلة؟ لنلتقِ بالقرب من شيبويا!",
+          inMeta: "EN → ترجمة تلقائية",
+          outOrig: "بالتأكيد! لنلتقِ أمام المحطة الساعة 7، متحمس جداً!",
+          inputDefault: "لنلتقِ في شيبويا الساعة 7 الليلة!",
+          outMeta: (c) => `Ctrl+Enter · تحويل طبيعي (${c})`,
+          switchLabel: "تبديل EN / JA",
+          targets: [
+            { code: "EN", out: "Sure! Let's meet in front of the station at 7, can't wait ✨", thanks: "Thank you so much! That really helped 🙏", quote: "Could you share the unit price and lead time for this quantity?" },
+            { code: "JA", out: "うん！7時に駅前で会おう、楽しみにしてるね ✨", thanks: "本当にありがとう！すごく助かったよ 🙏", quote: "こちらの数量での単価と納期を教えていただけますか？" }
+          ]
+        }
+      };
+
+      const heroInOrig = document.getElementById("heroInOrig");
+      const heroInTr = document.getElementById("heroInTr");
+      const heroInMeta = document.getElementById("heroInMeta");
+      const heroOutOrig = document.getElementById("heroOutOrig");
+      const heroReplyOut = document.getElementById("heroReplyOut");
+      const heroOutMeta = document.getElementById("heroOutMeta");
+      const btnHeroLangSwitch = document.getElementById("btnHeroLangSwitch");
+      const heroTryInput = document.getElementById("heroTryInput");
+
+      let heroUiLang = "ko";
+      let heroTargetIdx = 0;
       let heroShowOrigOnly = false;
+      let heroUserEdited = false;
+
+      function getHeroPack() {
+        return HERO_DEMO_BY_LANG[heroUiLang] || HERO_DEMO_BY_LANG.ko;
+      }
+
+      function renderHeroTarget() {
+        const pack = getHeroPack();
+        const tgt = pack.targets[heroTargetIdx] || pack.targets[0];
+        if (heroReplyOut) heroReplyOut.textContent = tgt.out;
+        if (heroOutMeta) heroOutMeta.textContent = pack.outMeta(tgt.code);
+        if (btnHeroLangSwitch) btnHeroLangSwitch.textContent = pack.switchLabel;
+      }
+
+      function syncCompareGuideLinks(lang) {
+        const safe = lang || "ko";
+        document.querySelectorAll("a.cmp-feat-link[data-guide-mode]").forEach((a) => {
+          const m = encodeURIComponent(a.dataset.guideMode || "panel");
+          const f = encodeURIComponent(a.dataset.guideFeat || "");
+          a.href = `./guide.html?mode=${m}&feat=${f}&lang=${encodeURIComponent(safe)}`;
+        });
+      }
+
+      function applyHeroDemoForLang(lang) {
+        heroUiLang = HERO_DEMO_BY_LANG[lang] ? lang : "ko";
+        heroTargetIdx = 0;
+        const pack = getHeroPack();
+        if (heroInOrig) heroInOrig.textContent = pack.inOrig;
+        if (heroInTr) heroInTr.textContent = pack.inTr;
+        if (heroInMeta) heroInMeta.textContent = pack.inMeta;
+        if (heroOutOrig) heroOutOrig.textContent = pack.outOrig;
+        if (heroTryInput && !heroUserEdited) heroTryInput.value = pack.inputDefault;
+        renderHeroTarget();
+        syncCompareGuideLinks(heroUiLang);
+      }
+
       document.getElementById("btnHeroToggle1").addEventListener("click", () => {
         heroShowOrigOnly = !heroShowOrigOnly;
         if (heroInTr) heroInTr.style.display = heroShowOrigOnly ? "none" : "block";
         if (heroInOrig) heroInOrig.style.color = heroShowOrigOnly ? "var(--oc-text)" : "var(--oc-muted)";
       });
 
-      const HERO_SAMPLES = {
-        ja: "うん！7時に駅前で会おう、楽しみにしてるね ✨",
-        en: "Sure! Let's meet in front of the station at 7, can't wait ✨"
-      };
-      let heroLang = "ja";
-      const heroReplyOut = document.getElementById("heroReplyOut");
-      document.getElementById("btnHeroLangSwitch").addEventListener("click", () => {
-        heroLang = heroLang === "ja" ? "en" : "ja";
-        heroReplyOut.textContent = HERO_SAMPLES[heroLang];
+      btnHeroLangSwitch.addEventListener("click", () => {
+        const pack = getHeroPack();
+        heroTargetIdx = (heroTargetIdx + 1) % pack.targets.length;
+        renderHeroTarget();
       });
 
-      const heroTryInput = document.getElementById("heroTryInput");
+      heroTryInput.addEventListener("input", () => { heroUserEdited = true; });
+
       function runHeroConvert() {
         const val = (heroTryInput.value || "").trim();
         if (!val) return;
-        const outOrig = document.querySelector("#heroChat .hp-msg.out .hp-orig");
-        if (outOrig) outOrig.textContent = val;
-        if (val.includes("감사") || val.toLowerCase().includes("thank")) {
-          heroReplyOut.textContent = heroLang === "ja" ? "本当にありがとう！すごく助かったよ 🙏" : "Thank you so much! That really helped 🙏";
-        } else if (val.includes("가격") || val.includes("견적") || val.toLowerCase().includes("price")) {
-          heroReplyOut.textContent = heroLang === "ja" ? "こちらの数量での単価と納期を教えていただけますか？" : "Could you share the unit price and lead time for this quantity?";
+        const pack = getHeroPack();
+        const tgt = pack.targets[heroTargetIdx] || pack.targets[0];
+        if (heroOutOrig) heroOutOrig.textContent = val;
+        const low = val.toLowerCase();
+        if (val.includes("감사") || val.includes("고마") || val.includes("ありがとう") || low.includes("thank") || low.includes("gracias") || low.includes("obrigad") || low.includes("danke") || val.includes("ขอบคุณ") || val.includes("感謝") || val.includes("شكر")) {
+          heroReplyOut.textContent = tgt.thanks;
+        } else if (val.includes("가격") || val.includes("견적") || val.includes("単価") || low.includes("price") || low.includes("quote") || low.includes("precio") || low.includes("preço") || low.includes("preis") || val.includes("ราคา") || val.includes("報價") || val.includes("سعر")) {
+          heroReplyOut.textContent = tgt.quote;
         } else {
-          heroReplyOut.textContent = HERO_SAMPLES[heroLang];
+          heroReplyOut.textContent = tgt.out;
         }
+        if (heroOutMeta) heroOutMeta.textContent = pack.outMeta(tgt.code);
       }
       document.getElementById("btnHeroTry").addEventListener("click", runHeroConvert);
       heroTryInput.addEventListener("keydown", (e) => {
         if (e.ctrlKey && e.key === "Enter") { e.preventDefault(); runHeroConvert(); }
       });
 
-      /* 2. Pricing Billing Toggle */
+      window.addEventListener("talktou:langchange", (e) => {
+        const nextLang = (e && e.detail && e.detail.lang) || "ko";
+        heroUserEdited = false;
+        applyHeroDemoForLang(nextLang);
+      });
+      const initialDemoLang = (window.TalktoUI18n && window.TalktoUI18n.detectInitialLang)
+        ? window.TalktoUI18n.detectInitialLang()
+        : (document.documentElement.lang || "ko");
+      applyHeroDemoForLang(initialDemoLang);
+
+      /* 2. Pricing Billing Toggle + Synchronized Plan Benefits Expand/Collapse */
       const billYearly = document.getElementById("billYearly");
       const billMonthly = document.getElementById("billMonthly");
       const proPriceNum = document.getElementById("proPriceNum");
@@ -1065,6 +1562,7 @@
       const proPriceStrike = document.getElementById("proPriceStrike");
       const proBadge = document.getElementById("proBadge");
       const btnProCheckout = document.getElementById("btnProCheckout");
+      const btnCompareProCta = document.getElementById("btnCompareProCta");
 
       function setBilling(mode) {
         const yearly = mode === "yearly";
@@ -1075,10 +1573,27 @@
         proPriceStrike.style.display = yearly ? "inline" : "none";
         proBadge.textContent = yearly ? "✨ 가장 인기 · 33% OFF" : "✨ 월간 자유 구독";
         btnProCheckout.href = yearly ? POLAR_YEARLY : POLAR_MONTHLY;
+        if (btnCompareProCta) btnCompareProCta.href = yearly ? POLAR_YEARLY : POLAR_MONTHLY;
         if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
       }
       billYearly.addEventListener("click", () => setBilling("yearly"));
       billMonthly.addEventListener("click", () => setBilling("monthly"));
+
+      let benefitsExpanded = false;
+      const benefitBtns = Array.from(document.querySelectorAll("[data-toggle-benefits]"));
+      const benefitExtras = Array.from(document.querySelectorAll("[data-plan-extra]"));
+      function setBenefitsExpanded(open) {
+        benefitsExpanded = !!open;
+        benefitExtras.forEach((box) => box.classList.toggle("open", benefitsExpanded));
+        benefitBtns.forEach((b) => {
+          b.setAttribute("aria-expanded", String(benefitsExpanded));
+          b.textContent = benefitsExpanded ? "혜택 숨기기 (-)" : "전체 혜택 보기 (+)";
+        });
+        if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
+      }
+      benefitBtns.forEach((b) => {
+        b.addEventListener("click", () => setBenefitsExpanded(!benefitsExpanded));
+      });
 
       /* 3. Chapter 2 Interactive Tone Switcher */
       const CH2_MAP = {
@@ -1100,10 +1615,7 @@
 
       /* 4. SHA-256 Copy + SmartScreen Modal */
       function copySha(btn) {
-        if (!btn.dataset.origLabel) {
-          btn.dataset.origLabel = btn.textContent;
-        }
-        const origLabel = btn.dataset.origLabel;
+        const origLabel = btn.dataset.origLabel || "SHA-256 복사";
         const done = () => {
           btn.textContent = "✓ 복사 완료";
           if (window.TalktoUI18n && window.TalktoUI18n.reapply) window.TalktoUI18n.reapply();
