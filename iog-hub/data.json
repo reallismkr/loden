@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 20:53 (파타야)",
+  "updated_at": "2026-12-19 20:59 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6208,7 +6208,7 @@
               "sha256_8": "0124f226"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP157_G_해파리소리반응가습기_리빌_261219",
@@ -12336,7 +12336,7 @@
   ],
   "ct_synced_at": "2026-12-19 22:53:21 KST",
   "platform_missing": {
-    "updated_at": "2026-12-19 20:53",
+    "updated_at": "2026-12-19 20:59",
     "scanned_at": "2026-12-19T08:38:21.000Z",
     "total_missing": 1,
     "channels": [
