@@ -412,20 +412,28 @@ button, input, select, textarea { font-family: inherit; }
 .hero-aurora-wrap { position: relative; overflow-x: clip; }
 .page-aurora-wrap { position: relative; overflow-x: clip; }
 @keyframes ttOrbDriftA {
-  0%, 100% { transform: translate3d(-3%, 0px, 0) scale(1); }
-  50%      { transform: translate3d(4%, 14px, 0) scale(1.06); }
+  0%, 100% { transform: translate3d(-18%, -10px, 0) scale(1.0, 0.92); opacity: var(--orb-op-min, 0.32); }
+  50%      { transform: translate3d(20%, 26px, 0) scale(1.22, 1.12); opacity: var(--orb-op-max, 0.56); }
 }
 @keyframes ttOrbDriftB {
-  0%, 100% { transform: translate3d(3%, 6px, 0) scale(1.04); }
-  50%      { transform: translate3d(-4%, -10px, 0) scale(0.96); }
+  0%, 100% { transform: translate3d(18%, 16px, 0) scale(1.16, 0.95); opacity: var(--orb-op-min, 0.34); }
+  50%      { transform: translate3d(-20%, -18px, 0) scale(0.92, 1.18); opacity: var(--orb-op-max, 0.58); }
 }
 @keyframes ttOrbDriftC {
-  0%, 100% { transform: translate3d(-2%, -6px, 0) scale(0.98); }
-  50%      { transform: translate3d(3%, 10px, 0) scale(1.05); }
+  0%, 100% { transform: translate3d(-14%, 14px, 0) scale(0.94, 1.12); opacity: var(--orb-op-min, 0.28); }
+  50%      { transform: translate3d(16%, -16px, 0) scale(1.18, 0.94); opacity: var(--orb-op-max, 0.50); }
 }
 @keyframes ttSilkSway {
-  0%, 100% { transform: translate3d(-2.5%, 0px, 0); }
-  50%      { transform: translate3d(2.5%, 8px, 0); }
+  0%, 100% { transform: translate3d(-10%, -12px, 0) scaleY(1.16); }
+  50%      { transform: translate3d(10%, 16px, 0) scaleY(0.84); }
+}
+@keyframes ttAmbFloatA {
+  0%, 100% { transform: translate3d(-76%, -18px, 0) scale(0.94, 1.06); opacity: var(--amb-op-min, 0.20); }
+  50%      { transform: translate3d(-52%, 24px, 0) scale(1.14, 0.94); opacity: var(--amb-op-max, 0.34); }
+}
+@keyframes ttAmbFloatB {
+  0%, 100% { transform: translate3d(82%, 18px, 0) scale(1.10, 0.94); opacity: var(--amb-op-min, 0.16); }
+  50%      { transform: translate3d(58%, -24px, 0) scale(0.92, 1.14); opacity: var(--amb-op-max, 0.29); }
 }
 .hero-aurora {
   position: absolute; top: -72px; left: 50%; transform: translate3d(-50%, 0, 0);
@@ -436,39 +444,42 @@ button, input, select, textarea { font-family: inherit; }
 }
 .hero-aurora .tt-ceil-orb {
   position: absolute; border-radius: 50%; pointer-events: none;
-  filter: blur(94px); will-change: transform;
+  filter: blur(74px); will-change: transform, opacity;
   transition: background-color 0.7s ease, opacity 0.5s ease;
 }
 .hero-aurora .tt-ceil-orb.o1 {
   width: 560px; height: 240px; top: -54px; left: 12%;
-  background-color: var(--ceil-c1); opacity: 0.40;
-  animation: ttOrbDriftA 18s ease-in-out infinite;
+  background-color: var(--ceil-c1);
+  --orb-op-min: 0.32; --orb-op-max: 0.56; opacity: 0.44;
+  animation: ttOrbDriftA 8s ease-in-out infinite;
 }
 .hero-aurora .tt-ceil-orb.o2 {
   width: 680px; height: 260px; top: -78px; left: 50%; margin-left: -340px;
-  background-color: var(--ceil-c2); opacity: 0.44;
-  animation: ttOrbDriftB 22s ease-in-out infinite;
+  background-color: var(--ceil-c2);
+  --orb-op-min: 0.34; --orb-op-max: 0.58; opacity: 0.46;
+  animation: ttOrbDriftB 10.5s ease-in-out infinite;
 }
 .hero-aurora .tt-ceil-orb.o3 {
   width: 540px; height: 230px; top: -48px; right: 12%;
-  background-color: var(--ceil-c3); opacity: 0.36;
-  animation: ttOrbDriftC 20s ease-in-out infinite;
+  background-color: var(--ceil-c3);
+  --orb-op-min: 0.28; --orb-op-max: 0.50; opacity: 0.39;
+  animation: ttOrbDriftC 9s ease-in-out infinite;
 }
-html[data-theme="light"] .hero-aurora .tt-ceil-orb.o1 { opacity: 0.22; }
-html[data-theme="light"] .hero-aurora .tt-ceil-orb.o2 { opacity: 0.24; }
-html[data-theme="light"] .hero-aurora .tt-ceil-orb.o3 { opacity: 0.20; }
+html[data-theme="light"] .hero-aurora .tt-ceil-orb.o1 { --orb-op-min: 0.18; --orb-op-max: 0.34; opacity: 0.24; }
+html[data-theme="light"] .hero-aurora .tt-ceil-orb.o2 { --orb-op-min: 0.20; --orb-op-max: 0.36; opacity: 0.26; }
+html[data-theme="light"] .hero-aurora .tt-ceil-orb.o3 { --orb-op-min: 0.16; --orb-op-max: 0.30; opacity: 0.22; }
 .hero-aurora .tt-silk-svg {
   position: absolute; top: 38px; left: 0; width: 100%; height: 210px;
-  display: block; overflow: visible; mix-blend-mode: screen; opacity: 0.26;
+  display: block; overflow: visible; mix-blend-mode: screen; opacity: 0.36;
 }
 html[data-theme="light"] .hero-aurora .tt-silk-svg {
-  mix-blend-mode: normal; opacity: 0.16;
+  mix-blend-mode: normal; opacity: 0.22;
 }
 .hero-aurora .tt-silk-band {
   transform-box: fill-box; transform-origin: center; will-change: transform;
 }
-.hero-aurora .tt-silk-band.s1 { animation: ttSilkSway 18s ease-in-out infinite; }
-.hero-aurora .tt-silk-band.s2 { animation: ttSilkSway 24s ease-in-out infinite reverse; }
+.hero-aurora .tt-silk-band.s1 { animation: ttSilkSway 7.5s ease-in-out infinite; }
+.hero-aurora .tt-silk-band.s2 { animation: ttSilkSway 10.5s ease-in-out infinite reverse; }
 
 /* === Scroll-Reactive Fixed Ambient Glow & Floating Section Pill Bar === */
 .tt-scroll-ambient {
@@ -484,21 +495,25 @@ html[data-theme="light"] .hero-aurora .tt-silk-svg {
 .tt-scroll-ambient[data-sec="6"], .tt-float-nav[data-sec="6"] { --amb-cur-1: var(--amb-6); --amb-cur-2: var(--amb-1); }
 .tt-amb-orb-a, .tt-amb-orb-b {
   position: absolute; border-radius: 50%; pointer-events: none;
-  filter: blur(126px); will-change: background-color, transform;
-  transition: background-color 1.05s ease, opacity 0.9s ease, transform 1.2s ease;
+  filter: blur(116px); will-change: background-color, transform, opacity;
+  transition: background-color 1.05s ease, opacity 0.9s ease;
 }
 .tt-amb-orb-a {
   width: min(760px, 76vw); height: 420px; top: 8%; left: 50%;
   transform: translate3d(-66%, 0, 0);
-  background-color: var(--amb-cur-1); opacity: 0.25;
+  background-color: var(--amb-cur-1);
+  --amb-op-min: 0.20; --amb-op-max: 0.34; opacity: 0.25;
+  animation: ttAmbFloatA 9.5s ease-in-out infinite;
 }
 .tt-amb-orb-b {
   width: min(680px, 70vw); height: 400px; bottom: 4%; right: 50%;
   transform: translate3d(72%, 0, 0);
-  background-color: var(--amb-cur-2); opacity: 0.21;
+  background-color: var(--amb-cur-2);
+  --amb-op-min: 0.16; --amb-op-max: 0.29; opacity: 0.21;
+  animation: ttAmbFloatB 12s ease-in-out infinite reverse;
 }
-html[data-theme="light"] .tt-amb-orb-a { opacity: 0.17; }
-html[data-theme="light"] .tt-amb-orb-b { opacity: 0.14; }
+html[data-theme="light"] .tt-amb-orb-a { --amb-op-min: 0.13; --amb-op-max: 0.23; opacity: 0.17; }
+html[data-theme="light"] .tt-amb-orb-b { --amb-op-min: 0.11; --amb-op-max: 0.20; opacity: 0.14; }
 
 .tt-float-nav {
   position: fixed; top: 72px; left: 50%; z-index: 48;
