@@ -7956,19 +7956,18 @@
       "episodes": [
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
-          "episode_title": "SF06(L) — 무기 0개로 미사일 4,000발을 전부 따돌린 SR-71의 황당한 회피 매뉴얼 (39초)",
+          "episode_title": "SF06(L) — 무기 0개로 미사일 4,000발을 전부 따돌린 SR-71의 황당한 회피 매뉴얼 (45초 · V3)",
           "updated_at": "2026-12-19",
           "track": "shorts",
           "is_short": true,
           "publish_status": "ready",
           "videos": [
             {
-              "name": "SF06(L)_SR71_미사일4000발회피_261217.mp4 (V2 Pro GO 최종본)",
-              "filename": "SF06(L)_SR71_미사일4000발회피_261217.mp4",
-              "sizeMB": 30.86,
-              "viewUrl": "https://drive.google.com/file/d/16pgMdTGfYPa12bpTPENsbjeCWy4nR7cG/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=16pgMdTGfYPa12bpTPENsbjeCWy4nR7cG&export=download&confirm=t",
-              "sha256_8": "d4c0209d"
+              "name": "SF06(L)_SR71_미사일4000발회피_261219.mp4 (V3 최종본 · 1219컷+CTA화살표)",
+              "filename": "SF06(L)_SR71_미사일4000발회피_261219.mp4",
+              "sizeMB": 34.75,
+              "viewUrl": "https://drive.google.com/file/d/1T3NKQbNCzFyO-NWvIRX-_phkF4F9RaDR/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1T3NKQbNCzFyO-NWvIRX-_phkF4F9RaDR&export=download&confirm=t"
             }
           ],
           "platforms": [
@@ -8028,24 +8027,11 @@
                 }
               ]
             }
-          ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
-            "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 3,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
-            "recommended_at": "오후 6시 30분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-22(화)]"
+          ]
         },
         {
           "episode_id": "SF05(L)_SR71_소련티타늄밀수_261216",
-          "episode_title": "SF05(L) — 소련 훔쳐보려고 만든 미국 정찰기, 알고 보니 소련 금속으로 만들었다? (50초)",
+          "episode_title": "SF05(L) — 소련 훔쳐보려고 만든 미국 정찰기, 알고 보니 소련 금속으로 만들었다? (59초 · V3)",
           "updated_at": "2026-12-19",
           "track": "shorts",
           "is_short": true,
@@ -8110,31 +8096,17 @@
           ],
           "videos": [
             {
-              "name": "SF05(L)_SR71_소련티타늄밀수_261217.mp4 (V2 Pro GO 최종본)",
-              "filename": "SF05(L)_SR71_소련티타늄밀수_261217.mp4",
-              "sizeMB": 47.29,
-              "viewUrl": "https://drive.google.com/file/d/1QpBEapM5g79HrmMlWCEsbuVc3KVXGVun/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1QpBEapM5g79HrmMlWCEsbuVc3KVXGVun&export=download&confirm=t",
-              "sha256_8": "02661c03"
+              "name": "SF05(L)_SR71_소련티타늄밀수_261219.mp4 (V3 최종본 · 1219컷+CTA화살표)",
+              "filename": "SF05(L)_SR71_소련티타늄밀수_261219.mp4",
+              "sizeMB": 53.23,
+              "viewUrl": "https://drive.google.com/file/d/15MS3Fv7OnVlziGS9st7VG3SSX_VM7J44/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=15MS3Fv7OnVlziGS9st7VG3SSX_VM7J44&export=download&confirm=t"
             }
-          ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-21",
-            "date_label": "2026-12-21(월)",
-            "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
-            "recommended_at": "오후 6시 30분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-21(월)]"
+          ]
         },
         {
           "episode_id": "SF04(L)_SR71_기름새는이유_261216",
-          "episode_title": "SF04(L) — 출격 전 활주로에 기름을 줄줄 흘리는 SR-71 블랙버드의 소름 돋는 비밀 (59초)",
+          "episode_title": "SF04(L) — 출격 전 활주로에 기름을 줄줄 흘리는 SR-71 블랙버드의 소름 돋는 비밀 (53초 · V3)",
           "updated_at": "2026-12-19",
           "track": "shorts",
           "is_short": true,
@@ -8199,28 +8171,13 @@
           ],
           "videos": [
             {
-              "name": "SF04(L)_SR71_기름새는이유_261217.mp4 (V2 Pro GO 최종본)",
-              "filename": "SF04(L)_SR71_기름새는이유_261217.mp4",
-              "sizeMB": 39.43,
-              "viewUrl": "https://drive.google.com/file/d/1T2fM4w9mmIcfaZLLfKqFqCVTTTkwqUgx/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1T2fM4w9mmIcfaZLLfKqFqCVTTTkwqUgx&export=download&confirm=t",
-              "sha256_8": "a0f2b09d"
+              "name": "SF04(L)_SR71_기름새는이유_261219.mp4 (V3 최종본 · 1219컷+CTA화살표)",
+              "filename": "SF04(L)_SR71_기름새는이유_261219.mp4",
+              "sizeMB": 52.45,
+              "viewUrl": "https://drive.google.com/file/d/1-JkvwvCCj0FLcarPIcoiSSzD0lmun5Vo/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1-JkvwvCCj0FLcarPIcoiSSzD0lmun5Vo&export=download&confirm=t"
             }
-          ],
-          "yt_title": "출격 전 활주로에 기름을 줄줄 흘리는 미군 전투기의 소름 돋는 비밀",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-20",
-            "date_label": "2026-12-20(일)",
-            "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 6시 30분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-20(일)]"
+          ]
         },
         {
           "episode_id": "LF02_SR71_블랙버드_261216",
