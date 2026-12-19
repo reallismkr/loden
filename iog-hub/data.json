@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-19 07:15 (파타야)",
+  "updated_at": "2026-12-19 07:43 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6275,7 +6275,7 @@
               "sha256_8": "51d1054e"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP152_G_카시오문페이즈시계_261218",
@@ -12272,7 +12272,7 @@
   ],
   "ct_synced_at": "2026-12-19 09:15:13 KST",
   "platform_missing": {
-    "updated_at": "2026-12-19 07:15",
+    "updated_at": "2026-12-19 07:43",
     "scanned_at": "2026-12-18T19:18:57.857Z",
     "total_missing": 0,
     "channels": [
