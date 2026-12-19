@@ -121,6 +121,48 @@
       will-change: transform;
     }
 
+
+    /* Google AI One Top Moving Aurora (Synced with TalktoU) */
+    @keyframes ttAuroraDrift {
+      0%, 100% { transform: translate3d(-50%, 0, 0) scale(1) rotate(0deg); opacity: 0.90; }
+      33%      { transform: translate3d(-47%, 18px, 0) scale(1.06) rotate(1.6deg); opacity: 1; }
+      66%      { transform: translate3d(-53%, -14px, 0) scale(0.97) rotate(-1.4deg); opacity: 0.86; }
+    }
+    @keyframes ttAuroraFlow {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.70; }
+      50%      { transform: translate3d(4%, -5%, 0) scale(1.09); opacity: 0.95; }
+    }
+    .hero-aurora-top {
+      position: absolute;
+      top: -210px;
+      left: 50%;
+      transform: translate3d(-50%, 0, 0);
+      width: max(1420px, 145vw);
+      height: 600px;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 36% 52% at 22% 46%, rgba(59, 130, 246, 0.34), transparent 72%),
+        radial-gradient(ellipse 38% 50% at 46% 36%, rgba(139, 92, 246, 0.28), transparent 72%),
+        radial-gradient(ellipse 36% 48% at 70% 44%, rgba(236, 72, 153, 0.22), transparent 74%),
+        radial-gradient(ellipse 34% 46% at 86% 56%, rgba(56, 189, 248, 0.22), transparent 74%);
+      filter: blur(52px);
+      will-change: transform, opacity;
+      animation: ttAuroraDrift 16s ease-in-out infinite;
+    }
+    .hero-aurora-top::after {
+      content: "";
+      position: absolute;
+      inset: 4% 8% 12%;
+      background:
+        radial-gradient(ellipse 42% 46% at 62% 38%, rgba(59, 130, 246, 0.30), transparent 70%),
+        radial-gradient(ellipse 38% 48% at 32% 54%, rgba(236, 72, 153, 0.22), transparent 72%);
+      will-change: transform, opacity;
+      animation: ttAuroraFlow 16s ease-in-out infinite reverse;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-aurora-top, .hero-aurora-top::after { animation: none; }
+    }
+
     /* macOS Menu Bar */
     .menubar {
       position: sticky;
@@ -402,6 +444,7 @@
 </head>
 <body>
   <div class="wallpaper" aria-hidden="true">
+    <div class="hero-aurora-top"></div>
     <div class="blob-1"></div>
     <div class="blob-2"></div>
     <div class="blob-3"></div>
