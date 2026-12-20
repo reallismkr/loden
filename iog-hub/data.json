@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 11:39 (파타야)",
+  "updated_at": "2026-12-20 11:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1828,6 +1828,10 @@
               "name": "YouTube 롱폼 (16:9)",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "[롱폼 LF01] 겉은 완벽한데 왜 통째로 무너질까? 중국 '두부공정' 7가지 치명적 원리 3D 공학 해부"
+                },
+                {
                   "label": "제목 1안 (추천)",
                   "text": "겉은 완벽한데 왜 통째로 무너질까? 중국 '두부공정' 7가지 치명적 원리 3D 공학 해부"
                 },
@@ -1877,7 +1881,8 @@
             "recommended_at": "오후 4시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-22(화)]"
+          "schedule_note": "[2026-12-22(화)]",
+          "yt_title": "[롱폼 LF01] 겉은 완벽한데 왜 통째로 무너질까? 중국 '두부공정' 7가지 치명적 원리 3D 공학 해부"
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -12821,7 +12826,7 @@
   ],
   "ct_synced_at": "2026-12-20 12:57:50 KST",
   "platform_missing": {
-    "updated_at": "2026-12-20 11:39",
+    "updated_at": "2026-12-20 11:42",
     "scanned_at": "2026-12-20T04:39:23.000Z",
     "total_missing": 7,
     "channels": [
