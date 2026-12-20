@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 10:35 (파타야)",
+  "updated_at": "2026-12-20 10:36 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -273,6 +273,10 @@
               "name": "YouTube Shorts",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "SF16 (2M · 리얼11) — 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
+                },
+                {
                   "label": "제목 1안 (확정 · 40자 모바일 무잘림)",
                   "note": "최종 0초 배너(“1발 40억줘” 갑질한 유럽 / KF21 마하4 미사일에 경악) 100% 싱크",
                   "text": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
@@ -354,7 +358,8 @@
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오전 7시 (파타야)",
             "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          },
+          "yt_title": "SF16 (2M · 리얼11) — 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -12830,7 +12835,7 @@
   ],
   "ct_synced_at": "2026-12-20 11:57:25 KST",
   "platform_missing": {
-    "updated_at": "2026-12-20 10:35",
+    "updated_at": "2026-12-20 10:36",
     "scanned_at": "2026-12-20T03:35:54.000Z",
     "total_missing": 1,
     "channels": [
