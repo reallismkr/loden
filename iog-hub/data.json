@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 08:47 (파타야)",
+  "updated_at": "2026-12-20 08:50 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1871,17 +1871,17 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-21",
-            "date_label": "2026-12-21(월)",
+            "date": "2026-12-22",
+            "date_label": "2026-12-22(화)",
             "time_pattaya": "오후 4시 (파타야)",
-            "rank": 1,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "오후 4시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-21(월)]"
+          "schedule_note": "[2026-12-22(화)]"
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -1964,17 +1964,17 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
+            "date": "2026-12-21",
+            "date_label": "2026-12-21(월)",
             "time_pattaya": "오후 4시 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 4시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-22(화)]"
+          "schedule_note": "[2026-12-21(월)]"
         },
         {
           "episode_id": "20261213_16_콜라보5호_이순신_거북선",
@@ -8693,17 +8693,17 @@
           ],
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
+            "date": "2026-12-23",
+            "date_label": "2026-12-23(수)",
             "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 1,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "오후 6시 30분 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-22(화)]"
+          "schedule_note": "[2026-12-23(수)]"
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -8788,17 +8788,17 @@
           ],
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-23",
-            "date_label": "2026-12-23(수)",
+            "date": "2026-12-22",
+            "date_label": "2026-12-22(화)",
             "time_pattaya": "오후 6시 30분 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오후 6시 30분 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-23(수)]"
+          "schedule_note": "[2026-12-22(화)]"
         },
         {
           "episode_id": "SF05(L)_SR71_소련티타늄밀수_261216",
@@ -12800,9 +12800,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-20 10:32:47 KST",
+  "ct_synced_at": "2026-12-20 10:50:02 KST",
   "platform_missing": {
-    "updated_at": "2026-12-20 08:47",
+    "updated_at": "2026-12-20 08:50",
     "scanned_at": "2026-12-20T01:33:46.493Z",
     "total_missing": 6,
     "channels": [

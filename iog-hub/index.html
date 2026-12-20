@@ -2461,7 +2461,28 @@
           byDate[ymd].push({ kind: 'ct', status: v.status || 'published', ct: v, isLong, timeStr: kstHmToPattayaKr(String(v.published_at || '').slice(11, 16)) });
         });
 
-        readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
+        const epBatchDateKey = (ep) => {
+          const eid = String((ep && ep.episode_id) || '').trim();
+          const m = eid.match(/_(\d{6})(?:$|\D)/);
+          if (m) return m[1];
+          const upd = String((ep && ep.updated_at) || '').replace(/[^0-9]/g, '');
+          if (upd.length >= 8) return upd.slice(2, 8);
+          return '999999';
+        };
+        const hasMixedTracks = spec.track === 'all' && readyQueue.some(isLongformEp) && readyQueue.some(e => !isLongformEp(e));
+        if (hasMixedTracks) {
+          readyQueue.sort((a, b) => {
+            const da = epBatchDateKey(a);
+            const db = epBatchDateKey(b);
+            if (da !== db) return da.localeCompare(db);
+            const la = isLongformEp(a) ? 0 : 1;
+            const lb = isLongformEp(b) ? 0 : 1;
+            if (la !== lb) return la - lb;
+            return epNumOrder(a) - epNumOrder(b);
+          });
+        } else {
+          readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
+        }
 
         // Real CapCut projects built by staff (not yet exported/uploaded to Hub)
         const capcutQueue = (ch.capcut_queue || []).filter(cd => {
