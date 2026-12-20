@@ -2588,15 +2588,21 @@
             });
             return { type: 'existing', day, items: existingList };
           }
-          if (qIdx < readyQueue.length) {
-            const nextEp = readyQueue[qIdx++];
+          let pickedIdx = readyQueue.findIndex((e, idx) => !usedReadyIdx.has(idx) && String(e.pinned_date || '') === day.ymd);
+          if (pickedIdx < 0) {
+            pickedIdx = readyQueue.findIndex((e, idx) => !usedReadyIdx.has(idx) && (!e.pinned_date || String(e.pinned_date) <= day.ymd));
+          }
+          if (pickedIdx >= 0) {
+            usedReadyIdx.add(pickedIdx);
+            const nextEp = readyQueue[pickedIdx];
+            const epTime = String(nextEp.pinned_time_pattaya || spec.time);
             const checkKey = ch.id + '::' + nextEp.episode_id + '::' + day.ymd;
             const item = {
               type: 'fill',
               day,
               ch,
               spec,
-              time: spec.time,
+              time: epTime,
               ep: nextEp,
               isLong: isLongformEp(nextEp),
               checkKey
