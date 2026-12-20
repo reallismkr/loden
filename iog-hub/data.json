@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 10:11 KST",
+  "updated_at": "2026-12-20 10:27 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6543,15 +6543,20 @@
           ],
           "videos": [
             {
-              "name": "EP159_G_4K우주필름천장프로젝터_261220.mp4",
-              "directUrl": "./media/05_loden_EP159_G_4K우주필름천장프로젝터_261220_1f2bf004.mp4",
-              "filename": "EP159_G_4K우주필름천장프로젝터_261220.mp4",
-              "sizeMB": 23.93,
-              "sha256_8": "1f2bf004"
+              "name": "EP159_G_4K우주필름천장프로젝터_261220(1).mp4",
+              "directUrl": "./media/05_loden_EP159_G_4K우주필름천장프로젝터_261220_e2db7e20.mp4",
+              "filename": "EP159_G_4K우주필름천장프로젝터_261220(1).mp4",
+              "sizeMB": 23.95,
+              "sha256_8": "e2db7e20"
+            },
+            {
+              "name": "EP159_G_4K우주필름천장프로젝터_261220(3).png",
+              "directUrl": "./media/05_loden_EP159_G_4K우주필름천장프로젝터_261220_01_1d8a15d0.png",
+              "filename": "EP159_G_4K우주필름천장프로젝터_261220(3).png",
+              "sizeMB": 5.12,
+              "sha256_8": "1d8a15d0"
             }
-          ],
-          "publish_status": "scheduled",
-          "published_at": "2026-12-20 21:30"
+          ]
         },
         {
           "episode_id": "EP158_G_반중력물방울시계가습기_261220",
@@ -6653,15 +6658,20 @@
           ],
           "videos": [
             {
-              "name": "EP158_G_반중력물방울시계가습기_261220.mp4",
-              "directUrl": "./media/05_loden_EP158_G_반중력물방울시계가습기_261220_1b962ec7.mp4",
-              "filename": "EP158_G_반중력물방울시계가습기_261220.mp4",
-              "sizeMB": 17.84,
-              "sha256_8": "1b962ec7"
+              "name": "EP158_G_반중력물방울시계가습기_261220(1).mp4",
+              "directUrl": "./media/05_loden_EP158_G_반중력물방울시계가습기_261220_4639ef8a.mp4",
+              "filename": "EP158_G_반중력물방울시계가습기_261220(1).mp4",
+              "sizeMB": 17.92,
+              "sha256_8": "4639ef8a"
+            },
+            {
+              "name": "가습기썸네일.png",
+              "directUrl": "./media/05_loden_EP158_G_반중력물방울시계가습기_261220_01_30e9d360.png",
+              "filename": "가습기썸네일.png",
+              "sizeMB": 4.64,
+              "sha256_8": "30e9d360"
             }
-          ],
-          "publish_status": "scheduled",
-          "published_at": "2026-12-20 12:30"
+          ]
         },
         {
           "episode_id": "EP160_G_겨울자동차배터리방전공식_261220",
