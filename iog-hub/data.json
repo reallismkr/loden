@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 08:37 KST",
+  "updated_at": "2026-12-20 08:44 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1792,11 +1792,11 @@
           "drive_folder_url": "https://drive.google.com/drive/folders/1hp-Wrkm27i5-kcILJDoK3ApqDv0LpHZ_",
           "videos": [
             {
-              "name": "LF01_master.mp4",
-              "filename": "LF01_master.mp4",
+              "name": "LF01_master_2K.mp4",
+              "filename": "LF01_master_2K.mp4",
               "viewUrl": "https://drive.google.com/file/d/1mV5w-ly9gOv5zTLN3hcbLHNAxlRjQBsp/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1mV5w-ly9gOv5zTLN3hcbLHNAxlRjQBsp&export=download&confirm=t",
-              "sizeMB": 590.4
+              "sizeMB": 927.73
             }
           ],
           "thumbnail_guide": "추천 16:9 썸네일 프레임: 04:40(상하이 13층 아파트 측방유동 붉은 화살표 단면) 또는 02:20(콘크리트 기둥 속 스티로폼 압축 응력 히트맵) + 좌우 분할 대비 구도 추천",
@@ -1867,21 +1867,7 @@
             "[필수] YouTube 설명란 타임라인 챕터(00:00~08:33) 정상 분할 표시 확인.",
             "[필수] 고정댓글 등록 및 엔드스크린(08:52~09:03 우측 빈 영역) 다음 추천 영상/구독 버튼 배치."
           ],
-          "updated_at": "2026-12-19",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-21",
-            "date_label": "2026-12-21(월)",
-            "time_pattaya": "오후 4시 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 4시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-21(월)]"
+          "updated_at": "2026-12-20"
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
