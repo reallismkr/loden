@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 08:08 KST",
+  "updated_at": "2026-12-20 08:16 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9836,6 +9836,279 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
         {
+          "episode_id": "SF05(L)_B2_44Hour_Cockpit_Secret_261220",
+          "episode_title": "SF05(L) — Inside America's $2.1B B-2 Bomber Built for 44-Hour Flights (55s)",
+          "updated_at": "2026-12-20",
+          "schedule_note": "[2026-12-24(목)] [목/일 파생 쇼츠] 파타야 06:00~07:00 ICT 단일 고정 (EST 전날 18:00~19:00) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
+          "thumbnail_guide": "전용 [D] 황혼 활주로 9:16 썸네일(SF05_thumb_FINAL · 44 HOURS) 첨부 완료 · 프레임 피커 대체 시 17.5초(조종석·침대·화장실 3D 단면)",
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "★ 업로드 필수 체크 (최상단 확인)",
+                  "text": "1) 관련 동영상(Related Video): LF02 Inside the B-2 Spirit 본편 직결 필수!\n2) 예약 시간: 파타야 06:00~07:00 ICT 단일 고정 (20:00 ICT 금지)\n3) 동영상 언어: English (United States) | 카테고리: Science & Technology\n4) 유튜브 CC 자막: 동봉된 Netflix 스타일 영문 _EN_CC.srt 업로드\n5) 커스텀 썸네일: 동봉된 [D] 에디토리얼 9:16 _thumb.png 적용"
+                },
+                {
+                  "label": "제목 (앞 5단어 미국 고유명사 + #shorts)",
+                  "text": "Inside America's $2.1B B-2 Bomber Built for 44-Hour Flights #shorts"
+                },
+                {
+                  "label": "설명란 (본편 직결 + 미군 고RPM 태그 4개)",
+                  "text": "How do two U.S. Air Force pilots fly nonstop from Whiteman Air Force Base, Missouri to the other side of the planet and back—44 hours straight at 50,000 feet—without ever touching a runway?\n\nRight behind the two ACES II ejection seats sits a classified miniature living space: a folding sleeping cot for shift rest, a compact stainless-steel toilet, and a built-in microwave.\n\n👇 Watch the full 11-minute B-2 Spirit engineering cutaway via the Related Video below!\n#usairforce #b2spirit #militaryengineering #aerospace"
+                },
+                {
+                  "label": "고정 댓글 (미군 예비역·정비사 시드 질문)",
+                  "text": "Any U.S. Air Force aircrew, tanker boom operators, or long-haul pilots here? What's the longest single sortie you've ever flown—and could you handle 44 hours straight inside a 2-seat cockpit?"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "B-2 Spirit, U.S. Air Force, Whiteman AFB, stealth bomber cockpit, 44 hour mission, aerospace engineering, military engineering, aerial refueling, Northrop Grumman"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문 (토론형 · 인스타 차별화)",
+                  "text": "The longest combat bombing mission in aviation history wasn't flown from a forward base—it launched straight out of Whiteman Air Force Base in Missouri and lasted 44 hours nonstop.\n\nBehind the B-2 Spirit's two ejection seats, engineers squeezed in just enough flat deck space for a folding sleeping cot, a small stainless-steel chemical toilet, and a compact microwave so one pilot can rest while the other flies and refuels mid-air at 50,000 feet.\n\nCould you stay sharp through a 44-hour nonstop flight inside a $2.1 billion cockpit?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개 절대 엄수)",
+                  "text": "A $2.1 billion stealth bomber flying 44 hours nonstop from Missouri to the other side of the world and back—without landing once.\n\nTucked right behind the B-2 Spirit's two ejection seats is a tiny pressurized living bay with a folding cot for shift sleeping, a stainless-steel toilet, and a compact microwave so the two-pilot crew can survive marathon global sorties at 50,000 feet."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 딱 5개)",
+                  "text": "Inside the B-2 Spirit's hidden 44-hour cockpit: a folding bed, stainless-steel toilet, and microwave at 50,000 feet. #b2spirit #usairforce #militaryengineering #aviation #aerospace"
+                }
+              ]
+            }
+          ],
+          "publish_status": "ready",
+          "track": "shorts",
+          "is_short": true,
+          "videos": [
+            {
+              "name": "SF05(L)_B2_44Hour_Cockpit_Secret_261220.mp4",
+              "filename": "SF05(L)_B2_44Hour_Cockpit_Secret_261220.mp4",
+              "sizeMB": 49.79,
+              "viewUrl": "https://drive.google.com/file/d/1qgtzu44T467yNl2uBslvpzEy38GZ1wBo/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1qgtzu44T467yNl2uBslvpzEy38GZ1wBo&export=download&confirm=t"
+            },
+            {
+              "name": "[썸네일 9:16] SF05(L)_B2_44Hour_Cockpit_Secret_261220_thumb.png",
+              "filename": "SF05(L)_B2_44Hour_Cockpit_Secret_261220_thumb.png",
+              "sizeMB": 2.35,
+              "viewUrl": "https://drive.google.com/file/d/1_4Ae5ZKQ9Ku0XtesxxY1_ZtK83_3u7bM/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1_4Ae5ZKQ9Ku0XtesxxY1_ZtK83_3u7bM&export=download&confirm=t"
+            },
+            {
+              "name": "[Netflix 영문 CC] SF05(L)_B2_44Hour_Cockpit_Secret_261220_EN_CC.srt",
+              "filename": "SF05(L)_B2_44Hour_Cockpit_Secret_261220_EN_CC.srt",
+              "sizeMB": 0.0,
+              "viewUrl": "https://drive.google.com/file/d/1NbopsPS4qQsS_PniLYvj6FN_9zmk5aLL/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1NbopsPS4qQsS_PniLYvj6FN_9zmk5aLL&export=download&confirm=t"
+            }
+          ]
+        },
+        {
+          "episode_id": "SF04(L)_B2_Tailless_Flying_Wing_261220",
+          "episode_title": "SF04(L) — Why America's 172-FT B-2 Bomber Flies Without a Tail (55s)",
+          "updated_at": "2026-12-20",
+          "schedule_note": "[2026-12-23(수)] [목/일 파생 쇼츠] 파타야 06:00~07:00 ICT 단일 고정 (EST 전날 18:00~19:00) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
+          "thumbnail_guide": "전용 [D] 코발트 블루 고고도 9:16 썸네일(SF04_thumb_FINAL · IMPOSSIBLE) 첨부 완료 · 프레임 피커 대체 시 34.0초(스플릿 러더 3D 단면)",
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "★ 업로드 필수 체크 (최상단 확인)",
+                  "text": "1) 관련 동영상(Related Video): LF02 Inside the B-2 Spirit 본편 직결 필수!\n2) 예약 시간: 파타야 06:00~07:00 ICT 단일 고정 (20:00 ICT 금지)\n3) 동영상 언어: English (United States) | 카테고리: Science & Technology\n4) 유튜브 CC 자막: 동봉된 Netflix 스타일 영문 _EN_CC.srt 업로드\n5) 커스텀 썸네일: 동봉된 [D] 에디토리얼 9:16 _thumb.png 적용"
+                },
+                {
+                  "label": "제목 (앞 5단어 미국 고유명사 + #shorts)",
+                  "text": "Why America's 172-FT B-2 Stealth Bomber Flies Without a Tail #shorts"
+                },
+                {
+                  "label": "설명란 (본편 직결 + 미군 고RPM 태그 4개)",
+                  "text": "Without a vertical tail fin, a 172-foot flying wing should spin out of control in milliseconds. So how does the U.S. Air Force B-2 Spirit stay razor-stable at 50,000 feet?\n\nFour quad-redundant fly-by-wire computers make hundreds of micro-corrections every second—while clamshell split drag rudders on the outer wingtips open wide to create asymmetric drag and pull the nose cleanly into a turn.\n\n👇 Watch the full 11-minute B-2 Spirit engineering cutaway via the Related Video below!\n#usairforce #b2spirit #militaryengineering #aerospace"
+                },
+                {
+                  "label": "고정 댓글 (미군 예비역·정비사 시드 질문)",
+                  "text": "Pilots and flight-control engineers: how wild is it that a 172-foot bomber has zero vertical stabilizer and relies 100% on quad-redundant computers and wingtip drag rudders? Would you trust flying it manually?"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "B-2 Spirit, U.S. Air Force, flying wing, split drag rudders, fly by wire, aerospace engineering, military engineering, stealth bomber, Northrop Grumman"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문 (토론형 · 인스타 차별화)",
+                  "text": "Remove the vertical tail fin from a conventional aircraft and it becomes aerodynamically unstable almost instantly—yet the 172-foot B-2 Spirit doesn't have one.\n\nWhy? Because a vertical tail acts like a giant radar reflector from the side. Instead, the B-2 relies on four independent fly-by-wire computers making hundreds of adjustments per second, paired with clamshell split drag rudders on the outer wingtips that open asymmetrically to steer the bomber.\n\nIs the B-2 still the most radical aerodynamic design ever put into operational service?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개 절대 엄수)",
+                  "text": "A vertical tail fin is a massive radar reflector—so Northrop deleted it completely on the 172-foot B-2 Spirit.\n\nTo keep a tailless flying wing from spinning out of the sky, four quad-redundant flight computers make hundreds of invisible micro-adjustments every second, while wingtip clamshell split drag rudders open on one side to pull the nose cleanly into a turn."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 딱 5개)",
+                  "text": "Why America's 172-foot B-2 Spirit has no tail fin—and how wingtip split drag rudders keep it flying at 50,000 feet. #b2spirit #usairforce #militaryengineering #aviation #aerospace"
+                }
+              ]
+            }
+          ],
+          "publish_status": "ready",
+          "track": "shorts",
+          "is_short": true,
+          "videos": [
+            {
+              "name": "SF04(L)_B2_Tailless_Flying_Wing_261220.mp4",
+              "filename": "SF04(L)_B2_Tailless_Flying_Wing_261220.mp4",
+              "sizeMB": 53.08,
+              "viewUrl": "https://drive.google.com/file/d/1nRhcAYxB94t6j_u4XYDthLkTftVbKuFv/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1nRhcAYxB94t6j_u4XYDthLkTftVbKuFv&export=download&confirm=t"
+            },
+            {
+              "name": "[썸네일 9:16] SF04(L)_B2_Tailless_Flying_Wing_261220_thumb.png",
+              "filename": "SF04(L)_B2_Tailless_Flying_Wing_261220_thumb.png",
+              "sizeMB": 1.85,
+              "viewUrl": "https://drive.google.com/file/d/1o79K9E2YG6mKWeXtQ7BcN76Mc9tnVfJs/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1o79K9E2YG6mKWeXtQ7BcN76Mc9tnVfJs&export=download&confirm=t"
+            },
+            {
+              "name": "[Netflix 영문 CC] SF04(L)_B2_Tailless_Flying_Wing_261220_EN_CC.srt",
+              "filename": "SF04(L)_B2_Tailless_Flying_Wing_261220_EN_CC.srt",
+              "sizeMB": 0.0,
+              "viewUrl": "https://drive.google.com/file/d/19OVXi1kPLmQc6hf673-BLiIpgWLUFrLr/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=19OVXi1kPLmQc6hf673-BLiIpgWLUFrLr&export=download&confirm=t"
+            }
+          ]
+        },
+        {
+          "episode_id": "SF03(L)_B2_Hidden_S_Ducts_261220",
+          "episode_title": "SF03(L) — How the U.S. Air Force B-2 Hides 4 Jet Engines (53s)",
+          "updated_at": "2026-12-20",
+          "schedule_note": "[2026-12-22(화)] [목/일 파생 쇼츠] 파타야 06:00~07:00 ICT 단일 고정 (EST 전날 18:00~19:00) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
+          "thumbnail_guide": "전용 [D] VANITY FAIR 크림슨 9:16 썸네일(SF03_thumb_FINAL) 첨부 완료 · 프레임 피커 대체 시 10.6초(S-덕트 3D CAD 단면)",
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "★ 업로드 필수 체크 (최상단 확인)",
+                  "text": "1) 관련 동영상(Related Video): LF02 Inside the B-2 Spirit 본편 직결 필수!\n2) 예약 시간: 파타야 06:00~07:00 ICT 단일 고정 (20:00 ICT 금지)\n3) 동영상 언어: English (United States) | 카테고리: Science & Technology\n4) 유튜브 CC 자막: 동봉된 Netflix 스타일 영문 _EN_CC.srt 업로드\n5) 커스텀 썸네일: 동봉된 [D] 에디토리얼 9:16 _thumb.png 적용"
+                },
+                {
+                  "label": "제목 (앞 5단어 미국 고유명사 + #shorts)",
+                  "text": "How the U.S. Air Force B-2 Hides 4 Jet Engines From Radar #shorts"
+                },
+                {
+                  "label": "설명란 (본편 직결 + 미군 고RPM 태그 4개)",
+                  "text": "Spinning metal jet turbine blades are a giant radar mirror—so how does America's 172-foot B-2 Spirit fly with four GE F118 engines and still show up as the size of a glass marble?\n\nInstead of hanging engines under the wings, Northrop buried all four deep inside the composite body behind curved serpentine S-ducts lined with carbon-ferrite radar-absorbing skin.\n\n👇 Watch the full 11-minute B-2 Spirit engineering cutaway via the Related Video below!\n#usairforce #b2spirit #militaryengineering #aerospace"
+                },
+                {
+                  "label": "고정 댓글 (미군 예비역·정비사 시드 질문)",
+                  "text": "Any former U.S. Air Force avionics techs, crew chiefs, or aerospace engineers here? Seeing the B-2's top-mounted S-duct intakes up close at Whiteman AFB must be unreal—what surprised you most?"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "B-2 Spirit, U.S. Air Force, stealth bomber, S-duct, aerospace engineering, military engineering, Northrop Grumman, radar cross section, jet engine"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문 (토론형 · 인스타 차별화)",
+                  "text": "On almost every military aircraft, spinning compressor blades are a nightmare for stealth—they bounce enemy radar straight back like a mirror.\n\nTo solve it on the 172-foot B-2 Spirit, U.S. Air Force engineers buried all four GE F118 jet engines deep inside the wing and forced incoming air through curved serpentine S-ducts coated in radar-absorbing carbon-ferrite composite. By the time a radar wave bounces down the duct, it's completely trapped.\n\nDo you think the upcoming B-21 Raider hides its engines the same way—or with something even more classified?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개 절대 엄수)",
+                  "text": "Spinning metal turbine blades are one of the biggest radar mirrors on any aircraft.\n\nSo how does the 172-foot B-2 Spirit hide four full-size GE F118 jet engines inside a razor-thin stealth wing? Northrop engineers buried them behind curved serpentine S-ducts lined with radar-absorbing composite skin—trapping incoming radar waves before they can ever touch a single spinning blade."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok",
+              "items": [
+                {
+                  "label": "틱톡 본문 (해시태그 딱 5개)",
+                  "text": "How the U.S. Air Force B-2 Spirit hides 4 jet engines inside serpentine S-ducts so radar can't see spinning turbine blades. #b2spirit #usairforce #militaryengineering #aviation #aerospace"
+                }
+              ]
+            }
+          ],
+          "publish_status": "ready",
+          "track": "shorts",
+          "is_short": true,
+          "videos": [
+            {
+              "name": "SF03(L)_B2_Hidden_S_Ducts_261220.mp4",
+              "filename": "SF03(L)_B2_Hidden_S_Ducts_261220.mp4",
+              "sizeMB": 54.98,
+              "viewUrl": "https://drive.google.com/file/d/15hTXN-NsT2JjA3gg0ojQNC0jmeULtOcQ/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=15hTXN-NsT2JjA3gg0ojQNC0jmeULtOcQ&export=download&confirm=t"
+            },
+            {
+              "name": "[썸네일 9:16] SF03(L)_B2_Hidden_S_Ducts_261220_thumb.png",
+              "filename": "SF03(L)_B2_Hidden_S_Ducts_261220_thumb.png",
+              "sizeMB": 2.2,
+              "viewUrl": "https://drive.google.com/file/d/1hSbLoP2X3uUWxLqZVQQDXWdLVK8CTaiD/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1hSbLoP2X3uUWxLqZVQQDXWdLVK8CTaiD&export=download&confirm=t"
+            },
+            {
+              "name": "[Netflix 영문 CC] SF03(L)_B2_Hidden_S_Ducts_261220_EN_CC.srt",
+              "filename": "SF03(L)_B2_Hidden_S_Ducts_261220_EN_CC.srt",
+              "sizeMB": 0.0,
+              "viewUrl": "https://drive.google.com/file/d/1TDZIw_hR1TBX0MdkjIFiEWM3MMWQg6ky/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1TDZIw_hR1TBX0MdkjIFiEWM3MMWQg6ky&export=download&confirm=t"
+            }
+          ]
+        },
+        {
           "episode_id": "LF02_Inside_B2_Spirit",
           "episode_title": "LF02 — Inside the U.S. Air Force B-2 Spirit: How $2.1 Billion Vanishes (2K 롱폼)",
           "updated_at": "2026-12-19",
@@ -11045,303 +11318,6 @@
           "yt_video_id": "X5M-omJLlfI",
           "yt_views": 1285,
           "yt_title": "Why the U.S. President's Car Doors Are 8 Inches Thick"
-        },
-        {
-          "episode_id": "EP03_F35_Engine_Melting_Paradox",
-          "episode_title": "EP03 — Why an F-35 Jet Engine Doesn't Melt Inside 3,600°F Fire",
-          "updated_at": "2026-12-06",
-          "folder_url": "https://drive.google.com/drive/folders/1OmheR4QkNkOixzz-jWAsAazKRZSVliZJ",
-          "schedule_note": "[2026-12-08(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
-          "thumbnail_guide": "1순위: 00:02.5 (F-35 스텔스 후방 동체 청록 3D CAD 반단면 + 내부 백열 화염 + 상단 '3,600°F' 골드 HUD) · 2순위: 00:46.5 (투명 X-Ray 블레이드 내부 푸른 미로 냉각 유로 + 좌측 화염 대비 + 'INTERNAL VEINS' 시안 HUD) · 3순위: 00:54.5 (세라믹 코팅 + 레이저 미세구멍 푸른 필름쿨링 공기막 + 'FILM COOLING' 시안 HUD)",
-          "videos": [
-            {
-              "name": "EP03_ArmorCutaway_F35Engine_720p.mp4",
-              "sizeMB": 80.22,
-              "viewUrl": "https://drive.google.com/file/d/1eEucKZ0A7HjPZoCCDTbryFLBdzpZ3z9B/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1eEucKZ0A7HjPZoCCDTbryFLBdzpZ3z9B&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
-                  "note": "F-35 제트 엔진이 화씨 3,600도 불길 속에서 녹지 않는 이유",
-                  "text": "Why an F-35 Jet Engine Doesn't Melt at 3,600°F"
-                },
-                {
-                  "label": "제목 2안 (열역학 역설형)",
-                  "note": "금속 녹는점보다 1,200도 높은 화염을 버티는 제트 엔진의 비밀",
-                  "text": "How an F-35 Engine Survives 1,200°F Past Its Melting Point"
-                },
-                {
-                  "label": "제목 3안 (미스터리·공학 충격형)",
-                  "note": "F-35 엔진 내부 3,600°F의 역설",
-                  "text": "The 3,600°F Paradox Inside an F-35 Jet Engine"
-                },
-                {
-                  "label": "유튜브 본문 (Description · 해시태그 포함)",
-                  "text": "Inside an F-35's Pratt & Whitney F135 jet engine, combustion temperatures reach 3,600°F—more than 1,000°F hotter than the melting point of the nickel superalloy turbine blades spinning at 15,000 RPM.\n\nHow aerospace engineers solved the impossible heat paradox:\n• Single-Crystal Metallurgy: instead of billions of weak microscopic metal grains that crack at high heat, each turbine blade is grown as one single, unbroken crystal with zero weak seams\n• Internal Cooling Labyrinth: cooler pressurized air from the front compressor rushes through microscopic serpentine veins hollowed straight through the core of the blade\n• Laser-Drilled Film Cooling: that cool air blasts out through hundreds of tiny laser-drilled holes, wrapping the blade in an invisible aerodynamic blanket of cool air\n• Ceramic Thermal Barrier: sealed beneath a matte ceramic heat shield, the roaring 3,600°F inferno never actually touches the metal—unlocking 43,000 pounds of thrust\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme aerospace, naval, and defense physics.\n\n#engineering #f35 #jetengine #aerospace #physics #3danimation #armorcutaway #shorts"
-                },
-                {
-                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
-                  "note": "단결정 야금학 vs 레이저 미세구멍 필름 쿨링 양자택일 토론 유도",
-                  "text": "Single-crystal metallurgy vs. laser-drilled film cooling—which one is the more insane piece of aerospace engineering? 👇\n\nWhich extreme machine should we dissect in 3D next?"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "F-35 jet engine,Pratt Whitney F135,why jet engines don't melt,single crystal turbine blade,film cooling,3600 degrees jet engine,aerospace engineering,fighter jet engineering,ceramic thermal barrier coating,nickel superalloy,15000 RPM turbine,43000 lbs thrust,3D cutaway animation,Armor Cutaway,physics"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "How does an F-35 jet engine survive 3,600°F fire inside—when its own metal melts at 2,400°F?\n\nAt 15,000 RPM, ordinary turbine blades would soften like butter and tear apart in milliseconds, shredding a $100 million fighter jet from the inside.\n\nFirst, engineers ditched normal polycrystalline metal and grew each nickel superalloy blade as ONE single, unbroken crystal—with zero weak seams.\n\nThen they hollowed each blade into a microscopic labyrinth. Cooler compressor air rushes through internal veins and blasts out through hundreds of laser-drilled holes, wrapping the ceramic-coated blade in an invisible blanket of cool air.\n\nThe roaring 3,600°F inferno never actually touches the metal—unlocking 43,000 lbs of thrust.\n\nSingle-crystal blades or laser-drilled film cooling—which engineering breakthrough blows your mind more? 👇\n\n#engineering #f35 #jetengine #aerospace #physics #armorcutaway"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "Fun fact: growing a single-crystal turbine blade takes hours in a specialized vacuum investment-casting furnace where the molten alloy is cooled millimeter by millimeter from a single seed crystal. What military tech should we cut open in 3D next?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
-                  "text": "Why an F-35 jet engine doesn't melt inside 3,600°F fire—over 1,000°F past its metal's melting point.\n\n• Single-Crystal Blade: grown as one unbroken nickel superalloy crystal with zero weak grain boundaries\n• Internal Labyrinth: cooler compressor air rushes through microscopic serpentine veins inside the blade\n• Film Cooling Shield: air blasts out of hundreds of laser-drilled holes, wrapping the ceramic-coated surface in an invisible blanket of cool air\n• The Result: the roaring inferno never touches the metal, unlocking 43,000 lbs of thrust\n\nSave this for your next aerospace engineering deep dive."
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "Single-crystal metallurgy vs. laser-drilled film cooling—which one is the more insane piece of aerospace engineering? Drop your take below 👇"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
-                  "text": "How an F-35 jet engine survives 3,600°F fire past its own melting point 🔥✈️\n\n#engineering #f35 #jetengine #aerospace #armorcutaway"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "Single-crystal metal or laser-drilled air shield—which one is crazier? 👇"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "published_at": "2026-12-08 22:00",
-          "yt_video_id": "Iise1vyA9WE",
-          "yt_views": 1240,
-          "yt_title": "Why an F-35 Jet Engine Doesn't Melt at 3,600°F"
-        },
-        {
-          "episode_id": "EP02_Ejection_Seat_Shrink",
-          "episode_title": "EP02 — Why Fighter Pilots Shrink 2 Inches When They Eject",
-          "updated_at": "2026-12-05",
-          "folder_url": "https://drive.google.com/drive/folders/1SaoUXdi9n1ulr72cL9W_jGFzEfUWHVyA",
-          "schedule_note": "[2026-12-08(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
-          "thumbnail_guide": "1순위: 00:22.5 (반투명 시안 X-Ray 마네킹 + 발광 파란 척추 디스크 압축 + 상단 '2 TONS LOAD' HUD) · 2순위: 00:14.0 (수직 꼬리날개 위로 불꽃 뿜으며 치솟는 사출좌석 + '20 G FORCE' HUD) · 3순위: 00:02.5 (전투기 조종석 Half-Cutaway + 노랑/검정 사출 핸들 + '-2 INCHES' HUD)",
-          "videos": [
-            {
-              "name": "EP02_ArmorCutaway_EjectionSeat_720p.mp4",
-              "sizeMB": 72.88,
-              "viewUrl": "https://drive.google.com/file/d/10UELVQsGuowTB_r8y02pUNqQPZv6TvU7/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=10UELVQsGuowTB_r8y02pUNqQPZv6TvU7&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
-                  "note": "전투기 파일럿이 비상 탈출하는 순간 키가 2인치 줄어드는 이유",
-                  "text": "Why Fighter Pilots Shrink 2 Inches When They Eject"
-                },
-                {
-                  "label": "제목 2안 (20G 수치 충격형)",
-                  "note": "0.2초 만에 20G가 파일럿 척추에 가하는 극한 물리",
-                  "text": "What 20 Gs Does to a Fighter Pilot's Spine in 0.2 Seconds"
-                },
-                {
-                  "label": "제목 3안 (공학 역설형)",
-                  "note": "사출좌석이 로켓을 한 번이 아니라 두 번 쏘는 이유",
-                  "text": "Why Fighter Jet Ejection Seats Fire TWO Rockets Instead of One"
-                },
-                {
-                  "label": "유튜브 본문 (Description · 해시태그 포함)",
-                  "text": "At 600 miles per hour, a fighter jet ejection seat has just one-fifth of a second to clear the towering vertical tail fin behind the cockpit—and the physics of that launch can literally compress a pilot's spine by up to two full inches.\n\nHow aerospace engineers engineered survival at 20 Gs:\n• 20G Vertical Launch: an explosive catapult makes a 200-pound body suddenly weigh two tons, squeezing fluid from the spinal discs\n• Two-Stage Propulsion: a controlled telescoping catapult clears the rails first, then an under-seat rocket ignites mid-air to smooth the climb without exceeding structural limits\n• 50ms Windblast Lock: steel leg-restraint cables yank the pilot's legs tight against the frame while a drogue chute snaps open to stop aerodynamic tumbling\n• Zero-Zero Sequencer: an onboard computer reads altitude and speed in real time, firing the main parachute automatically—even from zero feet on the runway\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme aerospace, naval, and defense physics.\n\n#engineering #fighterjet #ejectionseat #aerospace #physics #3danimation #armorcutaway #shorts"
-                },
-                {
-                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
-                  "note": "20G 척추 압축 vs 600 MPH 초강풍 충돌 양자택일 토론 유도",
-                  "text": "Honest question: if you had to eject at 600 MPH, what scares you more—the 20G vertical punch compressing your spine 2 inches, or slamming straight into a 600 MPH wall of air? 👇\n\nWhich extreme machine should we dissect in 3D next?"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "ejection seat,why fighter pilots shrink when they eject,20G ejection seat,fighter jet engineering,aerospace engineering,Martin Baker,ACES II,zero zero ejection seat,2 stage rocket,drogue parachute,600 mph windblast,3D cutaway animation,Armor Cutaway,military aviation,physics"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "Why do fighter pilots literally shrink up to two inches shorter the moment they pull the ejection handle?\n\nAt 600 MPH, the seat has just one-fifth of a second to clear the massive tail fin behind the cockpit. An explosive catapult blasts the pilot upward at 20 Gs—making a 200-pound body suddenly weigh two tons and squeezing fluid straight out of every spinal disc.\n\nTo keep the spine from hitting its structural limit, engineers split the launch into two precision stages: a controlled catapult clears the rails, then an under-seat rocket ignites mid-air.\n\nWithin 50 milliseconds, steel cables yank the pilot's legs tight, a drogue chute locks the seat upright against 600 MPH windblast, and an onboard computer fires the main parachute—even from zero feet on the runway.\n\nWhat scares you more at 600 MPH: the 20G punch or hitting a wall of air? 👇\n\n#engineering #fighterjet #ejectionseat #aerospace #physics #armorcutaway"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "Fun fact: most pilots regain their normal height within a few days as their spinal discs rehydrate—and Martin-Baker actually gifts every pilot who survives an ejection in their seat an exclusive 'Ejection Tie Club' necktie and Bremont watch. What jet system should we dissect next?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
-                  "text": "Why fighter pilots shrink two inches shorter the moment they eject.\n\nAt 600 MPH, the seat has 0.2 seconds to clear the tail fin.\n\n• 20G catapult makes a 200-lb body suddenly weigh 2 tons, compressing every spinal disc\n• Two-stage launch: controlled catapult clears the rails, then an under-seat rocket fires mid-air\n• Within 50 milliseconds, steel cables pull the pilot's legs tight and a drogue chute locks the seat upright\n• Onboard computer fires the main parachute automatically—even from zero feet on the runway\n\nSave this for your next aerospace engineering deep dive."
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "If you had to pull the handle at 600 MPH, what scares you more—the 20G vertical punch or slamming into a 600 MPH wall of air? Drop your take below 👇"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
-                  "text": "Why fighter pilots literally shrink 2 inches the moment they eject ✈️\n\n#engineering #fighterjet #ejectionseat #physics #armorcutaway"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "20G spine punch or 600 MPH wall of air—which one scares you more? 👇"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "published_at": "2026-12-06 22:00",
-          "yt_video_id": "QSd01vDARSw",
-          "yt_views": 1302,
-          "yt_title": "Why Fighter Pilots Shrink 2 Inches When They Eject"
-        },
-        {
-          "episode_id": "EP01_Submarine_Propeller",
-          "episode_title": "EP01 — Why the U.S. Navy Hides Submarine Propellers Under Black Tarps",
-          "updated_at": "2026-12-05",
-          "folder_url": "https://drive.google.com/drive/folders/18bVl0vMhbzcJc5RYhP4egHkAyuSveqNj",
-          "schedule_note": "[2026-12-06(일)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
-          "thumbnail_guide": "1순위: 00:04.5 (밤 드라이독 핵잠수함 + 검은 천막 프로펠러 + 상단 골드 '$3 BILLION' HUD + 스케일 마네킹) · 2순위: 00:25.0 (네온 레드 기포 내파 + 금속 침식 + '180 dB' 타깃 HUD) · 3순위: 00:56.0 (시안·골드 'PUMP-JET' HUD + 강철 링 속 7엽 프로펠러 무자막 클린 샷)",
-          "videos": [
-            {
-              "name": "ArmorCutaway_EP01_Submarine_FINAL_720p.mp4",
-              "sizeMB": 78.34,
-              "viewUrl": "https://drive.google.com/file/d/1J4Xc_rG8nbLlGaiGff7QNnBuH3fansX5/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1J4Xc_rG8nbLlGaiGff7QNnBuH3fansX5&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
-                  "note": "미 해군이 30억 달러 핵잠수함 프로펠러를 검은 천막으로 가리는 이유",
-                  "text": "Why the U.S. Navy Hides Submarine Propellers Under Black Tarps"
-                },
-                {
-                  "label": "제목 2안 (180dB 수치 충격형)",
-                  "note": "30억 달러 핵잠수함 뒤에 숨겨진 180데시벨의 물리 비밀",
-                  "text": "The 180dB Physics Secret Hidden Behind Every Nuclear Submarine"
-                },
-                {
-                  "label": "제목 3안 (호기심 직격형)",
-                  "note": "그들이 숨기는 건 원자로가 아니다...",
-                  "text": "It's Not the Nuclear Reactor the Navy Is Hiding..."
-                },
-                {
-                  "label": "유튜브 본문 (Description · 해시태그 포함)",
-                  "text": "Whenever a $3 billion nuclear submarine enters dry dock, the U.S. Navy immediately wraps its propeller in a heavy black tarp. It isn't the nuclear reactor they're hiding—it's the geometry that defeats cavitation.\n\nHow naval engineers solved the 180-decibel bubble trap:\n• Cavitation: when fast-spinning blades drop water pressure so low that freezing seawater boils into microscopic vapor bubbles\n• 180 dB Implosion: those bubbles collapse in milliseconds, screaming louder than a jet engine on passive sonar and chewing pits into solid bronze\n• 7 Skewed Blades: razor-thin, swept-back scythes slice water gradually without sudden pressure drops\n• Pump-Jet Propulsor: modern nuclear subs lock the rotor inside a massive steel shroud, trapping stray tip-vortex bubbles so a 10,000-ton hull runs quieter than the ocean itself\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme defense, naval, and aerospace physics.\n\n#engineering #submarine #navalengineering #cavitation #physics #3danimation #armorcutaway #shorts"
-                },
-                {
-                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
-                  "note": "바다보다 조용한 잠수함을 현대 대잠전은 어떻게 추적할까? 토론 유도",
-                  "text": "Real question for naval engineers: if a 10,000-ton nuclear sub is quieter than the ocean itself, how do modern anti-submarine hunters even track it anymore? Drop your theory below 👇\n\nWhich classified machine should we dissect in 3D next?"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "submarine propeller,why navy hides submarine propeller,cavitation physics,pump jet propulsor,Virginia class submarine,nuclear submarine engineering,stealth submarine,180 decibels,naval engineering,fluid dynamics,3D cutaway animation,Armor Cutaway,military engineering,sonar physics,aerospace engineering"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "Why does the U.S. Navy wrap a $3 billion nuclear submarine's propeller under a giant black tarp the second it hits dry dock?\n\nIt's not the nuclear reactor they're guarding—it's a violent physics trap called cavitation. When an ordinary propeller spins fast underwater, pressure drops behind the blades until ice-cold seawater literally boils into millions of microscopic bubbles.\n\nA millisecond later, those bubbles implode at 180 decibels—louder than a jet engine at takeoff—broadcasting a stealth sub's position to enemy sonar hundreds of miles away while chewing straight through solid metal.\n\nThat's why modern submarines evolved from 7 razor-thin skewed scythes to a massive shrouded steel ring called a pump-jet, making a 10,000-ton warship quieter than the ocean itself.\n\nIf a submarine is quieter than background ocean noise, how do you think modern navies still track it? 👇\n\n#engineering #submarine #navalengineering #physics #3danimation #armorcutaway"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "Fun fact: a single submarine propeller's exact blade curve and acoustic signature are treated as top-secret national security data—even photographers at shipyards aren't allowed near the stern without that tarp on. What machine should we dissect next?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
-                  "text": "Why the U.S. Navy hides a $3 billion submarine's propeller under a black tarp.\n\nIt isn't the nuclear reactor—it's cavitation.\n\n• Fast-spinning blades drop water pressure until ice-cold seawater boils\n• Microscopic vapor bubbles implode at 180 dB—louder than a jet engine on enemy sonar\n• 7 razor-thin skewed blades cut pressure drops, but tips still bleed vortex bubbles\n• Modern pump-jets lock the rotor inside a massive steel ring, making a 10,000-ton sub quieter than the ocean itself\n\nSave this for your next engineering deep dive."
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "If a stealth submarine is literally quieter than the ocean itself, how do modern anti-submarine hunters still track it? Drop your take below 👇"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
-                  "text": "Why the U.S. Navy hides a $3B submarine's propeller under a black tarp 🫧\n\n#engineering #submarine #navy #physics #armorcutaway"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "If a nuclear sub is quieter than the ocean itself, how do hunters still track it? 👇"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "published_at": "2026-12-05 22:00",
-          "yt_video_id": "qehwO3RUmC8",
-          "yt_views": 7276,
-          "yt_title": "Why the U.S. Navy Hides Submarine Propellers Under Black Tarps"
         }
       ],
       "ct_schedule": [
