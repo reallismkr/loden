@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17 05:43 (파타야)",
+  "updated_at": "2026-12-20 20:35 (파타야)",
   "apps": [
     {
       "id": "oneclip",
@@ -15,7 +15,7 @@
           "id": "uptime",
           "label": "서버·공홈 24h 생존 신호등",
           "state": "live",
-          "note": "공홈 OK(869ms) · 서버 OK(3623ms) · Supabase OK(1248ms)"
+          "note": "공홈 OK(145ms) · 서버 OK(826ms) · Supabase OK(353ms)"
         },
         {
           "id": "supabase",
@@ -49,10 +49,10 @@
         }
       ],
       "kpi": {
-        "total_installs": 3,
+        "total_installs": 4,
         "installs_delta_7d": 2,
         "dau": 0,
-        "mau": 3,
+        "mau": 4,
         "mrr_krw": 0,
         "total_revenue_krw": 0,
         "pro_users": 0,
@@ -66,13 +66,13 @@
       "funnel": [
         {
           "step": "1. 무료 회원가입 (Google/이메일)",
-          "count": 3,
+          "count": 4,
           "rate": 100
         },
         {
           "step": "2. AI 자막·워터마크 제거 사용",
           "count": 3,
-          "rate": 100
+          "rate": 75.0
         },
         {
           "step": "3. AI 대본 리라이팅 사용",
@@ -168,6 +168,30 @@
       ],
       "bugs": [
         {
+          "message": "[오류 자동 첨부] • 사이트: www.instagram.com • 버전: v4.3.7 / 헬퍼 연결됨 • 오류: ERROR: U",
+          "where": "extension",
+          "last_seen": "12-20 10:14",
+          "count": 1
+        },
+        {
+          "message": "[오류 자동 첨부] • 사이트: www.youtube.com • 버전: v4.3.7 / 헬퍼 연결됨 • 오류: ERROR: [yo",
+          "where": "extension",
+          "last_seen": "12-19 14:03",
+          "count": 1
+        },
+        {
+          "message": "[오류 자동 첨부] • 사이트: www.youtube.com • 버전: v4.3.7 / 헬퍼 연결됨 • 오류: 다운로드 실패 (e",
+          "where": "extension",
+          "last_seen": "12-18 13:43",
+          "count": 1
+        },
+        {
+          "message": "[오류 자동 첨부] • 사이트: tolog.kr • 버전: v4.3.5 / 헬퍼 연결됨 • 오류: 응답 없음(90초 타임아웃) —",
+          "where": "extension",
+          "last_seen": "12-18 02:15",
+          "count": 1
+        },
+        {
           "message": "QA 테스트",
           "where": "web",
           "last_seen": "12-13 22:24",
@@ -178,6 +202,38 @@
       "inquiries": [
         {
           "category": "버그",
+          "subject": "[오류 자동 첨부] • 사이트: www.instagram.com • 버전: …",
+          "from": "re***@gmail.com",
+          "date": "12-20 10:14",
+          "snippet": "인스타그램 오디오 페이지 URL(Unsupported URL)에서 발생한 오류는 현재 지원되지 않거나 예외 처리된 링크 형식…",
+          "status": "처리완료"
+        },
+        {
+          "category": "버그",
+          "subject": "[오류 자동 첨부] • 사이트: www.youtube.com • 버전: v4…",
+          "from": "re***@gmail.com",
+          "date": "12-19 14:03",
+          "snippet": "유튜브 URL 형식이 올바르지 않아 발생하는 오류로 확인됩니다. 정상적인 유튜브 영상 링크로 다시 시도해 주시고, 문제가 지…",
+          "status": "처리완료"
+        },
+        {
+          "category": "버그",
+          "subject": "[오류 자동 첨부] • 사이트: www.youtube.com • 버전: v4…",
+          "from": "re***@gmail.com",
+          "date": "12-18 13:43",
+          "snippet": "유튜브 다운로드 중 오류(exit=101)가 발생하여 불편을 드려 죄송합니다. 해당 오류는 일시적인 현상일 수 있으니 잠시 …",
+          "status": "처리완료"
+        },
+        {
+          "category": "버그",
+          "subject": "[오류 자동 첨부] • 사이트: tolog.kr • 버전: v4.3.5 / …",
+          "from": "re***@gmail.com",
+          "date": "12-18 02:15",
+          "snippet": "원클립 스튜디오를 이용해 주셔서 감사합니다. 서버 응답 지연으로 인한 90초 타임아웃 오류가 발생한 것으로 확인됩니다. 일시…",
+          "status": "처리완료"
+        },
+        {
+          "category": "버그",
           "subject": "QA 테스트",
           "from": "익명 유저",
           "date": "12-13 22:24",
@@ -186,7 +242,7 @@
         }
       ],
       "ai_briefing": {
-        "generated_at": "2026-12-17 05:43 (파타야)",
+        "generated_at": "2026-12-20 20:35 (파타야)",
         "well_done": [
           "v4.3.0 CWS 1차 심사 접수 완료 (fklggpomheobogokankecjmboeponoge · 코덱스 1~7차 PASS · 4개국어 20장 에셋)",
           "Google OAuth 프로덕션 + OneClip Studio 브랜딩 인증 접수 및 공홈 9개국어·SmartScreen SHA-256·인웹 문의·24h 생존신호등 연동 완료"
@@ -230,19 +286,19 @@
           "id": "uptime",
           "label": "서버·공홈 24h 생존 신호등",
           "state": "live",
-          "note": "공홈 OK(1541ms) · Worker OK(83ms)"
+          "note": "공홈 OK(126ms) · Worker OK(86ms)"
         },
         {
           "id": "d1_api",
           "label": "Cloudflare Workers · D1 실사용량",
           "state": "live",
-          "note": "talktou-db 실시간 집계 (30일 활성기기 1대 · 월 FUP 번역 170회 · TTS 686자)"
+          "note": "talktou-db 실시간 집계 (30일 활성기기 0대 · 월 FUP 번역 0회 · TTS 0자)"
         },
         {
           "id": "desktop_dl",
           "label": "Windows PC 앱(.exe) 다운로드",
           "state": "live",
-          "note": "GitHub Releases 누적 7회 (v3.6.7)"
+          "note": "GitHub Releases 누적 37회 (v3.6.8)"
         },
         {
           "id": "feedback_cs",
@@ -270,9 +326,9 @@
         }
       ],
       "kpi": {
-        "total_installs": 8,
-        "installs_delta_7d": 1,
-        "dau": 1,
+        "total_installs": 38,
+        "installs_delta_7d": 0,
+        "dau": 0,
         "mau": 1,
         "mrr_krw": 0,
         "total_revenue_krw": 0,
@@ -292,13 +348,13 @@
         },
         {
           "step": "2. 실시간 번역 호출 (IP 중복 제외)",
-          "count": 172,
-          "rate": 100
+          "count": 0,
+          "rate": 0
         },
         {
           "step": "3. AI 코치·요약·복습 호출",
-          "count": 1,
-          "rate": 0.6
+          "count": 0,
+          "rate": 0
         },
         {
           "step": "4. 유료 PRO 실결제 (VIP 1명 별도)",
@@ -326,29 +382,29 @@
           "success_rate": null,
           "attempts": 0,
           "fails": 0,
-          "note": "GitHub Releases 누적 7회 다운로드 (v3.6.7) · 방 연결 시 최근 10문장 번역"
+          "note": "GitHub Releases 누적 37회 다운로드 (v3.6.8) · 방 연결 시 최근 10문장 번역"
         }
       ],
       "top_features": [
         {
           "feature": "실시간 DM · 쇼핑몰 채팅 자동 번역",
-          "uses": 172,
-          "share": 99
+          "uses": 0,
+          "share": 0
         },
         {
           "feature": "AI 코치 · 비서 · 공부방 (5종 AI)",
-          "uses": 1,
-          "share": 1
+          "uses": 0,
+          "share": 0
         },
         {
-          "feature": "원어민 Neural AI 보이스 (월 FUP 686자)",
+          "feature": "원어민 Neural AI 보이스 (월 FUP 0자)",
           "uses": 0,
           "share": 0
         },
         {
           "feature": "공부방 암기 게임 주간 랭킹 (2026-W51)",
-          "uses": 1,
-          "share": 1
+          "uses": 0,
+          "share": 0
         }
       ],
       "churn_reasons": [
@@ -429,17 +485,17 @@
         }
       ],
       "ai_briefing": {
-        "generated_at": "2026-12-17 05:43 (파타야)",
+        "generated_at": "2026-12-20 20:35 (파타야)",
         "well_done": [
           "v3.5.3 Chrome Web Store 정식 출시 완료(2026-12-16) + Polar.sh 정산 계좌·신분증·계정 승인(Account approved) 100% 개통",
-          "API v3.6.7(주간 랭킹 보상 자동 정산) + PC 앱 v3.6.7 GitHub Releases(누적 7회) + 24h 생존신호등·D1 실사용량 가동 중"
+          "API v3.6.7(주간 랭킹 보상 자동 정산) + PC 앱 v3.6.8 GitHub Releases(누적 37회) + 24h 생존신호등·D1 실사용량 가동 중"
         ],
         "weak_points": [
           "1번방 v3.5.4(6색 팔레트·미니바·setUninstallURL) 업데이트 제출 대기 중",
           "CLOUDFLARE_API_TOKEN 미등록으로 국가별 접속·WAF 차단 로그 대기 중"
         ],
         "user_favorites": [
-          "공부방 주간 랭킹(2026-W51): 1명 참여 · 인기 언어 TH(1명)"
+          "Cloudflare D1 실사용 카운터 기반 번역·AI 코치·TTS·주간 게임 랭킹 실시간 자동 집계 중"
         ],
         "next_actions": [
           {
