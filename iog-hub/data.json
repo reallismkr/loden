@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 09:20 (파타야)",
+  "updated_at": "2026-12-20 09:21 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6787,7 +6787,8 @@
               "sha256_8": "c1c6b5ed"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published",
+          "published_at": "2026-12-20 08:00"
         },
         {
           "episode_id": "EP156_G_초강력무선차량청소기_261219",
@@ -12803,7 +12804,7 @@
   ],
   "ct_synced_at": "2026-12-20 11:19:45 KST",
   "platform_missing": {
-    "updated_at": "2026-12-20 09:20",
+    "updated_at": "2026-12-20 09:21",
     "scanned_at": "2026-12-20T02:20:31.011Z",
     "total_missing": 1,
     "channels": [
