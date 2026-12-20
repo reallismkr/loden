@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 08:46 (파타야)",
+  "updated_at": "2026-12-20 08:47 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6550,7 +6550,8 @@
               "sha256_8": "1f2bf004"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-20 21:30"
         },
         {
           "episode_id": "EP158_G_반중력물방울시계가습기_261220",
@@ -12801,7 +12802,7 @@
   ],
   "ct_synced_at": "2026-12-20 10:32:47 KST",
   "platform_missing": {
-    "updated_at": "2026-12-20 08:46",
+    "updated_at": "2026-12-20 08:47",
     "scanned_at": "2026-12-20T01:33:46.493Z",
     "total_missing": 6,
     "channels": [
