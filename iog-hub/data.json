@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 13:30 KST",
+  "updated_at": "2026-12-20 13:35 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3443,6 +3443,30 @@
           "format": "longform",
           "title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
           "episode_title": "[롱폼 LF01] 東京の地下42m、13路線が重なる立体迷宮の6つの構造",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1XqH3LOrLfPQDZaQOE1VygK-LgqXk6h9p",
+          "videos": [
+            {
+              "name": "LF01_Tokyo_Subway_42m_master_2K.mp4",
+              "filename": "LF01_Tokyo_Subway_42m_master_2K.mp4",
+              "viewUrl": "https://drive.google.com/file/d/1xMDMkDb7Uf_IkaVLP6Sjrk5TIc8UUVrN/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1xMDMkDb7Uf_IkaVLP6Sjrk5TIc8UUVrN&export=download&confirm=t",
+              "sizeMB": 1669.95
+            },
+            {
+              "name": "LF01_thumb_A.png (A안: 수직 깊이 -42.3m)",
+              "filename": "LF01_thumb_A.png",
+              "viewUrl": "https://drive.google.com/file/d/1xo4A2hW5f4FfpFBdIf0Vb7aiT6da8C94/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1xo4A2hW5f4FfpFBdIf0Vb7aiT6da8C94&export=download&confirm=t",
+              "sizeMB": 3.1
+            },
+            {
+              "name": "LF01_thumb_B.png (B안: 틈새 94cm 언더피닝)",
+              "filename": "LF01_thumb_B.png",
+              "viewUrl": "https://drive.google.com/file/d/1zKCbJW99G5bq8YtOae0EXyiyrZQyZSnV/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1zKCbJW99G5bq8YtOae0EXyiyrZQyZSnV&export=download&confirm=t",
+              "sizeMB": 2.9
+            }
+          ],
           "thumbnail_guide": "전용 제작 16:9 썸네일 2종 (유튜브 A/B 테스트 권장): ① LF01_thumb_A.png (수직 깊이 -42.3m 7층 입체 단면 · 「地下42.3m なぜ崩れない？」) ② LF01_thumb_B.png (940mm 초근접 언더피닝 · 「隙間94cm 運休ゼロの地下工事」)",
           "title_candidates": [
             "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
