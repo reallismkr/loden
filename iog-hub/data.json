@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-20 10:57 (파타야)",
+  "updated_at": "2026-12-20 11:21 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -6660,7 +6660,7 @@
               "sha256_8": "4639ef8a"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP160_G_겨울자동차배터리방전공식_261220",
@@ -12820,7 +12820,7 @@
   ],
   "ct_synced_at": "2026-12-20 12:57:50 KST",
   "platform_missing": {
-    "updated_at": "2026-12-20 10:57",
+    "updated_at": "2026-12-20 11:21",
     "scanned_at": "2026-12-20T03:47:15.264Z",
     "total_missing": 8,
     "channels": [
