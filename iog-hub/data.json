@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 13:28 (파타야)",
+  "updated_at": "2026-12-21 13:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -12710,6 +12710,10 @@
               "name": "YouTube (16:9 롱폼)",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "EP03 — 상한 음식 100도 팔팔 끓여도 먹으면 안 되는 충격 이유 (2K 롱폼)"
+                },
+                {
                   "label": "제목 1안 (추천 1순위 · 앞 30자 핵심 반전 훅)",
                   "note": "썸네일과 100% 시너지 · 괄호 부제 없음",
                   "text": "상한 음식 100도 팔팔 끓여도 먹으면 안 되는 충격 이유"
@@ -12772,19 +12776,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
-            "time_pattaya": "17:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "yt_title": "EP03 — 상한 음식 100도 팔팔 끓여도 먹으면 안 되는 충격 이유 (2K 롱폼)",
+          "yt_video_id": "efovhqZcXso",
+          "yt_reported_at": "2026-12-21 15:42",
+          "published_at": "2026-12-21 15:42"
         },
         {
           "episode_id": "EP03_SH01_100도끓여도안죽는독소",
@@ -12866,10 +12862,10 @@
             "date": "2026-12-23",
             "date_label": "2026-12-23(수)",
             "time_pattaya": "16:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -12954,10 +12950,10 @@
             "date": "2026-12-24",
             "date_label": "2026-12-24(목)",
             "time_pattaya": "16:00",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -13041,10 +13037,10 @@
             "date": "2026-12-25",
             "date_label": "2026-12-25(금)",
             "time_pattaya": "16:00",
-            "rank": 4,
+            "rank": 3,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -13867,7 +13863,7 @@
   ],
   "ct_synced_at": "2026-12-21 15:08:32 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 13:28",
+    "updated_at": "2026-12-21 13:42",
     "scanned_at": "2026-12-21T04:16:40.000Z",
     "total_missing": 0,
     "channels": [
