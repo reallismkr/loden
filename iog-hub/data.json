@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 09:38 (파타야)",
+  "updated_at": "2026-12-21 09:53 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3383,6 +3383,303 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/10WB9EvcPF_f2oHK9RxQqLWfzu5RwpH7f",
       "episodes": [
         {
+          "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
+          "channel": "03_danmen_jp",
+          "format": "shorts",
+          "title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
+          "episode_title": "[파생 쇼츠 SF02(L)] 六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1qECb9Q6Q0rUgvwH6o6-pdzZmJj4DqaFi",
+          "videos": [
+            {
+              "name": "SF02(L)_Tokyo_Subway_Roppongi_42m.mp4",
+              "filename": "SF02(L)_Tokyo_Subway_Roppongi_42m.mp4",
+              "viewUrl": "https://drive.google.com/file/d/1QyON-AUU0K341KEMc-vJ9U-GscLh9BRw/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1QyON-AUU0K341KEMc-vJ9U-GscLh9BRw&export=download&confirm=t",
+              "sizeMB": 31.02,
+              "directUrl": "./media/03_danmen_jp_SF02(L)_Tokyo_Subway_Roppongi_42m_f60c5ad9.mp4",
+              "sha256_8": "f60c5ad9"
+            }
+          ],
+          "thumbnail_guide": "추천 썸네일 프레임: 00:20 (-32.8m / -42.3m 상하 2단 터널 3D 단면) 또는 00:48 (고층빌딩 기초 말뚝 사이 상하 2단 쉴드 터널 단면)",
+          "youtube": {
+            "title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線 #shorts",
+            "description": "日本の地下鉄駅で最も深い、都営大江戸線・六本木駅の地下7階・深さ42.3m。\n同じ駅なのに内回りと外回りで約10mもの高低差がついた「上下2段の立体配線」の理を3D断面で解剖します。\n横に並べない場所で選ばれた二層構造と、東京の地下42mを支える全6つの極限技術は下の関連動画（本編）をご覧ください。\n\n※国土交通省・東京都交通局・東京メトロ・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #六本木駅 #大江戸線 #土木工学 #3D断面 #断面と理 #shorts",
+            "pinned_comment": "大江戸線・六本木駅の長いエスカレーターは、100年分の既存路線やビル基礎杭を立体的に避け続けた結果生まれました。縦積み二層トンネルの全貌と東京の地下全6つの構造は、下の「関連動画」から本編をご覧ください！",
+            "tags": [
+              "断面と理",
+              "東京地下鉄",
+              "六本木駅",
+              "大江戸線",
+              "地下42m",
+              "立体配線",
+              "土木工学",
+              "建築構造",
+              "3D断面",
+              "shorts"
+            ]
+          },
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "★필수 체크 (발행 시 관련 동영상 직결)",
+                  "text": "YouTube Studio 업로드 시 「관련 동영상(Related Video)」을 반드시 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결하세요!"
+                },
+                {
+                  "label": "제목",
+                  "text": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線 #shorts"
+                },
+                {
+                  "label": "설명",
+                  "text": "日本の地下鉄駅で最も深い、都営大江戸線・六本木駅の地下7階・深さ42.3m。\n同じ駅なのに内回りと外回りで約10mもの高低差がついた「上下2段の立体配線」の理を3D断面で解剖します。\n横に並べない場所で選ばれた二層構造と、東京の地下42mを支える全6つの極限技術は下の関連動画（本編）をご覧ください。\n\n※国土交通省・東京都交通局・東京メトロ・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #六本木駅 #大江戸線 #土木工学 #3D断面 #断面と理 #shorts"
+                },
+                {
+                  "label": "고정 댓글",
+                  "text": "大江戸線・六本木駅の長いエスカレーターは、100年分の既存路線やビル基礎杭を立体的に避け続けた結果生まれました。縦積み二層トンネルの全貌と東京の地下全6つの構造は、下の「関連動画」から本編をご覧ください！"
+                },
+                {
+                  "label": "태그",
+                  "text": "断面と理, 東京地下鉄, 六本木駅, 大江戸線, 地下42m, 立体配線, 土木工学, 建築構造, 3D断面, shorts"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "본문",
+                  "text": "日本最深の地下鉄駅、都営大江戸線・六本木駅の地下7階・深さ42.3m。\nなぜ同じ駅なのに上下2段・高低差約10mもの立体配線になったのか、その構造的な理由を3D断面で解剖します。\n\n※国土交通省・東京都交通局・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #六本木駅 #土木工学 #3D断面 #断面と理"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels (해시태그 0개)",
+              "items": [
+                {
+                  "label": "본문 (해시태그 0개 절대 준수)",
+                  "text": "日本の地下鉄駅で最も深い、都営大江戸線・六本木駅の地下7階・深さ42.3m。\n\n同じ駅でありながら、外回りホームは深さ32.8m、内回りホームは42.3mと約10mの高低差がついた理由を3D断面で解き明かします。\n\n最後発の大江戸線が100年分の地下障害物をくぐり抜けた全6つの構造は、YouTube本編で詳しく解説しています。\n\n※国土交通省・東京都交通局・土木学会 公開資料をもとに解説"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok (해시태그 딱 5개)",
+              "items": [
+                {
+                  "label": "본문 (해시태그 딱 5개)",
+                  "text": "日本最深の地下鉄駅・六本木駅はなぜ地下42.3mで上下2段になったのか？100年分の地下障害物を針の穴のようにくぐり抜けた立体配線の3D断面解剖です。\n\n#東京地下鉄 #六本木駅 #土木工学 #3D断面 #断面と理"
+                }
+              ]
+            }
+          ],
+          "post_publish_checklist": [
+            "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
+          ],
+          "updated_at": "2026-12-21"
+        },
+        {
+          "episode_id": "SF04(L)_Tokyo_Subway_Earthquake_Joint",
+          "channel": "03_danmen_jp",
+          "format": "shorts",
+          "title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手",
+          "episode_title": "[파생 쇼츠 SF04(L)] 首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手",
+          "drive_folder_url": "https://drive.google.com/drive/folders/19nOerZIokihaEe14eW0idIhLesw_pGaV",
+          "videos": [
+            {
+              "name": "SF04(L)_Tokyo_Subway_Earthquake_Joint.mp4",
+              "filename": "SF04(L)_Tokyo_Subway_Earthquake_Joint.mp4",
+              "viewUrl": "https://drive.google.com/file/d/1WCcvRYrvwSFE4rS31uChcmsdDkszimxh/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1WCcvRYrvwSFE4rS31uChcmsdDkszimxh&export=download&confirm=t",
+              "sizeMB": 37.18,
+              "directUrl": "./media/03_danmen_jp_SF04(L)_Tokyo_Subway_Earthquake_Joint_fb23a5cf.mp4",
+              "sha256_8": "fb23a5cf"
+            }
+          ],
+          "thumbnail_guide": "추천 썸네일 프레임: 00:47 (가요 세그먼트 강철 링 + 고내구 고무 탄성체 클로즈업 3D 단면) 또는 00:20 (연약 지반 × 단단한 역사 경계 3D 단면)",
+          "youtube": {
+            "title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手 #shorts",
+            "description": "地震に強いと言われる地下鉄トンネルにも「軟弱地盤と硬い駅の境界」という致命的な弱点が存在します。\nガチガチに固めるのではなく、あえて柔らかくしなる「可とうセグメント」と「フレキシブルジョイント」の免震構造を3D断面で解剖します。\n大地震の瞬間にズレを吸収する仕組みと全6つの地下構造は、下の関連動画（本編）をご覧ください。\n\n※国土交通省・東京都交通局・東京メトロ・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #首都直下地震 #免震構造 #可とうセグメント #3D断面 #断面と理 #shorts",
+            "pinned_comment": "硬い定規を無理やり折り曲げるように破断する境界部を、あえてゴム弾性体で柔らかく設計する発想の転換。大地震の瞬間に継ぎ手がどう変形して水密性を守り抜くのか、下の「関連動画」から本編をご覧ください！",
+            "tags": [
+              "断面と理",
+              "東京地下鉄",
+              "首都直下地震",
+              "可とうセグメント",
+              "フレキシブルジョイント",
+              "免震構造",
+              "土木工学",
+              "建築構造",
+              "3D断面",
+              "shorts"
+            ]
+          },
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "★필수 체크 (발행 시 관련 동영상 직결)",
+                  "text": "YouTube Studio 업로드 시 「관련 동영상(Related Video)」을 반드시 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결하세요!"
+                },
+                {
+                  "label": "제목",
+                  "text": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手 #shorts"
+                },
+                {
+                  "label": "설명",
+                  "text": "地震に強いと言われる地下鉄トンネルにも「軟弱地盤と硬い駅の境界」という致命的な弱点が存在します。\nガチガチに固めるのではなく、あえて柔らかくしなる「可とうセグメント」と「フレキシブルジョイント」の免震構造を3D断面で解剖します。\n大地震の瞬間にズレを吸収する仕組みと全6つの地下構造は、下の関連動画（本編）をご覧ください。\n\n※国土交通省・東京都交通局・東京メトロ・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #首都直下地震 #免震構造 #可とうセグメント #3D断面 #断面と理 #shorts"
+                },
+                {
+                  "label": "고정 댓글",
+                  "text": "硬い定規を無理やり折り曲げるように破断する境界部を、あえてゴム弾性体で柔らかく設計する発想の転換。大地震の瞬間に継ぎ手がどう変形して水密性を守り抜くのか、下の「関連動画」から本編をご覧ください！"
+                },
+                {
+                  "label": "태그",
+                  "text": "断面と理, 東京地下鉄, 首都直下地震, 可とうセグメント, フレキシブルジョイント, 免震構造, 土木工学, 建築構造, 3D断面, shorts"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "본문",
+                  "text": "首都直下地震の激しい揺れを受けても、なぜ東京の地下鉄トンネルは境界部で折れないのか。\n鋼鉄リングの間に高耐久ゴムを挟み込み、あえて柔らかくしなる「可とうセグメント」の免震構造を3D断面で解剖します。\n\n※国土交通省・東京都交通局・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #首都直下地震 #免震構造 #3D断面 #断面と理"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels (해시태그 0개)",
+              "items": [
+                {
+                  "label": "본문 (해시태그 0개 절대 준수)",
+                  "text": "地震に強いと言われる地下鉄トンネルにも、「軟弱地盤と硬い駅の境界」という致命的な弱点があります。\n\n硬い筒のままでは一点にせん断力が集中して破断してしまうため、鋼鉄リングの間に高耐久ゴムを挟み込んだ「可とうセグメント」が採用されました。\n\n大地震の瞬間に蝶番のように変形してトンネルを守る全6つの構造は、YouTube本編で詳しく解説しています。\n\n※国土交通省・東京都交通局・土木学会 公開資料をもとに解説"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok (해시태그 딱 5개)",
+              "items": [
+                {
+                  "label": "본문 (해시태그 딱 5개)",
+                  "text": "首都直下地震でも東京の地下鉄トンネルが折れない理由。硬い筒ではなく、あえて高耐久ゴムで柔らかくしなる「可とうセグメント」の免震構造を3D断面で解剖します。\n\n#東京地下鉄 #首都直下地震 #免震構造 #3D断面 #断面と理"
+                }
+              ]
+            }
+          ],
+          "post_publish_checklist": [
+            "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
+          ],
+          "updated_at": "2026-12-21"
+        },
+        {
+          "episode_id": "SF03(L)_Tokyo_Subway_6m_Flood_Defense",
+          "channel": "03_danmen_jp",
+          "format": "shorts",
+          "title": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁",
+          "episode_title": "[파생 쇼츠 SF03(L)] 東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1W8bphl2LhnECE5dee42wgpadPrDjmv8u",
+          "videos": [
+            {
+              "name": "SF03(L)_Tokyo_Subway_6m_Flood_Defense.mp4",
+              "filename": "SF03(L)_Tokyo_Subway_6m_Flood_Defense.mp4",
+              "viewUrl": "https://drive.google.com/file/d/1KOfszPxtVN0OKZ5xg81ss5-1pLHxUhvn/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1KOfszPxtVN0OKZ5xg81ss5-1pLHxUhvn&export=download&confirm=t",
+              "sizeMB": 42.59,
+              "directUrl": "./media/03_danmen_jp_SF03(L)_Tokyo_Subway_6m_Flood_Defense_37c6bdaf.mp4",
+              "sha256_8": "37c6bdaf"
+            }
+          ],
+          "thumbnail_guide": "추천 썸네일 프레임: 00:48 (보도 환기구 침수방지기 자동 상승 3D 단면) 또는 00:35 (강철 완전방수문 폐쇄 3D 장면)",
+          "youtube": {
+            "title": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁 #shorts",
+            "description": "満潮時の海面より地盤が低い東京東部「ゼロメートル地帯」。\n豪雨時に地下鉄へ水が侵入する3つの弱点（駅出入口・歩道換気口・トンネル坑口）を封鎖する多層防水システムを3D断面で解剖します。\n最後の砦となる水圧6m対応の鋼鉄防水ゲートと全6つの地下構造は、下の関連動画（本編）をご覧ください。\n\n※国土交通省・東京都交通局・東京メトロ・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #防水ゲート #防災工学 #土木工学 #3D断面 #断面と理 #shorts",
+            "pinned_comment": "歩道に並んだ何気ない換気口の真下にも、浸水を検知すると自動でせり上がる「換気口浸水防止機」が仕込まれています。さらに水圧6mを押し返す巨大な鋼鉄防水ゲートと全6つの地下構造は、下の「関連動画」から本編をご覧ください！",
+            "tags": [
+              "断面と理",
+              "東京地下鉄",
+              "ゼロメートル地帯",
+              "防水ゲート",
+              "換気口浸水防止機",
+              "防災工学",
+              "土木工学",
+              "建築構造",
+              "3D断面",
+              "shorts"
+            ]
+          },
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "★필수 체크 (발행 시 관련 동영상 직결)",
+                  "text": "YouTube Studio 업로드 시 「관련 동영상(Related Video)」을 반드시 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결하세요!"
+                },
+                {
+                  "label": "제목",
+                  "text": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁 #shorts"
+                },
+                {
+                  "label": "설명",
+                  "text": "満潮時の海面より地盤が低い東京東部「ゼロメートル地帯」。\n豪雨時に地下鉄へ水が侵入する3つの弱点（駅出入口・歩道換気口・トンネル坑口）を封鎖する多層防水システムを3D断面で解剖します。\n最後の砦となる水圧6m対応の鋼鉄防水ゲートと全6つの地下構造は、下の関連動画（本編）をご覧ください。\n\n※国土交通省・東京都交通局・東京メトロ・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #防水ゲート #防災工学 #土木工学 #3D断面 #断面と理 #shorts"
+                },
+                {
+                  "label": "고정 댓글",
+                  "text": "歩道に並んだ何気ない換気口の真下にも、浸水を検知すると自動でせり上がる「換気口浸水防止機」が仕込まれています。さらに水圧6mを押し返す巨大な鋼鉄防水ゲートと全6つの地下構造は、下の「関連動画」から本編をご覧ください！"
+                },
+                {
+                  "label": "태그",
+                  "text": "断面と理, 東京地下鉄, ゼロメートル地帯, 防水ゲート, 換気口浸水防止機, 防災工学, 土木工学, 建築構造, 3D断面, shorts"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "본문",
+                  "text": "満潮時の海面より低い東京東部「ゼロメートル地帯」の地下鉄を水没から守る三重の防水壁。\n出入口の止水板・完全防水扉、そして歩道の換気口を自動で塞ぐ浸水防止機の仕組みを3D断面で解剖します。\n\n※国土交通省・東京都交通局・土木学会 公開資料をもとに解説\n\n#東京地下鉄 #防災工学 #土木工学 #3D断面 #断面と理"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels (해시태그 0개)",
+              "items": [
+                {
+                  "label": "본문 (해시태그 0개 절대 준수)",
+                  "text": "満潮時の海面より地盤が低い東京東部「ゼロメートル地帯」。\n\n豪雨時に地下鉄へ水が流れ込む3つの弱点（出入口・歩道の換気口・トンネル坑口）を何重もの物理的な壁で守る多層防水システムを3D断面で解剖します。\n\n最後の砦となる水圧6m対応の巨大防水ゲートと全6つの地下構造は、YouTube本編で詳しく解説しています。\n\n※国土交通省・東京都交通局・土木学会 公開資料をもとに解説"
+                }
+              ]
+            },
+            {
+              "id": "tiktok",
+              "name": "TikTok (해시태그 딱 5개)",
+              "items": [
+                {
+                  "label": "본문 (해시태그 딱 5개)",
+                  "text": "海抜ゼロメートル地帯を走る東京の地下鉄はなぜ水没しないのか？出入口・換気口・坑口を守る三重の防水壁と自動浸水防止機を3D断面で解剖します。\n\n#東京地下鉄 #防災工学 #土木工学 #3D断面 #断面と理"
+                }
+              ]
+            }
+          ],
+          "post_publish_checklist": [
+            "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
+          ],
+          "updated_at": "2026-12-21"
+        },
+        {
           "episode_id": "SF01(L)_Tokyo_Subway_94cm_Underpinning",
           "channel": "03_danmen_jp",
           "format": "shorts",
@@ -3396,7 +3693,6 @@
               "viewUrl": "https://drive.google.com/file/d/1URHDg3AYtX5iESJEeo5y3m7SA05HBN5E/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1URHDg3AYtX5iESJEeo5y3m7SA05HBN5E&export=download&confirm=t",
               "sizeMB": 39.53,
-              "directUrl": "./media/03_danmen_jp_SF01(L)_Tokyo_Subway_94cm_Underpinning_27987735.mp4",
               "sha256_8": "27987735"
             }
           ],
@@ -4775,336 +5071,6 @@
           "yt_video_id": "DE9EC0I9RaA",
           "yt_views": 0,
           "yt_title": "エアコンも扇風機もないのに、真夏の京都で家に風を生んだ「2つの穴」の正体"
-        },
-        {
-          "schema_version": "1.0",
-          "channel": "断面と理 (@danmen_ri)",
-          "episode_id": "EP03_Shinkansen_Tunnel_Boom",
-          "episode_title": "EP03 — 신칸센 터널「미기압파」& 40m 완충공 · 15m 물총새 노즈",
-          "updated_at": "2026-12-06",
-          "folder_url": "https://drive.google.com/drive/folders/13T-mNnZyPaSL1rDYffwMYktdoNASiEFO",
-          "schedule_note": "[2026-12-11(금)] 권장 예약: 19:00 (한국/일본 동일) · 추천 썸네일: 12.5초 (터널 출구 진홍색 동심원 충격파 + 신칸센 + 주택가)",
-          "thumbnail_guide": [
-            {
-              "rank": "1순위 (강력 추천)",
-              "time": "12.5초",
-              "reason": "산악 터널 출구에서 신칸센과 함께 거대한 진홍색 동심원 충격파 3개가 일본 주택가로 폭발하듯 퍼져나가는 최고 임팩트 컷"
-            },
-            {
-              "rank": "2순위",
-              "time": "37.5초",
-              "reason": "물총새 부리에서 모핑된 500계 신칸센 노즈와 상단 15m 3D CAD 치수선이 한눈에 대비되는 공학 하이라이트 컷"
-            },
-            {
-              "rank": "3순위",
-              "time": "44.5초",
-              "reason": "500계 15m 노즈를 감싸는 남색 유선형 기류 리본과 상단 -30% / -15% 3D 부조 수치가 선명하게 읽히는 컷"
-            }
-          ],
-          "videos": [
-            {
-              "name": "EP03_JP_Shinkansen_Tunnel_Boom_720p.mp4",
-              "sizeMB": 65.52,
-              "viewUrl": "https://drive.google.com/file/d/1TWmlO7yTdawS5B_TmMVNffKERX6uQ2aE/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1TWmlO7yTdawS5B_TmMVNffKERX6uQ2aE&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 일상 호기심 + 폭발 훅)",
-                  "note": "신칸센 터널 입구에 있는 '구멍 뚫린 상자'가 사실 막고 있던 폭발의 정체",
-                  "text": "新幹線のトンネル入口にある「穴だらけの箱」が防いでいる“爆発”の正体"
-                },
-                {
-                  "label": "제목 2안 (물총새 생체모방 훅)",
-                  "note": "시속 300km 신칸센의 터널 폭발음을 단숨에 멈춘 '물총새 부리'의 물리",
-                  "text": "時速300kmの新幹線が生む“トンネル爆発”を止めたカワセミのクチバシ"
-                },
-                {
-                  "label": "유튜브 본문 (説明欄 · 해시태그 포함)",
-                  "text": "新幹線のトンネル入口に取り付けられた、穴だらけのコンクリートの箱。\n実はあれ、時速300kmの列車が生み出す「トンネル微気圧波（トンネルドン）」という衝撃波を防ぐための装置です。\n\nなぜ高速列車がトンネルに入るだけで大砲のような音が出るのか、そして日本の技術者たちがどうやってその限界を破ったのか、3D断面で解き明かします。\n\n【この構造の仕組み】\n・時速300kmの列車が突入すると、押しつぶされた空気が音速で反対側の出口へ抜け、衝撃波となって沿線の窓を揺らす\n・地上対策として、長さ40m級の穴あきフード「緩衝工」を入口に設置し、スリットから圧力を逃がす\n・さらなる高速化の壁を破ったのは、水しぶきを上げない「カワセミ」のクチバシ。500系は先頭を15mに伸ばし、走行抵抗を約3割・電力を約15%削減しつつ衝撃波を抑制\n・この生体模倣の知恵は、最新のN700Sのノーズ形状にも受け継がれている\n\n――\n断面と理｜建築と工学の仕組みを、3D断面で静かに解き明かすチャンネルです。\n次回も日常や都市に隠れた構造の理をお届けします。\n\n#新幹線 #トンネル微気圧波 #緩衝工 #500系 #N700S #カワセミ #生体模倣 #工学 #3D断面 #断面と理 #Shorts"
-                },
-                {
-                  "label": "고정 댓글 1안 (추천 · 공학 보충 팩트 + 논쟁 질문)",
-                  "note": "완충공 단면적 1.4배 보충 + 자연 vs 최신기술 질문",
-                  "text": "補足ですが、トンネル入口の「緩衝工」はトンネル本体の約1.4倍の断面積を持ち、近年は40mを超える長さのものも増えています。\n自然が磨いた形と最先端の流体解析技術、高速鉄道の限界を破ったのはどちらだと思いますか？\n\n次に3D断面で見てみたい日本の鉄道・建築・インフラがあれば、ぜひコメントで教えてください。"
-                },
-                {
-                  "label": "고정 댓글 2안 (일상 공감 질문형)",
-                  "text": "新幹線のトンネル入口にある穴だらけの箱、気になっていた方はいらっしゃいますか？\n次に3D断面で解剖してほしい構造やインフラがあればコメントで教えてください。"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "新幹線,トンネル微気圧波,トンネルドン,緩衝工,500系,N700S,カワセミ,バイオミメティクス,生体模倣,流体力学,鉄道工学,建築工学,3D断面,雑学,科学と技術,断面と理"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "新幹線のトンネル入口にある、穴だらけのコンクリートの箱。\n実はあれ、時速300kmの列車が生み出す大砲のような衝撃波「トンネル微気圧波」を防いでいます。\n\n入口に長さ40m級の「緩衝工」を設けてスリットから空気を逃がすだけでは高速化に限界が来たため、技術者たちは水に飛び込んでも水しぶきを上げない「カワセミ」のクチバシに着目。\n500系は先頭を15mに伸ばして走行抵抗を3割・電力を15%減らしつつ衝撃波を抑え込み、その知恵は最新のN700Sにも受け継がれています。\n\n自然が磨いた形と最新技術、高速鉄道の限界を破ったのはどちらだと思いますか？\n\n#新幹線 #緩衝工 #カワセミ #工学 #断面と理"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "補足ですが、緩衝工はトンネル本体の約1.4倍の断面積で圧力の急上昇を和らげています。\n次に3D断面で見てみたい日本のインフラや建築があれば、ぜひコメントで教えてください。"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "릴스 본문 (저장 유도 · 해시태그 0개 규칙 엄수)",
-                  "text": "新幹線のトンネル入口にある「穴だらけの箱」の正体。\n\n時速300kmの列車がトンネルへ突入するとき、内部で何が起きているのか3D断面で解き明かしました。\n\n・押しつぶされた空気が音速で反対側へ抜け、大砲のような衝撃波（トンネル微気圧波）を放出\n・入口に長さ40m級の穴あきフード「緩衝工」を設け、スリットから空気を逃がして圧力上昇を緩和\n・さらなる高速化の突破口は、水しぶきを上げない「カワセミ」のクチバシ\n・500系は先頭を15mに伸ばし、走行抵抗を3割・電力を15%削減しつつ衝撃波を抑制。その知恵は最新のN700Sへ\n\n次に新幹線に乗るときに見返せるよう、保存しておいてください。"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "トンネル入口の穴だらけの箱の役割、知っていましたか？\n次に断面で見てみたい日本の建築やインフラがあればコメントで教えてください。"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 / 클립 본문 (짧은 2줄 + 해시태그 딱 5개)",
-                  "text": "新幹線のトンネル入口にある穴だらけの箱、実は大砲のような衝撃波を防いでいます。\n40mの緩衝工とカワセミのクチバシが生んだ15mノーズの物理を3D断面で解剖。\n\n#新幹線 #緩衝工 #カワセミ #雑学 #断面と理"
-                },
-                {
-                  "label": "틱톡 / 클립 고정 댓글",
-                  "text": "自然が磨いた形と最新技術、高速鉄道の限界を破ったのはどちらだと思いますか？\n次に断面で見たいインフラも募集中です。"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "published_at": "2026-12-07 19:00",
-          "yt_video_id": "xqAXMrgaNh0",
-          "yt_views": 1467,
-          "yt_title": "新幹線のトンネル入口にある「穴だらけの箱」が防いでいる“爆発”の正体"
-        },
-        {
-          "schema_version": "1.0",
-          "channel": "断面と理 (@danmen_ri)",
-          "episode_id": "EP02_G_Cans_Underground_Temple",
-          "episode_title": "EP02 — 수도권 외곽 방수로「지하 신전」(首都圏外郭放水路)",
-          "updated_at": "2026-12-04",
-          "folder_url": "https://drive.google.com/drive/folders/1maDvD-J4ncNDAKGuXfw5MRtGjVERNkLI",
-          "schedule_note": "발행 완료: 2026-12-05(토) 오후 7시 (한국/일본 동일 · EP01 12/3 발행 후 48시간 격일) · 추천 썸네일: 50.5초",
-          "thumbnail_guide": [
-            {
-              "rank": "1순위 (강력 추천)",
-              "time": "50.5초",
-              "reason": "상단 맑은 도쿄 교외 축구장 × 하단 지하 50m 59개 기둥 신전 + 50m / 59本 3D 입체 수치가 한눈에 들어오는 최고 클릭률 컷"
-            },
-            {
-              "rank": "2순위",
-              "time": "6.5초",
-              "reason": "웅장한 59개 콘크리트 기둥 지하 신전 중앙 통로 + 우상단 주홍색 500t×59 입체 수치"
-            },
-            {
-              "rank": "3순위",
-              "time": "35.5초",
-              "reason": "59개 기둥 남색 하향 30,000t 화살표 vs 하단 주홍색 부력 화살표 물리 대결 X-Ray 단면"
-            }
-          ],
-          "videos": [
-            {
-              "name": "EP02_JP_G_Cans_Underground_Temple_720p.mp4",
-              "sizeMB": 29.22,
-              "viewUrl": "https://drive.google.com/file/d/13m8-oz1MZl16smC_hO3DrNaDNyGrKDXA/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=13m8-oz1MZl16smC_hO3DrNaDNyGrKDXA&export=download&confirm=t",
-              "filename": "EP02_JP_G_Cans_Underground_Temple_hub_mobile.mp4"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 미스터리/숫자 훅)",
-                  "note": "도쿄 근교 지하 50m에 숨겨진, 500톤 기둥 59개 '지하 신전'의 정체",
-                  "text": "東京の地下50mに隠された、500トンの柱59本「地下神殿」の正体"
-                },
-                {
-                  "label": "제목 2안 (물리 반전 훅)",
-                  "note": "지하 신전의 기둥 59개가 천장을 받치는 것뿐만이 아닌 충격적인 이유",
-                  "text": "地下神殿の柱59本が「天井を支えるため」だけではない驚くべき理由"
-                },
-                {
-                  "label": "유튜브 본문 (説明欄 · 해시태그 포함)",
-                  "text": "東京近郊・埼玉県春日部市の地下50mに広がる巨大な空間――「首都圏外郭放水路（調圧水槽）」。\n1本約500トンの柱が59本も並ぶその姿から「地下神殿」と呼ばれています。\n\nしかし、この59本の柱は単に天井を支えるためだけにあるのではありません。\nその本当の役割と排水メカニズムを3D断面で解き明かします。\n\n【この構造の仕組み】\n・地下50mに全長6.3kmの巨大トンネルを掘り、溢れた川の水を地下へ誘導\n・空洞が地下水の「浮力」で浮き上がるのを防ぐため、総重量約3万トンの柱59本が「重り」として押さえ込む\n・勢いを殺した水を、航空機用ガスタービン改造ポンプ4台で毎秒200トン（25mプール1杯分/秒）江戸川へ排出\n\n――\n断面と理｜建築と工学の仕組みを、3D断面で静かに解き明かすチャンネルです。\n次回も日常や都市の地下に隠れた構造の理をお届けします。\n\n#建築 #首都圏外郭放水路 #地下神殿 #土木 #防災 #東京 #3D断面 #断面と理 #Shorts"
-                },
-                {
-                  "label": "고정 댓글 1안 (추천 · 공학 보충 팩트 + 질문)",
-                  "note": "14,000마력 펌프 4대 보충 + 호우 방어 질문",
-                  "text": "補足ですが、排水ポンプの駆動源は航空機用ガスタービンを改造したもので、1台あたり14,000馬力×4台という出力を誇ります。\n次の記録的な豪雨が来たとき、この地下神殿は首都を守り切れると思いますか？\n\nまた「次に断面で見てみたい日本の建築・インフラ」があれば、ぜひコメントで教えてください。"
-                },
-                {
-                  "label": "고정 댓글 2안 (심플 질문형)",
-                  "text": "59本の柱が「浮力を止める重り」だったこと、ご存じでしたか？\n次に3D断面で解剖してほしい建物や巨大インフラがあればコメントで教えてください。"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "首都圏外郭放水路,地下神殿,春日部,調圧水槽,防災,治水,土木工学,建築工学,浮力,ガスタービン,江戸川,東京地下,3D断面,雑学,科学と技術,断面と理"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "東京近郊の地下50mに、1本500トンの柱が59本並ぶ巨大な「地下神殿」が隠されています。\n\n実はこの59本の柱、天井を支えるだけではありません。\n地下に巨大な空洞を造ると地下水の「浮力」で施設全体が浮き上がってしまうため、約3万トンの「重り」として押さえ込み、さらに濁流の勢いを殺す役割を担っています。\n最後は航空機用エンジン改造ポンプで毎秒200トンを一気に江戸川へ排出。\n\n次の記録的な豪雨でも、この地下神殿は首都を守り切れると思いますか？\n\n#建築 #首都圏外郭放水路 #地下神殿 #防災 #断面と理"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "補足ですが、排水ポンプは航空機用ガスタービン改造（1台14,000馬力×4台）で動いています。\n次に3D断面で見てみたい建築やインフラがあれば、ぜひコメントで教えてください。"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "릴스 본문 (저장 유도 + 해시태그 10개)",
-                  "text": "東京近郊の地下50mに隠された「地下神殿」の正体。\n\n1本500トンの柱が59本並ぶ首都圏外郭放水路。\nなぜこれほど巨大な柱が59本も必要なのか、3D断面で解き明かしました。\n\n・地下50m×全長6.3kmの巨大トンネルで洪水を地下へ誘導\n・空洞が地下水の「浮力」で浮き上がるのを、約3万トンの柱59本が「重り」として相殺\n・航空機用エンジン改造ポンプで毎秒200トン（25mプール1杯分/秒）を江戸川へ排出\n\nあとで見返したい方は、保存しておいてください。\n\n#建築 #土木 #首都圏外郭放水路 #地下神殿 #防災 #建築デザイン #工学 #東京 #雑学 #断面と理"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "59本の柱が「浮力を止める重り」だったこと、知っていましたか？\n次に断面で見てみたい建築やインフラがあればコメントで教えてください。"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 / 클립 본문 (짧은 2줄 + 해시태그 6개)",
-                  "text": "東京の地下50mに隠された59本の柱「地下神殿」。\n実は天井を支えるだけでなく、地下水の浮力を止める「3万トンの重り」でした。\n\n#建築 #地下神殿 #首都圏外郭放水路 #雑学 #防災 #断面と理"
-                },
-                {
-                  "label": "틱톡 / 클립 고정 댓글",
-                  "text": "次の記録的な豪雨でも、この地下神殿は首都を守り切れると思いますか？\n次に断面で見たい建物も募集中です。"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "published_at": "2026-12-05 19:00",
-          "yt_video_id": "JP4mfaoYLOU",
-          "yt_views": 1389,
-          "yt_title": "東京の地下50mに隠された、500トンの柱59本「地下神殿」の正体"
-        },
-        {
-          "episode_id": "EP01_Horyuji_Shinbashira",
-          "episode_title": "EP01 — 호류지 오중탑 심주(心柱)",
-          "updated_at": "2026-12-03",
-          "folder_url": "https://drive.google.com/drive/folders/1JDVv2KhouL3E90AusCsnEopN50F_H5Cx",
-          "schedule_note": "발행 완료: 2026-12-03(목) 오후 9시 (한국/일본 동일) · 썸네일 추천: 2번(1,300年×634m) 또는 5번(심주 단면)",
-          "videos": [
-            {
-              "name": "EP01_JP_Horyuji_Shinbashira_720p.mp4",
-              "sizeMB": 54.3,
-              "viewUrl": "https://drive.google.com/file/d/1BUm463kmkrG3bEdm_8oD2kBN6o3BnnLF/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1BUm463kmkrG3bEdm_8oD2kBN6o3BnnLF&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 숫자/호기심 훅)",
-                  "note": "1,300년간 대지진에 한 번도 무너지지 않은 목조 탑의 비밀",
-                  "text": "1,300年間、大地震で一度も倒れていない木造の塔の秘密"
-                },
-                {
-                  "label": "제목 2안 (도쿄 스카이트리 대중성 훅)",
-                  "note": "도쿄 스카이트리가 모방한, 1,300년 전의 목조 구조",
-                  "text": "東京スカイツリーが真似た、1,300年前の木造構造"
-                },
-                {
-                  "label": "유튜브 본문 (説明欄 · 해시태그 포함)",
-                  "text": "1,300年間、大地震で一度も倒壊した記録がない木造建築――奈良・法隆寺の五重塔。\n鉄骨を一切使わず、高さ約32mの塔がなぜ崩れないのか。その内部構造を3D断面で紐解きます。\n\n【この構造の仕組み】\n・5つの層を固定せず重ね、各層が独立して揺れる「柔構造」\n・中心を貫き、外側とつながっていない独立柱「心柱（しんばしら）」\n・塔と心柱が逆方向に揺れることで、地震エネルギーを相殺する制振原理\n\nこの1,300年前の原理は、高さ634mの東京スカイツリーにも「心柱制振」として応用され、地震の揺れを最大50%抑えています。\n\n――\n断面と理｜建築と工学の仕組みを、3D断面で静かに解き明かすチャンネルです。\n次回も日常や歴史に隠れた構造の理をお届けします。\n\n#建築 #五重塔 #心柱 #東京スカイツリー #耐震構造 #断面と理 #Shorts"
-                },
-                {
-                  "label": "고정 댓글 1안 (추천 · 공학 보충 팩트 + 질문)",
-                  "note": "스카이트리 RC 심주·오일댐퍼 보충 + 선택 질문",
-                  "text": "補足ですが、東京スカイツリーの心柱は鉄筋コンクリート製で、外側の鉄骨とオイルダンパーで緩やかにつながれています。\nもし大地震が起きたとき、最新技術と1,300年前の知恵、あなたはどちらを信じますか？\n\nまた「この建物や構造も断面で見てみたい」というリクエストがあれば、ぜひコメントで教えてください。"
-                },
-                {
-                  "label": "고정 댓글 2안 (심플 질문형)",
-                  "text": "最新技術と1,300年前の知恵――もし大地震が来たら、あなたはどちらを信じますか？\n次に断面で解剖してほしい日本の建築や構造があれば、コメントで教えてください。"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "法隆寺,五重塔,心柱,心柱制振,東京スカイツリー,耐震構造,柔構造,日本建築,木造建築,建築工学,3D断面,雑学,科学と技術,断面と理"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "릴스 본문 (저장 유도 + 해시태그 10개)",
-                  "text": "1,300年間、大地震で一度も倒れていない木造の塔の秘密。\n\n鉄骨も釘も使わず、高さ32mの法隆寺五重塔がなぜ崩れないのか。\n答えは「固めない」ことと、中心を貫く独立柱「心柱（しんばしら）」にありました。\n\n・5層を積み木のように重ね、各層が独立して揺れる柔構造\n・外側の塔とつながっていない心柱が、逆方向に揺れて衝撃を相殺\n・この原理は634mの東京スカイツリーにも応用され、揺れを最大50%抑制\n\nあとで見返したい方は、保存しておいてください。\n\n#建築 #日本建築 #五重塔 #法隆寺 #心柱 #東京スカイツリー #耐震構造 #建築デザイン #工学 #断面と理"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "もし大地震が来たとき、最新技術と1,300年前の知恵、どちらを信じますか？\n次に断面で見てみたい建築があればコメントで教えてください。"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "1,300年間、大地震で一度も倒れていない木造の塔をご存じですか？\n\n鉄骨を一切使わず、高さ約32mの法隆寺五重塔が崩れない理由は「固めない柔構造」と、中心を貫く独立柱「心柱（しんばしら）」にありました。\nこの1,300年前の知恵は、高さ634mの東京スカイツリーにも応用され、地震の揺れを最大50%抑えています。\n\nもし大地震が起きたとき、最新技術と1,300年前の知恵、あなたはどちらを信じますか？\n\n#建築 #五重塔 #心柱 #東京スカイツリー #断面と理"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "補足ですが、東京スカイツリーの心柱は鉄筋コンクリート製で、外側の鉄骨とオイルダンパーで緩やかにつながれています。\n次に断面で見てみたい建築や構造があれば、ぜひコメントで教えてください。"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 · 네이버 클립 본문 (짧은 2줄 + 해시태그 6개)",
-                  "text": "1,300年間、大地震で一度も倒れていない木造の塔。\n東京スカイツリーにも受け継がれた「心柱」の仕組みを3D断面で解説。\n\n#建築 #五重塔 #東京スカイツリー #雑学 #耐震構造 #断面と理"
-                },
-                {
-                  "label": "틱톡 · 네이버 클립 고정 댓글",
-                  "text": "最新技術 vs 1,300年前の知恵。大地震のとき、あなたはどちらを信じますか？\n次に断面で解剖してほしい建物も募集中です。"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "published_at": "2026-12-03 21:00",
-          "yt_video_id": "LMIH7Gw_9gs",
-          "yt_views": 1472,
-          "yt_title": "1,300年間、大地震で一度も倒れていない木造の塔の秘密"
         }
       ],
       "ct_schedule": [
@@ -10324,6 +10290,22 @@
       "capcut_queue": []
     },
     {
+      "id": "07_imsua",
+      "name": "임수아",
+      "handle": "@im.suaa_",
+      "avatar": "./avatars/imsua.webp",
+      "mono": "수",
+      "color": "#be185d",
+      "dm_tools": [
+        {
+          "name": "Zorcha",
+          "url": "https://zorcha.com/"
+        }
+      ],
+      "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
+      "episodes": []
+    },
+    {
       "id": "08_armor_cutaway",
       "name": "Armor Cutaway",
       "handle": "@ArmorCutaway",
@@ -13261,1493 +13243,5 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-21 11:38:30 KST",
-  "platform_missing": {
-    "updated_at": "2026-12-21 09:38",
-    "scanned_at": "2026-12-21T00:57:07.224Z",
-    "total_missing": 4,
-    "channels": [
-      {
-        "hub_ch_id": "01_realism",
-        "ct_key": "realism",
-        "name": "리얼리즘",
-        "avatar": "./avatars/realism.webp",
-        "color": "#1e3a8a",
-        "mono": "리",
-        "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
-        "has_lf": true,
-        "youtube_sf": {
-          "id": "-4DaHh68RlY",
-          "title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/-4DaHh68RlY/maxresdefault.jpg",
-          "date": "12/20",
-          "date_ymd": "2026-12-20",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=-4DaHh68RlY",
-          "is_scheduled": false,
-          "is_long": false,
-          "duration_sec": 131,
-          "hub_episode_id": "SF16_KF21_장거리미사일_터보제트팬",
-          "hub_episode_title": "SF16 (2M · 리얼11) — 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
-          "video_filename": "SF16_KF21_장거리미사일_터보제트팬.mp4",
-          "local_mp4_matched": false
-        },
-        "youtube_lf": {
-          "id": "dVtN-63z7jE",
-          "title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초",
-          "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
-          "date": "12/18",
-          "date_ymd": "2026-12-18",
-          "days_ago": 3,
-          "url": "https://www.youtube.com/watch?v=dVtN-63z7jE",
-          "is_scheduled": false,
-          "is_long": true,
-          "duration_sec": 1054,
-          "hub_episode_id": "LF05_KF21_장거리공대공미사일",
-          "hub_episode_title": "LF05 (롱폼) — “한 발 40억, 안 팔아” 유럽 6개국 배짱에 1조 9천억 쏟아부어 KF-21 국산 미사일 만들자 中·유럽 경악한 진짜 이유",
-          "video_filename": "LF05_KF21_장거리공대공미사일.mp4",
-          "local_mp4_matched": false
-        },
-        "episodes": [
-          {
-            "yt": {
-              "id": "-4DaHh68RlY",
-              "title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/-4DaHh68RlY/maxresdefault.jpg",
-              "date": "12/20",
-              "date_ymd": "2026-12-20",
-              "days_ago": 1,
-              "url": "https://www.youtube.com/watch?v=-4DaHh68RlY",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 131,
-              "hub_episode_id": "SF16_KF21_장거리미사일_터보제트팬",
-              "hub_episode_title": "SF16 (2M · 리얼11) — 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
-              "video_filename": "SF16_KF21_장거리미사일_터보제트팬.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7721224510157950226",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "한 발 40억 갑질하던 유럽 6개국이 한국 마하4 국산 미사일에 경악한 진짜 이유ㄷㄷ #KF21 #국산미사일 #한국방산 #밀...",
-                "scanned_date": "12/20"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "VbrOBXeosPw",
-              "title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/VbrOBXeosPw/maxresdefault.jpg",
-              "date": "12/19",
-              "date_ymd": "2026-12-19",
-              "days_ago": 2,
-              "url": "https://www.youtube.com/watch?v=VbrOBXeosPw",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 58,
-              "hub_episode_id": "SF15_KF21_링크K_전술통신망",
-              "hub_episode_title": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
-              "video_filename": "SF15_KF21_링크K_전술통신망.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
-                "scanned_date": "12/19"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
-                "scanned_date": "12/19"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720812851342134546",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "미국 링크-16 암호키 족쇄 뚫어버린 한국ㄷㄷ 5,740억 링크-K 완성형 KF-21 탑재로 해외 수출 눈치 0%⚡ #KF2...",
-                "scanned_date": "12/19"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "xZuoISsX2NE",
-              "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/xZuoISsX2NE/maxresdefault.jpg",
-              "date": "12/18",
-              "date_ymd": "2026-12-18",
-              "days_ago": 3,
-              "url": "https://www.youtube.com/watch?v=xZuoISsX2NE",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 108,
-              "hub_episode_id": "SF12_정조대왕함_점프스타터에어펌프",
-              "hub_episode_title": "SF12 (2분 커머스) — “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ × 4in1 차량용 점프스타터 무선 에어펌프",
-              "video_filename": "SF12_정조대왕함_점프스타터에어펌프(1).mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720362535052168456",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "화력 줄었다고 비웃더니 뚜껑 열자 미국 해군까지 기겁한 韓 정조대왕함 실체ㄷㄷ 반값에 3년 10개월 만에 뽑아낸 K-조선 클...",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "dVtN-63z7jE",
-              "title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초",
-              "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
-              "date": "12/18",
-              "date_ymd": "2026-12-18",
-              "days_ago": 3,
-              "url": "https://www.youtube.com/watch?v=dVtN-63z7jE",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 1054,
-              "hub_episode_id": "LF05_KF21_장거리공대공미사일",
-              "hub_episode_title": "LF05 (롱폼) — “한 발 40억, 안 팔아” 유럽 6개국 배짱에 1조 9천억 쏟아부어 KF-21 국산 미사일 만들자 中·유럽 경악한 진짜 이유",
-              "video_filename": "LF05_KF21_장거리공대공미사일.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공 미사일의 진짜 비밀, 풀버전으로 공개합니다.",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공 미사일의 진짜 비밀, 풀버전으로 공개합니다.",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720307918792609032",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 ...",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "sw25OvSLX1U",
-              "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/sw25OvSLX1U/maxresdefault.jpg",
-              "date": "12/17",
-              "date_ymd": "2026-12-17",
-              "days_ago": 4,
-              "url": "https://www.youtube.com/watch?v=sw25OvSLX1U",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 118,
-              "hub_episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
-              "hub_episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
-              "video_filename": "SF14_LF04파생2_2분_K9중국SH15비교.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 과속방지턱에서도 절대 안 떨어지는 초강력 자석 차량용 고속충전 거치대 정보 바로 보내드려요! 🇨🇳 \"이건 반칙이지;;\" 🇰🇷 \"? 포탄 맞잖아ㅋ\" 가성비 최고라던 중국 SH-15, 막상 실사격 영상을 까보니 곡괭이로 땅부터 파고 확성기로 소리쳐 가며 포를 쏘고 있었습니다. 반면 한국 K9은 30초 만에 쏘고 이탈하는 압도적 기술력으로 이집트 2조 원대 계약에 이어 마침내 스페인까지 뚫으며 서유럽 철벽을 넘어섰죠. 중국 자주포처럼 반동을 못 잡으면 결국 다 망가집니다. 급브레이크 밟을 때마다 폰 떨어져 액정 깨졌던 분들, 갖다 대면 착 붙어 고속충전 되는 자석 거치대 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 과속방지턱에서도 절대 안 떨어지는 초강력 자석 차량용 고속충전 거치대 정보 바로 보내드려요! 🇨🇳 \"이건 반칙이지;;\" 🇰🇷 \"? 포탄 맞잖아ㅋ\" 가성비 최고라던 중국 SH-15, 막상 실사격 영상을 까보니 곡괭이로 땅부터 파고 확성기로 소리쳐 가며 포를 쏘고 있었습니다. 반면 한국 K9은 30초 만에 쏘고 이탈하는 압도적 기술력으로 이집트 2조 원대 계약에 이어 마침내 스페인까지 뚫으며 서유럽 철벽을 넘어섰죠. 중국 자주포처럼 반동을 못 잡으면 결국 다 망가집니다. 급브레이크 밟을 때마다 폰 떨어져 액정 깨졌던 분들, 갖다 대면 착 붙어 고속충전 되는 자석 거치대 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720266380653726994",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "가성비 최고라던 중국 자주포 실사격 까봤더니 곡괭이로 땅부터 파네ㄷㄷ K9이 서유럽 철벽 사상 최초 돌파한 이유🔥 #K9자주...",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "l46HZIMt6k8",
-              "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/l46HZIMt6k8/maxresdefault.jpg",
-              "date": "12/16",
-              "date_ymd": "2026-12-16",
-              "days_ago": 5,
-              "url": "https://www.youtube.com/watch?v=l46HZIMt6k8",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 60,
-              "hub_episode_id": "SF13_LF04파생1_1분_K9제트포탄",
-              "hub_episode_title": "SF13 (LF04 파생① · 1분 노광고) — 미국이 10년 하다 포기한 걸 한국이 '포탄 속 제트엔진'으로 뚫자 경악한 이유ㄷㄷ",
-              "video_filename": "SF13_LF04파생1_1분_K9제트포탄.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 대신, 1억짜리 유도포탄을 10분의 1 가격에 명중률 6배로 끌어올리는 국산 탄도수정신관으로 정면 돌파해 버렸습니다. 심지어 다음 단계는 포탄 자체가 마하 3 초소형 제트엔진으로 변신해 100~120km를 날아가는 155mm 램제트 포탄. 대한민국 방산 연구진의 역발상, 진짜 소름 돋지 않나요? 응원 한마디 댓글로 남겨주세요!",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 대신, 1억짜리 유도포탄을 10분의 1 가격에 명중률 6배로 끌어올리는 국산 탄도수정신관으로 정면 돌파해 버렸습니다. 심지어 다음 단계는 포탄 자체가 마하 3 초소형 제트엔진으로 변신해 100~120km를 날아가는 155mm 램제트 포탄. 대한민국 방산 연구진의 역발상, 진짜 소름 돋지 않나요? 응원 한마디 댓글로 남겨주세요!",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719989749263502600",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "미국도 10년 하다 포기한 장사정 자주포 숙제, 한국이 신관 하나로 1/10 가격에 뚫고 포탄 속 제트엔진까지ㄷㄷ #K9자주...",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "IeVLIr46c9E",
-              "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/IeVLIr46c9E/maxresdefault.jpg",
-              "date": "12/15",
-              "date_ymd": "2026-12-15",
-              "days_ago": 6,
-              "url": "https://www.youtube.com/watch?v=IeVLIr46c9E",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 57,
-              "hub_episode_id": "SF11_천광_레이저발진기",
-              "hub_episode_title": "SF11 (1M_09) — 한국이 '2,000원 레이저 무기' 심장 독자 개발하자, 미국·이스라엘이 경악한 진짜 이유ㄷㄷ",
-              "video_filename": "SF11_천광_레이저발진기.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한국이 끝내 독자 국산화에 성공했습니다. 그것도 기존 해외 도입품보다 출력을 무려 50% 이상 끌어올려서요. 드론 격추 시간은 단 1~2초 컷으로 반토막 났고, 1발 발사 비용은 전기료 단돈 2,000원. 국산화율도 90%까지 뛰면서 이제 해외 눈치 안 보고 독자 수출 길까지 활짝 열렸습니다. 드론 격추 단돈 2,000원, 국밥보다 싼 방공망 미쳤네요. 한국형 레이저 무기 '천광' 블록-2 진화, 응원하신다면 댓글로 한마디 남겨주세요!",
-                "scanned_date": "12/16"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"개발 못하겠지?\" 🇰🇷 \"? 더 쎄게만듦ㅋ\" 미국·이스라엘·독일 등 극소수 강대국만 독점하던 레이저 무기의 핵심 심장 '레이저발진기', 한국이 끝내 독자 국산화에 성공했습니다. 그것도 기존 해외 도입품보다 출력을 무려 50% 이상 끌어올려서요. 드론 격추 시간은 단 1~2초 컷으로 반토막 났고, 1발 발사 비용은 전기료 단돈 2,000원. 국산화율도 90%까지 뛰면서 이제 해외 눈치 안 보고 독자 수출 길까지 활짝 열렸습니다. 드론 격추 단돈 2,000원, 국밥보다 싼 방공망 미쳤네요. 한국형 레이저 무기 '천광' 블록-2 진화, 응원하신다면 댓글로 한마디 남겨주세요!",
-                "scanned_date": "12/16"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719989296547056904",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "강대국 독점 레이저 무기 심장, 한국이 출력 50% 더 세게 국산화 성공ㄷㄷ 드론 1~2초 컷에 전기료 단돈 2,000원⚡ ...",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "x44hlWELUfQ",
-              "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-              "thumb": "https://i.ytimg.com/vi/x44hlWELUfQ/maxresdefault.jpg",
-              "date": "12/15",
-              "date_ymd": "2026-12-15",
-              "days_ago": 6,
-              "url": "https://www.youtube.com/watch?v=x44hlWELUfQ",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 995,
-              "hub_episode_id": "LF04_K9_탄도수정신관_슈퍼포탄",
-              "hub_episode_title": "LF04 (롱폼) — “K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-              "video_filename": "LF04_K9_탄도수정신관_슈퍼포탄.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 미국도 10년 하다 포기한 100km 제트포탄을 한국 K9 자주포로 뚫어버린 비하인드 풀영상입니다.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 미국도 10년 하다 포기한 100km 제트포탄을 한국 K9 자주포로 뚫어버린 비하인드 풀영상입니다.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720059401331100946",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 #K...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "coOvbS8IVXw",
-              "title": "KF-21 전투기 초비상(?), 유럽 “티타늄 못준다” 하자 KAI 단 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 中 경악",
-              "thumb": "https://i.ytimg.com/vi/coOvbS8IVXw/maxresdefault.jpg",
-              "date": "12/9",
-              "date_ymd": "2026-12-09",
-              "days_ago": 12,
-              "url": "https://www.youtube.com/watch?v=coOvbS8IVXw",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 755,
-              "hub_episode_id": "LF03_KF21_티타늄_임플란트_모두닥",
-              "hub_episode_title": "LF03 — KF-21 양산 5호기 출고 & 항공우주 티타늄 국산화 대역전극 (모두닥 PPL · 12/9 예정)",
-              "video_filename": "LF03_KF21_티타늄_임플란트__모두닥.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "내",
-                "scanned_date": "12/21"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/videos",
-                "status": "missing",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "내",
-                "scanned_date": "12/21"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7719989147972160786",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "에어버스 CEO까지 진땀 뺀 항공우주급 티타늄, 한국이 전투기부터 세계 1위 임플란트까지 싹 다 뒤집은 이유 #KF21 #티...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 1
-          }
-        ],
-        "scheduled_sf": [
-          "12/21"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "realism:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-            "scanned_date": "12/20",
-            "missing_count": 0
-          },
-          {
-            "id": "facebook",
-            "key": "realism:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-            "scanned_date": "12/20",
-            "missing_count": 1
-          },
-          {
-            "id": "tiktok",
-            "key": "realism:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr/video/7721224510157950226",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "한 발 40억 갑질하던 유럽 6개국이 한국 마하4 국산 미사일에 경악한 진짜 이유ㄷㄷ #KF21 #국산미사일 #한국방산 #밀...",
-            "scanned_date": "12/20",
-            "missing_count": 0
-          }
-        ],
-        "missing_count": 1
-      },
-      {
-        "hub_ch_id": "06_beastmode",
-        "ct_key": "beastmode",
-        "name": "비스트모드",
-        "avatar": "./avatars/beastmode.webp",
-        "color": "#991b1b",
-        "mono": "BM",
-        "yt_url": "https://www.youtube.com/@beastmode18sk/shorts",
-        "has_lf": true,
-        "youtube_sf": {
-          "id": "30GYWQMLPOw",
-          "title": "출격 전 활주로에 기름을 줄줄 흘리는 미군 전투기의 소름 돋는 비밀",
-          "thumb": "https://i.ytimg.com/vi/30GYWQMLPOw/maxresdefault.jpg",
-          "date": "12/20",
-          "date_ymd": "2026-12-20",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=30GYWQMLPOw",
-          "is_scheduled": false,
-          "is_long": false,
-          "duration_sec": 54,
-          "hub_episode_id": "SF04(L)_SR71_기름새는이유_261216",
-          "hub_episode_title": "SF04(L) — 출격 전 활주로에 기름을 줄줄 흘리는 SR-71 블랙버드의 소름 돋는 비밀 (53초 · V3)",
-          "video_filename": "SF04(L)_SR71_기름새는이유_261219.mp4 (V3 최종본 · 1219컷+CTA화살표)",
-          "local_mp4_matched": false
-        },
-        "youtube_lf": {
-          "id": "AvyoSnXWzSc",
-          "title": "미사일 4,000발 쐈는데 단 한 발도 못 맞혔다? 총 한 자루 없는 전설의 정찰기 SR-71 내부 해부",
-          "thumb": "https://i.ytimg.com/vi/AvyoSnXWzSc/maxresdefault.jpg",
-          "date": "12/19",
-          "date_ymd": "2026-12-19",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=AvyoSnXWzSc",
-          "is_scheduled": false,
-          "is_long": true,
-          "duration_sec": 519,
-          "hub_episode_id": "LF02_SR71_블랙버드_261216",
-          "hub_episode_title": "LF02 — 활주로에서 기름이 줄줄 새는 전투기? 미사일 4,000발을 따돌린 SR-71 블랙버드 내부 완전 해부 (8분 38초 2K 롱폼)",
-          "video_filename": "LF02_SR71_블랙버드_261217_FINAL_2K.mp4 (2K V4 최종본 · 8분 38초)",
-          "local_mp4_matched": false
-        },
-        "episodes": [
-          {
-            "yt": {
-              "id": "30GYWQMLPOw",
-              "title": "출격 전 활주로에 기름을 줄줄 흘리는 미군 전투기의 소름 돋는 비밀",
-              "thumb": "https://i.ytimg.com/vi/30GYWQMLPOw/maxresdefault.jpg",
-              "date": "12/20",
-              "date_ymd": "2026-12-20",
-              "days_ago": 1,
-              "url": "https://www.youtube.com/watch?v=30GYWQMLPOw",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 54,
-              "hub_episode_id": "SF04(L)_SR71_기름새는이유_261216",
-              "hub_episode_title": "SF04(L) — 출격 전 활주로에 기름을 줄줄 흘리는 SR-71 블랙버드의 소름 돋는 비밀 (53초 · V3)",
-              "video_filename": "SF04(L)_SR71_기름새는이유_261219.mp4 (V3 최종본 · 1219컷+CTA화살표)",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "활주로에 기름이 줄줄 새는데 아무도 안 고치는 전투기. 고장이 아닙니다. 마하 3.2로 날면 기체 표면이 315도를 넘어 동체가 10cm 늘어나기 때문에, 일부러 판 사이에 틈새를 남겨두고 하늘에서 열팽창으로 딱 잠기게 설계한 겁니다. 심지어 바닥에 고인 기름에 불붙은 성냥을 던져도 치익 하고 꺼지는 전용 연료 JP-7까지 새로 만든 SR-71 블랙버드의 미친 공학.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720930954927213831",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리...",
-                "scanned_date": "12/19"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "AvyoSnXWzSc",
-              "title": "미사일 4,000발 쐈는데 단 한 발도 못 맞혔다? 총 한 자루 없는 전설의 정찰기 SR-71 내부 해부",
-              "thumb": "https://i.ytimg.com/vi/AvyoSnXWzSc/maxresdefault.jpg",
-              "date": "12/19",
-              "date_ymd": "2026-12-19",
-              "days_ago": 2,
-              "url": "https://www.youtube.com/watch?v=AvyoSnXWzSc",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 519,
-              "hub_episode_id": "LF02_SR71_블랙버드_261216",
-              "hub_episode_title": "LF02 — 활주로에서 기름이 줄줄 새는 전투기? 미사일 4,000발을 따돌린 SR-71 블랙버드 내부 완전 해부 (8분 38초 2K 롱폼)",
-              "video_filename": "LF02_SR71_블랙버드_261217_FINAL_2K.mp4 (2K V4 최종본 · 8분 38초)",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "scheduled",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "소련 하늘을 훔쳐보려고 만든 미국 최고 비밀 정찰기. 정작 소련이 판 금속으로 만들었습니다. CIA가 전 세계에 유령회사를 차려 소련산 티타늄을 밀수했고, 가공할 땐 스패너의 카드뮴과 수돗물 염소 때문에 날개에 금이 가서 결국 공장 공구함을 싹 버리고 전 부품을 증류수로만 씻어낸 SR-71 제작 실화.",
-                "scanned_date": "12/21 6:30"
-              },
-              {
-                "id": "facebook",
-                "key": "beastmode:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/beastmode18sk/videos",
-                "status": "scheduled",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "소련 하늘을 훔쳐보려고 만든 미국 최고 비밀 정찰기. 정작 소련이 판 금속으로 만들었습니다. CIA가 전 세계에 유령회사를 차려 소련산 티타늄을 밀수했고, 가공할 땐 스패너의 카드뮴과 수돗물 염소 때문에 날개에 금이 가서 결국 공장 공구함을 싹 버리고 전 부품을 증류수로만 씻어낸 SR-71 제작 실화.",
-                "scanned_date": "12/21 6:30"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720344494096534791",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "활주로에 기름이 줄줄 새야만 날 수 있었던 마하 3.2 괴물 SR-71 블랙버드 내부 완전 해부 🚀 #SR71 #블랙버드 #...",
-                "scanned_date": "12/19"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "AocNOGYjYKE",
-              "title": "유압 0% 벌집이 된 전투기로 1시간 날아온 전설의 실화 #shorts",
-              "thumb": "https://i.ytimg.com/vi/AocNOGYjYKE/maxresdefault.jpg",
-              "date": "12/18",
-              "date_ymd": "2026-12-18",
-              "days_ago": 3,
-              "url": "https://www.youtube.com/watch?v=AocNOGYjYKE",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 54,
-              "hub_episode_id": "SF03(L)_A10_킴캠벨바그다드_261215",
-              "hub_episode_title": "SF03(L) — 유압 0% 벌집 전투기로 1시간 날아온 전설의 실화 (53초)",
-              "video_filename": "SF03(L)_A10_킴캠벨바그다드_261215.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "밤하늘에 붉은 빗줄기를 뿜으며 미사일을 공중에서 갈아버리는 괴물🔥 레이더가 적 로켓을 포착하는 순간 6개 총열이 20mm 탄환을 분당 4,500발(초당 75발) 쏟아붓고, 빗나간 탄은 2.3km 날아가다 공중에서 알아서 자폭하는 완벽한 뒤처리까지. 1초 쏠 때마다 300만 원씩 하늘에 녹아내리는 팰렁스 C-RAM, 형님들 우리 집 옥상에도 한 대쯤 있으면 딱 좋겠네요.",
-                "scanned_date": "12/8"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7716378645857635605",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "세게 한 대 찰싹 때려줘야 입 여는 60년 전설의 특수부대 괴물 총 MP5🔥 반동이 너무 순해서 처음 쏴봐도 광대 승천ㄷㄷ ...",
-                "scanned_date": "12/11"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "6lxDYD2iDBg",
-              "title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts",
-              "thumb": "https://i.ytimg.com/vi/6lxDYD2iDBg/maxresdefault.jpg",
-              "date": "12/17",
-              "date_ymd": "2026-12-17",
-              "days_ago": 4,
-              "url": "https://www.youtube.com/watch?v=6lxDYD2iDBg",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 41,
-              "hub_episode_id": "SF02(L)_A10_탄피자동회수_261215",
-              "hub_episode_title": "SF02(L) — K2 탄피 회수 뺨치는 전투기의 변태적 설계 (40초)",
-              "video_filename": "SF02(L)_A10_탄피자동회수_261215.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "소리가 들렸다면, 이미 당신은 살았다는 뜻. 총을 먼저 만들고 거기에 날개를 붙였다는 미 공군 탱크 킬러 A-10의 심장, GAU-8 30mm 어벤저 기관포입니다. 포신 길이 6m, 1초에 65발, 콜라병만 한 30mm 탄환을 쏟아붓는 반동이 무려 4.5톤이라 방아쇠를 오래 당기면 진짜로 비행기가 뒤로 밀릴 정도죠. 그래서!! 결론은, 무기는 역시 껍데기보다 속이 중요하다는 거.",
-                "scanned_date": "12/12"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720265679601290503",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "K2 탄피 회수 뺨치는 A-10의 100% 빈 탄피 자동 회수 시스템! 근데 방아쇠 당기면 엔진이 꺼진다? 🔥 #A10 #탄...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "J30p6M9NE3A",
-              "title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts",
-              "thumb": "https://i.ytimg.com/vi/J30p6M9NE3A/maxresdefault.jpg",
-              "date": "12/16",
-              "date_ymd": "2026-12-16",
-              "days_ago": 5,
-              "url": "https://www.youtube.com/watch?v=J30p6M9NE3A",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 51,
-              "hub_episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
-              "hub_episode_title": "SF01(L) — A-10 앞바퀴가 오른쪽으로 삐딱하게 달린 진짜 이유 (50초)",
-              "video_filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "앞바퀴가 오른쪽으로 삐딱하게 달린 전투기. 불량품이 아닙니다. 4.5톤짜리 반동 때문에 쏘자마자 기수가 옆으로 틀어지자, 발사되는 9시 방향 포신 하나를 기체 정중앙에 맞추고 앞바퀴를 30cm 옆으로 치워버린 미군의 광기 설계. 오직 총을 똑바로 쏘기 위해 비행기 전체를 다시 짠 A-10의 비밀입니다.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7719993019029556487",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "오직 총을 똑바로 쏘기 위해 앞바퀴를 옆으로 30cm 치워버린 A-10의 변태적 설계 🔥 #A10 #GAU8 #전투기 #밀리...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "vFEsc83j5r4",
-              "title": "기관포 먼저 만들고 비행기를 끼웠다? 전차를 종잇장처럼 찢는 A-10 썬더볼트 II 내부 해부",
-              "thumb": "https://i.ytimg.com/vi/vFEsc83j5r4/maxresdefault.jpg",
-              "date": "12/15",
-              "date_ymd": "2026-12-15",
-              "days_ago": 6,
-              "url": "https://www.youtube.com/watch?v=vFEsc83j5r4",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 613,
-              "hub_episode_id": "LF01_A10_GAU8_어벤저_261214",
-              "hub_episode_title": "LF01 — 총 먼저 만들고 비행기를 끼웠다! A-10 썬더볼트 II & 30mm GAU-8 어벤저 내부 완전 해부 (10분 2K 롱폼)",
-              "video_filename": "LF01_A10_GAU8_어벤저_261214_FINAL_2K.mp4 (2K 본편 · 10분 13초)",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "비행기에 총을 단 게 아니라, 총에 비행기를 끼워 맞췄습니다. 아반떼보다 긴 6.06m 30mm 괴물 기관포 때문에 앞바퀴는 오른쪽으로 30cm 쫓겨나고, 쏘면 화약 연기 때문에 엔진 시동이 꺼지고, 정비할 때 총을 빼면 기체가 뒤로 넘어지는 기막힌 전투기. 그런데도 23mm 고폭탄 직격을 버티는 540kg 티타늄 욕조와 유압 0% 수동 와이어 조종 덕분에, 50년이 지난 지금까지 미 육군과 해병대가 결사반대하며 은퇴를 막고 있는 살아있는 전설. A-10 썬더볼트 II 내부 완전 해부 10분 풀영상을 지금 공개합니다.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "facebook",
-                "key": "beastmode:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/beastmode18sk/videos",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "비행기에 총을 단 게 아니라, 총에 비행기를 끼워 맞췄습니다. 아반떼보다 긴 6.06m 30mm 괴물 기관포 때문에 앞바퀴는 오른쪽으로 30cm 쫓겨나고, 쏘면 화약 연기 때문에 엔진 시동이 꺼지고, 정비할 때 총을 빼면 기체가 뒤로 넘어지는 기막힌 전투기. 그런데도 23mm 고폭탄 직격을 버티는 540kg 티타늄 욕조와 유압 0% 수동 와이어 조종 덕분에, 50년이 지난 지금까지 미 육군과 해병대가 결사반대하며 은퇴를 막고 있는 살아있는 전설. A-10 썬더볼트 II 내부 완전 해부 10분 풀영상을 지금 공개합니다.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720038693003693330",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "총 먼저 만들고 비행기를 억지로 끼워 넣은 괴물 A-10 썬더볼트 II 내부 완전 해부 🔥 #A10 #GAU8 #30mm기관...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "NR7L5T3L1B8",
-              "title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총",
-              "thumb": "https://i.ytimg.com/vi/NR7L5T3L1B8/maxresdefault.jpg",
-              "date": "12/14",
-              "date_ymd": "2026-12-14",
-              "days_ago": 7,
-              "url": "https://www.youtube.com/watch?v=NR7L5T3L1B8",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 55,
-              "hub_episode_id": "BM_10_FN_P90_57mm_기관단총_261213",
-              "hub_episode_title": "BM_10 — 생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 (FN P90 5.7mm)",
-              "video_filename": "BM_10_FN_P90_5_7mm_기관단총_261213.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리고 200m 밖 방탄복까지 뚫어버리는 5.7mm 철갑탄. 작아도 맵게 끝까지 뚫고 들어가는 진짜 실속파, FN P90입니다. 그래서!! 결론은, 크기가 중요한 게 아니라 얼마나 깊게 뚫어내느냐가 진짜 실력이라는 거.",
-                "scanned_date": "12/14"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718870979929296136",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "장난감처럼 생겨서 200m 밖 방탄복 뚫는 50발 괴물 총 FN P90 🔥 #FNP90 #P90 #기관단총 #밀리터리 #비스트모드",
-                "scanned_date": "12/14"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "-MYIbwJ7DU4",
-              "title": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽",
-              "thumb": "https://i.ytimg.com/vi/-MYIbwJ7DU4/maxresdefault.jpg",
-              "date": "12/13",
-              "date_ymd": "2026-12-13",
-              "days_ago": 8,
-              "url": "https://www.youtube.com/watch?v=-MYIbwJ7DU4",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 52,
-              "hub_episode_id": "BM_09_AC130_건쉽_105mm_하늘의사신",
-              "hub_episode_title": "BM_09 — 하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 (AC-130 건쉽 105mm)",
-              "video_filename": "EP09_BM_09_AC_130_건쉽_105mm_곡사포_.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "beastmode:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새. 수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 하늘의 사신, AC-130 건쉽입니다. 적 머리 위를 왼쪽으로 기울여 빙빙 선회하며 밤새도록 안 지치고 포탄 비를 퍼붓는 미친 지구력. 그래서!! 결론은, 건쉽은 밤새 쏜다는데... 요즘 난 한 발 쏘기도 힘들다는 거.",
-                "scanned_date": "12/13"
-              },
-              {
-                "id": "tiktok",
-                "key": "beastmode:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7718336448587468050",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "수송기 옆구리에 105mm 곡사포를 달아버린 하늘의 사신 AC-130 건쉽 🔥",
-                "scanned_date": "12/13"
-              }
-            ],
-            "missing_count": 0
-          }
-        ],
-        "scheduled_sf": [
-          "12/21"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "beastmode:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "활주로에 기름이 줄줄 새는데 아무도 안 고치는 전투기. 고장이 아닙니다. 마하 3.2로 날면 기체 표면이 315도를 넘어 동체가 10cm 늘어나기 때문에, 일부러 판 사이에 틈새를 남겨두고 하늘에서 열팽창으로 딱 잠기게 설계한 겁니다. 심지어 바닥에 고인 기름에 불붙은 성냥을 던져도 치익 하고 꺼지는 전용 연료 JP-7까지 새로 만든 SR-71 블랙버드의 미친 공학.",
-            "scanned_date": "12/20",
-            "missing_count": 0
-          },
-          {
-            "id": "tiktok",
-            "key": "beastmode:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720930954927213831",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리...",
-            "scanned_date": "12/19",
-            "missing_count": 0
-          }
-        ],
-        "missing_count": 0
-      },
-      {
-        "hub_ch_id": "02_kimdaehan",
-        "ct_key": "kimdaehan",
-        "name": "건축천재 김대한",
-        "avatar": "./avatars/kimdaehan.webp",
-        "color": "#0369a1",
-        "mono": "김",
-        "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
-        "has_lf": false,
-        "youtube_sf": {
-          "id": "VwzgnppEoxE",
-          "title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국",
-          "thumb": "https://i.ytimg.com/vi/VwzgnppEoxE/maxresdefault.jpg",
-          "date": "12/19",
-          "date_ymd": "2026-12-19",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=VwzgnppEoxE",
-          "is_scheduled": false,
-          "is_long": false,
-          "duration_sec": 94,
-          "hub_episode_id": "20261213_17_이순신대교",
-          "hub_episode_title": "17호 — 이순신대교 (일본이 기술 숨긴 270m 다리, 전부 국산화한 한국)",
-          "video_filename": "EP17_김대한_이순신대교.mp4",
-          "local_mp4_matched": false
-        },
-        "youtube_lf": null,
-        "episodes": [
-          {
-            "yt": {
-              "id": "VwzgnppEoxE",
-              "title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국",
-              "thumb": "https://i.ytimg.com/vi/VwzgnppEoxE/maxresdefault.jpg",
-              "date": "12/19",
-              "date_ymd": "2026-12-19",
-              "days_ago": 2,
-              "url": "https://www.youtube.com/watch?v=VwzgnppEoxE",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 94,
-              "hub_episode_id": "20261213_17_이순신대교",
-              "hub_episode_title": "17호 — 이순신대교 (일본이 기술 숨긴 270m 다리, 전부 국산화한 한국)",
-              "video_filename": "EP17_김대한_이순신대교.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717438965057375509",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중국 일본 꺾고 아프리카 4개국 국경 135m 틈새에 곡선 다리 놔버린 한국 건설사 🇰🇷 #카중굴라대교 #대우건설 #한국건설...",
-                "scanned_date": "12/16"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "Qc5mRihGAs4",
-              "title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창",
-              "thumb": "https://i.ytimg.com/vi/Qc5mRihGAs4/maxresdefault.jpg",
-              "date": "12/18",
-              "date_ymd": "2026-12-18",
-              "days_ago": 3,
-              "url": "https://www.youtube.com/watch?v=Qc5mRihGAs4",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 81,
-              "hub_episode_id": "20261211_15_콜라보4호_현무5_벙커버스터",
-              "hub_episode_title": "15호 (콜라보 4호) — 현무-5 괴물 벙커버스터 (핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창)",
-              "video_filename": "EP14_콜라보4호_현무5_벙커버스터.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "핵무기 없이 북한 지하 100m 핵벙커를 통째로 무너뜨리는 대한민국의 괴물 창, 현무-5 🇰🇷 일반 500kg~1톤 탄두는 겉면만 긁고 튕겨 나가는 화강암 암반 100m를 단숨에 꿰뚫어 버리는 3단계 공학 비밀. 1️⃣ 화약 대신 탄두 무게만 8톤 세계 최중량 초고밀도 금속 관통체 탑재 (총중량 36톤) 2️⃣ 18륜 발사 차량을 고열 화염에서 보호하는 고압 가스 공중 사출 콜드 런치 3️⃣ 정점 180도 회전 → 마하 10(초속 3.4km) 수직 낙하 → 암반 100m 관통 후 지연 신관 인공 지진파 붕괴 방패에 이어 이런 압도적인 3D 구조 공학 이야기는 건축천재 김대한 채널에서 계속 보실 수 있습니다.",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "핵무기 없이 북한 지하 100m 핵벙커를 통째로 무너뜨리는 대한민국의 괴물 창, 현무-5 🇰🇷 일반 500kg~1톤 탄두는 겉면만 긁고 튕겨 나가는 화강암 암반 100m를 단숨에 꿰뚫어 버리는 3단계 공학 비밀. 1️⃣ 화약 대신 탄두 무게만 8톤 세계 최중량 초고밀도 금속 관통체 탑재 (총중량 36톤) 2️⃣ 18륜 발사 차량을 고열 화염에서 보호하는 고압 가스 공중 사출 콜드 런치 3️⃣ 정점 180도 회전 → 마하 10(초속 3.4km) 수직 낙하 → 암반 100m 관통 후 지연 신관 인공 지진파 붕괴 방패에 이어 이런 압도적인 3D 구조 공학 이야기는 건축천재 김대한 채널에서 계속 보실 수 있습니다.",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7720059095289498898",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "핵 없이 북한 지하 100m 벙커를 마하 10으로 꿰뚫는 한국 8톤 괴물 창 현무-5 ㄷㄷ 🇰🇷 #현무5 #벙커버스터 #K방...",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "rJRglB2NsH8",
-              "title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국",
-              "thumb": "https://i.ytimg.com/vi/rJRglB2NsH8/maxresdefault.jpg",
-              "date": "12/17",
-              "date_ymd": "2026-12-17",
-              "days_ago": 4,
-              "url": "https://www.youtube.com/watch?v=rJRglB2NsH8",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 79,
-              "hub_episode_id": "20261211_14_브루나이_템부롱_대교",
-              "hub_episode_title": "14호 — 브루나이 템부롱 대교 (중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국)",
-              "video_filename": "EP14_김대한_브루나이_템부롱_대교.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중국 헐값 입찰을 꺾고 가장 비싼 가격을 써내고도 30km 바다 대교 핵심 구간을 따낸 한국 건설사 🇰🇷 1️⃣ 얕은 갯벌 대형 크레인 진입 불가 → 공장 사전제작 + 바다 위 공중 조립 역발상 2️⃣ 유럽 맞춤 제작 '쌍둥이 런칭 갠트리' → 길이 50m·870톤 상판 양쪽 두 개씩(1,700톤) 동시 인양·시공 속도 4배 3️⃣ 아파트 35층 높이 사장교 주탑 + 핵심 해상 구간 14.5km 완성 → 4시간 바닷길을 단 20분으로 단축 가장 비싼 가격을 부르고도 결국 한국한테 맡긴 걸 보면, 브루나이도 싸구려보다 제대로 된 실력을 알아본 셈이네요.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "missing",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7719462413371804936",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중국 헐값 꺾고 최고가 써내고도 1,700톤 상판 두 개씩 찍어낸 한국 건설사 🇰🇷 #템부롱대교 #DL이앤씨 #한국건설사 #...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 1
-          },
-          {
-            "yt": {
-              "id": "MutQ4DFixQw",
-              "title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패",
-              "thumb": "https://i.ytimg.com/vi/MutQ4DFixQw/maxresdefault.jpg",
-              "date": "12/16",
-              "date_ymd": "2026-12-16",
-              "days_ago": 5,
-              "url": "https://www.youtube.com/watch?v=MutQ4DFixQw",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 73,
-              "hub_episode_id": "20261211_13_평화의_댐",
-              "hub_episode_title": "13호 (콜라보 3호) — 평화의 댐 (북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패)",
-              "video_filename": "EP13_김대한_평화의_댐.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "북한이 26억 톤 물폭탄을 터뜨려도 끝까지 버텨내는 대한민국의 괴물 방패 🇰🇷 2002년 북한 임남댐 꼭대기가 갈라진 모습이 위성에 포착되자, 한국 토목이 강원도 화천에 완성해 낸 '불사신 댐'의 3단계 비밀. 1️⃣ 거대한 돌산으로 충격을 흡수하고 앞면만 콘크리트 방패로 감싼 석괴댐(CFRD) 공법 2️⃣ 댐 밑 화강암 암반에 지름 10m 초대형 배수터널 4개를 뚫어 물폭탄 초고속 방출 3️⃣ 북한보다 더 높은 125m 증축 + 꼭대기·뒷면 전체 두께 1.5m 콘크리트 갑옷 봉인 (물이 넘쳐도 붕괴 0%) 부실 공사로 금이 간 댐과, 물이 넘쳐도 버티게 갑옷까지 두른 댐의 차이가 딱 여기에서 갈리네요.",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "북한이 26억 톤 물폭탄을 터뜨려도 끝까지 버텨내는 대한민국의 괴물 방패 🇰🇷 2002년 북한 임남댐 꼭대기가 갈라진 모습이 위성에 포착되자, 한국 토목이 강원도 화천에 완성해 낸 '불사신 댐'의 3단계 비밀. 1️⃣ 거대한 돌산으로 충격을 흡수하고 앞면만 콘크리트 방패로 감싼 석괴댐(CFRD) 공법 2️⃣ 댐 밑 화강암 암반에 지름 10m 초대형 배수터널 4개를 뚫어 물폭탄 초고속 방출 3️⃣ 북한보다 더 높은 125m 증축 + 꼭대기·뒷면 전체 두께 1.5m 콘크리트 갑옷 봉인 (물이 넘쳐도 붕괴 0%) 부실 공사로 금이 간 댐과, 물이 넘쳐도 버티게 갑옷까지 두른 댐의 차이가 딱 여기에서 갈리네요.",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7719461782640741650",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "북한 26억 톤 물폭탄 막으려고 125m 높이에 1.5m 콘크리트 갑옷까지 두른 한국 괴물 댐 ㄷㄷ 🇰🇷 #평화의댐 #임남댐...",
-                "scanned_date": "12/16"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "FSc3a55U-M0",
-              "title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소",
-              "thumb": "https://i.ytimg.com/vi/FSc3a55U-M0/maxresdefault.jpg",
-              "date": "12/15",
-              "date_ymd": "2026-12-15",
-              "days_ago": 6,
-              "url": "https://www.youtube.com/watch?v=FSc3a55U-M0",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 74,
-              "hub_episode_id": "20261211_12_시화호_조력발전소",
-              "hub_episode_title": "12호 — 시화호 조력발전소 (썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소)",
-              "video_filename": "EP12_김대한_시화호_조력발전소.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호를 세계 최대 254MW 조력발전소로 뒤집어 버린 3단계 공학 비밀. 1️⃣ 방조제를 허무는 대신 한복판에 구멍을 뚫어 서해 밀물로 발전기를 돌리는 역발상 2️⃣ 최대 9m 조수간만 차를 뚫어낸 국내 최초 대규모 원형셀 가물막이 공법 (지름 20m 강철 원통 29개) 3️⃣ 직경 7.5m 수차 발전기 10기 + 수문 8개로 매일 1억 4,700만 톤 해수 순환 & 50만 명 전력 생산 골칫덩이 썩은 호수를 세계 1위 발전소로 뒤집어 버렸으니, 이 정도면 한국인은 위기를 기회로 바꾸는 DNA가 있나 봅니다.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "썩어 문드러진 죽음의 호수에 바닷물을 들이부어 프랑스 44년 세계 1위 기록을 깨버린 대한민국 발전소 🇰🇷 12.7km 방조제로 막혀 죽어가던 시화호를 세계 최대 254MW 조력발전소로 뒤집어 버린 3단계 공학 비밀. 1️⃣ 방조제를 허무는 대신 한복판에 구멍을 뚫어 서해 밀물로 발전기를 돌리는 역발상 2️⃣ 최대 9m 조수간만 차를 뚫어낸 국내 최초 대규모 원형셀 가물막이 공법 (지름 20m 강철 원통 29개) 3️⃣ 직경 7.5m 수차 발전기 10기 + 수문 8개로 매일 1억 4,700만 톤 해수 순환 & 50만 명 전력 생산 골칫덩이 썩은 호수를 세계 1위 발전소로 뒤집어 버렸으니, 이 정도면 한국인은 위기를 기회로 바꾸는 DNA가 있나 봅니다.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717727660373265716",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "EP12_김대한_시화호_조력발전소썩은 죽음의 호수에 구멍 뚫어서 프랑스 44년 세계 1위 기록 깨버린 한국 발전소 ㄷㄷ 🇰🇷...",
-                "scanned_date": "12/15"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "tTsnZShIugs",
-              "title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까",
-              "thumb": "https://i.ytimg.com/vi/tTsnZShIugs/maxresdefault.jpg",
-              "date": "12/14",
-              "date_ymd": "2026-12-14",
-              "days_ago": 7,
-              "url": "https://www.youtube.com/watch?v=tTsnZShIugs",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 110,
-              "hub_episode_id": "20261206_09_두바이_아틀란티스_더_로열",
-              "hub_episode_title": "9호 — 두바이 아틀란티스 더 로열 (1박 1억 두바이 레고 호텔에 1,300톤 다리 띄운 한국 공법)",
-              "video_filename": "EP09_김대한_두바이_아틀란티스_더_로열.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "missing",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "멀쩡해 보이던 13층 아파트가 도미노처럼 통째로 넘어지고, 고가도로가 종잇장처럼 뒤집히는 사고들. 감정이나 조롱을 빼고, 오직 재료역학과 구조공학의 시선으로 '두부공정'이 무너지는 7가지 물리적 원",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "missing",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7716289733957094657",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "🇰🇷 왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까  #아틀란티스더로열 #쌍용건설 #두바이호텔 #한국건설사 ...",
-                "scanned_date": "12/14"
-              }
-            ],
-            "missing_count": 2
-          }
-        ],
-        "scheduled_sf": [
-          "12/21"
-        ],
-        "scheduled_lf": [],
-        "platforms": [
-          {
-            "id": "instagram",
-            "key": "kimdaehan:instagram",
-            "name": "인스타",
-            "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-            "scanned_date": "12/20",
-            "missing_count": 1
-          },
-          {
-            "id": "facebook",
-            "key": "kimdaehan:facebook",
-            "name": "페북",
-            "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-            "scanned_date": "12/20",
-            "missing_count": 2
-          },
-          {
-            "id": "tiktok",
-            "key": "kimdaehan:tiktok",
-            "name": "틱톡",
-            "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717438965057375509",
-            "status": "ok",
-            "manual_ok": false,
-            "scanned_ok": true,
-            "scanned_title": "중국 일본 꺾고 아프리카 4개국 국경 135m 틈새에 곡선 다리 놔버린 한국 건설사 🇰🇷 #카중굴라대교 #대우건설 #한국건설...",
-            "scanned_date": "12/16",
-            "missing_count": 0
-          }
-        ],
-        "missing_count": 3
-      }
-    ]
-  }
+  "ct_synced_at": "2026-12-21 11:38:30 KST"
 }
