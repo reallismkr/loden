@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 04:34 (파타야)",
+  "updated_at": "2026-12-22 04:35 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13868,9 +13868,9 @@
   ],
   "ct_synced_at": "2026-12-22 06:19:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 04:34",
+    "updated_at": "2026-12-22 04:35",
     "scanned_at": "2026-12-21T21:34:46.000Z",
-    "total_missing": 4,
+    "total_missing": 2,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14631,8 +14631,8 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
                 "scanned_date": "12/22"
@@ -14643,8 +14643,8 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/beastmode18sk/videos",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
                 "scanned_date": "12/22"
@@ -14662,7 +14662,7 @@
                 "scanned_date": "12/19"
               }
             ],
-            "missing_count": 2
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14916,7 +14916,7 @@
             "scanned_ok": true,
             "scanned_title": "소련 하늘을 훔쳐보려고 만든 미국 최고 비밀 정찰기. 정작 소련이 판 금속으로 만들었습니다. CIA가 전 세계에 유령회사를 차려 소련산 티타늄을 밀수했고, 가공할 땐 스패너의 카드뮴과 수돗물 염소 때문에 날개에 금이 가서 결국 공장 공구함을 싹 버리고 전 부품을 증류수로만 씻어낸 SR-71 제작 실화.",
             "scanned_date": "12/21 6:30",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14932,7 +14932,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 2
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
