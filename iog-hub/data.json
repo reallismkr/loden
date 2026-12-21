@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 04:47 (파타야)",
+  "updated_at": "2026-12-22 05:18 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13850,11 +13850,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-22 06:47:34 KST",
+  "ct_synced_at": "2026-12-22 07:16:00 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 04:47",
-    "scanned_at": "2026-12-21T21:45:39.231Z",
-    "total_missing": 2,
+    "updated_at": "2026-12-22 05:18",
+    "scanned_at": "2026-12-21T22:18:50.000Z",
+    "total_missing": 7,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14528,7 +14528,7 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
                 "scanned_date": "12/22"
               },
               {
@@ -14614,12 +14614,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
+                "status": "scheduled",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
-                "scanned_date": "12/22"
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라.\" 미사일이 쫓아오다 숨이 막혀 혼자 추락하게 만든 마하 3.2 성층권 괴물의 실화.",
+                "scanned_date": "12/22 05:18"
               },
               {
                 "id": "facebook",
@@ -14672,10 +14672,10 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
                 "scanned_date": "12/22"
               },
               {
@@ -14691,7 +14691,7 @@
                 "scanned_date": "12/11"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14717,10 +14717,10 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
                 "scanned_date": "12/22"
               },
               {
@@ -14736,7 +14736,7 @@
                 "scanned_date": "12/17"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14762,10 +14762,10 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
                 "scanned_date": "12/22"
               },
               {
@@ -14781,7 +14781,7 @@
                 "scanned_date": "12/17"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14807,10 +14807,10 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
                 "scanned_date": "12/22"
               },
               {
@@ -14838,7 +14838,7 @@
                 "scanned_date": "12/17"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14864,10 +14864,10 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
                 "scanned_date": "12/22"
               },
               {
@@ -14883,7 +14883,7 @@
                 "scanned_date": "12/14"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           }
         ],
         "scheduled_sf": [],
@@ -14898,9 +14898,9 @@
             "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐",
+            "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 6
           },
           {
             "id": "tiktok",
@@ -14916,7 +14916,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 6
       },
       {
         "hub_ch_id": "02_kimdaehan",
