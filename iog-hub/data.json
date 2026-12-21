@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 07:21 (파타야)",
+  "updated_at": "2026-12-21 07:22 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13178,9 +13178,9 @@
   ],
   "ct_synced_at": "2026-12-21 09:05:55 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 07:21",
-    "scanned_at": "2026-12-20T04:39:23.000Z",
-    "total_missing": 7,
+    "updated_at": "2026-12-21 07:22",
+    "scanned_at": "2026-12-21T00:22:59.000Z",
+    "total_missing": 6,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13377,8 +13377,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
+                "scanned_title": "한국이 '24,000파운드' 차세대 전투기 엔진 계획을 발표하자 중국이 발칵 뒤집힌 진짜 이유. 기존 미국 F414와 크기는 같은데 초고온 소재와 연소 효율을 극한으로 끌어올려 최대 24,000파운",
+                "scanned_date": "12/21"
               },
               {
                 "id": "tiktok",
@@ -13601,12 +13601,12 @@
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
+                "scanned_title": "한국이 '24,000파운드' 차세대 전투기 엔진 계획을 발표하자 중국이 발칵 뒤집힌 진짜 이유. 기존 미국 F414와 크기는 같은데 초고온 소재와 연소 효율을 극한으로 끌어올려 최대 24,000파운드, 기본 추력 15% 이상 상향. 게다가 이미 세계 5번째로 1,600도 대형 가스터빈을 독자 개발한 기술력에 45년 1만 대 생산 공장까지 깔려 있습니다. 이제는 진짜 만들 것 같아서 무섭기까지 하네요.",
+                "scanned_date": "12/21 07:22"
               },
               {
                 "id": "tiktok",
@@ -13621,7 +13621,7 @@
                 "scanned_date": "12/18"
               }
             ],
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "yt": {
@@ -13765,7 +13765,7 @@
             "scanned_ok": true,
             "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
             "scanned_date": "12/20",
-            "missing_count": 3
+            "missing_count": 2
           },
           {
             "id": "tiktok",
@@ -13781,7 +13781,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 5
+        "missing_count": 4
       },
       {
         "hub_ch_id": "06_beastmode",
