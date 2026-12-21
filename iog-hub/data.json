@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 13:02 (파타야)",
+  "updated_at": "2026-12-21 13:08 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5764,6 +5764,10 @@
               "name": "YouTube Long-Form",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "LF01 · Inside New York's 6 Hidden Underground Megastructures (10:42 · 2K)"
+                },
+                {
                   "label": "★ 업로드 필수 체크리스트 (최상단 확인)",
                   "text": "1) 영상 파일: LF01_NYC_Underground_Megastructures_2K_clean.mp4 (2K 2560×1440 · 24fps 네이티브 · 풀블리드 0px 바 · 하드코딩 자막 0% · -14.69 LUFS)\n2) 영문 CC 자막 필수 업로드: YouTube Studio → 자막 → 영어(미국) → 동봉된 [LF01_EN_CC.srt] (169큐 · 드리프트 0.0초 · 고아 큐 0건) 업로드\n3) 16:9 커스텀 썸네일: 동봉된 [LF01_thumbnail_700FT_BELOW.jpg] 적용\n4) 최종 화면(End Screen): 마지막 10초(10:32~10:42) 우측 노을 하늘 여백에 구독 버튼 + 추천 영상 배치\n5) 동영상 언어: English (United States) | 카테고리: Science & Technology | 예약 시각: 22:00 KST (13:00 UTC / 20:00 ICT)\n6) 트래픽 직결(필수): 발행 즉시 기발행 히트 쇼츠 상위 10편의 YouTube Studio '관련 동영상(Related Video)'을 이 LF01 본편에 연결!"
                 },
@@ -5825,7 +5829,8 @@
           "published_at": "2026-12-21 13:17",
           "yt_video_id": "cD_ok0OKCVw",
           "yt_views": 0,
-          "yt_title": "Inside New York's 6 Hidden Underground Megastructures"
+          "yt_title": "Inside New York's 6 Hidden Underground Megastructures",
+          "yt_reported_at": "2026-12-21 15:08"
         },
         {
           "episode_id": "EP14_NYC_Citicorp_Secret_Weld",
@@ -8916,8 +8921,8 @@
           "draft_name": "EP163_G_포르쉐배기구연기LED오브제_261221",
           "ep_num": 163,
           "track": "shorts",
-          "exported": false,
-          "exported_file": ""
+          "exported": true,
+          "exported_file": "EP163_G_포르쉐배기구연기LED오브제_261221.mp4"
         }
       ]
     },
@@ -13856,7 +13861,7 @@
   ],
   "ct_synced_at": "2026-12-21 14:59:08 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 13:02",
+    "updated_at": "2026-12-21 13:08",
     "scanned_at": "2026-12-21T04:16:40.000Z",
     "total_missing": 0,
     "channels": [
