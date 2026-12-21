@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 04:46 (파타야)",
+  "updated_at": "2026-12-22 04:47 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3633,10 +3633,10 @@
             "date": "2026-12-26",
             "date_label": "2026-12-26(토)",
             "time_pattaya": "17:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "17:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -3742,22 +3742,14 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-24",
-            "date_label": "2026-12-24(목)",
-            "time_pattaya": "17:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
+          "publish_status": "scheduled",
           "schedule_note": "[2026-12-24(목)]",
           "pinned_date": "2026-12-24",
-          "pinned_time_pattaya": "17:00"
+          "pinned_time_pattaya": "17:00",
+          "yt_title": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁",
+          "yt_video_id": "a0yy6Qv6Cl8",
+          "yt_reported_at": "2026-12-22 06:47",
+          "published_at": "2026-12-22 06:47"
         },
         {
           "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
@@ -13860,7 +13852,7 @@
   ],
   "ct_synced_at": "2026-12-22 06:46:09 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 04:46",
+    "updated_at": "2026-12-22 04:47",
     "scanned_at": "2026-12-21T21:45:39.231Z",
     "total_missing": 2,
     "channels": [
