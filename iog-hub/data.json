@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 10:07 (파타야)",
+  "updated_at": "2026-12-21 10:08 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3817,13 +3817,20 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "scheduled",
-          "schedule_note": "[2026-12-21(월)]",
-          "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
-          "yt_video_id": "Mqj2scwLEEg",
-          "yt_reported_at": "2026-12-21 11:38",
-          "published_at": "2026-12-21 19:00",
-          "yt_views": 0
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-22(화)]",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-22",
+            "date_label": "2026-12-22(화)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -3931,22 +3938,12 @@
             "[필수] 설명란 7챕터 타임라인(00:00~08:28) 및 고정댓글 정상 노출 확인."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "schedule_note": "[2026-12-22(화)]",
           "yt_video_id": "Mqj2scwLEEg",
           "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-21 19:00",
+          "yt_views": 0
         },
         {
           "schema_version": "1.0",
@@ -13279,7 +13276,7 @@
   ],
   "ct_synced_at": "2026-12-21 12:07:07 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 10:07",
+    "updated_at": "2026-12-21 10:08",
     "scanned_at": "2026-12-21T02:59:14.974Z",
     "total_missing": 2,
     "channels": [
