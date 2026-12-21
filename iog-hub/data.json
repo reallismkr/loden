@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 07:25 (파타야)",
+  "updated_at": "2026-12-21 07:28 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1771,7 +1771,8 @@
           "draft_name": "LF06_일본핵잠_VLS_장보고3역전",
           "ep_num": 6,
           "track": "longform",
-          "exported": true
+          "exported": true,
+          "exported_file": "LF06_일본핵잠_VLS_장보고3역전.mp4"
         }
       ]
     },
@@ -13183,7 +13184,7 @@
   ],
   "ct_synced_at": "2026-12-21 09:05:55 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 07:25",
+    "updated_at": "2026-12-21 07:28",
     "scanned_at": "2026-12-21T00:23:52.000Z",
     "total_missing": 6,
     "channels": [
