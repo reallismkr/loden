@@ -622,7 +622,30 @@
     .scard-tag.scheduled { color: #4338ca; }
     .scard.fill { background: #eff6ff; border-color: #93c5fd; cursor: pointer; }
     .scard.fill.today { background: #fffbeb; border-color: #f59e0b; }
+    .scard.fill.missing-alert { background: #fef2f2 !important; border: 2px solid #dc2626 !important; }
     .scard.fill.done { opacity: 0.52; background: #f0fdf4; border-color: #86efac; }
+    .scard-tag.missing { color: #fff; background: #dc2626; padding: 1px 5px; border-radius: 5px; font-size: 9.5px; }
+    .scard-act.missing { background: #dc2626; }
+    .scard-act.missing:hover { background: #b91c1c; }
+    .dock-missing-banner {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      background: #fef2f2; border: 1.5px solid #dc2626; border-radius: 10px;
+      padding: 9px 12px; margin-bottom: 10px; color: #991b1b; font-size: 12.5px; font-weight: 800;
+    }
+    .dock-missing-banner button {
+      background: #dc2626; color: #fff; border: none; border-radius: 8px; padding: 6px 11px;
+      font-size: 12px; font-weight: 800; cursor: pointer; white-space: nowrap;
+    }
+    .dock-missing-banner button:hover { background: #b91c1c; }
+    .meta-miss-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      background: #fef2f2; border: 1.5px solid #ef4444; border-radius: 10px;
+      padding: 8px 14px; margin-bottom: 10px; color: #991b1b; font-size: 12.5px; font-weight: 800;
+    }
+    .meta-miss-bar button {
+      background: #dc2626; color: #fff; border: none; border-radius: 7px; padding: 5px 11px;
+      font-size: 11.5px; font-weight: 800; cursor: pointer;
+    }
     .scard.capcut { background: #f5f3ff; border-color: #a78bfa; cursor: pointer; }
     .scard.plan { background: #fff; border-style: dashed; color: var(--muted); }
     .scard.selected { box-shadow: 0 0 0 2.5px #2563eb; border-color: #2563eb !important; }
@@ -3820,6 +3843,50 @@
       }
     }
 
+    function getEpRequiredMissing(ep, chId, todayYmd) {
+      const missing = [];
+      if (!ep) return missing;
+      const pDate = String(ep.pinned_date || ep.schedule_date || '').trim();
+      if (!/^20\d{2}-\d{2}-\d{2}$/.test(pDate)) {
+        missing.push('날짜');
+      } else if (todayYmd && pDate < todayYmd) {
+        missing.push('지난날짜(' + pDate.slice(5) + ')');
+      }
+      const pTime = String(ep.pinned_time_pattaya || ep.schedule_time || '').trim();
+      if (!pTime) missing.push('시간');
+      const tg = ep.thumbnail_guide;
+      const hasTg = !!(tg && ((typeof tg === 'string' && tg.trim()) || (Array.isArray(tg) && tg.length) || (typeof tg === 'object' && Object.keys(tg).length)));
+      const hasImgVid = (ep.videos || []).some(v => /\.(png|jpe?g|webp)$/i.test(String((v && (v.filename || v.name)) || '')));
+      if (chId !== '05_loden' && !hasTg && !hasImgVid) missing.push('썸네일');
+      const yt = ep.youtube || {};
+      const hasYtBody = !!(String(yt.title || '').trim() && String(yt.description || '').trim());
+      const plats = Array.isArray(ep.platforms) ? ep.platforms : [];
+      const hasPlatBody = plats.some(pl => pl && Array.isArray(pl.items) && pl.items.some(it => it && String(it.text || '').trim().length >= 10));
+      if (!hasYtBody && !hasPlatBody) missing.push('본문');
+      // 메타/틱톡 멀티플랫폼 채널의 쇼츠는 메타·틱톡 본문 누락 여부도 철저히 체크
+      const isShort = !isLongformEp(ep);
+      if (isShort && ['01_realism', '02_kimdaehan', '06_beastmode'].includes(chId)) {
+        const hasMeta = plats.some(pl => pl && (pl.id === 'instagram' || pl.id === 'facebook') && (pl.items || []).some(it => String(it.text || '').trim().length >= 5));
+        const hasTt = plats.some(pl => pl && (pl.id === 'tiktok' || pl.id === 'tiktok_clip') && (pl.items || []).some(it => String(it.text || '').trim().length >= 5));
+        if (!hasMeta) missing.push('메타본문');
+        if (!hasTt) missing.push('틱톡본문');
+      } else if (isShort && ['03_danmen_jp', '04_why_engineers', '08_armor_cutaway'].includes(chId)) {
+        const hasTt = plats.some(pl => pl && (pl.id === 'tiktok' || pl.id === 'tiktok_clip') && (pl.items || []).some(it => String(it.text || '').trim().length >= 5));
+        if (!hasTt && !hasYtBody) missing.push('틱톡본문');
+      }
+      return missing;
+    }
+
+    function copyChannelFixPrompt(chName, epId, missingCsv) {
+      const msg = '[' + chName + '] ' + epId + ' 허브 등록에서 [' + missingCsv + '] 항목이 누락/수정 필요로 빨간 경고가 떴어.\n'
+        + '지금 바로 `check_channel_schedule.py`로 YouTube API·내보내기 현황 확인하고, 날짜·시간·썸네일·본문(메타/틱톡 포함) 4가지 빠짐없이 채워서 비서실(Upload Hub)에 다시 반영해줘!';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(msg).then(() => showToast('📋 채널 방 지시문 복사 완료! (' + chName + ')'));
+      } else {
+        prompt('아래 지시문을 복사해 채널 방에 붙여넣으세요:', msg);
+      }
+    }
+
     function buildActionDockHtml(matrix) {
       QUICK_COPY_MAP = {};
       // Auto-select first today-fill or first fill if nothing selected yet
@@ -4073,8 +4140,19 @@
       }
 
       const timeBarHtml = buildDockTimeBar(ch, ep, isLong, selectedSlot.dayYmd, effTime);
+      const todayYmdDock = (matrix && matrix.days && matrix.days[0]) ? matrix.days[0].ymd : '';
+      const dockMissing = (ep.publish_status === 'published' || ep.publish_status === 'scheduled')
+        ? []
+        : getEpRequiredMissing(ep, ch.id, todayYmdDock);
+      const missingBannerHtml = dockMissing.length
+        ? '<div class="dock-missing-banner">'
+          + '<span>🚨 필수 항목 누락: ' + esc(dockMissing.join(' · ')) + ' — ' + esc(ch.name) + ' 방에 가서 API 확인 후 다시 비서실(허브)에 올리라고 지시하세요!</span>'
+          + '<button onclick="copyChannelFixPrompt(\'' + escJs(ch.name) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(dockMissing.join(', ')) + '\')">📋 채널 방 지시문 복사</button>'
+          + '</div>'
+        : '';
 
       return '<div id="actionDock" class="action-dock">'
+        + missingBannerHtml
         + '<div class="dock-head">'
         + '<div class="dock-title-wrap">' + avHtml
         + '<div><div class="dock-ep-title">' + (isLongformEp(ep) ? '<span class="scard-lf">🎬 롱폼</span>' : '') + esc(epShortLabel(ep)) + '</div>'
@@ -4251,6 +4329,14 @@
           + '</div></div>';
       }
 
+      const effMetaMiss = countEffectiveMissing();
+      if (effMetaMiss > 0) {
+        html += '<div class="meta-miss-bar">'
+          + '<span>🚨 메타(인스타·페북) · 틱톡 업로드 누락 ' + effMetaMiss + '건 감지! (API 미제공 플랫폼 — 허브 집중 감시 중)</span>'
+          + '<button onclick="setPage(4)">🔍 누락 ' + effMetaMiss + '건 바로 처리하기</button>'
+          + '</div>';
+      }
+
       // 7-Day Unified Table
       html += '<div class="sched-table-wrap"><table class="sched-table"><thead><tr><th class="sched-ch-cell">채널 / 발행 시각</th>';
       days.forEach(d => {
@@ -4352,15 +4438,19 @@
           } else if (c.type === 'fill') {
             const isDone = !!checks[c.checkKey];
             const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === c.ep.episode_id;
-            const cls = 'scard fill' + (c.day.isToday ? ' today' : '') + (isDone ? ' done' : '') + (isSel ? ' selected' : '');
-            const tagCls = 'scard-tag ' + (c.day.isToday ? 'today' : 'fill');
-            const tagTxt = isDone ? '☑️ 완료' : (c.day.isToday ? '🔥 오늘 채우기' : '🚀 빈칸 채우기');
+            const missArr = isDone ? [] : getEpRequiredMissing(c.ep, r.ch.id, days[0].ymd);
+            const hasMiss = missArr.length > 0;
+            const cls = 'scard fill' + (hasMiss ? ' missing-alert' : (c.day.isToday ? ' today' : '')) + (isDone ? ' done' : '') + (isSel ? ' selected' : '');
+            const tagCls = 'scard-tag ' + (hasMiss ? 'missing' : (c.day.isToday ? 'today' : 'fill'));
+            const tagTxt = isDone ? '☑️ 완료' : (hasMiss ? ('🚨 누락: ' + missArr.slice(0, 2).join('·') + (missArr.length > 2 ? '+' + (missArr.length - 2) : '')) : (c.day.isToday ? '🔥 오늘 채우기' : '🚀 빈칸 채우기'));
+            const actCls = 'scard-act' + (hasMiss ? ' missing' : '');
+            const actTxt = hasMiss ? '🚨 누락 확인 · 요청' : '⚡ 업로드·복붙';
             const lfBadge = (c.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
-            html += '<td><div class="' + cls + '" title="' + esc(epDisplayName(c.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">'
-              + '<div class="scard-top"><span class="' + tagCls + '">' + tagTxt + '</span>'
+            html += '<td><div class="' + cls + '" title="' + esc(hasMiss ? ('누락 항목: ' + missArr.join(', ') + ' — ' + epDisplayName(c.ep)) : epDisplayName(c.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(c.time || r.time) + '\')">'
+              + '<div class="scard-top"><span class="' + tagCls + '">' + esc(tagTxt) + '</span>'
               + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onclick="event.stopPropagation()" onchange="toggleSchedCheck(\'' + esc(c.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
               + '<div class="scard-title">' + lfBadge + esc(epShortLabel(c.ep)) + '</div>'
-              + '<button class="scard-act" onclick="event.stopPropagation(); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(r.time) + '\')">⚡ 업로드·복붙</button>'
+              + '<button class="' + actCls + '" onclick="event.stopPropagation(); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(c.time || r.time) + '\')">' + actTxt + '</button>'
               + '</div></td>';
           } else if (c.type === 'capcut') {
             const dName = c.draft.draft_name;
