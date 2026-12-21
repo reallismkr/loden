@@ -4444,13 +4444,16 @@
             const tagCls = 'scard-tag ' + (hasMiss ? 'missing' : (c.day.isToday ? 'today' : 'fill'));
             const tagTxt = isDone ? '☑️ 완료' : (hasMiss ? ('🚨 누락: ' + missArr.slice(0, 2).join('·') + (missArr.length > 2 ? '+' + (missArr.length - 2) : '')) : (c.day.isToday ? '🔥 오늘 채우기' : '🚀 빈칸 채우기'));
             const actCls = 'scard-act' + (hasMiss ? ' missing' : '');
-            const actTxt = hasMiss ? '🚨 누락 확인 · 요청' : '⚡ 업로드·복붙';
+            const actTxt = hasMiss ? '📋 누락 수정요청 복사' : '⚡ 업로드·복붙';
+            const actClick = hasMiss
+              ? ('event.stopPropagation(); copyChannelFixPrompt(\'' + escJs(r.ch.name) + '\', \'' + escJs(c.ep.episode_id) + '\', \'' + escJs(missArr.join(', ')) + '\'); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(c.time || r.time) + '\')')
+              : ('event.stopPropagation(); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(c.time || r.time) + '\')');
             const lfBadge = (c.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
             html += '<td><div class="' + cls + '" title="' + esc(hasMiss ? ('누락 항목: ' + missArr.join(', ') + ' — ' + epDisplayName(c.ep)) : epDisplayName(c.ep)) + '" onclick="selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(c.time || r.time) + '\')">'
               + '<div class="scard-top"><span class="' + tagCls + '">' + esc(tagTxt) + '</span>'
               + '<input type="checkbox" ' + (isDone ? 'checked' : '') + ' onclick="event.stopPropagation()" onchange="toggleSchedCheck(\'' + esc(c.checkKey) + '\')" style="cursor:pointer;accent-color:#16a34a;margin:0;" /></div>'
               + '<div class="scard-title">' + lfBadge + esc(epShortLabel(c.ep)) + '</div>'
-              + '<button class="' + actCls + '" onclick="event.stopPropagation(); selectEpSlot(\'' + esc(r.ch.id) + '\', \'' + esc(c.ep.episode_id) + '\', \'' + esc(c.day.ymd) + '\', \'' + esc(c.day.label) + '\', \'' + esc(c.time || r.time) + '\')">' + actTxt + '</button>'
+              + '<button class="' + actCls + '" onclick="' + actClick + '">' + actTxt + '</button>'
               + '</div></td>';
           } else if (c.type === 'capcut') {
             const dName = c.draft.draft_name;
