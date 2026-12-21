@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 11:16 (파타야)",
+  "updated_at": "2026-12-21 11:17 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3699,6 +3699,10 @@
               "name": "YouTube Shorts",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "[파생 쇼츠 SF02(L)] 六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線"
+                },
+                {
                   "label": "★필수 체크 (발행 시 관련 동영상 직결)",
                   "text": "YouTube Studio 업로드 시 「관련 동영상(Related Video)」을 반드시 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결하세요!"
                 },
@@ -3760,7 +3764,8 @@
           "published_at": "2026-12-21 12:03",
           "yt_video_id": "JnXXoegzILU",
           "yt_views": 0,
-          "yt_title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線"
+          "yt_title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
+          "yt_reported_at": "2026-12-21 13:17"
         },
         {
           "episode_id": "SF01(L)_Tokyo_Subway_94cm_Underpinning",
@@ -13726,7 +13731,7 @@
   ],
   "ct_synced_at": "2026-12-21 13:13:16 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 11:16",
+    "updated_at": "2026-12-21 11:17",
     "scanned_at": "2026-12-21T04:16:40.000Z",
     "total_missing": 0,
     "channels": [
