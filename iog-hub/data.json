@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 18:10 (파타야)",
+  "updated_at": "2026-12-21 19:27 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7150,7 +7150,7 @@
               "sha256_8": "6dfbbfd1"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP162_G_차량용자이로안쏟아지는컵홀더_261221",
@@ -13866,9 +13866,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-21 20:10:36 KST",
+  "ct_synced_at": "2026-12-21 21:10:50 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 18:10",
+    "updated_at": "2026-12-21 19:27",
     "scanned_at": "2026-12-21T06:45:41.636Z",
     "total_missing": 0,
     "channels": [
