@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 08:38 (파타야)",
+  "updated_at": "2026-12-21 08:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -12744,6 +12744,10 @@
               "name": "YouTube Shorts (9:16)",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "EP02 쇼츠 3 — 콜라+멘토스 같이 먹으면 진짜 배가 터질까? (32초)"
+                },
+                {
                   "label": "유튜브 쇼츠 제목",
                   "text": "콜라랑 멘토스 같이 먹고 입 닫으면 진짜 배가 터질까?"
                 },
@@ -12790,19 +12794,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-21",
-            "date_label": "2026-12-21(월)",
-            "time_pattaya": "오후 4시 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오후 4시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "yt_title": "EP02 쇼츠 3 — 콜라+멘토스 같이 먹으면 진짜 배가 터질까? (32초)",
+          "yt_video_id": "TeDTbbxda0w",
+          "yt_reported_at": "2026-12-21 10:41",
+          "published_at": "2026-12-21 10:41"
         },
         {
           "episode_id": "EP01_SH03_계란폭발",
@@ -13248,9 +13244,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-21 10:38:26 KST",
+  "ct_synced_at": "2026-12-21 10:41:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 08:38",
+    "updated_at": "2026-12-21 08:41",
     "scanned_at": "2026-12-21T00:57:07.224Z",
     "total_missing": 4,
     "channels": [
