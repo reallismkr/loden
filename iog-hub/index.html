@@ -2237,9 +2237,13 @@
         const data = await res.json();
         if (!res.ok || !data.ok) throw new Error((data && data.error) || ('HTTP ' + res.status));
         if (data.opened_folder || data.mode === 'open_folder') {
-          const locLabel = data.filename || data.folder || '썸네일 폴더';
-          btn.innerText = '📂 썸네일 위치 열기 완료!';
-          showToast('📂 썸네일 위치 열기 완료! (' + locLabel + ')');
+          const folderPath = data.folder || '';
+          if (folderPath && !data.copied_folder && navigator.clipboard && navigator.clipboard.writeText) {
+            try { await navigator.clipboard.writeText(folderPath); } catch (_) {}
+          }
+          const locLabel = folderPath || data.filename || '썸네일 폴더';
+          btn.innerText = '📋 경로 복사 + 위치 열기 완료!';
+          showToast('📋 썸네일 경로 복사 + 위치 열기 완료! (' + locLabel + ')');
           setTimeout(() => { btn.disabled = false; btn.innerHTML = origHtml; }, 2600);
           return;
         }
