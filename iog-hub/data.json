@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 10:56 (파타야)",
+  "updated_at": "2026-12-21 10:57 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3497,17 +3497,19 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-24",
-            "date_label": "2026-12-24(목)",
-            "time_pattaya": "오후 5시 (파타야)",
+            "date": "2026-12-26",
+            "date_label": "2026-12-26(토)",
+            "time_pattaya": "17:00",
             "rank": 3,
             "emoji": "📅",
             "signal": "QUEUE",
             "headline": "1일 1쇼츠 빈칸 채우기 #3",
-            "recommended_at": "오후 5시 (파타야)",
+            "recommended_at": "17:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-24(목)]"
+          "schedule_note": "[2026-12-26(토)]",
+          "pinned_date": "2026-12-26",
+          "pinned_time_pattaya": "17:00"
         },
         {
           "episode_id": "SF03(L)_Tokyo_Subway_6m_Flood_Defense",
@@ -3610,17 +3612,19 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-23",
-            "date_label": "2026-12-23(수)",
-            "time_pattaya": "오후 5시 (파타야)",
+            "date": "2026-12-24",
+            "date_label": "2026-12-24(목)",
+            "time_pattaya": "17:00",
             "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
             "headline": "1일 1쇼츠 빈칸 채우기 #2",
-            "recommended_at": "오후 5시 (파타야)",
+            "recommended_at": "17:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-23(수)]"
+          "schedule_note": "[2026-12-24(목)]",
+          "pinned_date": "2026-12-24",
+          "pinned_time_pattaya": "17:00"
         },
         {
           "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
@@ -3829,14 +3833,16 @@
             "mode": "daily_shorts",
             "date": "2026-12-22",
             "date_label": "2026-12-22(화)",
-            "time_pattaya": "오후 5시 (파타야)",
+            "time_pattaya": "17:00",
             "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
             "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오후 5시 (파타야)",
+            "recommended_at": "17:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          },
+          "pinned_date": "2026-12-22",
+          "pinned_time_pattaya": "17:00"
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -13290,7 +13296,7 @@
   ],
   "ct_synced_at": "2026-12-21 12:55:01 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 10:56",
+    "updated_at": "2026-12-21 10:57",
     "scanned_at": "2026-12-21T02:59:14.974Z",
     "total_missing": 2,
     "channels": [
