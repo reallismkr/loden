@@ -4248,9 +4248,10 @@
                   + '</div>';
               } else if (s.type === 'capcut') {
                 const dName = s.draft.draft_name;
+                const isExp = !!s.draft.exported;
                 const shortD = dName.replace(/_?(720p|1080p|4k)$/i, '').replace(/[_]+/g, ' ').trim();
-                html += '<div class="scard capcut" style="padding:4px 6px;" title="캡컷: ' + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
-                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + ' 🎬 ' + esc(shortD) + '</div>'
+                html += '<div class="scard capcut" style="padding:4px 6px;' + (isExp ? 'border-color:#0d9488;background:#f0fdfa;' : '') + '" title="' + (isExp ? '내보내기 완료(미업로드): ' : '캡컷: ') + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
+                  + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + (isExp ? ' 📦 ' : ' 🎬 ') + esc(shortD) + '</div>'
                   + '</div>';
               }
             });
@@ -4303,12 +4304,13 @@
               + '</div></td>';
           } else if (c.type === 'capcut') {
             const dName = c.draft.draft_name;
+            const isExp = !!c.draft.exported;
             const shortD = dName.replace(/_?(720p|1080p|4k)$/i, '').replace(/[_]+/g, ' ').trim();
             const lfBadge = (c.isLong && r.spec.track === 'all') ? '<span class="scard-lf">롱폼</span>' : '';
-            html += '<td><div class="scard capcut" title="캡컷 프로젝트: ' + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
-              + '<div class="scard-top"><span class="scard-tag capcut">🎬 캡컷 대기</span></div>'
+            html += '<td><div class="scard capcut" style="' + (isExp ? 'border-color:#0d9488;background:#f0fdfa;' : '') + '" title="' + (isExp ? '내보내기 완료(허브 미등록): ' : '캡컷 프로젝트: ') + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
+              + '<div class="scard-top"><span class="scard-tag capcut" style="' + (isExp ? 'background:#ccfbf1;color:#0f766e;' : '') + '">' + (isExp ? '📦 내보내기 완료 (미업로드)' : '🎬 캡컷 대기') + '</span></div>'
               + '<div class="scard-title">' + lfBadge + esc(shortD) + '</div>'
-              + (!IS_MOBILE_UA ? '<button class="scard-act capcut" onclick="event.stopPropagation(); openCapcutApp(\'' + escJs(dName) + '\', this)">🎬 캡컷 열기</button>' : '')
+              + (!IS_MOBILE_UA ? '<button class="scard-act capcut" onclick="event.stopPropagation(); openCapcutApp(\'' + escJs(dName) + '\', this)">' + (isExp ? '📂 캡컷 확인' : '🎬 캡컷 열기') + '</button>' : '')
               + '</div></td>';
           } else {
             html += '<td><div class="scard plan"><div style="font-size:11px;font-weight:700;">빈칸</div><div class="scard-sub">제작 예정</div></div></td>';
