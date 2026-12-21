@@ -2484,10 +2484,34 @@
           readyQueue.sort((a, b) => epNumOrder(a) - epNumOrder(b));
         }
 
-        // Real CapCut projects built by staff (not yet exported/uploaded to Hub)
+        // Real CapCut projects built by staff (dedupe against Hub episodes even before sync_hub_status runs)
+        const _normKey = (s) => String(s || '').toLowerCase().replace(/\(\d+\)(?=\.|$)/g, '').replace(/\.[a-z0-9]{2,4}$/i, '').replace(/[^0-9a-z가-힣]+/g, '');
+        const hubEpKeys = new Set();
+        const hubTrackNums = new Set();
+        allEps.forEach(ep => {
+          const eid = String(ep.episode_id || '');
+          const nk = _normKey(eid);
+          if (nk) hubEpKeys.add(nk);
+          (ep.videos || []).forEach(v => {
+            const vk = _normKey(v && (v.filename || v.name));
+            if (vk) hubEpKeys.add(vk);
+          });
+          const tr = isLongformEp(ep) ? 'longform' : 'shorts';
+          const num = epNumOrder(ep);
+          if (num < 9999) hubTrackNums.add(tr + ':' + num);
+        });
         const capcutQueue = (ch.capcut_queue || []).filter(cd => {
-          if (spec.track === 'longform') return cd.track === 'longform';
-          if (spec.track === 'shorts') return cd.track !== 'longform';
+          if (spec.track === 'longform' && cd.track !== 'longform') return false;
+          if (spec.track === 'shorts' && cd.track === 'longform') return false;
+          const cdTr = cd.track === 'longform' ? 'longform' : 'shorts';
+          if (cd.ep_num && hubTrackNums.has(cdTr + ':' + cd.ep_num)) return false;
+          const dn = _normKey(cd.draft_name);
+          const ef = _normKey(cd.exported_file);
+          for (const hk of hubEpKeys) {
+            if ((dn && (dn === hk || dn.includes(hk) || hk.includes(dn))) || (ef && (ef === hk || ef.includes(hk) || hk.includes(ef)))) {
+              return false;
+            }
+          }
           return true;
         });
 
