@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 09:06 (파타야)",
+  "updated_at": "2026-12-21 09:38 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3480,20 +3480,13 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-21",
-            "date_label": "2026-12-21(월)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-21(월)]"
+          "publish_status": "unlisted",
+          "schedule_note": "[2026-12-21(월)]",
+          "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
+          "yt_video_id": "Mqj2scwLEEg",
+          "yt_reported_at": "2026-12-21 11:38",
+          "published_at": "2026-12-21 10:42",
+          "yt_views": 0
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -3601,12 +3594,22 @@
             "[필수] 설명란 7챕터 타임라인(00:00~08:28) 및 고정댓글 정상 노출 확인."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "unlisted",
+          "publish_status": "ready",
           "schedule_note": "[2026-12-21(월)]",
-          "published_at": "2026-12-21 10:42",
           "yt_video_id": "Mqj2scwLEEg",
-          "yt_views": 0,
-          "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造"
+          "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-21",
+            "date_label": "2026-12-21(월)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 1,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -13260,7 +13263,7 @@
   ],
   "ct_synced_at": "2026-12-21 11:06:43 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 09:06",
+    "updated_at": "2026-12-21 09:38",
     "scanned_at": "2026-12-21T00:57:07.224Z",
     "total_missing": 4,
     "channels": [
