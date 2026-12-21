@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 11:15 (파타야)",
+  "updated_at": "2026-12-21 11:16 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13726,8 +13726,8 @@
   ],
   "ct_synced_at": "2026-12-21 13:13:16 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 11:15",
-    "scanned_at": "2026-12-21T04:15:40.000Z",
+    "updated_at": "2026-12-21 11:16",
+    "scanned_at": "2026-12-21T04:16:31.000Z",
     "total_missing": 1,
     "channels": [
       {
@@ -14868,12 +14868,12 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717438965057375509",
-                "status": "ok",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "중국 일본 꺾고 아프리카 4개국 국경 135m 틈새에 곡선 다리 놔버린 한국 건설사 🇰🇷 #카중굴라대교 #대우건설 #한국건설...",
-                "scanned_date": "12/16"
+                "scanned_title": "철판 없이 오직 공학 설계만으로 일본 함대 박살 낸 430년 전 이순신 거북선 3D 해부 ㄷㄷ 🇰🇷 #거북선 #이순신 #임진왜란 #한국기술력 #건축천재김대한",
+                "scanned_date": "12/21 18:00"
               }
             ],
             "missing_count": 0
@@ -15198,12 +15198,12 @@
             "key": "kimdaehan:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717438965057375509",
-            "status": "ok",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "중국 일본 꺾고 아프리카 4개국 국경 135m 틈새에 곡선 다리 놔버린 한국 건설사 🇰🇷 #카중굴라대교 #대우건설 #한국건설...",
-            "scanned_date": "12/16",
+            "scanned_title": "철판 없이 오직 공학 설계만으로 일본 함대 박살 낸 430년 전 이순신 거북선 3D 해부 ㄷㄷ 🇰🇷 #거북선 #이순신 #임진왜란 #한국기술력 #건축천재김대한",
+            "scanned_date": "12/21 18:00",
             "missing_count": 0
           }
         ],
