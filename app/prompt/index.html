@@ -8,7 +8,11 @@
 <link rel="canonical" href="https://tolog.kr/ai/" />
 <script>
 (function () {
-  var target = "https://tolog.kr/ai/" + (window.location.search || "") + (window.location.hash || "");
+  var params = new URLSearchParams(window.location.search || "");
+  var rawNo = params.get("no") || (window.location.hash || "").replace(/^#/, "");
+  var clean = String(rawNo || "").trim().toUpperCase().replace(/^#/, "").replace(/^NO\.?\s*/, "").replace(/^R/, "").trim();
+  if (/^\d+$/.test(clean)) clean = clean.padStart(2, "0");
+  var target = clean ? ("https://tolog.kr/ai/" + encodeURIComponent(clean)) : "https://tolog.kr/ai/";
   window.location.replace(target);
 })();
 </script>
