@@ -747,14 +747,11 @@
 
   function updateUrlParam(key) {
     try {
-      const url = new URL(window.location.href);
-      url.hash = "";
-      if (key) {
-        url.searchParams.set("no", key);
-      } else {
-        url.searchParams.delete("no");
+      if (window.location.protocol === "file:") return;
+      const nextPath = key ? ("/ai/" + encodeURIComponent(key)) : "/ai/";
+      if (window.location.pathname !== nextPath || window.location.search || window.location.hash) {
+        window.history.replaceState({ key: key || null }, "", nextPath);
       }
-      window.history.replaceState({ key: key || null }, "", url.toString());
     } catch (e) {}
   }
 
@@ -914,6 +911,11 @@
 
   function getDeepLinkKey() {
     try {
+      const m = window.location.pathname.match(/^\/ai\/([^/]+)\/?$/i);
+      if (m && m[1] && m[1].toLowerCase() !== "index.html") {
+        const pathKey = normalizeCode(decodeURIComponent(m[1]));
+        if (pathKey) return pathKey;
+      }
       const params = new URLSearchParams(window.location.search);
       const qNo = params.get("no");
       if (qNo) return normalizeCode(qNo);
@@ -929,7 +931,7 @@
     if (!key) return;
     const found = ITEMS.find(function (i) { return i.key === key; });
     if (found) {
-      openDetail(found.key, false);
+      openDetail(found.key, true);
     }
   }
 
@@ -991,8 +993,8 @@
   // Restore saved tint state on buttons
   setTint(document.documentElement.getAttribute("data-tint") || "aurora", false);
 
-  // Load prompts.json (works with or without trailing slash on /ai)
-  const promptsUrl = window.location.pathname.replace(/\/index\.html$/, "").replace(/\/?$/, "/") + "prompts.json";
+  // Load prompts.json (always from /ai/prompts.json so /ai/01 clean routes work seamlessly)
+  const promptsUrl = window.location.protocol === "file:" ? "./prompts.json" : "/ai/prompts.json";
   fetch(promptsUrl, { cache: "no-cache" })
     .then(function (res) {
       if (!res.ok) throw new Error("HTTP " + res.status);
