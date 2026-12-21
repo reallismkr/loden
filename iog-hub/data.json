@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 04:19 (파타야)",
+  "updated_at": "2026-12-22 04:31 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13868,9 +13868,9 @@
   ],
   "ct_synced_at": "2026-12-22 06:19:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 04:19",
-    "scanned_at": "2026-12-21T06:45:41.636Z",
-    "total_missing": 5,
+    "updated_at": "2026-12-22 04:31",
+    "scanned_at": "2026-12-21T21:31:24.000Z",
+    "total_missing": 4,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14552,15 +14552,15 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리...",
-                "scanned_date": "12/19"
+                "scanned_title": "CIA가 유령회사로 소련 티타늄을 몰래 사 와서 소련 정찰기를 만든 역대급 실화 🤯 #SR71 #블랙버드 #CIA #밀리터리 #비스트모드",
+                "scanned_date": "12/22 18:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14923,16 +14923,16 @@
             "key": "beastmode:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@beastmode_kr",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리...",
-            "scanned_date": "12/19",
-            "missing_count": 1
+            "scanned_title": "CIA가 유령회사로 소련 티타늄을 몰래 사 와서 소련 정찰기를 만든 역대급 실화 🤯 #SR71 #블랙버드 #CIA #밀리터리 #비스트모드",
+            "scanned_date": "12/22 18:00",
+            "missing_count": 0
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "02_kimdaehan",
