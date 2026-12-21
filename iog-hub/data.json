@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 08:19 (파타야)",
+  "updated_at": "2026-12-21 08:27 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5654,6 +5654,10 @@
               "name": "YouTube Shorts",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "EP14 · Why This 915-Foot NYC Skyscraper Almost Collapsed in Secret"
+                },
+                {
                   "label": "제목 1안 (추천)",
                   "text": "Why This 915-Foot NYC Skyscraper Almost Collapsed in Secret"
                 },
@@ -5685,7 +5689,8 @@
             "recommended_at": "오전 6시 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-22(화)]"
+          "schedule_note": "[2026-12-22(화)]",
+          "yt_title": "EP14 · Why This 915-Foot NYC Skyscraper Almost Collapsed in Secret"
         },
         {
           "episode_id": "EP13_Trans_Alaska_Pipeline",
@@ -13173,7 +13178,7 @@
   ],
   "ct_synced_at": "2026-12-21 10:06:19 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 08:19",
+    "updated_at": "2026-12-21 08:27",
     "scanned_at": "2026-12-21T00:57:07.224Z",
     "total_missing": 5,
     "channels": [
