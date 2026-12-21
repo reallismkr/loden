@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 07:23 (파타야)",
+  "updated_at": "2026-12-21 07:25 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -164,6 +164,10 @@
               "name": "YouTube Shorts",
               "items": [
                 {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "SF17 (1M · 역주행 연금) — 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ"
+                },
+                {
                   "label": "제목 1안 (확정 · 35자 모바일 무잘림)",
                   "note": "최종 0초 배너(🇨🇳 30년 걸릴텐데? / 🇰🇷 개발함..더 좋게ㅋ) 100% 싱크",
                   "text": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ"
@@ -229,7 +233,8 @@
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
             "recommended_at": "오후 6시 (파타야)",
             "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          },
+          "yt_title": "SF17 (1M · 역주행 연금) — 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
@@ -13178,7 +13183,7 @@
   ],
   "ct_synced_at": "2026-12-21 09:05:55 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 07:23",
+    "updated_at": "2026-12-21 07:25",
     "scanned_at": "2026-12-21T00:23:52.000Z",
     "total_missing": 6,
     "channels": [
