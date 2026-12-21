@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 06:20 (파타야)",
+  "updated_at": "2026-12-22 06:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1860,22 +1860,22 @@
             }
           ],
           "updated_at": "2026-12-21",
-          "pinned_date": "2026-12-22",
+          "pinned_date": "2026-12-23",
           "pinned_time_pattaya": "10:00",
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
+            "date": "2026-12-23",
+            "date_label": "2026-12-23(수)",
             "time_pattaya": "10:00",
             "rank": 2,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "10:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2026-12-22(화)]"
+          "schedule_note": "[2026-12-23(수)]"
         },
         {
           "episode_id": "SF01(L)_두부공정_13층아파트전도_261221",
@@ -1996,19 +1996,19 @@
             }
           ],
           "updated_at": "2026-12-21",
-          "pinned_date": "2026-12-21",
-          "pinned_time_pattaya": "12:00",
+          "pinned_date": "2026-12-22",
+          "pinned_time_pattaya": "10:00",
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
             "date": "2026-12-22",
             "date_label": "2026-12-22(화)",
-            "time_pattaya": "12:00",
+            "time_pattaya": "10:00",
             "rank": 1,
             "emoji": "🔥",
             "signal": "GO",
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "12:00",
+            "recommended_at": "10:00",
             "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
           },
           "schedule_note": "[2026-12-22(화)]"
@@ -13855,7 +13855,7 @@
   ],
   "ct_synced_at": "2026-12-22 08:20:25 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 06:20",
+    "updated_at": "2026-12-22 06:42",
     "scanned_at": "2026-12-21T22:44:54.000Z",
     "total_missing": 7,
     "channels": [
