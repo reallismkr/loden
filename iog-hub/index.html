@@ -1195,8 +1195,12 @@
         }
         if (tgHtml) {
           const v0Name = ((ep.videos && ep.videos[0]) ? (ep.videos[0].filename || ep.videos[0].name || '') : '').trim();
+          const isLongThumb = /^LF\d+/i.test(ep.episode_id || '')
+            || /long|롱폼/i.test(String(ep.format || ''))
+            || ((ch.id === '09_body3d' || ch.id === '10_bricklab') && !/(?:^|_)SH\d+|쇼츠|shorts/i.test(ep.episode_id || ''));
+          const thumbBtnLabel = isLongThumb ? '📂 썸네일 위치 열기' : '📸 1·2·3순위 썸네일 사진 받기';
           const thumbBtnHtml = !/iPhone|iPad|Android/i.test(navigator.userAgent || '')
-            ? '<div><button class="btn-thumb-dl" onclick="extractThumbTop1(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(v0Name) + '\')">📸 1·2·3순위 썸네일 사진 받기</button></div><div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;"></div>'
+            ? '<div><button class="btn-thumb-dl" onclick="extractThumbTop1(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(v0Name) + '\')">' + thumbBtnLabel + '</button></div><div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;"></div>'
             : '';
           html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임:<br>' + tgHtml + thumbBtnHtml + '</div>';
         }
@@ -2209,6 +2213,13 @@
         });
         const data = await res.json();
         if (!res.ok || !data.ok) throw new Error((data && data.error) || ('HTTP ' + res.status));
+        if (data.opened_folder || data.mode === 'open_folder') {
+          const locLabel = data.filename || data.folder || '썸네일 폴더';
+          btn.innerText = '📂 썸네일 위치 열기 완료!';
+          showToast('📂 썸네일 위치 열기 완료! (' + locLabel + ')');
+          setTimeout(() => { btn.disabled = false; btn.innerHTML = origHtml; }, 2600);
+          return;
+        }
         const thumbs = data.thumbs || [];
         const grid = document.getElementById('thumbPreviewGrid');
         if (grid && thumbs.length) {
@@ -3922,6 +3933,9 @@
       }
       if (!isMobile && !isLong && (ep.thumbnail_guide || ch.id === '06_beastmode')) {
         actHtml += '<button class="btn-thumb-dl" style="margin-top:0" onclick="extractThumbTop1(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(primaryVideoName) + '\')">📸 1·2·3순위 썸네일 받기</button>';
+      }
+      if (!isMobile && isLong) {
+        actHtml += '<button class="btn-thumb-dl" style="margin-top:0" onclick="extractThumbTop1(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(primaryVideoName) + '\')">📂 썸네일 위치 열기</button>';
       }
       if (!isMobile) {
         actHtml += '<button class="btn-dl" style="padding:8px 11px;font-size:12.5px;" onclick="openCapcutApp(\'\', this)">🎬 캡컷 열기</button>';
