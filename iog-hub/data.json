@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 05:44 (파타야)",
+  "updated_at": "2026-12-22 05:49 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -8945,7 +8945,7 @@
           "episode_id": "LF03_B2_스텔스_261219",
           "episode_title": "LF03 — 꼬리 없는 2조 8천억짜리 박쥐? 레이더에 유리구슬로 찍히는 B-2 스피릿 스텔스 폭격기 내부 완전 해부 (9분 30초 2K 롱폼)",
           "updated_at": "2026-12-20",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "platforms": [
             {
               "id": "youtube",
@@ -9049,22 +9049,14 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1aLFcWchaQYIx9OKC3SwxF582RV09AIjM&export=download&confirm=t"
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-23",
-            "date_label": "2026-12-23(수)",
-            "time_pattaya": "18:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "18:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
           "schedule_note": "[2026-12-23(수)]",
           "pinned_date": "2026-12-23",
           "pinned_time_pattaya": "18:30",
-          "thumbnail_guide": "에디토리얼 1920x1080 A/B 3종 업로드 완료 (ED01_B2스피릿 / ED02_보이지않는다 / ED03_2조8천억)"
+          "thumbnail_guide": "에디토리얼 1920x1080 A/B 3종 업로드 완료 (ED01_B2스피릿 / ED02_보이지않는다 / ED03_2조8천억)",
+          "yt_title": "날개 폭 52m가 레이더엔 유리구슬 1개? 꼬리 없는 2조 8천억 괴물 B-2 스텔스 폭격기 내부 완전 해부",
+          "yt_video_id": "6hdxmwAjn0M",
+          "yt_reported_at": "2026-12-22 07:49",
+          "published_at": "2026-12-22 07:49"
         },
         {
           "episode_id": "SF09(L)_B2_꼬리없이나는이유_261220",
@@ -9151,10 +9143,10 @@
             "date": "2026-12-26",
             "date_label": "2026-12-26(토)",
             "time_pattaya": "18:30",
-            "rank": 4,
+            "rank": 3,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -9248,10 +9240,10 @@
             "date": "2026-12-25",
             "date_label": "2026-12-25(금)",
             "time_pattaya": "18:30",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -9345,10 +9337,10 @@
             "date": "2026-12-24",
             "date_label": "2026-12-24(목)",
             "time_pattaya": "18:30",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -13855,7 +13847,7 @@
   ],
   "ct_synced_at": "2026-12-22 07:20:02 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 05:44",
+    "updated_at": "2026-12-22 05:49",
     "scanned_at": "2026-12-21T22:44:54.000Z",
     "total_missing": 7,
     "channels": [
