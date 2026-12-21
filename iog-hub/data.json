@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 08:32 (파타야)",
+  "updated_at": "2026-12-21 08:36 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10450,10 +10450,10 @@
             "date": "2026-12-27",
             "date_label": "2026-12-27(일)",
             "time_pattaya": "오전 6시 30분 (파타야)",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "오전 6시 30분 (파타야)",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -10471,6 +10471,10 @@
               "id": "youtube",
               "name": "YouTube Shorts",
               "items": [
+                {
+                  "label": "실제 유튜브 등록 제목",
+                  "text": "SF04(L) — Why America's 172-FT B-2 Bomber Flies Without a Tail (55s)"
+                },
                 {
                   "label": "★ 업로드 필수 체크 (최상단 확인)",
                   "text": "1) 관련 동영상(Related Video): LF02 Inside the B-2 Spirit 본편 직결 필수!\n2) 예약 시간: 파타야 06:00~07:00 ICT 단일 고정 (20:00 ICT 금지)\n3) 동영상 언어: English (United States) | 카테고리: Science & Technology\n4) 유튜브 CC 자막: 동봉된 Netflix 스타일 영문 _EN_CC.srt 업로드\n5) 커스텀 썸네일: 동봉된 [D] 에디토리얼 9:16 _thumb.png 적용"
@@ -10524,7 +10528,7 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "track": "shorts",
           "is_short": true,
           "videos": [
@@ -10550,20 +10554,12 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=19OVXi1kPLmQc6hf673-BLiIpgWLUFrLr&export=download&confirm=t"
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-24",
-            "date_label": "2026-12-24(목)",
-            "time_pattaya": "오전 6시 30분 (파타야)",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "오전 6시 30분 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
           "pinned_date": "2026-12-24",
-          "pinned_time_pattaya": "오전 6시 30분 (파타야)"
+          "pinned_time_pattaya": "오전 6시 30분 (파타야)",
+          "yt_title": "SF04(L) — Why America's 172-FT B-2 Bomber Flies Without a Tail (55s)",
+          "yt_video_id": "qAadLbt47Vw",
+          "yt_reported_at": "2026-12-21 10:36",
+          "published_at": "2026-12-21 10:36"
         },
         {
           "episode_id": "SF03(L)_B2_Hidden_S_Ducts_261220",
@@ -13258,7 +13254,7 @@
   ],
   "ct_synced_at": "2026-12-21 10:32:35 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 08:32",
+    "updated_at": "2026-12-21 08:36",
     "scanned_at": "2026-12-21T00:57:07.224Z",
     "total_missing": 4,
     "channels": [
