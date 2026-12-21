@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-21 10:59 (파타야)",
+  "updated_at": "2026-12-21 11:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -88,22 +88,14 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-21",
-            "date_label": "2026-12-21(월)",
-            "time_pattaya": "19:30",
-            "rank": 2,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "19:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
+          "publish_status": "scheduled",
           "pinned_date": "2026-12-21",
           "pinned_time_pattaya": "19:30",
-          "thumbnail_guide": "日 550조 핵잠 만든다! 큰소리치더니 / 韓 괴물잠수함 15년 앞선 실물 충격 / 외신 이미 한국 승 경악한 진짜 이유 (0822.psd 최종본)"
+          "thumbnail_guide": "日 550조 핵잠 만든다! 큰소리치더니 / 韓 괴물잠수함 15년 앞선 실물 충격 / 외신 이미 한국 승 경악한 진짜 이유 (0822.psd 최종본)",
+          "yt_title": "일본이 550조 쏟아부어 핵잠·수직발사 선언하자, 외신이 \"한국 장보고-III에 15년 늦었다\" 경악한 진짜 이유",
+          "yt_video_id": "kmAHRILsrA8",
+          "yt_reported_at": "2026-12-21 13:05",
+          "published_at": "2026-12-21 13:05"
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -13350,7 +13342,7 @@
   ],
   "ct_synced_at": "2026-12-21 12:55:01 KST",
   "platform_missing": {
-    "updated_at": "2026-12-21 10:59",
+    "updated_at": "2026-12-21 11:05",
     "scanned_at": "2026-12-21T02:59:14.974Z",
     "total_missing": 2,
     "channels": [
