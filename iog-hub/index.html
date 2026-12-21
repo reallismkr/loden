@@ -987,24 +987,29 @@
           statusEl.innerText = '유튜브·멀티플랫폼 동시 스캔 중...';
           try {
             const ctrl = new AbortController();
-            const timer = setTimeout(() => ctrl.abort(), 35000);
-            const [ytRes, platRes] = await Promise.allSettled([
-              fetch('http://127.0.0.1:8790/api/sync-hub', {
+            const timer = setTimeout(() => ctrl.abort(), 60000);
+            // Run YouTube sync first, then multi-platform scan sequentially to prevent data.json race!
+            let ytJson = null;
+            try {
+              const r1 = await fetch('http://127.0.0.1:8790/api/sync-hub', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: '{}',
                 signal: ctrl.signal
-              }).then(r => r.ok ? r.json() : null),
-              fetch('http://127.0.0.1:8899/api/scan-platforms', {
+              });
+              if (r1.ok) ytJson = await r1.json();
+            } catch (_) {}
+            let platJson = null;
+            try {
+              const r2 = await fetch('http://127.0.0.1:8899/api/scan-platforms', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: '{}',
                 signal: ctrl.signal
-              }).then(r => r.ok ? r.json() : null)
-            ]);
+              });
+              if (r2.ok) platJson = await r2.json();
+            } catch (_) {}
             clearTimeout(timer);
-            const ytJson = ytRes.status === 'fulfilled' ? ytRes.value : null;
-            const platJson = platRes.status === 'fulfilled' ? platRes.value : null;
             if (ytJson && ytJson.ok && ytJson.hub) {
               liveHub = ytJson.hub;
             }
@@ -1013,10 +1018,12 @@
               else if (HUB) HUB.platform_missing = platJson.platform_missing;
             }
             if (liveHub) {
-              showToast('유튜브 + 멀티플랫폼 동시 스캔 완료 ✓');
+              showToast('유튜브 API + 멀티플랫폼 실시간 동기화 완료 ✓');
+            } else {
+              showToast('⚠️ 실시간 YT 수집 응답 지연 — 최신 저장본으로 표시합니다');
             }
           } catch (e) {
-            // PC 외부(아이폰 등)에서는 조용히 정적 data.json 새로고침으로 폴백
+            // PC 외부(아이폰 등)에서는 정적 data.json 새로고침으로 폴백
           }
         }
         if (liveHub) {
@@ -1027,7 +1034,8 @@
           if (!res.ok) throw new Error('HTTP ' + res.status);
           HUB = await res.json();
         }
-        statusEl.innerText = '업데이트 · ' + String(HUB.updated_at || '').replace(/\s*KST\s*$/i, ' (파타야)');
+        const ctTxt = HUB.ct_synced_at ? (' · YT수집 ' + String(HUB.ct_synced_at).slice(5, 16)) : '';
+        statusEl.innerText = '업데이트 · ' + String(HUB.updated_at || '').replace(/\s*KST\s*$/i, ' (파타야)') + ctTxt;
 
         const params = new URLSearchParams(window.location.search);
         const qCh = params.get('ch');
@@ -2441,7 +2449,7 @@
             if (!byDate[ymd]) byDate[ymd] = [];
             byDate[ymd].push({ kind: 'ep', status: st, ep: e, isLong: isLongformEp(e), timeStr: kstHmToPattayaKr(String(e.published_at || '').slice(11, 16)) });
             if (e.yt_video_id) seenVidIds.add(e.yt_video_id);
-          } else if (st === 'ready' || st === 'unlisted') {
+          } else if (st === 'ready') {
             readyQueue.push(e);
           }
         });
