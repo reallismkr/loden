@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 04:45 (파타야)",
+  "updated_at": "2026-12-22 04:46 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3633,10 +3633,10 @@
             "date": "2026-12-26",
             "date_label": "2026-12-26(토)",
             "time_pattaya": "17:00",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "17:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -3748,10 +3748,10 @@
             "date": "2026-12-24",
             "date_label": "2026-12-24(목)",
             "time_pattaya": "17:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "17:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -3965,22 +3965,14 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "schedule_note": "[2026-12-22(화)]",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
-            "time_pattaya": "17:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "17:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
           "pinned_date": "2026-12-22",
-          "pinned_time_pattaya": "17:00"
+          "pinned_time_pattaya": "17:00",
+          "yt_title": "東京地下鉄、隙間94cmの真下を運休ゼロで掘った衝撃工法",
+          "yt_video_id": "Ai0zv-8yk68",
+          "yt_reported_at": "2026-12-22 06:46",
+          "published_at": "2026-12-22 06:46"
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -13868,7 +13860,7 @@
   ],
   "ct_synced_at": "2026-12-22 06:45:15 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 04:45",
+    "updated_at": "2026-12-22 04:46",
     "scanned_at": "2026-12-21T21:45:39.231Z",
     "total_missing": 2,
     "channels": [
