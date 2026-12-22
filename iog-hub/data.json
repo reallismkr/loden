@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 15:24 (파타야)",
+  "updated_at": "2026-12-22 15:48 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1734,8 +1734,8 @@
           "draft_name": "SF19_국산_장거리레이더",
           "ep_num": 19,
           "track": "shorts",
-          "exported": false,
-          "exported_file": ""
+          "exported": true,
+          "exported_file": "SF19_국산_장거리레이더.mp4"
         }
       ]
     },
@@ -13926,7 +13926,7 @@
   ],
   "ct_synced_at": "2026-12-22 17:24:05 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 15:24",
+    "updated_at": "2026-12-22 15:48",
     "scanned_at": "2026-12-22T02:00:49.000Z",
     "total_missing": 0,
     "channels": [
