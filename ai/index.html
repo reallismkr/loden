@@ -17,7 +17,10 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://tolog.kr/ai/og_01.jpg" />
 <link rel="icon" type="image/svg+xml" href="/app/logo.svg" />
-<link rel="apple-touch-icon" href="/app/logo.svg" />
+<link rel="apple-touch-icon" sizes="180x180" href="/ai/icon-180.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="AI 프롬프트" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <link rel="manifest" href="/ai/manifest.webmanifest" />
 <link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -516,6 +519,25 @@
     border-color: rgba(52,211,153,0.45);
     background: rgba(16,185,129,0.12);
   }
+  .view-detail .pwa-shortcut-btn { margin-top: 10px; }
+  @keyframes pwaAuroraPulse {
+    0% {
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 8px 20px rgba(0,0,0,0.22), 0 0 0 0 rgba(56,189,248,0.0);
+      border-color: rgba(255,255,255,0.15);
+    }
+    40% {
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.24), 0 10px 28px rgba(49,130,246,0.34), 0 0 0 5px rgba(56,189,248,0.22);
+      border-color: rgba(125,211,252,0.75);
+      background: rgba(56,189,248,0.15);
+    }
+    100% {
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 8px 20px rgba(0,0,0,0.22), 0 0 0 0 rgba(124,58,237,0.0);
+      border-color: rgba(255,255,255,0.15);
+    }
+  }
+  .pwa-shortcut-btn.pulse-glow {
+    animation: pwaAuroraPulse 1.5s cubic-bezier(0.22, 1, 0.36, 1) 1;
+  }
   .pwa-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .pwa-title { font-size: 13px; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
   .pwa-sub { font-size: 11.5px; font-weight: 500; color: #cbd5e1; line-height: 1.38; }
@@ -586,6 +608,14 @@
     padding: 1px 6px; border-radius: 6px;
   }
   .hl-tag { color: #c4b5fd; font-weight: 800; }
+  .ex-red {
+    color: #ff6b6b;
+    background: rgba(255, 82, 82, 0.14);
+    border: 1px solid rgba(255, 107, 107, 0.30);
+    border-radius: 5px;
+    padding: 1px 5px;
+    font-weight: 600;
+  }
 
   .detail-actions { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
   .toss-cta {
@@ -910,14 +940,38 @@
     }).join("");
   }
 
-  function formatPromptHTML(text) {
-    const esc = String(text)
+  function formatPromptHTML(text, highlights) {
+    let esc = String(text)
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
-    return esc
+
+    const tokens = [];
+    if (Array.isArray(highlights) && highlights.length) {
+      const sorted = highlights
+        .map(function (h) { return String(h || "").trim(); })
+        .filter(Boolean)
+        .sort(function (a, b) { return b.length - a.length; });
+      sorted.forEach(function (raw) {
+        const escNeedle = raw
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+        if (!escNeedle || esc.indexOf(escNeedle) === -1) return;
+        const placeholder = "@@EXRED_" + tokens.length + "@@";
+        tokens.push({ placeholder: placeholder, html: '<mark class="ex-red">' + escNeedle + "</mark>" });
+        esc = esc.split(escNeedle).join(placeholder);
+      });
+    }
+
+    esc = esc
       .replace(/(&lt;\/?[a-zA-Z0-9_]+&gt;)/g, '<span class="hl-tag">$1</span>')
       .replace(/(\[[^\]\n]+\])/g, '<span class="hl-var">$1</span>');
+
+    tokens.forEach(function (t) {
+      esc = esc.split(t.placeholder).join(t.html);
+    });
+    return esc;
   }
 
   function clearTimers() {
@@ -993,7 +1047,7 @@
 
     const pre = document.getElementById("d-prompt");
     pre.classList.toggle("is-cmd-mode", hasCommands);
-    pre.innerHTML = hasCommands ? renderCommandsHTML(st.commands) : formatPromptHTML(st.prompt);
+    pre.innerHTML = hasCommands ? renderCommandsHTML(st.commands) : formatPromptHTML(st.prompt, st.highlights);
     pre.scrollTop = 0;
 
     const btn = document.getElementById("copyStepBtn");
@@ -1128,6 +1182,15 @@
     btn.textContent = hasNext
       ? "✓ STEP " + (currentStepIdx + 1) + " 복사 완료! 다음 단계로 이동합니다…"
       : "✓ STEP " + (currentStepIdx + 1) + " 복사 완료! AI에 바로 붙여넣으세요";
+
+    if (!hasNext) {
+      const pwaBtn = document.querySelector("#view-detail .pwa-shortcut-btn");
+      if (pwaBtn && pwaBtn.style.display !== "none" && !pwaBtn.classList.contains("installed")) {
+        pwaBtn.classList.remove("pulse-glow");
+        void pwaBtn.offsetWidth;
+        pwaBtn.classList.add("pulse-glow");
+      }
+    }
 
     const expectedKey = item.key;
     const expectedStep = currentStepIdx;
