@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>คู่มือเริ่มต้น Shopee Creator ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0 0 90px 0;
+      background: #FFF8F5;
+      color: #2B2428;
+      font-family: 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, 'Sarabun', sans-serif;
+      font-size: 15.5px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .font-head {
+      font-family: 'Prompt', 'Noto Sans Thai', sans-serif;
+      margin: 0;
+    }
+
+    /* Container */
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 16px 15px 24px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #FF5E4D 0%, #FF7B89 60%, #FFA3B5 100%);
+      color: #FFFFFF;
+      border-radius: 24px;
+      padding: 24px 20px 22px;
+      box-shadow: 0 12px 28px rgba(255, 94, 77, 0.22);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 50%;
+      top: -40px;
+      right: -35px;
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(6px);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: 24px;
+      line-height: 1.32;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 14.5px;
+      opacity: 0.96;
+      line-height: 1.6;
+    }
+
+    /* Sticky Audio Bar */
+    .audio-bar {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border: 1.5px solid #FFE0D9;
+      border-radius: 20px;
+      padding: 12px 14px;
+      box-shadow: 0 8px 24px rgba(43, 36, 40, 0.08);
+      margin-bottom: 16px;
+    }
+    .audio-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .play-all-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #EE4D2D, #FF6B81);
+      color: #FFF;
+      border: none;
+      border-radius: 14px;
+      padding: 11px 14px;
+      font-family: 'Prompt', 'Noto Sans Thai', sans-serif;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(238, 77, 45, 0.28);
+      transition: transform 0.12s ease;
+    }
+    .play-all-btn:active { transform: scale(0.97); }
+    .play-all-btn.playing {
+      background: linear-gradient(135deg, #2B2428, #4A3E45);
+      box-shadow: 0 4px 14px rgba(43, 36, 40, 0.25);
+    }
+    .speed-btn {
+      background: #FFF1EE;
+      color: #EE4D2D;
+      border: 1px solid #FFD5CC;
+      border-radius: 12px;
+      padding: 10px 11px;
+      font-family: 'Prompt', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      min-width: 52px;
+    }
+    .audio-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: #7A6B72;
+    }
+    .audio-progress {
+      width: 100%;
+      height: 5px;
+      background: #F4E6E2;
+      border-radius: 999px;
+      margin-top: 6px;
+      overflow: hidden;
+    }
+    .audio-progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #EE4D2D, #FF7B89);
+      border-radius: 999px;
+      transition: width 0.2s linear;
+    }
+
+    /* Quick Nav Chips */
+    .chips {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding: 2px 2px 10px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: 0 0 auto;
+      text-decoration: none;
+      background: #FFFFFF;
+      color: #5C4E54;
+      border: 1px solid #F0DFDA;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .chip:active { background: #FFF1EE; color: #EE4D2D; }
+
+    /* Section Card */
+    .card {
+      background: #FFFFFF;
+      border: 1.5px solid #F4E6E1;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 16px rgba(43, 36, 40, 0.035);
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .card.speaking {
+      border-color: #FF6B81;
+      box-shadow: 0 8px 26px rgba(255, 107, 129, 0.2);
+    }
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .step-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #EE4D2D;
+      background: #FFF0EC;
+      padding: 3px 9px;
+      border-radius: 8px;
+      margin-bottom: 5px;
+    }
+    .card-title {
+      font-size: 18.5px;
+      font-weight: 700;
+      color: #2B2428;
+      line-height: 1.35;
+    }
+    .listen-btn {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #FFF3F0;
+      color: #EE4D2D;
+      border: 1px solid #FFD6CC;
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-family: 'Prompt', 'Noto Sans Thai', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .listen-btn.active {
+      background: #EE4D2D;
+      color: #FFFFFF;
+      border-color: #EE4D2D;
+    }
+
+    /* Highlights */
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .mini-box {
+      background: #FFF8F6;
+      border: 1px solid #F7E3DD;
+      border-radius: 15px;
+      padding: 12px;
+    }
+    .mini-box .emoji { font-size: 20px; display: block; margin-bottom: 4px; }
+    .mini-box strong { display: block; font-size: 14px; color: #2B2428; margin-bottom: 2px; }
+    .mini-box span { font-size: 12.5px; color: #6E5F66; line-height: 1.45; display: block; }
+
+    /* Budget Bars */
+    .budget-item { margin-bottom: 13px; }
+    .budget-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+      font-size: 14px;
+    }
+    .budget-row strong { color: #2B2428; }
+    .budget-row .amt { font-family: 'Prompt', sans-serif; font-weight: 700; color: #EE4D2D; }
+    .bar-bg {
+      width: 100%;
+      height: 10px;
+      background: #F5EAE7;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 5px;
+    }
+    .bar-fill { height: 100%; border-radius: 999px; }
+    .budget-desc { font-size: 13px; color: #6B5C63; margin: 0; }
+
+    /* Tip Callout */
+    .tip-box {
+      background: #FFF5E6;
+      border-left: 4px solid #FF9F43;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: #5C4326;
+      margin-top: 12px;
+    }
+    .tip-box strong { color: #C76A00; }
+
+    /* Checklist */
+    .progress-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #FFF5F2;
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #EE4D2D;
+      margin-bottom: 12px;
+    }
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      background: #FCFAF9;
+      border: 1.5px solid #F1E5E1;
+      border-radius: 14px;
+      padding: 11px 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .check-item.done {
+      background: #F2FBF6;
+      border-color: #B8E6CC;
+    }
+    .check-item.done .check-text {
+      text-decoration: line-through;
+      color: #7D9687;
+    }
+    .check-box {
+      flex: 0 0 22px;
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 2px solid #D9C4BE;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+      font-size: 13px;
+      color: #FFF;
+      background: #FFF;
+    }
+    .check-item.done .check-box {
+      background: #27AE60;
+      border-color: #27AE60;
+    }
+    .check-text { font-size: 14px; line-height: 1.55; }
+    .check-text b { color: #2B2428; }
+    .menu-code {
+      display: inline-block;
+      background: #FFEBE6;
+      color: #D93B1D;
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* 3-Shot Formula */
+    .shot-list { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+    .shot {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      background: #FFF9F8;
+      border: 1px solid #F5E2DC;
+      border-radius: 15px;
+      padding: 12px;
+    }
+    .shot-num {
+      flex: 0 0 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #FF6B81, #FF8E72);
+      color: #FFF;
+      font-family: 'Prompt', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.1;
+    }
+    .shot-body strong { display: block; font-size: 14.5px; color: #2B2428; }
+    .shot-body span { font-size: 13px; color: #6B5C63; }
+
+    /* Income Roadmap */
+    .income-list { display: flex; flex-direction: column; gap: 9px; margin-top: 12px; }
+    .income-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #FFF9F8;
+      border: 1px solid #F4E3DE;
+      border-radius: 14px;
+      padding: 11px 13px;
+      gap: 10px;
+    }
+    .income-left strong { display: block; font-size: 14px; color: #2B2428; }
+    .income-left span { font-size: 12.5px; color: #75656C; }
+    .income-amt {
+      flex: 0 0 auto;
+      font-family: 'Prompt', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: #EE4D2D;
+      background: #FFF0EC;
+      padding: 5px 10px;
+      border-radius: 10px;
+    }
+
+    /* FAQ Accordion */
+    .faq-list { display: flex; flex-direction: column; gap: 9px; }
+    .faq-item {
+      border: 1px solid #F2E3DF;
+      border-radius: 15px;
+      overflow: hidden;
+      background: #FFFCFB;
+    }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 13px 14px;
+      font-family: 'Noto Sans Thai', sans-serif;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #2B2428;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .faq-arrow {
+      font-size: 12px;
+      color: #EE4D2D;
+      transition: transform 0.2s;
+    }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+    .faq-a {
+      display: none;
+      padding: 0 14px 13px;
+      font-size: 13.8px;
+      color: #5E5056;
+      border-top: 1px dashed #F3E5E0;
+      padding-top: 10px;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* Footer Cheer */
+    .cheer {
+      text-align: center;
+      background: linear-gradient(135deg, #FFF0EC, #FFE8F0);
+      border: 1.5px solid #FFD6DE;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-top: 16px;
+    }
+    .cheer h3 { font-size: 17px; color: #D93B1D; margin-bottom: 6px; }
+    .cheer p { margin: 0; font-size: 14px; color: #634E55; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-badge">✨ คู่มือฉบับย่อสำหรับมือใหม่</div>
+      <h1>เริ่มต้นเป็นครีเอเตอร์<br/>Shopee Affiliate 💕</h1>
+      <p>อ่านไม่เก่งไม่เป็นไร กดปุ่ม <b>"ฟังทั้งหมด"</b> ด้านล่างได้เลย สรุปทุกอย่างแบบเข้าใจง่ายใน 3 นาทีค่ะ</p>
+    </div>
+
+    <!-- STICKY AUDIO PLAYER -->
+    <div class="audio-bar">
+      <div class="audio-top">
+        <button id="playAllBtn" class="play-all-btn" onclick="togglePlayAll()">
+          <span id="playAllIcon">▶️</span>
+          <span id="playAllLabel">กดฟังทั้งหมด (3 นาที)</span>
+        </button>
+        <button id="speedBtn" class="speed-btn" onclick="cycleSpeed()">1.0x</button>
+      </div>
+      <div class="audio-meta">
+        <span id="nowPlaying">🎧 พร้อมเล่นเสียงพากย์ภาษาไทย</span>
+        <span id="chapterCount">0 / 6</span>
+      </div>
+      <div class="audio-progress">
+        <div id="progressFill" class="audio-progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- QUICK JUMP CHIPS -->
+    <div class="chips">
+      <a class="chip" href="#sec-01">1. เริ่มได้เลย</a>
+      <a class="chip" href="#sec-02">2. งบ 10,000฿</a>
+      <a class="chip" href="#sec-03">3. สมัคร 20 นาที</a>
+      <a class="chip" href="#sec-04">4. ทริคถ่ายคลิป</a>
+      <a class="chip" href="#sec-05">5. รายได้ & 4 ช่องทาง</a>
+      <a class="chip" href="#sec-06">6. คำถามยอดฮิต</a>
+    </div>
+
+    <!-- SECTION 1 -->
+    <section class="card" id="sec-01" data-idx="0">
+      <div class="card-head">
+        <div>
+          <span class="step-tag">STEP 01 · พื้นฐาน</span>
+          <h2 class="card-title">อายุ 20 เริ่มได้เลย ไม่ต้องจดบริษัท</h2>
+        </div>
+        <button class="listen-btn" onclick="playSingle(0)">🔊 ฟัง</button>
+      </div>
+      <p style="margin:0 0 10px;">เราไม่ได้เปิดร้านขายของเอง แต่เป็น <b>ครีเอเตอร์รีวิว &amp; แปะตะกร้า (Shopee Affiliate)</b> ใช้แค่บัตรประชาชนไทยและบัญชีธนาคารของตัวเองก็เริ่มได้ทันทีค่ะ</p>
+      <div class="highlight-grid">
+        <div class="mini-box">
+          <span class="emoji">🪪</span>
+          <strong>สมัครแบบบุคคลธรรมดา</strong>
+          <span>อายุ 18+ สมัครได้เลย ไม่ต้องจดทะเบียนพาณิชย์</span>
+        </div>
+        <div class="mini-box">
+          <span class="emoji">📦</span>
+          <strong>ไม่ต้องสต๊อกของ</strong>
+          <span>ไม่ต้องแพ็ก ไม่ต้องส่ง แค่ถ่ายคลิปใส่จริงแล้วแปะลิงก์</span>
+        </div>
+        <div class="mini-box">
+          <span class="emoji">👗💄</span>
+          <strong>แฟชั่น + บิวตี้ขายดีสุด</strong>
+          <span>ใส่ชุด + แต่งหน้าในคลิปเดียว แปะได้ทีละ 3–5 ตะกร้า</span>
+        </div>
+        <div class="mini-box">
+          <span class="emoji">📱</span>
+          <strong>ใช้แค่ไอโฟนเครื่องเดียว</strong>
+          <span>ไม่ต้องมีคอมพิวเตอร์ ตัดต่อด้วย CapCut จบในมือถือ</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="card" id="sec-02" data-idx="1">
+      <div class="card-head">
+        <div>
+          <span class="step-tag">STEP 02 · แผนการเงิน</span>
+          <h2 class="card-title">แบ่งงบ 10,000 บาทให้คุ้มที่สุด</h2>
+        </div>
+        <button class="listen-btn" onclick="playSingle(1)">🔊 ฟัง</button>
+      </div>
+      <div class="budget-item">
+        <div class="budget-row">
+          <strong>💡 อุปกรณ์ถ่าย (ไฟ + ขาตั้ง + ไมค์)</strong>
+          <span class="amt">2,000฿</span>
+        </div>
+        <div class="bar-bg"><div class="bar-fill" style="width:20%; background:#FF9F43;"></div></div>
+        <p class="budget-desc">แสงสวยช่วยให้อัตราคนกดซื้อพุ่งขึ้น 2 เท่า ถ้ามีอยู่แล้วเอาไปทบค่าสินค้าได้</p>
+      </div>
+      <div class="budget-item">
+        <div class="budget-row">
+          <strong>🛍️ สินค้าชุดแรก (เสื้อผ้า 6–8 + เมคอัพ 4–6)</strong>
+          <span class="amt">5,000฿</span>
+        </div>
+        <div class="bar-bg"><div class="bar-fill" style="width:50%; background:#EE4D2D;"></div></div>
+        <p class="budget-desc">เน้นราคา 199–490฿ ที่คนตัดสินใจซื้อง่าย รีวิว 100+ คะแนน 4.8 ขึ้นไป</p>
+      </div>
+      <div class="budget-item" style="margin-bottom:0;">
+        <div class="budget-row">
+          <strong>🔒 เงินสำรองหมุนเวียน (ห้ามใช้ก่อน)</strong>
+          <span class="amt">3,000฿</span>
+        </div>
+        <div class="bar-bg"><div class="bar-fill" style="width:30%; background:#FF6B81;"></div></div>
+        <p class="budget-desc">เก็บไว้ซื้อสีอื่นหรือแบบคล้ายกันเพิ่มทันที เมื่อเจอคลิปที่ยอดวิวเริ่มปัง</p>
+      </div>
+      <div class="tip-box">
+        <strong>กฎเหล็กก่อนกดซื้อ:</strong> เลือกเฉพาะสินค้าที่มีป้าย <b>Extra Comm (ค่าคอม 15%–30%)</b> เท่านั้น อย่าทำสินค้าค่าคอม 2–3% เพราะเหนื่อยแต่ได้น้อยค่ะ
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="card" id="sec-03" data-idx="2">
+      <div class="card-head">
+        <div>
+          <span class="step-tag">STEP 03 · ติ๊กตามทีละข้อ</span>
+          <h2 class="card-title">สมัครบัญชีให้เสร็จใน 20 นาที</h2>
+        </div>
+        <button class="listen-btn" onclick="playSingle(2)">🔊 ฟัง</button>
+      </div>
+      <div class="progress-pill">
+        <span>✅ ความคืบหน้าของคุณ</span>
+        <span id="checkProgress">0 / 7 ข้อ</span>
+      </div>
+      <ul class="check-list" id="checkList">
+        <li class="check-item" data-key="c1" onclick="toggleCheck(this)">
+          <div class="check-box">✓</div>
+          <div class="check-text"><b>เตรียมของ 4 อย่าง:</b> ไอโฟน · บัตรประชาชน · เลขบัญชีธนาคารชื่อตัวเอง · อีเมล Gmail</div>
+        </li>
+        <li class="check-item" data-key="c2" onclick="toggleCheck(this)">
+          <div class="check-box">✓</div>
+          <div class="check-text"><b>สร้างช่อง TikTok ใหม่</b> ตั้งชื่อจำง่าย และเปิดเป็น <b>บัญชีสาธารณะ (Public)</b></div>
+        </li>
+        <li class="check-item" data-key="c3" onclick="toggleCheck(this)">
+          <div class="check-box">✓</div>
+          <div class="check-text"><b>สร้างช่อง Instagram ใหม่</b> ใช้ชื่อเดียวกัน เปลี่ยนเป็นบัญชี <b>ครีเอเตอร์ (Creator)</b></div>
+        </li>
+        <li class="check-item" data-key="c4" onclick="toggleCheck(this)">
+          <div class="check-box">✓</div>
+          <div class="check-text"><b>สร้าง Facebook Fan Page:</b> เข้าแอปเฟซบุ๊กเดิม → <span class="menu-code">เมนู ☰</span> → <span class="menu-code">เพจ</span> → <span class="menu-code">+ สร้าง</span> <i>(ห้ามใช้โปรไฟล์ส่วนตัวนะคะ)</i></div>
+        </li>
+        <li class="check-item" data-key="c5" onclick="toggleCheck(this)">
+          <div class="check-box">✓</div>
+          <div class="check-text"><b>ลงรูปโปรไฟล์ + รูปสวยๆ ช่องละ 1 รูป</b> เพื่อให้ Shopee เห็นว่าเป็นช่องที่ใช้งานจริง</div>
+        </li>
+        <li class="check-item" data-key="c6" onclick="toggleCheck(this)">
+          <div class="check-box">✓</div>
+          <div class="check-text"><b>สมัคร Shopee Affiliate:</b> เข้าแอป Shopee → <span class="menu-code">ฉัน</span> → <span class="menu-code">Shopee Affiliate Program</span> → เลือก <span class="menu-code">บุคคลธรรมดา</span> → วางลิงก์ 3 ช่อง → รออนุมัติ 1–3 วัน</div>
+        </li>
+        <li class="check-item" data-key="c7" onclick="toggleCheck(this)">
+          <div class="check-box">✓</div>
+          <div class="check-text"><b>พออนุมัติแล้วผูกบัญชีรับเงิน:</b> <span class="menu-code">บัญชี</span> → <span class="menu-code">การตั้งค่าการชำระเงิน</span> → อัปโหลดบัตรประชาชน + หน้าสมุดบัญชี + เลือก <span class="menu-code">ไม่จด VAT</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="card" id="sec-04" data-idx="3">
+      <div class="card-head">
+        <div>
+          <span class="step-tag">STEP 04 · ถ่ายง่ายไม่อายกล้อง</span>
+          <h2 class="card-title">ทริคถ่ายคลิปไอโฟนสำหรับมือใหม่</h2>
+        </div>
+        <button class="listen-btn" onclick="playSingle(3)">🔊 ฟัง</button>
+      </div>
+      <div class="highlight-grid">
+        <div class="mini-box">
+          <span class="emoji">🤫</span>
+          <strong>ตอนถ่ายไม่ต้องพูด</strong>
+          <span>เปิดเพลงแล้วโพสท่าสวยๆ อย่างเดียว ค่อยพากย์เสียงทีหลังใน CapCut</span>
+        </div>
+        <div class="mini-box">
+          <span class="emoji">📐</span>
+          <strong>ตั้งค่า 1080p 60fps</strong>
+          <span>ใช้กล้องหลัง 1x ตั้งขาตั้งระดับสะดือแล้วเงยนิดนึง ขายาวหุ่นสวยมาก</span>
+        </div>
+      </div>
+      <p style="margin:10px 0 4px; font-weight:700; font-size:14.5px;">สูตรถ่าย 3 ช็อต (ชุดละ 15 วินาทีจบ!)</p>
+      <div class="shot-list">
+        <div class="shot">
+          <div class="shot-num">ช็อต 1<br/>3 วิ</div>
+          <div class="shot-body">
+            <strong>เดินเข้ากล้องแล้วหมุนตัว</strong>
+            <span>เอาช็อตที่สวยที่สุดไว้ 3 วิแรก + ใส่ซับส่วนสูง/น้ำหนัก/ไซส์</span>
+          </div>
+        </div>
+        <div class="shot">
+          <div class="shot-num">ช็อต 2<br/>6 วิ</div>
+          <div class="shot-body">
+            <strong>โชว์ทรง &amp; เนื้อผ้าใกล้ๆ</strong>
+            <span>จับเนื้อผ้าให้ดูว่าไม่บาง โชว์เอวและทรงกางเกง/กระโปรง</span>
+          </div>
+        </div>
+        <div class="shot">
+          <div class="shot-num">ช็อต 3<br/>6 วิ</div>
+          <div class="shot-body">
+            <strong>สะพายกระเป๋า + ชี้ตะกร้า</strong>
+            <span>ให้เห็นลุคตอนออกไปคาเฟ่จริง พร้อมยิ้มชี้ลงด้านล่าง</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="card" id="sec-05" data-idx="4">
+      <div class="card-head">
+        <div>
+          <span class="step-tag">STEP 05 · เติบโต &amp; รายได้</span>
+          <h2 class="card-title">1 คลิปลง 4 แพลตฟอร์ม &amp; เป้ารายได้</h2>
+        </div>
+        <button class="listen-btn" onclick="playSingle(4)">🔊 ฟัง</button>
+      </div>
+      <p style="margin:0 0 8px;">ตัดคลิปแบบ <b>ไม่มีลายน้ำ</b> แล้วโพสต์พร้อมกัน 4 ที่:</p>
+      <div class="highlight-grid">
+        <div class="mini-box">
+          <span class="emoji">🧡</span>
+          <strong>Shopee Video</strong>
+          <span>แปะตะกร้าส้มได้เลยตั้งแต่วันแรก (0 ผู้ติดตาม)</span>
+        </div>
+        <div class="mini-box">
+          <span class="emoji">🖤</span>
+          <strong>TikTok</strong>
+          <span>ยังไม่ถึง 1,000 แปะลิงก์หน้าโปรไฟล์ / ครบ 1,000 เปิดตะกร้าเหลือง</span>
+        </div>
+        <div class="mini-box">
+          <span class="emoji">🩷</span>
+          <strong>IG Reels</strong>
+          <span>แปะลิงก์ Shopee ในสตอรี่และหน้าโปรไฟล์</span>
+        </div>
+        <div class="mini-box">
+          <span class="emoji">💙</span>
+          <strong>FB Reels</strong>
+          <span>ปักหมุดลิงก์ Shopee ไว้คอมเมนต์แรกของคลิป</span>
+        </div>
+      </div>
+
+      <p style="margin:12px 0 4px; font-weight:700; font-size:14.5px;">แนวโน้มรายได้ (ลงสม่ำเสมอวันละ 1–2 คลิป)</p>
+      <div class="income-list">
+        <div class="income-row">
+          <div class="income-left">
+            <strong>เดือนที่ 1 · ช่วงเรียนรู้ระบบ</strong>
+            <span>เริ่มคืนทุน + ปลดล็อกขอสินค้าตัวอย่างฟรี</span>
+          </div>
+          <div class="income-amt">1,500–5,000฿</div>
+        </div>
+        <div class="income-row">
+          <div class="income-left">
+            <strong>เดือนที่ 2–3 · ของฟรี + คลิปเริ่มปัง</strong>
+            <span>ไม่ต้องออกเงินซื้อของเองแล้ว รับค่าคอมล้วนๆ</span>
+          </div>
+          <div class="income-amt">10,000–25,000฿</div>
+        </div>
+        <div class="income-row">
+          <div class="income-left">
+            <strong>เดือนที่ 4–6 · Live + วันเลขเบิ้ล</strong>
+            <span>Shopee Live + ติ๊กต็อกตะกร้า + งานรีวิวแบรนด์</span>
+          </div>
+          <div class="income-amt">30,000–80,000฿+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="card" id="sec-06" data-idx="5">
+      <div class="card-head">
+        <div>
+          <span class="step-tag">STEP 06 · ถาม-ตอบ</span>
+          <h2 class="card-title">คำถามยอดฮิตของมือใหม่</h2>
+        </div>
+        <button class="listen-btn" onclick="playSingle(5)">🔊 ฟัง</button>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>ผู้ติดตาม 0 คน สมัคร Shopee Affiliate ได้ไหม?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">ได้ค่ะ ขอแค่ตั้งค่าบัญชี SNS เป็นสาธารณะและมีรูปลงไว้บ้าง ไม่ต้องรอผู้ติดตามเยอะก็เริ่มได้ทันที</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>เงินค่าคอมจะโอนเข้าบัญชีตอนไหน?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">พอลูกค้าได้รับของและกดรับสินค้าเรียบร้อย ยอดสะสมครบ <b>100 บาท</b> ระบบจะโอนเข้าบัญชีธนาคารที่เราผูกไว้ให้อัตโนมัติค่ะ</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>ลงไป 10 คลิปแล้ววิวแค่ 200–300 ถือว่าพังไหม?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">ไม่พังเลยค่ะ เป็นเรื่องปกติมากของช่องใหม่ ระบบต้องใช้เวลาประมาณ 20–30 คลิปเพื่อเรียนรู้สไตล์ช่องเรา หลายคนปังจากคลิปที่ 30 แล้วขายดีทั้งช่องค่ะ</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>ถ้าลูกค้ากดลิงก์เราแล้วไปซื้อของชิ้นอื่นใน Shopee ได้เงินไหม?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">ได้ค่ะ! ตราบใดที่ลูกค้ากดผ่านลิงก์หรือตะกร้าของเราแล้วสั่งซื้อในแอป Shopee เราจะได้ค่าคอมมิชชันด้วยค่ะ</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>ข้อห้ามสำคัญที่อาจโดนปิดกั้นการมองเห็นมีอะไรบ้าง?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">1) ห้ามเอาคลิปที่มีโลโก้ TikTok มาลง Shopee Video 2) ห้ามเคลมเครื่องสำอางเกินจริง เช่น "รักษาสิวหายขาด" 3) ห้ามนำคลิปคนอื่นมาลงซ้ำค่ะ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHEER FOOTER -->
+    <div class="cheer">
+      <h3>เริ่มต้นวันนี้ สู้ๆ นะคะ 💕</h3>
+      <p>ค่อยๆ ทำตามเช็กลิสต์ทีละข้อ 3–5 คลิปแรกเดี๋ยวช่วยกันถ่าย ไม่ยากอย่างที่คิดแน่นอนค่ะ ✨</p>
+    </div>
+  </div>
+
+  <script>
+    const CHAPTERS = [
+      {
+        title: "1/6 พื้นฐานเริ่มต้น",
+        src: "./audio/01_intro.mp3",
+        text: "สวัสดีค่ะ ยินดีต้อนรับสู่คู่มือเริ่มต้นเป็นครีเอเตอร์ Shopee Affiliate สำหรับมือใหม่นะคะ ข่าวดีข้อแรกเลยคือ ไม่ต้องจดทะเบียนบริษัท ไม่ต้องมีหน้าร้าน และไม่ต้องสต๊อกสินค้าค่ะ อายุ 20 ปี สามารถสมัครในนามบุคคลธรรมดาด้วยบัตรประชาชนไทยและบัญชีธนาคารของตัวเองได้เลยวันนี้ แค่ถ่ายคลิปใส่เสื้อผ้าหรือแต่งหน้าจริง แล้วแปะตะกร้าหรือลิงก์ ก็รับค่าคอมมิชชันได้ทันทีเลยค่ะ"
+      },
+      {
+        title: "2/6 แบ่งงบ 10,000 บาท",
+        src: "./audio/02_budget.mp3",
+        text: "มาดูวิธีแบ่งงบ 10,000 บาทให้คุ้มที่สุดนะคะ ห้ามเอาเงินทั้งหมดไปซื้อเสื้อผ้าอย่างเดียวเด็ดขาดค่ะ แบ่งเป็น 3 ก้อน ก้อนแรก 2,000 บาท ใช้ซื้อไฟวงแหวน ขาตั้งกล้อง และไมค์ไร้สาย ก้อนที่สอง 5,000 บาท ใช้ซื้อเสื้อผ้า 6 ถึง 8 ชุด และเครื่องสำอาง 4 ถึง 6 ชิ้น โดยเลือกเฉพาะสินค้าที่มีป้าย Extra Comm ค่าคอม 15 ถึง 30 เปอร์เซ็นต์ และราคาประมาณ 199 ถึง 490 บาท ส่วนก้อนที่สาม 3,000 บาท เก็บไว้ซื้อสีอื่นเพิ่มเมื่อเจอคลิปที่ยอดวิวเริ่มปังค่ะ"
+      },
+      {
+        title: "3/6 สมัครบัญชี 20 นาที",
+        src: "./audio/03_setup.mp3",
+        text: "ขั้นตอนสมัครและตั้งค่าบัญชี ใช้เวลาแค่ 20 นาที ขั้นที่ 1 สร้างบัญชี TikTok, Instagram และ Facebook Fan Page ให้ใช้ชื่อเดียวกันทั้งหมด สำคัญมากนะคะ Facebook ต้องสร้างเป็นเพจ ไม่ใช่โปรไฟล์ส่วนตัว แล้วลงรูปสวยๆ ไว้ช่องละ 1 รูป ขั้นที่ 2 เข้าแอป Shopee กดเมนู ฉัน แล้วเลือก Shopee Affiliate Program กดสมัครแบบ บุคคลธรรมดา วางลิงก์ทั้ง 3 ช่อง รออนุมัติ 1 ถึง 3 วัน ขั้นที่ 3 พออนุมัติแล้ว เข้าการตั้งค่าการชำระเงิน อัปโหลดบัตรประชาชน หน้าสมุดบัญชี และเลือกไม่จดทะเบียน VAT เท่านี้ก็พร้อมรับเงินโอนอัตโนมัติแล้วค่ะ"
+      },
+      {
+        title: "4/6 ทริคถ่ายคลิปไอโฟน",
+        src: "./audio/04_filming.mp3",
+        text: "สำหรับมือใหม่ที่ยังไม่เคยถ่ายคลิป มี 3 ทริคง่ายๆ ทริคแรก ตอนถ่ายไม่ต้องพูดเลยค่ะ เปิดเพลงแล้วหมุนตัวโชว์ชุดสวยๆ แบบเงียบๆ ค่อยมาใส่เสียงพากย์หรือใส่ซับทีหลังในแอป CapCut ทริคที่สอง ตั้งค่ากล้องไอโฟนเป็น 1080p 60fps ใช้กล้องหลัง ตั้งขาตั้งกล้องระดับสะดือแล้วเงยขึ้นนิดนึง จะช่วยให้ขายาวหุ่นสวยมาก ทริคที่สาม ถ่ายแค่ 3 ช็อตต่อชุด เดินเข้ากล้องหมุนตัว 3 วิ ซูมเนื้อผ้ากับทรงเอว 6 วิ สะพายกระเป๋าพร้อมชี้ไปที่ตะกร้า 6 วิ รวม 15 วิ ถ่ายง่ายมากค่ะ"
+      },
+      {
+        title: "5/6 ลง 4 ช่องทาง & รายได้",
+        src: "./audio/05_income.mp3",
+        text: "คลิปเดียวที่ตัดเสร็จแบบไม่มีลายน้ำ เอาไปลง Shopee Video แปะตะกร้าส้ม ลง IG Reels กับ Facebook Reels แปะลิงก์ Shopee ส่วน TikTok ถ้าผู้ติดตามยังไม่ถึง 1,000 คน ให้แปะลิงก์รวมไว้หน้าโปรไฟล์ก่อน พอครบ 1,000 คนก็เปิดตะกร้าเหลืองได้เลยค่ะ ส่วนรายได้ ถ้าลงวันละ 1 ถึง 2 คลิป เดือนแรกประมาณ 1,500 ถึง 5,000 บาท เดือนที่ 2 ถึง 3 จะเริ่มขอสินค้าตัวอย่างฟรีได้ รายได้มีโอกาสแตะ 10,000 ถึง 25,000 บาท และถ้าทำ Shopee Live ช่วงวันเลขเบิ้ล รายได้ไปถึง 30,000 ถึง 80,000 บาทขึ้นไปได้เลยค่ะ"
+      },
+      {
+        title: "6/6 คำถามยอดฮิต",
+        src: "./audio/06_faq.mp3",
+        text: "ปิดท้ายด้วยคำถามยอดฮิตนะคะ ผู้ติดตาม 0 คนสมัคร Shopee ได้ไหม ตอบว่าได้ค่ะ เงินเข้าตอนไหน พอยอดคอมมิชชันครบ 100 บาท Shopee จะโอนเข้าบัญชีธนาคารให้อัตโนมัติค่ะ ลงไป 10 คลิปแล้ววิวแค่ 200 ถึง 300 ถือว่าพังไหม ไม่พังเลยค่ะ ระบบต้องใช้เวลา 20 ถึง 30 คลิปเพื่อเรียนรู้ช่องเรา และห้ามเอาคลิปที่มีโลโก้ TikTok มาลง Shopee นะคะ ทำตามนี้รับรองปังแน่นอน สู้ๆ นะคะ"
+      }
+    ];
+
+    const speeds = [1.0, 1.2, 0.9];
+    let speedIdx = 0;
+    let currentIdx = -1;
+    let isPlayingAll = false;
+    let isPlaying = false;
+    let audioEl = new Audio();
+    audioEl.preload = "auto";
+    let useTTS = false;
+
+    function setUIState(idx, playing) {
+      document.querySelectorAll('.card').forEach((c, i) => {
+        c.classList.toggle('speaking', playing && i === idx);
+        const btn = c.querySelector('.listen-btn');
+        if (btn) {
+          btn.classList.toggle('active', playing && i === idx);
+          btn.textContent = (playing && i === idx) ? '⏸️ หยุด' : '🔊 ฟัง';
+        }
+      });
+      const playAllBtn = document.getElementById('playAllBtn');
+      const playAllIcon = document.getElementById('playAllIcon');
+      const playAllLabel = document.getElementById('playAllLabel');
+      const nowPlaying = document.getElementById('nowPlaying');
+      const chapterCount = document.getElementById('chapterCount');
+      const progressFill = document.getElementById('progressFill');
+
+      if (playing && idx >= 0) {
+        playAllBtn.classList.add('playing');
+        playAllIcon.textContent = '⏸️';
+        playAllLabel.textContent = 'หยุดชั่วคราว';
+        nowPlaying.textContent = '🔊 กำลังเล่น: ' + CHAPTERS[idx].title;
+        chapterCount.textContent = (idx + 1) + ' / ' + CHAPTERS.length;
+        progressFill.style.width = (((idx + 1) / CHAPTERS.length) * 100) + '%';
+      } else {
+        playAllBtn.classList.remove('playing');
+        playAllIcon.textContent = '▶️';
+        playAllLabel.textContent = 'กดฟังทั้งหมด (3 นาที)';
+        nowPlaying.textContent = '🎧 พร้อมเล่นเสียงพากย์ภาษาไทย';
+        if (idx < 0) {
+          chapterCount.textContent = '0 / ' + CHAPTERS.length;
+          progressFill.style.width = '0%';
+        }
+      }
+    }
+
+    function stopAll() {
+      isPlaying = false;
+      isPlayingAll = false;
+      try { audioEl.pause(); audioEl.currentTime = 0; } catch (e) {}
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+      setUIState(-1, false);
+    }
+
+    function scrollToCard(idx) {
+      const card = document.querySelector(`.card[data-idx="${idx}"]`);
+      if (card) {
+        const y = card.getBoundingClientRect().top + window.scrollY - 115;
+        window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+      }
+    }
+
+    function speakFallback(idx) {
+      if (!('speechSynthesis' in window)) {
+        alert('เบราว์เซอร์นี้ไม่รองรับการอ่านออกเสียงค่ะ');
+        stopAll();
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(CHAPTERS[idx].text);
+      u.lang = 'th-TH';
+      u.rate = speeds[speedIdx];
+      const voices = window.speechSynthesis.getVoices();
+      const thVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('th'));
+      if (thVoice) u.voice = thVoice;
+      u.onend = () => {
+        if (isPlayingAll && idx + 1 < CHAPTERS.length) {
+          playChapter(idx + 1, true);
+        } else {
+          stopAll();
+        }
+      };
+      u.onerror = () => stopAll();
+      window.speechSynthesis.speak(u);
+    }
+
+    function playChapter(idx, autoNext) {
+      currentIdx = idx;
+      isPlaying = true;
+      isPlayingAll = autoNext;
+      setUIState(idx, true);
+      scrollToCard(idx);
+
+      if (useTTS) {
+        speakFallback(idx);
+        return;
+      }
+
+      try { audioEl.pause(); } catch (e) {}
+      audioEl.src = CHAPTERS[idx].src;
+      audioEl.playbackRate = speeds[speedIdx];
+
+      audioEl.onended = () => {
+        if (isPlayingAll && idx + 1 < CHAPTERS.length) {
+          playChapter(idx + 1, true);
+        } else {
+          stopAll();
+        }
+      };
+      audioEl.onerror = () => {
+        useTTS = true;
+        speakFallback(idx);
+      };
+
+      const p = audioEl.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {
+          useTTS = true;
+          speakFallback(idx);
+        });
+      }
+    }
+
+    function togglePlayAll() {
+      if (isPlaying) {
+        stopAll();
+      } else {
+        playChapter(0, true);
+      }
+    }
+
+    function playSingle(idx) {
+      if (isPlaying && currentIdx === idx) {
+        stopAll();
+      } else {
+        playChapter(idx, false);
+      }
+    }
+
+    function cycleSpeed() {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      const spd = speeds[speedIdx];
+      document.getElementById('speedBtn').textContent = spd.toFixed(1) + 'x';
+      if (!useTTS && isPlaying) {
+        audioEl.playbackRate = spd;
+      } else if (useTTS && isPlaying) {
+        playChapter(currentIdx, isPlayingAll);
+      }
+    }
+
+    /* Checklist with localStorage */
+    const STORAGE_KEY = 'shopee_creator_th_checks_v1';
+    function loadChecks() {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+      document.querySelectorAll('.check-item').forEach(el => {
+        if (saved[el.dataset.key]) el.classList.add('done');
+      });
+      updateCheckProgress();
+    }
+    function toggleCheck(el) {
+      el.classList.toggle('done');
+      let saved = {};
+      document.querySelectorAll('.check-item').forEach(item => {
+        if (item.classList.contains('done')) saved[item.dataset.key] = true;
+      });
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
+      updateCheckProgress();
+    }
+    function updateCheckProgress() {
+      const total = document.querySelectorAll('.check-item').length;
+      const done = document.querySelectorAll('.check-item.done').length;
+      document.getElementById('checkProgress').textContent = done + ' / ' + total + ' ข้อ' + (done === total ? ' 🎉' : '');
+    }
+
+    /* FAQ Accordion */
+    function toggleFaq(btn) {
+      btn.parentElement.classList.toggle('open');
+    }
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+    loadChecks();
+  </script>
+</body>
+</html>
