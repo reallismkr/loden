@@ -12,8 +12,9 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="./talktou_shell.css?v=20261219g2" />
-  <script src="./talktou_shell.js?v=20261219f"></script>
+  <script src="./talktou_shell.js?v=20261223a"></script>
   <script src="./i18n.js?v=20261219f"></script>
+  <script defer src="./trial_otp.js?v=20261223a"></script>
   <style>
     :root {
       --card-solid: var(--bg-elev);
@@ -608,9 +609,64 @@
       margin-inline-end: 6px;
     }
 
+    /* Welcome 1-Second OTP Pro 3-Day Trial Banner */
+    .welcome-trial-card {
+      margin-top: 22px;
+      padding: 16px 20px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(251, 146, 60, 0.13) 0%, rgba(236, 72, 153, 0.13) 52%, rgba(124, 58, 237, 0.14) 100%);
+      border: 1.5px solid rgba(244, 114, 182, 0.36);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    html[data-theme="light"] .welcome-trial-card {
+      background: linear-gradient(135deg, rgba(251, 146, 60, 0.10) 0%, rgba(236, 72, 153, 0.09) 52%, rgba(124, 58, 237, 0.10) 100%);
+      border-color: rgba(236, 72, 153, 0.32);
+    }
+    .wt-copy {
+      flex: 1;
+      min-width: 240px;
+    }
+    .wt-title {
+      font-size: 14.5px;
+      font-weight: 850;
+      color: var(--text-1);
+      line-height: 1.38;
+      margin-bottom: 3px;
+      word-break: keep-all;
+    }
+    .wt-desc {
+      font-size: 12.6px;
+      color: var(--text-2);
+      line-height: 1.48;
+      word-break: keep-all;
+    }
+    .welcome-trial-btn {
+      flex-shrink: 0;
+      border: none;
+      border-radius: 12px;
+      padding: 11px 18px;
+      background: linear-gradient(135deg, #fb923c 0%, #ec4899 52%, #7c3aed 100%);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 13.4px;
+      font-weight: 850;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(236, 72, 153, 0.30);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+    }
+    .welcome-trial-btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
     /* Bottom Slim Glass Quota Tip Bar */
     .bottom-strip {
-      margin-top: 24px;
+      margin-top: 14px;
       padding: 13px 18px;
       border-radius: 16px;
       background: rgba(255, 255, 255, 0.68);
@@ -831,6 +887,15 @@
         </div>
       </div>
 
+      <!-- 1-Second Email OTP Free 3-Day Pro Trial CTA -->
+      <div class="welcome-trial-card">
+        <div class="wt-copy">
+          <div class="wt-title" id="txtTrialTitle">🎁 카드 없이 1초 이메일 가입 · Pro 3일 무료 체험</div>
+          <div class="wt-desc" id="txtTrialDesc">이메일 6자리 코드만 인증하면 지금 바로 72시간 무제한 Pro 키(최대 3대)를 발급해 드려요.</div>
+        </div>
+        <button type="button" id="btnOpenTrialModal" class="welcome-trial-btn" data-open-trial-modal="welcome">🎁 Pro 3일 무료 키 받기</button>
+      </div>
+
       <!-- Bottom Slim Glass Bar -->
       <div class="bottom-strip">
         <span id="txtBottomQuota">✨ <strong>무료 플랜 즉시 활성화됨</strong> — 매일 번역 100회 + AI 코치·보이스 5회</span>
@@ -885,6 +950,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
         demoCustomHint: "실제 채팅창에서 Ctrl+Enter를 누르면 방금 적은 문장이 원어민 표현으로 즉시 바뀝니다.",
         bottom: "✨ <strong>무료 플랜 즉시 활성화됨</strong> — 매일 번역 100회 + AI 코치·보이스 5회",
+        trialTitle: "🎁 카드 없이 1초 이메일 가입 · Pro 3일 무료 체험",
+        trialDesc: "이메일 6자리 코드만 인증하면 지금 바로 72시간 무제한 Pro 키(최대 3대)를 발급해 드려요.",
+        trialBtn: "🎁 Pro 3일 무료 키 받기",
         guide: "사용 가이드 →",
         pro: "Pro 혜택 보기 →",
       },
@@ -909,6 +977,9 @@
         demoOut: '<strong>JA:</strong> 今夜、ディナーの時間ある？ &nbsp;|&nbsp; <strong>ES:</strong> ¿Estás libre para cenar esta noche?',
         demoCustomHint: "In any real web chat, pressing Ctrl+Enter rewrites your message into natural native phrasing instantly.",
         bottom: "✨ <strong>Free plan active now</strong> — 100 daily translations + 5 AI Coach &amp; Voice daily",
+        trialTitle: "🎁 No Card Needed · 1-Second Email Signup for 3-Day Free Pro",
+        trialDesc: "Verify a 6-digit email code to unlock an instant 72-hour unlimited Pro key (up to 3 devices).",
+        trialBtn: "🎁 Get 3-Day Free Pro Key",
         guide: "Quick Guide →",
         pro: "Explore Pro →",
       },
@@ -933,6 +1004,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>ES:</strong> ¿Tienes tiempo para cenar hoy?',
         demoCustomHint: "実際のチャット入力欄で Ctrl+Enter を押すと、入力した文章が自然な現地表現に即座に変換されます。",
         bottom: "✨ <strong>無料プランが有効になりました</strong> — 毎日翻訳100回 + AIコーチ・音声5回",
+        trialTitle: "🎁 カード不要・1秒メール認証で Pro 3日間無料体験",
+        trialDesc: "メールの6桁コードを入力するだけで、72時間無制限のProキー（最大3台）を即時発行します。",
+        trialBtn: "🎁 Pro 3日間無料キーをもらう",
         guide: "使い方ガイド →",
         pro: "Pro 特典を見る →",
       },
@@ -957,6 +1031,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
         demoCustomHint: "ในหน้าแชทจริง เพียงกด Ctrl+Enter ข้อความที่คุณพิมพ์จะถูกแปลงเป็นสำนวนเจ้าของภาษาทันที",
         bottom: "✨ <strong>เปิดใช้งานแพ็กเกจฟรีทันที</strong> — แปลฟรีวันละ 100 ครั้ง + AI โค้ช·เสียง 5 ครั้ง",
+        trialTitle: "🎁 ไม่ต้องผูกบัตร · ยืนยันอีเมล 1 วิ ทดลองใช้ Pro ฟรี 3 วัน",
+        trialDesc: "ยืนยันรหัส 6 หลักทางอีเมล รับคีย์ Pro ไม่จำกัด 72 ชั่วโมงทันที (ใช้ได้สูงสุด 3 เครื่อง)",
+        trialBtn: "🎁 รับคีย์ Pro ฟรี 3 วัน",
         guide: "คู่มือการใช้งาน →",
         pro: "ดูสิทธิพิเศษ Pro →",
       },
@@ -981,6 +1058,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
         demoCustomHint: "En cualquier chat real, pulsar Ctrl+Enter transforma tu frase en una expresión natural al instante.",
         bottom: "✨ <strong>Plan gratuito activo ahora</strong> — 100 traducciones diarias + 5 usos de AI Coach y Voz",
+        trialTitle: "🎁 Sin tarjeta · Registro por correo en 1 seg para Pro gratis 3 días",
+        trialDesc: "Verifica un código de 6 dígitos por correo y recibe al instante tu clave Pro ilimitada por 72 h (hasta 3 dispositivos).",
+        trialBtn: "🎁 Obtener clave Pro 3 días",
         guide: "Guía rápida →",
         pro: "Ver beneficios Pro →",
       },
@@ -1005,6 +1085,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
         demoCustomHint: "在實際聊天視窗按下 Ctrl+Enter，您輸入的句子會立即轉換為自然的母語表達。",
         bottom: "✨ <strong>免費方案已立即啟用</strong> — 每日翻譯 100 次 + AI 教練與語音 5 次",
+        trialTitle: "🎁 免綁卡 · 1 秒電子郵件驗證領取 Pro 3 天免費體驗",
+        trialDesc: "只需輸入信箱 6 位數驗證碼，立即核發 72 小時無限次 Pro 授權序號（最多 3 台裝置）。",
+        trialBtn: "🎁 領取 Pro 3 天免費序號",
         guide: "使用指南 →",
         pro: "查看 Pro 方案 →",
       },
@@ -1029,6 +1112,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
         demoCustomHint: "Em qualquer chat real, pressionar Ctrl+Enter reescreve sua mensagem com naturalidade na hora.",
         bottom: "✨ <strong>Plano gratuito ativado</strong> — 100 traduções por dia + 5 usos de AI Coach e Voz",
+        trialTitle: "🎁 Sem cartão · Cadastro por e-mail em 1 seg para Pro grátis por 3 dias",
+        trialDesc: "Confirme um código de 6 dígitos no e-mail e receba na hora sua chave Pro ilimitada de 72 h (até 3 dispositivos).",
+        trialBtn: "🎁 Receber chave Pro 3 dias",
         guide: "Guia rápido →",
         pro: "Ver benefícios Pro →",
       },
@@ -1053,6 +1139,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
         demoCustomHint: "In jedem echten Web-Chat verwandelt Ctrl+Enter deinen Text sofort in eine natürliche Formulierung.",
         bottom: "✨ <strong>Gratis-Tarif sofort aktiv</strong> — 100 Übersetzungen täglich + 5× KI-Coach &amp; Stimme",
+        trialTitle: "🎁 Ohne Karte · 1-Sek.-E-Mail-Code für 3 Tage Pro kostenlos",
+        trialDesc: "Bestätige kurz den 6-stelligen E-Mail-Code und erhalte sofort deinen 72-Stunden-Pro-Key (bis zu 3 Geräte).",
+        trialBtn: "🎁 3-Tage-Pro-Key erhalten",
         guide: "Kurzanleitung →",
         pro: "Pro-Vorteile ansehen →",
       },
@@ -1077,6 +1166,9 @@
         demoOut: '<strong>EN:</strong> Are you free for dinner tonight? &nbsp;|&nbsp; <strong>JA:</strong> 今夜、ディナーの時間ある？',
         demoCustomHint: "في أي محادثة ويب حقيقية، يؤدي الضغط على Ctrl+Enter إلى تحويل جملتك فوراً إلى تعبير طبيعي.",
         bottom: "✨ <strong>الخطة المجانية مفعّلة الآن</strong> — 100 ترجمة يومياً + 5 مرات لمدرب الذكاء الاصطناعي والصوت",
+        trialTitle: "🎁 بدون بطاقة · تحقق بالبريد في ثانية لتجربة Pro مجاناً 3 أيام",
+        trialDesc: "أكّد رمزاً من 6 أرقام عبر بريدك لتحصل فوراً على مفتاح Pro غير محدود لمدة 72 ساعة (حتى 3 أجهزة).",
+        trialBtn: "🎁 احصل على مفتاح Pro لـ 3 أيام",
         guide: "دليل الاستخدام ←",
         pro: "استكشف مزايا Pro ←",
       },
@@ -1136,6 +1228,9 @@
       document.getElementById("txtTryHead").textContent = c.tryHead;
       document.getElementById("tryInput").value = c.tryVal;
       document.getElementById("txtBottomQuota").innerHTML = c.bottom;
+      document.getElementById("txtTrialTitle").textContent = c.trialTitle;
+      document.getElementById("txtTrialDesc").textContent = c.trialDesc;
+      document.getElementById("btnOpenTrialModal").textContent = c.trialBtn;
 
       const qLang = encodeURIComponent(curLang);
       const lnkGuide = document.getElementById("lnkGuide");
@@ -1161,7 +1256,10 @@
           document.title = COPY[curLang].pageTitle;
           document.documentElement.lang = curLang;
           document.documentElement.dir = curLang === "ar" ? "rtl" : "ltr";
+          window.dispatchEvent(new CustomEvent("talktou:langchange", { detail: { lang: curLang } }));
         }).catch(() => {});
+      } else {
+        window.dispatchEvent(new CustomEvent("talktou:langchange", { detail: { lang: curLang } }));
       }
     }
 

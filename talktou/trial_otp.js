@@ -361,6 +361,36 @@
     return "ko";
   }
 
+  function getUtmPayload() {
+    let raw = null;
+    try {
+      if (window.TalktoUUtm && typeof window.TalktoUUtm.get === "function") {
+        raw = window.TalktoUUtm.get();
+      } else {
+        const s = sessionStorage.getItem("talktou_utm_v1") || localStorage.getItem("talktou_utm_last_v1");
+        if (s) raw = JSON.parse(s);
+      }
+    } catch (_) {}
+    const out = {};
+    if (raw && typeof raw === "object") {
+      if (raw.utm_source) out.utm_source = String(raw.utm_source).slice(0, 64);
+      if (raw.utm_medium) out.utm_medium = String(raw.utm_medium).slice(0, 64);
+      if (raw.utm_campaign) out.utm_campaign = String(raw.utm_campaign).slice(0, 64);
+    }
+    try {
+      out.source_page = (window.location.pathname || "/").slice(0, 120);
+    } catch (_) {}
+    return out;
+  }
+
+  function trackOtpEvent(name) {
+    try {
+      if (window.TalktoUUtm && typeof window.TalktoUUtm.track === "function") {
+        window.TalktoUUtm.track(name);
+      }
+    } catch (_) {}
+  }
+
   function formatExpiry(iso, lang) {
     if (!iso) return "";
     try {
@@ -658,7 +688,7 @@
         const res = await fetch(REQ_OTP_URL, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email, lang }),
+          body: JSON.stringify(Object.assign({ email, lang }, getUtmPayload())),
         });
         const data = await res.json().catch(() => ({}));
         if (!res.ok || data.ok === false) {
@@ -668,6 +698,7 @@
         state.step = 2;
         q("codeInp").value = "";
         setMsg("ok", `${t.codeSentPrefix} ${email}`);
+        trackOtpEvent("trial_otp_sent");
         renderTexts();
         setTimeout(() => q("codeInp").focus(), 60);
       } catch (_) {
@@ -700,7 +731,7 @@
         const res = await fetch(VERIFY_OTP_URL, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: state.email, code, lang }),
+          body: JSON.stringify(Object.assign({ email: state.email, code, lang }, getUtmPayload())),
         });
         const data = await res.json().catch(() => ({}));
         if (!res.ok || data.ok === false) {
@@ -711,6 +742,7 @@
         state.expiresAt = String(data.expires_at || "");
         state.step = 3;
         setMsg("", "");
+        trackOtpEvent("trial_otp_verified");
         renderTexts();
       } catch (_) {
         setMsg("err", t.errNetwork);
@@ -744,6 +776,7 @@
         btn.classList.add("copied");
         btn.textContent = t.btnCopied;
         setMsg("", "");
+        trackOtpEvent("trial_key_copied");
         if (state.copyTimer) clearTimeout(state.copyTimer);
         state.copyTimer = setTimeout(() => {
           btn.classList.remove("copied");

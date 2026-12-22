@@ -12,7 +12,117 @@
   const TINT_KEY = "talktou_site_tint";
   const LEGACY_THEME_KEY = "talktou_site_theme";
   const CUSTOM_KEY = "talktou_site_custom_hex";
+  const UTM_SESSION_KEY = "talktou_utm_v1";
+  const UTM_LOCAL_KEY = "talktou_utm_last_v1";
+  const UTM_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+  const EVENT_SESSION_KEY = "talktou_events_v1";
+  const UTM_FIELDS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
   const VALID_TINTS = ["default", "orange", "violet", "pink", "prism", "custom"];
+
+  function sanitizeUtmVal(raw) {
+    return String(raw || "").trim().replace(/[^a-zA-Z0-9._-]/g, "").slice(0, 64);
+  }
+
+  function readStoredJson(storage, key) {
+    try {
+      const raw = storage.getItem(key);
+      if (!raw) return null;
+      const obj = JSON.parse(raw);
+      return obj && typeof obj === "object" ? obj : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function captureUtm() {
+    let fromUrl = null;
+    try {
+      const params = new URLSearchParams(window.location.search || "");
+      const picked = {};
+      let hasAny = false;
+      UTM_FIELDS.forEach((k) => {
+        const v = sanitizeUtmVal(params.get(k));
+        if (v) { picked[k] = v; hasAny = true; }
+      });
+      if (hasAny) {
+        picked.landing_path = (window.location.pathname || "/").slice(0, 120);
+        picked.ts = Date.now();
+        fromUrl = picked;
+      }
+    } catch (_) {}
+
+    if (fromUrl) {
+      try { sessionStorage.setItem(UTM_SESSION_KEY, JSON.stringify(fromUrl)); } catch (_) {}
+      try { localStorage.setItem(UTM_LOCAL_KEY, JSON.stringify(fromUrl)); } catch (_) {}
+      return fromUrl;
+    }
+
+    const fromSess = readStoredJson(sessionStorage, UTM_SESSION_KEY);
+    if (fromSess && fromSess.utm_source) return fromSess;
+
+    const fromLocal = readStoredJson(localStorage, UTM_LOCAL_KEY);
+    if (fromLocal && fromLocal.utm_source && (!fromLocal.ts || (Date.now() - Number(fromLocal.ts)) <= UTM_TTL_MS)) {
+      try { sessionStorage.setItem(UTM_SESSION_KEY, JSON.stringify(fromLocal)); } catch (_) {}
+      return fromLocal;
+    }
+    return {};
+  }
+
+  function getUtm() {
+    const cur = readStoredJson(sessionStorage, UTM_SESSION_KEY);
+    if (cur && cur.utm_source) return cur;
+    return captureUtm();
+  }
+
+  function trackEvent(eventName, meta) {
+    const name = sanitizeUtmVal(eventName);
+    if (!name) return;
+    const utm = getUtm();
+    const rec = {
+      event: name,
+      page: (window.location.pathname || "/").slice(0, 120),
+      ts: Date.now(),
+      utm_source: utm.utm_source || "",
+      utm_campaign: utm.utm_campaign || "",
+    };
+    if (meta && typeof meta === "object") {
+      Object.keys(meta).slice(0, 6).forEach((k) => {
+        rec[k] = String(meta[k] || "").slice(0, 80);
+      });
+    }
+    try {
+      const prev = readStoredJson(sessionStorage, EVENT_SESSION_KEY);
+      const list = Array.isArray(prev) ? prev : [];
+      list.push(rec);
+      sessionStorage.setItem(EVENT_SESSION_KEY, JSON.stringify(list.slice(-30)));
+    } catch (_) {}
+  }
+
+  function bindLightweightTracking() {
+    captureUtm();
+    trackEvent("page_view");
+    document.addEventListener("click", (e) => {
+      const target = e.target && e.target.closest ? e.target.closest("a, button") : null;
+      if (!target) return;
+      const customEvt = target.getAttribute("data-track-event");
+      if (customEvt) {
+        trackEvent(customEvt, { id: target.id || "" });
+        return;
+      }
+      if (target.id === "btnOpenTrialModal" || target.hasAttribute("data-open-trial-modal")) {
+        trackEvent("cta_trial_modal_open", { src: target.getAttribute("data-open-trial-modal") || target.id || "btn" });
+        return;
+      }
+      const href = String(target.getAttribute("href") || "");
+      if (href.includes("chromewebstore.google.com/detail/jfblmndajchjoajlclkfodeojjhlangp")) {
+        trackEvent("cta_cws_click", { id: target.id || "" });
+      } else if (href.includes("TalktoU_Desktop.exe")) {
+        trackEvent("cta_desktop_download", { id: target.id || "" });
+      } else if (href.includes("buy.polar.sh/")) {
+        trackEvent("cta_polar_checkout", { id: target.id || "" });
+      }
+    }, { passive: true });
+  }
 
   const TALKTOU_BUSINESS_INFO = {
     companyName: "아이오지(IOG)",
@@ -332,6 +442,7 @@
     renderBusinessFooter();
     mountWaveAurora();
     initScrollPillAndAmbient();
+    bindLightweightTracking();
 
     document.querySelectorAll("[data-set-tint]").forEach((el) => {
       el.addEventListener("click", (e) => {
@@ -394,10 +505,12 @@
     }
   }
 
-  // Apply theme attributes early before first paint when loaded in <head>
+  // Apply theme attributes & capture UTM early before first paint when loaded in <head>
   initThemeImmediately();
+  captureUtm();
 
-  window.TalktoUShell = { applyMode, applyTint, applyCustomColor, renderBusinessFooter, hexToRgb };
+  window.TalktoUUtm = { capture: captureUtm, get: getUtm, track: trackEvent };
+  window.TalktoUShell = { applyMode, applyTint, applyCustomColor, renderBusinessFooter, hexToRgb, getUtm, trackEvent };
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", bindShellUI);
