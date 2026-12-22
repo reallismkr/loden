@@ -22,7 +22,7 @@
 
     html, body {
       margin: 0; padding: 0; height: 100%;
-      background: #cfd7cc; color: #18221d;
+      background: #d8d4cb; color: #151c18;
       font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
       word-break: keep-all; letter-spacing: -0.015em; overflow: hidden;
     }
@@ -38,7 +38,7 @@
       flex: 1; min-height: 0;
       display: flex; align-items: stretch; justify-content: center;
       padding: 6px 8px;
-      background: radial-gradient(ellipse at 50% 45%, #dfe6dc 0%, #ccd5c9 62%, #b9c4b6 100%);
+      background: radial-gradient(ellipse at 50% 45%, #e3dfd7 0%, #d4d0c7 65%, #c5c0b6 100%);
     }
     @media (min-width: 640px) {
       .stage { padding: 8px 14px; }
@@ -50,15 +50,15 @@
     .book-spread {
       position: relative; width: 100%; max-width: 1580px; height: 100%;
       display: grid; grid-template-columns: 1fr 1fr;
-      border-radius: 4px;
-      box-shadow: 0 22px 52px -14px rgba(24, 34, 29, 0.42), 0 0 0 1px rgba(24, 34, 29, 0.16);
-      background: #f4f3ee; overflow: hidden;
+      border-radius: 3px;
+      box-shadow: 0 22px 52px -14px rgba(21, 28, 24, 0.36), 0 0 0 1px rgba(21, 28, 24, 0.14);
+      background: #f5f3ec; overflow: hidden;
     }
     .book-single {
       position: relative; width: 100%; max-width: 820px; height: 100%;
-      border-radius: 4px;
-      box-shadow: 0 22px 52px -14px rgba(24, 34, 29, 0.44), 0 0 0 1px rgba(24, 34, 29, 0.16);
-      background: #f4f3ee; overflow: hidden;
+      border-radius: 3px;
+      box-shadow: 0 22px 52px -14px rgba(21, 28, 24, 0.38), 0 0 0 1px rgba(21, 28, 24, 0.14);
+      background: #f5f3ec; overflow: hidden;
     }
 
     .turn-next { animation: wholeTurnNext 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
@@ -73,53 +73,54 @@
     }
 
     .paper-base {
-      background-color: #f4f3ee;
-      background-image: linear-gradient(180deg, rgba(255,255,255,0.3) 0%, rgba(216,219,210,0.12) 100%);
-      color: #18221d;
+      background-color: #f5f3ec;
+      background-image: linear-gradient(180deg, rgba(255,255,255,0.22) 0%, rgba(214,210,198,0.1) 100%);
+      color: #151c18;
     }
     .paper-archive {
-      background-color: #f0ebe1;
-      background-image: linear-gradient(180deg, rgba(255,252,245,0.34) 0%, rgba(205,193,174,0.16) 100%);
-      color: #1e1815;
+      background-color: #f1ebe1;
+      background-image: linear-gradient(180deg, rgba(255,252,245,0.28) 0%, rgba(202,190,172,0.14) 100%);
+      color: #1c1613;
     }
     .paper-archive .mag-body strong,
     .paper-archive .mag-sub strong { color: #7f1d24; font-weight: 800; }
     .paper-archive .dark-callout strong { color: #ebd6a7 !important; }
 
     .spine-left {
-      box-shadow: inset -26px 0 32px -22px rgba(24, 34, 29, 0.25);
-      border-right: 1px solid rgba(24, 34, 29, 0.14);
+      box-shadow: inset -24px 0 30px -22px rgba(21, 28, 24, 0.22);
+      border-right: 1px solid rgba(21, 28, 24, 0.12);
     }
-    .spine-right { box-shadow: inset 26px 0 32px -22px rgba(24, 34, 29, 0.25); }
+    .spine-right { box-shadow: inset 24px 0 30px -22px rgba(21, 28, 24, 0.22); }
 
     .page-inner {
       height: 100%;
       display: flex; flex-direction: column; justify-content: space-between;
-      padding: 16px 16px 14px;
+      padding: 18px 18px 14px;
       overflow-y: auto; position: relative;
     }
     @media (min-width: 640px) {
-      .page-inner { padding: 22px 30px 16px; }
+      .page-inner { padding: 24px 32px 18px; }
     }
     .page-inner::-webkit-scrollbar { width: 6px; }
-    .page-inner::-webkit-scrollbar-thumb { background: rgba(37, 75, 56, 0.3); border-radius: 99px; }
+    .page-inner::-webkit-scrollbar-thumb { background: rgba(37, 75, 56, 0.28); border-radius: 99px; }
 
     .mag-kicker {
-      font-size: calc(clamp(13.5px, 1.5vw, 16px) * var(--font-scale));
-      line-height: 1.5; font-weight: 800; letter-spacing: 0.01em;
+      font-size: calc(clamp(13px, 1.4vw, 15px) * var(--font-scale));
+      line-height: 1.5; font-weight: 800; letter-spacing: 0.02em;
       margin-bottom: 8px !important;
     }
     .mag-h2 {
-      font-size: calc(clamp(20.5px, 2.3vw, 27px) * var(--font-scale));
-      line-height: 1.42; font-weight: 900; letter-spacing: -0.03em;
+      font-family: 'Noto Serif KR', 'KoPubBatang', 'Batang', Georgia, serif;
+      font-size: calc(clamp(22px, 2.35vw, 28px) * var(--font-scale));
+      line-height: 1.36; font-weight: 800; letter-spacing: -0.03em;
     }
     .mag-body {
       font-size: calc(clamp(15px, 1.4vw, 16px) * var(--font-scale));
-      line-height: 1.9;
+      line-height: 1.88;
     }
     .mag-sub {
       font-size: calc(14px * var(--font-scale));
-      line-height: 1.75;
+      line-height: 1.72;
     }
     .mag-cap {
       font-size: calc(12.5px * var(--font-scale));
@@ -132,10 +133,22 @@
 
     .dropcap::first-letter {
       float: left; font-family: 'Noto Serif KR', Georgia, serif;
-      font-size: 2.85em; line-height: 0.86; font-weight: 900;
-      padding-right: 8px; padding-top: 4px; color: #254b38;
+      font-size: 2.95em; line-height: 0.84; font-weight: 800;
+      padding-right: 9px; padding-top: 4px; color: #254b38;
     }
     .dropcap-red::first-letter { color: #7f1d24; }
+    .ed-subhead {
+      font-size: calc(12.5px * var(--font-scale));
+      font-weight: 800; letter-spacing: 0.03em;
+      color: #254b38; margin-bottom: 4px; display: block;
+    }
+    .ed-subhead-red { color: #7f1d24; }
+    .jump-btn-active-main {
+      background: #254b38 !important; color: #f7f5ef !important; border-color: #254b38 !important; font-weight: 700 !important;
+    }
+    .jump-btn-active-archive {
+      background: #7f1d24 !important; color: #f7f5ef !important; border-color: #7f1d24 !important; font-weight: 700 !important;
+    }
     .locked-blur { filter: blur(4.2px); pointer-events: none; opacity: 0.72; user-select: none; -webkit-user-select: none; }
     mark.tts-active {
       background: rgba(24, 34, 29, 0.11);
@@ -155,59 +168,61 @@
   <!-- Screen Reader Live Announcement Region -->
   <div id="srPageStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
-  <!-- Top Navigation Bar (Responsive for mobile reflow) -->
-  <header class="min-h-[46px] bg-[#f4f3ee] border-b border-[#cfd4c8] px-2.5 sm:px-4 py-1.5 flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 z-40 shrink-0">
+  <!-- Top Navigation Bar (B-option: Clean editorial chrome with clear 45~65 button affordance, zero emojis) -->
+  <header class="min-h-[48px] bg-[#efede5] border-b border-[#151c18]/15 px-3 sm:px-4 py-1.5 flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 z-40 shrink-0">
     <div class="flex items-center gap-2">
-      <span class="font-display font-black text-base sm:text-lg tracking-tight text-[#18221d]">REALISM<span class="text-[#254b38]">.</span></span>
-      <span class="text-xs font-semibold text-[#545c56] hidden xl:inline">MAGAZINE VOL.01 (20P · 기준일 2026.12)</span>
-      <span id="tierBadge" class="text-[11px] sm:text-xs px-2 py-0.5 rounded-full bg-[#e5eadc] border border-[#c6d1b9] text-[#254b38] font-bold">창간호 무료 체험</span>
+      <span class="font-display font-black text-base sm:text-lg tracking-[0.04em] text-[#151c18]">REALISM<span class="text-[#254b38]">.</span></span>
+      <span class="text-xs font-semibold text-[#5a625d] hidden xl:inline">VOL.01 · 20P · 2026.12</span>
+      <span id="tierBadge" class="text-[11px] sm:text-xs px-2.5 py-0.5 rounded bg-[#e4ebe0] border border-[#254b38]/25 text-[#254b38] font-bold">창간호 무료 체험</span>
     </div>
 
     <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs">
-      <div class="hidden sm:flex items-center border border-[#c8cdc1] rounded bg-white overflow-hidden">
-        <button onclick="adjustFont(-0.08)" aria-label="글자 작게" class="px-2 py-1 hover:bg-[#e5eadc] text-[#18221d] font-bold cursor-pointer">가-</button>
-        <span id="fontScaleLabel" class="px-1.5 text-[11px] font-mono text-[#545c56] border-x border-[#e4e7df]">100%</span>
-        <button onclick="adjustFont(0.08)" aria-label="글자 크게" class="px-2 py-1 hover:bg-[#e5eadc] text-[#18221d] font-bold cursor-pointer">가+</button>
+      <div class="hidden sm:flex items-center border border-[#151c18]/20 rounded bg-[#faf9f5] overflow-hidden">
+        <button onclick="adjustFont(-0.08)" aria-label="글자 작게" class="px-2 py-1 hover:bg-[#e8ede5] text-[#151c18] font-bold cursor-pointer transition">가-</button>
+        <span id="fontScaleLabel" class="px-1.5 text-[11px] font-mono text-[#5a625d] border-x border-[#151c18]/12">100%</span>
+        <button onclick="adjustFont(0.08)" aria-label="글자 크게" class="px-2 py-1 hover:bg-[#e8ede5] text-[#151c18] font-bold cursor-pointer transition">가+</button>
       </div>
-      <button id="btnRadioStart" onclick="startRadioMode()" class="px-2.5 sm:px-3 py-1.5 rounded bg-[#254b38] hover:bg-[#1c392a] text-white font-bold transition cursor-pointer">
-        📻 <span class="hidden sm:inline">라디오 연속듣기</span><span class="sm:hidden">듣기</span>
+      <button id="btnRadioStart" onclick="startRadioMode()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded bg-[#254b38] hover:bg-[#1c392a] text-[#f7f5ef] font-bold transition cursor-pointer">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+        <span class="hidden sm:inline">오디오 연속듣기</span><span class="sm:hidden">듣기</span>
       </button>
-      <button id="btnMode" class="hidden md:inline-block px-2.5 py-1.5 rounded border border-[#c8cdc1] bg-white hover:border-[#254b38] text-[#18221d] font-semibold transition cursor-pointer">
-        📖 양면 펼침
+      <button id="btnMode" class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded border border-[#151c18]/22 bg-[#faf9f5] hover:border-[#254b38] text-[#151c18] font-semibold transition cursor-pointer">
+        양면 펼침
       </button>
-      <button id="btnCodeModal" class="px-2 sm:px-2.5 py-1.5 rounded border border-[#c8cdc1] bg-white hover:border-[#254b38] text-[#254b38] font-bold transition cursor-pointer">
-        🔑 <span class="hidden sm:inline">멤버십 코드</span><span class="sm:hidden">코드</span>
+      <button id="btnCodeModal" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded border border-[#151c18]/22 bg-[#faf9f5] hover:border-[#254b38] text-[#151c18] font-bold transition cursor-pointer">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+        <span class="hidden sm:inline">멤버십 코드</span><span class="sm:hidden">코드</span>
       </button>
       <div class="flex items-center gap-1">
-        <button id="btnPrev" aria-label="이전 페이지" class="px-2.5 sm:px-3 py-1.5 rounded border border-[#c8cdc1] bg-white hover:bg-[#e5eadc] disabled:opacity-35 font-semibold transition cursor-pointer">◀<span class="hidden sm:inline"> 이전</span></button>
-        <span id="pageLabel" aria-live="polite" class="px-1 sm:px-1.5 font-mono tabular-nums font-bold text-[#18221d] min-w-[66px] sm:min-w-[84px] text-center">표지 (1/20)</span>
-        <div class="hidden sm:flex items-center border border-[#c8cdc1] rounded bg-white overflow-hidden" title="쪽수(1~20) 입력 후 Enter">
-          <input id="pageJumpInput" type="number" min="1" max="20" aria-label="이동할 쪽수 입력" placeholder="쪽" class="w-11 px-1.5 py-1 text-center font-mono text-xs text-[#18221d] outline-none bg-transparent" />
-          <button onclick="jumpFromInput()" class="px-1.5 py-1 bg-[#edf1ea] hover:bg-[#d5e0d7] text-[#254b38] font-bold text-[11px] border-l border-[#d8dbd2] cursor-pointer">이동</button>
+        <button id="btnPrev" aria-label="이전 페이지" class="px-2.5 py-1.5 rounded border border-[#151c18]/22 bg-[#faf9f5] hover:bg-[#e8ede5] disabled:opacity-35 text-[#151c18] font-bold transition cursor-pointer">‹<span class="hidden sm:inline ml-0.5">이전</span></button>
+        <span id="pageLabel" aria-live="polite" class="px-1 sm:px-1.5 font-mono tabular-nums font-bold text-[#151c18] min-w-[66px] sm:min-w-[84px] text-center">표지 (1/20)</span>
+        <div class="hidden sm:flex items-center border border-[#151c18]/20 rounded bg-[#faf9f5] overflow-hidden" title="쪽수(1~20) 입력 후 Enter">
+          <input id="pageJumpInput" type="number" min="1" max="20" aria-label="이동할 쪽수 입력" placeholder="쪽" class="w-11 px-1.5 py-1 text-center font-mono text-xs text-[#151c18] outline-none bg-transparent" />
+          <button onclick="jumpFromInput()" class="px-1.5 py-1 bg-[#e8ede5] hover:bg-[#d5e0d7] text-[#254b38] font-bold text-[11px] border-l border-[#151c18]/12 cursor-pointer">이동</button>
         </div>
-        <button id="btnNext" aria-label="다음 페이지" class="px-2.5 sm:px-3 py-1.5 rounded bg-[#254b38] hover:bg-[#1c392a] text-white font-bold disabled:opacity-35 transition cursor-pointer"><span class="hidden sm:inline">다음 </span>▶</button>
+        <button id="btnNext" aria-label="다음 페이지" class="px-2.5 py-1.5 rounded bg-[#151c18] hover:bg-[#254b38] text-[#f7f5ef] font-bold disabled:opacity-35 transition cursor-pointer"><span class="hidden sm:inline mr-0.5">다음</span>›</button>
       </div>
     </div>
   </header>
 
   <main class="stage"><div id="bookShell" class="book-shell"></div></main>
 
-  <footer class="min-h-[36px] bg-[#f4f3ee] border-t border-[#cfd4c8] px-2.5 sm:px-3 py-1 flex items-center justify-between gap-2 text-xs shrink-0">
+  <footer class="min-h-[38px] bg-[#efede5] border-t border-[#151c18]/15 px-3 py-1.5 flex items-center justify-between gap-2 text-xs shrink-0">
     <nav aria-label="장 바로가기" class="flex items-center gap-1.5 overflow-x-auto">
-      <button data-page="0" data-range="0-0" class="jump-btn px-2 py-0.5 rounded hover:bg-[#e5eadc] text-[#18221d] font-semibold whitespace-nowrap cursor-pointer">1P 표지</button>
-      <button data-page="1" data-range="1-2" class="jump-btn px-2 py-0.5 rounded hover:bg-[#e5eadc] text-[#18221d] font-semibold whitespace-nowrap cursor-pointer">2–3P 목차·공시</button>
-      <button data-page="3" data-range="3-4" class="jump-btn px-2 py-0.5 rounded bg-[#e5eadc] text-[#254b38] font-bold whitespace-nowrap cursor-pointer">4–5P 📈차트·전쟁경제학</button>
-      <button data-page="5" data-range="5-7" class="jump-btn px-2 py-0.5 rounded hover:bg-[#e5eadc] text-[#18221d] font-semibold whitespace-nowrap cursor-pointer">6–8P 🎬KF-21</button>
-      <button data-page="8" data-range="8-10" class="jump-btn px-2 py-0.5 rounded bg-[#e5eadc] text-[#254b38] font-bold whitespace-nowrap cursor-pointer">9–11P 🎬신기전·행주</button>
-      <button data-page="11" data-range="11-11" class="jump-btn px-2 py-0.5 rounded hover:bg-[#f2e2e3] text-[#7f1d24] font-bold whitespace-nowrap cursor-pointer">12P 🔴금기실록 1P</button>
-      <button data-page="12" data-range="12-17" class="jump-btn px-2 py-0.5 rounded bg-[#f2e2e3] text-[#7f1d24] font-bold whitespace-nowrap cursor-pointer">13–18P 🔒마오·검증</button>
-      <button data-page="18" data-range="18-19" class="jump-btn px-2 py-0.5 rounded hover:bg-[#e5eadc] text-[#18221d] font-semibold whitespace-nowrap cursor-pointer">19–20P 혜택·정정</button>
+      <button data-page="0" data-range="0-0" class="jump-btn px-2.5 py-0.5 rounded border border-[#151c18]/15 bg-[#faf9f5] hover:border-[#254b38] text-[#2c3430] font-semibold whitespace-nowrap cursor-pointer transition">01 표지</button>
+      <button data-page="1" data-range="1-2" class="jump-btn px-2.5 py-0.5 rounded border border-[#151c18]/15 bg-[#faf9f5] hover:border-[#254b38] text-[#2c3430] font-semibold whitespace-nowrap cursor-pointer transition">02–03 목차·공시</button>
+      <button data-page="3" data-range="3-4" class="jump-btn px-2.5 py-0.5 rounded border border-[#151c18]/15 bg-[#faf9f5] hover:border-[#254b38] text-[#2c3430] font-semibold whitespace-nowrap cursor-pointer transition">04–05 차트·전쟁경제학</button>
+      <button data-page="5" data-range="5-7" class="jump-btn px-2.5 py-0.5 rounded border border-[#151c18]/15 bg-[#faf9f5] hover:border-[#254b38] text-[#2c3430] font-semibold whitespace-nowrap cursor-pointer transition">06–08 KF-21</button>
+      <button data-page="8" data-range="8-10" class="jump-btn px-2.5 py-0.5 rounded border border-[#151c18]/15 bg-[#faf9f5] hover:border-[#254b38] text-[#2c3430] font-semibold whitespace-nowrap cursor-pointer transition">09–11 신기전·행주</button>
+      <button data-page="11" data-range="11-11" data-archive="1" class="jump-btn px-2.5 py-0.5 rounded border border-[#7f1d24]/25 bg-[#f5eae8] hover:border-[#7f1d24] text-[#7f1d24] font-bold whitespace-nowrap cursor-pointer transition">12 금기실록 1P</button>
+      <button data-page="12" data-range="12-17" data-archive="1" class="jump-btn px-2.5 py-0.5 rounded border border-[#7f1d24]/25 bg-[#f5eae8] hover:border-[#7f1d24] text-[#7f1d24] font-bold whitespace-nowrap cursor-pointer transition">13–18 마오·검증</button>
+      <button data-page="18" data-range="18-19" class="jump-btn px-2.5 py-0.5 rounded border border-[#151c18]/15 bg-[#faf9f5] hover:border-[#254b38] text-[#2c3430] font-semibold whitespace-nowrap cursor-pointer transition">19–20 혜택·정정</button>
     </nav>
-    <span class="hidden xl:inline text-[#545c56] font-medium whitespace-nowrap">📻 전 기사 음성 자동넘김 · <a href="mailto:reallismkr@gmail.com?subject=%5B%EC%A0%95%EC%A0%95%EC%A0%9C%EB%B3%B4%5D%20REALISM%20Vol.01" class="underline hover:text-[#254b38]">오류 제보</a></span>
+    <span class="hidden xl:inline text-[#5a625d] font-medium whitespace-nowrap">전 기사 1.0x 음성 자동넘김 · <a href="mailto:reallismkr@gmail.com?subject=%5B%EC%A0%95%EC%A0%95%EC%A0%9C%EB%B3%B4%5D%20REALISM%20Vol.01" class="underline hover:text-[#254b38]">오류 제보</a></span>
   </footer>
 
   <!-- Persistent Floating Audio Player Dock (Responsive width) -->
-  <div id="audioDock" onclick="event.stopPropagation()" class="hidden fixed bottom-11 right-3 sm:right-4 z-50 bg-[#18221d] text-[#f4f3ee] border border-[#3d574a] shadow-2xl rounded-md transition-all">
+  <div id="audioDock" onclick="event.stopPropagation()" class="hidden fixed bottom-12 right-3 sm:right-4 z-50 bg-[#151c18] text-[#f5f3ec] border border-[#3d574a] shadow-2xl rounded-md transition-all">
     <div id="dockExpanded" class="w-[min(395px,calc(100vw-24px))] p-3 sm:p-3.5">
       <div class="flex items-center justify-between gap-2 mb-2">
         <div class="flex items-center gap-1.5 min-w-0">
@@ -215,62 +230,62 @@
           <span id="dockTitle" class="text-xs font-bold truncate">오디오 재생 중</span>
         </div>
         <div class="flex items-center gap-1.5 shrink-0">
-          <button id="dockSpeedBtn" onclick="event.stopPropagation(); cyclePlaybackSpeed()" class="px-2 py-0.5 rounded bg-[#3a4a42] hover:bg-[#4c6157] text-[#ebd6a7] text-[10.5px] font-mono font-bold cursor-pointer transition" title="클릭 시 재생 배속 전환 (크레딧 0원)">
+          <button id="dockSpeedBtn" onclick="event.stopPropagation(); cyclePlaybackSpeed()" class="px-2 py-0.5 rounded bg-[#3a4a42] hover:bg-[#4c6157] text-[#ebd6a7] text-[10.5px] font-mono font-bold cursor-pointer transition" title="클릭 시 재생 배속 전환">
             1.0x
           </button>
           <button id="dockRadioBtn" onclick="event.stopPropagation(); toggleRadioAutoNext()" class="px-2 py-0.5 rounded bg-[#254b38] text-[#e5eadc] text-[10.5px] font-bold cursor-pointer transition">
-            📻 자동넘김 ON
+            자동넘김 ON
           </button>
           <button onclick="event.stopPropagation(); toggleDockMinimize(true)" class="px-1.5 py-0.5 rounded bg-[#26352e] hover:bg-[#354a40] text-[#c6d1b9] hover:text-white text-xs font-bold cursor-pointer transition" title="플레이어 창 최소화">—</button>
           <button onclick="event.stopPropagation(); stopAudioDock()" class="text-[#9eb0a5] hover:text-white text-sm cursor-pointer px-0.5" title="음성 닫기">✕</button>
         </div>
       </div>
       <div class="flex items-center gap-2">
-        <button id="dockPlayBtn" onclick="event.stopPropagation(); toggleDockPlay()" class="px-2.5 py-1 bg-[#254b38] hover:bg-[#2f5e47] text-white text-xs font-bold rounded cursor-pointer shrink-0">⏸ 정지</button>
-        <button onclick="event.stopPropagation(); playNextAudioTrack()" class="px-2 py-1 bg-[#26352e] hover:bg-[#354a40] text-[#e5eadc] text-xs font-bold rounded cursor-pointer shrink-0">⏭</button>
+        <button id="dockPlayBtn" onclick="event.stopPropagation(); toggleDockPlay()" class="px-2.5 py-1 bg-[#254b38] hover:bg-[#2f5e47] text-white text-xs font-bold rounded cursor-pointer shrink-0">정지</button>
+        <button onclick="event.stopPropagation(); playNextAudioTrack()" class="px-2 py-1 bg-[#26352e] hover:bg-[#354a40] text-[#e5eadc] text-xs font-bold rounded cursor-pointer shrink-0" title="다음 기사">다음</button>
         <input id="dockSeek" type="range" min="0" max="1000" value="0" class="flex-1 accent-[#d5c39c] cursor-pointer" />
         <span id="dockTime" class="text-[11px] font-mono text-[#c6d1b9] shrink-0">0:00 / 0:00</span>
       </div>
     </div>
     <div id="dockMinimized" class="hidden px-3 py-2 flex items-center gap-2">
-      <button id="dockMiniPlayBtn" onclick="event.stopPropagation(); toggleDockPlay()" class="w-6 h-6 rounded-full bg-[#7f1d24] hover:bg-[#99252d] text-white text-[11px] font-bold flex items-center justify-center cursor-pointer shrink-0">⏸</button>
-      <span id="dockMiniLabel" onclick="event.stopPropagation(); toggleDockMinimize(false)" class="text-xs font-bold text-[#f4f3ee] cursor-pointer whitespace-nowrap">음성 해설</span>
-      <button onclick="event.stopPropagation(); toggleDockMinimize(false)" class="px-2 py-0.5 rounded bg-[#254b38] hover:bg-[#2f5e47] text-white text-[11px] font-bold cursor-pointer shrink-0">▲ 펼치기</button>
+      <button id="dockMiniPlayBtn" onclick="event.stopPropagation(); toggleDockPlay()" class="w-6 h-6 rounded-full bg-[#7f1d24] hover:bg-[#99252d] text-white text-[11px] font-bold flex items-center justify-center cursor-pointer shrink-0">||</button>
+      <span id="dockMiniLabel" onclick="event.stopPropagation(); toggleDockMinimize(false)" class="text-xs font-bold text-[#f5f3ec] cursor-pointer whitespace-nowrap">음성 해설</span>
+      <button onclick="event.stopPropagation(); toggleDockMinimize(false)" class="px-2 py-0.5 rounded bg-[#254b38] hover:bg-[#2f5e47] text-white text-[11px] font-bold cursor-pointer shrink-0">펼치기</button>
       <button onclick="event.stopPropagation(); stopAudioDock()" class="text-[#9eb0a5] hover:text-white text-xs cursor-pointer pl-0.5" title="음성 닫기">✕</button>
     </div>
   </div>
 
   <!-- Membership Code Modal (Accessible dialog with Esc close + Focus trap) -->
-  <div id="codeModal" role="dialog" aria-modal="true" aria-labelledby="codeModalTitle" class="hidden fixed inset-0 z-50 bg-[#18221d]/65 backdrop-blur-xs flex items-center justify-center p-4">
-    <div id="codeModalPanel" class="w-full max-w-md rounded-lg bg-[#f4f3ee] border border-[#c8cdc1] p-5 sm:p-6 text-[#18221d] shadow-2xl max-h-[92dvh] overflow-y-auto">
-      <div class="flex items-center justify-between mb-3 border-b border-[#d8dbd2] pb-2">
-        <span class="text-xs font-black tracking-widest text-[#254b38]">REALISM MEMBERSHIP ACCESS</span>
-        <button id="closeModal" type="button" aria-label="모달 닫기" class="text-[#6e756f] hover:text-[#18221d] text-xs cursor-pointer">닫기 ✕</button>
+  <div id="codeModal" role="dialog" aria-modal="true" aria-labelledby="codeModalTitle" class="hidden fixed inset-0 z-50 bg-[#151c18]/65 backdrop-blur-xs flex items-center justify-center p-4">
+    <div id="codeModalPanel" class="w-full max-w-md rounded-md bg-[#f5f3ec] border border-[#151c18]/20 p-5 sm:p-6 text-[#151c18] shadow-2xl max-h-[92dvh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3 border-b border-[#151c18]/15 pb-2">
+        <span class="text-xs font-black tracking-[0.14em] text-[#254b38]">REALISM MEMBERSHIP ACCESS</span>
+        <button id="closeModal" type="button" aria-label="모달 닫기" class="text-[#5a625d] hover:text-[#151c18] text-xs font-bold cursor-pointer">닫기 ✕</button>
       </div>
-      <h2 id="codeModalTitle" class="text-xl font-extrabold mb-1.5">유튜브 멤버십 계급별 열람 코드</h2>
-      <p class="text-sm text-[#545c56] leading-relaxed mb-4">
+      <h2 id="codeModalTitle" class="font-serif-kr text-xl font-extrabold mb-1.5">유튜브 멤버십 계급별 열람 코드</h2>
+      <p class="text-sm text-[#4a534e] leading-relaxed mb-4">
         본 매거진은 유튜브 <strong>리얼리즘(@realism_kr) 멤버십 가입자분들께 매주 발행되는 주간 혜택</strong>입니다.
       </p>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-4 text-xs">
-        <div class="p-3 rounded bg-white border border-[#d8dbd2]">
-          <div class="font-bold text-sm text-[#18221d]">기본 계급 (월 1,990원)</div>
-          <div class="text-[#6e756f] mt-0.5">매거진 본편 + 전 기사 음성 + 야사 1P</div>
+        <div class="p-3 rounded bg-[#faf9f5] border border-[#151c18]/15 border-t-2 border-t-[#254b38]">
+          <div class="font-bold text-sm text-[#151c18]">기본 계급 (월 1,990원)</div>
+          <div class="text-[#5a625d] mt-0.5">매거진 본편 + 전 기사 음성 + 야사 1P</div>
           <div class="text-[#254b38] font-mono font-bold mt-1.5">체험 코드: 1990</div>
         </div>
-        <div class="p-3 rounded bg-[#f9f4f2] border border-[#dec7c9]">
+        <div class="p-3 rounded bg-[#f5eae8] border border-[#7f1d24]/20 border-t-2 border-t-[#7f1d24]">
           <div class="font-bold text-sm text-[#7f1d24]">진정한 후원자 (월 4,990원)</div>
           <div class="text-[#5c4849] mt-0.5">기본 전체 + 금기 실록 뒷부분 무삭제 6P</div>
           <div class="text-[#7f1d24] font-mono font-bold mt-1.5">체험 코드: 4990</div>
         </div>
       </div>
       <div class="flex gap-2 mb-2">
-        <input id="codeInput" type="text" maxlength="4" aria-label="4자리 열람 코드" placeholder="4자리 코드 입력" class="flex-1 px-3 py-2 rounded bg-white border border-[#c8cdc1] text-center font-mono text-base tracking-[0.35em] text-[#18221d] focus:outline-none focus:border-[#254b38]" />
+        <input id="codeInput" type="text" maxlength="4" aria-label="4자리 열람 코드" placeholder="4자리 코드 입력" class="flex-1 px-3 py-2 rounded bg-[#faf9f5] border border-[#151c18]/25 text-center font-mono text-base tracking-[0.35em] text-[#151c18] focus:outline-none focus:border-[#254b38]" />
         <button id="unlockBtn" type="button" class="px-4 py-2 rounded bg-[#254b38] hover:bg-[#1c392a] text-white text-sm font-bold transition cursor-pointer">확인</button>
       </div>
       <p id="codeMsg" aria-live="polite" class="text-xs text-[#254b38] font-semibold min-h-[20px]"></p>
-      <div class="mt-3 pt-3 border-t border-[#d8dbd2] flex flex-wrap items-center justify-between gap-2">
+      <div class="mt-3 pt-3 border-t border-[#151c18]/15 flex flex-wrap items-center justify-between gap-2">
         <a href="https://www.youtube.com/@realism_kr?sub_confirmation=1" target="_blank" rel="noopener" class="text-xs font-bold text-[#254b38] underline">유튜브 멤버십 가입 안내 →</a>
-        <button id="freeTrialBtn" type="button" class="text-xs px-3.5 py-2 rounded bg-[#7f1d24] hover:bg-[#66161c] text-white font-bold transition cursor-pointer">🔓 창간호 전체 무료 열람</button>
+        <button id="freeTrialBtn" type="button" class="text-xs px-3.5 py-2 rounded bg-[#7f1d24] hover:bg-[#66161c] text-white font-bold transition cursor-pointer">창간호 전체 무료 열람</button>
       </div>
     </div>
   </div>
@@ -466,7 +481,7 @@
       applyTtsHighlightForCue(trackId, cueIdx);
     }
     const AUDIO_TRACKS = {
-      lockedInvite: { src: "./assets/audio/audio_locked_invite.mp3?v=1", pageIdx: 12, title: "🔒 진정한 후원자 멤버십 안내" },
+      lockedInvite: { src: "./assets/audio/audio_locked_invite.mp3?v=1", pageIdx: 12, title: "진정한 후원자 멤버십 안내" },
       stock: { src: "./assets/audio/audio_stock.mp3?v=exact_v10", pageIdx: 2, title: "[1/6] 한화에어로 DART 공시·전쟁경제학" },
       kf21: { src: "./assets/audio/audio_kf21.mp3?v=exact_v11", pageIdx: 5, title: "[2/6] KF-21 보라매 X-Ray·지정학 해부" },
       singijeon: { src: "./assets/audio/audio_singijeon.mp3?v=exact_v11", pageIdx: 8, title: "[3/6] 조선 신기전 X-Ray 5단계 발사원리" },
@@ -595,7 +610,7 @@
       const miniLabel = document.getElementById("dockMiniLabel");
       if (miniPlay && miniLabel) {
         const playing = activeAudio && !activeAudio.paused && !activeAudio.ended;
-        miniPlay.textContent = playing ? "⏸" : "▶";
+        miniPlay.textContent = playing ? "||" : "▶";
         miniLabel.textContent = playing ? "음성 재생 중" : "일시정지됨";
       }
       document.querySelectorAll(".inline-audio-btn").forEach(btn => {
@@ -606,19 +621,19 @@
         const label = btn.querySelector("[data-role='label']");
         const status = btn.querySelector("[data-role='status']");
         if (isPlayingThis) {
-          icon.textContent = "⏸";
-          label.textContent = "음성 재생 중단 (클릭하시면 멈춥니다)";
-          status.textContent = "재생 중 · 클릭 시 정지";
+          icon.textContent = "||";
+          label.textContent = "음성 해설 재생 중 (클릭 시 일시정지)";
+          status.textContent = "정지";
           btn.classList.add("ring-2", "ring-[#7f1d24]");
         } else if (isPausedThis) {
           icon.textContent = "▶";
-          label.textContent = "이어서 음성으로 들으실 수 있습니다";
-          status.textContent = "일시정지됨";
+          label.textContent = "이어서 기사 음성 해설 듣기";
+          status.textContent = "이어듣기";
           btn.classList.remove("ring-2", "ring-[#7f1d24]");
         } else {
           icon.textContent = "▶";
-          label.textContent = "클릭하시면 음성으로 들으실 수 있습니다";
-          status.textContent = "음성 듣기 · 자동 넘김";
+          label.textContent = "기사 음성 해설 듣기";
+          status.textContent = "재생";
           btn.classList.remove("ring-2", "ring-[#7f1d24]");
         }
       });
@@ -658,7 +673,7 @@
       radioAutoNext = !radioAutoNext;
       const btn = document.getElementById("dockRadioBtn");
       if (btn) {
-        btn.textContent = radioAutoNext ? "📻 자동넘김 ON" : "📻 자동넘김 OFF";
+        btn.textContent = radioAutoNext ? "자동넘김 ON" : "자동넘김 OFF";
         btn.className = radioAutoNext
           ? "px-2 py-0.5 rounded bg-[#254b38] text-[#e5eadc] text-[10.5px] font-bold cursor-pointer transition"
           : "px-2 py-0.5 rounded bg-[#3a423e] text-[#9eb0a5] text-[10.5px] font-bold cursor-pointer transition";
@@ -668,7 +683,7 @@
     function startRadioMode() {
       radioAutoNext = true;
       const btn = document.getElementById("dockRadioBtn");
-      if (btn) btn.textContent = "📻 자동넘김 ON";
+      if (btn) btn.textContent = "자동넘김 ON";
       jumpToPage(AUDIO_TRACKS.stock.pageIdx);
       playFullAudio("stock", true);
     }
@@ -688,8 +703,8 @@
         jumpToPage(18);
         const titleEl = document.getElementById("dockTitle");
         const playBtn = document.getElementById("dockPlayBtn");
-        if (titleEl) titleEl.textContent = "📻 창간호 전편 음성 완청 완료!";
-        if (playBtn) playBtn.textContent = "▶ 처음부터";
+        if (titleEl) titleEl.textContent = "창간호 전편 음성 완청 완료";
+        if (playBtn) playBtn.textContent = "처음부터";
         updateInlineAudioButtons();
       }
     }
@@ -722,7 +737,7 @@
 
       dock.classList.remove("hidden");
       titleEl.textContent = track.title;
-      playBtn.textContent = "⏸ 정지";
+      playBtn.textContent = "정지";
       dockSeekEl.value = 0;
 
       let appliedStart = false;
@@ -764,7 +779,7 @@
         lastSyncedCuePage = null;
         if (ARCHIVE_TRACK_IDS.has(id)) savedAudioPositions[id] = 0;
         if (radioAutoNext) playNextAudioTrack();
-        else { playBtn.textContent = "▶ 다시 듣기"; updateInlineAudioButtons(); }
+        else { playBtn.textContent = "다시 듣기"; updateInlineAudioButtons(); }
       });
       audio.play().then(() => {
         if (activeAudio !== audio) return;
@@ -788,18 +803,18 @@
       if (activeAudio.ended) {
         activeAudio.currentTime = 0;
         activeAudio.play();
-        playBtn.textContent = "⏸ 정지";
+        playBtn.textContent = "정지";
         updateInlineAudioButtons();
         syncBgmVolume();
         return;
       }
       if (activeAudio.paused) {
         activeAudio.play();
-        playBtn.textContent = "⏸ 정지";
+        playBtn.textContent = "정지";
         if (activeAudioId) syncAudioVisuals(activeAudioId, activeAudio.currentTime);
       } else {
         activeAudio.pause();
-        playBtn.textContent = "▶ 재생";
+        playBtn.textContent = "재생";
         clearTtsHighlight();
       }
       updateInlineAudioButtons();
@@ -815,24 +830,30 @@
       syncBgmVolume();
     }
 
-    // White Audio Banner placed directly ABOVE subheading (with Pause/Stop toggle!)
+    // B-option Editorial Audio Strip (No bulky 2px white box, unmistakable affordance for 45~65)
     function audioBannerHtml(id, isArchive = false) {
-      const accent = isArchive
-        ? "border-[#7f1d24] text-[#7f1d24] hover:bg-[#fdf6f5]"
-        : "border-[#254b38] text-[#254b38] hover:bg-[#f4f7f2]";
+      const wrapCol = isArchive
+        ? "bg-[#eadfd8] hover:bg-[#e4d5cc] border-[#7f1d24]/25"
+        : "bg-[#e8ede5] hover:bg-[#dfe7db] border-[#254b38]/25";
       const iconBg = isArchive ? "bg-[#7f1d24]" : "bg-[#254b38]";
+      const subCol = isArchive ? "text-[#6d484b]" : "text-[#3e5247]";
+      const pillCol = isArchive ? "bg-[#7f1d24] text-[#f3eee5]" : "bg-[#254b38] text-[#f7f5ef]";
+      const subText = isArchive ? "1.0배속 전문 낭독 · 미스테리 BGM 합본" : "1.0배속 전문 낭독 · 페이지 자동 넘김";
       return `
         <div class="mb-4">
           <button
             data-audio-id="${id}"
             onclick="event.stopPropagation(); playFullAudio('${id}')"
-            class="inline-audio-btn w-full flex items-center justify-between gap-3 px-4 py-2.5 rounded-md bg-white border-2 ${accent} shadow-xs transition cursor-pointer text-left"
+            class="inline-audio-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded border ${wrapCol} transition cursor-pointer text-left"
           >
-            <span class="flex items-center gap-2.5">
-              <span data-role="icon" class="w-7 h-7 rounded-full ${iconBg} text-white flex items-center justify-center text-xs font-black shrink-0">▶</span>
-              <span data-role="label" class="text-[14.5px] font-extrabold text-[#18221d]">클릭하시면 음성으로 들으실 수 있습니다</span>
+            <span class="flex items-center gap-2.5 min-w-0">
+              <span data-role="icon" class="w-8 h-8 rounded-full ${iconBg} text-[#f7f5ef] flex items-center justify-center text-xs font-black shrink-0 shadow-xs">▶</span>
+              <span class="min-w-0">
+                <span data-role="label" class="block text-[14px] font-bold text-[#151c18] leading-tight">기사 음성 해설 듣기</span>
+                <span class="block text-[11.5px] ${subCol} mt-0.5">${subText}</span>
+              </span>
             </span>
-            <span data-role="status" class="text-xs font-bold opacity-85 shrink-0">음성 듣기 · 자동 넘김</span>
+            <span data-role="status" class="px-2.5 py-1 rounded ${pillCol} text-[11.5px] font-bold shrink-0">재생</span>
           </button>
         </div>
       `;
@@ -904,11 +925,11 @@
           tvWrap.innerHTML = `<iframe src="https://s.tradingview.com/widgetembed/?symbol=KRX%3A012450&interval=D&hidesidetoolbar=1&symboledit=0&saveimage=0&toolbarbg=f4f3ee&studies=MACD%40tv-basicstudies&theme=light&style=1&timezone=Asia%2FSeoul&locale=kr" class="w-full h-64 border-0 bg-white" loading="lazy"></iframe>`;
           tvWrap.dataset.loaded = "1";
         }
-        btn.textContent = "📊 자체 차트 보기";
+        btn.textContent = "자체 차트 보기";
       } else {
         tvWrap.classList.add("hidden");
         proWrap.classList.remove("hidden");
-        btn.textContent = "🌐 TradingView 실시간 시세";
+        btn.textContent = "TradingView 실시간 시세";
       }
     }
 
@@ -919,11 +940,13 @@
 
     function lockOverlayHtml(caseNum) {
       return `
-        <div style="background:rgba(240,235,225,0.46);" class="absolute inset-0 z-20 flex flex-col items-center justify-center p-4 sm:p-8 text-center">
-          <div style="background:rgba(244,243,238,0.97);" class="w-full max-w-[390px] p-5 sm:p-7 rounded-md border border-[#c9b3a0] border-t-4 border-t-[#7f1d24] shadow-2xl flex flex-col items-center">
-            <div class="w-11 h-11 rounded-full bg-[#f5ebe8] border border-[#c9a3a6] flex items-center justify-center text-xl mb-2.5">🔒</div>
+        <div style="background:rgba(241,235,225,0.48);" class="absolute inset-0 z-20 flex flex-col items-center justify-center p-4 sm:p-8 text-center">
+          <div style="background:rgba(245,243,236,0.97);" class="w-full max-w-[390px] p-5 sm:p-7 rounded-md border border-[#1c1613]/18 border-t-4 border-t-[#7f1d24] shadow-2xl flex flex-col items-center">
+            <div class="w-11 h-11 rounded-full bg-[#f4e8e6] border border-[#7f1d24]/30 text-[#7f1d24] flex items-center justify-center mb-2.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
             <span class="text-xs font-extrabold tracking-[0.14em] text-[#7f1d24] uppercase mb-1">진정한 후원자 전용 · 금기 실록 ${caseNum}/7</span>
-            <h3 class="text-xl sm:text-2xl font-black text-[#1e1815] mb-2 font-serif-kr leading-snug">상위 계급 전용 지면입니다</h3>
+            <h3 class="text-xl sm:text-2xl font-black text-[#1c1613] mb-2 font-serif-kr leading-snug">상위 계급 전용 지면입니다</h3>
             <p class="text-[14px] text-[#3a302b] leading-relaxed mb-2.5 font-medium">
               금기 실록 뒷부분 무삭제 6P는 <strong class="text-[#7f1d24]">월 4,990원 (진정한 후원자)</strong> 멤버십에게 공개됩니다.
             </p>
@@ -932,13 +955,13 @@
             </p>
             <div class="flex flex-col gap-2 w-full">
               <button type="button" onclick="unlockVol01Free()" class="w-full py-2.5 px-4 rounded bg-[#254b38] hover:bg-[#1c392a] text-white font-bold text-sm shadow transition cursor-pointer">
-                🔓 창간호 무료 체험으로 뒷부분 전체 열기
+                창간호 무료 체험으로 뒷부분 전체 열기
               </button>
-              <button type="button" onclick="openCodeModal()" class="w-full py-2 px-4 rounded bg-white hover:bg-[#f4f3ee] border border-[#c8cdc1] text-[#18221d] font-semibold text-sm transition cursor-pointer">
-                🔑 진정한 후원자 열람 코드 입력 (4990)
+              <button type="button" onclick="openCodeModal()" class="w-full py-2 px-4 rounded bg-[#faf9f5] hover:bg-[#efede5] border border-[#151c18]/22 text-[#151c18] font-semibold text-sm transition cursor-pointer">
+                진정한 후원자 열람 코드 입력 (4990)
               </button>
-              <a href="https://tolog.kr/mag/" target="_blank" rel="noopener" class="w-full py-2 px-4 rounded bg-[#f7ecea] hover:bg-[#efe0de] border border-[#d6b2b5] text-[#7f1d24] font-bold text-xs transition text-center">
-                ▶ 유튜브 멤버십 혜택·가입 안내 보기
+              <a href="https://tolog.kr/mag/" target="_blank" rel="noopener" class="w-full py-2 px-4 rounded bg-[#f5eae8] hover:bg-[#eddcd9] border border-[#7f1d24]/25 text-[#7f1d24] font-bold text-xs transition text-center">
+                유튜브 멤버십 혜택·가입 안내 보기 →
               </a>
             </div>
           </div>
@@ -947,25 +970,26 @@
     }
 
     function runningHeader(section, pageNum, isArchive = false, rightExtraHtml = "") {
-      const borderCol = isArchive ? "border-[#b89f87]" : "border-[#b8c1b5]";
+      const borderCol = isArchive ? "border-[#7f1d24]/25" : "border-[#151c18]/20";
       const accentCol = isArchive ? "text-[#7f1d24]" : "text-[#254b38]";
+      const numCol = isArchive ? "text-[#6e5c54]" : "text-[#5a625d]";
       return `
-        <div class="flex items-center justify-between gap-2 border-b-2 ${borderCol} pb-2.5 mb-4 shrink-0">
-          <span class="text-[15px] font-black tracking-[0.03em] ${accentCol}">${section}</span>
+        <div class="flex items-center justify-between gap-2 border-b ${borderCol} pb-2 mb-4 shrink-0">
+          <span class="text-[12px] font-bold tracking-[0.04em] ${accentCol}">${section}</span>
           <div class="flex items-center gap-2.5 shrink-0">
             ${rightExtraHtml}
-            <span class="text-base font-mono font-black text-[#545c56]">${String(pageNum).padStart(2, "0")}</span>
+            <span class="text-[12px] font-mono font-bold ${numCol}">${String(pageNum).padStart(2, "0")}</span>
           </div>
         </div>
       `;
     }
 
     function runningFooter(leftText, rightText, isArchive = false) {
-      const borderCol = isArchive ? "border-[#d8cbb9]" : "border-[#d8dbd2]";
+      const borderCol = isArchive ? "border-[#7f1d24]/18" : "border-[#151c18]/15";
       return `
-        <div class="mt-4 pt-2.5 border-t ${borderCol} flex items-center justify-between text-xs text-[#6e756f] shrink-0">
+        <div class="mt-4 pt-2.5 border-t ${borderCol} flex items-center justify-between text-xs text-[#646c67] shrink-0">
           <span>${leftText}</span>
-          <span class="font-bold">${rightText}</span>
+          <span class="font-bold text-[#3f4843]">${rightText}</span>
         </div>
       `;
     }
@@ -1046,41 +1070,41 @@
                 <div class="text-right text-sm font-bold text-[#254b38] mt-2 font-serif-kr">— 리얼리즘 편집장</div>
               </div>
 
-              <div class="border-t-2 border-[#18221d] pt-3.5 mb-3.5">
+              <div class="border-t-2 border-[#151c18] pt-3.5 mb-3.5">
                 <div class="flex flex-wrap items-center justify-between gap-1 mb-2.5">
-                  <span class="text-base font-black text-[#18221d]">VOL.01 각 장에서 확인할 질문 &amp; 목차</span>
-                  <span class="text-xs font-bold text-[#254b38]">전 기사 음성 해설 제공</span>
+                  <span class="text-sm font-extrabold text-[#151c18]">VOL.01 각 장에서 확인할 질문 &amp; 목차</span>
+                  <span class="text-xs font-bold text-[#254b38]">전 기사 음성 해설 수록</span>
                 </div>
-                <div class="space-y-2.5 mag-sub">
-                  <div class="flex justify-between gap-2 border-b border-dotted border-[#c8cdc1] pb-2">
-                    <span><strong class="font-mono text-[#254b38] mr-1.5">03–05</strong> <strong>한화에어로스페이스</strong> — 계약부채와 유럽 탄약고는 무엇을 말하는가?</span>
-                    <span class="text-xs font-bold text-[#254b38] shrink-0">기본 계급</span>
+                <div class="divide-y divide-[#151c18]/14 mag-sub">
+                  <div class="py-2 flex items-center justify-between gap-2">
+                    <span class="flex items-baseline gap-2.5"><strong class="font-display text-[16px] font-black text-[#254b38] w-16 whitespace-nowrap shrink-0">03–05</strong> <span><strong class="text-[#151c18]">한화에어로스페이스</strong> — 계약부채와 유럽 탄약고는 무엇을 말하는가?</span></span>
+                    <span class="px-2 py-0.5 rounded bg-[#e8ede5] text-[11px] font-bold text-[#254b38] shrink-0">기본 계급</span>
                   </div>
-                  <div class="flex justify-between gap-2 border-b border-dotted border-[#c8cdc1] pb-2">
-                    <span><strong class="font-mono text-[#254b38] mr-1.5">06–08</strong> <strong>KF-21 보라매</strong> — F-35의 틈새 시장과 남은 수출 변수는 무엇인가?</span>
-                    <span class="text-xs font-bold text-[#254b38] shrink-0">기본 계급</span>
+                  <div class="py-2 flex items-center justify-between gap-2">
+                    <span class="flex items-baseline gap-2.5"><strong class="font-display text-[16px] font-black text-[#254b38] w-16 whitespace-nowrap shrink-0">06–08</strong> <span><strong class="text-[#151c18]">KF-21 보라매</strong> — F-35의 틈새 시장과 남은 수출 변수는 무엇인가?</span></span>
+                    <span class="px-2 py-0.5 rounded bg-[#e8ede5] text-[11px] font-bold text-[#254b38] shrink-0">기본 계급</span>
                   </div>
-                  <div class="flex justify-between gap-2 border-b border-dotted border-[#c8cdc1] pb-2">
-                    <span><strong class="font-mono text-[#8a6830] mr-1.5">09–11</strong> <strong>조선 신기전·화차</strong> — 15세기 표준화 설계와 1593년 행주 화차의 실제는?</span>
-                    <span class="text-xs font-bold text-[#8a6830] shrink-0">기본 계급</span>
+                  <div class="py-2 flex items-center justify-between gap-2">
+                    <span class="flex items-baseline gap-2.5"><strong class="font-display text-[16px] font-black text-[#8a6830] w-16 whitespace-nowrap shrink-0">09–11</strong> <span><strong class="text-[#151c18]">조선 신기전·화차</strong> — 15세기 표준화 설계와 1593년 행주 화차의 실제는?</span></span>
+                    <span class="px-2 py-0.5 rounded bg-[#efe9dc] text-[11px] font-bold text-[#8a6830] shrink-0">기본 계급</span>
                   </div>
-                  <div class="flex justify-between gap-2 border-b border-dotted border-[#c8cdc1] pb-2">
-                    <span><strong class="font-mono text-[#7f1d24] mr-1.5">12</strong> 🔴 <strong>금기 실록 #01 (맛보기)</strong> — 주치의 리즈쑤이는 무엇을 기록했는가?</span>
-                    <span class="text-xs font-bold text-[#545c56] shrink-0">기본 계급</span>
+                  <div class="py-2 flex items-center justify-between gap-2">
+                    <span class="flex items-baseline gap-2.5"><strong class="font-display text-[16px] font-black text-[#7f1d24] w-16 whitespace-nowrap shrink-0">12</strong> <span><strong class="text-[#151c18]">금기 실록 #01</strong> <span class="text-xs font-bold text-[#7f1d24]">(맛보기)</span> — 주치의 리즈쑤이는 무엇을 기록했는가?</span></span>
+                    <span class="px-2 py-0.5 rounded bg-[#e8ede5] text-[11px] font-bold text-[#254b38] shrink-0">기본 계급</span>
                   </div>
-                  <div class="flex justify-between gap-2 border-b border-dotted border-[#c8cdc1] pb-2 bg-[#f2ebe8] px-2 py-1.5 rounded">
-                    <span><strong class="font-mono text-[#7f1d24] mr-1.5">13–18</strong> 🔒 <strong>금기 실록 #02–#07</strong> — 진료 기록·부인 4인·장위펑·회고록의 사료적 한계</span>
-                    <span class="text-xs font-bold text-[#7f1d24] shrink-0">상위 계급</span>
+                  <div class="py-2 px-2 -mx-2 rounded bg-[#eee5df] flex items-center justify-between gap-2">
+                    <span class="flex items-baseline gap-2.5"><strong class="font-display text-[16px] font-black text-[#7f1d24] w-16 whitespace-nowrap shrink-0">13–18</strong> <span><strong class="text-[#7f1d24]">금기 실록 #02–#07</strong> — 진료 기록·부인 4인·장위펑·회고록의 사료적 한계</span></span>
+                    <span class="px-2 py-0.5 rounded bg-[#7f1d24] text-[11px] font-bold text-[#f7f5ef] shrink-0">후원자</span>
                   </div>
-                  <div class="flex justify-between gap-2 pt-0.5">
-                    <span><strong class="font-mono text-[#254b38] mr-1.5">19–20</strong> 멤버십 혜택 비교 · 6단계 계급장 · 정정 이력 및 오류 신고</span>
-                    <span class="text-xs text-[#545c56] shrink-0">전체 공개</span>
+                  <div class="py-2 flex items-center justify-between gap-2">
+                    <span class="flex items-baseline gap-2.5"><strong class="font-display text-[16px] font-black text-[#254b38] w-16 whitespace-nowrap shrink-0">19–20</strong> <span>멤버십 혜택 비교 · 6단계 계급장 · 정정 이력 및 오류 신고</span></span>
+                    <span class="text-xs font-semibold text-[#5a625d] shrink-0">전체 공개</span>
                   </div>
                 </div>
               </div>
 
-              <div class="p-2.5 bg-[#edf1ea] border border-[#c8cdc1] text-[12px] text-[#3e4842] flex flex-wrap items-center justify-between gap-2">
-                <span><strong>발행일</strong> 2026.12.01 · <strong>최종 수정일</strong> 2026.12.07 (4·3·8·10·12~18쪽 사실관계·인용 정정)</span>
+              <div class="pt-2.5 border-t border-[#151c18]/15 text-[12px] text-[#4a534e] flex flex-wrap items-center justify-between gap-2">
+                <span><strong>발행일</strong> 2026.12.01 · <strong>최종 수정일</strong> 2026.12.07 (사실관계·인용 정정)</span>
                 <a href="mailto:reallismkr@gmail.com?subject=%5B%EC%A0%95%EC%A0%95%EC%A0%9C%EB%B3%B4%5D%20REALISM%20Vol.01" class="font-bold text-[#254b38] underline">오류·정정 제보</a>
               </div>
             </div>
@@ -1096,47 +1120,50 @@
 
               ${audioBannerHtml("stock")}
 
-              <h2 class="mag-h2 text-[#18221d] mb-4">매출표보다 먼저 볼 숫자, '계약부채(선수금)'</h2>
+              <h2 class="mag-h2 text-[#151c18] mb-4">매출표보다 먼저 볼 숫자, ‘계약부채(선수금)’</h2>
 
-              <div class="bg-white border border-[#c8cdc1] mb-4 overflow-x-auto">
-                <div class="bg-[#254b38] text-white px-3.5 py-2 text-xs font-bold flex flex-wrap justify-between gap-1">
-                  <span>📋 지상방산 주요 수출 파이프라인 (공개 공시·보도 종합, 2026.12 기준)</span>
-                  <span class="font-mono text-[#d5e0d7]">수출 비중 70% 안팎</span>
+              <div class="mb-5 overflow-x-auto">
+                <div class="flex flex-wrap items-baseline justify-between gap-1 pb-1.5 border-b-2 border-[#151c18]">
+                  <span class="text-[13px] font-extrabold text-[#151c18]">지상방산 주요 수출 파이프라인 (공개 공시·보도 종합, 2026.12 기준)</span>
+                  <span class="text-xs font-bold text-[#254b38]">수출 비중 70% 안팎</span>
                 </div>
                 <table class="w-full mag-table text-left border-collapse min-w-[340px]">
                   <thead>
-                    <tr class="bg-[#edf1ea] border-b border-[#d8dbd2]">
-                      <th class="py-2 px-3 font-bold">수출국 / 사업</th>
-                      <th class="py-2 px-3 font-bold">핵심 무기</th>
-                      <th class="py-2 px-3 font-bold text-right">진행 상태 (검증)</th>
+                    <tr class="bg-[#eceae1] border-b border-[#151c18]/20 text-[#353d38] text-[12.5px]">
+                      <th class="py-2 px-2.5 font-bold">수출국 / 사업</th>
+                      <th class="py-2 px-2.5 font-bold">핵심 무기</th>
+                      <th class="py-2 px-2.5 font-bold text-right">진행 상태 (검증)</th>
                     </tr>
                   </thead>
-                  <tbody class="divide-y divide-[#e4e7df]">
-                    <tr><td class="py-2 px-3 font-bold">폴란드 1·2차</td><td class="py-2 px-3">K9 · 천무</td><td class="py-2 px-3 text-right text-[#254b38] font-bold">본계약 이행·인도 중</td></tr>
-                    <tr><td class="py-2 px-3 font-bold">루마니아</td><td class="py-2 px-3">K9 54문 / 레드백</td><td class="py-2 px-3 text-right text-[#7f1d24] font-bold">K9 본계약 체결 · 레드백 입찰 추진</td></tr>
-                    <tr><td class="py-2 px-3 font-bold">호주 LAND 400</td><td class="py-2 px-3">레드백 129대</td><td class="py-2 px-3 text-right font-semibold">현지 공장(H-ACE) 생산·인도</td></tr>
-                    <tr><td class="py-2 px-3 font-bold">이집트·미 육군</td><td class="py-2 px-3">K9 · 탄약·모듈</td><td class="py-2 px-3 text-right font-semibold">현지화 생산 · 미 사업 제안 중</td></tr>
+                  <tbody class="divide-y divide-[#151c18]/12">
+                    <tr><td class="py-2 px-2.5 font-bold text-[#151c18]">폴란드 1·2차</td><td class="py-2 px-2.5">K9 · 천무</td><td class="py-2 px-2.5 text-right text-[#254b38] font-bold">본계약 이행·인도 중</td></tr>
+                    <tr class="bg-[#faf9f5]/60"><td class="py-2 px-2.5 font-bold text-[#151c18]">루마니아</td><td class="py-2 px-2.5">K9 54문 / 레드백</td><td class="py-2 px-2.5 text-right text-[#7f1d24] font-bold">K9 본계약 체결 · 레드백 입찰 추진</td></tr>
+                    <tr><td class="py-2 px-2.5 font-bold text-[#151c18]">호주 LAND 400</td><td class="py-2 px-2.5">레드백 129대</td><td class="py-2 px-2.5 text-right font-semibold">현지 공장(H-ACE) 생산·인도</td></tr>
+                    <tr class="bg-[#faf9f5]/60"><td class="py-2 px-2.5 font-bold text-[#151c18]">이집트·미 육군</td><td class="py-2 px-2.5">K9 · 탄약·모듈</td><td class="py-2 px-2.5 text-right font-semibold">현지화 생산 · 미 사업 제안 중</td></tr>
                   </tbody>
                 </table>
               </div>
 
-              <div class="mag-body text-[#222b26] space-y-3.5 mb-4">
+              <div class="mag-body text-[#1a211d] space-y-3.5 mb-5">
                 <p class="dropcap">
-                  <strong>[핵심 주장과 근거]</strong> 방산 기업 재무제표에서 손익계산서의 매출액만큼 중요하게 봐야 할 항목이 유동부채 속 <strong>'계약부채(선수금)'</strong>입니다. 대형 방산 계약은 무기 인도보다 2~3분기 앞서 고객국으로부터 15~30% 수준의 현금 선수금이 유입되는 구조가 많습니다. 따라서 계약부채 추이는 향후 6~12개월 매출 인식 규모를 가늠하는 대표적 선행 지표로 활용됩니다.
+                  방산 기업 재무제표에서 손익계산서의 매출액만큼 중요하게 봐야 할 항목이 유동부채 속 <strong>'계약부채(선수금)'</strong>입니다. 대형 방산 계약은 무기 인도보다 2~3분기 앞서 고객국으로부터 15~30% 수준의 현금 선수금이 유입되는 구조가 많습니다. 따라서 계약부채 추이는 향후 6~12개월 매출 인식 규모를 가늠하는 대표적 선행 지표로 활용됩니다.
                 </p>
                 <p>
                   또한 폴란드행 K9과 천무처럼 선적·인도 시점에 매출이 인식되는 계약은 기상이나 통관 일정이 몇 주만 늦어져도 분기 실적이 다음 분기로 이연됩니다. 1분기 실적이 계절적으로 낮아 보이는 착시가 반복되는 이유입니다.
                 </p>
-                <p>
-                  <strong>[불확실한 부분]</strong> 계약부채가 늘어나더라도 환율 하락, 원재료·인건비 상승, 현지 생산 비중 확대에 따른 마진 희석, 추가 입찰(루마니아 레드백 등) 결과에 따라 실제 영업이익률은 추정치와 달라질 수 있습니다.
-                </p>
+                <div>
+                  <span class="ed-subhead ed-subhead-red">함께 점검할 리스크와 변수</span>
+                  <p>
+                    계약부채가 늘어나더라도 환율 하락, 원재료·인건비 상승, 현지 생산 비중 확대에 따른 마진 희석, 추가 입찰(루마니아 레드백 등) 결과에 따라 실제 영업이익률은 추정치와 달라질 수 있습니다.
+                  </p>
+                </div>
               </div>
 
-              <div class="p-3.5 bg-[#f8f0ee] border border-[#d9b8bb] border-l-4 border-l-[#7f1d24] mag-sub space-y-1.5">
-                <strong class="text-[#7f1d24] text-base block">📌 방산 공시·실적을 읽을 때 흔한 3가지 착시</strong>
-                <div><strong>1. 수주 헤드라인과 매출 시차:</strong> 대형 수주 보도 직후가 아니라 실제 인도 시점에 매출이 반영됩니다.</div>
-                <div><strong>2. 계절성 착시:</strong> 방산 납품은 하반기·4분기에 집중되는 경향이 있어 1분기 실적만으로 연간 추세를 단정하기 어렵습니다.</div>
-                <div><strong>3. 지정학 변동성:</strong> 실적과 무관하게 외교·휴전 뉴스에 따라 단기 주가 변동 폭이 크게 나타납니다.</div>
+              <div class="px-4 py-3.5 bg-[#ece9df] border-t-2 border-t-[#7f1d24] border-b border-b-[#151c18]/15 mag-sub space-y-1.5">
+                <strong class="text-[#7f1d24] text-[13.5px] font-extrabold block mb-1">방산 공시·실적을 읽을 때 흔한 3가지 착시</strong>
+                <div><span class="font-mono font-bold text-[#7f1d24] mr-1.5">01</span><strong>수주 헤드라인과 매출 시차:</strong> 대형 수주 보도 직후가 아니라 실제 인도 시점에 매출이 반영됩니다.</div>
+                <div><span class="font-mono font-bold text-[#7f1d24] mr-1.5">02</span><strong>계절성 착시:</strong> 방산 납품은 하반기·4분기에 집중되는 경향이 있어 1분기 실적만으로 연간 추세를 단정하기 어렵습니다.</div>
+                <div><span class="font-mono font-bold text-[#7f1d24] mr-1.5">03</span><strong>지정학 변동성:</strong> 실적과 무관하게 외교·휴전 뉴스에 따라 단기 주가 변동 폭이 크게 나타납니다.</div>
               </div>
             </div>
             ${runningFooter("기준일: 2026.12 · 원문 자료: 금융감독원 DART 한화에어로스페이스 분기·사업보고서", "한화에어로스페이스 1/3")}
@@ -1151,35 +1178,35 @@
                 "차트 지표 읽기 · 한화에어로스페이스 (012450)",
                 4,
                 false,
-                `<button id="btnToggleLiveTV" onclick="event.stopPropagation(); toggleLiveTradingView()" class="px-2 py-1 rounded bg-[#18221d] hover:bg-[#254b38] text-white text-[11px] font-bold transition cursor-pointer">🌐 실시간 시세</button>`
+                `<button id="btnToggleLiveTV" onclick="event.stopPropagation(); toggleLiveTradingView()" class="px-2.5 py-1 rounded bg-[#151c18] hover:bg-[#254b38] text-[#f7f5ef] text-[11px] font-bold transition cursor-pointer">실시간 시세 전환</button>`
               )}
 
-              <h2 class="mag-h2 text-[#18221d] mb-2.5">수급·추세·매물대, 차트 4대 지표 읽는 법</h2>
+              <h2 class="mag-h2 text-[#151c18] mb-2.5">수급·추세·매물대, 차트 4대 지표 읽는 법</h2>
 
               <div class="flex flex-wrap gap-1.5 mb-2.5">
                 <button data-ind="poc" onclick="event.stopPropagation(); selectIndicator('poc')" class="ind-btn px-2.5 py-1 rounded text-xs font-bold bg-[#254b38] text-white cursor-pointer">① 매물대 POC</button>
-                <button data-ind="ma" onclick="event.stopPropagation(); selectIndicator('ma')" class="ind-btn px-2.5 py-1 rounded text-xs font-semibold bg-white border border-[#c8cdc1] text-[#18221d] cursor-pointer">② 60·120일선</button>
-                <button data-ind="flow" onclick="event.stopPropagation(); selectIndicator('flow')" class="ind-btn px-2.5 py-1 rounded text-xs font-semibold bg-white border border-[#c8cdc1] text-[#18221d] cursor-pointer">③ 외인·기관 수급</button>
-                <button data-ind="macd" onclick="event.stopPropagation(); selectIndicator('macd')" class="ind-btn px-2.5 py-1 rounded text-xs font-semibold bg-white border border-[#c8cdc1] text-[#18221d] cursor-pointer">④ MACD·거래대금</button>
+                <button data-ind="ma" onclick="event.stopPropagation(); selectIndicator('ma')" class="ind-btn px-2.5 py-1 rounded text-xs font-semibold bg-[#faf9f5] border border-[#151c18]/20 text-[#151c18] cursor-pointer">② 60·120일선</button>
+                <button data-ind="flow" onclick="event.stopPropagation(); selectIndicator('flow')" class="ind-btn px-2.5 py-1 rounded text-xs font-semibold bg-[#faf9f5] border border-[#151c18]/20 text-[#151c18] cursor-pointer">③ 외인·기관 수급</button>
+                <button data-ind="macd" onclick="event.stopPropagation(); selectIndicator('macd')" class="ind-btn px-2.5 py-1 rounded text-xs font-semibold bg-[#faf9f5] border border-[#151c18]/20 text-[#151c18] cursor-pointer">④ MACD·거래대금</button>
               </div>
 
-              <div id="proCanvasChartWrap" class="bg-white border border-[#c8cdc1] p-2 mb-3">
-                <div id="chartHoverTip" class="flex flex-wrap items-center justify-between gap-2 px-2 py-1 mb-1.5 bg-[#f4f3ee] border border-[#e4e7df] text-[11.5px] text-[#545c56]">
-                  <span><strong>[교육용 예시 차트]</strong> 캔들에 마우스를 올리면 패턴 수치를 볼 수 있습니다. 실제 시세는 우측 상단 '실시간 시세' 버튼에서 확인하세요.</span>
+              <div id="proCanvasChartWrap" class="bg-[#faf9f5] border border-[#151c18]/18 p-2 mb-3">
+                <div id="chartHoverTip" class="flex flex-wrap items-center justify-between gap-2 px-2 py-1 mb-1.5 bg-[#efede5] border border-[#151c18]/10 text-[11.5px] text-[#4a534e]">
+                  <span><strong>[교육용 예시 차트]</strong> 캔들에 마우스를 올리면 패턴 수치를 볼 수 있습니다. 실제 시세는 우측 상단 '실시간 시세 전환'에서 확인하세요.</span>
                 </div>
                 <div class="w-full h-[225px]">
                   <canvas id="proStockCanvas" class="w-full h-full block cursor-crosshair"></canvas>
                 </div>
               </div>
-              <div id="liveTvChartWrap" class="hidden bg-white border border-[#c8cdc1] p-1 mb-3"></div>
+              <div id="liveTvChartWrap" class="hidden bg-white border border-[#151c18]/18 p-1 mb-3"></div>
 
-              <div id="indicatorExplainBox" class="p-3 bg-white border border-[#c8cdc1] border-t-3 border-t-[#254b38] mb-3"></div>
+              <div id="indicatorExplainBox" class="p-3 bg-[#faf9f5] border-t-2 border-t-[#254b38] border-b border-b-[#151c18]/15 mb-3"></div>
 
-              <div class="p-3.5 bg-[#e5eadc]/85 border border-[#c6d1b9] border-l-4 border-l-[#254b38] mag-sub space-y-2">
-                <strong class="text-[#254b38] text-base block">📋 차트와 공시를 교차 점검하는 3단계 체크리스트</strong>
-                <div><strong>• 1단계 (실적·공시 확인):</strong> 분기 보고서의 계약부채 증감, 수출 비중, 인도 일정 변경 여부를 먼저 확인합니다.</div>
-                <div><strong>• 2단계 (수급·추세 대조):</strong> 뉴스 발표 당일의 단기 변동보다 중장기 이동평균선과 외국인·기관 누적 수급 흐름을 함께 점검합니다.</div>
-                <div><strong>• 불확실한 변수:</strong> 환율 급변, 지정학 협상 국면, 원가·납기 지연에 따라 차트 지표와 실적 흐름은 언제든 달라질 수 있습니다. <em>(본 지면은 교육용 정보 제공 목적이며, 특정 종목의 매수·매도·보유를 권유하지 않습니다.)</em></div>
+              <div class="px-4 py-3.5 bg-[#ece9df] border-t-2 border-t-[#254b38] border-b border-b-[#151c18]/15 mag-sub space-y-2">
+                <strong class="text-[#254b38] text-[13.5px] font-extrabold block">차트와 공시를 교차 점검하는 3단계 체크리스트</strong>
+                <div><span class="font-mono font-bold text-[#254b38] mr-1.5">01</span><strong>실적·공시 확인:</strong> 분기 보고서의 계약부채 증감, 수출 비중, 인도 일정 변경 여부를 먼저 확인합니다.</div>
+                <div><span class="font-mono font-bold text-[#254b38] mr-1.5">02</span><strong>수급·추세 대조:</strong> 뉴스 발표 당일의 단기 변동보다 중장기 이동평균선과 외국인·기관 누적 수급 흐름을 함께 점검합니다.</div>
+                <div><span class="font-mono font-bold text-[#7f1d24] mr-1.5">03</span><strong>불확실한 변수:</strong> 환율 급변, 지정학 협상 국면, 원가·납기 지연에 따라 차트 지표와 실적 흐름은 언제든 달라질 수 있습니다. <em>(본 지면은 교육용 정보 제공 목적이며, 특정 종목의 매수·매도·보유를 권유하지 않습니다.)</em></div>
               </div>
             </div>
             ${runningFooter("기준일: 2026.12 · 원문 자료: KRX 정보데이터시스템 · DART 전자공시", "한화에어로스페이스 2/3")}
@@ -1197,23 +1224,32 @@
                 <span class="text-[#254b38]">유럽 탄약고와 30년 후속 군수 장부의 계산</span>
               </h2>
 
-              <div class="mag-body text-[#222b26] space-y-4 mb-4">
+              <div class="mag-body text-[#1a211d] space-y-4 mb-5">
                 <p class="dropcap">
-                  <strong>[핵심 주장]</strong> 지정학적 휴전 소식이 나올 때마다 방산 수요가 즉시 꺾일 것이라는 우려가 커집니다. 그러나 실제 각국 국방 예산과 탄약 재고 구조를 살펴보면, 신규 무기 도입 못지않게 <strong>고갈된 비축 탄약 재충전과 장기 유지·보수(MRO)</strong>가 수년간의 수요를 떠받치는 핵심 축으로 작동합니다.
+                  지정학적 휴전 소식이 나올 때마다 방산 수요가 즉시 꺾일 것이라는 우려가 커집니다. 그러나 실제 각국 국방 예산과 탄약 재고 구조를 살펴보면, 신규 무기 도입 못지않게 <strong>고갈된 비축 탄약 재충전과 장기 유지·보수(MRO)</strong>가 수년간의 수요를 떠받치는 핵심 축으로 작동합니다.
                 </p>
-                <p>
-                  <strong>[근거 ① 유럽 비축 탄약 고갈]</strong> 우크라이나 지원으로 소진된 155mm 포탄과 화포 재고를 NATO 비축 기준 수준으로 되돌리는 데에는 수년 이상의 증설과 조달 기간이 필요하다는 것이 유럽 주요 국방 연구기관들의 공통된 분석입니다.
-                </p>
-                <p>
-                  <strong>[근거 ② 공급망 납기와 후속 군수]</strong> 서방 대형 방산 기업들이 첨단 플랫폼 중심으로 재편된 사이, 포탄·자주포 대량 생산 설비를 유지해 온 한국 방산 기업들은 빠른 납기 경쟁력을 확보했습니다. 또한 자주포는 본체 인도 이후에도 수십 년간 탄약·포신 교체 등 후속 군수 매출이 뒤따르는 구조입니다.
-                </p>
-                <p>
-                  <strong>[불확실한 부분]</strong> 다만 유럽연합의 역내 조달 확대(Buy European) 기조, 유럽 현지 탄약 공장의 증설 속도, 각국 재정 여력과 정치 일정에 따라 한국 업체의 중장기 수주 점유율은 예상보다 낮아지거나 시기가 늦춰질 수 있습니다.
-                </p>
+                <div>
+                  <span class="ed-subhead">유럽 비축 탄약의 구조적 고갈</span>
+                  <p>
+                    우크라이나 지원으로 소진된 155mm 포탄과 화포 재고를 NATO 비축 기준 수준으로 되돌리는 데에는 수년 이상의 증설과 조달 기간이 필요하다는 것이 유럽 주요 국방 연구기관들의 공통된 분석입니다.
+                  </p>
+                </div>
+                <div>
+                  <span class="ed-subhead">공급망 납기와 30년 후속 군수</span>
+                  <p>
+                    서방 대형 방산 기업들이 첨단 플랫폼 중심으로 재편된 사이, 포탄·자주포 대량 생산 설비를 유지해 온 한국 방산 기업들은 빠른 납기 경쟁력을 확보했습니다. 또한 자주포는 본체 인도 이후에도 수십 년간 탄약·포신 교체 등 후속 군수 매출이 뒤따르는 구조입니다.
+                  </p>
+                </div>
+                <div>
+                  <span class="ed-subhead ed-subhead-red">함께 점검할 리스크와 변수</span>
+                  <p>
+                    다만 유럽연합의 역내 조달 확대(Buy European) 기조, 유럽 현지 탄약 공장의 증설 속도, 각국 재정 여력과 정치 일정에 따라 한국 업체의 중장기 수주 점유율은 예상보다 낮아지거나 시기가 늦춰질 수 있습니다.
+                  </p>
+                </div>
               </div>
 
-              <div class="p-3.5 bg-[#18221d] text-[#f4f3ee] border-l-4 border-[#d5c39c] mag-sub">
-                <strong class="text-[#ebd6a7] block mb-1">📌 원문 자료 &amp; 확인 포인트</strong>
+              <div class="px-4 py-3.5 bg-[#151c18] text-[#f5f3ec] border-t-2 border-t-[#d5c39c] mag-sub">
+                <strong class="text-[#ebd6a7] text-xs tracking-[0.06em] block mb-1">원문 자료 &amp; 확인 포인트</strong>
                 단기 휴전 헤드라인과 함께 <strong>NATO 회원국 국방비 집행률, SIPRI 군비 지출 보고서, DART 분기별 수출 수주잔고</strong>를 교차 확인하는 것이 핵심입니다.
               </div>
             </div>
@@ -1236,34 +1272,34 @@
                   <video autoplay loop muted playsinline controls poster="${ASSETS.kf21}" class="w-full h-full object-cover block">
                     <source src="${ASSETS.kf21Video}" type="video/mp4" />
                   </video>
-                  <div class="absolute top-2 left-2 px-2 py-0.5 bg-[#18221d]/88 text-[#f4f3ee] text-[11px] font-bold pointer-events-none">
-                    🎬 X-Ray 단면 투시 (AI 시뮬레이션)
+                  <div class="absolute top-2 left-2 px-2 py-0.5 bg-[#151c18]/88 text-[#f5f3ec] text-[11px] font-bold tracking-wide pointer-events-none">
+                    X-Ray 단면 투시 (AI 시뮬레이션)
                   </div>
                 </div>
                 <figcaption class="mag-cap text-[#545c56] mt-1">▲ <strong>[AI 재연]</strong> KF-21 내부 구조(기수 AESA → S-덕트 → 쌍발 F414) 시각화 영상</figcaption>
               </figure>
 
-              <div class="mag-body text-[#222b26] space-y-3 mb-3.5">
+              <div class="mag-body text-[#1a211d] space-y-3 mb-4">
                 <p class="dropcap">
                   KF-21을 두고 "내부무장창이 없는 반쪽짜리"라는 비판이 이어지지만, 단계적 진화(블록1→2→3) 전략의 관점에서 보면 의도된 설계 선택입니다. 동체 하단 반매립 무장 구역 주변의 연료탱크와 배관을 외곽으로 우회 배치해, 향후 블록3 단계에서 내부무장창 적용 여지를 남겨 둔 구조가 핵심입니다.
                 </p>
               </div>
 
-              <div class="bg-white border border-[#c8cdc1] overflow-x-auto">
-                <div class="bg-[#18221d] text-white px-3 py-1.5 text-xs font-bold">✈️ 글로벌 주력 전투기 추정 도입가·유지비 비교 (공개 추정치 기준)</div>
+              <div class="overflow-x-auto">
+                <div class="pb-1.5 border-b-2 border-[#151c18] text-[13px] font-extrabold text-[#151c18]">글로벌 주력 전투기 추정 도입가·유지비 비교 (공개 추정치 기준)</div>
                 <table class="w-full mag-table text-left border-collapse min-w-[360px]">
                   <thead>
-                    <tr class="bg-[#edf1ea] border-b border-[#d8dbd2]">
+                    <tr class="bg-[#eceae1] border-b border-[#151c18]/20 text-[12px] text-[#353d38]">
                       <th class="py-2 px-2.5 font-bold">기종</th>
                       <th class="py-2 px-2 font-bold">추정 도입가</th>
                       <th class="py-2 px-2 font-bold">시간당 비행비</th>
                       <th class="py-2 px-2.5 font-bold text-right">무장 통합</th>
                     </tr>
                   </thead>
-                  <tbody class="divide-y divide-[#e4e7df]">
-                    <tr class="bg-[#e5eadc]/55 font-bold"><td class="py-2 px-2.5 text-[#254b38]">KF-21 보라매</td><td class="py-2 px-2">약 8,000만$대</td><td class="py-2 px-2 text-[#254b38]">1만$ 후반 추정</td><td class="py-2 px-2.5 text-right text-[#254b38]">국산 임무컴퓨터</td></tr>
+                  <tbody class="divide-y divide-[#151c18]/12">
+                    <tr class="bg-[#e8ede5]/70 font-bold"><td class="py-2 px-2.5 text-[#254b38]">KF-21 보라매</td><td class="py-2 px-2">약 8,000만$대</td><td class="py-2 px-2 text-[#254b38]">1만$ 후반 추정</td><td class="py-2 px-2.5 text-right text-[#254b38]">국산 임무컴퓨터</td></tr>
                     <tr><td class="py-2 px-2.5 font-bold">F-35A (미국)</td><td class="py-2 px-2">약 8천만~1억$+</td><td class="py-2 px-2 text-[#7f1d24]">약 3.5만~4만$</td><td class="py-2 px-2.5 text-right">미국 승인·ODIN 연동</td></tr>
-                    <tr><td class="py-2 px-2.5 font-bold">라팔 F4 (프랑스)</td><td class="py-2 px-2">약 1억~1.2억$+</td><td class="py-2 px-2">약 2만$ 중반</td><td class="py-2 px-2.5 text-right">프랑스 무장 중심</td></tr>
+                    <tr class="bg-[#faf9f5]/60"><td class="py-2 px-2.5 font-bold">라팔 F4 (프랑스)</td><td class="py-2 px-2">약 1억~1.2억$+</td><td class="py-2 px-2">약 2만$ 중반</td><td class="py-2 px-2.5 text-right">프랑스 무장 중심</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -1334,8 +1370,8 @@
                 </figure>
               </div>
 
-              <div class="p-3 bg-[#e5eadc]/80 border-l-4 border-[#254b38] mag-sub">
-                <strong>📌 확인 포인트:</strong> 블록1(공대공)은 양산 단계에 진입했으나, 공대지 무장(블록2)·내부무장창(블록3)·무인기 연동은 향후 예산과 개발 일정에 따라 구체화됩니다.
+              <div class="px-4 py-3 bg-[#ece9df] border-t-2 border-t-[#254b38] border-b border-b-[#151c18]/15 mag-sub">
+                <strong class="text-[#254b38]">확인 포인트:</strong> 블록1(공대공)은 양산 단계에 진입했으나, 공대지 무장(블록2)·내부무장창(블록3)·무인기 연동은 향후 예산과 개발 일정에 따라 구체화됩니다.
               </div>
             </div>
             ${runningFooter("기준일: 2026.12 · 원문 자료: 방위사업청 · ADD · 한화시스템 공개 브리핑", "KF-21 보라매 2/3")}
@@ -1353,60 +1389,69 @@
                 <span class="text-[#254b38]">KF-21의 틈새 전략과 넘어야 할 관문</span>
               </h2>
 
-              <div class="mag-body text-[#222b26] space-y-2.5 mb-3">
+              <div class="mag-body text-[#1a211d] space-y-3 mb-4">
                 <p class="dropcap">
-                  <strong>[핵심 주장]</strong> KF-21의 주요 수출 무대는 미국 F-35와 정면으로 경쟁하는 시장이라기보다, <strong>F-35 도입이 정치·비용·납기 문제로 어렵거나 서방·유럽 무장을 유연하게 통합하려는 4.5세대 대체 수요</strong>에 맞춰져 있습니다.
+                  KF-21의 주요 수출 무대는 미국 F-35와 정면으로 경쟁하는 시장이라기보다, <strong>F-35 도입이 정치·비용·납기 문제로 어렵거나 서방·유럽 무장을 유연하게 통합하려는 4.5세대 대체 수요</strong>에 맞춰져 있습니다.
                 </p>
-                <p>
-                  <strong>[근거 ① 중동·동남아의 대안 수요]</strong> 사우디아라비아·UAE 등 중동 국가는 이스라엘의 질적 군사우위(QME) 정책 등으로 F-35 도입 문턱이 높습니다. 프랑스 라팔이나 유로파이터 타이푼 같은 경쟁 기종도 존재하지만, KF-21은 상대적으로 합리적인 추정 도입가·유지비와 국산 AESA·유럽 미티어 통합 유연성으로 차별화를 시도합니다.
-                </p>
-                <p>
-                  <strong>[근거 ② 유무인 복합체계(MUM-T) 확장성]</strong> 한국은 복좌형 파생 구상(KF-21EX)과 저피탐 무인기(LOWUS)를 연동하는 유무인 복합체계를 차기 발전 방향으로 연구 중이며, 이는 향후 전력 비대칭을 보완할 카드로 꼽힙니다.
-                </p>
-                <p>
-                  <strong>[불확실한 부분 — 사실관계 정정]</strong> 일각에서 "KF-21은 미국 승인 없이 자유롭게 수출할 수 있다"고 말하지만 이는 사실과 다릅니다. <strong>KF-21에는 미국 GE의 F414 엔진과 미국산 핵심 부품이 탑재되므로, 제3국 수출 시 미국 정부의 재수출 승인(E/L) 절차는 여전히 필수 변수</strong>입니다. 여기에 인도네시아 분담금 문제, 양산 단가 변동, 블록2·3 개발 일정 역시 수출 성사를 좌우할 관문입니다.
-                </p>
+                <div>
+                  <span class="ed-subhead">중동·동남아의 4.5세대 대안 수요</span>
+                  <p>
+                    사우디아라비아·UAE 등 중동 국가는 이스라엘의 질적 군사우위(QME) 정책 등으로 F-35 도입 문턱이 높습니다. 프랑스 라팔이나 유로파이터 타이푼 같은 경쟁 기종도 존재하지만, KF-21은 상대적으로 합리적인 추정 도입가·유지비와 국산 AESA·유럽 미티어 통합 유연성으로 차별화를 시도합니다.
+                  </p>
+                </div>
+                <div>
+                  <span class="ed-subhead">유무인 복합체계(MUM-T) 확장성</span>
+                  <p>
+                    한국은 복좌형 파생 구상(KF-21EX)과 저피탐 무인기(LOWUS)를 연동하는 유무인 복합체계를 차기 발전 방향으로 연구 중이며, 이는 향후 전력 비대칭을 보완할 카드로 꼽힙니다.
+                  </p>
+                </div>
+                <div>
+                  <span class="ed-subhead ed-subhead-red">함께 점검할 변수 — 미 엔진 수출승인(E/L)</span>
+                  <p>
+                    일각에서 "KF-21은 미국 승인 없이 자유롭게 수출할 수 있다"고 말하지만 이는 사실과 다릅니다. <strong>KF-21에는 미국 GE의 F414 엔진과 미국산 핵심 부품이 탑재되므로, 제3국 수출 시 미국 정부의 재수출 승인(E/L) 절차는 여전히 필수 변수</strong>입니다. 여기에 인도네시아 분담금 문제, 양산 단가 변동, 블록2·3 개발 일정 역시 수출 성사를 좌우할 관문입니다.
+                  </p>
+                </div>
               </div>
 
-              <div class="mb-3 bg-white border border-[#c8cdc1] p-2.5 overflow-x-auto">
-                <div class="text-xs font-black text-[#254b38] mb-1.5 flex flex-wrap items-center justify-between gap-1">
-                  <span>🔍 4.5~5세대 수출 전투기 주요 조건 비교</span>
-                  <span class="text-[#545c56] font-semibold">공개 자료·추정 기준</span>
+              <div class="mb-4 overflow-x-auto">
+                <div class="pb-1.5 border-b-2 border-[#151c18] flex flex-wrap items-baseline justify-between gap-1">
+                  <span class="text-[13px] font-extrabold text-[#151c18]">4.5~5세대 수출 전투기 주요 조건 비교</span>
+                  <span class="text-[11.5px] text-[#5a625d] font-semibold">공개 자료·추정 기준</span>
                 </div>
                 <table class="w-full mag-table text-left border-collapse min-w-[360px]">
                   <thead>
-                    <tr class="border-b border-[#cfd4c8] text-[#545c56] text-[12px]">
-                      <th class="py-1 pr-2">구분</th>
-                      <th class="py-1 px-2 text-[#254b38] font-black">KF-21 보라매</th>
-                      <th class="py-1 px-2">미국 F-35A</th>
-                      <th class="py-1 pl-2">프랑스 라팔 F4</th>
+                    <tr class="bg-[#eceae1] border-b border-[#151c18]/20 text-[#353d38] text-[12px]">
+                      <th class="py-1.5 px-2">구분</th>
+                      <th class="py-1.5 px-2 text-[#254b38] font-black">KF-21 보라매</th>
+                      <th class="py-1.5 px-2">미국 F-35A</th>
+                      <th class="py-1.5 px-2">프랑스 라팔 F4</th>
                     </tr>
                   </thead>
-                  <tbody class="divide-y divide-[#eaede6] text-[12.5px]">
+                  <tbody class="divide-y divide-[#151c18]/12 text-[12.5px]">
                     <tr>
-                      <td class="py-1 pr-2 font-bold text-[#18221d]">수출 승인</td>
-                      <td class="py-1 px-2 font-bold text-[#254b38]">상대적 유연 (미 엔진 E/L 필요)</td>
-                      <td class="py-1 px-2 text-[#7f1d24]">미 의회·QME 엄격 통제</td>
-                      <td class="py-1 pl-2">프랑스 독자 승인 (고가)</td>
+                      <td class="py-1.5 px-2 font-bold text-[#151c18]">수출 승인</td>
+                      <td class="py-1.5 px-2 font-bold text-[#254b38]">상대적 유연 (미 엔진 E/L 필요)</td>
+                      <td class="py-1.5 px-2 text-[#7f1d24]">미 의회·QME 엄격 통제</td>
+                      <td class="py-1.5 px-2">프랑스 독자 승인 (고가)</td>
+                    </tr>
+                    <tr class="bg-[#faf9f5]/60">
+                      <td class="py-1.5 px-2 font-bold text-[#151c18]">무장 통합</td>
+                      <td class="py-1.5 px-2 font-bold text-[#254b38]">국산·유럽 무장 통합</td>
+                      <td class="py-1.5 px-2">미국 승인 무장 중심</td>
+                      <td class="py-1.5 px-2">프랑스제 중심</td>
                     </tr>
                     <tr>
-                      <td class="py-1 pr-2 font-bold text-[#18221d]">무장 통합</td>
-                      <td class="py-1 px-2 font-bold text-[#254b38]">국산·유럽 무장 통합</td>
-                      <td class="py-1 px-2">미국 승인 무장 중심</td>
-                      <td class="py-1 pl-2">프랑스제 중심</td>
-                    </tr>
-                    <tr>
-                      <td class="py-1 pr-2 font-bold text-[#18221d]">납기·유지</td>
-                      <td class="py-1 px-2 font-bold text-[#254b38]">중저 유지비 지향</td>
-                      <td class="py-1 px-2">장기 대기 · 고유지비</td>
-                      <td class="py-1 pl-2">수주 잔고로 납기 장기화</td>
+                      <td class="py-1.5 px-2 font-bold text-[#151c18]">납기·유지</td>
+                      <td class="py-1.5 px-2 font-bold text-[#254b38]">중저 유지비 지향</td>
+                      <td class="py-1.5 px-2">장기 대기 · 고유지비</td>
+                      <td class="py-1.5 px-2">수주 잔고로 납기 장기화</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <div class="p-3 bg-[#18221d] text-[#f4f3ee] border-l-4 border-[#d5c39c] mag-sub">
-                <strong class="text-[#ebd6a7] block mb-0.5">📌 원문 자료</strong>
+              <div class="px-4 py-3 bg-[#151c18] text-[#f5f3ec] border-t-2 border-t-[#d5c39c] mag-sub">
+                <strong class="text-[#ebd6a7] text-xs tracking-[0.06em] block mb-0.5">원문 자료</strong>
                 방위사업청·KAI 공식 발표, 미 의회조사국(CRS) 중동 무기이전(QME) 보고서, 미 국무부 ITAR/E/L 규정.
               </div>
             </div>
@@ -1430,15 +1475,15 @@
                     <video id="vidSingijeonXray" autoplay loop playsinline controls poster="${ASSETS.singijeonCutaway}" class="w-full h-full object-cover block">
                       <source src="./assets/singijeon_xray_full.mp4?v=1" type="video/mp4" />
                     </video>
-                    <div class="absolute top-2 left-2 right-2 px-2 py-1 bg-[#18221d]/88 text-[#f4f3ee] text-[11px] font-bold pointer-events-none">
-                      🎬 신기전 X-Ray 해부 (AI 재연)
+                    <div class="absolute top-2 left-2 right-2 px-2 py-1 bg-[#151c18]/88 text-[#f5f3ec] text-[11px] font-bold pointer-events-none">
+                      신기전 X-Ray 해부 (AI 재연)
                     </div>
                   </div>
                   <figcaption class="mag-cap text-[#545c56] mt-1">▲ <strong>[AI 재연]</strong> 도화선 점화 → 한지 약통 연소 → 노즐 추력 → 연쇄 발사</figcaption>
                 </figure>
 
-                <div class="md:col-span-7 bg-white border border-[#c8cdc1] p-3.5 flex flex-col justify-between space-y-2 mag-sub">
-                  <div class="text-sm font-black text-[#7f1d24] border-b border-[#e4e7df] pb-1.5">🔥 X-Ray 내부 투시: 문종화차 100발 발사 5단계</div>
+                <div class="md:col-span-7 bg-[#faf9f5] border-t-2 border-t-[#7f1d24] border-b border-b-[#151c18]/15 p-3.5 flex flex-col justify-between space-y-2 mag-sub">
+                  <div class="text-sm font-extrabold text-[#7f1d24] border-b border-[#151c18]/12 pb-1.5">X-Ray 내부 투시 · 문종화차 100발 발사 5단계</div>
                   <div><strong class="text-[#254b38]">1단계 · 10열 도화선 연쇄 점화:</strong> 뒷판 도화선을 줄별로 연결해 시차를 두고 연쇄 발사함으로써 반동을 분산했습니다.</div>
                   <div><strong class="text-[#254b38]">2단계 · 한지 다층 압착 약통:</strong> 쇠통 대신 한지를 여러 겹 말아 굳힌 약통 안에서 흑색화약이 연소하며 추력을 만듭니다.</div>
                   <div><strong class="text-[#8a6830]">3단계 · 하부 협착 노즐:</strong> 약통 아랫구멍을 좁혀 연소 가스를 빠르게 분출시키는 원리는 현대 고체로켓 노즐과 맞닿아 있습니다.</div>
@@ -1447,23 +1492,23 @@
                 </div>
               </div>
 
-              <div class="bg-[#ecebe3] border border-[#c8cdc1] p-3">
-                <div class="text-sm font-black text-[#18221d] mb-2 flex flex-wrap items-center justify-between gap-1 border-b border-[#d4d7cd] pb-1.5">
-                  <span>📐 1474년 『국조오례서례』 병기도설에 기록된 3가지 공학 특징</span>
+              <div class="bg-[#ece9df] border-t-2 border-t-[#151c18] border-b border-b-[#151c18]/15 p-3.5">
+                <div class="text-[13px] font-extrabold text-[#151c18] mb-2.5 flex flex-wrap items-center justify-between gap-1 border-b border-[#151c18]/15 pb-1.5">
+                  <span>1474년 《국조오례서례》 병기도설에 기록된 3가지 공학 특징</span>
                   <span class="text-xs font-bold text-[#8a6830]">원문 도설 고증</span>
                 </div>
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mag-sub">
-                  <div class="bg-white/90 border border-[#d6d9cf] p-2.5">
-                    <div class="font-black text-[#254b38] mb-1">① 치·푼·리 단위 치수</div>
-                    <p class="text-[13px] leading-[1.58] text-[#222b26]">약통 지름과 화살대 굵기를 치·푼·리(약 0.3mm) 단위로 정밀 기록해 규격 호환성을 높였습니다.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mag-sub">
+                  <div class="border-t border-[#254b38]/40 pt-2">
+                    <div class="font-extrabold text-[#254b38] mb-1">01 · 치·푼·리 단위 치수</div>
+                    <p class="text-[13px] leading-[1.58] text-[#1f2622]">약통 지름과 화살대 굵기를 치·푼·리(약 0.3mm) 단위로 정밀 기록해 규격 호환성을 높였습니다.</p>
                   </div>
-                  <div class="bg-white/90 border border-[#d6d9cf] p-2.5">
-                    <div class="font-black text-[#8a6830] mb-1">② 2단 지연 도화선</div>
-                    <p class="text-[13px] leading-[1.58] text-[#222b26]">대신기전·산화신기전은 추진 연소 후 앞쪽 폭탄(발화통)이 터지도록 지연 점화 구조를 두었습니다.</p>
+                  <div class="border-t border-[#8a6830]/40 pt-2">
+                    <div class="font-extrabold text-[#8a6830] mb-1">02 · 2단 지연 도화선</div>
+                    <p class="text-[13px] leading-[1.58] text-[#1f2622]">대신기전·산화신기전은 추진 연소 후 앞쪽 폭탄(발화통)이 터지도록 지연 점화 구조를 두었습니다.</p>
                   </div>
-                  <div class="bg-white/90 border border-[#d6d9cf] p-2.5">
-                    <div class="font-black text-[#7f1d24] mb-1">③ 들기름 방수 처리</div>
-                    <p class="text-[13px] leading-[1.58] text-[#222b26]">종이 약통의 습기 취약점을 보완하기 위해 겉면에 들기름·송진을 발라 야전 점화 안정성을 높였습니다.</p>
+                  <div class="border-t border-[#7f1d24]/40 pt-2">
+                    <div class="font-extrabold text-[#7f1d24] mb-1">03 · 들기름 방수 처리</div>
+                    <p class="text-[13px] leading-[1.58] text-[#1f2622]">종이 약통의 습기 취약점을 보완하기 위해 겉면에 들기름·송진을 발라 야전 점화 안정성을 높였습니다.</p>
                   </div>
                 </div>
               </div>
@@ -1485,38 +1530,41 @@
                   <video autoplay loop muted playsinline controls poster="${ASSETS.singijeonBattle}" class="w-full h-full object-cover block">
                     <source src="${ASSETS.singijeonVideo}" type="video/mp4" />
                   </video>
-                  <div class="absolute top-2 left-2 px-2 py-0.5 bg-[#18221d]/88 text-[#f4f3ee] text-[11px] font-bold pointer-events-none">
-                    🎬 1593 행주산성 화차 사격 (AI 재연)
+                  <div class="absolute top-2 left-2 px-2 py-0.5 bg-[#151c18]/88 text-[#f5f3ec] text-[11px] font-bold pointer-events-none">
+                    1593 행주산성 화차 사격 (AI 재연)
                   </div>
                 </div>
                 <figcaption class="mag-cap text-[#545c56] mt-1">▲ <strong>[AI 재연]</strong> 1593년 음력 2월 12일(양력 3월 14일) 행주산성 조선군 화차 방어전 상상도</figcaption>
               </figure>
 
-              <div class="mag-body text-[#222b26] space-y-2.5 mb-3">
+              <div class="mag-body text-[#1a211d] space-y-3 mb-4">
                 <p class="dropcap">
-                  <strong>[핵심 주장과 사실 정정]</strong> 1593년 음력 2월 12일(양력 3월 14일) 행주대첩에서 변이중이 제작해 권율 장군에게 보낸 <strong>화차 40여 량</strong>이 왜군의 파상공격을 막아낸 결정적 무기였다는 점은 사료로 확인됩니다. 다만 대중적으로 알려진 것과 달리, <strong>변이중이 행주산성에 올린 주력 화차는 1451년 문종화차(신기전 100발 발사)가 아니라 '승자총통' 40여 정을 장착한 총통기 화차(변이중 화차)</strong>였다는 것이 역사학계의 정설입니다.
+                  1593년 음력 2월 12일(양력 3월 14일) 행주대첩에서 변이중이 제작해 권율 장군에게 보낸 <strong>화차 40여 량</strong>이 왜군의 파상공격을 막아낸 결정적 무기였다는 점은 사료로 확인됩니다. 다만 대중적으로 알려진 것과 달리, <strong>변이중이 행주산성에 올린 주력 화차는 1451년 문종화차(신기전 100발 발사)가 아니라 '승자총통' 40여 정을 장착한 총통기 화차(변이중 화차)</strong>였다는 것이 역사학계의 정설입니다.
                 </p>
                 <p>
-                  <strong>[근거]</strong> 《선조실록》과 《징비록》, 변이중의 문집 기록은 수레 사면에 승자총통을 꽂아 번갈아 쏘며 화력을 유지한 운용 방식을 전합니다. 여기에 15세기 문종화차(1451년, 영국 콩그레브 로켓 1806년보다 약 355년 앞선 로켓 병기)의 표준화 전통이 더해져, 좁은 산비탈을 오르던 왜군 선봉의 진형을 흔드는 데 큰 효과를 냈습니다.
+                  《선조실록》과 《징비록》, 변이중의 문집 기록은 수레 사면에 승자총통을 꽂아 번갈아 쏘며 화력을 유지한 운용 방식을 전합니다. 여기에 15세기 문종화차(1451년, 영국 콩그레브 로켓 1806년보다 약 355년 앞선 로켓 병기)의 표준화 전통이 더해져, 좁은 산비탈을 오르던 왜군 선봉의 진형을 흔드는 데 큰 효과를 냈습니다.
                 </p>
-                <p>
-                  <strong>[불확실한 부분]</strong> 당시 행주산성 조선군 병력은 사료마다 <strong>관군 2,300~2,800명부터 승병(처영)·의병 포함 약 1만 명</strong>까지 기록이 엇갈립니다. 왜군 역시 3만 명 안팎의 대군이 투입되어 총사령관 우키타 히데이에·이시다 미쓰나리·깃카와 히로이에 등이 부상을 입은 것으로 전해지나, 정확한 사상자 수치는 한·일 사료 간 차이가 큽니다.
-                </p>
+                <div>
+                  <span class="ed-subhead ed-subhead-red">사료 간 병력 기록의 차이</span>
+                  <p>
+                    당시 행주산성 조선군 병력은 사료마다 <strong>관군 2,300~2,800명부터 승병(처영)·의병 포함 약 1만 명</strong>까지 기록이 엇갈립니다. 왜군 역시 3만 명 안팎의 대군이 투입되어 총사령관 우키타 히데이에·이시다 미쓰나리·깃카와 히로이에 등이 부상을 입은 것으로 전해지나, 정확한 사상자 수치는 한·일 사료 간 차이가 큽니다.
+                  </p>
+                </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 bg-[#18221d] text-[#f4f3ee] p-3 border-t-2 border-[#d5c39c]">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 bg-[#151c18] text-[#f5f3ec] p-3.5 border-t-2 border-[#d5c39c]">
                 <div class="sm:border-r border-[#33463c] sm:pr-2.5">
-                  <div class="text-[11px] text-[#ebd6a7] font-bold">📌 행주산성 주력 화차</div>
+                  <div class="text-[11px] text-[#ebd6a7] font-bold tracking-wide">행주산성 주력 화차</div>
                   <div class="text-[14px] font-black mt-0.5">변이중 총통 화차 40량</div>
                   <div class="text-[12px] text-[#cfd6d1] mt-0.5">승자총통 다연장 순환 사격</div>
                 </div>
                 <div class="sm:border-r border-[#33463c] sm:pr-2.5">
-                  <div class="text-[11px] text-[#ebd6a7] font-bold">⚖️ 병력 기록 범위</div>
+                  <div class="text-[11px] text-[#ebd6a7] font-bold tracking-wide">병력 기록 범위</div>
                   <div class="text-[14px] font-black mt-0.5">조선 2,300~1만 vs 왜군 3만</div>
                   <div class="text-[12px] text-[#cfd6d1] mt-0.5">《선조실록》·《징비록》 기록 차이</div>
                 </div>
                 <div>
-                  <div class="text-[11px] text-[#ebd6a7] font-bold">📜 로켓 연대 비교</div>
+                  <div class="text-[11px] text-[#ebd6a7] font-bold tracking-wide">로켓 연대 비교</div>
                   <div class="text-[14px] font-black mt-0.5">문종화차(1451) vs 영국(1806)</div>
                   <div class="text-[12px] text-[#cfd6d1] mt-0.5">신기전 체계 약 355년 선행</div>
                 </div>
@@ -1537,43 +1585,52 @@
                 <span class="text-[#254b38]">'표준화된 화차 대량생산'에 매달렸나</span>
               </h2>
 
-              <div class="mag-body text-[#222b26] space-y-3 mb-3.5">
+              <div class="mag-body text-[#1a211d] space-y-3 mb-4">
                 <p class="dropcap">
-                  <strong>[핵심 주장]</strong> 신기전과 문종화차는 단순한 전통 화기가 아니라, 북방 기병에 비해 숙련 궁수와 기병이 부족했던 조선이 <strong>부품 표준화와 비숙련 대량 화력</strong>으로 전력 열세를 메우려 한 국가 군수 프로젝트였습니다.
+                  신기전과 문종화차는 단순한 전통 화기가 아니라, 북방 기병에 비해 숙련 궁수와 기병이 부족했던 조선이 <strong>부품 표준화와 비숙련 대량 화력</strong>으로 전력 열세를 메우려 한 국가 군수 프로젝트였습니다.
                 </p>
-                <p>
-                  <strong>[근거 ① 비숙련 화력 집중과 자급 공정]</strong> 숙련 궁수를 키우는 데는 수년이 걸리지만, 화차는 짧은 훈련을 받은 병사도 도화선 점화만으로 집단 화망을 형성할 수 있었습니다. 조선은 명나라가 통제하던 염초를 국내에서 자급하는 공정을 연구했고, 철보다 조달이 쉬운 닥나무 한지·대나무·소나무 숯을 표준 치수로 제작했습니다.
-                </p>
-                <p>
-                  <strong>[근거 ② 현대 K-방산과의 설계 철학 비교]</strong> 예비 발사틀 교체, 단시간 집중 화력, 국내 조달 기반이라는 15세기 문종화차의 설계 철학은 오늘날 K239 천무 다연장로켓의 모듈 교체·포화 화력 개념과 흥미로운 구조적 유사성을 보입니다.
-                </p>
-                <p>
-                  <strong>[불확실한 부분]</strong> 다만 《국조오례서례》의 정밀 도면이 전국 모든 군영에서 동일한 품질로 상시 대량생산되었는지, 실제 야전에서의 불발률과 운용 수량이 어느 정도였는지는 남아 있는 실물과 기록이 적어 추정 영역으로 남아 있습니다.
-                </p>
-              </div>
-
-              <div class="mb-3.5 bg-white border border-[#c8cdc1] p-3">
-                <div class="text-xs font-black text-[#254b38] mb-2 border-b border-[#e4e7df] pb-1">
-                  🧬 설계 철학 비교: 문종화차(1451) ↔ K239 천무(현대)
+                <div>
+                  <span class="ed-subhead">비숙련 화력 집중과 자급 공정</span>
+                  <p>
+                    숙련 궁수를 키우는 데는 수년이 걸리지만, 화차는 짧은 훈련을 받은 병사도 도화선 점화만으로 집단 화망을 형성할 수 있었습니다. 조선은 명나라가 통제하던 염초를 국내에서 자급하는 공정을 연구했고, 철보다 조달이 쉬운 닥나무 한지·대나무·소나무 숯을 표준 치수로 제작했습니다.
+                  </p>
                 </div>
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[13px] leading-[1.55]">
-                  <div class="bg-[#f4f3ee] p-2 border-l-2 border-[#254b38]">
-                    <div class="font-black text-[#18221d]">① 모듈 교체 장전</div>
-                    <div class="text-[#444e48] mt-0.5">예비 발사틀 교체 ↔ 로켓 포드 고속 교체</div>
-                  </div>
-                  <div class="bg-[#f4f3ee] p-2 border-l-2 border-[#8a6830]">
-                    <div class="font-black text-[#18221d]">② 순간 화력 집중</div>
-                    <div class="text-[#444e48] mt-0.5">연쇄 발사 화망 ↔ 단시간 다연장 포화 사격</div>
-                  </div>
-                  <div class="bg-[#f4f3ee] p-2 border-l-2 border-[#7f1d24]">
-                    <div class="font-black text-[#18221d]">③ 자급 공급망</div>
-                    <div class="text-[#444e48] mt-0.5">염초·한지·대나무 자급 ↔ 추진체·발사대 국내 양산</div>
-                  </div>
+                <div>
+                  <span class="ed-subhead">현대 K-방산과의 설계 철학 비교</span>
+                  <p>
+                    예비 발사틀 교체, 단시간 집중 화력, 국내 조달 기반이라는 15세기 문종화차의 설계 철학은 오늘날 K239 천무 다연장로켓의 모듈 교체·포화 화력 개념과 흥미로운 구조적 유사성을 보입니다.
+                  </p>
+                </div>
+                <div>
+                  <span class="ed-subhead ed-subhead-red">남아 있는 사료적 한계</span>
+                  <p>
+                    다만 《국조오례서례》의 정밀 도면이 전국 모든 군영에서 동일한 품질로 상시 대량생산되었는지, 실제 야전에서의 불발률과 운용 수량이 어느 정도였는지는 남아 있는 실물과 기록이 적어 추정 영역으로 남아 있습니다.
+                  </p>
                 </div>
               </div>
 
-              <div class="p-3 bg-[#f8f0ee] border-l-4 border-[#7f1d24] mag-sub text-[#1e1815]">
-                <strong>🔴 다음 장(12쪽) 예고:</strong> 이제 무기 장부에서 권력의 기록으로 시선을 옮깁니다. 마오쩌둥 전속 주치의 리즈쑤이 회고록을 중심으로, 공식 기록 뒤에 감춰진 중난하이의 사생활과 그 사료적 한계를 7쪽에 걸쳐 검증합니다.
+              <div class="mb-4 bg-[#ece9df] border-t-2 border-t-[#151c18] border-b border-b-[#151c18]/15 p-3.5">
+                <div class="text-[13px] font-extrabold text-[#151c18] mb-2 border-b border-[#151c18]/15 pb-1.5">
+                  설계 철학 비교 · 문종화차(1451) ↔ K239 천무(현대)
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-[13px] leading-[1.55]">
+                  <div class="border-t border-[#254b38]/40 pt-1.5">
+                    <div class="font-extrabold text-[#151c18]">01 · 모듈 교체 장전</div>
+                    <div class="text-[#3f4843] mt-0.5">예비 발사틀 교체 ↔ 로켓 포드 고속 교체</div>
+                  </div>
+                  <div class="border-t border-[#8a6830]/40 pt-1.5">
+                    <div class="font-extrabold text-[#151c18]">02 · 순간 화력 집중</div>
+                    <div class="text-[#3f4843] mt-0.5">연쇄 발사 화망 ↔ 단시간 다연장 포화 사격</div>
+                  </div>
+                  <div class="border-t border-[#7f1d24]/40 pt-1.5">
+                    <div class="font-extrabold text-[#151c18]">03 · 자급 공급망</div>
+                    <div class="text-[#3f4843] mt-0.5">염초·한지·대나무 자급 ↔ 추진체·발사대 국내 양산</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-4 py-3 bg-[#efe7e3] border-t-2 border-t-[#7f1d24] border-b border-b-[#7f1d24]/20 mag-sub text-[#1c1613]">
+                <strong class="text-[#7f1d24]">다음 장(12쪽) 예고:</strong> 이제 무기 장부에서 권력의 기록으로 시선을 옮깁니다. 마오쩌둥 전속 주치의 리즈쑤이 회고록을 중심으로, 공식 기록 뒤에 감춰진 중난하이의 사생활과 그 사료적 한계를 7쪽에 걸쳐 검증합니다.
               </div>
             </div>
             ${runningFooter("기준일: 2026.12 · 원문 자료: 《세종실록》 · 《문종실록》 · 《국조오례서례》", "조선 신기전 3/3")}
@@ -1608,14 +1665,18 @@
                 </figure>
               </div>
 
-              <div class="py-2.5 pl-3.5 pr-3 mb-3 bg-white/88 border-l-4 border-[#7f1d24] font-gmarket text-[14.5px] leading-[1.6] text-[#1e1815] text-left">
-                <span class="block text-[11px] font-sans font-extrabold text-[#7f1d24] mb-0.5">[회고록 증언 요지 · 리즈쑤이 《마오쩌둥의 사생활》]</span>
-                "무도회가 끝나기 전 마오가 젊은 여인의 손을 잡고 옆방 휴게실로 들어가면, 경호원이 복도를 통제한 채 수십 분 뒤 문이 열리곤 했다."
-              </div>
+              <blockquote class="my-4 py-3.5 px-4 bg-[#e9e0d4]/75 border-t border-b border-[#7f1d24]/30 text-left">
+                <p class="font-serif-kr text-[15px] leading-[1.7] text-[#1c1613] font-medium">
+                  “무도회가 끝나기 전 마오가 젊은 여인의 손을 잡고 옆방 휴게실로 들어가면, 경호원이 복도를 통제한 채 수십 분 뒤 문이 열리곤 했다.”
+                </p>
+                <footer class="mt-2 text-[12px] text-[#7f1d24] font-bold">
+                  — 리즈쑤이 회고록 《마오쩌둥의 사생활》 증언 요지
+                </footer>
+              </blockquote>
 
-              <div class="mag-body text-[#261e1a] font-serif-kr space-y-2.5 mb-3">
+              <div class="mag-body text-[#221a16] font-serif-kr space-y-2.5 mb-3">
                 <p class="dropcap dropcap-red">
-                  <strong>[핵심 주장과 근거]</strong> 1954년부터 1976년까지 22년간 마오쩌둥의 전속 주치의로 일한 리즈쑤이(李志綏) 박사는 1994년 미국 망명 후 펴낸 회고록 《마오쩌둥의 사생활》에서 중난하이 춘우당의 이면을 폭로했다. 매주 수·토요일 밤이면 공군 문공단과 철도국 등에서 차출된 젊은 여성들이 무도회에 참석했고, 그중 일부가 옆방 휴게실과 침실로 불려 들어갔다는 증언이다.
+                  1954년부터 1976년까지 22년간 마오쩌둥의 전속 주치의로 일한 리즈쑤이(李志綏) 박사는 1994년 미국 망명 후 펴낸 회고록 《마오쩌둥의 사생활》에서 중난하이 춘우당의 이면을 폭로했다. 매주 수·토요일 밤이면 공군 문공단과 철도국 등에서 차출된 젊은 여성들이 무도회에 참석했고, 그중 일부가 옆방 휴게실과 침실로 불려 들어갔다는 증언이다.
                 </p>
                 <p>
                   회고록에서 가장 큰 파장을 일으킨 대목은 마오가 <strong>트리코모나스 감염 진단을 받고도 치료를 거부한 채</strong> 젊은 여성들과의 관계를 이어갔다는 기록이다. 다만 이 기록은 전속 주치의 개인의 기억과 망명 후 재구성에 기반하고 있어, 중국 측 전직 수행원들의 반박과 사료적 논쟁도 함께 존재한다(18쪽 상세 검증).
@@ -1623,12 +1684,12 @@
               </div>
             </div>
 
-            <div class="p-3 bg-[#f7ecea] border border-[#d6b2b5] border-l-4 border-l-[#7f1d24] flex items-center justify-between gap-2">
-              <div class="mag-sub text-[#1e1815]">
+            <div class="px-4 py-3 bg-[#e9e0d4] border-t-2 border-t-[#7f1d24] border-b border-b-[#7f1d24]/25 flex items-center justify-between gap-2">
+              <div class="mag-sub text-[#1c1613]">
                 <strong class="text-[#7f1d24]">다음 장(13~18쪽)부터 상위 계급(4,990원) 전용 무삭제 6P</strong>
                 <span class="block text-xs text-[#5c4849]">진료실 기록 · 춘우당 선발 구조 · 초대형 침대 · 부인 4인 · 장위펑 · 사료 검증 →</span>
               </div>
-              <span class="text-xl font-bold text-[#7f1d24] shrink-0">🔒</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7f1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </div>
           </div>
         `,
@@ -1649,8 +1710,8 @@
                 <figcaption class="mag-cap text-[#6d5d54] mt-1 font-serif-kr">▲ <strong>[AI 재연]</strong> 1960년대 중난하이 서재 겸 진료실 분위기 재현</figcaption>
               </figure>
 
-              <div class="p-3 bg-white/92 border border-[#d6c8b8] border-l-4 border-l-[#7f1d24] mag-sub font-serif-kr mb-3.5 space-y-1.5">
-                <div class="text-xs font-extrabold text-[#7f1d24]">📋 [회고록 증언 기반 재구성 · 1960년대 초 진료실]</div>
+              <div class="px-4 py-3 bg-[#e9e0d4]/80 border-t-2 border-t-[#7f1d24] border-b border-b-[#7f1d24]/25 mag-sub font-serif-kr mb-3.5 space-y-1.5">
+                <div class="text-xs font-sans font-extrabold text-[#7f1d24]">회고록 증언 기반 재구성 · 1960년대 초 진료실</div>
                 <div><strong>리즈쑤이 증언 요지:</strong> 트리코모나스 감염 소견을 보고하며 상대 여성들에게 전염될 수 있음을 경고했다.</div>
                 <div><strong>마오의 반응 (회고록 인용):</strong> 치료를 거부하며 <em>"내 몸은 어차피 저 젊은 여인들의 몸 안에서 씻겨진다"</em>는 취지로 응수했다고 기록되어 있다.</div>
               </div>
@@ -1694,31 +1755,34 @@
                 </figure>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-3.5 mag-cap">
-                <div class="p-2.5 bg-white/92 border border-[#d6c8b8] border-t-3 border-t-[#7f1d24]">
-                  <strong class="text-[#7f1d24] block mb-0.5">1단계 · 소속 기관 차출</strong>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4 mag-cap">
+                <div class="pt-2 border-t-2 border-t-[#7f1d24]">
+                  <strong class="text-[#7f1d24] block mb-0.5">01 · 소속 기관 차출</strong>
                   공군·육군 문공단과 철도국 등에서 젊은 미혼 여성 인원을 선발
                 </div>
-                <div class="p-2.5 bg-white/92 border border-[#d6c8b8] border-t-3 border-t-[#8a6830]">
-                  <strong class="text-[#8a6830] block mb-0.5">2단계 · 배경·성분 심사</strong>
+                <div class="pt-2 border-t-2 border-t-[#8a6830]">
+                  <strong class="text-[#8a6830] block mb-0.5">02 · 배경·성분 심사</strong>
                   중앙경위국이 가족 배경과 사상, 비밀 유지 가능 여부를 사전 검증
                 </div>
-                <div class="p-2.5 bg-white/92 border border-[#d6c8b8] border-t-3 border-t-[#254b38]">
-                  <strong class="text-[#254b38] block mb-0.5">3단계 · 중난하이 배치</strong>
+                <div class="pt-2 border-t-2 border-t-[#254b38]">
+                  <strong class="text-[#254b38] block mb-0.5">03 · 중난하이 배치</strong>
                   비서·기요원·간호사 직함으로 무도회와 전용 열차 수행에 투입
                 </div>
               </div>
 
-              <div class="mag-body text-[#261e1a] font-serif-kr space-y-2.5">
+              <div class="mag-body text-[#221a16] font-serif-kr space-y-3">
                 <p class="dropcap dropcap-red">
                   대약진운동의 기근으로 전국이 고통받던 시기에도, 중난하이 춘우당에서는 매주 수요일과 토요일 밤 군용 버스로 문공단 여성들을 실어 나르는 무도회가 열렸다고 회고록은 전한다.
                 </p>
                 <p>
-                  <strong>[사료 기반 서술]</strong> 리즈쑤이는 무도회 도중 마오가 특정 여성에게 말을 건네고 인접 휴게실로 함께 이동하는 일이 반복되었다고 기록했다. 특히 그는 <strong>"당시 일부 여성들이 수치심보다 최고 지도자의 선택을 받았다는 자부심을 드러내기도 했다"</strong>고 회고하며, 개인 숭배 체제가 권력 내부의 윤리 감각을 어떻게 마비시켰는지를 지적했다.
+                  리즈쑤이는 무도회 도중 마오가 특정 여성에게 말을 건네고 인접 휴게실로 함께 이동하는 일이 반복되었다고 기록했다. 특히 그는 <strong>"당시 일부 여성들이 수치심보다 최고 지도자의 선택을 받았다는 자부심을 드러내기도 했다"</strong>고 회고하며, 개인 숭배 체제가 권력 내부의 윤리 감각을 어떻게 마비시켰는지를 지적했다.
                 </p>
-                <p>
-                  <strong>[불확실한 부분]</strong> 동원된 인원의 정확한 규모와 각 여성의 구체적 경위는 공식 문서가 공개되지 않아 회고록 및 주변 증언에 의존할 수밖에 없다.
-                </p>
+                <div>
+                  <span class="ed-subhead ed-subhead-red font-sans">사료적 한계</span>
+                  <p>
+                    동원된 인원의 정확한 규모와 각 여성의 구체적 경위는 공식 문서가 공개되지 않아 회고록 및 주변 증언에 의존할 수밖에 없다.
+                  </p>
+                </div>
               </div>
             </div>
             ${runningFooter("기준일: 2026.12 · 원문 자료: 리즈쑤이 회고록 (이미지: AI 재연)", "사건 파일 3/7", true)}
@@ -1758,8 +1822,8 @@
                 </p>
               </div>
 
-              <div class="p-3 bg-white/88 border-l-4 border-[#8a6830] mag-sub font-serif-kr text-[#261e1a]">
-                <strong>📜 역사의 아이러니:</strong> 문화대혁명 기간 홍위병들이 전국의 고서와 전통 문헌을 '구사상'이라며 파괴하던 시기에도, 중난하이 침대 머리맡에는 고전 사서와 도교 문헌이 놓여 있었다.
+              <div class="px-4 py-3 bg-[#e9e0d4]/80 border-t-2 border-t-[#8a6830] border-b border-b-[#8a6830]/25 mag-sub font-serif-kr text-[#221a16]">
+                <strong class="font-sans text-[#8a6830]">역사의 아이러니:</strong> 문화대혁명 기간 홍위병들이 전국의 고서와 전통 문헌을 '구사상'이라며 파괴하던 시기에도, 중난하이 침대 머리맡에는 고전 사서와 도교 문헌이 놓여 있었다.
               </div>
             </div>
             ${runningFooter("기준일: 2026.12 · 원문 자료: 리즈쑤이 회고록 · 중난하이 유적 보존 기록", "사건 파일 4/7", true)}
@@ -1814,8 +1878,8 @@
                 </p>
               </div>
 
-              <div class="dark-callout p-3 bg-[#1e1815] text-[#f4f3ee] border-l-4 border-[#d5c39c] mag-sub">
-                <div class="text-xs font-extrabold text-[#ebd6a7] tracking-wider mb-1">🔥 다음 호(Vol.02) 예고</div>
+              <div class="dark-callout px-4 py-3 bg-[#1c1613] text-[#f5f3ec] border-t-2 border-t-[#d5c39c] mag-sub">
+                <div class="text-xs font-extrabold text-[#ebd6a7] tracking-wider mb-1">NEXT ISSUE · 다음 호(Vol.02) 예고</div>
                 양카이후이의 장남 <strong>마오안잉(毛岸英)</strong>의 6.25 한국전쟁 참전과 미군 폭격 사망 경위('계란볶음밥' 설과 중국 측 반박 자료 교차 검증)를 다음 호에서 다룹니다.
               </div>
             </div>
@@ -1839,8 +1903,8 @@
                   </div>
                   <figcaption class="mag-cap text-[#6d5d54] mt-1 font-serif-kr">▲ <strong>[AI 재연]</strong> 1970~1976년 마오의 생활·기밀 비서를 맡았던 장위펑 컨셉 화보</figcaption>
                 </figure>
-                <div class="sm:col-span-6 p-3 bg-white/92 border border-[#d6c8b8] border-l-4 border-l-[#254b38] mag-sub text-[#261e1a] space-y-2">
-                  <strong class="text-[#254b38] block">⚡ 침실 문턱이 권력의 관문이었던 6년</strong>
+                <div class="sm:col-span-6 px-3.5 py-3 bg-[#e9e0d4]/80 border-t-2 border-t-[#254b38] border-b border-b-[#1c1613]/15 mag-sub text-[#221a16] space-y-2">
+                  <strong class="text-[#254b38] font-sans text-[13px] block">침실 문턱이 권력의 관문이었던 6년</strong>
                   <div>• 1962년 18세 무렵 전용 열차 승무원으로 인연을 맺고, 1970년부터 1976년 서거까지(20대 중반~30대 초반) 중난하이 기밀 비서로 재직했다.</div>
                   <div>• 말년 마오의 불명확한 발음을 알아듣고 전달하는 통로 역할을 맡으며, 정실부인 장칭과 정치국 원로들조차 면담 일정을 그녀와 조율해야 했다.</div>
                 </div>
@@ -1858,8 +1922,8 @@
                 </p>
               </div>
 
-              <div class="p-3 bg-white/90 border border-[#d6c8b8] border-l-4 border-l-[#7f1d24] mag-sub font-serif-kr text-[#261e1a]">
-                <strong>🔑 서거 직후 금고 열쇠 일화:</strong> 1976년 9월 마오 서거 직후 장칭이 기밀 문서 열쇠를 요구했으나, 장위펑이 이를 화궈펑 측에 인계했다는 기록은 4인방 몰락 과정의 주요 장면으로 전해진다.
+              <div class="px-4 py-3 bg-[#e9e0d4]/80 border-t-2 border-t-[#7f1d24] border-b border-b-[#7f1d24]/25 mag-sub font-serif-kr text-[#221a16]">
+                <strong class="font-sans text-[#7f1d24]">서거 직후 금고 열쇠 일화:</strong> 1976년 9월 마오 서거 직후 장칭이 기밀 문서 열쇠를 요구했으나, 장위펑이 이를 화궈펑 측에 인계했다는 기록은 4인방 몰락 과정의 주요 장면으로 전해진다.
               </div>
             </div>
             ${runningFooter("기준일: 2026.12 · 정정: 장위펑 재직 연령 및 화궈펑 메모 일화 구분", "사건 파일 6/7", true)}
@@ -1882,10 +1946,10 @@
                   </div>
                   <figcaption class="mag-cap text-[#6d5d54] mt-1 font-serif-kr">▲ <strong>[AI 재연]</strong> 1994년 랜덤하우스 출간 회고록 사료 컨셉 이미지</figcaption>
                 </figure>
-                <div class="sm:col-span-6 p-3 bg-white/92 border border-[#d6c8b8] mag-sub font-serif-kr space-y-1.5">
-                  <strong class="text-[#7f1d24] block">🔍 학계의 평가와 사료적 한계</strong>
+                <div class="sm:col-span-6 px-3.5 py-3 bg-[#e9e0d4]/80 border-t-2 border-t-[#7f1d24] border-b border-b-[#7f1d24]/20 mag-sub font-serif-kr space-y-1.5">
+                  <strong class="text-[#7f1d24] font-sans text-[13px] block">학계의 평가와 사료적 한계</strong>
                   <div><strong>• 평가:</strong> 앤드루 네이선 등 서방 현대사 학자들은 외교 일정·의료 기록이 기밀 해제 문서와 상당 부분 부합한다는 점에서 중요한 내부 증언으로 평가한다.</div>
-                  <div><strong>• 불확실한 부분:</strong> 문화대혁명 당시 소각된 일기를 사후 기억으로 복원했고, 전직 수행원·장위펑 등이 공개 반박해 <strong>단독 1차 사료로 단정하기에는 교차 검증이 필요</strong>하다.</div>
+                  <div><strong>• 한계:</strong> 문화대혁명 당시 소각된 일기를 사후 기억으로 복원했고, 전직 수행원·장위펑 등이 공개 반박해 <strong>단독 1차 사료로 단정하기에는 교차 검증이 필요</strong>하다.</div>
                 </div>
               </div>
 
@@ -1923,36 +1987,36 @@
 
               <h2 class="mag-h2 text-[#18221d] mb-3.5">매주 발행되는 3대 디지털 혜택</h2>
 
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-4">
-                <div class="p-3 bg-white border border-[#d8dbd2] border-t-4 border-t-[#254b38]">
-                  <div class="text-lg mb-1">📈</div>
-                  <div class="font-extrabold text-sm text-[#18221d] mb-1">공시·무기·역사 심층 분석</div>
-                  <p class="mag-cap text-[#545c56]">핵심 주장·근거·불확실한 변수·원문 자료 순서로 정리한 주간 리포트 수록.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+                <div class="p-3 bg-[#faf9f5] border-t-2 border-t-[#254b38] border-b border-b-[#151c18]/15">
+                  <div class="font-mono text-xs font-bold text-[#254b38] mb-1">01 · ANALYSIS</div>
+                  <div class="font-extrabold text-sm text-[#151c18] mb-1">공시·무기·역사 심층 분석</div>
+                  <p class="mag-cap text-[#4a534e]">핵심 주장·근거·불확실한 변수·원문 자료 순서로 정리한 주간 리포트 수록.</p>
                 </div>
-                <div class="p-3 bg-white border border-[#d8dbd2] border-t-4 border-t-[#8a6830]">
-                  <div class="text-lg mb-1">📻</div>
-                  <div class="font-extrabold text-sm text-[#18221d] mb-1">전 기사 음성 (1,990원부터)</div>
-                  <p class="mag-cap text-[#545c56]">1,990원 기본 계급부터 전 기사 1배속 음성 해설 + 라디오 자동 페이지 넘김 제공.</p>
+                <div class="p-3 bg-[#faf9f5] border-t-2 border-t-[#8a6830] border-b border-b-[#151c18]/15">
+                  <div class="font-mono text-xs font-bold text-[#8a6830] mb-1">02 · AUDIOBOOK</div>
+                  <div class="font-extrabold text-sm text-[#151c18] mb-1">전 기사 음성 (1,990원부터)</div>
+                  <p class="mag-cap text-[#4a534e]">1,990원 기본 계급부터 전 기사 1배속 음성 해설 + 라디오 자동 페이지 넘김 제공.</p>
                 </div>
-                <div class="p-3 bg-[#f8f0ee] border border-[#d9b8bb] border-t-4 border-t-[#7f1d24]">
-                  <div class="text-lg mb-1">🔴</div>
+                <div class="p-3 bg-[#efe7e3] border-t-2 border-t-[#7f1d24] border-b border-b-[#7f1d24]/20">
+                  <div class="font-mono text-xs font-bold text-[#7f1d24] mb-1">03 · ARCHIVE</div>
                   <div class="font-extrabold text-sm text-[#7f1d24] mb-1">19+ 금기 실록 무삭제 7P</div>
                   <p class="mag-cap text-[#544944]">사료와 반박을 교차 검증한 탐사 르포 뒷부분(6P)은 4,990원 상위 계급 전용 공개.</p>
                 </div>
               </div>
 
-              <div class="text-sm font-black text-[#254b38] mb-2">🎖️ 유튜브 댓글 6단계 진급 계급장 배지</div>
+              <div class="text-[13px] font-extrabold text-[#254b38] mb-2">유튜브 댓글 6단계 진급 계급장 배지</div>
               <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-center mb-4">
-                <div class="p-2.5 bg-white border border-[#d8dbd2]"><div class="text-lg font-black text-[#545c56]">━</div><div class="font-bold text-sm">이병</div><div class="text-xs text-[#6e756f]">신규 가입</div></div>
-                <div class="p-2.5 bg-white border border-[#d8dbd2]"><div class="text-lg font-black text-[#254b38]">≡</div><div class="font-bold text-sm">상병</div><div class="text-xs text-[#6e756f]">1개월 유지</div></div>
-                <div class="p-2.5 bg-white border border-[#d8dbd2]"><div class="text-lg font-black text-[#254b38]">≣</div><div class="font-bold text-sm">병장</div><div class="text-xs text-[#6e756f]">2개월 유지</div></div>
-                <div class="p-2.5 bg-white border border-[#d8dbd2]"><div class="text-lg font-black text-[#8a6830]">◆◆◆</div><div class="font-bold text-sm">대위</div><div class="text-xs text-[#6e756f]">6개월 유지</div></div>
-                <div class="p-2.5 bg-white border border-[#d8dbd2]"><div class="text-lg font-black text-[#8a6830]">✿✿✿</div><div class="font-bold text-sm">대령</div><div class="text-xs text-[#6e756f]">12개월 유지</div></div>
-                <div class="p-2.5 bg-[#e5eadc] border border-[#254b38]"><div class="text-lg font-black text-[#7f1d24]">★</div><div class="font-bold text-sm text-[#254b38]">★ 장군</div><div class="text-xs text-[#254b38] font-bold">24개월 유지</div></div>
+                <div class="p-2.5 bg-[#faf9f5] border border-[#151c18]/15"><div class="text-lg font-black text-[#545c56]">━</div><div class="font-bold text-sm">이병</div><div class="text-xs text-[#6e756f]">신규 가입</div></div>
+                <div class="p-2.5 bg-[#faf9f5] border border-[#151c18]/15"><div class="text-lg font-black text-[#254b38]">≡</div><div class="font-bold text-sm">상병</div><div class="text-xs text-[#6e756f]">1개월 유지</div></div>
+                <div class="p-2.5 bg-[#faf9f5] border border-[#151c18]/15"><div class="text-lg font-black text-[#254b38]">≣</div><div class="font-bold text-sm">병장</div><div class="text-xs text-[#6e756f]">2개월 유지</div></div>
+                <div class="p-2.5 bg-[#faf9f5] border border-[#151c18]/15"><div class="text-lg font-black text-[#8a6830]">◆◆◆</div><div class="font-bold text-sm">대위</div><div class="text-xs text-[#6e756f]">6개월 유지</div></div>
+                <div class="p-2.5 bg-[#faf9f5] border border-[#151c18]/15"><div class="text-lg font-black text-[#8a6830]">✿✿✿</div><div class="font-bold text-sm">대령</div><div class="text-xs text-[#6e756f]">12개월 유지</div></div>
+                <div class="p-2.5 bg-[#e8ede5] border border-[#254b38]"><div class="text-lg font-black text-[#7f1d24]">★</div><div class="font-bold text-sm text-[#254b38]">장군</div><div class="text-xs text-[#254b38] font-bold">24개월 유지</div></div>
               </div>
 
-              <div class="p-3.5 bg-white border border-[#d8dbd2] border-l-4 border-l-[#254b38] mag-sub space-y-1.5">
-                <strong class="text-[#254b38] block">📝 정정 이력 &amp; 오류 신고 안내</strong>
+              <div class="px-4 py-3.5 bg-[#ece9df] border-t-2 border-t-[#254b38] border-b border-b-[#151c18]/15 mag-sub space-y-1.5">
+                <strong class="text-[#254b38] text-[13.5px] font-extrabold block">정정 이력 &amp; 오류 신고 안내</strong>
                 <div class="text-[13px]"><strong>• 2026.12.07 정정:</strong> 4쪽 매매 유도 문구 제거 및 예시 차트 표기 / 3쪽 루마니아 K9·레드백 구분 / 8쪽 미 엔진 수출승인(E/L) 명시 / 10쪽 행주대첩 변이중 총통 화차 및 병력 범위 정정 / 12~18쪽 인용·재연 구분 및 이미지 출처 표기.</div>
                 <div class="text-[13px]"><strong>• 오류·정정 제보:</strong> 본문·차트·오디오에서 사실 오류를 발견하시면 <a href="mailto:reallismkr@gmail.com?subject=%5B%EC%A0%95%EC%A0%95%EC%A0%9C%EB%B3%B4%5D%20REALISM%20Vol.01" class="font-bold text-[#254b38] underline">reallismkr@gmail.com</a>으로 알려주시면 검토 후 본문·차트·오디오를 함께 정정하고 이력을 남깁니다.</div>
               </div>
@@ -1981,27 +2045,27 @@
                 <div class="text-xs font-bold tracking-widest text-[#6e756f]">TIER 01 · 기본 계급</div>
                 <div class="text-2xl sm:text-3xl font-black mt-1">월 1,990원</div>
                 <ul class="mt-3 space-y-2 text-sm text-[#2b342f]">
-                  <li>✔ <strong>주간 REALISM 매거진 본편 (매주 발행)</strong></li>
-                  <li>✔ <strong>방산 공시 · 무기 X-Ray · 역사 심층 분석 3편</strong></li>
-                  <li>✔ <strong>전 기사 1배속 음성 해설 + 라디오 자동넘김</strong></li>
-                  <li>✔ <strong>금기 실록 1P 맛보기 + 6단계 계급장 배지</strong></li>
+                  <li>• <strong>주간 REALISM 매거진 본편 (매주 발행)</strong></li>
+                  <li>• <strong>방산 공시 · 무기 X-Ray · 역사 심층 분석 3편</strong></li>
+                  <li>• <strong>전 기사 1배속 음성 해설 + 라디오 자동넘김</strong></li>
+                  <li>• <strong>금기 실록 1P 맛보기 + 6단계 계급장 배지</strong></li>
                 </ul>
               </div>
 
-              <div style="background:#f4f3ee;" class="p-4 sm:p-6 text-[#18221d] border-t-4 border-[#7f1d24] relative shadow-xl">
+              <div style="background:#f5f3ec;" class="p-4 sm:p-6 text-[#151c18] border-t-4 border-[#7f1d24] relative shadow-xl">
                 <span class="absolute top-3 right-3 px-2 py-0.5 bg-[#7f1d24] text-white text-[11px] font-bold">추천 계급</span>
                 <div class="text-xs font-bold tracking-widest text-[#7f1d24]">TIER 02 · 진정한 후원자</div>
                 <div class="text-2xl sm:text-3xl font-black mt-1">월 4,990원</div>
                 <ul class="mt-3 space-y-1.5 text-sm text-[#2b342f]">
-                  <li class="px-1">✔ <strong>기본 계급(1,990원) 전체 혜택 100% 포함</strong></li>
-                  <li class="px-2 py-1 rounded bg-[#f7e7e8] border-l-4 border-[#7f1d24] text-[#7f1d24] font-extrabold">
-                    ★ 매주 19+ 금기 실록 뒷부분 무삭제 6P 열람
+                  <li class="px-1">• <strong>기본 계급(1,990원) 전체 혜택 100% 포함</strong></li>
+                  <li class="px-2.5 py-1.5 bg-[#efe4e2] border-l-2 border-[#7f1d24] text-[#7f1d24] font-extrabold">
+                    매주 19+ 금기 실록 뒷부분 무삭제 6P 열람
                   </li>
-                  <li class="px-2 py-1 rounded bg-[#f7e7e8] border-l-4 border-[#7f1d24] text-[#7f1d24] font-extrabold">
-                    ★ 역대 발행된 지난 호 전권 아카이브 무제한 열람
+                  <li class="px-2.5 py-1.5 bg-[#efe4e2] border-l-2 border-[#7f1d24] text-[#7f1d24] font-extrabold">
+                    역대 발행된 지난 호 전권 아카이브 무제한 열람
                   </li>
-                  <li class="px-2 py-1 rounded bg-[#f7e7e8] border-l-4 border-[#7f1d24] text-[#7f1d24] font-extrabold">
-                    ★ 본편 영상 엔딩 크레딧 후원자 이름 등재
+                  <li class="px-2.5 py-1.5 bg-[#efe4e2] border-l-2 border-[#7f1d24] text-[#7f1d24] font-extrabold">
+                    본편 영상 엔딩 크레딧 후원자 이름 등재
                   </li>
                 </ul>
               </div>
@@ -2009,11 +2073,11 @@
 
             <div class="space-y-2.5 pb-2">
               <div class="flex flex-wrap items-center justify-center gap-2.5">
-                <a href="https://www.youtube.com/@realism_kr?sub_confirmation=1" target="_blank" rel="noopener" style="background:#f4f3ee;" class="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 hover:bg-white text-[#18221d] font-black text-sm sm:text-base tracking-wide shadow-lg transition">
-                  ▶ 유튜브 @realism_kr 멤버십 가입하기
+                <a href="https://www.youtube.com/@realism_kr?sub_confirmation=1" target="_blank" rel="noopener" style="background:#f5f3ec;" class="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 hover:bg-white text-[#151c18] font-black text-sm sm:text-base tracking-wide shadow-lg transition">
+                  유튜브 @realism_kr 멤버십 가입하기 →
                 </a>
                 <a href="https://tolog.kr/mag/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-1.5 px-5 py-3 sm:py-3.5 border border-white/40 hover:bg-white/10 text-white font-bold text-sm transition">
-                  📖 매거진 안내 페이지
+                  매거진 안내 페이지
                 </a>
               </div>
               <div class="text-xs text-[#b5c4b8]">
@@ -2108,12 +2172,13 @@
       document.querySelectorAll(".jump-btn").forEach(btn => {
         const range = (btn.dataset.range || "").split("-").map(Number);
         const isCurrent = range.length === 2 && visiblePages.some(p => p >= range[0] && p <= range[1]);
+        const activeCls = btn.dataset.archive === "1" ? "jump-btn-active-archive" : "jump-btn-active-main";
+        btn.classList.remove("jump-btn-active-main", "jump-btn-active-archive");
         if (isCurrent) {
           btn.setAttribute("aria-current", "page");
-          btn.classList.add("ring-1", "ring-[#254b38]");
+          btn.classList.add(activeCls);
         } else {
           btn.removeAttribute("aria-current");
-          btn.classList.remove("ring-1", "ring-[#254b38]");
         }
       });
     }
@@ -2152,7 +2217,7 @@
     }
     function unlockVol01Free() {
       premiumUnlocked = true;
-      document.getElementById("tierBadge").textContent = "🔓 창간호 전체 열람 중";
+      document.getElementById("tierBadge").textContent = "창간호 전체 열람 중";
       if (activeAudio && activeAudioId === "lockedInvite") {
         activeAudio.pause();
         activeAudio = null;
@@ -2195,12 +2260,12 @@
         const spIdx = spreads.findIndex(sp => sp.includes(currentIndex));
         singleMode = false;
         currentIndex = spIdx >= 0 ? spIdx : 0;
-        document.getElementById("btnMode").textContent = "📖 양면 펼침";
+        document.getElementById("btnMode").textContent = "양면 펼침";
       } else {
         const firstPage = spreads[currentIndex][0];
         singleMode = true;
         currentIndex = firstPage;
-        document.getElementById("btnMode").textContent = "📄 단면 보기";
+        document.getElementById("btnMode").textContent = "단면 보기";
       }
       render();
     });
@@ -2210,8 +2275,8 @@
       const msg = document.getElementById("codeMsg");
       if (code === "4990") {
         premiumUnlocked = true;
-        document.getElementById("tierBadge").textContent = "👑 상위 계급 인증됨";
-        msg.textContent = "✅ 상위 계급 인증 완료! 금기 실록 뒷부분 전체가 열렸습니다.";
+        document.getElementById("tierBadge").textContent = "상위 계급 인증됨";
+        msg.textContent = "상위 계급 인증 완료 — 금기 실록 뒷부분 전체가 열렸습니다.";
         if (activeAudio && activeAudioId === "lockedInvite") {
           activeAudio.pause();
           activeAudio = null;
@@ -2220,11 +2285,11 @@
         setTimeout(() => { closeCodeModal(); render(); }, 550);
       } else if (code === "1990") {
         premiumUnlocked = false;
-        document.getElementById("tierBadge").textContent = "🎖️ 기본 계급 인증됨";
-        msg.textContent = "✅ 기본 계급 인증 완료! (전 기사 음성 해설 이용 가능)";
+        document.getElementById("tierBadge").textContent = "기본 계급 인증됨";
+        msg.textContent = "기본 계급 인증 완료 — 전 기사 음성 해설을 이용하실 수 있습니다.";
         setTimeout(() => { closeCodeModal(); render(); }, 650);
       } else {
-        msg.textContent = "❌ 코드가 일치하지 않습니다. (체험 코드: 1990 또는 4990)";
+        msg.textContent = "코드가 일치하지 않습니다. (체험 코드: 1990 또는 4990)";
       }
     });
 
@@ -2279,11 +2344,11 @@
       if (!isNaN(p) && p >= 1 && p <= 20) jumpToPage(p - 1, true);
     });
 
-    if (singleMode) document.getElementById("btnMode").textContent = "📄 단면 보기";
+    if (singleMode) document.getElementById("btnMode").textContent = "단면 보기";
     const urlParams = new URLSearchParams(window.location.search);
     if (urlParams.get("unlock") === "1") {
       premiumUnlocked = true;
-      document.getElementById("tierBadge").textContent = "🔓 창간호 전체 열람 중";
+      document.getElementById("tierBadge").textContent = "창간호 전체 열람 중";
     }
     const initPage = parseInt(urlParams.get("page"), 10);
     if (!isNaN(initPage) && initPage >= 1 && initPage <= 20) jumpToPage(initPage - 1, true);
