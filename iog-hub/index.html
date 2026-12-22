@@ -2928,7 +2928,7 @@
       }
       if (subBadge && SUBS_DATA && Array.isArray(SUBS_DATA.active_subscriptions)) {
         const soonList = SUBS_DATA.active_subscriptions.filter(it => {
-          if (it.status === 'free') return false;
+          if (!it || typeof it !== 'object' || it.status === 'free') return false;
           const d = getSubDDay(it.renewal_date);
           return d !== null && d <= 30;
         });
@@ -3114,17 +3114,29 @@
 
     /* ================= Subscriptions Tab (Page 7) ================= */
     let SUBS_DATA = null;
+    let SUBS_REV = '';
     let SUBS_BRIDGE_ONLINE = false;
     let SUBS_LOADING = false;
+    let SUBS_SAVING = false;
+    let SUBS_LOAD_SEQ = 0;
     let SUBS_FILTER = 'all';
     let SUBS_QUERY = '';
     const SUBS_USD_KRW = 1400;
 
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const bd = document.getElementById('subModalBackdrop');
+        if (bd && bd.classList.contains('open')) closeSubModal();
+      }
+    });
+
     function getSubDDay(ymd) {
       if (!ymd || typeof ymd !== 'string') return null;
-      const m = ymd.trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+      const m = ymd.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
       if (!m) return null;
-      const target = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+      const y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
+      const target = new Date(y, mo - 1, d);
+      if (target.getFullYear() !== y || target.getMonth() !== mo - 1 || target.getDate() !== d) return null;
       const now = new Date();
       const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
       return Math.round((target.getTime() - today.getTime()) / 86400000);
@@ -3135,11 +3147,11 @@
       if (!s || billingCycle === 'free') return 0;
       const isMonthlyExplicit = /\/\s*월|매월/.test(s);
       const isYearlyExplicit = /\/\s*년|연간/.test(s);
-      // 1) KRW match (e.g. ₩300,000 / 월 or 약 ₩1,231,567 / 월)
+      // 1) KRW match (explicit yearly takes priority over default monthly cycle)
       const krwM = s.match(/₩\s*([\d,]+)/);
       if (krwM) {
         const val = Number(krwM[1].replace(/,/g, '')) || 0;
-        if (isMonthlyExplicit || billingCycle === 'monthly') return val;
+        if (isMonthlyExplicit) return val;
         if (isYearlyExplicit || billingCycle === 'yearly') return Math.round(val / 12);
         return val;
       }
@@ -3160,59 +3172,72 @@
     async function loadSubscriptions(forceRender) {
       if (SUBS_LOADING && !forceRender) return;
       SUBS_LOADING = true;
+      const seq = ++SUBS_LOAD_SEQ;
       let loaded = null;
+      let rev = '';
       let online = false;
+      const ctrl = new AbortController();
+      const tid = setTimeout(() => ctrl.abort(), 2500);
       try {
-        const ctrl = new AbortController();
-        const tid = setTimeout(() => ctrl.abort(), 2200);
         const r = await fetch('http://127.0.0.1:8899/api/subscriptions', { cache: 'no-store', signal: ctrl.signal });
-        clearTimeout(tid);
         if (r.ok) {
           const j = await r.json();
           if (j && j.ok && j.data) {
             loaded = j.data;
+            rev = String(j.rev || '');
             online = true;
           }
         }
-      } catch {}
-      if (!loaded) {
-        try {
-          const r2 = await fetch('./subscriptions.json?t=' + Date.now(), { cache: 'no-store' });
-          if (r2.ok) loaded = await r2.json();
-        } catch {}
+      } catch {} finally {
+        clearTimeout(tid);
       }
+      if (seq !== SUBS_LOAD_SEQ) return;
       SUBS_LOADING = false;
+      SUBS_BRIDGE_ONLINE = online;
       if (loaded) {
         SUBS_DATA = loaded;
-        SUBS_BRIDGE_ONLINE = online;
+        SUBS_REV = rev;
         updatePageNavUI();
         if (activePage === 7 || forceRender) renderSubscriptionsPage();
       } else if (activePage === 7) {
-        document.getElementById('app').innerHTML = '<div class="loading">구독 데이터를 불러오지 못했습니다. 새로고침을 눌러 주세요.</div>';
+        SUBS_DATA = null;
+        SUBS_REV = '';
+        renderSubscriptionsPage();
       }
     }
 
     async function saveSubscriptionsToBridge(nextData, toastMsg) {
       if (!SUBS_BRIDGE_ONLINE) {
-        showToast('읽기 전용 모드입니다 — 집 PC 브리지(:8899) 연결 시 편집·저장 가능');
+        showToast('집 PC 브리지(:8899) 미연결 — 보안상 로컬 PC에서만 조회·편집 가능합니다');
         return false;
       }
+      if (SUBS_SAVING) return false;
+      SUBS_SAVING = true;
       try {
         const r = await fetch('http://127.0.0.1:8899/api/subscriptions', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ data: nextData, deploy: true })
+          body: JSON.stringify({ data: nextData, expected_rev: SUBS_REV })
         });
         const j = await r.json();
+        if (r.status === 409) {
+          showToast('⚠️ 다른 곳에서 먼저 수정되었습니다 — 최신 데이터를 다시 불러옵니다');
+          SUBS_SAVING = false;
+          await loadSubscriptions(true);
+          return false;
+        }
         if (!r.ok || !j.ok) throw new Error((j && j.error) || ('HTTP ' + r.status));
         SUBS_DATA = j.data || nextData;
+        SUBS_REV = String(j.rev || '');
         updatePageNavUI();
         renderSubscriptionsPage();
-        showToast(toastMsg || '저장 완료 ✓ (SSOT + 허브 동기화)');
+        showToast(toastMsg || '로컬 SSOT 안전 저장 완료 ✓');
         return true;
       } catch (e) {
         showToast('저장 실패: ' + (e.message || e));
         return false;
+      } finally {
+        SUBS_SAVING = false;
       }
     }
 
@@ -3223,7 +3248,16 @@
 
     function setSubQuery(q) {
       SUBS_QUERY = String(q || '');
+      const el = document.querySelector('.sub-search');
+      const pos = el ? el.selectionStart : null;
       renderSubscriptionsPage();
+      const nextEl = document.querySelector('.sub-search');
+      if (nextEl) {
+        nextEl.focus();
+        if (pos !== null) {
+          try { nextEl.setSelectionRange(pos, pos); } catch {}
+        }
+      }
     }
 
     async function toggleSubStatus(id) {
@@ -3374,18 +3408,22 @@
         if (isEdit) next[section][idx] = item;
         else next[section].push(item);
       } else if (section === 'unchecked_or_pending') {
-        const item = {
-          name: String(fd.get('name') || '').trim(),
+        const name = String(fd.get('name') || '').trim();
+        if (!name) return;
+        const item = Object.assign({}, base, {
+          name,
           note: String(fd.get('note') || '').trim()
-        };
+        });
         if (isEdit) next[section][idx] = item;
         else next[section].push(item);
       } else if (section === 'cancelled_history') {
-        const item = {
-          name: String(fd.get('name') || '').trim(),
+        const name = String(fd.get('name') || '').trim();
+        if (!name) return;
+        const item = Object.assign({}, base, {
+          name,
           ended_date: String(fd.get('ended_date') || '').trim(),
           note: String(fd.get('note') || '').trim()
-        };
+        });
         if (isEdit) next[section][idx] = item;
         else next[section].unshift(item);
       }
@@ -3397,15 +3435,26 @@
     function renderSubscriptionsPage() {
       const app = document.getElementById('app');
       if (!SUBS_DATA) {
-        app.innerHTML = '<div class="loading">💳 구독 관리 데이터를 불러오는 중입니다...</div>';
-        loadSubscriptions(true);
+        if (SUBS_LOADING) {
+          app.innerHTML = '<div class="loading">💳 구독 관리 데이터를 불러오는 중입니다...</div>';
+          return;
+        }
+        app.innerHTML = '<div style="padding:28px 22px;max-width:640px;margin:20px auto;background:#fff;border:1.5px solid var(--border);border-radius:16px;text-align:center;">'
+          + '<div style="font-size:28px;margin-bottom:8px;">🔒</div>'
+          + '<div style="font-size:16.5px;font-weight:800;margin-bottom:6px;">구독 · 금융 데이터 보안 보호 모드 (로컬 전용)</div>'
+          + '<div style="font-size:13px;color:var(--sub);line-height:1.6;margin-bottom:14px;">'
+          + '카드·세무·구독 정보 보호를 위해 이 데이터는 공개 저장소에 올리지 않고 <b>집 PC 로컬 브리지(:8899)</b>에서만 안전하게 조회·편집됩니다.<br/>'
+          + '집 PC에서 Upload Hub를 열거나 브리지 서버 실행 후 새로고침해 주세요.'
+          + '</div>'
+          + '<button class="sub-btn-primary" onclick="loadSubscriptions(true)">🔄 브리지 재연결</button>'
+          + '</div>';
         return;
       }
 
-      const subs = Array.isArray(SUBS_DATA.active_subscriptions) ? SUBS_DATA.active_subscriptions : [];
-      const fixed = Array.isArray(SUBS_DATA.fixed_expenses) ? SUBS_DATA.fixed_expenses : [];
-      const pending = Array.isArray(SUBS_DATA.unchecked_or_pending) ? SUBS_DATA.unchecked_or_pending : [];
-      const cancelled = Array.isArray(SUBS_DATA.cancelled_history) ? SUBS_DATA.cancelled_history : [];
+      const subs = (Array.isArray(SUBS_DATA.active_subscriptions) ? SUBS_DATA.active_subscriptions : []).filter(x => x && typeof x === 'object');
+      const fixed = (Array.isArray(SUBS_DATA.fixed_expenses) ? SUBS_DATA.fixed_expenses : []).filter(x => x && typeof x === 'object');
+      const pending = (Array.isArray(SUBS_DATA.unchecked_or_pending) ? SUBS_DATA.unchecked_or_pending : []).filter(x => x && typeof x === 'object');
+      const cancelled = (Array.isArray(SUBS_DATA.cancelled_history) ? SUBS_DATA.cancelled_history : []).filter(x => x && typeof x === 'object');
 
       const paidSubs = subs.filter(x => x.status !== 'free');
       const activeOnlyCnt = subs.filter(x => x.status === 'active').length;
@@ -3589,6 +3638,7 @@
           + (c.note ? (' <span style="font-size:12px;color:var(--muted);">· ' + esc(c.note) + '</span>') : '') + '</div>'
           + '<div style="display:flex;align-items:center;gap:6px;">'
           + '<span style="font-size:12px;font-weight:700;color:var(--muted);">' + esc(c.ended_date || '-') + '</span>'
+          + '<button class="sub-btn-sm" onclick="openSubModal(\'cancelled_history\', ' + i + ')">✏️</button>'
           + '<button class="sub-btn-sm danger" onclick="deleteSubEntry(\'cancelled_history\', ' + i + ')">🗑️</button>'
           + '</div></div>';
       });
