@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 22:31 (파타야)",
+  "updated_at": "2026-12-22 23:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13933,9 +13933,9 @@
   ],
   "ct_synced_at": "2026-12-23 00:26:58 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 22:31",
-    "scanned_at": "2026-12-22T15:31:05.751Z",
-    "total_missing": 2,
+    "updated_at": "2026-12-22 23:05",
+    "scanned_at": "2026-12-22T16:05:56.000Z",
+    "total_missing": 1,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14785,15 +14785,15 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 ...",
-                "scanned_date": "12/22"
+                "scanned_title": "파편 구멍 150개·유압 0% 벌집 전투기로 1시간 날아 무사 착륙한 2003 바그다드 전설의 실화 🔥 #A10 #킴캠벨 #바그다드실화 #전투기 #밀리터리",
+                "scanned_date": "12/23 18:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14972,10 +14972,10 @@
             "scanned_ok": true,
             "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 ...",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
