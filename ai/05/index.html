@@ -838,13 +838,22 @@
   }
   .glass-modal-primary:hover { background: var(--accent-hover); }
   .glass-modal-primary:active { transform: scale(0.98); }
-  .glass-modal-primary.copied { background: #16a34a; box-shadow: 0 8px 22px rgba(22,163,74,0.36); }
-  .glass-modal-close {
-    width: 100%; padding: 10px 14px; border-radius: 12px; cursor: pointer;
-    background: var(--pill-bg); border: 1px solid var(--pill-border);
-    color: var(--text-secondary); font-size: 13px; font-weight: 700; font-family: inherit;
+  .glass-modal-note {
+    margin: 2px 0 0; font-size: 12.5px; font-weight: 500; line-height: 1.55;
+    color: var(--text-secondary); text-align: center;
   }
-  .glass-modal-close:hover { background: var(--glass-bg-hover); color: var(--text-primary); }
+  .glass-modal-textlink {
+    align-self: center; margin-top: 2px; padding: 4px 8px;
+    border: none; background: transparent; cursor: pointer;
+    font-family: inherit; font-size: 12px; font-weight: 600;
+    color: var(--text-muted); text-decoration: underline; text-underline-offset: 3px;
+    transition: color 0.16s ease;
+  }
+  .glass-modal-textlink:hover { color: var(--accent-text); }
+  .glass-modal-textlink.copied { color: var(--sub-copied-color); text-decoration: none; }
+  .glass-modal-note[hidden],
+  .glass-modal-textlink[hidden],
+  .glass-modal-body[hidden] { display: none; }
 
   .hl-var {
     color: var(--accent-text); font-weight: 700;
@@ -1120,8 +1129,9 @@
     </div>
     <p id="pwaModalBody" class="glass-modal-body"></p>
     <div class="glass-modal-actions">
-      <button id="pwaModalCopyUrl" class="glass-modal-primary" type="button">🔗 주소 복사</button>
-      <button id="pwaModalCloseBtn" class="glass-modal-close" type="button">닫기</button>
+      <button id="pwaModalPrimaryBtn" class="glass-modal-primary" type="button">확인</button>
+      <p id="pwaModalNote" class="glass-modal-note" hidden></p>
+      <button id="pwaModalCopyLink" class="glass-modal-textlink" type="button" hidden>주소 복사하기</button>
     </div>
   </div>
 </div>
@@ -1599,7 +1609,14 @@
     }
   });
 
-  // PWA Add-to-Home-Screen (Native prompt / In-app browser / iOS Safari)
+  // PWA Service Worker registration (minimal network-passthrough for Android 1-click install prompt)
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("/ai/sw.js", { scope: "/ai/" }).catch(function () {});
+  }
+
+  // PWA Add-to-Home-Screen (Native prompt / 4-way OS & Browser Modal)
+  let pwaModalAction = "close";
+
   function isStandaloneMode() {
     try {
       return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
@@ -1616,29 +1633,69 @@
     });
   }
 
-  function openPwaModal(mode) {
+  function detectPwaEnv(ua) {
+    const s = String(ua || navigator.userAgent || "");
+    const isInApp = /Instagram|FBAN|FBAV|Threads|KAKAOTALK|NAVER/i.test(s);
+    const isAndroid = /Android/i.test(s);
+    const isIOS = /iPhone|iPad|iPod/i.test(s) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+    if (isAndroid && isInApp) return "android-inapp";
+    if (isIOS && isInApp) return "ios-inapp";
+    if (isIOS) return "ios-safari";
+    if (isAndroid) return "android-browser";
+    return "desktop";
+  }
+
+  function openPwaModal(env) {
     const backdrop = document.getElementById("pwaModalBackdrop");
     const titleEl = document.getElementById("pwaModalTitle");
     const bodyEl = document.getElementById("pwaModalBody");
-    const copyBtn = document.getElementById("pwaModalCopyUrl");
-    if (!backdrop || !titleEl || !bodyEl || !copyBtn) return;
+    const primaryBtn = document.getElementById("pwaModalPrimaryBtn");
+    const noteEl = document.getElementById("pwaModalNote");
+    const copyLink = document.getElementById("pwaModalCopyLink");
+    if (!backdrop || !titleEl || !bodyEl || !primaryBtn || !noteEl || !copyLink) return;
 
     if (modalCopyTimer) {
       clearTimeout(modalCopyTimer);
       modalCopyTimer = null;
     }
-    copyBtn.classList.remove("copied");
+    copyLink.classList.remove("copied");
+    copyLink.textContent = "주소 복사하기";
+    copyLink.hidden = true;
+    noteEl.hidden = true;
+    noteEl.textContent = "";
+    bodyEl.hidden = false;
+    pwaModalAction = "close";
 
-    if (mode === "inapp") {
+    if (env === "android-inapp") {
+      titleEl.textContent = "📲 크롬에서 바로가기 추가";
+      bodyEl.hidden = true;
+      bodyEl.innerHTML = "";
+      primaryBtn.textContent = "🌐 크롬으로 바로 열기";
+      noteEl.textContent = "인스타/카톡 앱 안에서는 추가가 막혀 있어요. 위 버튼으로 크롬에서 열면 바로 추가됩니다.";
+      noteEl.hidden = false;
+      pwaModalAction = "chrome-intent";
+    } else if (env === "ios-inapp") {
       titleEl.textContent = "📲 외부 브라우저에서 바로가기 추가";
       bodyEl.innerHTML =
-        "인스타 앱 안에서는 바로가기 추가가 막혀 있어요.<br />우측 상단 <code>⋯</code> → <code>외부 브라우저로 열기</code> 후 눌러주세요!";
-      copyBtn.textContent = "🔗 현재 주소 복사";
-    } else {
+        "우측 상단 <code>⋯</code> → <code>외부 브라우저(Safari)로 열기</code> 후 하단 <code>공유(⬆️)</code> → <code>홈 화면에 추가</code>를 눌러주세요!";
+      primaryBtn.textContent = "확인";
+      copyLink.hidden = false;
+    } else if (env === "ios-safari") {
       titleEl.textContent = "📲 홈 화면에 바로가기 추가";
       bodyEl.innerHTML =
-        "하단 <code>공유(⬆️)</code> 버튼 → <code>홈 화면에 추가</code>를 누르면 앱처럼 바로 열 수 있어요!";
-      copyBtn.textContent = "🔗 주소 복사";
+        "① 화면 하단 <code>공유(⬆️)</code> 버튼 누르기<br />② 아래로 내려 <code>홈 화면에 추가</code> 선택!";
+      primaryBtn.textContent = "확인";
+    } else if (env === "android-browser") {
+      titleEl.textContent = "📲 홈 화면에 바로가기 추가";
+      bodyEl.innerHTML =
+        "우측 상단 <code>⋮</code> 메뉴 → <code>홈 화면에 추가</code> 또는 <code>앱 설치</code>를 눌러주세요!";
+      primaryBtn.textContent = "확인";
+    } else {
+      titleEl.textContent = "📲 홈 화면 · 북마크 추가";
+      bodyEl.innerHTML =
+        "주소창 우측 <code>설치 아이콘(⊕)</code> 또는 <code>Ctrl+D</code>로 북마크해 두세요!";
+      primaryBtn.textContent = "확인";
     }
     backdrop.classList.add("open");
   }
@@ -1662,12 +1719,7 @@
       }
       return;
     }
-    const ua = navigator.userAgent || "";
-    if (/Instagram|FBAN|FBAV|Threads/i.test(ua)) {
-      openPwaModal("inapp");
-      return;
-    }
-    openPwaModal("safari");
+    openPwaModal(detectPwaEnv(navigator.userAgent));
   }
 
   window.addEventListener("beforeinstallprompt", function (e) {
@@ -1709,9 +1761,17 @@
     }, 1500);
   });
 
-  document.getElementById("pwaModalCopyUrl").addEventListener("click", function () {
+  document.getElementById("pwaModalPrimaryBtn").addEventListener("click", function () {
+    if (pwaModalAction === "chrome-intent") {
+      window.location.href =
+        "intent://" + window.location.host + window.location.pathname + "#Intent;scheme=https;package=com.android.chrome;end";
+      return;
+    }
+    closePwaModal();
+  });
+
+  document.getElementById("pwaModalCopyLink").addEventListener("click", function () {
     const btn = this;
-    const orig = btn.textContent;
     copyTextSafe(window.location.href);
     btn.classList.add("copied");
     btn.textContent = "✓ 주소가 복사되었어요!";
@@ -1719,12 +1779,11 @@
     modalCopyTimer = setTimeout(function () {
       modalCopyTimer = null;
       btn.classList.remove("copied");
-      btn.textContent = orig;
+      btn.textContent = "주소 복사하기";
     }, 1800);
   });
 
   document.getElementById("pwaModalCloseX").addEventListener("click", closePwaModal);
-  document.getElementById("pwaModalCloseBtn").addEventListener("click", closePwaModal);
   document.getElementById("pwaModalBackdrop").addEventListener("click", function (e) {
     if (e.target === this) closePwaModal();
   });
