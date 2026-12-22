@@ -13872,7 +13872,7 @@
   "platform_missing": {
     "updated_at": "2026-12-22 08:41",
     "scanned_at": "2026-12-22T01:40:38.006Z",
-    "total_missing": 2,
+    "total_missing": 1,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13952,11 +13952,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "내",
+                "scanned_date": "12/21"
               },
               {
                 "id": "tiktok",
@@ -13971,7 +13971,7 @@
                 "scanned_date": "12/21"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14454,12 +14454,12 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-            "scanned_date": "12/22",
-            "missing_count": 1
+            "scanned_title": "내",
+            "scanned_date": "12/21",
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14475,7 +14475,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
