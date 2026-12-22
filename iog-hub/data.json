@@ -13934,8 +13934,8 @@
   "ct_synced_at": "2026-12-23 01:07:59 KST",
   "platform_missing": {
     "updated_at": "2026-12-22 23:08",
-    "scanned_at": "2026-12-22T16:08:02.000Z",
-    "total_missing": 1,
+    "scanned_at": "2026-12-22T16:08:05.000Z",
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15166,14 +15166,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
                 "scanned_date": "12/22"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15390,10 +15390,10 @@
             "scanned_ok": true,
             "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       }
     ]
   }
