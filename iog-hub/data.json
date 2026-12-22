@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 08:40 (파타야)",
+  "updated_at": "2026-12-22 08:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13870,9 +13870,9 @@
   ],
   "ct_synced_at": "2026-12-22 10:21:13 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 08:40",
+    "updated_at": "2026-12-22 08:41",
     "scanned_at": "2026-12-22T01:40:38.006Z",
-    "total_missing": 0,
+    "total_missing": 2,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13943,8 +13943,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 지금 발칵 뒤집혔습니다. 전투기 옆 9m에 딱 붙어 나는 고속 무인기부터, 통신이 100% 끊겨도 스스로 날아 임무를 끝내는 국산 AI 파일럿 '카일럿', 심지어 수출 통제를 뚫는 항공기용 AI 반도체 국산화까지 한꺼번에 꺼내 들었거든요. KAI는 다 생각이 있었는데 정작 한겨울 대비가 없었던 저... 엄마만 하나 사드렸더니 아버지가 엄마 주머니에 손 넣으셔서 빵 터졌네요. 보조배터리까지 되는 조약돌 손난로, 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/13"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/21"
               },
               {
                 "id": "facebook",
@@ -13952,11 +13952,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 지금 발칵 뒤집혔습니다. 전투기 옆 9m에 딱 붙어 나는 고속 무인기부터, 통신이 100% 끊겨도 스스로 날아 임무를 끝내는 국산 AI 파일럿 '카일럿', 심지어 수출 통제를 뚫는 항공기용 AI 반도체 국산화까지 한꺼번에 꺼내 들었거든요. KAI는 다 생각이 있었는데 정작 한겨울 대비가 없었던 저... 엄마만 하나 사드렸더니 아버지가 엄마 주머니에 손 넣으셔서 빵 터졌네요. 보조배터리까지 되는 조약돌 손난로, 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/13"
+                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
+                "scanned_date": "12/22"
               },
               {
                 "id": "tiktok",
@@ -13971,7 +13971,7 @@
                 "scanned_date": "12/21"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14444,8 +14444,8 @@
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 지금 발칵 뒤집혔습니다. 전투기 옆 9m에 딱 붙어 나는 고속 무인기부터, 통신이 100% 끊겨도 스스로 날아 임무를 끝내는 국산 AI 파일럿 '카일럿', 심지어 수출 통제를 뚫는 항공기용 AI 반도체 국산화까지 한꺼번에 꺼내 들었거든요. KAI는 다 생각이 있었는데 정작 한겨울 대비가 없었던 저... 엄마만 하나 사드렸더니 아버지가 엄마 주머니에 손 넣으셔서 빵 터졌네요. 보조배터리까지 되는 조약돌 손난로, 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-            "scanned_date": "12/13",
+            "scanned_title": "이 게시물에는 텍스트가 없습니다",
+            "scanned_date": "12/21",
             "missing_count": 0
           },
           {
@@ -14454,12 +14454,12 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 지금 발칵 뒤집혔습니다. 전투기 옆 9m에 딱 붙어 나는 고속 무인기부터, 통신이 100% 끊겨도 스스로 날아 임무를 끝내는 국산 AI 파일럿 '카일럿', 심지어 수출 통제를 뚫는 항공기용 AI 반도체 국산화까지 한꺼번에 꺼내 들었거든요. KAI는 다 생각이 있었는데 정작 한겨울 대비가 없었던 저... 엄마만 하나 사드렸더니 아버지가 엄마 주머니에 손 넣으셔서 빵 터졌네요. 보조배터리까지 되는 조약돌 손난로, 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-            "scanned_date": "12/13",
-            "missing_count": 0
+            "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
+            "scanned_date": "12/22",
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -14475,7 +14475,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 0
+        "missing_count": 1
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -14690,11 +14690,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새. 수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 하늘의 사신, AC-130 건쉽입니다. 적 머리 위를 왼쪽으로 기울여 빙빙 선회하며 밤새도록 안 지치고 포탄 비를 퍼붓는 미친 지구력. 그래서!! 결론은, 건쉽은 밤새 쏜다는데... 요즘 난 한 발 쏘기도 힘들다는 거.",
-                "scanned_date": "12/13"
+                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라.\" 미사일이 쫓아오다 숨이 막혀 혼자 추락하게 만든 마하 3.2 성층권 괴물의 실화.",
+                "scanned_date": "12/22 6:30"
               },
               {
                 "id": "tiktok",
@@ -14702,11 +14702,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "ok",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "세게 한 대 찰싹 때려줘야 입 여는 60년 전설의 특수부대 괴물 총 MP5🔥 반동이 너무 순해서 처음 쏴봐도 광대 승천ㄷㄷ #MP5 #기관단총 #특수부대 #밀리터리 #비스트모드",
-                "scanned_date": "12/11"
+                "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 #비스트모드",
+                "scanned_date": "12/22 18:30"
               }
             ],
             "missing_count": 0
@@ -14735,11 +14735,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "소리가 들렸다면, 이미 당신은 살았다는 뜻. 총을 먼저 만들고 거기에 날개를 붙였다는 미 공군 탱크 킬러 A-10의 심장, GAU-8 30mm 어벤저 기관포입니다. 포신 길이 6m, 1초에 65발, 콜라병만 한 30mm 탄환을 쏟아붓는 반동이 무려 4.5톤이라 방아쇠를 오래 당기면 진짜로 비행기가 뒤로 밀릴 정도죠. 그래서!! 결론은, 무기는 역시 껍데기보다 속이 중요하다는 거.",
-                "scanned_date": "12/12"
+                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
+                "scanned_date": "12/23"
               },
               {
                 "id": "tiktok",
@@ -14754,7 +14754,7 @@
                 "scanned_date": "12/17"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14922,7 +14922,7 @@
             "scanned_ok": true,
             "scanned_title": "소련 하늘을 훔쳐보려고 만든 미국 최고 비밀 정찰기. 정작 소련이 판 금속으로 만들었습니다. CIA가 전 세계에 유령회사를 차려 소련산 티타늄을 밀수했고, 가공할 땐 스패너의 카드뮴과 수돗물 염소 때문에 날개에 금이 가서 결국 공장 공구함을 싹 버리고 전 부품을 증류수로만 씻어낸 SR-71 제작 실화.",
             "scanned_date": "12/21",
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -14938,7 +14938,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 0
+        "missing_count": 1
       },
       {
         "hub_ch_id": "02_kimdaehan",
