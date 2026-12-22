@@ -884,6 +884,165 @@
       .sched-ch-btn { font-size: 11.5px; }
       .sched-ch-time { font-size: 9.5px; }
     }
+
+    /* Subscriptions Tab (Page 7) */
+    .sub-head-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 14px;
+    }
+    .sub-bridge-pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px;
+      font-size: 12px; font-weight: 700; border: 1px solid var(--border); background: #fff; color: var(--sub);
+    }
+    .sub-bridge-pill.online { background: #ecfdf5; border-color: #a7f3d0; color: #047857; }
+    .sub-bridge-pill.offline { background: #f8fafc; border-color: #cbd5e1; color: #475569; }
+    .sub-kpi-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px;
+    }
+    .sub-kpi-card {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 13px;
+      padding: 13px 15px; display: flex; flex-direction: column; gap: 4px;
+    }
+    .sub-kpi-card.warn-red { border-color: #fca5a5; background: #fef2f2; }
+    .sub-kpi-card.warn-amber { border-color: #fcd34d; background: #fffbeb; }
+    .sub-kpi-label { font-size: 12px; font-weight: 700; color: var(--muted); }
+    .sub-kpi-val { font-size: 22px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; }
+    .sub-kpi-card.warn-red .sub-kpi-val { color: #b91c1c; }
+    .sub-kpi-card.warn-amber .sub-kpi-val { color: #b45309; }
+    .sub-kpi-sub { font-size: 11.5px; color: var(--muted); }
+    .sub-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 10px 12px; margin-bottom: 12px;
+    }
+    .sub-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .sub-fbtn {
+      background: var(--sub-bg); color: var(--sub); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 10px; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .sub-fbtn.active { background: #eff6ff; border-color: var(--accent); color: #1d4ed8; }
+    .sub-search {
+      border: 1px solid #cbd5e1; border-radius: 8px; padding: 6px 10px;
+      font-family: inherit; font-size: 13px; min-width: 180px; background: #fff; color: var(--text);
+    }
+    .sub-btn-primary {
+      background: var(--accent); color: #fff; border: none; border-radius: 9px;
+      padding: 7px 13px; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .sub-btn-primary:hover { background: #1d4ed8; }
+    .sub-btn-sm {
+      background: #fff; color: var(--sub); border: 1px solid #d1d5db; border-radius: 7px;
+      padding: 4px 8px; font-family: inherit; font-size: 11.5px; font-weight: 700; cursor: pointer;
+    }
+    .sub-btn-sm:hover { background: #f3f4f6; color: var(--text); }
+    .sub-btn-sm.danger:hover { background: #fef2f2; border-color: #fca5a5; color: #b91c1c; }
+    .sub-table-wrap {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+      overflow: hidden; margin-bottom: 14px;
+    }
+    .sub-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .sub-table th {
+      text-align: left; background: #f8fafc; color: var(--sub); font-size: 12px; font-weight: 800;
+      padding: 10px 12px; border-bottom: 1.5px solid var(--border); white-space: nowrap;
+    }
+    .sub-table td {
+      padding: 11px 12px; border-bottom: 1px solid #eef2f7; vertical-align: middle;
+    }
+    .sub-table tr:last-child td { border-bottom: none; }
+    .sub-table tr.is-cancel td { background: #fffbeb; }
+    .sub-name { font-weight: 800; color: var(--text); font-size: 13.5px; }
+    .sub-cat {
+      display: inline-block; margin-top: 3px; padding: 1px 7px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; background: #f1f5f9; color: #475569;
+    }
+    .sub-plan { font-weight: 700; color: var(--text); font-size: 12.5px; }
+    .sub-pay { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+    .sub-price { font-weight: 800; color: var(--text); white-space: nowrap; }
+    .sub-cycle { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .sub-dday {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
+      white-space: nowrap;
+    }
+    .sub-dday.red { background: #fee2e2; color: #dc2626; }
+    .sub-dday.orange { background: #ffedd5; color: #c2410c; }
+    .sub-dday.green { background: #dcfce7; color: #15803d; }
+    .sub-dday.gray { background: #f1f5f9; color: #64748b; }
+    .sub-date-txt { font-size: 12px; font-weight: 700; color: var(--sub); margin-top: 3px; white-space: nowrap; }
+    .sub-date-extra { font-size: 10.5px; color: var(--muted); margin-top: 1px; }
+    .sub-status-pill {
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 800; border: 1px solid transparent; white-space: nowrap;
+    }
+    .sub-status-pill.clickable { cursor: pointer; }
+    .sub-status-pill.clickable:hover { filter: brightness(0.95); }
+    .sub-status-pill.active { background: #dcfce7; color: #15803d; border-color: #bbf7d0; }
+    .sub-status-pill.cancel_planned { background: #fef3c7; color: #b45309; border-color: #fde68a; }
+    .sub-status-pill.free { background: #f1f5f9; color: #475569; border-color: #e2e8f0; }
+    .sub-note { font-size: 12.5px; color: var(--sub); line-height: 1.45; max-width: 280px; }
+    .sub-sec {
+      background: var(--card); border: 1.5px solid var(--border); border-radius: 13px;
+      margin-bottom: 10px; overflow: hidden;
+    }
+    .sub-sec summary {
+      list-style: none; cursor: pointer; padding: 12px 15px; font-size: 14px; font-weight: 800;
+      display: flex; align-items: center; justify-content: space-between; background: #f8fafc;
+      user-select: none;
+    }
+    .sub-sec summary::-webkit-details-marker { display: none; }
+    .sub-sec-cnt {
+      font-size: 11.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+      background: #e2e8f0; color: #334155; margin-left: 6px;
+    }
+    .sub-sec-body { padding: 10px 14px 12px; border-top: 1px solid var(--border); }
+    .sub-list-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 9px 0; border-bottom: 1px solid #f1f5f9;
+    }
+    .sub-list-row:last-child { border-bottom: none; }
+    .sub-modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.5); z-index: 9999;
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .sub-modal-backdrop.open { display: flex; }
+    .sub-modal {
+      background: #fff; border-radius: 16px; width: 100%; max-width: 520px; max-height: 90vh;
+      overflow-y: auto; padding: 18px 20px; box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+    }
+    .sub-modal h3 { margin: 0 0 14px; font-size: 16.5px; font-weight: 800; }
+    .sub-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .sub-field { display: flex; flex-direction: column; gap: 4px; }
+    .sub-field.full { grid-column: 1 / -1; }
+    .sub-field label { font-size: 12px; font-weight: 700; color: var(--sub); }
+    .sub-field input, .sub-field select, .sub-field textarea {
+      width: 100%; min-width: 0; border: 1.5px solid #cbd5e1; border-radius: 9px;
+      padding: 8px 10px; font-family: inherit; font-size: 13.5px; color: var(--text); background: #fff;
+    }
+    .sub-field textarea { min-height: 68px; resize: vertical; }
+    .sub-modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+    @media (max-width: 768px) {
+      .sub-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .sub-kpi-val { font-size: 18px; }
+      .sub-search { width: 100%; min-width: 0; }
+      .sub-table-wrap { background: transparent; border: none; overflow: visible; }
+      .sub-table thead { display: none; }
+      .sub-table, .sub-table tbody, .sub-table tr, .sub-table td { display: block; width: 100%; }
+      .sub-table tr {
+        background: var(--card); border: 1.5px solid var(--border); border-radius: 13px;
+        padding: 11px 12px; margin-bottom: 10px;
+      }
+      .sub-table tr.is-cancel { border-color: #fcd34d; background: #fffbeb; }
+      .sub-table td {
+        padding: 5px 0; border-bottom: 1px dashed #eef2f7;
+        display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+      }
+      .sub-table td:last-child { border-bottom: none; padding-bottom: 0; }
+      .sub-table td::before {
+        content: attr(data-label); font-size: 11.5px; font-weight: 700; color: var(--muted);
+        flex-shrink: 0; min-width: 72px;
+      }
+      .sub-note { max-width: none; text-align: right; }
+      .sub-form-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -925,11 +1084,19 @@
         <span class="p-num">5</span>
         <span>📱 앱 스튜디오</span>
       </button>
+      <button id="ptab-7" class="page-tab" onclick="setPage(7)">
+        <span class="p-num">6</span>
+        <span>💳 구독 관리</span>
+        <span id="ptab7-badge" class="p-badge" style="display:none"></span>
+      </button>
     </div>
     <div id="clip-link-banner" class="clip-link-banner"></div>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
   </div>
   <div id="toast" class="toast">복사되었습니다 ✓</div>
+  <div id="subModalBackdrop" class="sub-modal-backdrop" onclick="if(event.target===this) closeSubModal()">
+    <div class="sub-modal" id="subModalContent"></div>
+  </div>
 
   <script>
     let HUB = null, selCh = 0, selEp = 0, selPt = 0;
@@ -1070,6 +1237,7 @@
           else if (qPage === '3' || qPage === 'app' || qPage === 'appstudio') activePage = 3;
           else if (qPage === '4' || qPage === 'missing') activePage = 4;
           else if (qPage === '6' || qPage === 'defense' || qPage === 'comments') activePage = 6;
+          else if (qPage === '7' || qPage === 'subscriptions' || qPage === 'sub') activePage = 7;
           else activePage = 1;
         }
 
@@ -1095,6 +1263,7 @@
         }
         render();
         loadCommentDefense(false);
+        loadSubscriptions(false);
       } catch (e) {
         document.getElementById('app').innerHTML = '<div class="loading">불러오기 실패: ' + esc(e.message) + '</div>';
       } finally {
@@ -1128,6 +1297,10 @@
       }
       if (activePage === 3) {
         renderAppStudio();
+        return;
+      }
+      if (activePage === 7) {
+        renderSubscriptionsPage();
         return;
       }
       renderUnifiedBoard();
@@ -2707,18 +2880,21 @@
       const t3 = document.getElementById('ptab-3');
       const t4 = document.getElementById('ptab-4');
       const t6 = document.getElementById('ptab-6');
+      const t7 = document.getElementById('ptab-7');
       const badge = document.getElementById('ptab1-badge');
       const missBadge = document.getElementById('ptab4-badge');
       const defBadge = document.getElementById('ptab6-badge');
+      const subBadge = document.getElementById('ptab7-badge');
       if (wrap) {
         wrap.classList.toggle('wide', activePage === 1 || activePage === 4);
-        wrap.classList.toggle('wider', activePage === 2 || activePage === 3 || activePage === 6);
+        wrap.classList.toggle('wider', activePage === 2 || activePage === 3 || activePage === 6 || activePage === 7);
       }
       if (t1) t1.classList.toggle('active', activePage === 1);
       if (t2) t2.classList.toggle('active', activePage === 2);
       if (t3) t3.classList.toggle('active', activePage === 3);
       if (t4) t4.classList.toggle('active', activePage === 4);
       if (t6) t6.classList.toggle('active', activePage === 6);
+      if (t7) t7.classList.toggle('active', activePage === 7);
       if (badge && HUB) {
         const m = buildScheduleMatrix();
         if (m.fills.length > 0) {
@@ -2750,10 +2926,25 @@
           defBadge.textContent = '0건 ✓';
         }
       }
+      if (subBadge && SUBS_DATA && Array.isArray(SUBS_DATA.active_subscriptions)) {
+        const soonList = SUBS_DATA.active_subscriptions.filter(it => {
+          if (it.status === 'free') return false;
+          const d = getSubDDay(it.renewal_date);
+          return d !== null && d <= 30;
+        });
+        if (soonList.length > 0) {
+          const hasUrgent = soonList.some(it => getSubDDay(it.renewal_date) <= 14);
+          subBadge.style.display = 'inline-block';
+          subBadge.className = 'p-badge ' + (hasUrgent ? 'miss-warn' : 'def-warn');
+          subBadge.textContent = '임박 ' + soonList.length;
+        } else {
+          subBadge.style.display = 'none';
+        }
+      }
     }
 
     function setPage(p) {
-      activePage = [1, 2, 3, 4, 5, 6].includes(p) ? p : 1;
+      activePage = [1, 2, 3, 4, 5, 6, 7].includes(p) ? p : 1;
       try {
         const u = new URL(window.location.href);
         if (activePage === 2) u.searchParams.set('page', '2');
@@ -2761,6 +2952,7 @@
         else if (activePage === 4) u.searchParams.set('page', 'missing');
         else if (activePage === 5) u.searchParams.set('page', 'promo');
         else if (activePage === 6) u.searchParams.set('page', 'defense');
+        else if (activePage === 7) u.searchParams.set('page', 'subscriptions');
         else u.searchParams.delete('page');
         window.history.replaceState({}, '', u.toString());
       } catch {}
@@ -2918,6 +3110,492 @@
     function renderAppStudio() {
       const app = document.getElementById('app');
       app.innerHTML = '<iframe id="appStudioFrame" class="resurg-frame" src="./app_studio.html?v=' + Date.now() + '" title="IOG App Studio 통합 분석·보안 관제" loading="eager"></iframe>';
+    }
+
+    /* ================= Subscriptions Tab (Page 7) ================= */
+    let SUBS_DATA = null;
+    let SUBS_BRIDGE_ONLINE = false;
+    let SUBS_LOADING = false;
+    let SUBS_FILTER = 'all';
+    let SUBS_QUERY = '';
+    const SUBS_USD_KRW = 1400;
+
+    function getSubDDay(ymd) {
+      if (!ymd || typeof ymd !== 'string') return null;
+      const m = ymd.trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+      if (!m) return null;
+      const target = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      return Math.round((target.getTime() - today.getTime()) / 86400000);
+    }
+
+    function estimateMonthlyKrw(priceStr, billingCycle) {
+      const s = String(priceStr || '');
+      if (!s || billingCycle === 'free') return 0;
+      const isMonthlyExplicit = /\/\s*월|매월/.test(s);
+      const isYearlyExplicit = /\/\s*년|연간/.test(s);
+      // 1) KRW match (e.g. ₩300,000 / 월 or 약 ₩1,231,567 / 월)
+      const krwM = s.match(/₩\s*([\d,]+)/);
+      if (krwM) {
+        const val = Number(krwM[1].replace(/,/g, '')) || 0;
+        if (isMonthlyExplicit || billingCycle === 'monthly') return val;
+        if (isYearlyExplicit || billingCycle === 'yearly') return Math.round(val / 12);
+        return val;
+      }
+      // 2) USD monthly inside parentheses or direct (e.g. $299.88 / 년 ($24.99/월))
+      const usdMon = s.match(/\$\s*([\d,]+(?:\.\d+)?)\s*\/\s*월/);
+      if (usdMon) {
+        return Math.round((parseFloat(usdMon[1].replace(/,/g, '')) || 0) * SUBS_USD_KRW);
+      }
+      const usdAny = s.match(/\$\s*([\d,]+(?:\.\d+)?)/);
+      if (usdAny) {
+        const val = parseFloat(usdAny[1].replace(/,/g, '')) || 0;
+        if (isYearlyExplicit || billingCycle === 'yearly') return Math.round((val / 12) * SUBS_USD_KRW);
+        return Math.round(val * SUBS_USD_KRW);
+      }
+      return 0;
+    }
+
+    async function loadSubscriptions(forceRender) {
+      if (SUBS_LOADING && !forceRender) return;
+      SUBS_LOADING = true;
+      let loaded = null;
+      let online = false;
+      try {
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 2200);
+        const r = await fetch('http://127.0.0.1:8899/api/subscriptions', { cache: 'no-store', signal: ctrl.signal });
+        clearTimeout(tid);
+        if (r.ok) {
+          const j = await r.json();
+          if (j && j.ok && j.data) {
+            loaded = j.data;
+            online = true;
+          }
+        }
+      } catch {}
+      if (!loaded) {
+        try {
+          const r2 = await fetch('./subscriptions.json?t=' + Date.now(), { cache: 'no-store' });
+          if (r2.ok) loaded = await r2.json();
+        } catch {}
+      }
+      SUBS_LOADING = false;
+      if (loaded) {
+        SUBS_DATA = loaded;
+        SUBS_BRIDGE_ONLINE = online;
+        updatePageNavUI();
+        if (activePage === 7 || forceRender) renderSubscriptionsPage();
+      } else if (activePage === 7) {
+        document.getElementById('app').innerHTML = '<div class="loading">구독 데이터를 불러오지 못했습니다. 새로고침을 눌러 주세요.</div>';
+      }
+    }
+
+    async function saveSubscriptionsToBridge(nextData, toastMsg) {
+      if (!SUBS_BRIDGE_ONLINE) {
+        showToast('읽기 전용 모드입니다 — 집 PC 브리지(:8899) 연결 시 편집·저장 가능');
+        return false;
+      }
+      try {
+        const r = await fetch('http://127.0.0.1:8899/api/subscriptions', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ data: nextData, deploy: true })
+        });
+        const j = await r.json();
+        if (!r.ok || !j.ok) throw new Error((j && j.error) || ('HTTP ' + r.status));
+        SUBS_DATA = j.data || nextData;
+        updatePageNavUI();
+        renderSubscriptionsPage();
+        showToast(toastMsg || '저장 완료 ✓ (SSOT + 허브 동기화)');
+        return true;
+      } catch (e) {
+        showToast('저장 실패: ' + (e.message || e));
+        return false;
+      }
+    }
+
+    function setSubFilter(f) {
+      SUBS_FILTER = f;
+      renderSubscriptionsPage();
+    }
+
+    function setSubQuery(q) {
+      SUBS_QUERY = String(q || '');
+      renderSubscriptionsPage();
+    }
+
+    async function toggleSubStatus(id) {
+      if (!SUBS_DATA || !Array.isArray(SUBS_DATA.active_subscriptions)) return;
+      if (!SUBS_BRIDGE_ONLINE) {
+        showToast('집 PC 브리지(:8899) 미연결 — 읽기 전용 모드입니다');
+        return;
+      }
+      const next = JSON.parse(JSON.stringify(SUBS_DATA));
+      const item = next.active_subscriptions.find(x => x.id === id);
+      if (!item) return;
+      if (item.status === 'active') item.status = 'cancel_planned';
+      else if (item.status === 'cancel_planned') item.status = 'active';
+      else return;
+      await saveSubscriptionsToBridge(next, item.name + ' → ' + (item.status === 'cancel_planned' ? '해지예정' : '활성') + ' 변경 ✓');
+    }
+
+    async function deleteSubEntry(section, idx) {
+      if (!SUBS_DATA || !Array.isArray(SUBS_DATA[section])) return;
+      if (!SUBS_BRIDGE_ONLINE) {
+        showToast('집 PC 브리지(:8899) 미연결 — 읽기 전용 모드입니다');
+        return;
+      }
+      const target = SUBS_DATA[section][idx];
+      if (!target) return;
+      if (!confirm('[' + (target.name || '항목') + '] 항목을 삭제할까요?')) return;
+      const next = JSON.parse(JSON.stringify(SUBS_DATA));
+      next[section].splice(idx, 1);
+      await saveSubscriptionsToBridge(next, '삭제 완료 ✓');
+    }
+
+    function closeSubModal() {
+      const bd = document.getElementById('subModalBackdrop');
+      if (bd) bd.classList.remove('open');
+    }
+
+    function openSubModal(section, idx) {
+      if (!SUBS_BRIDGE_ONLINE) {
+        showToast('집 PC 브리지(:8899) 미연결 — 읽기 전용 모드입니다');
+        return;
+      }
+      const bd = document.getElementById('subModalBackdrop');
+      const box = document.getElementById('subModalContent');
+      if (!bd || !box || !SUBS_DATA) return;
+      const isEdit = (typeof idx === 'number' && idx >= 0);
+      const arr = Array.isArray(SUBS_DATA[section]) ? SUBS_DATA[section] : [];
+      const cur = isEdit ? (arr[idx] || {}) : {};
+      let html = '';
+
+      if (section === 'active_subscriptions') {
+        html = '<h3>' + (isEdit ? '✏️ 구독 항목 수정' : '➕ 새 구독 추가') + '</h3>'
+          + '<form id="subModalForm" onsubmit="submitSubModal(event, \'active_subscriptions\', ' + (isEdit ? idx : -1) + ')">'
+          + '<div class="sub-form-grid">'
+          + '<div class="sub-field full"><label>서비스명 *</label><input name="name" required value="' + esc(cur.name || '') + '" placeholder="예: Google AI Ultra (30TB)"></div>'
+          + '<div class="sub-field"><label>카테고리</label><input name="category" value="' + esc(cur.category || '') + '" placeholder="예: AI·제작"></div>'
+          + '<div class="sub-field"><label>플랜</label><input name="plan" value="' + esc(cur.plan || '') + '" placeholder="예: 월간 / 연간"></div>'
+          + '<div class="sub-field"><label>금액 표시</label><input name="price_display" value="' + esc(cur.price_display || '') + '" placeholder="예: ₩300,000 / 월"></div>'
+          + '<div class="sub-field"><label>결제 주기</label><select name="billing_cycle">'
+          + '<option value="monthly"' + (cur.billing_cycle === 'monthly' ? ' selected' : '') + '>월간 (monthly)</option>'
+          + '<option value="yearly"' + (cur.billing_cycle === 'yearly' ? ' selected' : '') + '>연간 (yearly)</option>'
+          + '<option value="free"' + (cur.billing_cycle === 'free' ? ' selected' : '') + '>무료 (free)</option>'
+          + '</select></div>'
+          + '<div class="sub-field"><label>결제 수단</label><input name="payment_method" value="' + esc(cur.payment_method || '') + '" placeholder="예: 삼성 4641"></div>'
+          + '<div class="sub-field"><label>다음 갱신·만료일</label><input type="date" name="renewal_date" value="' + esc(cur.renewal_date || '') + '"></div>'
+          + '<div class="sub-field"><label>상태</label><select name="status">'
+          + '<option value="active"' + ((cur.status || 'active') === 'active' ? ' selected' : '') + '>활성 (active)</option>'
+          + '<option value="cancel_planned"' + (cur.status === 'cancel_planned' ? ' selected' : '') + '>해지예정 (cancel_planned)</option>'
+          + '<option value="free"' + (cur.status === 'free' ? ' selected' : '') + '>무료 (free)</option>'
+          + '</select></div>'
+          + '<div class="sub-field full"><label>액션 메모</label><textarea name="action_note" placeholder="자동갱신·대체 수단·점검 메모">' + esc(cur.action_note || '') + '</textarea></div>'
+          + '</div>'
+          + '<div class="sub-modal-actions"><button type="button" class="btn-ghost" onclick="closeSubModal()">취소</button><button type="submit" class="sub-btn-primary">💾 저장</button></div>'
+          + '</form>';
+      } else if (section === 'fixed_expenses') {
+        html = '<h3>' + (isEdit ? '✏️ 고정지출 수정' : '➕ 고정지출 추가') + '</h3>'
+          + '<form id="subModalForm" onsubmit="submitSubModal(event, \'fixed_expenses\', ' + (isEdit ? idx : -1) + ')">'
+          + '<div class="sub-form-grid">'
+          + '<div class="sub-field full"><label>항목명 *</label><input name="name" required value="' + esc(cur.name || '') + '"></div>'
+          + '<div class="sub-field"><label>금액 표시 *</label><input name="price_display" required value="' + esc(cur.price_display || '') + '" placeholder="예: ₩88,000 / 월"></div>'
+          + '<div class="sub-field"><label>결제일</label><input name="billing_day" value="' + esc(cur.billing_day || '') + '" placeholder="예: 매월 10일경"></div>'
+          + '<div class="sub-field"><label>결제 수단</label><input name="payment_method" value="' + esc(cur.payment_method || '') + '"></div>'
+          + '<div class="sub-field"><label>종료 예정 (선택)</label><input name="end_date" value="' + esc(cur.end_date || '') + '" placeholder="예: 2027-12"></div>'
+          + '<div class="sub-field full"><label>메모</label><textarea name="note">' + esc(cur.note || '') + '</textarea></div>'
+          + '</div>'
+          + '<div class="sub-modal-actions"><button type="button" class="btn-ghost" onclick="closeSubModal()">취소</button><button type="submit" class="sub-btn-primary">💾 저장</button></div>'
+          + '</form>';
+      } else if (section === 'unchecked_or_pending') {
+        html = '<h3>' + (isEdit ? '✏️ 미확인 항목 수정' : '➕ 미확인 체크리스트 추가') + '</h3>'
+          + '<form id="subModalForm" onsubmit="submitSubModal(event, \'unchecked_or_pending\', ' + (isEdit ? idx : -1) + ')">'
+          + '<div class="sub-form-grid">'
+          + '<div class="sub-field full"><label>서비스명 *</label><input name="name" required value="' + esc(cur.name || '') + '"></div>'
+          + '<div class="sub-field full"><label>확인 필요 메모</label><textarea name="note">' + esc(cur.note || '') + '</textarea></div>'
+          + '</div>'
+          + '<div class="sub-modal-actions"><button type="button" class="btn-ghost" onclick="closeSubModal()">취소</button><button type="submit" class="sub-btn-primary">💾 저장</button></div>'
+          + '</form>';
+      } else if (section === 'cancelled_history') {
+        html = '<h3>' + (isEdit ? '✏️ 해지 이력 수정' : '➕ 해지·만료 이력 추가') + '</h3>'
+          + '<form id="subModalForm" onsubmit="submitSubModal(event, \'cancelled_history\', ' + (isEdit ? idx : -1) + ')">'
+          + '<div class="sub-form-grid">'
+          + '<div class="sub-field full"><label>서비스명 *</label><input name="name" required value="' + esc(cur.name || '') + '"></div>'
+          + '<div class="sub-field"><label>종료일</label><input type="date" name="ended_date" value="' + esc(cur.ended_date || '') + '"></div>'
+          + '<div class="sub-field"><label>비고</label><input name="note" value="' + esc(cur.note || '') + '" placeholder="예: 해지 완료"></div>'
+          + '</div>'
+          + '<div class="sub-modal-actions"><button type="button" class="btn-ghost" onclick="closeSubModal()">취소</button><button type="submit" class="sub-btn-primary">💾 저장</button></div>'
+          + '</form>';
+      }
+      box.innerHTML = html;
+      bd.classList.add('open');
+    }
+
+    async function submitSubModal(ev, section, idx) {
+      ev.preventDefault();
+      if (!SUBS_DATA) return;
+      const fd = new FormData(ev.target);
+      const next = JSON.parse(JSON.stringify(SUBS_DATA));
+      if (!Array.isArray(next[section])) next[section] = [];
+      const isEdit = (idx >= 0 && idx < next[section].length);
+      const base = isEdit ? next[section][idx] : {};
+
+      if (section === 'active_subscriptions') {
+        const name = String(fd.get('name') || '').trim();
+        if (!name) return;
+        const item = Object.assign({}, base, {
+          id: base.id || ('sub_' + Date.now()),
+          name,
+          category: String(fd.get('category') || '').trim() || '기타',
+          plan: String(fd.get('plan') || '').trim(),
+          price_display: String(fd.get('price_display') || '').trim(),
+          billing_cycle: String(fd.get('billing_cycle') || 'monthly'),
+          payment_method: String(fd.get('payment_method') || '').trim(),
+          renewal_date: String(fd.get('renewal_date') || '').trim() || null,
+          status: String(fd.get('status') || 'active'),
+          action_note: String(fd.get('action_note') || '').trim()
+        });
+        if (isEdit) next[section][idx] = item;
+        else next[section].push(item);
+      } else if (section === 'fixed_expenses') {
+        const item = Object.assign({}, base, {
+          id: base.id || ('fix_' + Date.now()),
+          name: String(fd.get('name') || '').trim(),
+          price_display: String(fd.get('price_display') || '').trim(),
+          billing_day: String(fd.get('billing_day') || '').trim(),
+          payment_method: String(fd.get('payment_method') || '').trim(),
+          end_date: String(fd.get('end_date') || '').trim() || undefined,
+          note: String(fd.get('note') || '').trim()
+        });
+        if (!item.end_date) delete item.end_date;
+        if (isEdit) next[section][idx] = item;
+        else next[section].push(item);
+      } else if (section === 'unchecked_or_pending') {
+        const item = {
+          name: String(fd.get('name') || '').trim(),
+          note: String(fd.get('note') || '').trim()
+        };
+        if (isEdit) next[section][idx] = item;
+        else next[section].push(item);
+      } else if (section === 'cancelled_history') {
+        const item = {
+          name: String(fd.get('name') || '').trim(),
+          ended_date: String(fd.get('ended_date') || '').trim(),
+          note: String(fd.get('note') || '').trim()
+        };
+        if (isEdit) next[section][idx] = item;
+        else next[section].unshift(item);
+      }
+
+      const ok = await saveSubscriptionsToBridge(next, isEdit ? '수정 저장 완료 ✓' : '항목 추가 완료 ✓');
+      if (ok) closeSubModal();
+    }
+
+    function renderSubscriptionsPage() {
+      const app = document.getElementById('app');
+      if (!SUBS_DATA) {
+        app.innerHTML = '<div class="loading">💳 구독 관리 데이터를 불러오는 중입니다...</div>';
+        loadSubscriptions(true);
+        return;
+      }
+
+      const subs = Array.isArray(SUBS_DATA.active_subscriptions) ? SUBS_DATA.active_subscriptions : [];
+      const fixed = Array.isArray(SUBS_DATA.fixed_expenses) ? SUBS_DATA.fixed_expenses : [];
+      const pending = Array.isArray(SUBS_DATA.unchecked_or_pending) ? SUBS_DATA.unchecked_or_pending : [];
+      const cancelled = Array.isArray(SUBS_DATA.cancelled_history) ? SUBS_DATA.cancelled_history : [];
+
+      const paidSubs = subs.filter(x => x.status !== 'free');
+      const activeOnlyCnt = subs.filter(x => x.status === 'active').length;
+      const cancelCnt = subs.filter(x => x.status === 'cancel_planned').length;
+      const freeCnt = subs.filter(x => x.status === 'free').length;
+
+      let subsMonthlyKrw = 0;
+      paidSubs.forEach(x => { subsMonthlyKrw += estimateMonthlyKrw(x.price_display, x.billing_cycle); });
+      let fixedMonthlyKrw = 0;
+      fixed.forEach(x => { fixedMonthlyKrw += estimateMonthlyKrw(x.price_display, 'monthly'); });
+      const totalMonthlyKrw = subsMonthlyKrw + fixedMonthlyKrw;
+
+      const soonSubs = paidSubs.filter(x => {
+        const d = getSubDDay(x.renewal_date);
+        return d !== null && d <= 30;
+      });
+      const urgent14 = soonSubs.filter(x => getSubDDay(x.renewal_date) <= 14).length;
+
+      const qLower = SUBS_QUERY.trim().toLowerCase();
+      const decorated = subs.map((item, origIdx) => ({
+        item,
+        origIdx,
+        dday: getSubDDay(item.renewal_date)
+      }));
+      decorated.sort((a, b) => {
+        const da = (a.dday === null) ? 999999 : a.dday;
+        const db = (b.dday === null) ? 999999 : b.dday;
+        if (da !== db) return da - db;
+        return String(a.item.name || '').localeCompare(String(b.item.name || ''), 'ko');
+      });
+      const filtered = decorated.filter(row => {
+        const it = row.item;
+        if (SUBS_FILTER === 'active' && it.status !== 'active') return false;
+        if (SUBS_FILTER === 'cancel_planned' && it.status !== 'cancel_planned') return false;
+        if (SUBS_FILTER === 'soon' && !(row.dday !== null && row.dday <= 30 && it.status !== 'free')) return false;
+        if (SUBS_FILTER === 'free' && it.status !== 'free') return false;
+        if (qLower) {
+          const hay = [it.name, it.category, it.plan, it.payment_method, it.price_display, it.action_note].join(' ').toLowerCase();
+          if (!hay.includes(qLower)) return false;
+        }
+        return true;
+      });
+
+      const cycleLabel = c => c === 'monthly' ? '월간' : (c === 'yearly' ? '연간' : (c === 'free' ? '무료' : (c || '')));
+      const statusLabel = s => s === 'active' ? '● 활성' : (s === 'cancel_planned' ? '⚠️ 해지예정' : '○ 무료');
+
+      let html = '<div class="sub-head-bar">'
+        + '<div><div style="font-size:17px;font-weight:800;">💳 IOG 구독 · 고정지출 관제</div>'
+        + '<div class="sub">기준일: ' + esc(SUBS_DATA.updated_at || '-') + ' · 갱신일 임박순 정렬</div></div>'
+        + '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">'
+        + '<span class="sub-bridge-pill ' + (SUBS_BRIDGE_ONLINE ? 'online' : 'offline') + '">'
+        + (SUBS_BRIDGE_ONLINE ? '🟢 PC 브리지 연결 (편집·저장 가능)' : '📖 읽기 전용 (정적 모드)')
+        + '</span>'
+        + '<button class="btn-ghost" style="padding:6px 10px;font-size:12px;" onclick="loadSubscriptions(true)">🔄 새로고침</button>'
+        + '</div></div>';
+
+      // KPI 4 Cards
+      html += '<div class="sub-kpi-grid">'
+        + '<div class="sub-kpi-card"><div class="sub-kpi-label">활성 유료 구독</div>'
+        + '<div class="sub-kpi-val">' + paidSubs.length + '건</div>'
+        + '<div class="sub-kpi-sub">활성 ' + activeOnlyCnt + ' · 해지예정 ' + cancelCnt + ' · 무료 ' + freeCnt + '</div></div>'
+        + '<div class="sub-kpi-card"><div class="sub-kpi-label">월 고정지출 합계 (추정)</div>'
+        + '<div class="sub-kpi-val">₩' + totalMonthlyKrw.toLocaleString('ko-KR') + '</div>'
+        + '<div class="sub-kpi-sub">구독 약 ₩' + subsMonthlyKrw.toLocaleString('ko-KR') + ' + 고정 ₩' + fixedMonthlyKrw.toLocaleString('ko-KR') + '</div></div>'
+        + '<div class="sub-kpi-card ' + (urgent14 > 0 ? 'warn-red' : (soonSubs.length > 0 ? 'warn-amber' : '')) + '"><div class="sub-kpi-label">30일 이내 갱신 임박</div>'
+        + '<div class="sub-kpi-val">' + soonSubs.length + '건</div>'
+        + '<div class="sub-kpi-sub">' + (urgent14 > 0 ? ('14일 이내 긴급 ' + urgent14 + '건') : (soonSubs.length > 0 ? '30일 내 갱신 점검 필요' : '임박한 갱신 없음 ✓')) + '</div></div>'
+        + '<div class="sub-kpi-card ' + (cancelCnt > 0 ? 'warn-amber' : '') + '"><div class="sub-kpi-label">해지 예정 (cancel_planned)</div>'
+        + '<div class="sub-kpi-val">' + cancelCnt + '건</div>'
+        + '<div class="sub-kpi-sub">' + (cancelCnt > 0 ? '만료 전 자동갱신 OFF 확인' : '해지 예정 항목 없음') + '</div></div>'
+        + '</div>';
+
+      // Toolbar
+      html += '<div class="sub-toolbar">'
+        + '<div class="sub-filters">'
+        + '<button class="sub-fbtn' + (SUBS_FILTER === 'all' ? ' active' : '') + '" onclick="setSubFilter(\'all\')">전체 (' + subs.length + ')</button>'
+        + '<button class="sub-fbtn' + (SUBS_FILTER === 'active' ? ' active' : '') + '" onclick="setSubFilter(\'active\')">활성 (' + activeOnlyCnt + ')</button>'
+        + '<button class="sub-fbtn' + (SUBS_FILTER === 'cancel_planned' ? ' active' : '') + '" onclick="setSubFilter(\'cancel_planned\')">해지예정 (' + cancelCnt + ')</button>'
+        + '<button class="sub-fbtn' + (SUBS_FILTER === 'soon' ? ' active' : '') + '" onclick="setSubFilter(\'soon\')">30일 이내 (' + soonSubs.length + ')</button>'
+        + '<button class="sub-fbtn' + (SUBS_FILTER === 'free' ? ' active' : '') + '" onclick="setSubFilter(\'free\')">무료 (' + freeCnt + ')</button>'
+        + '</div>'
+        + '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">'
+        + '<input class="sub-search" type="search" placeholder="서비스·메모 검색..." value="' + esc(SUBS_QUERY) + '" oninput="setSubQuery(this.value)" />'
+        + '<button class="sub-btn-primary" onclick="openSubModal(\'active_subscriptions\', -1)">+ 구독 추가</button>'
+        + '</div></div>';
+
+      // Main Table
+      html += '<div class="sub-table-wrap"><table class="sub-table">'
+        + '<thead><tr>'
+        + '<th>서비스명</th><th>플랜 / 결제수단</th><th>금액</th><th>다음 갱신·만료일</th><th>상태</th><th>액션 메모</th><th style="text-align:right;">관리</th>'
+        + '</tr></thead><tbody>';
+
+      if (!filtered.length) {
+        html += '<tr><td colspan="7" style="text-align:center;padding:24px;color:var(--muted);">조건에 맞는 구독 항목이 없습니다.</td></tr>';
+      } else {
+        filtered.forEach(row => {
+          const it = row.item;
+          const d = row.dday;
+          let dBadge = '<span class="sub-dday gray">기한없음</span>';
+          if (d !== null) {
+            const cls = d <= 14 ? 'red' : (d <= 30 ? 'orange' : 'green');
+            const txt = d < 0 ? ('D+' + Math.abs(d) + ' 경과') : (d === 0 ? 'D-Day' : ('D-' + d));
+            dBadge = '<span class="sub-dday ' + cls + '">' + txt + '</span>';
+          }
+          const extraDates = [];
+          if (it.expiry_date) extraDates.push('만료 ' + it.expiry_date);
+          if (it.promo_end_date) extraDates.push('할인종료 ' + it.promo_end_date);
+
+          const stCls = (it.status === 'active' || it.status === 'cancel_planned' || it.status === 'free') ? it.status : 'active';
+          const canToggle = SUBS_BRIDGE_ONLINE && (stCls === 'active' || stCls === 'cancel_planned');
+          const statusBtn = canToggle
+            ? '<button type="button" class="sub-status-pill ' + stCls + ' clickable" title="클릭하여 활성 ↔ 해지예정 전환" onclick="toggleSubStatus(\'' + escJs(it.id || '') + '\')">' + statusLabel(stCls) + '</button>'
+            : '<span class="sub-status-pill ' + stCls + '">' + statusLabel(stCls) + '</span>';
+
+          html += '<tr class="' + (stCls === 'cancel_planned' ? 'is-cancel' : '') + '">'
+            + '<td data-label="서비스명"><div><div class="sub-name">' + esc(it.name || '') + '</div>'
+            + '<span class="sub-cat">' + esc(it.category || '기타') + '</span></div></td>'
+            + '<td data-label="플랜/결제"><div><div class="sub-plan">' + esc(it.plan || '-') + '</div>'
+            + '<div class="sub-pay">' + esc(it.payment_method || '-') + '</div></div></td>'
+            + '<td data-label="금액"><div><div class="sub-price">' + esc(it.price_display || '-') + '</div>'
+            + '<div class="sub-cycle">' + esc(cycleLabel(it.billing_cycle)) + '</div></div></td>'
+            + '<td data-label="갱신·만료일"><div>' + dBadge
+            + (it.renewal_date ? ('<div class="sub-date-txt">' + esc(it.renewal_date) + '</div>') : '')
+            + (extraDates.length ? ('<div class="sub-date-extra">' + esc(extraDates.join(' · ')) + '</div>') : '')
+            + '</div></td>'
+            + '<td data-label="상태">' + statusBtn + '</td>'
+            + '<td data-label="액션 메모"><div class="sub-note">' + esc(it.action_note || '-') + '</div></td>'
+            + '<td data-label="관리" style="text-align:right;white-space:nowrap;">'
+            + '<button class="sub-btn-sm" onclick="openSubModal(\'active_subscriptions\', ' + row.origIdx + ')" title="수정">✏️</button> '
+            + '<button class="sub-btn-sm danger" onclick="deleteSubEntry(\'active_subscriptions\', ' + row.origIdx + ')" title="삭제">🗑️</button>'
+            + '</td></tr>';
+        });
+      }
+      html += '</tbody></table></div>';
+
+      // Bottom Section 1: Fixed Expenses
+      html += '<details class="sub-sec" open><summary>'
+        + '<span>🏢 사업·금융 고정지출 <span class="sub-sec-cnt">' + fixed.length + '건</span></span>'
+        + '<span style="font-size:12px;color:var(--muted);">월 ₩' + fixedMonthlyKrw.toLocaleString('ko-KR') + '</span>'
+        + '</summary><div class="sub-sec-body">';
+      fixed.forEach((f, i) => {
+        html += '<div class="sub-list-row">'
+          + '<div><div style="font-weight:800;font-size:13.5px;">' + esc(f.name || '') + '</div>'
+          + '<div style="font-size:12px;color:var(--sub);margin-top:2px;">'
+          + esc([f.billing_day, f.payment_method, f.end_date ? ('종료 ' + f.end_date) : ''].filter(Boolean).join(' · '))
+          + (f.note ? (' — ' + esc(f.note)) : '') + '</div></div>'
+          + '<div style="display:flex;align-items:center;gap:6px;">'
+          + '<span style="font-weight:800;font-size:13.5px;white-space:nowrap;">' + esc(f.price_display || '-') + '</span>'
+          + '<button class="sub-btn-sm" onclick="openSubModal(\'fixed_expenses\', ' + i + ')">✏️</button>'
+          + '<button class="sub-btn-sm danger" onclick="deleteSubEntry(\'fixed_expenses\', ' + i + ')">🗑️</button>'
+          + '</div></div>';
+      });
+      html += '<div style="margin-top:8px;"><button class="sub-btn-sm" onclick="openSubModal(\'fixed_expenses\', -1)">+ 고정지출 추가</button></div>'
+        + '</div></details>';
+
+      // Bottom Section 2: Unchecked / Pending
+      html += '<details class="sub-sec" open><summary>'
+        + '<span>🔍 금액·만료일 미확인 체크리스트 <span class="sub-sec-cnt">' + pending.length + '건</span></span>'
+        + '<span style="font-size:12px;color:#b45309;">확인 필요</span>'
+        + '</summary><div class="sub-sec-body">';
+      pending.forEach((p, i) => {
+        html += '<div class="sub-list-row">'
+          + '<div><div style="font-weight:800;font-size:13px;">' + esc(p.name || '') + '</div>'
+          + '<div style="font-size:12px;color:var(--sub);margin-top:2px;">' + esc(p.note || '') + '</div></div>'
+          + '<div style="display:flex;gap:5px;">'
+          + '<button class="sub-btn-sm" onclick="openSubModal(\'unchecked_or_pending\', ' + i + ')">✏️</button>'
+          + '<button class="sub-btn-sm danger" onclick="deleteSubEntry(\'unchecked_or_pending\', ' + i + ')">🗑️</button>'
+          + '</div></div>';
+      });
+      html += '<div style="margin-top:8px;"><button class="sub-btn-sm" onclick="openSubModal(\'unchecked_or_pending\', -1)">+ 미확인 항목 추가</button></div>'
+        + '</div></details>';
+
+      // Bottom Section 3: Cancelled History
+      html += '<details class="sub-sec"><summary>'
+        + '<span>🗂️ 해지·만료 완료 이력 <span class="sub-sec-cnt">' + cancelled.length + '건</span></span>'
+        + '<span style="font-size:12px;color:var(--muted);">펼쳐보기</span>'
+        + '</summary><div class="sub-sec-body">';
+      cancelled.forEach((c, i) => {
+        html += '<div class="sub-list-row">'
+          + '<div><span style="font-weight:700;font-size:13px;">' + esc(c.name || '') + '</span>'
+          + (c.note ? (' <span style="font-size:12px;color:var(--muted);">· ' + esc(c.note) + '</span>') : '') + '</div>'
+          + '<div style="display:flex;align-items:center;gap:6px;">'
+          + '<span style="font-size:12px;font-weight:700;color:var(--muted);">' + esc(c.ended_date || '-') + '</span>'
+          + '<button class="sub-btn-sm danger" onclick="deleteSubEntry(\'cancelled_history\', ' + i + ')">🗑️</button>'
+          + '</div></div>';
+      });
+      html += '<div style="margin-top:8px;"><button class="sub-btn-sm" onclick="openSubModal(\'cancelled_history\', -1)">+ 해지 이력 추가</button></div>'
+        + '</div></details>';
+
+      app.innerHTML = html;
     }
 
     function renderBriefingPage() {
@@ -3822,6 +4500,7 @@
         showToast('✅ 발행 완료로 동기화되었습니다!');
         render();
         loadCommentDefense(false);
+        loadSubscriptions(false);
       } catch (e) {
         btn.disabled = false;
         btn.innerText = orig;

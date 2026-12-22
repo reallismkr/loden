@@ -1,0 +1,176 @@
+{
+  "updated_at": "2026-12-22",
+  "note": "IOG 구독·고정지출 마스터 데이터 (Upload Hub 구독 관리 탭 SSOT)",
+  "active_subscriptions": [
+    {
+      "id": "google_ai_ultra",
+      "name": "Google AI Ultra (30TB)",
+      "category": "AI·제작",
+      "plan": "월간",
+      "price_display": "₩300,000 / 월",
+      "billing_cycle": "monthly",
+      "payment_method": "삼성 4641",
+      "renewal_date": "2026-12-31",
+      "status": "active",
+      "action_note": "매월 말 자동갱신 (Flow·Veo·Gemini 핵심 인프라)"
+    },
+    {
+      "id": "youtube_premium_snow",
+      "name": "YouTube Premium + 스노우 (유독)",
+      "category": "생활·미디어",
+      "plan": "월간 (24개월 할인)",
+      "price_display": "₩13,900 / 월",
+      "billing_cycle": "monthly",
+      "payment_method": "LG유플러스 유독",
+      "renewal_date": "2027-01-21",
+      "promo_end_date": "2028-12-21",
+      "status": "active",
+      "action_note": "2028-12부터 ₩16,900 인상 예정 (2028-11 말 재점검)"
+    },
+    {
+      "id": "pikpak_premium",
+      "name": "PikPak Premium (10TB)",
+      "category": "클라우드",
+      "plan": "연간 (ha2ruw@naver.com)",
+      "price_display": "연간 결제 (PayPal 확인)",
+      "billing_cycle": "yearly",
+      "payment_method": "PayPal Visa x-1472",
+      "renewal_date": "2027-03-17",
+      "expiry_date": "2027-03-19",
+      "status": "active",
+      "action_note": "자동결제일 2027-03-17 / 만료 03-19"
+    },
+    {
+      "id": "minimax_audio",
+      "name": "MiniMax Audio",
+      "category": "AI·음성",
+      "plan": "Creator 연간",
+      "price_display": "연간 결제",
+      "billing_cycle": "yearly",
+      "payment_method": "삼성 Amex 4641",
+      "renewal_date": "2027-04-07",
+      "status": "active",
+      "action_note": "전 채널 TTS 주력 엔진"
+    },
+    {
+      "id": "vmake_plus",
+      "name": "Vmake Plus",
+      "category": "AI·영상",
+      "plan": "연간 (자동갱신 해지 권장)",
+      "price_display": "연간 결제 (Stripe)",
+      "billing_cycle": "yearly",
+      "payment_method": "Stripe Link",
+      "renewal_date": "2027-06-13",
+      "status": "cancel_planned",
+      "action_note": "매월 13일 크레딧 갱신 · 만료 후 로컬 0원 local_remove.py로 대체"
+    },
+    {
+      "id": "transkriptor",
+      "name": "Transkriptor",
+      "category": "AI·전사",
+      "plan": "Premium Annual",
+      "price_display": "연간 결제",
+      "billing_cycle": "yearly",
+      "payment_method": "reallismkr@gmail.com",
+      "renewal_date": "2027-06-17",
+      "status": "active",
+      "action_note": "전 채널 공용 CLI(transkriptor_cli.py) 연동"
+    },
+    {
+      "id": "instantdm",
+      "name": "InstantDM (@loden.studios)",
+      "category": "SNS·자동DM",
+      "plan": "Trendsetter Yearly",
+      "price_display": "$299.88 / 년 ($24.99/월)",
+      "billing_cycle": "yearly",
+      "payment_method": "Stripe (USD)",
+      "renewal_date": "2027-06-23",
+      "status": "active",
+      "action_note": "월 사용량 62,841 · 2,000/hr · Viral Mode · API/Webhook 포함 · 2027-06 갱신 전 재평가"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "AI·음성",
+      "plan": "Creator 연간 (추정)",
+      "price_display": "Apple 인앱결제",
+      "billing_cycle": "yearly",
+      "payment_method": "Apple App Store",
+      "renewal_date": "2027-06-23",
+      "status": "cancel_planned",
+      "action_note": "MiniMax 전환 완료 → Apple 구독 관리에서 자동갱신 OFF 필수"
+    },
+    {
+      "id": "domain_tolog",
+      "name": "호스팅KR 도메인 (tolog.kr)",
+      "category": "인프라·도메인",
+      "plan": "연간",
+      "price_display": "₩16,500 / 년",
+      "billing_cycle": "yearly",
+      "payment_method": "호스팅케이알",
+      "renewal_date": "2027-11-26",
+      "status": "active",
+      "action_note": "IOG Upload Hub & App Studio 메인 도메인"
+    },
+    {
+      "id": "domain_todaybrief",
+      "name": "호스팅KR 도메인 (todaybrief.kr)",
+      "category": "인프라·도메인",
+      "plan": "연간",
+      "price_display": "₩16,500 / 년",
+      "billing_cycle": "yearly",
+      "payment_method": "호스팅케이알",
+      "renewal_date": "2027-12-04",
+      "status": "active",
+      "action_note": "4호기 구글 전용 매거진 도메인"
+    },
+    {
+      "id": "zorcha",
+      "name": "Zorcha (@realism.kr · @todaybrief_kr)",
+      "category": "SNS·자동DM",
+      "plan": "Free (영구 무료)",
+      "price_display": "$0 / 월",
+      "billing_cycle": "free",
+      "payment_method": "무료",
+      "renewal_date": null,
+      "status": "free",
+      "action_note": "무제한 DM 무료 · MCP 실행은 유료(Pro)라 웹 UI/EGO 유지"
+    }
+  ],
+  "fixed_expenses": [
+    {
+      "id": "tax_accounting",
+      "name": "세무법인 엑스퍼트 역삼점 (기장료)",
+      "price_display": "₩88,000 / 월",
+      "billing_day": "매월 10일경",
+      "payment_method": "KB 주계좌",
+      "note": "직원 1명 원천세·4대보험 관리 포함"
+    },
+    {
+      "id": "national_tax_installment",
+      "name": "국세(K) 삼성카드 17개월 할부",
+      "price_display": "약 ₩1,231,567 / 월",
+      "billing_day": "매월",
+      "end_date": "2027-12",
+      "payment_method": "삼성카드",
+      "note": "잔액 ₩13,027,300 · 2027-12 완납 예정"
+    }
+  ],
+  "unchecked_or_pending": [
+    { "name": "CapCut Pro", "note": "결제일·금액 미확인 (웹 미로그인)" },
+    { "name": "Surfshark VPN", "note": "결제일·만료일 미확인" },
+    { "name": "넷플릭스", "note": "GamsGo 만료 후 별도 구독 여부 확인 필요" },
+    { "name": "Google AI Pro (서브 계정)", "note": "쿼터 백업용 월 ~₩29,000 유료 구독 검토 중" }
+  ],
+  "cancelled_history": [
+    { "name": "타입캐스트 Pro", "ended_date": "2026-12-14", "note": "해지 완료" },
+    { "name": "ChatGPT Pro 100", "ended_date": "2026-12-12", "note": "3,350 THB 해지 완료" },
+    { "name": "아인의 주식투자", "ended_date": "2026-12-05", "note": "해지 완료" },
+    { "name": "GamsGo (ChatGPT / Netflix)", "ended_date": "2026-12-01", "note": "만료" },
+    { "name": "Meta One Essential", "ended_date": "2026-12-01", "note": "미결제 취소" },
+    { "name": "Claude Pro", "ended_date": "2026-07-10", "note": "해지 완료" },
+    { "name": "인포크", "ended_date": "2026-06-28", "note": "해지 완료" },
+    { "name": "Manychat Pro", "ended_date": "2026-06-22", "note": "해지 완료" },
+    { "name": "LinkDM / DistroKid", "ended_date": "2026-06-23", "note": "환불 완료" }
+  ]
+}
