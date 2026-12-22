@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 22:06 (파타야)",
+  "updated_at": "2026-12-22 22:17 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1730,6 +1730,13 @@
         }
       ],
       "capcut_queue": [
+        {
+          "draft_name": "LF07_폴란드K2전차_유럽방산충격",
+          "ep_num": 7,
+          "track": "longform",
+          "exported": false,
+          "exported_file": ""
+        },
         {
           "draft_name": "SF19_국산_장거리레이더",
           "ep_num": 19,
@@ -13926,9 +13933,9 @@
   ],
   "ct_synced_at": "2026-12-23 00:04:50 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 22:06",
+    "updated_at": "2026-12-22 22:17",
     "scanned_at": "2026-12-22T15:06:59.000Z",
-    "total_missing": 5,
+    "total_missing": 6,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13950,9 +13957,9 @@
           "is_scheduled": false,
           "is_long": false,
           "duration_sec": 57,
-          "hub_episode_id": "SF15_KF21_링크K_전술통신망",
-          "hub_episode_title": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "video_filename": "SF15_KF21_링크K_전술통신망.mp4",
+          "hub_episode_id": "",
+          "hub_episode_title": "",
+          "video_filename": "",
           "local_mp4_matched": false
         },
         "youtube_lf": {
@@ -13984,9 +13991,9 @@
               "is_scheduled": false,
               "is_long": false,
               "duration_sec": 57,
-              "hub_episode_id": "SF15_KF21_링크K_전술통신망",
-              "hub_episode_title": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
-              "video_filename": "SF15_KF21_링크K_전술통신망.mp4",
+              "hub_episode_id": "",
+              "hub_episode_title": "",
+              "video_filename": "",
               "local_mp4_matched": false
             },
             "platforms": [
@@ -13996,38 +14003,38 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
-                "scanned_date": "12/19"
+                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
+                "scanned_date": "12/22"
               },
               {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
+                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
-                "scanned_date": "12/19"
+                "scanned_title": "SF19 국산 장거리레이더",
+                "scanned_date": "12/22 22:05"
               },
               {
                 "id": "tiktok",
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국 링크-16 암호키 족쇄 뚫어버린 한국ㄷㄷ 5,740억 링크-K 완성형 KF-21 탑재로 해외 수출 눈치 0%⚡ #KF21 #링크K #K방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/19"
+                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
+                "scanned_date": "12/22"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14224,38 +14231,38 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
+                "scanned_date": "12/19"
               },
               {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "SF19 국산 장거리레이더",
-                "scanned_date": "12/22 22:05"
+                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
+                "scanned_date": "12/19"
               },
               {
                 "id": "tiktok",
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-                "scanned_date": "12/22"
+                "scanned_title": "미국 링크-16 암호키 족쇄 뚫어버린 한국ㄷㄷ 5,740억 링크-K 완성형 KF-21 탑재로 해외 수출 눈치 0%⚡ #KF21 #링크K #K방산 #밀리터리 #리얼리즘",
+                "scanned_date": "12/19"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14497,11 +14504,11 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
-            "scanned_date": "12/19",
+            "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
+            "scanned_date": "12/22",
             "missing_count": 2
           },
           {
@@ -14509,12 +14516,12 @@
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "ok",
+            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
-            "scanned_date": "12/19",
+            "scanned_title": "SF19 국산 장거리레이더",
+            "scanned_date": "12/22 22:05",
             "missing_count": 1
           },
           {
@@ -14522,12 +14529,12 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "미국 링크-16 암호키 족쇄 뚫어버린 한국ㄷㄷ 5,740억 링크-K 완성형 KF-21 탑재로 해외 수출 눈치 0%⚡ #KF21 #링크K #K방산 #밀리터리 #리얼리즘",
-            "scanned_date": "12/19",
+            "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
+            "scanned_date": "12/22",
             "missing_count": 0
           }
         ],
@@ -15182,15 +15189,15 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7717438965057375509",
-                "status": "ok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "중국 일본 꺾고 아프리카 4개국 국경 135m 틈새에 곡선 다리 놔버린 한국 건설사 🇰🇷 #카중굴라대교 #대우건설 #한국건설...",
-                "scanned_date": "12/16"
+                "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
+                "scanned_date": "12/22"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -15407,10 +15414,10 @@
             "scanned_ok": true,
             "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
             "scanned_date": "12/22",
-            "missing_count": 0
+            "missing_count": 1
           }
         ],
-        "missing_count": 0
+        "missing_count": 1
       }
     ]
   }
