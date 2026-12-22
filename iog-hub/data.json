@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 08:57 (파타야)",
+  "updated_at": "2026-12-22 08:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -12851,10 +12851,7 @@
             }
           ],
           "publish_status": "scheduled",
-          "yt_title": "상한 찌개 100도 팔팔 끓여도 안 죽는 최강 독소의 정체",
-          "yt_video_id": "Yfe8P2olURM",
-          "yt_reported_at": "2026-12-22 10:15",
-          "published_at": "2026-12-23 07:00",
+          "published_at": "2026-12-23 18:00",
           "yt_views": 0
         },
         {
@@ -12931,19 +12928,12 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-24",
-            "date_label": "2026-12-24(목)",
-            "time_pattaya": "16:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "16:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "yt_title": "상한 찌개 100도 팔팔 끓여도 안 죽는 최강 독소의 정체",
+          "yt_video_id": "Yfe8P2olURM",
+          "yt_reported_at": "2026-12-22 10:58",
+          "published_at": "2026-12-23 07:00",
+          "yt_views": 0
         },
         {
           "episode_id": "EP03_SH03_식빵곰팡이떼고먹으면",
@@ -13024,10 +13014,10 @@
             "date": "2026-12-25",
             "date_label": "2026-12-25(금)",
             "time_pattaya": "16:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -13868,7 +13858,7 @@
   ],
   "ct_synced_at": "2026-12-22 10:57:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 08:57",
+    "updated_at": "2026-12-22 08:58",
     "scanned_at": "2026-12-22T01:40:38.006Z",
     "total_missing": 1,
     "channels": [
