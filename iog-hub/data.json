@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 07:37 (파타야)",
+  "updated_at": "2026-12-22 07:39 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1868,10 +1868,10 @@
             "date": "2026-12-23",
             "date_label": "2026-12-23(수)",
             "time_pattaya": "10:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "10:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -1998,20 +1998,12 @@
           "updated_at": "2026-12-21",
           "pinned_date": "2026-12-22",
           "pinned_time_pattaya": "10:00",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
-            "time_pattaya": "10:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "10:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-22(화)]"
+          "publish_status": "scheduled",
+          "schedule_note": "[2026-12-22(화)]",
+          "yt_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 이유",
+          "yt_video_id": "ptlBGv0D-HA",
+          "yt_reported_at": "2026-12-22 09:39",
+          "published_at": "2026-12-22 09:39"
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2136,7 +2128,7 @@
             "date": "2026-12-22",
             "date_label": "2026-12-22(화)",
             "time_pattaya": "16:00",
-            "rank": 3,
+            "rank": 2,
             "emoji": "🔥",
             "signal": "GO",
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
@@ -13864,7 +13856,7 @@
   ],
   "ct_synced_at": "2026-12-22 09:20:49 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 07:37",
+    "updated_at": "2026-12-22 07:39",
     "scanned_at": "2026-12-22T00:37:38.000Z",
     "total_missing": 7,
     "channels": [
