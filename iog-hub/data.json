@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 14:23 (파타야)",
+  "updated_at": "2026-12-22 15:04 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7181,7 +7181,7 @@
               "sha256_8": "44a1ad41"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP167_G_차량용시트틈새수납함_261222",
@@ -13926,7 +13926,7 @@
   ],
   "ct_synced_at": "2026-12-22 16:23:42 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 14:23",
+    "updated_at": "2026-12-22 15:04",
     "scanned_at": "2026-12-22T02:00:49.000Z",
     "total_missing": 0,
     "channels": [
