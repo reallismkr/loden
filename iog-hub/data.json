@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 09:00 (파타야)",
+  "updated_at": "2026-12-22 09:01 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1862,20 +1862,13 @@
           "updated_at": "2026-12-21",
           "pinned_date": "2026-12-23",
           "pinned_time_pattaya": "10:00",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-23",
-            "date_label": "2026-12-23(수)",
-            "time_pattaya": "10:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "10:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-23(수)]"
+          "publish_status": "published",
+          "schedule_note": "[2026-12-23(수)]",
+          "yt_title": "50도 사막에 콘크리트를 얼려서 건물 올린 정신나간 한국",
+          "yt_video_id": "QyjTytiyR1s",
+          "yt_reported_at": "2026-12-22 11:01",
+          "published_at": "2026-11-26 18:00",
+          "yt_views": 7775
         },
         {
           "episode_id": "SF01(L)_두부공정_13층아파트전도_261221",
@@ -2129,7 +2122,7 @@
             "date": "2026-12-22",
             "date_label": "2026-12-22(화)",
             "time_pattaya": "16:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "🔥",
             "signal": "GO",
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
@@ -13925,7 +13918,7 @@
   ],
   "ct_synced_at": "2026-12-22 10:58:22 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 09:00",
+    "updated_at": "2026-12-22 09:01",
     "scanned_at": "2026-12-22T02:00:49.000Z",
     "total_missing": 0,
     "channels": [
