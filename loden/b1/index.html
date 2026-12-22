@@ -12,120 +12,377 @@
   <meta property="og:image:height" content="600" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://tolog.kr/loden/assets/og_b1.jpg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
-    * { box-sizing: border-box; }
+    :root {
+      --bg: #f3f4f7;
+      --surface: #ffffff;
+      --ink: #111318;
+      --muted: #646b7a;
+      --line: rgba(15, 23, 42, 0.08);
+      --accent: #2d5a43;
+      --accent-soft: #edf3ef;
+      --accent-dark: #1f4230;
+      --brand-purple: #8100ff;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
-      margin: 0; padding: 20px 15px 52px;
-      background: #f5f6fa; color: #191b22;
-      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      margin: 0;
+      padding: 16px 14px 56px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(129, 0, 255, 0.06) 0%, transparent 48%),
+        var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
       line-height: 1.5;
+      word-break: keep-all;
     }
-    .wrap { max-width: 480px; margin: 0 auto; }
+    .wrap { max-width: 500px; margin: 0 auto; }
     .disclosure {
-      text-align: center; font-size: 11px; color: #9ca3af; margin-bottom: 16px;
+      text-align: center;
+      font-size: 11px;
+      color: #8b92a2;
+      margin: 2px 0 14px;
+      letter-spacing: -0.01em;
     }
-    .hero { text-align: center; margin-bottom: 22px; }
+
+    /* Editorial Dark Hero Card */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: 26px;
+      padding: 24px 22px 26px;
+      margin-bottom: 18px;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(129, 0, 255, 0.34) 0%, transparent 52%),
+        radial-gradient(circle at 10% 95%, rgba(45, 90, 67, 0.32) 0%, transparent 55%),
+        linear-gradient(155deg, #11131a 0%, #171923 55%, #0f1117 100%);
+      color: #ffffff;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: rgba(255, 255, 255, 0.72);
+    }
+    .brand-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #a855f7;
+      box-shadow: 0 0 10px rgba(168, 85, 247, 0.9);
+    }
+    .count-pill {
+      font-size: 11px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
     .badge {
-      display: inline-block; padding: 5px 12px; border-radius: 999px;
-      background: #edf3ef; color: #1f4230;
-      font-size: 12px; font-weight: 800; margin-bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(168, 85, 247, 0.18);
+      border: 1px solid rgba(192, 132, 252, 0.35);
+      color: #e9d5ff;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 11px;
+      letter-spacing: -0.01em;
     }
     .hero h1 {
-      margin: 0 0 6px; font-size: 22px; font-weight: 900; letter-spacing: -0.5px; color: #111827;
+      margin: 0 0 9px;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.035em;
+      color: #ffffff;
     }
-    .hero p { margin: 0; font-size: 13.5px; color: #6b7280; }
-    .list { display: flex; flex-direction: column; gap: 12px; }
+    .hero p {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.52;
+      color: rgba(226, 232, 240, 0.82);
+      letter-spacing: -0.01em;
+    }
+
+    /* Section Header */
+    .sec-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 2px 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #6b7280;
+    }
+    .sec-hint {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #8b92a2;
+    }
+
+    /* Product Cards */
+    .list { display: flex; flex-direction: column; gap: 13px; }
     .p-card {
-      display: flex; align-items: center; gap: 13px; padding: 12px;
-      background: #ffffff; border-radius: 18px; text-decoration: none; color: inherit;
-      border: 1px solid #ebedf3; box-shadow: 0 3px 14px rgba(17, 24, 39, 0.04);
-      transition: transform .13s ease, box-shadow .13s ease;
+      display: flex;
+      align-items: stretch;
+      gap: 14px;
+      padding: 13px;
+      background: var(--surface);
+      border-radius: 22px;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid var(--line);
+      box-shadow: 0 6px 22px rgba(15, 23, 42, 0.045);
+      transition: transform 0.18s cubic-bezier(.2,.8,.2,1), box-shadow 0.18s ease, border-color 0.18s ease;
     }
-    .p-card:active { transform: scale(0.99); }
+    .p-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.09);
+      border-color: rgba(129, 0, 255, 0.28);
+    }
+    .p-card:active { transform: scale(0.988); }
+
+    .p-thumb-wrap {
+      position: relative;
+      width: 104px;
+      height: 104px;
+      border-radius: 16px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.06);
+      align-self: center;
+    }
     .p-thumb {
-      width: 82px; height: 82px; border-radius: 13px; object-fit: cover; flex-shrink: 0;
-      background: #f3f4f6; border: 1px solid #eef0f4;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.28s ease;
     }
+    .p-card:hover .p-thumb { transform: scale(1.05); }
     .p-thumb-empty {
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 20px; color: #1f4230; background: #edf3ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 22px;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
     }
-    .p-body { flex: 1; min-width: 0; }
-    .p-step {
-      display: inline-block; font-size: 11px; font-weight: 800;
-      color: #1f4230; background: #edf3ef;
-      padding: 2px 7px; border-radius: 6px; margin-bottom: 4px;
+    .p-num {
+      position: absolute;
+      top: 7px;
+      left: 7px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      background: rgba(17, 19, 24, 0.78);
+      backdrop-filter: blur(6px);
+      padding: 2.5px 7px;
+      border-radius: 8px;
+      line-height: 1.25;
+    }
+
+    .p-body {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2px 2px 1px 0;
     }
     .p-title {
-      font-size: 15.5px; font-weight: 800; color: #111827; letter-spacing: -0.3px;
-      margin-bottom: 2px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.028em;
+      line-height: 1.32;
+      margin-bottom: 5px;
     }
-    .p-desc { font-size: 12.5px; color: #6b7280; line-height: 1.4; }
-    .p-go {
-      flex-shrink: 0; padding: 8px 11px; border-radius: 11px;
-      background: #2d5a43; color: #ffffff;
-      font-size: 12.5px; font-weight: 800; white-space: nowrap;
+    .p-desc {
+      margin: 0 0 10px;
+      font-size: 12.6px;
+      color: var(--muted);
+      line-height: 1.46;
+      letter-spacing: -0.01em;
     }
+    .p-action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      border-radius: 12px;
+      background: #f4f5f9;
+      color: #18181b;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .p-card:hover .p-action {
+      background: #14161f;
+      color: #ffffff;
+    }
+    .p-arrow {
+      font-size: 13.5px;
+      transition: transform 0.18s ease;
+    }
+    .p-card:hover .p-arrow { transform: translateX(3px); }
+
+    /* Hub CTA */
     .hub-btn {
-      display: block; text-align: center; margin-top: 20px; padding: 14px 16px;
-      background: #111827; color: #ffffff; border-radius: 15px;
-      font-size: 14px; font-weight: 800; text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 20px;
+      padding: 16px 20px;
+      background: #11131a;
+      color: #ffffff;
+      border-radius: 18px;
+      font-size: 14.5px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      box-shadow: 0 10px 24px rgba(17, 19, 26, 0.14);
+      transition: transform 0.16s ease, background 0.16s ease;
     }
-    .foot { text-align: center; margin-top: 22px; font-size: 11px; color: #9ca3af; }
+    .hub-btn:hover { background: #1e2230; transform: translateY(-1px); }
+    .hub-btn:active { transform: scale(0.99); }
+    .hub-sub {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    .foot {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 11px;
+      color: #9ca3af;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 390px) {
+      .hero { padding: 20px 18px 22px; }
+      .hero h1 { font-size: 21px; }
+      .p-thumb-wrap { width: 92px; height: 92px; }
+      .p-title { font-size: 15px; }
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
     <div class="disclosure">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
-    <div class="hero">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="brand-mark"><span class="brand-dot"></span>LODEN STUDIO CURATION</span>
+        <span class="count-pill">총 5선</span>
+      </div>
       <div class="badge">로덴스튜디오 · 억만장자 5선</div>
       <h1>재산 200조 버핏이 회사째 산 애착템 5선</h1>
       <p>명품 대신 실속만 챙기는 억만장자의 실제 애용템 5가지를 한 번에 확인하세요.</p>
+    </header>
+
+    <div class="sec-bar">
+      <span>큐레이션 아이템</span>
+      <span class="sec-hint">항목 클릭 시 최저가 바로 이동</span>
     </div>
-    <div class="list">
+
+    <main class="list">
       <a class="p-card" href="https://influencers.coupang.com/s/Loden_studio?track=ba3KZlK3SyAV4ayqbYNW65_VamiNywka4FVELRQtJuSSNQok5HRm-tD2smsPRv1kB09zVznC-llKTcDHZiniKqO5Ty7jRI0pAuZVxzwa6X-Hs7x4EemQ9ue-mieH6i76vcs5nmek8JzCxxNTb4KOSaQ63HEhE6ugTghjFoLaNACA6xIQaikux-jf15Q=" target="_blank" rel="noopener noreferrer">
-              <img class="p-thumb" src="https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/4dc6/d75b936a550f3fb64ae22a212acb466921083cdcc905ce69e55b14d623ad.jpg" alt="1. 발볼 넓은 미국 국민 쿠션 러닝화" width="84" height="84" loading="eager" />
-              <div class="p-body">
-                <span class="p-step">01</span>
-                <div class="p-title">1. 발볼 넓은 미국 국민 쿠션 러닝화</div>
-                <div class="p-desc">신발이 너무 편해서 회사째 인수한 버핏의 데일리 쿠션 러닝화</div>
+              <div class="p-thumb-wrap">
+                <img class="p-thumb" src="https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/4dc6/d75b936a550f3fb64ae22a212acb466921083cdcc905ce69e55b14d623ad.jpg" alt="발볼 넓은 미국 국민 쿠션 러닝화" width="104" height="104" loading="eager" />
+                <span class="p-num">01</span>
               </div>
-              <div class="p-go">보기 ›</div>
+              <div class="p-body">
+                <div class="p-title">발볼 넓은 미국 국민 쿠션 러닝화</div>
+                <p class="p-desc">신발이 너무 편해서 회사째 인수한 버핏의 데일리 쿠션 러닝화</p>
+                <div class="p-action">
+                  <span class="p-cta">최저가 확인하기</span>
+                  <span class="p-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
             </a><a class="p-card" href="https://influencers.coupang.com/s/Loden_studio?track=XzhxeaWkvDTeP7ZjXyOO1gC76A5G9ip4ePtg2XBFx5HlgKc417q_KPKg_KwDuDXVsjZWXRqMGK_j_Og2Y75SmhGa0rz8ub_R1WoZeXKqeDh8sPXg3dyNR9EdSqyZjK7jzPZfXFNSabQHzE5Xa_72AzDXP6co4XMTKgGfGQ7owHR26YvCY1glF0--OpQ=" target="_blank" rel="noopener noreferrer">
-              <img class="p-thumb" src="https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/e9d7/261655bff4d01dda2c514969d45c49095c865ee7891023c7cb69fe069b5d.jpg" alt="2. 하루 5캔씩 마시는 체리 탄산음료 (10캔)" width="84" height="84" loading="eager" />
-              <div class="p-body">
-                <span class="p-step">02</span>
-                <div class="p-title">2. 하루 5캔씩 마시는 체리 탄산음료 (10캔)</div>
-                <div class="p-desc">95세 억만장자가 4억 주 넘게 보유하고 매일 마시는 최애 체리 탄산</div>
+              <div class="p-thumb-wrap">
+                <img class="p-thumb" src="https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/e9d7/261655bff4d01dda2c514969d45c49095c865ee7891023c7cb69fe069b5d.jpg" alt="하루 5캔씩 마시는 체리 탄산음료 (10캔)" width="104" height="104" loading="eager" />
+                <span class="p-num">02</span>
               </div>
-              <div class="p-go">보기 ›</div>
+              <div class="p-body">
+                <div class="p-title">하루 5캔씩 마시는 체리 탄산음료 (10캔)</div>
+                <p class="p-desc">95세 억만장자가 4억 주 넘게 보유하고 매일 마시는 최애 체리 탄산</p>
+                <div class="p-action">
+                  <span class="p-cta">최저가 확인하기</span>
+                  <span class="p-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
             </a><a class="p-card" href="https://influencers.coupang.com/s/Loden_studio?track=H_Tc1jvrM7qyx1WcH7vGjkc1aw05qGYIaPdW6R3WymDyuxzfQOWdzI1VIU2foYlQKM6gYdBjWSAB4vYjjL2LtDw4GspigYxv7DMSXrgdOJsrFZgEepBTDWB9WIVd6eehUnUmw1X6QQ9BhbG3f5drucFe5fx1Pc1sYbfqz03Lwpwhpu6TaVproavhcts=" target="_blank" rel="noopener noreferrer">
-              <img class="p-thumb" src="https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/77b7/3966301e3465ed7b7f9aa10a6278038d1e88ea8830a53a6652996b843237.jpg" alt="3. 주총 단상에서 까먹는 전설의 수제 캔디" width="84" height="84" loading="eager" />
-              <div class="p-body">
-                <span class="p-step">03</span>
-                <div class="p-title">3. 주총 단상에서 까먹는 전설의 수제 캔디</div>
-                <div class="p-desc">1972년 회사째 인수해 매년 주총 테이블에 올려두는 고소한 피넛 브리틀</div>
+              <div class="p-thumb-wrap">
+                <img class="p-thumb" src="https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/77b7/3966301e3465ed7b7f9aa10a6278038d1e88ea8830a53a6652996b843237.jpg" alt="주총 단상에서 까먹는 전설의 수제 캔디" width="104" height="104" loading="eager" />
+                <span class="p-num">03</span>
               </div>
-              <div class="p-go">보기 ›</div>
+              <div class="p-body">
+                <div class="p-title">주총 단상에서 까먹는 전설의 수제 캔디</div>
+                <p class="p-desc">1972년 회사째 인수해 매년 주총 테이블에 올려두는 고소한 피넛 브리틀</p>
+                <div class="p-action">
+                  <span class="p-cta">최저가 확인하기</span>
+                  <span class="p-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
             </a><a class="p-card" href="https://influencers.coupang.com/s/Loden_studio?track=oWg3ZqEWvU7VVyEzoQM9m_9bfl6F4eyBiPWw3syTb2Ele4Jrpcjgb0ZPg0ed8KRadmrSNB2_NhN8maHKcV2lAJQZ2tluiGrSpiu-0-k1keFDqvtZHU7OFKF1mYwBokY2zxj7blzvj8sjWkNsxNaeUYEhtrR40l-MvbvCYF4tP7gYNgnVM6AjBNq9_dE=" target="_blank" rel="noopener noreferrer">
-              <img class="p-thumb" src="https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/08/25/9/6/bdebac88-ea14-4273-860a-9692bbe4c7bb.jpg" alt="4. 170년 전통 미국 국민 무지 면티 (3장 세트)" width="84" height="84" loading="eager" />
-              <div class="p-body">
-                <span class="p-step">04</span>
-                <div class="p-title">4. 170년 전통 미국 국민 무지 면티 (3장 세트)</div>
-                <div class="p-desc">명품 로고 대신 회사째 사버린 탄탄한 데일리 베이직 반팔 3p</div>
+              <div class="p-thumb-wrap">
+                <img class="p-thumb" src="https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/08/25/9/6/bdebac88-ea14-4273-860a-9692bbe4c7bb.jpg" alt="170년 전통 미국 국민 무지 면티 (3장 세트)" width="104" height="104" loading="eager" />
+                <span class="p-num">04</span>
               </div>
-              <div class="p-go">보기 ›</div>
+              <div class="p-body">
+                <div class="p-title">170년 전통 미국 국민 무지 면티 (3장 세트)</div>
+                <p class="p-desc">명품 로고 대신 회사째 사버린 탄탄한 데일리 베이직 반팔 3p</p>
+                <div class="p-action">
+                  <span class="p-cta">최저가 확인하기</span>
+                  <span class="p-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
             </a><a class="p-card" href="https://influencers.coupang.com/s/Loden_studio?track=05A1S06nPUAAbZC408LProhlFGOi6y_bbOooU1mEtQCeMx4S_W10okP8SwZnv81J49sM9y7OK4_CY0JitpLH_YzWPFmOsBoLvAJjzUGXE-BI4xrfZxlfqgunF3gFY7I0gi6w4GYyPfzG8j62-HYpgpBciSA8JMVX9SWJ3e9aAcf3OxZPLzvM0mVgxYM=" target="_blank" rel="noopener noreferrer">
-              <img class="p-thumb" src="https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail-product-api/A00077021/369081458/390462831/main/9788957822401_L.jpg" alt="5. 19살에 읽고 인생이 바뀐 투자 바이블" width="84" height="84" loading="eager" />
-              <div class="p-body">
-                <span class="p-step">05</span>
-                <div class="p-title">5. 19살에 읽고 인생이 바뀐 투자 바이블</div>
-                <div class="p-desc">200조 자산의 뿌리가 됐다며 평생 최고로 꼽은 단 한 권의 필독서</div>
+              <div class="p-thumb-wrap">
+                <img class="p-thumb" src="https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail-product-api/A00077021/369081458/390462831/main/9788957822401_L.jpg" alt="19살에 읽고 인생이 바뀐 투자 바이블" width="104" height="104" loading="eager" />
+                <span class="p-num">05</span>
               </div>
-              <div class="p-go">보기 ›</div>
+              <div class="p-body">
+                <div class="p-title">19살에 읽고 인생이 바뀐 투자 바이블</div>
+                <p class="p-desc">200조 자산의 뿌리가 됐다며 평생 최고로 꼽은 단 한 권의 필독서</p>
+                <div class="p-action">
+                  <span class="p-cta">최저가 확인하기</span>
+                  <span class="p-arrow" aria-hidden="true">→</span>
+                </div>
+              </div>
             </a>
-    </div>
-    <a class="hub-btn" href="../">🏠 로덴 전체 추천템 보기 ›</a>
+    </main>
+
+    <a class="hub-btn" href="../">
+      <span>로덴 전체 추천템 모아보기</span>
+      <span class="hub-sub">전체 보기 →</span>
+    </a>
     
     <style>
       .iog-ad-wrap {
