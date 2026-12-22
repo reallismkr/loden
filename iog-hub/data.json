@@ -13935,7 +13935,7 @@
   "platform_missing": {
     "updated_at": "2026-12-22 23:06",
     "scanned_at": "2026-12-22T16:06:45.000Z",
-    "total_missing": 1,
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14786,14 +14786,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "52m 날개가 레이더엔 유리구슬 1개? 2조 8천억짜리 B-2 스텔스 폭격기 내부 완전 해부 ✈️ #B2스텔스 #B2스피릿 #스텔스폭격기 #밀리터리 #비스트모드",
                 "scanned_date": "12/23"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14972,10 +14972,10 @@
             "scanned_ok": true,
             "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 #비스트모드",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
