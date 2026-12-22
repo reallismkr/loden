@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 08:41 (파타야)",
+  "updated_at": "2026-12-22 08:52 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3620,22 +3620,14 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-26",
-            "date_label": "2026-12-26(토)",
-            "time_pattaya": "17:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
+          "publish_status": "scheduled",
           "schedule_note": "[2026-12-26(토)]",
           "pinned_date": "2026-12-26",
-          "pinned_time_pattaya": "17:00"
+          "pinned_time_pattaya": "17:00",
+          "yt_title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手",
+          "yt_video_id": "z5Mwmb2k-Tg",
+          "yt_reported_at": "2026-12-22 10:52",
+          "published_at": "2026-12-26 19:00"
         },
         {
           "episode_id": "SF03(L)_Tokyo_Subway_6m_Flood_Defense",
@@ -13868,9 +13860,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-22 10:21:13 KST",
+  "ct_synced_at": "2026-12-22 10:48:01 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 08:41",
+    "updated_at": "2026-12-22 08:52",
     "scanned_at": "2026-12-22T01:40:38.006Z",
     "total_missing": 1,
     "channels": [
