@@ -18,6 +18,7 @@
 <meta name="twitter:image" content="https://tolog.kr/ai/og_02.jpg" />
 <link rel="icon" type="image/svg+xml" href="/app/logo.svg" />
 <link rel="apple-touch-icon" href="/app/logo.svg" />
+<link rel="manifest" href="/ai/manifest.webmanifest" />
 <link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
@@ -447,6 +448,136 @@
   }
   .prompt-pre::-webkit-scrollbar { width: 5px; }
   .prompt-pre::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.20); border-radius: 999px; }
+  .prompt-pre.is-cmd-mode {
+    padding: 12px;
+    white-space: normal;
+    max-height: none;
+    overflow-y: visible;
+  }
+
+  /* Terminal Command Cards (Apple Liquid Glass Dark Code) */
+  .cmd-list { display: flex; flex-direction: column; gap: 10px; }
+  .cmd-card {
+    padding: 12px 13px; border-radius: 15px;
+    background: rgba(15, 23, 42, 0.72);
+    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.07), 0 6px 18px rgba(0,0,0,0.28);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .cmd-card-meta { display: flex; flex-direction: column; gap: 2px; }
+  .cmd-label { font-size: 13px; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
+  .cmd-desc { font-size: 11.5px; font-weight: 500; color: #cbd5e1; line-height: 1.45; }
+  .cmd-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 9px 10px 9px 12px; border-radius: 11px;
+    background: rgba(2, 6, 18, 0.86);
+    border: 1px solid rgba(255,255,255,0.10);
+  }
+  .cmd-code {
+    flex: 1; min-width: 0;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 13px; font-weight: 700; color: var(--accent-text);
+    overflow-x: auto; white-space: nowrap; scrollbar-width: none;
+  }
+  .cmd-code::-webkit-scrollbar { display: none; }
+  .cmd-copy-btn {
+    padding: 6px 11px; border-radius: 8px; border: 1px solid var(--accent-border);
+    background: var(--accent-soft); color: #ffffff;
+    font-size: 11.5px; font-weight: 800; font-family: inherit;
+    cursor: pointer; flex-shrink: 0; white-space: nowrap;
+    transition: background 0.16s, border-color 0.16s, transform 0.12s;
+  }
+  .cmd-copy-btn:hover { background: var(--accent); border-color: var(--accent); }
+  .cmd-copy-btn:active { transform: scale(0.95); }
+  .cmd-copy-btn.copied {
+    background: rgba(22, 163, 74, 0.9); border-color: rgba(52, 211, 153, 0.7); color: #ffffff;
+  }
+
+  /* PWA Add-to-Home-Screen Glass Button */
+  .pwa-shortcut-btn {
+    margin-top: 12px; width: 100%;
+    padding: 12px 14px; border-radius: 16px; cursor: pointer;
+    background: rgba(255,255,255,0.065);
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 8px 20px rgba(0,0,0,0.22);
+    color: #f8fafc; font-family: inherit; text-align: left;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    transition: transform 0.14s ease, border-color 0.2s ease, background 0.2s ease;
+  }
+  .pwa-shortcut-btn:hover {
+    background: rgba(255,255,255,0.105);
+    border-color: var(--accent-border);
+    transform: translateY(-1px);
+  }
+  .pwa-shortcut-btn:active { transform: scale(0.985); }
+  .pwa-shortcut-btn.installed {
+    border-color: rgba(52,211,153,0.45);
+    background: rgba(16,185,129,0.12);
+  }
+  .pwa-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .pwa-title { font-size: 13px; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
+  .pwa-sub { font-size: 11.5px; font-weight: 500; color: #cbd5e1; line-height: 1.38; }
+  .pwa-pill {
+    font-size: 11.5px; font-weight: 800; color: var(--accent-text);
+    padding: 6px 10px; border-radius: 10px; flex-shrink: 0; white-space: nowrap;
+    background: var(--accent-soft); border: 1px solid var(--accent-border);
+  }
+
+  /* Apple Liquid Glass Shortcut Guide Modal */
+  .glass-modal-backdrop {
+    position: fixed; inset: 0; z-index: 90;
+    background: rgba(4, 8, 18, 0.72);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    display: none; align-items: center; justify-content: center;
+    padding: 20px;
+  }
+  .glass-modal-backdrop.open { display: flex; animation: fadeSlide 0.2s ease; }
+  .glass-modal {
+    width: 100%; max-width: 380px; border-radius: 22px; padding: 20px 18px 18px;
+    background: rgba(14, 21, 38, 0.88);
+    backdrop-filter: blur(26px); -webkit-backdrop-filter: blur(26px);
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), 0 24px 60px rgba(0,0,0,0.58);
+    color: #f8fafc;
+  }
+  .glass-modal-head {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+    margin-bottom: 10px;
+  }
+  .glass-modal-title {
+    margin: 0; font-size: 16px; font-weight: 900; line-height: 1.35; letter-spacing: -0.025em; color: #ffffff;
+  }
+  .glass-modal-x {
+    width: 30px; height: 30px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.08); color: #e2e8f0; font-size: 14px; font-weight: 700;
+    cursor: pointer; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center;
+  }
+  .glass-modal-x:hover { background: rgba(255,255,255,0.16); color: #ffffff; }
+  .glass-modal-body {
+    margin: 0 0 14px; font-size: 13.5px; font-weight: 500; line-height: 1.62; color: #dbe4f0;
+  }
+  .glass-modal-body code {
+    padding: 2px 6px; border-radius: 6px; font-family: inherit; font-weight: 800;
+    background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent-text);
+  }
+  .glass-modal-actions { display: flex; flex-direction: column; gap: 8px; }
+  .glass-modal-primary {
+    width: 100%; padding: 12px 14px; border-radius: 13px; border: none; cursor: pointer;
+    background: var(--accent); color: #ffffff; font-size: 14px; font-weight: 800; font-family: inherit;
+    box-shadow: 0 8px 22px var(--accent-glow);
+    transition: background 0.16s, transform 0.12s;
+  }
+  .glass-modal-primary:hover { background: var(--accent-hover); }
+  .glass-modal-primary:active { transform: scale(0.98); }
+  .glass-modal-primary.copied { background: #16a34a; box-shadow: 0 8px 22px rgba(22,163,74,0.36); }
+  .glass-modal-close {
+    width: 100%; padding: 10px 14px; border-radius: 12px; cursor: pointer;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    color: #cbd5e1; font-size: 13px; font-weight: 700; font-family: inherit;
+  }
+  .glass-modal-close:hover { background: rgba(255,255,255,0.12); color: #ffffff; }
 
   .hl-var {
     color: var(--accent-text); font-weight: 700;
@@ -592,6 +723,15 @@
       <div class="empty-state">프롬프트 목록을 불러오는 중입니다…</div>
     </div>
 
+    <!-- PWA Add-to-Home-Screen Glass Button (Home) -->
+    <button class="pwa-shortcut-btn" type="button" data-pwa-trigger="1">
+      <div class="pwa-copy">
+        <span class="pwa-title">📲 잊지 않게 홈 화면에 바로가기 추가</span>
+        <span class="pwa-sub">다음 번호가 올라와도 DM 기다리지 않고 1초 만에 열 수 있어요</span>
+      </div>
+      <span class="pwa-pill">추가 +</span>
+    </button>
+
     <!-- Natural OneClip Conversion Banner -->
     <a class="oc-cta-banner" href="https://tolog.kr/app/?utm_source=ai_hub&amp;utm_medium=banner" target="_blank" rel="noopener noreferrer">
       <img src="/app/logo.svg" alt="OneClip Studio" width="34" height="34" />
@@ -635,7 +775,7 @@
         <span id="stepCardTitle" class="prompt-card-label"><span class="live-dot"></span>STEP 1</span>
         <div class="prompt-meta-right">
           <span id="stepCharCount" class="char-pill">0자</span>
-          <span class="prompt-card-hint">[괄호]만 변경</span>
+          <span id="stepCardHint" class="prompt-card-hint">[괄호]만 변경</span>
         </div>
       </div>
       <div id="stepGuide" class="step-guide-bar"></div>
@@ -651,6 +791,15 @@
         <button id="nextItemBtn" class="sub-nav-btn" type="button">다음 ›</button>
       </div>
     </div>
+
+    <!-- PWA Add-to-Home-Screen Glass Button (Detail) -->
+    <button class="pwa-shortcut-btn" type="button" data-pwa-trigger="1">
+      <div class="pwa-copy">
+        <span class="pwa-title">📲 잊지 않게 홈 화면에 바로가기 추가</span>
+        <span class="pwa-sub">다음 번호가 올라와도 DM 기다리지 않고 1초 만에 열 수 있어요</span>
+      </div>
+      <span class="pwa-pill">추가 +</span>
+    </button>
 
     <!-- Natural OneClip Conversion Banner -->
     <a class="oc-cta-banner" href="https://tolog.kr/app/?utm_source=ai_hub&amp;utm_medium=banner" target="_blank" rel="noopener noreferrer">
@@ -670,6 +819,21 @@
   </section>
 </div>
 
+<!-- Apple Liquid Glass Shortcut Guide Modal -->
+<div id="pwaModalBackdrop" class="glass-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pwaModalTitle">
+  <div class="glass-modal">
+    <div class="glass-modal-head">
+      <h3 id="pwaModalTitle" class="glass-modal-title">📲 홈 화면에 바로가기 추가</h3>
+      <button id="pwaModalCloseX" class="glass-modal-x" type="button" aria-label="닫기">✕</button>
+    </div>
+    <p id="pwaModalBody" class="glass-modal-body"></p>
+    <div class="glass-modal-actions">
+      <button id="pwaModalCopyUrl" class="glass-modal-primary" type="button">🔗 주소 복사</button>
+      <button id="pwaModalCloseBtn" class="glass-modal-close" type="button">닫기</button>
+    </div>
+  </div>
+</div>
+
 <script>
 (function () {
   "use strict";
@@ -683,6 +847,8 @@
   let currentStepIdx = 0;
   let stepAdvanceTimer = null;
   let copyAllTimer = null;
+  let deferredInstallPrompt = null;
+  let modalCopyTimer = null;
   const copiedSteps = new Set();
 
   function setTint(tint, save) {
@@ -780,24 +946,59 @@
     }).join("");
   }
 
+  function getStepBtnLabel(item, stepIdx) {
+    const st = item.steps[stepIdx] || item.steps[0];
+    if (st && st.copyLabel) return st.copyLabel;
+    return "STEP " + (stepIdx + 1) + " 프롬프트 복사하기 (" + (stepIdx + 1) + "/" + item.steps.length + ")";
+  }
+
+  function renderCommandsHTML(commands) {
+    return (
+      '<div class="cmd-list">' +
+      commands.map(function (c, idx) {
+        return (
+          '<div class="cmd-card">' +
+            '<div class="cmd-card-meta">' +
+              '<span class="cmd-label">' + escapeHTML(c.label || ("명령어 " + (idx + 1))) + "</span>" +
+              (c.desc ? '<span class="cmd-desc">' + escapeHTML(c.desc) + "</span>" : "") +
+            "</div>" +
+            '<div class="cmd-row">' +
+              '<code class="cmd-code">' + escapeHTML(c.cmd || "") + "</code>" +
+              '<button class="cmd-copy-btn" type="button" data-cmd-idx="' + idx + '">복사</button>' +
+            "</div>" +
+          "</div>"
+        );
+      }).join("") +
+      "</div>"
+    );
+  }
+
   function renderCurrentStep() {
     const item = ITEMS.find(function (i) { return i.key === currentKey; }) || ITEMS[0];
     if (!item) return;
     const st = item.steps[currentStepIdx] || item.steps[0];
+    const hasCommands = Array.isArray(st.commands) && st.commands.length > 0;
     renderStepTabs(item);
 
     document.getElementById("stepCardTitle").innerHTML =
       '<span class="live-dot"></span>STEP ' + (currentStepIdx + 1) + " · " + escapeHTML(st.ai);
-    document.getElementById("stepCharCount").textContent = st.prompt.length.toLocaleString() + "자";
+    document.getElementById("stepCharCount").textContent = hasCommands
+      ? (st.commands.length + "줄 명령어")
+      : (st.prompt.length.toLocaleString() + "자");
+    const hintEl = document.getElementById("stepCardHint");
+    if (hintEl) {
+      hintEl.textContent = st.hint || (hasCommands ? "한 줄씩 복사" : "[괄호]만 변경");
+    }
     document.getElementById("stepGuide").textContent = st.guide;
 
     const pre = document.getElementById("d-prompt");
-    pre.innerHTML = formatPromptHTML(st.prompt);
+    pre.classList.toggle("is-cmd-mode", hasCommands);
+    pre.innerHTML = hasCommands ? renderCommandsHTML(st.commands) : formatPromptHTML(st.prompt);
     pre.scrollTop = 0;
 
     const btn = document.getElementById("copyStepBtn");
     btn.classList.remove("copied");
-    btn.textContent = "STEP " + (currentStepIdx + 1) + " 프롬프트 복사하기 (" + (currentStepIdx + 1) + "/" + item.steps.length + ")";
+    btn.textContent = getStepBtnLabel(item, currentStepIdx);
   }
 
   function updateUrlParam(key) {
@@ -938,7 +1139,7 @@
         renderCurrentStep();
       } else {
         btn.classList.remove("copied");
-        btn.textContent = "STEP " + (currentStepIdx + 1) + " 프롬프트 복사하기 (" + (currentStepIdx + 1) + "/" + item.steps.length + ")";
+        btn.textContent = getStepBtnLabel(item, currentStepIdx);
       }
     }, 1150);
   }
@@ -1043,6 +1244,139 @@
       const found = ITEMS.find(function (i) { return i.key === key; });
       if (found) openDetail(found.key, false);
     }
+  });
+
+  // PWA Add-to-Home-Screen (Native prompt / In-app browser / iOS Safari)
+  function isStandaloneMode() {
+    try {
+      return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function markPwaInstalled() {
+    document.querySelectorAll("[data-pwa-trigger]").forEach(function (btn) {
+      btn.classList.add("installed");
+      var pill = btn.querySelector(".pwa-pill");
+      if (pill) pill.textContent = "추가 완료 ✓";
+    });
+  }
+
+  function openPwaModal(mode) {
+    const backdrop = document.getElementById("pwaModalBackdrop");
+    const titleEl = document.getElementById("pwaModalTitle");
+    const bodyEl = document.getElementById("pwaModalBody");
+    const copyBtn = document.getElementById("pwaModalCopyUrl");
+    if (!backdrop || !titleEl || !bodyEl || !copyBtn) return;
+
+    if (modalCopyTimer) {
+      clearTimeout(modalCopyTimer);
+      modalCopyTimer = null;
+    }
+    copyBtn.classList.remove("copied");
+
+    if (mode === "inapp") {
+      titleEl.textContent = "📲 외부 브라우저에서 바로가기 추가";
+      bodyEl.innerHTML =
+        "인스타 앱 안에서는 바로가기 추가가 막혀 있어요.<br />우측 상단 <code>⋯</code> → <code>외부 브라우저로 열기</code> 후 눌러주세요!";
+      copyBtn.textContent = "🔗 현재 주소 복사";
+    } else {
+      titleEl.textContent = "📲 홈 화면에 바로가기 추가";
+      bodyEl.innerHTML =
+        "하단 <code>공유(⬆️)</code> 버튼 → <code>홈 화면에 추가</code>를 누르면 앱처럼 바로 열 수 있어요!";
+      copyBtn.textContent = "🔗 주소 복사";
+    }
+    backdrop.classList.add("open");
+  }
+
+  function closePwaModal() {
+    const backdrop = document.getElementById("pwaModalBackdrop");
+    if (backdrop) backdrop.classList.remove("open");
+  }
+
+  function handlePwaShortcutClick() {
+    if (deferredInstallPrompt) {
+      const promptEvt = deferredInstallPrompt;
+      deferredInstallPrompt = null;
+      promptEvt.prompt();
+      if (promptEvt.userChoice && typeof promptEvt.userChoice.then === "function") {
+        promptEvt.userChoice.then(function (choice) {
+          if (choice && choice.outcome === "accepted") {
+            markPwaInstalled();
+          }
+        }).catch(function () {});
+      }
+      return;
+    }
+    const ua = navigator.userAgent || "";
+    if (/Instagram|FBAN|FBAV|Threads/i.test(ua)) {
+      openPwaModal("inapp");
+      return;
+    }
+    openPwaModal("safari");
+  }
+
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+  });
+
+  window.addEventListener("appinstalled", function () {
+    deferredInstallPrompt = null;
+    markPwaInstalled();
+  });
+
+  if (isStandaloneMode()) {
+    document.querySelectorAll("[data-pwa-trigger]").forEach(function (btn) {
+      btn.style.display = "none";
+    });
+  }
+
+  document.querySelectorAll("[data-pwa-trigger]").forEach(function (btn) {
+    btn.addEventListener("click", handlePwaShortcutClick);
+  });
+
+  document.getElementById("d-prompt").addEventListener("click", function (e) {
+    const btn = e.target.closest(".cmd-copy-btn");
+    if (!btn) return;
+    const item = ITEMS.find(function (i) { return i.key === currentKey; });
+    if (!item) return;
+    const st = item.steps[currentStepIdx];
+    const idx = parseInt(btn.getAttribute("data-cmd-idx"), 10);
+    if (!st || !Array.isArray(st.commands) || isNaN(idx) || !st.commands[idx]) return;
+    copyTextSafe(st.commands[idx].cmd || "");
+    btn.classList.add("copied");
+    btn.textContent = "✓ 복사됨";
+    if (btn._t) clearTimeout(btn._t);
+    btn._t = setTimeout(function () {
+      btn._t = null;
+      btn.classList.remove("copied");
+      btn.textContent = "복사";
+    }, 1500);
+  });
+
+  document.getElementById("pwaModalCopyUrl").addEventListener("click", function () {
+    const btn = this;
+    const orig = btn.textContent;
+    copyTextSafe(window.location.href);
+    btn.classList.add("copied");
+    btn.textContent = "✓ 주소가 복사되었어요!";
+    if (modalCopyTimer) clearTimeout(modalCopyTimer);
+    modalCopyTimer = setTimeout(function () {
+      modalCopyTimer = null;
+      btn.classList.remove("copied");
+      btn.textContent = orig;
+    }, 1800);
+  });
+
+  document.getElementById("pwaModalCloseX").addEventListener("click", closePwaModal);
+  document.getElementById("pwaModalCloseBtn").addEventListener("click", closePwaModal);
+  document.getElementById("pwaModalBackdrop").addEventListener("click", function (e) {
+    if (e.target === this) closePwaModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closePwaModal();
   });
 
   // Restore saved tint state on buttons
