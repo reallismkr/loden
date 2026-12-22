@@ -13934,8 +13934,8 @@
   "ct_synced_at": "2026-12-23 00:26:58 KST",
   "platform_missing": {
     "updated_at": "2026-12-22 23:06",
-    "scanned_at": "2026-12-22T16:06:03.000Z",
-    "total_missing": 2,
+    "scanned_at": "2026-12-22T16:06:29.000Z",
+    "total_missing": 1,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15165,15 +15165,15 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
-                "scanned_date": "12/22"
+                "scanned_title": "일본이 기술 숨기자 전부 국산화해 4년 뒤 세계 1위 차나칼레대교까지 따낸 한국 🇰🇷 #이순신대교 #현수교 #한국기술력 #토목공학 #건축천재김대한",
+                "scanned_date": "12/23 18:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15390,10 +15390,10 @@
             "scanned_ok": true,
             "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       }
     ]
   }
