@@ -3329,6 +3329,7 @@
           + '<option value="cancel_planned"' + (cur.status === 'cancel_planned' ? ' selected' : '') + '>해지예정 (cancel_planned)</option>'
           + '<option value="free"' + (cur.status === 'free' ? ' selected' : '') + '>무료 (free)</option>'
           + '</select></div>'
+          + '<div class="sub-field full"><label>크레딧 · 사용량 (선택)</label><input name="usage_display" value="' + esc(cur.usage_display || '') + '" placeholder="예: 월 330,000 크레딧 / 잔여 2,310분"></div>'
           + '<div class="sub-field full"><label>액션 메모</label><textarea name="action_note" placeholder="자동갱신·대체 수단·점검 메모">' + esc(cur.action_note || '') + '</textarea></div>'
           + '</div>'
           + '<div class="sub-modal-actions"><button type="button" class="btn-ghost" onclick="closeSubModal()">취소</button><button type="submit" class="sub-btn-primary">💾 저장</button></div>'
@@ -3392,6 +3393,7 @@
           payment_method: String(fd.get('payment_method') || '').trim(),
           renewal_date: String(fd.get('renewal_date') || '').trim() || null,
           status: String(fd.get('status') || 'active'),
+          usage_display: String(fd.get('usage_display') || '').trim() || undefined,
           action_note: String(fd.get('action_note') || '').trim()
         });
         if (isEdit) next[section][idx] = item;
@@ -3494,7 +3496,7 @@
         if (SUBS_FILTER === 'soon' && !(row.dday !== null && row.dday <= 30 && it.status !== 'free')) return false;
         if (SUBS_FILTER === 'free' && it.status !== 'free') return false;
         if (qLower) {
-          const hay = [it.name, it.category, it.plan, it.payment_method, it.price_display, it.action_note].join(' ').toLowerCase();
+          const hay = [it.name, it.category, it.plan, it.payment_method, it.price_display, it.usage_display, it.action_note].join(' ').toLowerCase();
           if (!hay.includes(qLower)) return false;
         }
         return true;
@@ -3546,7 +3548,7 @@
       // Main Table
       html += '<div class="sub-table-wrap"><table class="sub-table">'
         + '<thead><tr>'
-        + '<th>서비스명</th><th>플랜 / 결제수단</th><th>금액</th><th>다음 갱신·만료일</th><th>상태</th><th>액션 메모</th><th style="text-align:right;">관리</th>'
+        + '<th>서비스명</th><th>플랜 / 결제수단</th><th>금액</th><th>다음 갱신·만료일</th><th>상태</th><th>사용량 · 액션 메모</th><th style="text-align:right;">관리</th>'
         + '</tr></thead><tbody>';
 
       if (!filtered.length) {
@@ -3583,7 +3585,9 @@
             + (extraDates.length ? ('<div class="sub-date-extra">' + esc(extraDates.join(' · ')) + '</div>') : '')
             + '</div></td>'
             + '<td data-label="상태">' + statusBtn + '</td>'
-            + '<td data-label="액션 메모"><div class="sub-note">' + esc(it.action_note || '-') + '</div></td>'
+            + '<td data-label="사용량·메모">'
+            + (it.usage_display ? ('<div style="display:inline-block;margin-bottom:4px;padding:2px 8px;border-radius:6px;background:#eef2ff;color:#3730a3;border:1px solid #c7d2fe;font-size:11.5px;font-weight:700;line-height:1.4;">⚡ ' + esc(it.usage_display) + '</div>') : '')
+            + '<div class="sub-note">' + esc(it.action_note || '-') + '</div></td>'
             + '<td data-label="관리" style="text-align:right;white-space:nowrap;">'
             + '<button class="sub-btn-sm" onclick="openSubModal(\'active_subscriptions\', ' + row.origIdx + ')" title="수정">✏️</button> '
             + '<button class="sub-btn-sm danger" onclick="deleteSubEntry(\'active_subscriptions\', ' + row.origIdx + ')" title="삭제">🗑️</button>'
