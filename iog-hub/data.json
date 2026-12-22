@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 08:26 (파타야)",
+  "updated_at": "2026-12-22 08:40 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7015,6 +7015,13 @@
           "track": "shorts",
           "exported": false,
           "exported_file": ""
+        },
+        {
+          "draft_name": "EP16_Boston_Big_Dig_720p",
+          "ep_num": 16,
+          "track": "shorts",
+          "exported": false,
+          "exported_file": ""
         }
       ]
     },
@@ -13863,9 +13870,9 @@
   ],
   "ct_synced_at": "2026-12-22 10:21:13 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 08:26",
-    "scanned_at": "2026-12-22T00:39:40.000Z",
-    "total_missing": 7,
+    "updated_at": "2026-12-22 08:40",
+    "scanned_at": "2026-12-22T01:40:38.006Z",
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13945,11 +13952,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 지금 발칵 뒤집혔습니다. 전투기 옆 9m에 딱 붙어 나는 고속 무인기부터, 통신이 100% 끊겨도 스스로 날아 임무를 끝내는 국산 AI 파일럿 '카일럿', 심지어 수출 통제를 뚫는 항공기용 AI 반도체 국산화까지 한꺼번에 꺼내 들었거든요. KAI는 다 생각이 있었는데 정작 한겨울 대비가 없었던 저... 엄마만 하나 사드렸더니 아버지가 엄마 주머니에 손 넣으셔서 빵 터졌네요. 보조배터리까지 되는 조약돌 손난로, 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+                "scanned_date": "12/13"
               },
               {
                 "id": "tiktok",
@@ -13964,7 +13971,7 @@
                 "scanned_date": "12/21"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -13990,23 +13997,23 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
+                "status": "scheduled",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "이 게시물에는 텍스트가 없습니다",
-                "scanned_date": "12/21"
+                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP 풀옵션 괴물 '장영실함'의 진짜 비밀, 풀버전으로 공개합니다.",
+                "scanned_date": "12/22 6:00"
               },
               {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
                 "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP 풀옵션 괴물 '장영실함'의 진짜 비밀, 풀버전으로 공개합니다.",
-                "scanned_date": "12/22 18:00"
+                "scanned_date": "12/22 6:00"
               },
               {
                 "id": "tiktok",
@@ -14062,8 +14069,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
+                "scanned_date": "12/20"
               },
               {
                 "id": "tiktok",
@@ -14119,8 +14126,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
+                "scanned_date": "12/19"
               },
               {
                 "id": "tiktok",
@@ -14176,8 +14183,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+                "scanned_date": "12/18"
               },
               {
                 "id": "tiktok",
@@ -14229,12 +14236,12 @@
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/videos",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공 미사일의 진짜 비밀, 풀버전으로 공개합니다.",
+                "scanned_date": "12/18"
               },
               {
                 "id": "tiktok",
@@ -14290,8 +14297,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 과속방지턱에서도 절대 안 떨어지는 초강력 자석 차량용 고속충전 거치대 정보 바로 보내드려요! 🇨🇳 \"이건 반칙이지;;\" 🇰🇷 \"? 포탄 맞잖아ㅋ\" 가성비 최고라던 중국 SH-15, 막상 실사격 영상을 까보니 곡괭이로 땅부터 파고 확성기로 소리쳐 가며 포를 쏘고 있었습니다. 반면 한국 K9은 30초 만에 쏘고 이탈하는 압도적 기술력으로 이집트 2조 원대 계약에 이어 마침내 스페인까지 뚫으며 서유럽 철벽을 넘어섰죠. 중국 자주포처럼 반동을 못 잡으면 결국 다 망가집니다. 급브레이크 밟을 때마다 폰 떨어져 액정 깨졌던 분들, 갖다 대면 착 붙어 고속충전 되는 자석 거치대 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+                "scanned_date": "12/18"
               },
               {
                 "id": "tiktok",
@@ -14347,8 +14354,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "🇺🇸 \"10년하다 포기;;\" 🇰🇷 \"이걸? 쉽던데ㅋ\" 세계 최강 미 육군도 대포 수명 한계에 막혀 10년 만에 두 손 든 초장거리 자주포 숙제. 그런데 한국 기술진은 대포를 무리하게 늘리는 대신, 1억짜리 유도포탄을 10분의 1 가격에 명중률 6배로 끌어올리는 국산 탄도수정신관으로 정면 돌파해 버렸습니다. 심지어 다음 단계는 포탄 자체가 마하 3 초소형 제트엔진으로 변신해 100~120km를 날아가는 155mm 램제트 포탄. 대한민국 방산 연구진의 역발상, 진짜 소름 돋지 않나요? 응원 한마디 댓글로 남겨주세요!",
+                "scanned_date": "12/18"
               },
               {
                 "id": "tiktok",
@@ -14400,12 +14407,12 @@
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/videos",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-                "scanned_date": "12/22"
+                "scanned_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유 미국도 10년 하다 포기한 100km 제트포탄을 한국 K9 자주포로 뚫어버린 비하인드 풀영상입니다.",
+                "scanned_date": "12/17"
               },
               {
                 "id": "tiktok",
@@ -14447,12 +14454,12 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP ",
-            "scanned_date": "12/22",
-            "missing_count": 1
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 양면 55도 조약돌 손난로 보조배터리 정보 바로 보내드려요! 한국 KF-21을 반쪽짜리 4.5세대라고 비웃던 주변국들이 지금 발칵 뒤집혔습니다. 전투기 옆 9m에 딱 붙어 나는 고속 무인기부터, 통신이 100% 끊겨도 스스로 날아 임무를 끝내는 국산 AI 파일럿 '카일럿', 심지어 수출 통제를 뚫는 항공기용 AI 반도체 국산화까지 한꺼번에 꺼내 들었거든요. KAI는 다 생각이 있었는데 정작 한겨울 대비가 없었던 저... 엄마만 하나 사드렸더니 아버지가 엄마 주머니에 손 넣으셔서 빵 터졌네요. 보조배터리까지 되는 조약돌 손난로, 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
+            "scanned_date": "12/13",
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14468,7 +14475,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -14535,12 +14542,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증발시키고, 조종석 유리창엔 진짜 금을 코팅해 전파를 튕겨내고, 44시간 논스톱 출격을 위해 조종석 뒤에 침대와 전자레인지, 변기까지 구겨 넣은 자기 몸무게보다 비싼 순금의 폭격기. 30년 실전 격추 기록 0대. 인류가 만들어낸 가장",
-                "scanned_date": "12/23 18:30"
+                "scanned_title": "소련 하늘을 훔쳐보려고 만든 미국 최고 비밀 정찰기. 정작 소련이 판 금속으로 만들었습니다. CIA가 전 세계에 유령회사를 차려 소련산 티타늄을 밀수했고, 가공할 땐 스패너의 카드뮴과 수돗물 염소 때문에 날개에 금이 가서 결국 공장 공구함을 싹 버리고 전 부품을 증류수로만 씻어낸 SR-71 제작 실화.",
+                "scanned_date": "12/21"
               },
               {
                 "id": "tiktok",
@@ -14580,12 +14587,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐보려고 만든 기체를 정작 CIA가 소련에서 몰래 사 온 티타늄으로 만들고, 무기는 단 하나도 없는데 미사일 4,000발을 맞고도 격추 기록은 0대. 50년째 깨지지 않는 인류 최후의 속도 괴물, SR-71 블랙버드 내부 완전 해부 2",
-                "scanned_date": "12/22 18:30"
+                "scanned_title": "활주로에 기름이 줄줄 새는데 아무도 안 고치는 전투기. 고장이 아닙니다. 마하 3.2로 날면 기체 표면이 315도를 넘어 동체가 10cm 늘어나기 때문에, 일부러 판 사이에 틈새를 남겨두고 하늘에서 열팽창으로 딱 잠기게 설계한 겁니다. 심지어 바닥에 고인 기름에 불붙은 성냥을 던져도 치익 하고 꺼지는 전용 연료 JP-7까지 새로 만든 SR-71 블랙버드의 미친 공학.",
+                "scanned_date": "12/20"
               },
               {
                 "id": "tiktok",
@@ -14625,12 +14632,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라.\" 미사일이 쫓아오다 숨이 막혀 혼자 추락하게 만든 마하 3.2 성층권 괴물의 실화.",
-                "scanned_date": "12/22 18:30"
+                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐보려고 만든 기체를 정작 CIA가 소련에서 몰래 사 온 티타늄으로 만들고, 무기는 단 하나도 없는데 미사일 4,000발을 맞고도 격추 기록은 0대. 50년째 깨지지 않는 인류 최후의 속도 괴물, SR-71 블랙버드 내부 완전 해부 2K 풀영상을 공개합니다.",
+                "scanned_date": "12/22"
               },
               {
                 "id": "facebook",
@@ -14641,8 +14648,8 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
-                "scanned_date": "12/23"
+                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐보려고 만든 기체를 정작 CIA가 소련에서 몰래 사 온 티타늄으로 만들고, 무기는 단 하나도 없는데 미사일 4,000발을 맞고도 격추 기록은 0대. 50년째 깨지지 않는 인류 최후의 속도 괴물, SR-71 블랙버드 내부 완전 해부 2K 풀영상을 공개합니다.",
+                "scanned_date": "12/22"
               },
               {
                 "id": "tiktok",
@@ -14683,11 +14690,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
-                "scanned_date": "12/23"
+                "scanned_title": "밤하늘에 거대한 불꽃 날개가 펼쳐지는 순간, 적군들이 다리에 힘이 풀린다는 공중 요새. 수송기 옆구리에 105mm 곡사포와 30mm 기관포를 통째로 달아버린 미 공군 하늘의 사신, AC-130 건쉽입니다. 적 머리 위를 왼쪽으로 기울여 빙빙 선회하며 밤새도록 안 지치고 포탄 비를 퍼붓는 미친 지구력. 그래서!! 결론은, 건쉽은 밤새 쏜다는데... 요즘 난 한 발 쏘기도 힘들다는 거.",
+                "scanned_date": "12/13"
               },
               {
                 "id": "tiktok",
@@ -14702,7 +14709,7 @@
                 "scanned_date": "12/11"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14728,11 +14735,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
-                "scanned_date": "12/23"
+                "scanned_title": "소리가 들렸다면, 이미 당신은 살았다는 뜻. 총을 먼저 만들고 거기에 날개를 붙였다는 미 공군 탱크 킬러 A-10의 심장, GAU-8 30mm 어벤저 기관포입니다. 포신 길이 6m, 1초에 65발, 콜라병만 한 30mm 탄환을 쏟아붓는 반동이 무려 4.5톤이라 방아쇠를 오래 당기면 진짜로 비행기가 뒤로 밀릴 정도죠. 그래서!! 결론은, 무기는 역시 껍데기보다 속이 중요하다는 거.",
+                "scanned_date": "12/12"
               },
               {
                 "id": "tiktok",
@@ -14747,7 +14754,7 @@
                 "scanned_date": "12/17"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14773,11 +14780,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
-                "scanned_date": "12/23"
+                "scanned_title": "앞바퀴가 오른쪽으로 삐딱하게 달린 전투기. 불량품이 아닙니다. 4.5톤짜리 반동 때문에 쏘자마자 기수가 옆으로 틀어지자, 발사되는 9시 방향 포신 하나를 기체 정중앙에 맞추고 앞바퀴를 30cm 옆으로 치워버린 미군의 광기 설계. 오직 총을 똑바로 쏘기 위해 비행기 전체를 다시 짠 A-10의 비밀입니다.",
+                "scanned_date": "12/17"
               },
               {
                 "id": "tiktok",
@@ -14792,7 +14799,7 @@
                 "scanned_date": "12/17"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14818,11 +14825,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
-                "scanned_date": "12/23"
+                "scanned_title": "비행기에 총을 단 게 아니라, 총에 비행기를 끼워 맞췄습니다. 아반떼보다 긴 6.06m 30mm 괴물 기관포 때문에 앞바퀴는 오른쪽으로 30cm 쫓겨나고, 쏘면 화약 연기 때문에 엔진 시동이 꺼지고, 정비할 때 총을 빼면 기체가 뒤로 넘어지는 기막힌 전투기. 그런데도 23mm 고폭탄 직격을 버티는 540kg 티타늄 욕조와 유압 0% 수동 와이어 조종 덕분에, 50년이 지난 지금까지 미 육군과 해병대가 결사반대하며 은퇴를 막고 있는 살아있는 전설. A-10 썬더볼트 II 내부 완전 해부 10분 풀영상을 지금 공개합니다.",
+                "scanned_date": "12/17"
               },
               {
                 "id": "facebook",
@@ -14830,11 +14837,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/beastmode18sk/videos",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
-                "scanned_date": "12/23"
+                "scanned_title": "비행기에 총을 단 게 아니라, 총에 비행기를 끼워 맞췄습니다. 아반떼보다 긴 6.06m 30mm 괴물 기관포 때문에 앞바퀴는 오른쪽으로 30cm 쫓겨나고, 쏘면 화약 연기 때문에 엔진 시동이 꺼지고, 정비할 때 총을 빼면 기체가 뒤로 넘어지는 기막힌 전투기. 그런데도 23mm 고폭탄 직격을 버티는 540kg 티타늄 욕조와 유압 0% 수동 와이어 조종 덕분에, 50년이 지난 지금까지 미 육군과 해병대가 결사반대하며 은퇴를 막고 있는 살아있는 전설. A-10 썬더볼트 II 내부 완전 해부 10분 풀영상을 지금 공개합니다.",
+                "scanned_date": "12/17"
               },
               {
                 "id": "tiktok",
@@ -14849,7 +14856,7 @@
                 "scanned_date": "12/17"
               }
             ],
-            "missing_count": 2
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14875,11 +14882,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증",
-                "scanned_date": "12/23"
+                "scanned_title": "겉모습만 보고 SF 장난감인 줄 알았다간 큰일 납니다. 총 위에 눕혀 꽂는 50발 투명 탄창, 발사 직전 90도로 꺾여 들어가는 기괴한 급탄 구조, 그리고 200m 밖 방탄복까지 뚫어버리는 5.7mm 철갑탄. 작아도 맵게 끝까지 뚫고 들어가는 진짜 실속파, FN P90입니다. 그래서!! 결론은, 크기가 중요한 게 아니라 얼마나 깊게 뚫어내느냐가 진짜 실력이라는 거.",
+                "scanned_date": "12/14"
               },
               {
                 "id": "tiktok",
@@ -14894,7 +14901,7 @@
                 "scanned_date": "12/14"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
         "scheduled_sf": [
@@ -14909,13 +14916,13 @@
             "key": "beastmode:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-            "status": "scheduled",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증발시키고, 조종석 유리창엔 진짜 금을 코팅해 전파를 튕겨내고, 44시간 논스톱 출격을 위해 조종석 뒤에 침대와 전자레인지, 변기까지 구겨 넣은 자기 몸무게보다 비싼 순금의 폭격기. 30년 실전 격추 기록 0대. 인류가 만들어낸 가장",
-            "scanned_date": "12/23 18:30",
-            "missing_count": 5
+            "scanned_title": "소련 하늘을 훔쳐보려고 만든 미국 최고 비밀 정찰기. 정작 소련이 판 금속으로 만들었습니다. CIA가 전 세계에 유령회사를 차려 소련산 티타늄을 밀수했고, 가공할 땐 스패너의 카드뮴과 수돗물 염소 때문에 날개에 금이 가서 결국 공장 공구함을 싹 버리고 전 부품을 증류수로만 씻어낸 SR-71 제작 실화.",
+            "scanned_date": "12/21",
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14931,7 +14938,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 6
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
@@ -14984,11 +14991,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "430년 전, 일본군 배 수백 척 사이로 혼자 돌진해 바다 위를 초토화시킨 조선의 괴물 전차, 이순신 거북선 🇰🇷 철판 없이도 오직 공학 설계만으로 바다의 무적 전차가 된 4단계 비밀. 1️⃣ 두께 12cm 조선 소나무 선체 + 바닷물에 부풀어 틈새를 스스로 잠그는 참나무 나무못 2️⃣ V자가 아닌 평평한 평저선 설계로 대포 반동 흡수 + 제자리 360도 급선회 3️⃣ 둥근 나무 지붕(개판) 위 촘촘한 쇠송곳 + 안에서만 밖이 보이는 특수 구멍 4️⃣ 용머리 유황 연기 시야 차단 + 단단한 뱃머리 당파 돌격 전술 이런 소름 돋는 3D 구조 공학 이야기는 건축천재 김대한 채널에서 계속 보실 수 있습니다.",
-                "scanned_date": "12/21 4:30"
+                "scanned_date": "12/21"
               },
               {
                 "id": "facebook",
@@ -14996,11 +15003,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "430년 전, 일본군 배 수백 척 사이로 혼자 돌진해 바다 위를 초토화시킨 조선의 괴물 전차, 이순신 거북선 🇰🇷 철판 없이도 오직 공학 설계만으로 바다의 무적 전차가 된 4단계 비밀. 1️⃣ 두께 12cm 조선 소나무 선체 + 바닷물에 부풀어 틈새를 스스로 잠그는 참나무 나무못 2️⃣ V자가 아닌 평평한 평저선 설계로 대포 반동 흡수 + 제자리 360도 급선회 3️⃣ 둥근 나무 지붕(개판) 위 촘촘한 쇠송곳 + 안에서만 밖이 보이는 특수 구멍 4️⃣ 용머리 유황 연기 시야 차단 + 단단한 뱃머리 당파 돌격 전술 이런 소름 돋는 3D 구조 공학 이야기는 건축천재 김대한 채널에서 계속 보실 수 있습니다.",
-                "scanned_date": "12/21 4:30"
+                "scanned_date": "12/21"
               },
               {
                 "id": "tiktok",
@@ -15314,11 +15321,11 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-            "status": "scheduled",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "430년 전, 일본군 배 수백 척 사이로 혼자 돌진해 바다 위를 초토화시킨 조선의 괴물 전차, 이순신 거북선 🇰🇷 철판 없이도 오직 공학 설계만으로 바다의 무적 전차가 된 4단계 비밀. 1️⃣ 두께 12cm 조선 소나무 선체 + 바닷물에 부풀어 틈새를 스스로 잠그는 참나무 나무못 2️⃣ V자가 아닌 평평한 평저선 설계로 대포 반동 흡수 + 제자리 360도 급선회 3️⃣ 둥근 나무 지붕(개판) 위 촘촘한 쇠송곳 + 안에서만 밖이 보이는 특수 구멍 4️⃣ 용머리 유황 연기 시야 차단 + 단단한 뱃머리 당파 돌격 전술 이런 소름 돋는 3D 구조 공학 이야기는 건축천재 김대한 채널에서 계속 보실 수 있습니다.",
-            "scanned_date": "12/21 4:30",
+            "scanned_date": "12/21",
             "missing_count": 0
           },
           {
@@ -15327,11 +15334,11 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-            "status": "scheduled",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "430년 전, 일본군 배 수백 척 사이로 혼자 돌진해 바다 위를 초토화시킨 조선의 괴물 전차, 이순신 거북선 🇰🇷 철판 없이도 오직 공학 설계만으로 바다의 무적 전차가 된 4단계 비밀. 1️⃣ 두께 12cm 조선 소나무 선체 + 바닷물에 부풀어 틈새를 스스로 잠그는 참나무 나무못 2️⃣ V자가 아닌 평평한 평저선 설계로 대포 반동 흡수 + 제자리 360도 급선회 3️⃣ 둥근 나무 지붕(개판) 위 촘촘한 쇠송곳 + 안에서만 밖이 보이는 특수 구멍 4️⃣ 용머리 유황 연기 시야 차단 + 단단한 뱃머리 당파 돌격 전술 이런 소름 돋는 3D 구조 공학 이야기는 건축천재 김대한 채널에서 계속 보실 수 있습니다.",
-            "scanned_date": "12/21 4:30",
+            "scanned_date": "12/21",
             "missing_count": 0
           },
           {
