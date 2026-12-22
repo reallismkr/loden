@@ -157,20 +157,68 @@
     }
   ],
   "unchecked_or_pending": [
-    { "name": "CapCut Pro", "note": "결제일·금액 미확인 (웹 미로그인)" },
-    { "name": "Surfshark VPN", "note": "결제일·만료일 미확인" },
-    { "name": "넷플릭스", "note": "GamsGo 만료 후 별도 구독 여부 확인 필요" },
-    { "name": "Google AI Pro (서브 계정)", "note": "쿼터 백업용 월 ~₩29,000 유료 구독 검토 중" }
+    {
+      "name": "CapCut Pro",
+      "note": "결제일·금액 미확인 (웹 미로그인)"
+    },
+    {
+      "name": "Surfshark VPN",
+      "note": "결제일·만료일 미확인"
+    },
+    {
+      "name": "넷플릭스",
+      "note": "GamsGo 만료 후 별도 구독 여부 확인 필요"
+    },
+    {
+      "name": "Google AI Pro (서브 계정)",
+      "note": "쿼터 백업용 월 ~₩29,000 유료 구독 검토 중"
+    }
   ],
   "cancelled_history": [
-    { "name": "타입캐스트 Pro", "ended_date": "2026-12-14", "note": "해지 완료" },
-    { "name": "ChatGPT Pro 100", "ended_date": "2026-12-12", "note": "3,350 THB 해지 완료" },
-    { "name": "아인의 주식투자", "ended_date": "2026-12-05", "note": "해지 완료" },
-    { "name": "GamsGo (ChatGPT / Netflix)", "ended_date": "2026-12-01", "note": "만료" },
-    { "name": "Meta One Essential", "ended_date": "2026-12-01", "note": "미결제 취소" },
-    { "name": "Claude Pro", "ended_date": "2026-07-10", "note": "해지 완료" },
-    { "name": "인포크", "ended_date": "2026-06-28", "note": "해지 완료" },
-    { "name": "Manychat Pro", "ended_date": "2026-06-22", "note": "해지 완료" },
-    { "name": "LinkDM / DistroKid", "ended_date": "2026-06-23", "note": "환불 완료" }
+    {
+      "name": "타입캐스트 Pro",
+      "ended_date": "2026-12-14",
+      "note": "해지 완료"
+    },
+    {
+      "name": "ChatGPT Pro 100",
+      "ended_date": "2026-12-12",
+      "note": "3,350 THB 해지 완료"
+    },
+    {
+      "name": "아인의 주식투자",
+      "ended_date": "2026-12-05",
+      "note": "해지 완료"
+    },
+    {
+      "name": "GamsGo (ChatGPT / Netflix)",
+      "ended_date": "2026-12-01",
+      "note": "만료"
+    },
+    {
+      "name": "Meta One Essential",
+      "ended_date": "2026-12-01",
+      "note": "미결제 취소"
+    },
+    {
+      "name": "Claude Pro",
+      "ended_date": "2026-07-10",
+      "note": "해지 완료"
+    },
+    {
+      "name": "인포크",
+      "ended_date": "2026-06-28",
+      "note": "해지 완료"
+    },
+    {
+      "name": "Manychat Pro",
+      "ended_date": "2026-06-22",
+      "note": "해지 완료"
+    },
+    {
+      "name": "LinkDM / DistroKid",
+      "ended_date": "2026-06-23",
+      "note": "환불 완료"
+    }
   ]
 }
