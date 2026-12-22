@@ -197,11 +197,11 @@
 
     /* Before/After Real Video Slider (Chapter 2) */
     .ba-frame {
-      width: 100%; aspect-ratio: 16 / 10; border-radius: 18px; position: relative; overflow: hidden;
+      width: 100%; aspect-ratio: 12 / 7; height: auto; border-radius: 18px; position: relative; overflow: hidden;
       background: #0b1120; border: 1px solid var(--border-glow);
       box-shadow: 0 18px 42px rgba(0, 0, 0, 0.30);
     }
-    .ba-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .ba-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
     .ba-after { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 0 0 var(--split, 50%)); }
     .ba-frame.auto-scan .ba-after { animation: baWipe 4.8s infinite ease-in-out; }
     .ba-frame.auto-scan .ba-beam { animation: baBeam 4.8s infinite ease-in-out; }
@@ -218,9 +218,8 @@
     }
     .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; }
     .ba-hint {
-      position: absolute; bottom: 9px; left: 50%; transform: translateX(-50%); z-index: 5;
-      font-size: 10.5px; font-weight: 700; color: #fff; background: rgba(6, 8, 15, 0.78);
-      padding: 3px 11px; border-radius: 999px; pointer-events: none; white-space: nowrap;
+      margin-top: 8px; text-align: center;
+      font-size: 11.5px; font-weight: 700; color: var(--oc-muted); line-height: 1.4;
     }
     @keyframes baWipe { 0%, 10% { clip-path: inset(0 0 0 88%); } 48%, 62% { clip-path: inset(0 0 0 12%); } 100% { clip-path: inset(0 0 0 88%); } }
     @keyframes baBeam { 0%, 10% { left: 88%; } 48%, 62% { left: 12%; } 100% { left: 88%; } }
@@ -618,14 +617,14 @@
             <span class="plan-num">₩14,900</span>
             <span class="plan-unit">/ 30일 패스</span>
           </div>
-          <p class="plan-summary">AI 자막·워터마크 제거 30분(영구 이월), AI 보컬·MR 분리·빈틈 0ms AI 자막(SRT)(시간 차감 0초), 무음 자동 컷편집·URL 일괄·누끼 무제한, 친구 1+1 Lite 선물권까지.</p>
+          <p class="plan-summary">AI 자막·워터마크 제거 30분(영구 이월), AI 보컬·MR 분리·AI 자동 자막(SRT)(시간 차감 0초), 무음 자동 컷편집·URL 일괄·누끼 무제한, 친구 1+1 Lite 선물권까지.</p>
           <a href="./login.html" class="btn btn-primary plan-btn">PRO 시작하기 →</a>
           <details class="plan-details">
             <summary><span>혜택 자세히 보기</span><span class="plus" aria-hidden="true">+</span></summary>
             <ul class="plan-ul">
               <li><strong>Free 전체 기능 무제한</strong> 포함</li>
               <li><strong>AI 자막·워터마크 제거 30분</strong> (1,800초 · 미사용 시 영구 이월)</li>
-              <li><strong>AI 보컬·MR 분리 · 빈틈 0ms AI 자막(SRT)</strong> (AI 시간 차감 0초 · 월 60회 / 150회)</li>
+              <li><strong>AI 보컬·MR 분리 · AI 자동 자막(SRT · 빈틈 자동 제거)</strong> (AI 시간 차감 0초 · 월 60회 / 150회)</li>
               <li><strong>무음 자동 컷편집 · URL 일괄 저장 · 4K/8K · 스마트 Auto-HD 2× 무손실 AI 누끼</strong> 무제한</li>
               <li><strong>자동 컷분할 · AI 대본 · 프리미엄 위젯 4종 &amp; 다중 알람</strong> 무제한</li>
               <li><strong>친구 1+1 Lite 30일 선물권</strong> 자동 발급</li>
@@ -720,8 +719,8 @@
               <span class="ba-tag after">AFTER · AI 복원</span>
               <div class="ba-beam"></div>
               <input id="wmSplitSlider" class="ba-range" type="range" min="0" max="100" value="50" aria-label="AI 제거 전후 비교 슬라이더" />
-              <div class="ba-hint">↔ 좌우로 드래그해 실제 AI 복원 결과를 비교해 보세요</div>
             </div>
+            <div class="ba-hint">↔ 좌우로 드래그해 실제 AI 복원 결과를 비교해 보세요</div>
           </div>
           <div class="ch-copy">
             <span class="ch-num">02 · CLOUD AI STUDIO</span>
@@ -846,11 +845,11 @@
           </div>
           <div class="ch-copy">
             <span class="ch-num">05 · AUDIO &amp; EDITING STUDIO</span>
-            <h3>AI 보컬·MR 분리 · 빈틈 0ms AI 자막 · 무음 컷편집</h3>
-            <p>스튜디오급 AI 보컬·MR 분리(BGM 제거 MP4 지원)와 빈틈 0ms AI 자막(SRT)은 Creator PRO에 기본 포함되어 AI 시간 차감 0초로 사용할 수 있습니다(월 60회 / 150회 · Free 3분 1회 체험). 무음 자동 컷편집은 자동 상대 음량·3프리셋·기존 SRT 0ms 리타이밍까지 로컬 무제한으로 지원합니다.</p>
+            <h3>AI 보컬·MR 분리 · AI 자동 자막 · 무음 컷편집</h3>
+            <p>스튜디오급 AI 보컬·MR 분리(BGM 제거 MP4 지원)와 AI 자동 자막(SRT · 빈틈 자동 제거)은 Creator PRO에 기본 포함되어 AI 시간 차감 0초로 사용할 수 있습니다(월 60회 / 150회 · Free 3분 1회 체험). 무음 자동 컷편집은 자동 상대 음량·3프리셋·기존 SRT 자동 리타이밍까지 로컬 무제한으로 지원합니다.</p>
             <div class="ch-chips">
               <span class="ch-chip">🎤 보컬·MR 분리 (차감 0초 · 월 60회)</span>
-              <span class="ch-chip">📝 빈틈 0ms AI 자막 SRT (차감 0초 · 월 150회)</span>
+              <span class="ch-chip">📝 AI 자동 자막 SRT (차감 0초 · 월 150회)</span>
               <span class="ch-chip">✂️ 무음 자동 컷편집 (로컬 무제한)</span>
             </div>
           </div>
@@ -970,12 +969,12 @@
 
         <details class="faq-item">
           <summary><span>평생 무료 범위와 Creator PRO·시간 충전팩의 차이는?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
-          <div class="faq-a">단일 저장(최대 1080p)·캡처·스마트 PDF·60fps 녹화·팝업 차단·기본 위젯은 <strong>평생 무료</strong>입니다. Creator PRO(₩14,900 / 30일 단건 패스)는 URL 일괄·4K/8K·무손실 누끼·무음 자동 컷편집 무제한과 AI 제거 30분(영구 이월), 그리고 AI 보컬·MR 분리(월 60회)·빈틈 0ms AI 자막(SRT, 월 150회)을 AI 시간 차감 0초로 기본 제공합니다. AI 시간 충전팩(25분 ₩9,900 · 125분 ₩39,000)은 패스 없이 필요할 때만 충전해 평생 보관할 수 있습니다.</div>
+          <div class="faq-a">단일 저장(최대 1080p)·캡처·스마트 PDF·60fps 녹화·팝업 차단·기본 위젯은 <strong>평생 무료</strong>입니다. Creator PRO(₩14,900 / 30일 단건 패스)는 URL 일괄·4K/8K·무손실 누끼·무음 자동 컷편집 무제한과 AI 제거 30분(영구 이월), 그리고 AI 보컬·MR 분리(월 60회)·AI 자동 자막(SRT · 빈틈 자동 제거, 월 150회)을 AI 시간 차감 0초로 기본 제공합니다. AI 시간 충전팩(25분 ₩9,900 · 125분 ₩39,000)은 패스 없이 필요할 때만 충전해 평생 보관할 수 있습니다.</div>
         </details>
 
         <details class="faq-item">
           <summary><span>보컬·MR 분리와 AI 자막(SRT)도 AI 시간을 차감하나요?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
-          <div class="faq-a">아니요. <strong>Creator PRO 기본 포함 혜택으로 AI 시간 차감 0초</strong>입니다(월 60회 / 150회 소프트캡 · 건당 최대 15분 / 20분 · Free 각 3분 1회 체험). 무음 자동 컷편집은 로컬 처리로 무제한 사용할 수 있으며(Free 1회 체험), 기존 SRT 0ms 리타이밍도 함께 지원합니다.</div>
+          <div class="faq-a">아니요. <strong>Creator PRO 기본 포함 혜택으로 AI 시간 차감 0초</strong>입니다(월 60회 / 150회 소프트캡 · 건당 최대 15분 / 20분 · Free 각 3분 1회 체험). 무음 자동 컷편집은 로컬 처리로 무제한 사용할 수 있으며(Free 1회 체험), 기존 SRT 자동 리타이밍도 함께 지원합니다.</div>
         </details>
 
         <details class="faq-item">
