@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-22 09:03 (파타야)",
+  "updated_at": "2026-12-22 09:07 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7157,7 +7157,7 @@
               "sha256_8": "54fd74a4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP164_G_문워치크로노시계_261221",
@@ -13902,7 +13902,7 @@
   ],
   "ct_synced_at": "2026-12-22 11:03:50 KST",
   "platform_missing": {
-    "updated_at": "2026-12-22 09:03",
+    "updated_at": "2026-12-22 09:07",
     "scanned_at": "2026-12-22T02:00:49.000Z",
     "total_missing": 0,
     "channels": [
