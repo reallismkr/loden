@@ -5380,7 +5380,7 @@
           "episode_title": "SF01(L) · Why NYC Spent 50 Years Digging 700 Feet Underground (LF01 파생 1호)",
           "updated_at": "2026-12-21",
           "duration_sec": 58.68,
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "track": "derived_short",
           "is_short": true,
           "drive_url": "https://drive.google.com/drive/folders/18FIC7guzihjjuljDdqq1rfZ0FX8_FID4",
@@ -5465,20 +5465,12 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-22",
-            "date_label": "2026-12-22(화)",
-            "time_pattaya": "20:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "20:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
           "pinned_date": "2026-12-22",
-          "pinned_time_pattaya": "20:00"
+          "pinned_time_pattaya": "20:00",
+          "yt_title": "Why NYC Spent 50 Years Digging 700 Feet Underground",
+          "yt_video_id": "WDuPgES1tIk",
+          "yt_reported_at": "2026-12-22 11:03",
+          "published_at": "2026-12-22 22:00"
         },
         {
           "episode_id": "SF02L_Grand_Central_M42_Vault",
@@ -5672,10 +5664,10 @@
             "date": "2026-12-24",
             "date_label": "2026-12-24(목)",
             "time_pattaya": "20:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "20:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
