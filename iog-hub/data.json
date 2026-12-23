@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23 18:34 (파타야)",
+  "updated_at": "2026-12-23 18:35 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13906,9 +13906,9 @@
   ],
   "ct_synced_at": "2026-12-23 20:23:45 KST",
   "platform_missing": {
-    "updated_at": "2026-12-23 18:34",
-    "scanned_at": "2026-12-23T11:34:55.000Z",
-    "total_missing": 10,
+    "updated_at": "2026-12-23 18:35",
+    "scanned_at": "2026-12-23T11:35:07.000Z",
+    "total_missing": 9,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13999,15 +13999,15 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-                "scanned_date": "12/22"
+                "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
+                "scanned_date": "12/24 18:00"
               }
             ],
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14060,8 +14060,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-                "scanned_date": "12/22"
+                "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
+                "scanned_date": "12/24"
               }
             ],
             "missing_count": 1
@@ -14488,16 +14488,16 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-            "scanned_date": "12/22",
-            "missing_count": 2
+            "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
+            "scanned_date": "12/24 18:00",
+            "missing_count": 1
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
