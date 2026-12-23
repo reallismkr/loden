@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-24 01:10 (파타야)",
+  "updated_at": "2026-12-24 01:26 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -89,7 +89,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 7198
+          "yt_views": 7275
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -169,7 +169,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 18426
+          "yt_views": 18431
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -288,7 +288,7 @@
           "thumbnail_guide": "1순위 00:10 페루 2조 잠수함 (드라이브 썸네일 3종 동봉)",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 9981,
+          "yt_views": 10014,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -373,7 +373,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 44481
+          "yt_views": 44503
         },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
@@ -494,7 +494,7 @@
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 317519
+          "yt_views": 317738
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -590,7 +590,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 15085,
+          "yt_views": 15096,
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -672,7 +672,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
-          "yt_views": 36520,
+          "yt_views": 36530,
           "yt_title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초"
         },
         {
@@ -983,7 +983,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 9266,
+          "yt_views": 9269,
           "yt_title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ"
         },
         {
@@ -1489,7 +1489,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 7198
+          "views": 7275
         },
         {
           "video_id": "xbuPNUh_IsA",
@@ -1498,7 +1498,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9981
+          "views": 10014
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1518,7 +1518,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 18426
+          "views": 18431
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1527,7 +1527,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 44481
+          "views": 44503
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1536,7 +1536,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 317519
+          "views": 317738
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1545,7 +1545,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 15085
+          "views": 15096
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1554,7 +1554,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 36520
+          "views": 36530
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1572,7 +1572,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9266
+          "views": 9269
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1653,7 +1653,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 95869
+          "views": 95880
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1662,7 +1662,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23880
+          "views": 23865
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -1698,7 +1698,7 @@
           "published_at": "2026-12-01 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 85358
+          "views": 85359
         },
         {
           "video_id": "rstNOzWN4tA",
@@ -2109,7 +2109,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 25931
+          "yt_views": 25948
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2431,7 +2431,7 @@
           "yt_title": "철판 없이 일본 함대 박살 낸 이순신 거북선 미친 공학",
           "published_at": "2026-12-21 18:30",
           "yt_video_id": "7TlpHtabpcA",
-          "yt_views": 428
+          "yt_views": 441
         },
         {
           "episode_id": "20261213_17_이순신대교",
@@ -2525,7 +2525,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 98492,
+          "yt_views": 98598,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -2620,7 +2620,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 122566,
+          "yt_views": 122602,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2820,7 +2820,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 9918,
+          "yt_views": 9932,
           "yt_title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패"
         },
         {
@@ -2915,7 +2915,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 18:00",
           "yt_video_id": "FSc3a55U-M0",
-          "yt_views": 1294,
+          "yt_views": 1297,
           "yt_title": "썩은 호수로 프랑스 44년 세계 1위 깬 한국 발전소"
         },
         {
@@ -3110,7 +3110,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 18:00",
           "yt_video_id": "KmaEkQxkBdg",
-          "yt_views": 2225,
+          "yt_views": 2227,
           "yt_title": "논밭에 여의도 5배 세계최고 기지를 세운 한국"
         },
         {
@@ -3205,7 +3205,7 @@
           "publish_status": "published",
           "published_at": "2026-12-14 18:00",
           "yt_video_id": "tTsnZShIugs",
-          "yt_views": 1529,
+          "yt_views": 1533,
           "yt_title": "왜 한국은 1박 1억 두바이 호텔에 1300톤 다리를 띄웠을까"
         },
         {
@@ -3330,7 +3330,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 25931
+          "views": 25948
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3339,7 +3339,7 @@
           "published_at": "2026-12-21 18:30",
           "is_short": true,
           "track": "shorts",
-          "views": 428
+          "views": 441
         },
         {
           "video_id": "vj9YgJ7SLLU",
@@ -3357,7 +3357,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 98492
+          "views": 98598
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3375,7 +3375,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 122566
+          "views": 122602
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3384,7 +3384,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9918
+          "views": 9932
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -3393,7 +3393,7 @@
           "published_at": "2026-12-15 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1294
+          "views": 1297
         },
         {
           "video_id": "tTsnZShIugs",
@@ -3402,7 +3402,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1529
+          "views": 1533
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -3411,7 +3411,7 @@
           "published_at": "2026-12-13 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2225
+          "views": 2227
         },
         {
           "video_id": "u6uqCbYLwDQ",
@@ -3510,7 +3510,7 @@
           "published_at": "2026-11-23 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 42280
+          "views": 42282
         }
       ],
       "capcut_queue": []
@@ -3953,7 +3953,7 @@
           "schedule_note": "[2026-12-23(수)]",
           "published_at": "2026-12-23 19:00",
           "yt_video_id": "JnXXoegzILU",
-          "yt_views": 1283,
+          "yt_views": 1267,
           "yt_title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
           "yt_reported_at": "2026-12-21 13:17"
         },
@@ -4175,7 +4175,7 @@
           "yt_video_id": "Mqj2scwLEEg",
           "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
           "published_at": "2026-12-21 19:00",
-          "yt_views": 12
+          "yt_views": 19
         },
         {
           "schema_version": "1.0",
@@ -4295,7 +4295,7 @@
           "yt_title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "kqVMtD6af84",
-          "yt_views": 3021
+          "yt_views": 3013
         },
         {
           "schema_version": "1.0",
@@ -5235,7 +5235,7 @@
           "published_at": "2026-12-23 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1283
+          "views": 1267
         },
         {
           "video_id": "Ai0zv-8yk68",
@@ -5271,7 +5271,7 @@
           "published_at": "2026-12-21 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 12
+          "views": 19
         },
         {
           "video_id": "kqVMtD6af84",
@@ -5280,7 +5280,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3021
+          "views": 3013
         },
         {
           "video_id": "jgqtWUA8opQ",
@@ -9551,7 +9551,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF06(L)_SR71_미사일4000발회피_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-22 20:30",
           "yt_video_id": "vxrmck_kLvU",
-          "yt_views": 9390,
+          "yt_views": 9565,
           "yt_title": "무기 하나 없이 미사일 4,000발을 전부 따돌린 전투기의 황당한 회피 매뉴얼"
         },
         {
@@ -9643,7 +9643,7 @@
           "yt_title": "소련 훔쳐보려고 만든 미국 정찰기, 알고 보니 소련 금속으로 만들었더니...ㄷㄷ",
           "published_at": "2026-12-21 20:30",
           "yt_video_id": "Xjz4n3alX2E",
-          "yt_views": 6838
+          "yt_views": 6844
         },
         {
           "episode_id": "SF04(L)_SR71_기름새는이유_261216",
@@ -10000,7 +10000,7 @@
           "schedule_note": "[2026-12-17(목)]",
           "published_at": "2026-12-17 20:30",
           "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 3097,
+          "yt_views": 3099,
           "yt_title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts"
         },
         {
@@ -10080,7 +10080,7 @@
           "schedule_note": "[2026-12-16(수)]",
           "published_at": "2026-12-16 20:30",
           "yt_video_id": "J30p6M9NE3A",
-          "yt_views": 29,
+          "yt_views": 32,
           "yt_title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts"
         },
         {
@@ -10261,7 +10261,7 @@
           "schedule_note": "[2026-12-14(월)]",
           "published_at": "2026-12-14 20:30",
           "yt_video_id": "NR7L5T3L1B8",
-          "yt_views": 76,
+          "yt_views": 78,
           "yt_title": "생긴 건 장난감인데 방탄복을 뚫어버리는 50발 괴물 총 #FNP90 #기관단총"
         },
         {
@@ -10356,7 +10356,7 @@
           "published_at": "2026-12-22 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 9390
+          "views": 9565
         },
         {
           "video_id": "Xjz4n3alX2E",
@@ -10365,7 +10365,7 @@
           "published_at": "2026-12-21 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 6838
+          "views": 6844
         },
         {
           "video_id": "30GYWQMLPOw",
@@ -10401,7 +10401,7 @@
           "published_at": "2026-12-17 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3097
+          "views": 3099
         },
         {
           "video_id": "J30p6M9NE3A",
@@ -10410,7 +10410,7 @@
           "published_at": "2026-12-16 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 29
+          "views": 32
         },
         {
           "video_id": "vFEsc83j5r4",
@@ -10428,7 +10428,7 @@
           "published_at": "2026-12-14 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 76
+          "views": 78
         },
         {
           "video_id": "-MYIbwJ7DU4",
@@ -10437,7 +10437,7 @@
           "published_at": "2026-12-13 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 4208
+          "views": 4210
         },
         {
           "video_id": "TpqoOou34Mc",
@@ -10455,7 +10455,7 @@
           "published_at": "2026-12-11 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 87
+          "views": 89
         },
         {
           "video_id": "RxV8W4FGMUE",
@@ -10464,7 +10464,7 @@
           "published_at": "2026-12-09 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1563
+          "views": 1567
         },
         {
           "video_id": "xphxgILcOfk",
@@ -10482,7 +10482,7 @@
           "published_at": "2026-12-06 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2036
+          "views": 2037
         },
         {
           "video_id": "zJW9qvKWRkI",
@@ -10491,7 +10491,7 @@
           "published_at": "2026-12-04 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3183
+          "views": 3184
         },
         {
           "video_id": "n97gmHdJQ4Q",
@@ -10500,7 +10500,7 @@
           "published_at": "2026-12-01 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1903
+          "views": 1904
         },
         {
           "video_id": "yKMM5Tw09dc",
@@ -10509,7 +10509,7 @@
           "published_at": "2026-11-28 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17739
+          "views": 17741
         },
         {
           "video_id": "XX69iXo7W2M",
@@ -10545,7 +10545,7 @@
           "published_at": "2026-06-17 18:56",
           "is_short": true,
           "track": "shorts",
-          "views": 1923164
+          "views": 1923166
         },
         {
           "video_id": "mVd8NdSrrL4",
@@ -10563,7 +10563,7 @@
           "published_at": "2026-06-15 14:37",
           "is_short": true,
           "track": "shorts",
-          "views": 3025
+          "views": 3026
         }
       ],
       "capcut_queue": []
@@ -13904,9 +13904,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-24 03:10:57 KST",
+  "ct_synced_at": "2026-12-24 03:26:20 KST",
   "platform_missing": {
-    "updated_at": "2026-12-24 01:10",
+    "updated_at": "2026-12-24 01:26",
     "scanned_at": "2026-12-23T11:35:24.000Z",
     "total_missing": 10,
     "channels": [
