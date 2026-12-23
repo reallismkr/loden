@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23 15:49 (파타야)",
+  "updated_at": "2026-12-23 15:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -84,19 +84,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-23",
-            "date_label": "2026-12-23(수)",
-            "time_pattaya": "19:30",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "19:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "scheduled",
+          "yt_title": "독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유",
+          "yt_video_id": "V94wswYf0JE",
+          "yt_reported_at": "2026-12-23 17:58",
+          "published_at": "2026-12-23 21:30"
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -13912,7 +13904,7 @@
   ],
   "ct_synced_at": "2026-12-23 17:49:51 KST",
   "platform_missing": {
-    "updated_at": "2026-12-23 15:49",
+    "updated_at": "2026-12-23 15:58",
     "scanned_at": "2026-12-22T16:09:36.633Z",
     "total_missing": 7,
     "channels": [
