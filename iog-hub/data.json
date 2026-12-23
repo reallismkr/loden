@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-24 04:37 (파타야)",
+  "updated_at": "2026-12-24 04:38 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9250,10 +9250,10 @@
             "date": "2026-12-26",
             "date_label": "2026-12-26(토)",
             "time_pattaya": "10:30",
-            "rank": 4,
+            "rank": 3,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
             "recommended_at": "10:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -9347,10 +9347,10 @@
             "date": "2026-12-25",
             "date_label": "2026-12-25(금)",
             "time_pattaya": "18:30",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -9363,7 +9363,7 @@
           "episode_id": "SF07(L)_B2_2조8천억짜리원룸_261220",
           "episode_title": "SF07(L) — 2조 8천억 폭격기 안에 간이침대와 전자레인지가? 44시간 논스톱 비행의 비밀 (LF03 파생 쇼츠 1)",
           "updated_at": "2026-12-20",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "platforms": [
             {
               "id": "youtube",
@@ -9439,22 +9439,14 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1KkKzM5n8M2Wb-EM7jH4oX8Tkt5YBo4-P&export=download&confirm=t"
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-24",
-            "date_label": "2026-12-24(목)",
-            "time_pattaya": "18:30",
-            "rank": 2,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "18:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
           "schedule_note": "[2026-12-24(목)]",
           "pinned_date": "2026-12-24",
           "pinned_time_pattaya": "18:30",
-          "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF07(L)_B2_2조8천억짜리원룸_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅"
+          "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF07(L)_B2_2조8천억짜리원룸_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
+          "yt_title": "2조 8천억짜리 폭격기 안에 간이침대와 전자레인지가 들어있는 소름 돋는 이유",
+          "yt_video_id": "YsfnSMT7pIY",
+          "yt_reported_at": "2026-12-24 06:38",
+          "published_at": "2026-12-24 20:30"
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -13898,7 +13890,7 @@
   ],
   "ct_synced_at": "2026-12-24 06:34:59 KST",
   "platform_missing": {
-    "updated_at": "2026-12-24 04:37",
+    "updated_at": "2026-12-24 04:38",
     "scanned_at": "2026-12-23T21:37:07.000Z",
     "total_missing": 8,
     "channels": [
