@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23 10:20 KST",
+  "updated_at": "2026-12-23 10:21 KST",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7192,7 +7192,16 @@
             }
           ],
           "episode_title": "EP170 레트로 미니PC 20W 블루투스 스피커 (159번)",
-          "updated_at": "2026-12-23"
+          "updated_at": "2026-12-23",
+          "videos": [
+            {
+              "name": "EP170_G_레트로미니PC스피커_261223_web.mp4",
+              "directUrl": "./media/05_loden_EP170_G_레트로미니PC스피커_261223_628a8dfa.mp4",
+              "filename": "EP170_G_레트로미니PC스피커_261223_web.mp4",
+              "sizeMB": 17.27,
+              "sha256_8": "628a8dfa"
+            }
+          ]
         },
         {
           "episode_id": "EP169_G_차량컵홀더회전테이블_261223",
@@ -8655,7 +8664,6 @@
           "videos": [
             {
               "name": "EP156_G_초강력무선차량청소기_261219.mp4",
-              "directUrl": "./media/05_loden_EP156_G_초강력무선차량청소기_261219_0124f226.mp4",
               "filename": "EP156_G_초강력무선차량청소기_261219.mp4",
               "sizeMB": 24.94,
               "sha256_8": "0124f226"
