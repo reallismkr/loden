@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23 08:54 (파타야)",
+  "updated_at": "2026-12-23 08:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7233,7 +7233,7 @@
               "sha256_8": "f02ac4e3"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP166_G_치어플레이포켓리모컨_261222",
@@ -13968,7 +13968,7 @@
   ],
   "ct_synced_at": "2026-12-23 10:54:20 KST",
   "platform_missing": {
-    "updated_at": "2026-12-23 08:54",
+    "updated_at": "2026-12-23 08:58",
     "scanned_at": "2026-12-22T16:09:36.633Z",
     "total_missing": 1,
     "channels": [
