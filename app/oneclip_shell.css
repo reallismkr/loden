@@ -1,5 +1,5 @@
 /* =========================================================================
-   OneClip Studio — Shared Google AI Design System & Navigation Shell v4.5.1
+   OneClip Studio — Shared Google AI Design System & Navigation Shell v4.5.3
    Shared across /app/{index,login,guide,privacy,terms,welcome}.html
    ========================================================================= */
 
@@ -259,6 +259,12 @@ html[data-theme="aurora"] body {
 }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; }
+[id] { scroll-margin-top: 76px; }
+:is(a, button, summary, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
 .container { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
 
 /* === Ambient Top Aurora Glow (Google AI Style) === */
@@ -295,10 +301,13 @@ nav.site-nav {
   box-shadow: 0 4px 12px var(--accent-glow);
 }
 .nav-links {
-  display: flex; align-items: center; gap: 26px;
+  display: flex; align-items: center; gap: 18px;
   font-size: 13.5px; font-weight: 600; color: var(--muted);
 }
-.nav-links a { transition: color 0.16s ease; white-space: nowrap; }
+.nav-links a {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 8px 6px; border-radius: 8px;
+  transition: color 0.16s ease; white-space: nowrap;
+}
 .nav-links a:hover, .nav-links a.active { color: var(--text); }
 .nav-links a.active { font-weight: 800; }
 .nav-right {
@@ -368,9 +377,11 @@ nav.site-nav {
 }
 .btn:hover { transform: translateY(-1px); }
 .btn-primary {
-  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #4f46e5 100%);
-  color: #fff; box-shadow: 0 10px 28px var(--accent-glow);
+  background: var(--accent);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 24px var(--accent-glow);
 }
+.btn-primary:hover { filter: brightness(1.06); }
 .btn-glass {
   background: var(--surface); border-color: var(--border); color: var(--text);
   backdrop-filter: blur(16px);
@@ -496,4 +507,13 @@ nav.site-nav {
   .brand span { font-size: 14px; }
   .nav-cta { padding: 0 10px; font-size: 11.8px; }
   .promo-top-inner { padding: 8px 12px; font-size: 11.8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

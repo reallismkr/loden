@@ -2298,5 +2298,15 @@ window.ONECLIP_LOCALES["es"] = {
   "스마트 Auto-HD 2× 무손실 누끼": "Recorte Smart Auto-HD 2× sin pérdida",
   "웹 영상은 물론 내 PC 파일도 드래그해 Fast(1×)·HQ(2×) 모드로 1080p 원본 화질 그대로 복원합니다. 저화질 이미지는 자동 2배 초고화질 업스케일 후 배경을 따는 스마트 Auto-HD 2× 무손실 누끼가 Free 3장·PRO 공통 기본 ON으로 작동합니다.": "Arrastra videos web o locales para restaurar la calidad original 1080p en modo Fast (1×) o HQ (2×). Smart Auto-HD 2× mejora automáticamente imágenes de baja resolución al doble antes de quitar el fondo sin pérdida, activo por defecto en Free (3 fotos) y PRO.",
   "이번 달 0 / 10명": "0 / 10 este mes",
-  "저화질 이미지를 자동 2배 초고화질 업스케일 후 무손실로 배경을 제거해요 (Free 3장·PRO 공통 기본 ON).": "Escala automáticamente imágenes de baja resolución 2× a HD antes de quitar el fondo sin pérdida (activo por defecto en Free 3 fotos y PRO)."
+  "저화질 이미지를 자동 2배 초고화질 업스케일 후 무손실로 배경을 제거해요 (Free 3장·PRO 공통 기본 ON).": "Escala automáticamente imágenes de baja resolución 2× a HD antes de quitar el fondo sin pérdida (activo por defecto en Free 3 fotos y PRO).",
+  "Chrome에서 무료로 시작하기 →": "Empezar gratis en Chrome →",
+  "추천": "Recomendado",
+  "11개 전체 기능 · 단축키 자세히 보기 →": "Ver las 11 funciones y atajos →",
+  "크리에이터 추천": "Recomendado para Creadores",
+  "PC 풀버전 받기 (.zip)": "Descargar PC Full (.zip)",
+  "3초 간편 설치": "Instalación en 3 seg",
+  "Chrome 웹 스토어 설치 ↗": "Instalar en Web Store ↗",
+  "데스크톱 헬퍼 받기 (.zip)": "Descargar Helper (.zip)",
+  "문의 · 버그 제보": "Contacto · Reportar error",
+  "전체 사용기능법 보기 →": "Ver guía completa →"
 };

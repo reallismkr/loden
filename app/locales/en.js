@@ -2298,5 +2298,15 @@ window.ONECLIP_LOCALES["en"] = {
   "스마트 Auto-HD 2× 무손실 누끼": "Smart Auto-HD 2× Lossless Cutout",
   "웹 영상은 물론 내 PC 파일도 드래그해 Fast(1×)·HQ(2×) 모드로 1080p 원본 화질 그대로 복원합니다. 저화질 이미지는 자동 2배 초고화질 업스케일 후 배경을 따는 스마트 Auto-HD 2× 무손실 누끼가 Free 3장·PRO 공통 기본 ON으로 작동합니다.": "Drop web or local videos to restore original 1080p clarity in Fast (1×) or HQ (2×) mode. Smart Auto-HD 2× automatically upscales low-res images 2× before lossless background removal—ON by default for both Free (3 images) and PRO.",
   "이번 달 0 / 10명": "0 / 10 this month",
-  "저화질 이미지를 자동 2배 초고화질 업스케일 후 무손실로 배경을 제거해요 (Free 3장·PRO 공통 기본 ON).": "Automatically upscales low-res images 2× to HD before lossless background removal (ON by default for Free 3 images & PRO)."
+  "저화질 이미지를 자동 2배 초고화질 업스케일 후 무손실로 배경을 제거해요 (Free 3장·PRO 공통 기본 ON).": "Automatically upscales low-res images 2× to HD before lossless background removal (ON by default for Free 3 images & PRO).",
+  "Chrome에서 무료로 시작하기 →": "Start Free in Chrome →",
+  "추천": "Recommended",
+  "11개 전체 기능 · 단축키 자세히 보기 →": "Explore all 11 features & shortcuts →",
+  "크리에이터 추천": "Creator Pick",
+  "PC 풀버전 받기 (.zip)": "Download PC Full (.zip)",
+  "3초 간편 설치": "3-Sec Quick Setup",
+  "Chrome 웹 스토어 설치 ↗": "Install from Web Store ↗",
+  "데스크톱 헬퍼 받기 (.zip)": "Get Desktop Helper (.zip)",
+  "문의 · 버그 제보": "Contact · Report Bug",
+  "전체 사용기능법 보기 →": "View Full User Guide →"
 };
