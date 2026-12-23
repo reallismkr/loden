@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-24 04:36 (파타야)",
+  "updated_at": "2026-12-24 04:37 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13898,9 +13898,9 @@
   ],
   "ct_synced_at": "2026-12-24 06:34:59 KST",
   "platform_missing": {
-    "updated_at": "2026-12-24 04:36",
-    "scanned_at": "2026-12-23T21:36:40.000Z",
-    "total_missing": 9,
+    "updated_at": "2026-12-24 04:37",
+    "scanned_at": "2026-12-23T21:37:07.000Z",
+    "total_missing": 8,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14580,15 +14580,15 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 ...",
-                "scanned_date": "12/22"
+                "scanned_title": "2조 8천억짜리 B-2 폭격기 조종석 뒤에 숨겨진 간이침대와 전자레인지 ㄷㄷ #B2스텔스 #스텔스폭격기 #전투기 #밀리터리 #비스트모드",
+                "scanned_date": "12/24 18:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14821,8 +14821,8 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 ...",
-                "scanned_date": "12/22"
+                "scanned_title": "2조 8천억짜리 B-2 폭격기 조종석 뒤에 숨겨진 간이침대와 전자레인지 ㄷㄷ #B2스텔스 #스텔스폭격기 #전투기 #밀리터리 #비스트모드",
+                "scanned_date": "12/24"
               }
             ],
             "missing_count": 1
@@ -15002,10 +15002,10 @@
             "scanned_ok": true,
             "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 ...",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 2
+        "missing_count": 1
       },
       {
         "hub_ch_id": "02_kimdaehan",
