@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>NO.03 클로드 대회 1등 XML 4단계 마스터 프롬프트 — IOG AI 프롬프트 허브</title>
-<meta name="description" content="클로드는 XML 태그로 맥락·규칙·사고·루브릭을 분리해 주면 환각과 누락이 절반 이하로 줄어듭니다. 2단계 레드팀 부스터까지 세트로 쓰세요." />
+<title>NO.03 2027년 새해 계획, 챗GPT 질문 3개로 잠금화면 5×5 빙고판 완성하기 — IOG AI 프롬프트 허브</title>
+<meta name="description" content="작심삼일 목표 대신 챗GPT 대화 기록으로 내 약점 패턴부터 뽑고, 번아웃 없는 25개 목표와 아이폰 9:16 잠금화면 5×5 빙고판 이미지까지 3단계로 한 번에 완성하세요." />
 <meta name="theme-color" content="#f3f7fd" />
 <link rel="canonical" href="https://tolog.kr/ai/03" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="NO.03 클로드 대회 1등 XML 4단계 마스터 프롬프트 — IOG AI 프롬프트" />
-<meta property="og:description" content="클로드는 XML 태그로 맥락·규칙·사고·루브릭을 분리해 주면 환각과 누락이 절반 이하로 줄어듭니다. 2단계 레드팀 부스터까지 세트로 쓰세요." />
+<meta property="og:title" content="NO.03 2027년 새해 계획, 챗GPT 질문 3개로 잠금화면 5×5 빙고판 완성하기 — IOG AI 프롬프트" />
+<meta property="og:description" content="작심삼일 목표 대신 챗GPT 대화 기록으로 내 약점 패턴부터 뽑고, 번아웃 없는 25개 목표와 아이폰 9:16 잠금화면 5×5 빙고판 이미지까지 3단계로 한 번에 완성하세요." />
 <meta property="og:url" content="https://tolog.kr/ai/03" />
-<meta property="og:image" content="https://tolog.kr/ai/og_01.jpg" />
+<meta property="og:image" content="https://tolog.kr/ai/og_03.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://tolog.kr/ai/og_01.jpg" />
+<meta name="twitter:image" content="https://tolog.kr/ai/og_03.jpg" />
 <link rel="icon" type="image/svg+xml" href="/app/logo.svg" />
 <link rel="apple-touch-icon" sizes="180x180" href="/ai/icon-180.png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -896,6 +896,58 @@
   .sub-nav-btn:hover { background: var(--glass-bg-hover); border-color: var(--accent-border); color: var(--text-primary); }
   .sub-nav-btn.copied { border-color: var(--step-done-border); color: var(--sub-copied-color); }
 
+  /* Bonus Practical Tips Glass Box */
+  .bonus-tips-box {
+    margin-top: 14px;
+    padding: 14px 15px;
+    border-radius: 18px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(22px) saturate(185%);
+    -webkit-backdrop-filter: blur(22px) saturate(185%);
+    border: 1px solid var(--accent-border);
+    box-shadow: var(--glass-shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .bonus-tips-box[hidden] { display: none; }
+  .bonus-tips-head {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--accent-text);
+    letter-spacing: -0.02em;
+  }
+  .bonus-tips-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .bonus-tip-item {
+    padding: 10px 12px;
+    border-radius: 13px;
+    background: var(--guide-bg);
+    border: 1px solid var(--guide-border);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .bonus-tip-title {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+  }
+  .bonus-tip-body {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.58;
+    color: var(--text-secondary);
+    word-break: keep-all;
+  }
+
   /* Footer */
   .hub-footer {
     margin-top: 20px; padding-top: 14px;
@@ -1017,6 +1069,7 @@
       <button class="cat-tab" type="button" data-cat="프롬프트" role="tab" aria-selected="false">프롬프트</button>
       <button class="cat-tab" type="button" data-cat="블로그·글쓰기" role="tab" aria-selected="false">블로그·글쓰기</button>
       <button class="cat-tab" type="button" data-cat="AI 도구" role="tab" aria-selected="false">AI 도구</button>
+      <button class="cat-tab" type="button" data-cat="새해 계획" role="tab" aria-selected="false">새해 계획</button>
       <button class="cat-tab" type="button" data-cat="자동화" role="tab" aria-selected="false">자동화</button>
     </div>
 
@@ -1091,6 +1144,12 @@
         <button id="prevItemBtn" class="sub-nav-btn" type="button">‹ 이전</button>
         <button id="nextItemBtn" class="sub-nav-btn" type="button">다음 ›</button>
       </div>
+    </div>
+
+    <!-- Bonus Practical Tips Box (rendered when item.bonusTips exists) -->
+    <div id="bonusTipsBox" class="bonus-tips-box" hidden>
+      <div class="bonus-tips-head">💡 보너스 실전 팁</div>
+      <div id="bonusTipsList" class="bonus-tips-list"></div>
     </div>
 
     <!-- PWA Add-to-Home-Screen Glass Button (Detail) -->
@@ -1372,6 +1431,25 @@
     const allBtn = document.getElementById("copyAllBtn");
     allBtn.classList.remove("copied");
     allBtn.textContent = "전체 한 번에 복사";
+
+    const bonusBox = document.getElementById("bonusTipsBox");
+    const bonusList = document.getElementById("bonusTipsList");
+    if (bonusBox && bonusList) {
+      if (Array.isArray(item.bonusTips) && item.bonusTips.length) {
+        bonusList.innerHTML = item.bonusTips.map(function (bt) {
+          return (
+            '<div class="bonus-tip-item">' +
+              '<div class="bonus-tip-title">' + escapeHTML(bt.title || "") + "</div>" +
+              '<div class="bonus-tip-body">' + escapeHTML(bt.body || "") + "</div>" +
+            "</div>"
+          );
+        }).join("");
+        bonusBox.hidden = false;
+      } else {
+        bonusList.innerHTML = "";
+        bonusBox.hidden = true;
+      }
+    }
 
     renderCurrentStep();
 
