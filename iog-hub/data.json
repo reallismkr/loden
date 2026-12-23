@@ -13907,7 +13907,7 @@
   "ct_synced_at": "2026-12-23 20:23:45 KST",
   "platform_missing": {
     "updated_at": "2026-12-23 18:35",
-    "scanned_at": "2026-12-23T11:35:07.000Z",
+    "scanned_at": "2026-12-23T11:35:12.000Z",
     "total_missing": 9,
     "channels": [
       {
@@ -13999,15 +13999,15 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-                "status": "scheduled",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
-                "scanned_date": "12/24 18:00"
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
+                "scanned_date": "12/23"
               }
             ],
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "yt": {
@@ -14057,14 +14057,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "missing",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
-                "scanned_date": "12/24"
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍",
+                "scanned_date": "12/23 19:30"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14488,12 +14488,12 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-            "status": "scheduled",
+            "profile_url": "https://www.tiktok.com/@reallismkr",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
-            "scanned_date": "12/24 18:00",
+            "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
+            "scanned_date": "12/23",
             "missing_count": 1
           }
         ],
