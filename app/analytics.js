@@ -5,7 +5,45 @@
   // 1) Cloudflare Web Analytics: paste your site token below OR enable Auto-Inject in Cloudflare Dashboard.
   const CF_WEB_ANALYTICS_TOKEN = "";
   const UTM_STORAGE_KEY = "oneclip_utm";
+  const PROMO_STORAGE_KEY = "oneclip_promo_code";
   const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  const PROMO_LABELS = {
+    ins: "🎁 인스타·쓰레드 구독자 전용 혜택 적용됨",
+    talktou: "🎁 TalktoU 패밀리 전용 혜택 적용됨",
+    tb: "🎁 투데이브리프 구독자 전용 혜택 적용됨",
+  };
+
+  function normalizePromo(raw) {
+    const code = String(raw || "").trim().toLowerCase();
+    return Object.prototype.hasOwnProperty.call(PROMO_LABELS, code) ? code : "";
+  }
+
+  function capturePromo() {
+    try {
+      const params = new URLSearchParams(window.location.search || "");
+      const code = normalizePromo(params.get("promo"));
+      if (code) {
+        localStorage.setItem(PROMO_STORAGE_KEY, code);
+      }
+      return code || normalizePromo(localStorage.getItem(PROMO_STORAGE_KEY));
+    } catch {
+      return "";
+    }
+  }
+
+  function getPromo() {
+    try {
+      return normalizePromo(localStorage.getItem(PROMO_STORAGE_KEY));
+    } catch {
+      return "";
+    }
+  }
+
+  function clearPromo() {
+    try {
+      localStorage.removeItem(PROMO_STORAGE_KEY);
+    } catch {}
+  }
 
   function captureUtm() {
     try {
@@ -18,6 +56,11 @@
           found[k] = v.slice(0, 80);
           hasAny = true;
         }
+      }
+      const promo = normalizePromo(params.get("promo"));
+      if (promo) {
+        found.promo = promo;
+        hasAny = true;
       }
       if (hasAny) {
         found.landing = window.location.pathname;
@@ -52,6 +95,7 @@
         event: String(eventName || ""),
         path: window.location.pathname,
         utm: getUtm(),
+        promo: getPromo() || null,
         meta: meta && typeof meta === "object" ? meta : undefined,
         ts: Date.now(),
       };
@@ -62,11 +106,18 @@
     } catch {}
   }
 
+  const detectedPromo = capturePromo();
   captureUtm();
+  if (detectedPromo) {
+    track("promo_visit", { promo: detectedPromo });
+  }
   loadCloudflareBeacon();
 
   window.oneclipAnalytics = {
     getUtm,
+    getPromo,
+    clearPromo,
+    PROMO_LABELS,
     track,
   };
 })();

@@ -11,7 +11,7 @@
   <meta property="og:description" content="비밀번호 없이 Google 1클릭 또는 이메일 코드로 바로 시작하는 단 190KB 올인원 스튜디오" />
   <meta property="og:image" content="https://tolog.kr/app/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./oneclip_shell.css?v=4.5.1" />
+  <link rel="stylesheet" href="./oneclip_shell.css?v=4.5.2" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
   <script src="https://cdn.portone.io/v2/browser-sdk.js"></script>
   <style>
@@ -971,7 +971,7 @@
     }
   </style>
   <script src="./i18n.js?v=4.5.5"></script>
-  <script defer src="./analytics.js?v=4.5.5"></script>
+  <script defer src="./analytics.js?v=4.5.6"></script>
 </head>
 <body>
   <nav class="site-nav" aria-label="주 메뉴">
@@ -1016,6 +1016,15 @@
         <button type="button" class="t-dot" data-set-theme="pink" title="핑크"></button>
         <button type="button" class="t-dot" data-set-theme="aurora" title="오로라"></button>
       </div>
+    </div>
+  </div>
+
+  <!-- Subscriber Promo Top Banner (?promo=ins|talktou|tb) -->
+  <div id="promoTopBanner" class="promo-top-banner" role="region" aria-label="구독자 전용 혜택 안내" data-i18n-skip="1">
+    <div class="promo-top-inner">
+      <span id="promoTopLabel" class="promo-top-label"></span>
+      <span class="promo-top-sep" aria-hidden="true">—</span>
+      <span class="promo-top-desc">1초 로그인 시 <strong>Lite 7일 무료 + AI 60초</strong> 즉시 지급</span>
     </div>
   </div>
 
@@ -1533,6 +1542,12 @@
       const TRUSTED_ORIGIN = "https://tolog.kr";
       const REF_STORE_KEY = "oneclip_pending_ref";
       const GIFT_STORE_KEY = "oneclip_pending_gift";
+      const PROMO_STORE_KEY = "oneclip_promo_code";
+      const PROMO_LABELS = {
+        ins: "🎁 인스타·쓰레드 구독자 전용 혜택 적용됨",
+        talktou: "🎁 TalktoU 패밀리 전용 혜택 적용됨",
+        tb: "🎁 투데이브리프 구독자 전용 혜택 적용됨",
+      };
 
       // PortOne V2 Channel Readiness (Domestic KG Inicis + Global PayPal SPB)
       const PORTONE_CONFIG = {
@@ -1548,17 +1563,53 @@
       let didHandlePaymentRedirect = false;
       let growthProcessing = false;
 
-      // Capture ?ref=CODE and ?gift=CODE into sessionStorage immediately on page entry
+      // Capture ?ref=CODE, ?gift=CODE (sessionStorage) and ?promo=CODE (localStorage) immediately on page entry
       function sanitizeGrowthCode(raw) {
         return String(raw || "").trim().toUpperCase().replace(/[^A-Z0-9_-]/g, "").slice(0, 32);
+      }
+      function sanitizePromoCode(raw) {
+        const c = String(raw || "").trim().toLowerCase();
+        return Object.prototype.hasOwnProperty.call(PROMO_LABELS, c) ? c : "";
+      }
+      function getStoredPromoCode() {
+        try { return sanitizePromoCode(localStorage.getItem(PROMO_STORE_KEY)); } catch (_) { return ""; }
+      }
+      function clearStoredPromoCode() {
+        try { localStorage.removeItem(PROMO_STORE_KEY); } catch (_) {}
+      }
+      function renderPromoTopBanner() {
+        const banner = document.getElementById("promoTopBanner");
+        const labelEl = document.getElementById("promoTopLabel");
+        if (!banner || !labelEl) return;
+        const code = getStoredPromoCode();
+        if (code && PROMO_LABELS[code]) {
+          labelEl.textContent = PROMO_LABELS[code];
+          banner.classList.add("show");
+        } else {
+          banner.classList.remove("show");
+          labelEl.textContent = "";
+        }
+      }
+      let promoToastTimer = null;
+      function showPromoToast(text, kind) {
+        const el = document.getElementById("promoToast");
+        if (!el || !text) return;
+        el.textContent = text;
+        el.className = "promo-toast show " + (kind === "info" ? "info" : "ok");
+        if (promoToastTimer) clearTimeout(promoToastTimer);
+        promoToastTimer = setTimeout(() => {
+          el.classList.remove("show");
+        }, 6200);
       }
       function captureGrowthQueryParams() {
         try {
           const sp = new URLSearchParams(window.location.search);
           const qRef = sanitizeGrowthCode(sp.get("ref"));
           const qGift = sanitizeGrowthCode(sp.get("gift"));
+          const qPromo = sanitizePromoCode(sp.get("promo"));
           if (qRef) sessionStorage.setItem(REF_STORE_KEY, qRef);
           if (qGift) sessionStorage.setItem(GIFT_STORE_KEY, qGift);
+          if (qPromo) localStorage.setItem(PROMO_STORE_KEY, qPromo);
         } catch (_) {}
       }
       function renderPendingGrowthBanner() {
@@ -1581,6 +1632,7 @@
         }
       }
       captureGrowthQueryParams();
+      renderPromoTopBanner();
       renderPendingGrowthBanner();
 
       function showGrowthBanner(text, kind) {
@@ -1719,11 +1771,12 @@
         if (growthProcessing || !sb || !session?.user?.id || !session?.access_token) return false;
         let pRef = "";
         let pGift = "";
+        const pPromo = getStoredPromoCode();
         try {
           pRef = sanitizeGrowthCode(sessionStorage.getItem(REF_STORE_KEY));
           pGift = sanitizeGrowthCode(sessionStorage.getItem(GIFT_STORE_KEY));
         } catch (_) {}
-        if (!pRef && !pGift) return false;
+        if (!pRef && !pGift && !pPromo) return false;
 
         growthProcessing = true;
         const notices = [];
@@ -1731,6 +1784,33 @@
         let changed = false;
 
         try {
+          if (pPromo) {
+            const { data, error } = await sb.rpc("redeem_promo_link", { p_code: pPromo });
+            if (!error && data?.ok) {
+              clearStoredPromoCode();
+              renderPromoTopBanner();
+              changed = true;
+              const pLabel = PROMO_LABELS[pPromo] || "🎁 구독자 전용 혜택 적용됨";
+              const expStr = data?.lite_expires_at ? formatExpiryDate(Date.parse(data.lite_expires_at)) : "";
+              const promoMsg = data?.bonus_only
+                ? ("🎉 " + pLabel + " — 기존 이용권은 그대로 유지되며 AI 보너스 +30초가 즉시 지급되었습니다!")
+                : ("🎉 " + pLabel + " — Creator Lite 7일 무료" + (expStr ? (" (~" + expStr + ")") : "") + " + AI 보너스 +30초(총 60초)가 즉시 지급되었습니다!");
+              notices.push(promoMsg);
+              showPromoToast(promoMsg, "ok");
+              try { window.oneclipAnalytics?.track("promo_redeemed", { promo: pPromo, bonus_only: Boolean(data?.bonus_only) }); } catch (_) {}
+            } else if (!error && data?.error === "already_redeemed") {
+              clearStoredPromoCode();
+              renderPromoTopBanner();
+              const infoMsg = "ℹ️ 이미 구독자 전용 프로모션 혜택을 수령한 계정입니다. (계정당 평생 1회 한정)";
+              notices.push(infoMsg);
+              kind = "info";
+              showPromoToast(infoMsg, "info");
+            } else if (!error && data?.error === "invalid_promo_code") {
+              clearStoredPromoCode();
+              renderPromoTopBanner();
+            }
+          }
+
           if (pRef) {
             try { sessionStorage.removeItem(REF_STORE_KEY); } catch (_) {}
             const { data, error } = await sb.rpc("apply_referral_code", { p_ref_code: pRef });
@@ -1782,12 +1862,13 @@
             }
           }
 
-          // Clean ?ref / ?gift from URL bar after handling
+          // Clean ?ref / ?gift / ?promo from URL bar after handling
           try {
             const u = new URL(window.location.href);
-            if (u.searchParams.has("ref") || u.searchParams.has("gift")) {
+            if (u.searchParams.has("ref") || u.searchParams.has("gift") || u.searchParams.has("promo")) {
               u.searchParams.delete("ref");
               u.searchParams.delete("gift");
+              u.searchParams.delete("promo");
               window.history.replaceState({}, "", u.pathname + (u.search || "") + (u.hash || ""));
             }
           } catch (_) {}
@@ -2457,6 +2538,7 @@
       }
     })();
   </script>
+  <div id="promoToast" class="promo-toast" role="status" aria-live="polite" data-i18n-skip="1"></div>
   <script src="./legal_footer.js?v=4.4.7" defer></script>
   <script src="./install_guide_modal.js?v=4.4.10" defer></script>
 </body>
