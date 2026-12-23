@@ -13907,8 +13907,8 @@
   "ct_synced_at": "2026-12-23 18:51:23 KST",
   "platform_missing": {
     "updated_at": "2026-12-23 16:52",
-    "scanned_at": "2026-12-23T09:52:11.000Z",
-    "total_missing": 10,
+    "scanned_at": "2026-12-23T09:52:24.000Z",
+    "total_missing": 9,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13987,12 +13987,12 @@
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-                "scanned_date": "12/22"
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러",
+                "scanned_date": "12/23 16:52"
               },
               {
                 "id": "tiktok",
@@ -14007,7 +14007,7 @@
                 "scanned_date": "12/22"
               }
             ],
-            "missing_count": 3
+            "missing_count": 2
           },
           {
             "yt": {
@@ -14465,13 +14465,13 @@
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "missing",
+            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-            "scanned_date": "12/22",
-            "missing_count": 1
+            "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러",
+            "scanned_date": "12/23 16:52",
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14487,7 +14487,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
