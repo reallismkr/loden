@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23 16:20 (파타야)",
+  "updated_at": "2026-12-23 16:32 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7173,7 +7173,8 @@
               "sha256_8": "628a8dfa"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-23 21:30"
         },
         {
           "episode_id": "EP169_G_차량컵홀더회전테이블_261223",
@@ -13905,7 +13906,7 @@
   ],
   "ct_synced_at": "2026-12-23 18:20:36 KST",
   "platform_missing": {
-    "updated_at": "2026-12-23 16:20",
+    "updated_at": "2026-12-23 16:32",
     "scanned_at": "2026-12-22T16:09:36.633Z",
     "total_missing": 10,
     "channels": [
