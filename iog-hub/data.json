@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23 10:26 (파타야)",
+  "updated_at": "2026-12-23 10:30 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7318,7 +7318,7 @@
               "sha256_8": "d99a329e"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP168_G_페이커애착템4선_261223",
@@ -13934,7 +13934,7 @@
   ],
   "ct_synced_at": "2026-12-23 12:26:40 KST",
   "platform_missing": {
-    "updated_at": "2026-12-23 10:26",
+    "updated_at": "2026-12-23 10:30",
     "scanned_at": "2026-12-22T16:09:36.633Z",
     "total_missing": 7,
     "channels": [
