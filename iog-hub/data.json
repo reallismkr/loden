@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-23 15:58 (파타야)",
+  "updated_at": "2026-12-23 16:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -88,7 +88,8 @@
           "yt_title": "독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유",
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
-          "published_at": "2026-12-23 21:30"
+          "published_at": "2026-12-23 20:00",
+          "yt_views": 0
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -168,7 +169,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 17812
+          "yt_views": 17845
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -287,7 +288,7 @@
           "thumbnail_guide": "1순위 00:10 페루 2조 잠수함 (드라이브 썸네일 3종 동봉)",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 4815,
+          "yt_views": 5092,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -372,7 +373,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 41650
+          "yt_views": 41750
         },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
@@ -493,7 +494,7 @@
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 278799
+          "yt_views": 279850
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -589,7 +590,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 14740,
+          "yt_views": 14738,
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -671,7 +672,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
-          "yt_views": 35214,
+          "yt_views": 35259,
           "yt_title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초"
         },
         {
@@ -736,7 +737,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 26422,
+          "yt_views": 26430,
           "yt_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
         },
         {
@@ -1378,7 +1379,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 00:26",
           "yt_video_id": "cV7Qa-yUcL4",
-          "yt_views": 69187,
+          "yt_views": 69196,
           "yt_title": "美만 만든다던 괴물 전자전기, 한국이 직접 개발하자 전세계가 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1482,13 +1483,22 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "V94wswYf0JE",
+          "title": "독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유",
+          "status": "scheduled",
+          "published_at": "2026-12-23 20:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 0
+        },
+        {
           "video_id": "xbuPNUh_IsA",
           "title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
           "status": "published",
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4815
+          "views": 5092
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1508,7 +1518,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 17812
+          "views": 17845
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1517,7 +1527,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 41650
+          "views": 41750
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1526,7 +1536,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 278799
+          "views": 279850
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1535,7 +1545,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 14740
+          "views": 14738
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1544,7 +1554,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 35214
+          "views": 35259
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1589,7 +1599,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 26422
+          "views": 26430
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1607,7 +1617,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 69187
+          "views": 69196
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1652,7 +1662,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23840
+          "views": 23838
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -1670,7 +1680,7 @@
           "published_at": "2026-12-02 19:30",
           "is_short": true,
           "track": "shorts",
-          "views": 14452
+          "views": 14456
         },
         {
           "video_id": "YUld9UKFaLs",
@@ -1698,15 +1708,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 61225
-        },
-        {
-          "video_id": "UI5QjoLZbOQ",
-          "title": "中 \"전차 회사라며!\" 현대로템 마하6 비밀시설 공개에 전세계 경악한 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-11-28 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 120690
         }
       ],
       "capcut_queue": []
@@ -2108,7 +2109,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 23259
+          "yt_views": 23354
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2227,7 +2228,7 @@
           "updated_at": "2026-12-21",
           "pinned_date": "2026-12-22",
           "pinned_time_pattaya": "16:00",
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "schedule_note": "[2026-12-22(화)]",
           "yt_title": "부르즈보다 낮은데 바닥은 1.8배 두꺼운 롯데타워 비밀",
           "yt_video_id": "r-OgxPUxsfg",
@@ -2329,7 +2330,7 @@
           "yt_title": "겉은 멀쩡한데 왜 통째로 넘어질까? 중국 두부공정 7가지 치명적 원리",
           "published_at": "2026-12-20 18:00",
           "yt_video_id": "vj9YgJ7SLLU",
-          "yt_views": 1051
+          "yt_views": 1154
         },
         {
           "episode_id": "20261213_16_콜라보5호_이순신_거북선",
@@ -2524,7 +2525,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 87034,
+          "yt_views": 87544,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -2619,7 +2620,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 118496,
+          "yt_views": 118593,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2819,7 +2820,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 9733,
+          "yt_views": 9740,
           "yt_title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패"
         },
         {
@@ -3305,13 +3306,22 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "r-OgxPUxsfg",
+          "title": "부르즈보다 낮은데 바닥은 1.8배 두꺼운 롯데타워 비밀",
+          "status": "published",
+          "published_at": "2026-12-23 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "qaTqTLLPzH8",
           "title": "콘크리트 기둥을 깨자 스티로폼이 쏟아진 충격 공학 원리",
           "status": "published",
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 736
+          "views": 764
         },
         {
           "video_id": "ptlBGv0D-HA",
@@ -3320,16 +3330,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 23259
-        },
-        {
-          "video_id": "r-OgxPUxsfg",
-          "title": "부르즈보다 낮은데 바닥은 1.8배 두꺼운 롯데타워 비밀",
-          "status": "scheduled",
-          "published_at": "2026-12-23 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
+          "views": 23354
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3347,7 +3348,7 @@
           "published_at": "2026-12-20 18:00",
           "is_short": false,
           "track": "longform",
-          "views": 1051
+          "views": 1154
         },
         {
           "video_id": "VwzgnppEoxE",
@@ -3356,7 +3357,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 87034
+          "views": 87544
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3374,7 +3375,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 118496
+          "views": 118593
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3383,7 +3384,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9733
+          "views": 9740
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -3464,7 +3465,7 @@
           "published_at": "2026-12-04 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3193
+          "views": 3196
         },
         {
           "video_id": "F7mIwCjXEPA",
@@ -3473,7 +3474,7 @@
           "published_at": "2026-11-28 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4126
+          "views": 4128
         },
         {
           "video_id": "2h9yBkYlPIk",
@@ -4061,7 +4062,7 @@
           "yt_video_id": "Ai0zv-8yk68",
           "yt_reported_at": "2026-12-22 06:46",
           "published_at": "2026-12-22 19:00",
-          "yt_views": 1519
+          "yt_views": 1545
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -4525,7 +4526,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "G9JPGhpTyx4",
-          "yt_views": 4503,
+          "yt_views": 4508,
           "yt_title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか"
         },
         {
@@ -4757,7 +4758,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 19:00",
           "yt_video_id": "vk6QNpErc0g",
-          "yt_views": 8085,
+          "yt_views": 8086,
           "yt_title": "水深63mの海底に壁を築いたのに、なぜ中央に300mの隙間を空けたのか"
         },
         {
@@ -5234,7 +5235,7 @@
           "published_at": "2026-12-22 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1519
+          "views": 1545
         },
         {
           "video_id": "z5Mwmb2k-Tg",
@@ -5297,7 +5298,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4503
+          "views": 4508
         },
         {
           "video_id": "YK9yYRLwBYE",
@@ -5342,7 +5343,7 @@
           "published_at": "2026-12-12 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8085
+          "views": 8086
         },
         {
           "video_id": "G0mcPvSV6oc",
@@ -9549,7 +9550,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF06(L)_SR71_미사일4000발회피_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-22 20:30",
           "yt_video_id": "vxrmck_kLvU",
-          "yt_views": 4695,
+          "yt_views": 4827,
           "yt_title": "무기 하나 없이 미사일 4,000발을 전부 따돌린 전투기의 황당한 회피 매뉴얼"
         },
         {
@@ -9998,7 +9999,7 @@
           "schedule_note": "[2026-12-17(목)]",
           "published_at": "2026-12-17 20:30",
           "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 3093,
+          "yt_views": 3094,
           "yt_title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts"
         },
         {
@@ -10345,7 +10346,7 @@
           "published_at": "2026-12-22 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 4695
+          "views": 4827
         },
         {
           "video_id": "6hdxmwAjn0M",
@@ -10399,7 +10400,7 @@
           "published_at": "2026-12-17 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3093
+          "views": 3094
         },
         {
           "video_id": "J30p6M9NE3A",
@@ -12963,7 +12964,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "yt_title": "상한 찌개 100도 팔팔 끓여도 안 죽는 최강 독소의 정체",
           "yt_video_id": "Yfe8P2olURM",
           "yt_reported_at": "2026-12-22 10:58",
@@ -13791,6 +13792,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "Yfe8P2olURM",
+          "title": "상한 찌개 100도 팔팔 끓여도 안 죽는 최강 독소의 정체",
+          "status": "published",
+          "published_at": "2026-12-23 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "efovhqZcXso",
           "title": "상한 음식 100도 팔팔 끓여도 먹으면 안 되는 충격 이유",
           "status": "published",
@@ -13813,15 +13823,6 @@
           "title": "어제 남긴 밥 상온에 뒀다 볶아 먹으면 큰일나는 진짜 이유",
           "status": "scheduled",
           "published_at": "2026-12-23 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
-        },
-        {
-          "video_id": "Yfe8P2olURM",
-          "title": "상한 찌개 100도 팔팔 끓여도 안 죽는 최강 독소의 정체",
-          "status": "scheduled",
-          "published_at": "2026-12-23 18:00",
           "is_short": true,
           "track": "shorts",
           "views": 0
@@ -13902,11 +13903,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-23 17:58:51 KST",
+  "ct_synced_at": "2026-12-23 18:05:14 KST",
   "platform_missing": {
-    "updated_at": "2026-12-23 15:58",
+    "updated_at": "2026-12-23 16:05",
     "scanned_at": "2026-12-22T16:09:36.633Z",
-    "total_missing": 7,
+    "total_missing": 10,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14441,7 +14442,9 @@
           }
         ],
         "scheduled_sf": [],
-        "scheduled_lf": [],
+        "scheduled_lf": [
+          "12/23"
+        ],
         "platforms": [
           {
             "id": "instagram",
@@ -14956,23 +14959,80 @@
         "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
         "has_lf": false,
         "youtube_sf": {
-          "id": "qaTqTLLPzH8",
-          "title": "콘크리트 기둥을 깨자 스티로폼이 쏟아진 충격 공학 원리",
-          "thumb": "https://i.ytimg.com/vi/qaTqTLLPzH8/maxresdefault.jpg",
+          "id": "r-OgxPUxsfg",
+          "title": "부르즈보다 낮은데 바닥은 1.8배 두꺼운 롯데타워 비밀",
+          "thumb": "https://i.ytimg.com/vi/r-OgxPUxsfg/maxresdefault.jpg",
           "date": "12/23",
           "date_ymd": "2026-12-23",
           "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=qaTqTLLPzH8",
+          "url": "https://www.youtube.com/watch?v=r-OgxPUxsfg",
           "is_scheduled": false,
           "is_long": false,
-          "duration_sec": 56,
-          "hub_episode_id": "",
-          "hub_episode_title": "",
-          "video_filename": "SF02(L)_두부공정_기둥속스티로폼_261221.mp4",
-          "local_mp4_matched": true
+          "duration_sec": 78,
+          "hub_episode_id": "EP18_김대한_롯데월드타워_기초매트",
+          "hub_episode_title": "[EP18] 부르즈보다 낮은데 바닥은 1.8배 두꺼운 롯데타워 비밀",
+          "video_filename": "EP18_김대한_롯데월드타워_기초매트.mp4",
+          "local_mp4_matched": false
         },
         "youtube_lf": null,
         "episodes": [
+          {
+            "yt": {
+              "id": "r-OgxPUxsfg",
+              "title": "부르즈보다 낮은데 바닥은 1.8배 두꺼운 롯데타워 비밀",
+              "thumb": "https://i.ytimg.com/vi/r-OgxPUxsfg/maxresdefault.jpg",
+              "date": "12/23",
+              "date_ymd": "2026-12-23",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=r-OgxPUxsfg",
+              "is_scheduled": false,
+              "is_long": false,
+              "duration_sec": 78,
+              "hub_episode_id": "EP18_김대한_롯데월드타워_기초매트",
+              "hub_episode_title": "[EP18] 부르즈보다 낮은데 바닥은 1.8배 두꺼운 롯데타워 비밀",
+              "video_filename": "EP18_김대한_롯데월드타워_기초매트.mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "2009년 상하이 13층 아파트 통째 전도 사건. 건물 자체는 거의 부서지지 않았는데 왜 아파트 한 동이 통째로 옆으로 넘어졌을까요? 북쪽 10m 흙더미가 연약한 점토 지반을 강하게 내리누르면서 지",
+                "scanned_date": "12/22"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "2009년 상하이 13층 아파트 통째 전도 사건. 건물 자체는 거의 부서지지 않았는데 왜 아파트 한 동이 통째로 옆으로 넘어졌을까요? 북쪽 10m 흙더미가 연약한 점토 지반을 강하게 내리누르면서 지",
+                "scanned_date": "12/22"
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
+                "scanned_date": "12/22"
+              }
+            ],
+            "missing_count": 3
+          },
           {
             "yt": {
               "id": "qaTqTLLPzH8",
@@ -15257,68 +15317,9 @@
               }
             ],
             "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "rJRglB2NsH8",
-              "title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국",
-              "thumb": "https://i.ytimg.com/vi/rJRglB2NsH8/maxresdefault.jpg",
-              "date": "12/17",
-              "date_ymd": "2026-12-17",
-              "days_ago": 6,
-              "url": "https://www.youtube.com/watch?v=rJRglB2NsH8",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 79,
-              "hub_episode_id": "20261211_14_브루나이_템부롱_대교",
-              "hub_episode_title": "14호 — 브루나이 템부롱 대교 (중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국)",
-              "video_filename": "EP14_김대한_브루나이_템부롱_대교.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중국 헐값 입찰을 꺾고 가장 비싼 가격을 써내고도 30km 바다 대교 핵심 구간을 따낸 한국 건설사 🇰🇷 1️⃣ 얕은 갯벌 대형 크레인 진입 불가 → 공장 사전제작 + 바다 위 공중 조립 역발상 2️⃣ 유럽 맞춤 제작 '쌍둥이 런칭 갠트리' → 길이 50m·870톤 상판 양쪽 두 개씩(1,700톤) 동시 인양·시공 속도 4배 3️⃣ 아파트 35층 높이 사장교 주탑 + 핵심 해상 구간 14.5km 완성 → 4시간 바닷길을 단 20분으로 단축 가장 비싼 가격을 부르고도 결국 한국한테 맡긴 걸 보면, 브루나이도 싸구려보다 제대로 된 실력을 알아본 셈이네요.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중국 헐값 입찰을 꺾고 가장 비싼 가격을 써내고도 30km 바다 대교 핵심 구간을 따낸 한국 건설사 🇰🇷 1️⃣ 얕은 갯벌 대형 크레인 진입 불가 → 공장 사전제작 + 바다 위 공중 조립 역발상 2️⃣ 유럽 맞춤 제작 '쌍둥이 런칭 갠트리' → 길이 50m·870톤 상판 양쪽 두 개씩(1,700톤) 동시 인양·시공 속도 4배 3️⃣ 아파트 35층 높이 사장교 주탑 + 핵심 해상 구간 14.5km 완성 → 4시간 바닷길을 단 20분으로 단축 가장 비싼 가격을 부르고도 결국 한국한테 맡긴 걸 보면, 브루나이도 싸구려보다 제대로 된 실력을 알아본 셈이네요.",
-                "scanned_date": "12/17"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7719462413371804936",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "중국 헐값 꺾고 최고가 써내고도 1,700톤 상판 두 개씩 찍어낸 한국 건설사 🇰🇷 #템부롱대교 #DL이앤씨 #한국건설사 #...",
-                "scanned_date": "12/17"
-              }
-            ],
-            "missing_count": 0
           }
         ],
-        "scheduled_sf": [
-          "12/23"
-        ],
+        "scheduled_sf": [],
         "scheduled_lf": [],
         "platforms": [
           {
@@ -15332,7 +15333,7 @@
             "scanned_ok": true,
             "scanned_title": "2009년 상하이 13층 아파트 통째 전도 사건. 건물 자체는 거의 부서지지 않았는데 왜 아파트 한 동이 통째로 옆으로 넘어졌을까요? 북쪽 10m 흙더미가 연약한 점토 지반을 강하게 내리누르면서 지",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "id": "facebook",
@@ -15345,7 +15346,7 @@
             "scanned_ok": true,
             "scanned_title": "2009년 상하이 13층 아파트 통째 전도 사건. 건물 자체는 거의 부서지지 않았는데 왜 아파트 한 동이 통째로 옆으로 넘어졌을까요? 북쪽 10m 흙더미가 연약한 점토 지반을 강하게 내리누르면서 지",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "id": "tiktok",
@@ -15358,10 +15359,10 @@
             "scanned_ok": true,
             "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
             "scanned_date": "12/22",
-            "missing_count": 1
+            "missing_count": 2
           }
         ],
-        "missing_count": 3
+        "missing_count": 6
       }
     ]
   }
