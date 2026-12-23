@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-24 04:35 (파타야)",
+  "updated_at": "2026-12-24 04:36 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13898,9 +13898,9 @@
   ],
   "ct_synced_at": "2026-12-24 06:34:59 KST",
   "platform_missing": {
-    "updated_at": "2026-12-24 04:35",
-    "scanned_at": "2026-12-23T21:34:29.000Z",
-    "total_missing": 10,
+    "updated_at": "2026-12-24 04:36",
+    "scanned_at": "2026-12-23T21:36:34.000Z",
+    "total_missing": 9,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14556,12 +14556,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
-                "scanned_date": "12/22"
+                "scanned_title": "지구상에서 제일 비싼 2조 8천억짜리 원룸의 정체. 2001년 아프간전 당시 미국 본토에서 이륙해 44시간 논스톱으로 왕복 폭격한 B-2 스피릿. 좁은 2인승 콕핏 바로 뒤쪽엔 접이식 간이침대와 미니 전자레인지, 간이 화학변기까지 숨겨져 있습니다. 꼬리날개도 없이 하늘을 지배한 이 괴물 폭격기의 전체 해부는 프로필 링크 본편에서 확인하세요.",
+                "scanned_date": "12/24 04:36"
               },
               {
                 "id": "facebook",
@@ -14588,7 +14588,7 @@
                 "scanned_date": "12/22"
               }
             ],
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14809,8 +14809,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라",
-                "scanned_date": "12/22"
+                "scanned_title": "지구상에서 제일 비싼 2조 8천억짜리 원룸의 정체. 2001년 아프간전 당시 미국 본토에서 이륙해 44시간 논스톱으로 왕복 폭격한 B-2 스피릿. 좁은 2인승 콕핏 바로 뒤쪽엔 접이식 간이침대와 미",
+                "scanned_date": "12/24"
               },
               {
                 "id": "tiktok",
@@ -14989,7 +14989,7 @@
             "scanned_ok": true,
             "scanned_title": "기관포 0, 미사일 0, 플레어 0. 그런데 지대공 미사일 4,000발을 맞고도 격추 기록은 0대. SR-71 비행 매뉴얼에 적힌 유일한 회피법은 단 한 줄. \"스로틀을 끝까지 밀고, 그냥 도망쳐라.\" 미사일이 쫓아오다 숨이 막혀 혼자 추락하게 만든 마하 3.2 성층권 괴물의 실화.",
             "scanned_date": "12/22",
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -15005,7 +15005,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "02_kimdaehan",
