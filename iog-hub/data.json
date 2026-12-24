@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-24 21:46 (파타야)",
+  "updated_at": "2026-12-24 22:02 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -31,9 +31,12 @@
             {
               "name": "SF20_컨테이너형천무(1).mp4",
               "filename": "SF20_컨테이너형천무(1).mp4",
-              "sizeMB": 143.83,
+              "sizeMB": 30.84,
               "viewUrl": "https://drive.google.com/file/d/14aPiqzMq7QiKJTQL_2qZYsnTNlkC80W4/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=14aPiqzMq7QiKJTQL_2qZYsnTNlkC80W4&export=download&confirm=t"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=14aPiqzMq7QiKJTQL_2qZYsnTNlkC80W4&export=download&confirm=t",
+              "directUrl": "./media/01_realism_SF20_컨테이너형천무_2e312a92.mp4",
+              "origSizeMB": 143.83,
+              "sha256_8": "2e312a92"
             },
             {
               "name": "썸네일 1순위 (01:08 美 해상 시험발사 성공)",
@@ -250,7 +253,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 12666,
+          "yt_views": 12687,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -353,7 +356,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 342408,
+          "yt_views": 342660,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -571,7 +574,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 20803,
+          "yt_views": 20819,
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
         },
         {
@@ -655,7 +658,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 179332,
+          "yt_views": 179395,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -739,7 +742,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 368321,
+          "yt_views": 368328,
           "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유"
         },
         {
@@ -813,7 +816,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 12838
+          "yt_views": 12733
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -893,7 +896,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 19009
+          "yt_views": 19085
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -977,7 +980,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 48741
+          "yt_views": 48863
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1073,7 +1076,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 15429,
+          "yt_views": 15462,
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1442,7 +1445,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 12838
+          "views": 12733
         },
         {
           "video_id": "xbuPNUh_IsA",
@@ -1451,7 +1454,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 12666
+          "views": 12687
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1460,7 +1463,7 @@
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 10370,
+          "views": 10381,
           "ep_label": "SF19",
           "draft_name": "SF19_국산_장거리레이더"
         },
@@ -1471,7 +1474,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 19009
+          "views": 19085
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1480,7 +1483,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 48741
+          "views": 48863
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1489,7 +1492,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 342408
+          "views": 342660
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1498,7 +1501,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 15429
+          "views": 15462
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1516,7 +1519,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 20803
+          "views": 20819
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1561,7 +1564,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 179332
+          "views": 179395
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1588,7 +1591,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 368321
+          "views": 368328
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1615,7 +1618,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23918
+          "views": 23923
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -1652,6 +1655,15 @@
           "is_short": false,
           "track": "longform",
           "views": 85532
+        },
+        {
+          "video_id": "rstNOzWN4tA",
+          "title": "중국 실컷 비웃더니…한국 마하 10 괴물 엔진에 초비상ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-11-29 00:25",
+          "is_short": true,
+          "track": "shorts",
+          "views": 61498
         }
       ],
       "capcut_queue": []
@@ -1915,7 +1927,7 @@
           "yt_video_id": "HGiJV0MlmR0",
           "yt_reported_at": "2026-12-24 06:34",
           "published_at": "2026-12-24 18:00",
-          "yt_views": 1282
+          "yt_views": 1317
         },
         {
           "episode_id": "SF02(L)_두부공정_기둥속스티로폼_261221",
@@ -2173,7 +2185,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 29266
+          "yt_views": 29459
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2495,7 +2507,7 @@
           "yt_title": "철판 없이 일본 함대 박살 낸 이순신 거북선 미친 공학",
           "published_at": "2026-12-21 18:30",
           "yt_video_id": "7TlpHtabpcA",
-          "yt_views": 479
+          "yt_views": 486
         },
         {
           "episode_id": "20261213_17_이순신대교",
@@ -2589,7 +2601,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 110648,
+          "yt_views": 110946,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -2684,7 +2696,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 127295,
+          "yt_views": 127364,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2784,7 +2796,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 28495,
+          "yt_views": 28604,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -3281,7 +3293,7 @@
           "published_at": "2026-12-24 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1282
+          "views": 1317
         },
         {
           "video_id": "r-OgxPUxsfg",
@@ -3308,7 +3320,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 29266
+          "views": 29459
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3317,7 +3329,7 @@
           "published_at": "2026-12-21 18:30",
           "is_short": true,
           "track": "shorts",
-          "views": 479
+          "views": 486
         },
         {
           "video_id": "vj9YgJ7SLLU",
@@ -3335,7 +3347,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 110648
+          "views": 110946
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3344,7 +3356,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 28495
+          "views": 28604
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -3353,7 +3365,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 127295
+          "views": 127364
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3931,7 +3943,7 @@
           "yt_video_id": "a0yy6Qv6Cl8",
           "yt_reported_at": "2026-12-22 06:47",
           "published_at": "2026-12-24 19:00",
-          "yt_views": 905
+          "yt_views": 939
         },
         {
           "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
@@ -5204,7 +5216,7 @@
           "published_at": "2026-12-24 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 905
+          "views": 939
         },
         {
           "video_id": "JnXXoegzILU",
@@ -9430,7 +9442,7 @@
           "yt_video_id": "YsfnSMT7pIY",
           "yt_reported_at": "2026-12-24 06:38",
           "published_at": "2026-12-24 20:30",
-          "yt_views": 1031
+          "yt_views": 1124
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -9519,7 +9531,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF06(L)_SR71_미사일4000발회피_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-22 20:30",
           "yt_video_id": "vxrmck_kLvU",
-          "yt_views": 20232,
+          "yt_views": 20244,
           "yt_title": "무기 하나 없이 미사일 4,000발을 전부 따돌린 전투기의 황당한 회피 매뉴얼"
         },
         {
@@ -9611,7 +9623,7 @@
           "yt_title": "소련 훔쳐보려고 만든 미국 정찰기, 알고 보니 소련 금속으로 만들었더니...ㄷㄷ",
           "published_at": "2026-12-21 20:30",
           "yt_video_id": "Xjz4n3alX2E",
-          "yt_views": 7074
+          "yt_views": 7089
         },
         {
           "episode_id": "SF04(L)_SR71_기름새는이유_261216",
@@ -9888,7 +9900,7 @@
           "schedule_note": "[2026-12-18(금)]",
           "published_at": "2026-12-18 20:30",
           "yt_video_id": "AocNOGYjYKE",
-          "yt_views": 5377,
+          "yt_views": 5378,
           "yt_title": "유압 0% 벌집이 된 전투기로 1시간 날아온 전설의 실화 #shorts"
         },
         {
@@ -10315,7 +10327,7 @@
           "published_at": "2026-12-24 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1031
+          "views": 1124
         },
         {
           "video_id": "6hdxmwAjn0M",
@@ -10333,7 +10345,7 @@
           "published_at": "2026-12-22 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 20232
+          "views": 20244
         },
         {
           "video_id": "Xjz4n3alX2E",
@@ -10342,7 +10354,7 @@
           "published_at": "2026-12-21 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 7074
+          "views": 7089
         },
         {
           "video_id": "30GYWQMLPOw",
@@ -10369,7 +10381,7 @@
           "published_at": "2026-12-18 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 5377
+          "views": 5378
         },
         {
           "video_id": "6lxDYD2iDBg",
@@ -10477,7 +10489,7 @@
           "published_at": "2026-06-17 18:56",
           "is_short": true,
           "track": "shorts",
-          "views": 1923179
+          "views": 1923178
         },
         {
           "video_id": "mVd8NdSrrL4",
@@ -13839,9 +13851,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-24 23:46:42 KST",
+  "ct_synced_at": "2026-12-25 00:02:05 KST",
   "platform_missing": {
-    "updated_at": "2026-12-24 21:46",
+    "updated_at": "2026-12-24 22:02",
     "scanned_at": "2026-12-23T23:27:46.000Z",
     "total_missing": 9,
     "channels": [
@@ -13860,7 +13872,7 @@
           "thumb": "https://i.ytimg.com/vi/xbuPNUh_IsA/maxresdefault.jpg",
           "date": "12/23",
           "date_ymd": "2026-12-23",
-          "days_ago": 1,
+          "days_ago": 2,
           "url": "https://www.youtube.com/watch?v=xbuPNUh_IsA",
           "is_scheduled": false,
           "is_long": false,
@@ -13876,7 +13888,7 @@
           "thumb": "https://i.ytimg.com/vi/V94wswYf0JE/maxresdefault.jpg",
           "date": "12/23",
           "date_ymd": "2026-12-23",
-          "days_ago": 1,
+          "days_ago": 2,
           "url": "https://www.youtube.com/watch?v=V94wswYf0JE",
           "is_scheduled": false,
           "is_long": true,
@@ -13894,7 +13906,7 @@
               "thumb": "https://i.ytimg.com/vi/xbuPNUh_IsA/maxresdefault.jpg",
               "date": "12/23",
               "date_ymd": "2026-12-23",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=xbuPNUh_IsA",
               "is_scheduled": false,
               "is_long": false,
@@ -13951,7 +13963,7 @@
               "thumb": "https://i.ytimg.com/vi/V94wswYf0JE/maxresdefault.jpg",
               "date": "12/23",
               "date_ymd": "2026-12-23",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=V94wswYf0JE",
               "is_scheduled": false,
               "is_long": true,
@@ -14008,7 +14020,7 @@
               "thumb": "https://i.ytimg.com/vi/GFkv1X4ht7E/maxresdefault.jpg",
               "date": "12/22",
               "date_ymd": "2026-12-22",
-              "days_ago": 2,
+              "days_ago": 3,
               "url": "https://www.youtube.com/watch?v=GFkv1X4ht7E",
               "is_scheduled": false,
               "is_long": false,
@@ -14065,7 +14077,7 @@
               "thumb": "https://i.ytimg.com/vi/0HDwdnx9ipo/maxresdefault.jpg",
               "date": "12/21",
               "date_ymd": "2026-12-21",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=0HDwdnx9ipo",
               "is_scheduled": false,
               "is_long": false,
@@ -14122,7 +14134,7 @@
               "thumb": "https://i.ytimg.com/vi/kmAHRILsrA8/maxresdefault.jpg",
               "date": "12/21",
               "date_ymd": "2026-12-21",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=kmAHRILsrA8",
               "is_scheduled": false,
               "is_long": true,
@@ -14179,7 +14191,7 @@
               "thumb": "https://i.ytimg.com/vi/-4DaHh68RlY/maxresdefault.jpg",
               "date": "12/20",
               "date_ymd": "2026-12-20",
-              "days_ago": 4,
+              "days_ago": 5,
               "url": "https://www.youtube.com/watch?v=-4DaHh68RlY",
               "is_scheduled": false,
               "is_long": false,
@@ -14236,7 +14248,7 @@
               "thumb": "https://i.ytimg.com/vi/VbrOBXeosPw/maxresdefault.jpg",
               "date": "12/19",
               "date_ymd": "2026-12-19",
-              "days_ago": 5,
+              "days_ago": 6,
               "url": "https://www.youtube.com/watch?v=VbrOBXeosPw",
               "is_scheduled": false,
               "is_long": false,
@@ -14293,7 +14305,7 @@
               "thumb": "https://i.ytimg.com/vi/xZuoISsX2NE/maxresdefault.jpg",
               "date": "12/18",
               "date_ymd": "2026-12-18",
-              "days_ago": 6,
+              "days_ago": 7,
               "url": "https://www.youtube.com/watch?v=xZuoISsX2NE",
               "is_scheduled": false,
               "is_long": false,
@@ -14350,7 +14362,7 @@
               "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
               "date": "12/18",
               "date_ymd": "2026-12-18",
-              "days_ago": 6,
+              "days_ago": 7,
               "url": "https://www.youtube.com/watch?v=dVtN-63z7jE",
               "is_scheduled": false,
               "is_long": true,
@@ -14449,7 +14461,7 @@
           "thumb": "https://i.ytimg.com/vi/YsfnSMT7pIY/maxresdefault.jpg",
           "date": "12/24",
           "date_ymd": "2026-12-24",
-          "days_ago": 0,
+          "days_ago": 1,
           "url": "https://www.youtube.com/watch?v=YsfnSMT7pIY",
           "is_scheduled": false,
           "is_long": false,
@@ -14465,7 +14477,7 @@
           "thumb": "https://i.ytimg.com/vi/6hdxmwAjn0M/maxresdefault.jpg",
           "date": "12/23",
           "date_ymd": "2026-12-23",
-          "days_ago": 1,
+          "days_ago": 2,
           "url": "https://www.youtube.com/watch?v=6hdxmwAjn0M",
           "is_scheduled": false,
           "is_long": true,
@@ -14483,7 +14495,7 @@
               "thumb": "https://i.ytimg.com/vi/YsfnSMT7pIY/maxresdefault.jpg",
               "date": "12/24",
               "date_ymd": "2026-12-24",
-              "days_ago": 0,
+              "days_ago": 1,
               "url": "https://www.youtube.com/watch?v=YsfnSMT7pIY",
               "is_scheduled": false,
               "is_long": false,
@@ -14528,7 +14540,7 @@
               "thumb": "https://i.ytimg.com/vi/6hdxmwAjn0M/maxresdefault.jpg",
               "date": "12/23",
               "date_ymd": "2026-12-23",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=6hdxmwAjn0M",
               "is_scheduled": false,
               "is_long": true,
@@ -14585,7 +14597,7 @@
               "thumb": "https://i.ytimg.com/vi/vxrmck_kLvU/maxresdefault.jpg",
               "date": "12/22",
               "date_ymd": "2026-12-22",
-              "days_ago": 2,
+              "days_ago": 3,
               "url": "https://www.youtube.com/watch?v=vxrmck_kLvU",
               "is_scheduled": false,
               "is_long": false,
@@ -14630,7 +14642,7 @@
               "thumb": "https://i.ytimg.com/vi/Xjz4n3alX2E/maxresdefault.jpg",
               "date": "12/21",
               "date_ymd": "2026-12-21",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=Xjz4n3alX2E",
               "is_scheduled": false,
               "is_long": false,
@@ -14675,7 +14687,7 @@
               "thumb": "https://i.ytimg.com/vi/30GYWQMLPOw/maxresdefault.jpg",
               "date": "12/20",
               "date_ymd": "2026-12-20",
-              "days_ago": 4,
+              "days_ago": 5,
               "url": "https://www.youtube.com/watch?v=30GYWQMLPOw",
               "is_scheduled": false,
               "is_long": false,
@@ -14720,7 +14732,7 @@
               "thumb": "https://i.ytimg.com/vi/AvyoSnXWzSc/maxresdefault.jpg",
               "date": "12/19",
               "date_ymd": "2026-12-19",
-              "days_ago": 5,
+              "days_ago": 6,
               "url": "https://www.youtube.com/watch?v=AvyoSnXWzSc",
               "is_scheduled": false,
               "is_long": true,
@@ -14777,7 +14789,7 @@
               "thumb": "https://i.ytimg.com/vi/AocNOGYjYKE/maxresdefault.jpg",
               "date": "12/18",
               "date_ymd": "2026-12-18",
-              "days_ago": 6,
+              "days_ago": 7,
               "url": "https://www.youtube.com/watch?v=AocNOGYjYKE",
               "is_scheduled": false,
               "is_long": false,
@@ -14822,7 +14834,7 @@
               "thumb": "https://i.ytimg.com/vi/6lxDYD2iDBg/maxresdefault.jpg",
               "date": "12/17",
               "date_ymd": "2026-12-17",
-              "days_ago": 7,
+              "days_ago": 8,
               "url": "https://www.youtube.com/watch?v=6lxDYD2iDBg",
               "is_scheduled": false,
               "is_long": false,
@@ -14867,7 +14879,7 @@
               "thumb": "https://i.ytimg.com/vi/vFEsc83j5r4/maxresdefault.jpg",
               "date": "12/15",
               "date_ymd": "2026-12-15",
-              "days_ago": 9,
+              "days_ago": 10,
               "url": "https://www.youtube.com/watch?v=vFEsc83j5r4",
               "is_scheduled": false,
               "is_long": true,
@@ -14965,7 +14977,7 @@
           "thumb": "https://i.ytimg.com/vi/HGiJV0MlmR0/maxresdefault.jpg",
           "date": "12/24",
           "date_ymd": "2026-12-24",
-          "days_ago": 0,
+          "days_ago": 1,
           "url": "https://www.youtube.com/watch?v=HGiJV0MlmR0",
           "is_scheduled": false,
           "is_long": false,
@@ -14984,7 +14996,7 @@
               "thumb": "https://i.ytimg.com/vi/HGiJV0MlmR0/maxresdefault.jpg",
               "date": "12/24",
               "date_ymd": "2026-12-24",
-              "days_ago": 0,
+              "days_ago": 1,
               "url": "https://www.youtube.com/watch?v=HGiJV0MlmR0",
               "is_scheduled": false,
               "is_long": false,
@@ -15041,7 +15053,7 @@
               "thumb": "https://i.ytimg.com/vi/r-OgxPUxsfg/maxresdefault.jpg",
               "date": "12/23",
               "date_ymd": "2026-12-23",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=r-OgxPUxsfg",
               "is_scheduled": false,
               "is_long": false,
@@ -15098,7 +15110,7 @@
               "thumb": "https://i.ytimg.com/vi/qaTqTLLPzH8/maxresdefault.jpg",
               "date": "12/23",
               "date_ymd": "2026-12-23",
-              "days_ago": 1,
+              "days_ago": 2,
               "url": "https://www.youtube.com/watch?v=qaTqTLLPzH8",
               "is_scheduled": false,
               "is_long": false,
@@ -15155,7 +15167,7 @@
               "thumb": "https://i.ytimg.com/vi/ptlBGv0D-HA/maxresdefault.jpg",
               "date": "12/22",
               "date_ymd": "2026-12-22",
-              "days_ago": 2,
+              "days_ago": 3,
               "url": "https://www.youtube.com/watch?v=ptlBGv0D-HA",
               "is_scheduled": false,
               "is_long": false,
@@ -15212,7 +15224,7 @@
               "thumb": "https://i.ytimg.com/vi/7TlpHtabpcA/maxresdefault.jpg",
               "date": "12/21",
               "date_ymd": "2026-12-21",
-              "days_ago": 3,
+              "days_ago": 4,
               "url": "https://www.youtube.com/watch?v=7TlpHtabpcA",
               "is_scheduled": false,
               "is_long": false,
@@ -15269,7 +15281,7 @@
               "thumb": "https://i.ytimg.com/vi/VwzgnppEoxE/maxresdefault.jpg",
               "date": "12/19",
               "date_ymd": "2026-12-19",
-              "days_ago": 5,
+              "days_ago": 6,
               "url": "https://www.youtube.com/watch?v=VwzgnppEoxE",
               "is_scheduled": false,
               "is_long": false,
