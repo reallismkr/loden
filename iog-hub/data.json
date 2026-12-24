@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 04:43 (파타야)",
+  "updated_at": "2026-12-25 04:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -121,7 +121,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 11489,
+          "yt_views": 12270,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -203,7 +203,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 13159,
+          "yt_views": 13168,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -285,7 +285,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 353204,
+          "yt_views": 353797,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -455,7 +455,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 21065,
+          "yt_views": 21071,
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
         },
         {
@@ -697,7 +697,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 13314
+          "yt_views": 13326
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -777,7 +777,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 20660
+          "yt_views": 20697
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -861,7 +861,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 50508
+          "yt_views": 50540
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -957,7 +957,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 15525,
+          "yt_views": 15548,
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1104,7 +1104,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 27039,
+          "yt_views": 27041,
           "yt_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
         },
         {
@@ -1302,7 +1302,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 11489
+          "views": 12270
         },
         {
           "video_id": "V94wswYf0JE",
@@ -1311,7 +1311,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 13314
+          "views": 13326
         },
         {
           "video_id": "xbuPNUh_IsA",
@@ -1320,7 +1320,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 13159
+          "views": 13168
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1329,7 +1329,7 @@
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 10523,
+          "views": 10525,
           "ep_label": "SF19",
           "draft_name": "SF19_국산_장거리레이더"
         },
@@ -1340,7 +1340,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 20660
+          "views": 20697
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1349,7 +1349,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 50508
+          "views": 50540
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1358,7 +1358,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 353204
+          "views": 353797
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1367,7 +1367,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 15525
+          "views": 15548
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1385,7 +1385,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 21065
+          "views": 21071
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1421,7 +1421,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 27039
+          "views": 27041
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1439,7 +1439,7 @@
           "published_at": "2026-12-12 00:26",
           "is_short": true,
           "track": "shorts",
-          "views": 69398
+          "views": 69406
         },
         {
           "video_id": "coOvbS8IVXw",
@@ -1484,7 +1484,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23930
+          "views": 23936
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -1493,7 +1493,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 18007
+          "views": 18011
         },
         {
           "video_id": "NtxwxHv8ARM",
@@ -1918,7 +1918,7 @@
           "yt_video_id": "HGiJV0MlmR0",
           "yt_reported_at": "2026-12-24 06:34",
           "published_at": "2026-12-24 18:00",
-          "yt_views": 1899
+          "yt_views": 1920
         },
         {
           "episode_id": "SF02(L)_두부공정_기둥속스티로폼_261221",
@@ -2176,7 +2176,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 33958
+          "yt_views": 34047
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2592,7 +2592,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 114817,
+          "yt_views": 114899,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -3189,7 +3189,7 @@
           "published_at": "2026-12-24 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1899
+          "views": 1920
         },
         {
           "video_id": "r-OgxPUxsfg",
@@ -3216,7 +3216,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 33958
+          "views": 34047
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3243,7 +3243,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 114817
+          "views": 114899
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -4040,7 +4040,7 @@
           "yt_video_id": "Ai0zv-8yk68",
           "yt_reported_at": "2026-12-22 06:46",
           "published_at": "2026-12-22 19:00",
-          "yt_views": 1795
+          "yt_views": 1806
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -5133,7 +5133,7 @@
           "published_at": "2026-12-22 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1795
+          "views": 1806
         },
         {
           "video_id": "z5Mwmb2k-Tg",
@@ -9321,7 +9321,7 @@
           "yt_video_id": "YsfnSMT7pIY",
           "yt_reported_at": "2026-12-24 06:38",
           "published_at": "2026-12-24 20:30",
-          "yt_views": 1984
+          "yt_views": 2003
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -9859,7 +9859,7 @@
           "schedule_note": "[2026-12-17(목)]",
           "published_at": "2026-12-17 20:30",
           "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 3119,
+          "yt_views": 3118,
           "yt_title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts"
         },
         {
@@ -10224,7 +10224,7 @@
           "published_at": "2026-12-24 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1984
+          "views": 2003
         },
         {
           "video_id": "6hdxmwAjn0M",
@@ -10287,7 +10287,7 @@
           "published_at": "2026-12-17 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3119
+          "views": 3118
         },
         {
           "video_id": "J30p6M9NE3A",
@@ -10585,7 +10585,7 @@
           "yt_video_id": "uuXOQJgKnwk",
           "yt_reported_at": "2026-12-21 10:38",
           "published_at": "2026-12-23 08:00",
-          "yt_views": 220
+          "yt_views": 215
         },
         {
           "episode_id": "SF04(L)_B2_Tailless_Flying_Wing_261220",
@@ -11908,7 +11908,7 @@
           "published_at": "2026-12-23 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 220
+          "views": 215
         },
         {
           "video_id": "qAadLbt47Vw",
@@ -13966,11 +13966,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-25 06:43:03 KST",
+  "ct_synced_at": "2026-12-25 06:58:35 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 04:43",
-    "scanned_at": "2026-12-24T19:18:40.000Z",
-    "total_missing": 8,
+    "updated_at": "2026-12-25 04:58",
+    "scanned_at": "2026-12-24T21:57:01.479Z",
+    "total_missing": 6,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14038,11 +14038,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
-                "scanned_date": "12/23"
+                "scanned_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ 평범한 20피트 화물 컨테이너 뚜껑이 열리자 안에서 천무 다연장 로켓 발사대가 솟아오릅니다. 조 단위 군함을 새로 짓지 않고도 상륙함·무인 함정을 몇 시간 만에 미사일 전함으로 바꿔버리는 한국식 가성비 공학, 미국 앞바다 해상 실사격으로 먼저 증명해 버렸습니다.",
+                "scanned_date": "12/24"
               },
               {
                 "id": "facebook",
@@ -14050,10 +14050,10 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주세요! 잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로",
+                "scanned_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ 평범한 20피트 화물 컨테이너 뚜껑이 열리자 안에서 천무 다연장 로켓 발사대가 솟아오릅니다. 조 단위 군함을 새로 짓지 않고도 상륙함·무인 함정을 몇 시간 만에 미사일 전함으로 바꿔버리는 한국식 가성비 공학, 미국 앞바다 해상 실사격으로 먼저 증명해 버렸습니다.",
                 "scanned_date": "12/24"
               },
               {
@@ -14069,7 +14069,7 @@
                 "scanned_date": "12/24"
               }
             ],
-            "missing_count": 2
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14095,23 +14095,23 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
-                "scanned_date": "12/23 7:30"
+                "scanned_title": "잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로 뒤엎어 버렸습니다.",
+                "scanned_date": "12/24"
               },
               {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주세요! 잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로 뒤엎어 버렸습니다. 영상 마지막에 나온 항공기 모터 품은 국산 괴물 드라이기! 50만 원대 외국 명품 절반도 안 되는 가격에 바람은 태풍급이라, 10초 만에 말라서 바로 아내한테 뺏겼다는 바로 그 제품🔥 👇 댓글에 \"나도\"",
-                "scanned_date": "12/24 18:00"
+                "scanned_title": "잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로 뒤엎어 버렸습니다.",
+                "scanned_date": "12/24"
               },
               {
                 "id": "tiktok",
@@ -14167,8 +14167,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
-                "scanned_date": "12/23"
+                "scanned_title": "독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유 ✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요? 텍스트 리얼리즘",
+                "scanned_date": "12/24"
               },
               {
                 "id": "tiktok",
@@ -14281,8 +14281,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "내",
-                "scanned_date": "12/21"
+                "scanned_title": "한국이 '24,000파운드' 차세대 전투기 엔진 독자 개발 계획을 발표하자 중국이 발칵 뒤집혔습니다. ✔️ 미국 F414와 크기는 똑같은데 최대 출력 24,000파운드, 기본 추력 15% 이상 상향 목표 ✔️ 쇳물도 녹는 1,600도 단결정 날개 — 이미 세계 5번째 대형 가스터빈 독자 개발 완료 ✔️ 45년간 항공엔진 1만 대 생산 + 미국 핵심 부품 납품하던 실전 공장 인프라 완비 ✔️ 심장까지 국산화되면 미국 수출 승인 족쇄 해제 → KF-21 글로벌 직수출 폭발 이제는 진짜 만들 것 같아서 무섭기까지 하다는 평가, 여러분 생각은 어떠신가요? 텍스트 리얼리즘",
+                "scanned_date": "12/24"
               },
               {
                 "id": "tiktok",
@@ -14525,12 +14525,12 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
-            "scanned_date": "12/23",
-            "missing_count": 1
+            "scanned_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ 평범한 20피트 화물 컨테이너 뚜껑이 열리자 안에서 천무 다연장 로켓 발사대가 솟아오릅니다. 조 단위 군함을 새로 짓지 않고도 상륙함·무인 함정을 몇 시간 만에 미사일 전함으로 바꿔버리는 한국식 가성비 공학, 미국 앞바다 해상 실사격으로 먼저 증명해 버렸습니다.",
+            "scanned_date": "12/24",
+            "missing_count": 0
           },
           {
             "id": "facebook",
@@ -14538,12 +14538,12 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주세요! 잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로",
+            "scanned_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ 평범한 20피트 화물 컨테이너 뚜껑이 열리자 안에서 천무 다연장 로켓 발사대가 솟아오릅니다. 조 단위 군함을 새로 짓지 않고도 상륙함·무인 함정을 몇 시간 만에 미사일 전함으로 바꿔버리는 한국식 가성비 공학, 미국 앞바다 해상 실사격으로 먼저 증명해 버렸습니다.",
             "scanned_date": "12/24",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14559,7 +14559,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 2
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -14626,12 +14626,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "52m 거대 폭격기가 레이더에 유리구슬 하나로 찍히는 대가. 나사 머리 1mm 돌출도 허용되지 않아 일반 격납고 출입 불가. 대당 65억 원짜리 항온항습 전용 격납고에서 정비병들이 전도성 스텔스 테이프를 한 땀 한 땀 붙입니다. 1시간 비행하면 정비만 50시간. 완벽함의 극한을 보여주는 B-2 스피릿 전체 해부는 프로필 링크 풀버전에서 확인하세요.",
-                "scanned_date": "12/25 18:30"
+                "scanned_title": "지구상에서 제일 비싼 2조 8천억짜리 원룸의 정체. 2001년 아프간전 당시 미국 본토에서 이륙해 44시간 논스톱으로 왕복 폭격한 B-2 스피릿. 좁은 2인승 콕핏 바로 뒤쪽엔 접이식 간이침대와 미니 전자레인지, 간이 화학변기까지 숨겨져 있습니다. 꼬리날개도 없이 하늘을 지배한 이 괴물 폭격기의 전체 해부는 프로필 링크 본편에서 확인하세요.",
+                "scanned_date": "12/24"
               },
               {
                 "id": "tiktok",
@@ -14671,12 +14671,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "지구상에서 제일 비싼 2조 8천억짜리 원룸의 정체. 2001년 아프간전 당시 미국 본토에서 이륙해 44시간 논스톱으로 왕복 폭격한 B-2 스피릿. 좁은 2인승 콕핏 바로 뒤쪽엔 접이식 간이침대와 미니 전자레인지, 간이 화학변기까지 숨겨져 있습니다. 꼬리날개도 없이 하늘을 지배한 이 괴물 폭격기의 전체 해부는 프로필 링크 본편에서 확인하세요.",
-                "scanned_date": "12/24 18:30"
+                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증발시키고, 조종석 유리창엔 진짜 금을 코팅해 전파를 튕겨내고, 44시간 논스톱 출격을 위해 조종석 뒤에 침대와 전자레인지, 변기까지 구겨 넣은 자기 몸무게보다 비싼 순금의 폭격기. 30년 실전 격추 기록 0대. 인류가 만들어낸 가장 완벽한 유령, B-2 스피릿 내부 완전 해부 2K 풀영상을 공개합니다.",
+                "scanned_date": "12/23"
               },
               {
                 "id": "facebook",
@@ -14920,12 +14920,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "평범한 화물 수송기 옆구리에 육군 105mm 대포를 통째로 박아놨습니다. 한 발 쏠 때마다 5톤 트럭이 들이받는 반동을 유압 레일과 74톤 체급으로 받아내고, 2,200억짜리 최첨단 기체 안에서 승무원이 15kg 포탄을 6초마다 맨손으로 밀어 넣고, 30mm 기관포와 헬파이어, 후방 램프 미사일까지 꽉 채운 '대포 달린 폭탄 트럭'. 그런데 이 무적의 하늘의 사신이 해만 뜨면 1분도 못 버티고 도망쳐야 하는 치명적 약점이 있습",
-                "scanned_date": "12/27 18:30"
+                "scanned_title": "후배들 다 은퇴할 때 혼자 살아남은 100년 현역 상남자 기관총 🔥 본체만 38kg, 분당 500발로 콘크리트까지 찢어버리는 50구경 대물탄의 위력! 2.3km 저격 기록까지 세운 전설의 M2 브라우닝입니다. #비스트모드 #릴스 #밀리터리 #M2 #M2브라우닝 중기관총 50구경",
+                "scanned_date": ""
               },
               {
                 "id": "tiktok",
@@ -15056,12 +15056,12 @@
             "key": "beastmode:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-            "status": "scheduled",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "52m 거대 폭격기가 레이더에 유리구슬 하나로 찍히는 대가. 나사 머리 1mm 돌출도 허용되지 않아 일반 격납고 출입 불가. 대당 65억 원짜리 항온항습 전용 격납고에서 정비병들이 전도성 스텔스 테이프를 한 땀 한 땀 붙입니다. 1시간 비행하면 정비만 50시간. 완벽함의 극한을 보여주는 B-2 스피릿 전체 해부는 프로필 링크 풀버전에서 확인하세요.",
-            "scanned_date": "12/25 18:30",
+            "scanned_title": "지구상에서 제일 비싼 2조 8천억짜리 원룸의 정체. 2001년 아프간전 당시 미국 본토에서 이륙해 44시간 논스톱으로 왕복 폭격한 B-2 스피릿. 좁은 2인승 콕핏 바로 뒤쪽엔 접이식 간이침대와 미니 전자레인지, 간이 화학변기까지 숨겨져 있습니다. 꼬리날개도 없이 하늘을 지배한 이 괴물 폭격기의 전체 해부는 프로필 링크 본편에서 확인하세요.",
+            "scanned_date": "12/24",
             "missing_count": 0
           },
           {
@@ -15130,24 +15130,24 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문",
-                "scanned_date": "12/24 16:00"
+                "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
+                "scanned_date": "12/24"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문",
-                "scanned_date": "12/24 16:00"
+                "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
+                "scanned_date": "12/24"
               },
               {
                 "id": "tiktok",
@@ -15458,12 +15458,12 @@
             "key": "kimdaehan:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-            "status": "scheduled",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문",
-            "scanned_date": "12/24 16:00",
+            "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
+            "scanned_date": "12/24",
             "missing_count": 2
           },
           {
@@ -15471,12 +15471,12 @@
             "key": "kimdaehan:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-            "status": "scheduled",
+            "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문",
-            "scanned_date": "12/24 16:00",
+            "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
+            "scanned_date": "12/24",
             "missing_count": 2
           },
           {
