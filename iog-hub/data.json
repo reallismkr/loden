@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 02:18 (파타야)",
+  "updated_at": "2026-12-25 02:20 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -8927,7 +8927,8 @@
           "published_at": "2026-12-25 04:03",
           "yt_video_id": "_jOHkTo4CF8",
           "yt_views": 0,
-          "yt_title": "LF04 AC130 건쉽 261220 FINAL 2K"
+          "yt_title": "LF04 AC130 건쉽 261220 FINAL 2K",
+          "yt_reported_at": "2026-12-25 04:20"
         },
         {
           "episode_id": "LF03_B2_스텔스_261219",
@@ -12497,8 +12498,8 @@
           "draft_name": "EP03_몸속3D_새벽3시화장실",
           "ep_num": 3,
           "track": "longform",
-          "exported": false,
-          "exported_file": ""
+          "exported": true,
+          "exported_file": "EP03_몸속3D_새벽3시화장실.mp4"
         }
       ]
     },
@@ -13730,7 +13731,7 @@
   ],
   "ct_synced_at": "2026-12-25 04:08:56 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 02:18",
+    "updated_at": "2026-12-25 02:20",
     "scanned_at": "2026-12-24T19:18:40.000Z",
     "total_missing": 8,
     "channels": [
