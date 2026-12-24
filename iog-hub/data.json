@@ -121,7 +121,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 4205,
+          "yt_views": 4223,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -370,7 +370,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 9313,
+          "yt_views": 9331,
           "yt_title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ"
         },
         {
@@ -777,7 +777,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 20126
+          "yt_views": 20151
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -1302,7 +1302,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 4205
+          "views": 4223
         },
         {
           "video_id": "V94wswYf0JE",
@@ -1340,7 +1340,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 20126
+          "views": 20151
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1394,7 +1394,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9313
+          "views": 9331
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1484,7 +1484,7 @@
           "published_at": "2026-12-04 19:39",
           "is_short": true,
           "track": "shorts",
-          "views": 23923
+          "views": 23930
         },
         {
           "video_id": "8Wd24E9N7M0",
@@ -1493,7 +1493,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 18002
+          "views": 18007
         },
         {
           "video_id": "NtxwxHv8ARM",
@@ -2653,7 +2653,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 28711,
+          "yt_views": 28712,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -3213,7 +3213,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 28711
+          "views": 28712
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -3267,7 +3267,7 @@
           "published_at": "2026-12-12 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2866
+          "views": 2867
         },
         {
           "video_id": "SfzyTHsRYzY",
@@ -4945,7 +4945,7 @@
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
           "yt_video_id": "DB1JZA4epU4",
-          "yt_views": 1550,
+          "yt_views": 1554,
           "yt_title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか"
         },
         {
@@ -5154,7 +5154,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1550
+          "views": 1554
         },
         {
           "video_id": "i5lIjzJ7ngc",
@@ -9110,10 +9110,10 @@
             "date": "2026-12-26",
             "date_label": "2026-12-26(토)",
             "time_pattaya": "10:30",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "10:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -9126,7 +9126,7 @@
           "episode_id": "SF08(L)_B2_1시간비행50시간정비_261220",
           "episode_title": "SF08(L) — 1시간 날면 정비만 50시간? 일반 격납고에도 못 들어가는 B-2 스텔스 정비 지옥 (LF03 파생 쇼츠 2)",
           "updated_at": "2026-12-20",
-          "publish_status": "ready",
+          "publish_status": "unlisted",
           "platforms": [
             {
               "id": "youtube",
@@ -9202,22 +9202,14 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1V9zVXVzNUtuH7oql9zdu1WWe6IH4y0BP&export=download&confirm=t"
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-25",
-            "date_label": "2026-12-25(금)",
-            "time_pattaya": "18:30",
-            "rank": 2,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "18:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
           "schedule_note": "[2026-12-25(금)]",
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "18:30",
-          "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF08(L)_B2_1시간비행50시간정비_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅"
+          "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF08(L)_B2_1시간비행50시간정비_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
+          "published_at": "2026-12-25 03:22",
+          "yt_video_id": "b9fNp3A_COI",
+          "yt_views": 0,
+          "yt_title": "SF08L B2 1시간비행50시간정비 261220"
         },
         {
           "episode_id": "SF07(L)_B2_2조8천억짜리원룸_261220",
@@ -9579,7 +9571,7 @@
           "yt_title": "출격 전 활주로에 기름을 줄줄 흘리는 미군 전투기의 소름 돋는 비밀",
           "published_at": "2026-12-20 20:30",
           "yt_video_id": "30GYWQMLPOw",
-          "yt_views": 3377
+          "yt_views": 3397
         },
         {
           "episode_id": "LF02_SR71_블랙버드_261216",
@@ -10180,7 +10172,7 @@
           "publish_status": "published",
           "published_at": "2026-12-12 20:30",
           "yt_video_id": "TpqoOou34Mc",
-          "yt_views": 1985,
+          "yt_views": 1987,
           "yt_title": "총에 날개를 달아놨다는 1초 65발 괴물 기관포 #GAU8 #A10"
         }
       ],
@@ -10228,7 +10220,7 @@
           "published_at": "2026-12-20 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3377
+          "views": 3397
         },
         {
           "video_id": "AvyoSnXWzSc",
@@ -10300,7 +10292,7 @@
           "published_at": "2026-12-12 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1985
+          "views": 1987
         },
         {
           "video_id": "wy30_NTMHSE",
@@ -10318,7 +10310,7 @@
           "published_at": "2026-12-06 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2040
+          "views": 2043
         },
         {
           "video_id": "zJW9qvKWRkI",
@@ -10354,16 +10346,7 @@
           "published_at": "2026-06-17 18:56",
           "is_short": true,
           "track": "shorts",
-          "views": 1923179
-        },
-        {
-          "video_id": "mVd8NdSrrL4",
-          "title": "달리는 잠수함 뚜껑을 맨손으로 딴 미 특수부대",
-          "status": "published",
-          "published_at": "2026-06-16 21:29",
-          "is_short": true,
-          "track": "shorts",
-          "views": 3770
+          "views": 1923185
         }
       ],
       "capcut_queue": []
@@ -13724,10 +13707,10 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-25 03:21:40 KST",
+  "ct_synced_at": "2026-12-25 03:22:41 KST",
   "platform_missing": {
     "updated_at": "2026-12-25 01:22",
-    "scanned_at": "2026-12-24T18:22:39.000Z",
+    "scanned_at": "2026-12-24T18:22:44.000Z",
     "total_missing": 10,
     "channels": [
       {
@@ -14389,7 +14372,7 @@
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "52m 거대 폭격기가 레이더에 유리구슬 하나로 찍히는 대가. 나사 머리 1mm 돌출도 허용되지 않아 일반 격납고 출입 불가. 대당 65억 원짜리 항온항습 전용 격납고에서 정비병들이 전도성 스텔스 테이프를 한 땀 한 땀 붙입니다. 1시간 비행하면 정비만 50시간. 완벽함의 극한을 보여주는 B-2 스피릿 전체 해부는 프로필 링크 풀버전에서 확인하세요.",
-                "scanned_date": "12/25 01:22"
+                "scanned_date": "12/25 18:30"
               },
               {
                 "id": "tiktok",
@@ -14816,7 +14799,7 @@
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "52m 거대 폭격기가 레이더에 유리구슬 하나로 찍히는 대가. 나사 머리 1mm 돌출도 허용되지 않아 일반 격납고 출입 불가. 대당 65억 원짜리 항온항습 전용 격납고에서 정비병들이 전도성 스텔스 테이프를 한 땀 한 땀 붙입니다. 1시간 비행하면 정비만 50시간. 완벽함의 극한을 보여주는 B-2 스피릿 전체 해부는 프로필 링크 풀버전에서 확인하세요.",
-            "scanned_date": "12/25 01:22",
+            "scanned_date": "12/25 18:30",
             "missing_count": 1
           },
           {
