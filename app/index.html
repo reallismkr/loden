@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; img-src 'self' data:; media-src 'self'; connect-src 'self' https://cloudflareinsights.com https://iog-dm-translator-api.iog-dm-translator-api.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>OneClip Studio — 하나의 190KB 스튜디오로, 저장·캡처·AI 편집까지</title>
-  <meta name="description" content="단 190KB 올인원 크리에이터 스튜디오. 1클릭 고속 저장, AI 자막·워터마크 제거 및 무손실 누끼, 슈퍼 캡처·OCR·60fps 녹화, 플로팅 위젯과 팝업 차단까지." />
+  <title>OneClip Studio — 초경량 올인원 스튜디오로, 저장·캡처·AI 편집까지</title>
+  <meta name="description" content="초경량 올인원 크리에이터 스튜디오. 1클릭 고속 저장, AI 자막·워터마크 제거 및 무손실 누끼, 슈퍼 캡처·OCR·60fps 녹화, 플로팅 위젯과 팝업 차단까지." />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="apple-touch-icon" href="./favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="OneClip Studio" />
   <meta property="og:url" content="https://tolog.kr/app/" />
-  <meta property="og:title" content="OneClip Studio — 하나의 190KB 스튜디오로, 저장·캡처·AI 편집까지" />
-  <meta property="og:description" content="단 190KB 올인원 크리에이터 스튜디오. 1클릭 고속 저장, AI 자막·워터마크 제거, 무손실 누끼, 슈퍼 캡처·녹화, 팝업 차단까지." />
+  <meta property="og:title" content="OneClip Studio — 초경량 올인원 스튜디오로, 저장·캡처·AI 편집까지" />
+  <meta property="og:description" content="초경량 올인원 크리에이터 스튜디오. 1클릭 고속 저장, AI 자막·워터마크 제거, 무손실 누끼, 슈퍼 캡처·녹화, 팝업 차단까지." />
   <meta property="og:image" content="https://tolog.kr/app/og-cover.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="OneClip Studio — 하나의 190KB 스튜디오로, 저장·캡처·AI 편집까지" />
-  <meta name="twitter:description" content="단 190KB 올인원 크리에이터 스튜디오. 1클릭 고속 저장, AI 자막·워터마크 제거, 무손실 누끼, 슈퍼 캡처·녹화까지." />
+  <meta name="twitter:title" content="OneClip Studio — 초경량 올인원 스튜디오로, 저장·캡처·AI 편집까지" />
+  <meta name="twitter:description" content="초경량 올인원 크리에이터 스튜디오. 1클릭 고속 저장, AI 자막·워터마크 제거, 무손실 누끼, 슈퍼 캡처·녹화까지." />
   <meta name="twitter:image" content="https://tolog.kr/app/og-cover.png" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="./oneclip_shell.css?v=4.5.3" />
@@ -92,7 +92,7 @@
       background: var(--accent); border: none; color: #fff;
       box-shadow: 0 4px 14px var(--accent-glow);
     }
-    .plan-price { display: flex; align-items: baseline; gap: 6px; }
+    .plan-price { display: flex; align-items: baseline; gap: 6px; font-variant-numeric: tabular-nums; }
     .plan-num { font-size: 32px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
     .plan-unit { font-size: 13.5px; font-weight: 650; color: var(--muted); }
     .plan-summary {
@@ -221,8 +221,8 @@
       margin-top: 8px; text-align: center;
       font-size: 11.5px; font-weight: 700; color: var(--oc-muted); line-height: 1.4;
     }
-    @keyframes baWipe { 0%, 10% { clip-path: inset(0 0 0 88%); } 48%, 62% { clip-path: inset(0 0 0 12%); } 100% { clip-path: inset(0 0 0 88%); } }
-    @keyframes baBeam { 0%, 10% { left: 88%; } 48%, 62% { left: 12%; } 100% { left: 88%; } }
+    @keyframes baWipe { 0%, 12% { clip-path: inset(0 0 0 50%); } 36%, 46% { clip-path: inset(0 0 0 18%); } 72%, 82% { clip-path: inset(0 0 0 82%); } 100% { clip-path: inset(0 0 0 50%); } }
+    @keyframes baBeam { 0%, 12% { left: 50%; } 36%, 46% { left: 18%; } 72%, 82% { left: 82%; } 100% { left: 50%; } }
 
     /* Capture Visual (Chapter 3) */
     .cap-stage {
@@ -500,7 +500,7 @@
       .sec-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 768px) {
-      .hero { padding: 44px 0 28px; }
+      .hero { padding: 40px 0 20px; }
       .hero h1 { font-size: 30px; margin-bottom: 20px; }
       .hero-cta-main { width: 100%; max-width: 340px; padding: 14px 20px; font-size: 14.5px; }
       section.sec { padding: 44px 0; }
@@ -538,12 +538,12 @@
       </div>
       <div class="nav-right">
         <div class="theme-bar" title="6가지 시그니처 테마">
-          <button type="button" class="t-dot" data-set-theme="gray" title="화이트"></button>
-          <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크"></button>
-          <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지"></button>
-          <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛"></button>
-          <button type="button" class="t-dot" data-set-theme="pink" title="핑크"></button>
-          <button type="button" class="t-dot" data-set-theme="aurora" title="오로라"></button>
+          <button type="button" class="t-dot" data-set-theme="gray" title="화이트" aria-label="화이트 테마"></button>
+          <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크" aria-label="미드나잇 다크 테마"></button>
+          <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지" aria-label="코스믹 오렌지 테마"></button>
+          <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛" aria-label="바이올렛 테마"></button>
+          <button type="button" class="t-dot" data-set-theme="pink" title="핑크" aria-label="핑크 테마"></button>
+          <button type="button" class="t-dot" data-set-theme="aurora" title="오로라" aria-label="오로라 테마"></button>
         </div>
         <a href="./login.html" class="nav-cta">시작하기</a>
         <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
@@ -560,12 +560,12 @@
     <div class="mobile-drawer-themes">
       <span>테마</span>
       <div class="theme-bar">
-        <button type="button" class="t-dot" data-set-theme="gray" title="화이트"></button>
-        <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크"></button>
-        <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지"></button>
-        <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛"></button>
-        <button type="button" class="t-dot" data-set-theme="pink" title="핑크"></button>
-        <button type="button" class="t-dot" data-set-theme="aurora" title="오로라"></button>
+        <button type="button" class="t-dot" data-set-theme="gray" title="화이트" aria-label="화이트 테마"></button>
+        <button type="button" class="t-dot active" data-set-theme="dark" title="미드나잇 다크" aria-label="미드나잇 다크 테마"></button>
+        <button type="button" class="t-dot" data-set-theme="orange" title="코스믹 오렌지" aria-label="코스믹 오렌지 테마"></button>
+        <button type="button" class="t-dot" data-set-theme="violet" title="바이올렛" aria-label="바이올렛 테마"></button>
+        <button type="button" class="t-dot" data-set-theme="pink" title="핑크" aria-label="핑크 테마"></button>
+        <button type="button" class="t-dot" data-set-theme="aurora" title="오로라" aria-label="오로라 테마"></button>
       </div>
     </div>
   </div>
@@ -587,7 +587,7 @@
       <div class="hero-icon">
         <img src="./logo.svg" alt="OneClip Studio" width="42" height="42" />
       </div>
-      <h1>하나의 190KB 스튜디오로,<br /><span class="grad-text">저장·캡처·AI 편집까지</span></h1>
+      <h1>초경량 올인원 스튜디오로,<br /><span class="grad-text">저장·캡처·AI 편집까지</span></h1>
       <div class="hero-cta-wrap">
         <a href="https://chromewebstore.google.com/detail/fklggpomheobogokankeojmbceponoge" target="_blank" rel="noopener noreferrer" class="btn btn-primary hero-cta-main">Chrome에서 무료로 시작하기 →</a>
       </div>
@@ -618,7 +618,7 @@
           <details class="plan-details">
             <summary><span>혜택 자세히 보기</span><span class="plus" aria-hidden="true">+</span></summary>
             <ul class="plan-ul">
-              <li><strong>단일 고속 저장 무제한</strong> (최대 1080p · 8분할 병렬 · 구간 트림)</li>
+              <li><strong>단일 고속 저장 무제한</strong> (최대 1080p · 최대 10분할 병렬 · 구간 트림)</li>
               <li><strong>슈퍼 캡처 · 스마트 PDF · 60fps 녹화</strong> 워터마크 0% 무제한</li>
               <li><strong>쿠키·전면광고 팝업 차단 · 1클릭 지우개</strong> · 기본 위젯 무제한</li>
               <li><strong>신규 가입 4종 무료 체험:</strong> AI 자막 제거 30초 · URL 일괄 3일 · 스마트 Auto-HD 2× 무손실 누끼 3장(기본 ON) · 자동 컷분할 1회</li>
@@ -687,7 +687,7 @@
       <div class="sec-head">
         <span class="sec-eyebrow">ALL-IN-ONE STUDIO</span>
         <h2 class="sec-title">복잡한 확장 6개 대신, 5가지 핵심 워크플로우</h2>
-        <p class="sec-sub">저장부터 AI 편집·캡처·위젯까지 단 190KB 하나로 끊김 없이 이어집니다.</p>
+        <p class="sec-sub">저장부터 AI 편집·캡처·위젯까지 초경량 올인원 하나로 끊김 없이 이어집니다.</p>
       </div>
 
       <div class="chapters">
@@ -696,12 +696,12 @@
           <div class="ch-visual">
             <div class="vis-box">
               <div class="vis-top">
-                <span>⚡ 8분할 로컬 고속 엔진</span>
+                <span>⚡ 최대 10분할 로컬 고속 엔진</span>
                 <span class="vis-badge" id="ch1Qual">4K (2160p)</span>
               </div>
               <div class="vis-card">
                 <div class="vis-row">
-                  <span id="ch1Status">8분할 병렬 + HLS 16병렬 처리 중</span>
+                  <span id="ch1Status">8분할 Range + HLS 10분할 병렬 처리 중</span>
                   <span style="color:var(--green);">84.2 MB/s</span>
                 </div>
                 <div class="vis-prog"><b></b></div>
@@ -717,9 +717,9 @@
           <div class="ch-copy">
             <span class="ch-num">01 · FAST DOWNLOAD</span>
             <h3>1클릭 고속 저장 &amp; URL 일괄 다운로드</h3>
-            <p>재생 중인 영상 위 저장버튼 클릭 한 번으로 최대 8배속 병렬 저장합니다. 최근 본 영상 120개 자동 기록과 여러 URL 일괄 저장, 구간 트림까지 한 곳에서 끝납니다.</p>
+            <p>재생 중인 영상 위 저장버튼 클릭 한 번으로 최대 10분할 병렬 저장합니다. 최근 본 영상 120개 자동 기록과 여러 URL 일괄 저장, 구간 트림까지 한 곳에서 끝납니다.</p>
             <div class="ch-chips">
-              <span class="ch-chip">⚡ 8분할 병렬 고속</span>
+              <span class="ch-chip">⚡ 최대 10분할 병렬 고속</span>
               <span class="ch-chip">🕒 조회 기록 120개</span>
               <span class="ch-chip">📦 URL 일괄 저장</span>
             </div>
@@ -942,7 +942,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
           </div>
           <div>
-            <strong>190KB 초경량</strong>
+            <strong>초경량 올인원</strong>
             <span>광고 트래커 0%, 탭 수십 개도 쾌적</span>
           </div>
         </div>
@@ -985,13 +985,13 @@
 
       <div class="faq-list">
         <details class="faq-item">
-          <summary><span>정말 설치 용량이 190KB인가요? 크롬이 느려지지 않나요?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
-          <div class="faq-a">네, 확장 프로그램 전체가 약 <strong>190KB</strong>로 극한 경량화되어 있습니다. 무거운 프레임워크나 광고 트래커 없이 필요한 순간에만 동작하므로 탭을 여러 개 띄워도 쾌적합니다.</div>
+          <summary><span>정말 가벼운가요? 크롬이 느려지지 않나요?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
+          <div class="faq-a">네, 확장 프로그램 전체가 <strong>초경량(400KB 미만)</strong>으로 극한 경량화되어 있습니다. 무거운 프레임워크나 광고 트래커 없이 필요한 순간에만 동작하므로 탭을 여러 개 띄워도 쾌적합니다.</div>
         </details>
 
         <details class="faq-item">
           <summary><span>확장 단독 설치와 Windows 데스크톱 헬퍼의 차이는 무엇인가요?</span><span class="faq-chev" aria-hidden="true">+</span></summary>
-          <div class="faq-a">확장 단독만으로도 캡처·스마트 PDF·팝업 차단·위젯·AI 리무버·일반 영상 저장이 작동합니다. 무료 데스크톱 헬퍼를 함께 켜면 <strong>4K/8K 초고화질·8분할 고속 저장·URL 일괄 저장·60fps 녹화·자동 컷분할·무음 자동 컷편집</strong>까지 모두 열립니다.</div>
+          <div class="faq-a">확장 단독만으로도 캡처·스마트 PDF·팝업 차단·위젯·AI 리무버·일반 영상 저장이 작동합니다. 무료 데스크톱 헬퍼를 함께 켜면 <strong>4K/8K 초고화질·최대 10분할 고속 저장·URL 일괄 저장·60fps 녹화·자동 컷분할·무음 자동 컷편집</strong>까지 모두 열립니다.</div>
         </details>
 
         <details class="faq-item">
@@ -1172,7 +1172,7 @@
           document.querySelectorAll("[data-ch1]").forEach((b) => b.classList.toggle("active", b === btn));
           const m = btn.dataset.ch1;
           if (!ch1Qual || !ch1Status) return;
-          if (m === "4k") { ch1Qual.textContent = "4K (2160p)"; ch1Status.textContent = "8분할 병렬 + HLS 16병렬 처리 중"; }
+          if (m === "4k") { ch1Qual.textContent = "4K (2160p)"; ch1Status.textContent = "8분할 Range + HLS 10분할 병렬 처리 중"; }
           else if (m === "1080") { ch1Qual.textContent = "1080p 추천"; ch1Status.textContent = "편집기 최적화 H.264 자동 호환 저장"; }
           else if (m === "mp3") { ch1Qual.textContent = "MP3 320kbps"; ch1Status.textContent = "영상에서 고음질 오디오만 즉시 추출"; }
           else { ch1Qual.textContent = "일괄 큐 (12개)"; ch1Status.textContent = "여러 URL 순서대로 자동 고속 저장"; }
