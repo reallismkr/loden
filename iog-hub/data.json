@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 02:08 (파타야)",
+  "updated_at": "2026-12-25 02:18 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13730,9 +13730,9 @@
   ],
   "ct_synced_at": "2026-12-25 04:08:56 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 02:08",
-    "scanned_at": "2026-12-24T18:24:42.000Z",
-    "total_missing": 9,
+    "updated_at": "2026-12-25 02:18",
+    "scanned_at": "2026-12-24T19:18:05.000Z",
+    "total_missing": 8,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14682,12 +14682,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "52m 거대 폭격기가 레이더에 유리구슬 하나로 찍히는 대가. 나사 머리 1mm 돌출도 허용되지 않아 일반 격납고 출입 불가. 대당 65억 원짜리 항온항습 전용 격납고에서 정비병들이 전도성 스텔스 테",
-                "scanned_date": "12/25"
+                "scanned_title": "평범한 화물 수송기 옆구리에 육군 105mm 대포를 통째로 박아놨습니다. 한 발 쏠 때마다 5톤 트럭이 들이받는 반동을 유압 레일과 74톤 체급으로 받아내고, 2,200억짜리 최첨단 기체 안에서 승무원이 15kg 포탄을 6초마다 맨손으로 밀어 넣고, 30mm 기관포와 헬파이어, 후방 램프 미사일까지 꽉 채운 '대포 달린 폭탄 트럭'. 그런데 이 무적의 하늘의 사신이 해만 뜨면 1분도 못 버티고 도망쳐야 하는 치명적 약점이 있습",
+                "scanned_date": "12/25 02:18"
               },
               {
                 "id": "tiktok",
@@ -14702,7 +14702,7 @@
                 "scanned_date": "12/23"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14824,7 +14824,7 @@
             "scanned_ok": true,
             "scanned_title": "52m 거대 폭격기가 레이더에 유리구슬 하나로 찍히는 대가. 나사 머리 1mm 돌출도 허용되지 않아 일반 격납고 출입 불가. 대당 65억 원짜리 항온항습 전용 격납고에서 정비병들이 전도성 스텔스 테이프를 한 땀 한 땀 붙입니다. 1시간 비행하면 정비만 50시간. 완벽함의 극한을 보여주는 B-2 스피릿 전체 해부는 프로필 링크 풀버전에서 확인하세요.",
             "scanned_date": "12/25 18:30",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14840,7 +14840,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       },
       {
         "hub_ch_id": "02_kimdaehan",
