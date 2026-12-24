@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-24 23:19 (파타야)",
+  "updated_at": "2026-12-24 23:32 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13718,8 +13718,8 @@
   ],
   "ct_synced_at": "2026-12-25 01:19:28 KST",
   "platform_missing": {
-    "updated_at": "2026-12-24 23:19",
-    "scanned_at": "2026-12-24T15:14:33.000Z",
+    "updated_at": "2026-12-24 23:32",
+    "scanned_at": "2026-12-24T16:32:24.000Z",
     "total_missing": 11,
     "channels": [
       {
@@ -13811,7 +13811,7 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -14300,7 +14300,7 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "profile_url": "https://www.tiktok.com/@reallismkr",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
