@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-24 22:14 (파타야)",
+  "updated_at": "2026-12-24 22:17 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -118,19 +118,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-24",
-            "date_label": "2026-12-24(목)",
-            "time_pattaya": "18:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "18:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "published",
+          "published_at": "2026-12-25 00:14",
+          "yt_video_id": "bWKfO-ZNIl8",
+          "yt_views": 20,
+          "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -211,7 +203,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 12687,
+          "yt_views": 12706,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -293,7 +285,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 342660,
+          "yt_views": 342914,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -463,7 +455,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 20819,
+          "yt_views": 20839,
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
         },
         {
@@ -547,7 +539,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 179395,
+          "yt_views": 179404,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -705,7 +697,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 12733
+          "yt_views": 12778
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -785,7 +777,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 19085
+          "yt_views": 19139
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -869,7 +861,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 48863
+          "yt_views": 48946
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -965,7 +957,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 15462,
+          "yt_views": 15471,
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1304,13 +1296,22 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "bWKfO-ZNIl8",
+          "title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-25 00:14",
+          "is_short": true,
+          "track": "shorts",
+          "views": 20
+        },
+        {
           "video_id": "V94wswYf0JE",
           "title": "“K2전차.. 왜 벌써 왔나요” 취재하던 독일 기자도 경악한 ‘폴란드 덮은’ 360대 K-기갑 웨이브, 폴란드 전차병 딱 '한마디'에 전 유럽이 뒤집힌 진짜 이유",
           "status": "published",
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 12733
+          "views": 12778
         },
         {
           "video_id": "xbuPNUh_IsA",
@@ -1319,7 +1320,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 12687
+          "views": 12706
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1328,7 +1329,7 @@
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 10381,
+          "views": 10386,
           "ep_label": "SF19",
           "draft_name": "SF19_국산_장거리레이더"
         },
@@ -1339,7 +1340,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 19085
+          "views": 19139
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1348,7 +1349,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 48863
+          "views": 48946
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1357,7 +1358,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 342660
+          "views": 342914
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1366,7 +1367,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 15462
+          "views": 15471
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1384,7 +1385,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 20819
+          "views": 20839
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1429,7 +1430,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 179395
+          "views": 179404
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1492,7 +1493,7 @@
           "published_at": "2026-12-03 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 18000
+          "views": 18002
         },
         {
           "video_id": "NtxwxHv8ARM",
@@ -1520,15 +1521,6 @@
           "is_short": false,
           "track": "longform",
           "views": 85532
-        },
-        {
-          "video_id": "rstNOzWN4tA",
-          "title": "중국 실컷 비웃더니…한국 마하 10 괴물 엔진에 초비상ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-11-29 00:25",
-          "is_short": true,
-          "track": "shorts",
-          "views": 61498
         }
       ],
       "capcut_queue": []
@@ -1792,7 +1784,7 @@
           "yt_video_id": "HGiJV0MlmR0",
           "yt_reported_at": "2026-12-24 06:34",
           "published_at": "2026-12-24 18:00",
-          "yt_views": 1317
+          "yt_views": 1381
         },
         {
           "episode_id": "SF02(L)_두부공정_기둥속스티로폼_261221",
@@ -2050,7 +2042,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 29459
+          "yt_views": 29676
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2466,7 +2458,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 110946,
+          "yt_views": 111154,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -2561,7 +2553,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 127364,
+          "yt_views": 127416,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2661,7 +2653,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 28604,
+          "yt_views": 28615,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -3158,7 +3150,7 @@
           "published_at": "2026-12-24 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1317
+          "views": 1381
         },
         {
           "video_id": "r-OgxPUxsfg",
@@ -3185,7 +3177,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 29459
+          "views": 29676
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3212,7 +3204,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 110946
+          "views": 111154
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3221,7 +3213,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 28604
+          "views": 28615
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -3230,7 +3222,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 127364
+          "views": 127416
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3808,7 +3800,7 @@
           "yt_video_id": "a0yy6Qv6Cl8",
           "yt_reported_at": "2026-12-22 06:47",
           "published_at": "2026-12-24 19:00",
-          "yt_views": 939
+          "yt_views": 996
         },
         {
           "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
@@ -5081,7 +5073,7 @@
           "published_at": "2026-12-24 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 939
+          "views": 996
         },
         {
           "video_id": "JnXXoegzILU",
@@ -9307,7 +9299,7 @@
           "yt_video_id": "YsfnSMT7pIY",
           "yt_reported_at": "2026-12-24 06:38",
           "published_at": "2026-12-24 20:30",
-          "yt_views": 1124
+          "yt_views": 1231
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -9396,7 +9388,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF06(L)_SR71_미사일4000발회피_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-22 20:30",
           "yt_video_id": "vxrmck_kLvU",
-          "yt_views": 20244,
+          "yt_views": 20251,
           "yt_title": "무기 하나 없이 미사일 4,000발을 전부 따돌린 전투기의 황당한 회피 매뉴얼"
         },
         {
@@ -9579,7 +9571,7 @@
           "yt_title": "출격 전 활주로에 기름을 줄줄 흘리는 미군 전투기의 소름 돋는 비밀",
           "published_at": "2026-12-20 20:30",
           "yt_video_id": "30GYWQMLPOw",
-          "yt_views": 3364
+          "yt_views": 3377
         },
         {
           "episode_id": "LF02_SR71_블랙버드_261216",
@@ -10192,7 +10184,7 @@
           "published_at": "2026-12-24 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1124
+          "views": 1231
         },
         {
           "video_id": "6hdxmwAjn0M",
@@ -10210,7 +10202,7 @@
           "published_at": "2026-12-22 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 20244
+          "views": 20251
         },
         {
           "video_id": "Xjz4n3alX2E",
@@ -10228,7 +10220,7 @@
           "published_at": "2026-12-20 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3364
+          "views": 3377
         },
         {
           "video_id": "AvyoSnXWzSc",
@@ -10336,7 +10328,7 @@
           "published_at": "2026-09-27 20:18",
           "is_short": true,
           "track": "shorts",
-          "views": 1760
+          "views": 1766
         },
         {
           "video_id": "LwhojAltQPk",
@@ -13724,11 +13716,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-25 00:02:05 KST",
+  "ct_synced_at": "2026-12-25 00:17:54 KST",
   "platform_missing": {
-    "updated_at": "2026-12-24 22:14",
+    "updated_at": "2026-12-24 22:17",
     "scanned_at": "2026-12-24T15:14:33.000Z",
-    "total_missing": 9,
+    "total_missing": 11,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13740,19 +13732,19 @@
         "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
         "has_lf": true,
         "youtube_sf": {
-          "id": "xbuPNUh_IsA",
-          "title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
-          "thumb": "https://i.ytimg.com/vi/xbuPNUh_IsA/maxresdefault.jpg",
-          "date": "12/23",
-          "date_ymd": "2026-12-23",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=xbuPNUh_IsA",
+          "id": "bWKfO-ZNIl8",
+          "title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/bWKfO-ZNIl8/maxresdefault.jpg",
+          "date": "12/25",
+          "date_ymd": "2026-12-25",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=bWKfO-ZNIl8",
           "is_scheduled": false,
           "is_long": false,
-          "duration_sec": 114,
-          "hub_episode_id": "SF18_페루잠수함_JMW드라이기",
-          "hub_episode_title": "SF18 (2M · 리얼12) — 잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ",
-          "video_filename": "SF18_페루잠수함_JMW드라이기.mp4",
+          "duration_sec": 119,
+          "hub_episode_id": "SF20_컨테이너형천무",
+          "hub_episode_title": "SF20 (2M · 리얼19) — “한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+          "video_filename": "SF20_컨테이너형천무(2).mp4",
           "local_mp4_matched": false
         },
         "youtube_lf": {
@@ -13772,6 +13764,63 @@
           "local_mp4_matched": false
         },
         "episodes": [
+          {
+            "yt": {
+              "id": "bWKfO-ZNIl8",
+              "title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/bWKfO-ZNIl8/maxresdefault.jpg",
+              "date": "12/25",
+              "date_ymd": "2026-12-25",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=bWKfO-ZNIl8",
+              "is_scheduled": false,
+              "is_long": false,
+              "duration_sec": 119,
+              "hub_episode_id": "SF20_컨테이너형천무",
+              "hub_episode_title": "SF20 (2M · 리얼19) — “한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+              "video_filename": "SF20_컨테이너형천무(2).mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
+                "scanned_date": "12/23"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "💬 댓글에 \"나도\" 남겨주세요! 잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로",
+                "scanned_date": "12/24"
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공학🔥 #천무 #컨테이너미사일 #K방산 #한화에어로스페이스 #리얼리즘",
+                "scanned_date": "12/24"
+              }
+            ],
+            "missing_count": 2
+          },
           {
             "yt": {
               "id": "xbuPNUh_IsA",
@@ -14173,63 +14222,6 @@
           },
           {
             "yt": {
-              "id": "xZuoISsX2NE",
-              "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/xZuoISsX2NE/maxresdefault.jpg",
-              "date": "12/18",
-              "date_ymd": "2026-12-18",
-              "days_ago": 7,
-              "url": "https://www.youtube.com/watch?v=xZuoISsX2NE",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 108,
-              "hub_episode_id": "SF12_정조대왕함_점프스타터에어펌프",
-              "hub_episode_title": "SF12 (2분 커머스) — “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ × 4in1 차량용 점프스타터 무선 에어펌프",
-              "video_filename": "SF12_정조대왕함_점프스타터에어펌프(1).mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "💬 댓글에 \"나도\" 남겨주시면 한겨울 방전 시동 3초 컷 + 타이어 에어펌프까지 한 방에 끝내는 4in1 차량용 만능 장비 정보 바로 보내드려요! “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ 세종대왕함 128발에서 88발로 줄었다고 비웃던 해외 매체들, 막상 뚜껑을 열어보니 권총 40발 빼고 아파트 3층짜리 대포 24문을 박아 넣은 괴물이었습니다. 심지어 미국은 3조 원에 6년 넘게 걸리는 걸, 한국은 반값도 안 되는 1조 3천억 원에 3년 10개월 만에 뽑아내 버렸죠. 실제 정조대왕처럼 하나면 다 되는 만능 전함! 한겨울 배터리 방전·타이어 바람 빠짐 때문에 견인차 불러보신 분들, 트렁크에 하나만 넣어두면 끝나는 4in1 차량용 점프스타터 무선 에어펌프 궁금하시면 댓글에 \"나도\" 남겨주세요🔥",
-                "scanned_date": "12/18"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "화력 줄었다고 비웃더니 뚜껑 열자 미국 해군까지 기겁한 韓 정조대왕함 실체ㄷㄷ 반값에 3년 10개월 만에 뽑아낸 K-조선 클래스🔥 #정조대왕함 #이지스함 #K방산 #밀리터리 #리얼리즘",
-                "scanned_date": "12/18"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
               "id": "dVtN-63z7jE",
               "title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초",
               "thumb": "https://i.ytimg.com/vi/dVtN-63z7jE/maxresdefault.jpg",
@@ -14283,41 +14275,41 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "scheduled",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
-            "scanned_date": "12/23 7:30",
-            "missing_count": 0
+            "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
+            "scanned_date": "12/23",
+            "missing_count": 1
           },
           {
             "id": "facebook",
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-            "status": "scheduled",
+            "profile_url": "https://www.facebook.com/realism.kr/reels/",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "💬 댓글에 \"나도\" 남겨주세요! 잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로 뒤엎어 버렸습니다. 영상 마지막에 나온 항공기 모터 품은 국산 괴물 드라이기! 50만 원대 외국 명품 절반도 안 되는 가격에 바람은 태풍급이라, 10초 만에 말라서 바로 아내한테 뺏겼다는 바로 그 제품🔥 👇 댓글에 \"나도\"",
-            "scanned_date": "12/24 18:00",
-            "missing_count": 0
+            "scanned_title": "💬 댓글에 \"나도\" 남겨주세요! 잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로",
+            "scanned_date": "12/24",
+            "missing_count": 1
           },
           {
             "id": "tiktok",
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
+            "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공학🔥 #천무 #컨테이너미사일 #K방산 #한화에어로스페이스 #리얼리즘",
             "scanned_date": "12/24",
             "missing_count": 0
           }
         ],
-        "missing_count": 0
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
