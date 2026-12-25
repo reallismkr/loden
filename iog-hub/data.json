@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26 01:30 (파타야)",
+  "updated_at": "2026-12-26 01:34 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5412,20 +5412,13 @@
               "sha256_8": "ae86f0e9"
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-26",
-            "date_label": "2026-12-26(토)",
-            "time_pattaya": "20:00",
-            "rank": 2,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "20:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-26(토)]"
+          "publish_status": "published",
+          "schedule_note": "[2026-12-26(토)]",
+          "yt_title": "Why Engineers Sit Entire Skyscrapers on Giant Rubber Pads",
+          "yt_video_id": "oJSkGWI50lM",
+          "yt_reported_at": "2026-12-26 03:33",
+          "published_at": "2026-12-10 10:00",
+          "yt_views": 58
         },
         {
           "episode_id": "EP16_Boston_Big_Dig",
@@ -13943,9 +13936,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-26 03:30:40 KST",
+  "ct_synced_at": "2026-12-26 03:34:03 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 01:30",
+    "updated_at": "2026-12-26 01:34",
     "scanned_at": "2026-12-25T09:03:38.000Z",
     "total_missing": 3,
     "channels": [
