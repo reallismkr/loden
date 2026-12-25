@@ -187,5 +187,63 @@
         "prompt": "<role>\n이제 너는 방금 작성한 답변의 가장 냉혹한 비평가(Red Team Reviewer)로 역할을 전환한다.\n</role>\n\n<critique_and_upgrade>\n방금 네가 출력한 1차 답변을 아래 3가지 관점에서 가차 없이 비판하고, 즉시 업그레이드된 v2 최종본을 작성해 줘.\n\n1. \"이건 너무 뻔하다\" 싶은 일반론 문장 3개를 찾아내고, 현장 실무자만 아는 구체적 디테일·수치·스크립트로 교체하라.\n2. 실행 과정에서 가장 먼저 터질 현실적 병목(시간 부족, 거절, 예산 초과 등) 2가지를 짚고, 각각의 Plan B를 추가하라.\n3. 전체 내용을 더 짧고 선명하게 압축하되, 바로 복사해서 팀원이나 고객에게 쓸 수 있는 [실전 템플릿/문구]를 1개 이상 포함하라.\n</critique_and_upgrade>\n\n<output_format>\n[Part A: 1차 답변의 핵심 약점 3줄 진단]\n[Part B: 약점을 완벽히 보완한 최종 v2 실행안 (복붙용)]\n</output_format>"
       }
     ]
+  },
+  {
+    "key": "07",
+    "cat": "클로드·플러그인",
+    "title": "클로드 효율 10배 올려주는 필수 플러그인 8개 총정리",
+    "tip": "공식 링크 + 설치 명령어 + 실패 없는 세팅 주의사항까지 한 번에 복사하세요.",
+    "steps": [
+      {
+        "short": "1. 플러그인 8종",
+        "ai": "필수 플러그인 8개 공식 링크 총정리",
+        "copyLabel": "플러그인 8개 전체 목록 복사하기 (1/2)",
+        "guide": "💡 영상에 소개된 8개 플러그인의 공식 링크와 설치 명령어를 한눈에 확인하고, 한 번에 복사해 메모장에 저장하세요.",
+        "prompt": "[클로드 효율 10배 올려주는 필수 플러그인 8개 총정리]\n\n1. Remotion & Hyperframes\n- 기능: 코드 기반 60fps 모션그래픽·영상 자동 제작\n- 공식 링크: https://remotion.dev / https://github.com/remotion-dev/remotion\n- 설치 명령어: npx create-video@latest\n\n2. Impeccable & Taste Skill\n- 기능: AI 티 없는 상용급 웹 디자인·UI 시스템\n- 핵심 설명: 에이전트용 디자인 어휘·Anti-Slop 프론트엔드 프레임워크\n\n3. MarkItDown\n- 기능: Microsoft 공식 문서 마크다운 변환 · 토큰 대폭 절약\n- 공식 링크: https://github.com/microsoft/markitdown\n- 설치 명령어: pip install markitdown\n\n4. Agent Reach\n- 기능: 인스타·유튜브·웹 데이터 실시간 수집 에이전트\n- 공식 링크: https://github.com/Panniantong/Agent-Reach\n\n5. Agent Browser\n- 기능: 클로드 웹 브라우저 직접 클릭·입력·자동화\n- 공식 링크: https://github.com/browser-use/agent-browser\n- 설치 명령어: npx agent-browser install --claude\n\n6. Prompts.chat\n- 기능: 전 세계 2,300+ 검증 프롬프트 라이브러리\n- 공식 링크: https://prompts.chat/prompts\n\n7. ECC Harness\n- 기능: 해커톤 우승 클로드 코드 실전 하네스·워크플로우\n- 공식 링크: https://github.com/affaan-m/everything-claude-code\n\n8. Graphify\n- 기능: 라이브 AST + 의존성 그래프로 클로드 토큰 최대 70% 절감\n- 공식 링크: https://graphify.dev/knowledge-graphs\n- 설치 명령어: pip install graphify-mcp && graphify init\n\n[실패 없는 세팅 주의사항 3줄]\n- 8개를 한 번에 다 설치하지 말고, 오늘 바로 쓸 1~2개(예: MarkItDown + Prompts.chat)부터 순차 연결하세요.\n- MCP/CLI 플러그인 설치 후에는 Claude Code 또는 앱을 1회 재시작해야 정상 인식됩니다.\n- GitHub 오픈소스 툴은 설치 전 공식 저장소 README의 최신 Node/Python 요구 버전을 먼저 확인하세요."
+      },
+      {
+        "short": "2. 설치 명령어",
+        "ai": "터미널 1클릭 설치 명령어 4종",
+        "copyLabel": "설치 명령어 4종 한 번에 복사하기 (2/2)",
+        "guide": "💡 Mac은 '터미널', Windows는 'PowerShell'에서 바로 쓸 플러그인 명령어만 골라 복사해 실행하세요. (설치 전 공식 README의 최신 Node/Python 요구 버전 확인 권장)",
+        "commands": [
+          {
+            "label": "① Remotion & Hyperframes",
+            "desc": "코드 기반 60fps 모션그래픽·영상 자동 제작 프로젝트 생성",
+            "cmd": "npx create-video@latest"
+          },
+          {
+            "label": "② MarkItDown (Microsoft 공식)",
+            "desc": "PDF·문서를 마크다운으로 변환해 클로드 토큰 대폭 절약",
+            "cmd": "pip install markitdown"
+          },
+          {
+            "label": "③ Agent Browser",
+            "desc": "클로드가 웹 브라우저를 직접 클릭·입력·자동화하도록 연결",
+            "cmd": "npx agent-browser install --claude"
+          },
+          {
+            "label": "④ Graphify",
+            "desc": "라이브 AST + 의존성 그래프로 클로드 토큰 최대 70% 절감",
+            "cmd": "pip install graphify-mcp && graphify init"
+          }
+        ],
+        "prompt": "npx create-video@latest\npip install markitdown\nnpx agent-browser install --claude\npip install graphify-mcp && graphify init"
+      }
+    ],
+    "bonusTips": [
+      {
+        "title": "① 한 번에 다 설치 금지 — 1~2개부터 순차 연결",
+        "body": "8개를 한 번에 다 설치하지 말고, 오늘 바로 쓸 1~2개(예: MarkItDown + Prompts.chat)부터 순차 연결하세요."
+      },
+      {
+        "title": "② 설치 후 Claude 1회 재시작 필수",
+        "body": "MCP/CLI 플러그인 설치 후에는 Claude Code 또는 앱을 1회 재시작해야 정상 인식됩니다."
+      },
+      {
+        "title": "③ 최신 Node/Python 요구 버전 먼저 확인",
+        "body": "GitHub 오픈소스 툴은 설치 전 공식 저장소 README의 최신 Node/Python 요구 버전을 먼저 확인하세요."
+      }
+    ]
   }
 ]
