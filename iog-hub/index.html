@@ -2487,6 +2487,33 @@
       render();
     }
 
+    const CAPCUT_DONE_KEY = 'iog_capcut_done_v1';
+    function loadCapcutDoneMap() {
+      try { return JSON.parse(localStorage.getItem(CAPCUT_DONE_KEY) || '{}'); } catch { return {}; }
+    }
+    async function markCapcutDone(chId, draftName, btn) {
+      if (!chId || !draftName) return;
+      const doneKey = chId + '::' + draftName;
+      const map = loadCapcutDoneMap();
+      map[doneKey] = Date.now();
+      try { localStorage.setItem(CAPCUT_DONE_KEY, JSON.stringify(map)); } catch {}
+      if (HUB_DATA && Array.isArray(HUB_DATA.channels)) {
+        const ch = HUB_DATA.channels.find(c => c.id === chId);
+        if (ch && Array.isArray(ch.capcut_queue)) {
+          ch.capcut_queue = ch.capcut_queue.filter(x => String(x.draft_name || '') !== draftName);
+        }
+      }
+      render();
+      showToast('✅ ' + draftName.replace(/_/g, ' ') + ' 업로드 완료 처리');
+      try {
+        await fetch(YMT_BRIDGE_URL + '/api/mark-capcut-done', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ channel_id: chId, draft_name: draftName }),
+        });
+      } catch (e) {}
+    }
+
     function loadCapcutPlans() {
       try { return JSON.parse(localStorage.getItem(CAPCUT_PLAN_KEY) || '{}'); } catch { return {}; }
     }
@@ -2728,7 +2755,9 @@
           const num = epNumOrder(ep);
           if (num < 9999) hubTrackNums.add(tr + ':' + num);
         });
+        const capcutDoneMap = loadCapcutDoneMap();
         const capcutQueue = (ch.capcut_queue || []).filter(cd => {
+          if (capcutDoneMap[ch.id + '::' + String(cd.draft_name || '')]) return false;
           if (spec.track === 'longform' && cd.track !== 'longform') return false;
           if (spec.track === 'shorts' && cd.track === 'longform') return false;
           const cdTr = cd.track === 'longform' ? 'longform' : 'shorts';
@@ -5222,7 +5251,8 @@
               ? ('launchExportedDraft(this, \'' + escJs(r.ch.id) + '\', \'' + escJs(expFile) + '\', \'' + escJs(shortD) + '\', ' + (c.isLong ? 'true' : 'false') + ')')
               : ('openCapcutApp(\'' + escJs(dName) + '\', null)');
             html += '<td><div class="scard capcut" style="' + (isExp ? 'border-color:#0d9488;background:#f0fdfa;' : '') + '" title="' + (isExp ? ('내보내기 완료(바로 업로드): ' + esc(expFile || dName)) : ('캡컷 프로젝트: ' + esc(dName))) + '" onclick="' + cardClick + '">'
-              + '<div class="scard-top"><span class="scard-tag capcut" style="' + (isExp ? 'background:#ccfbf1;color:#0f766e;' : '') + '">' + (isExp ? '📦 내보내기 완료 (미업로드)' : '🎬 캡컷 대기') + '</span></div>'
+              + '<div class="scard-top"><span class="scard-tag capcut" style="' + (isExp ? 'background:#ccfbf1;color:#0f766e;' : '') + '">' + (isExp ? '📦 내보내기 완료 (미업로드)' : '🎬 캡컷 대기') + '</span>'
+              + '<button type="button" onclick="event.stopPropagation(); markCapcutDone(\'' + escJs(r.ch.id) + '\', \'' + escJs(dName) + '\', this)" title="이미 직접 업로드 완료 — 목록에서 숨김" style="border:1px solid #cbd5e1;background:#fff;color:#475569;border-radius:6px;padding:1px 6px;font-size:10.5px;font-weight:800;cursor:pointer;line-height:1.4;flex-shrink:0;">✓ 올림</button></div>'
               + '<div class="scard-title">' + lfBadge + esc(shortD) + '</div>'
               + (!IS_MOBILE_UA
                 ? (isExp && expFile
