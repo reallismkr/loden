@@ -1654,20 +1654,12 @@
               "sha256_8": "32e67594"
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-26",
-            "date_label": "2026-12-26(토)",
-            "time_pattaya": "16:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "16:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-26(토)]"
+          "publish_status": "published",
+          "schedule_note": "[2026-12-26(토)]",
+          "yt_title": "서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문",
+          "yt_video_id": "zbOnMUEp25Y",
+          "yt_reported_at": "2026-12-25 09:25",
+          "published_at": "2026-12-25 09:25"
         },
         {
           "episode_id": "SF03(L)_두부공정_우시고가도로전복_261224",
@@ -13975,7 +13967,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-25 09:17:11 KST",
+  "ct_synced_at": "2026-12-25 09:25:54 KST",
   "platform_missing": {
     "updated_at": "2026-12-25 07:25",
     "scanned_at": "2026-12-25T00:25:31.000Z",
