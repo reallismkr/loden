@@ -1389,7 +1389,7 @@
             || ((ch.id === '09_body3d' || ch.id === '10_bricklab') && !/(?:^|_)SH\d+|쇼츠|shorts/i.test(ep.episode_id || ''));
           const thumbBtnLabel = isLongThumb ? '📂 썸네일 위치 열기' : '📸 1·2·3순위 썸네일 사진 받기';
           const thumbBtnHtml = !/iPhone|iPad|Android/i.test(navigator.userAgent || '')
-            ? '<div><button class="btn-thumb-dl" onclick="extractThumbTop1(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(v0Name) + '\')">' + thumbBtnLabel + '</button></div><div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;"></div>'
+            ? '<div><button class="btn-thumb-dl" onclick="extractThumbTop1(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(v0Name) + '\')">' + thumbBtnLabel + '</button></div><div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;"></div>'
             : '';
           html += '<div class="thumb-note">🖼️ 추천 썸네일 프레임:<br>' + tgHtml + thumbBtnHtml + '</div>';
         }
@@ -1408,13 +1408,13 @@
         const totalMB = vidList.reduce((acc, v) => acc + (Number(v.sizeMB) || 0), 0);
         const unit = isImgBatch ? '장' : '개';
         const szTxt = totalMB > 0 ? ' · ' + totalMB.toFixed(2) + 'MB' : '';
-        html += '<button class="btn-save-photo" onclick="saveAllMediaToPhotos(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">'
+        html += '<button class="btn-save-photo" onclick="saveAllMediaToPhotos(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\')">'
           + '📱 전체 사진첩 저장 (' + vidList.length + unit + szTxt + ')</button>';
         html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
         vidList.forEach((v, vi) => {
           const rawFname = (v.filename || v.name || ('file_' + (vi + 1))).trim();
           const shortLbl = (v.name || v.filename || ((vi + 1) + '번')).replace(/\.(jpg|jpeg|png|webp|mp4)$/i, '');
-          html += '<button class="btn-dl" style="font-size:12px;padding:6px 10px;" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(rawFname) + '\')">📱 ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</button>';
+          html += '<button class="btn-dl" style="font-size:12px;padding:6px 10px;" onclick="saveVideoToPhotos(this, \'' + escJs(v.directUrl) + '\', \'' + escJs(rawFname) + '\')">📱 ' + esc(shortLbl) + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</button>';
         });
         html += '</div></details>';
       } else if (isMultiBatch) {
@@ -1423,7 +1423,7 @@
         const unit = isImgBatch ? '장' : '개';
         const icon = isImgBatch ? '🖼️' : '📦';
         const szTxt = totalMB > 0 ? ' · ' + totalMB.toFixed(2) + 'MB' : '';
-        html += '<button class="btn-dl" style="background:#2563eb;color:#fff;border-color:#2563eb;font-weight:700;" onclick="downloadAllEpisodeFiles(this, \'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\')">'
+        html += '<button class="btn-dl" style="background:#2563eb;color:#fff;border-color:#2563eb;font-weight:700;" onclick="downloadAllEpisodeFiles(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\')">'
           + icon + ' 전체 일괄 다운로드 (' + vidList.length + unit + szTxt + ')</button>';
         html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
         vidList.forEach((v, vi) => {
@@ -1439,7 +1439,7 @@
             const isImg = /\.(jpg|jpeg|png|webp|gif)\b/i.test(rawFname) || /\.(jpg|jpeg|png|webp|gif)(\?|$)/i.test(v.directUrl);
             const fname = isImg ? rawFname : (rawFname.replace(/\.mp4.*$/i, '') + '.mp4');
             const sz = v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '';
-            html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + esc(v.directUrl) + '\', \'' + esc(fname) + '\')">📱 사진첩 저장' + esc(sz) + '</button>';
+            html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + escJs(v.directUrl) + '\', \'' + escJs(fname) + '\')">📱 사진첩 저장' + esc(sz) + '</button>';
           } else if (v.downloadUrl) {
             const rawFname = (v.filename || v.name || 'video.mp4').trim();
             const isImg = /\.(jpg|jpeg|png|webp|gif)\b/i.test(rawFname);
@@ -1448,7 +1448,7 @@
             if (isImg) {
               html += '<a class="btn-dl" href="' + esc(directDl) + '" target="_blank" rel="noopener">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
             } else {
-              html += '<a class="btn-dl" href="' + esc(directDl) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + esc(directDl) + '\', \'' + esc(rawFname) + '\')">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
+              html += '<a class="btn-dl" href="' + esc(directDl) + '" target="_blank" rel="noopener" onclick="return smartDownloadVideo(event, this, \'' + escJs(directDl) + '\', \'' + escJs(rawFname) + '\')">' + lbl + (v.sizeMB ? ' (' + v.sizeMB + 'MB)' : '') + '</a>';
             }
           }
         });
@@ -1456,7 +1456,7 @@
       const ymtMeta = YMT_CHANNELS[ch.id];
       html += '</div>';
       if (ymtMeta && !/iPhone|iPad|Android/i.test(navigator.userAgent || '')) {
-        const epArg = '\'' + esc(ch.id) + '\', \'' + esc(ep.episode_id) + '\', \'' + esc(primaryVideoName) + '\'';
+        const epArg = '\'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(primaryVideoName) + '\'';
         html += '<div class="ymt-bar">';
         html += '<button class="btn-ymt" onclick="launchMultiUpload(this, ' + epArg + ', null)">' + esc(ymtMeta.label) + '</button>';
         if (ymtMeta.platforms.includes('youtube')) {
@@ -1482,7 +1482,7 @@
       chkItems.forEach(([k, lbl]) => {
         const on = !!chkState[k];
         html += '<label class="chk-pill' + (on ? ' checked' : '') + '"><input type="checkbox"' + (on ? ' checked' : '')
-          + ' onchange="toggleCheck(\'' + esc(ch.id) + '\',\'' + esc(ep.episode_id) + '\',\'' + k + '\', this.checked)">'
+          + ' onchange="toggleCheck(\'' + escJs(ch.id) + '\',\'' + escJs(ep.episode_id) + '\',\'' + k + '\', this.checked)">'
           + esc(lbl) + '</label>';
       });
       html += '</div>';
@@ -1492,7 +1492,7 @@
       if (dmTools.length) {
         const engineName = ch.id === '05_loden' ? 'InstantDM' : 'Zorcha';
         html += '<div class="dm-bar">';
-        html += '<button class="btn-dm-run" id="btnDmRun" onclick="triggerAutoDm(\'' + esc(ch.id) + '\',\'' + esc(ep.episode_id) + '\', this)">🚀 ' + engineName + ' 자동 DM 발행</button>';
+        html += '<button class="btn-dm-run" id="btnDmRun" onclick="triggerAutoDm(\'' + escJs(ch.id) + '\',\'' + escJs(ep.episode_id) + '\', this)">🚀 ' + engineName + ' 자동 DM 발행</button>';
         html += '<div id="dmStatusBox" class="dm-status-line">' + engineName + ' 연결 상태 확인 중...</div>';
         html += '</div>';
       }

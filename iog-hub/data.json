@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26 02:46 (파타야)",
+  "updated_at": "2026-12-26 03:01 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10385,6 +10385,105 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
         {
+          "episode_id": "EP13_SR71_Moving_Spike_Ramjet",
+          "episode_title": "EP13 — Why CIA SR-71 Engines Became Ramjets at 2,200 MPH",
+          "updated_at": "2026-12-26",
+          "folder_url": "https://drive.google.com/drive/folders/1rsBj2LnsIQEXAuczcsSXoJBKRnR8T0hZ",
+          "schedule_note": "[★최상단 필수★ 관련 동영상(Related Video) → SR-71 Blackbird 본편 롱폼 연결] · 예약 슬롯: 2026-12-26(토) 06:30 ICT (08:30 KST / 미국 동부 12/25 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군/SR-71 예비역 시드 고정댓글 필수",
+          "thumbnail_guide": "1순위: 00:05.5 (SR-71 J58 인렛 반단면 절개 + 청록 CAD 레이저 링 + 티타늄 이동식 스파이크 + 상단 '2,200 MPH' 골드 HUD) · 2순위: 00:24.0 (6개 바이패스 파이프를 통해 800°F 압축 공기가 터빈을 우회해 흘러가는 단면 + 상단 '80% BYPASS' HUD) · 3순위: 00:38.5 (85,000ft 성층권에서 쌍발 애프터버너를 뿜으며 질주하는 SR-71 후방 샷 + 상단 '85,000 FT' HUD)",
+          "videos": [
+            {
+              "name": "EP13_ArmorCutaway_SR71Ramjet_720p.mp4",
+              "sizeMB": 23.94,
+              "viewUrl": "https://drive.google.com/file/d/18lAub1nP_5PfcRG4RIxSFllkLDF-7Yoa/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=18lAub1nP_5PfcRG4RIxSFllkLDF-7Yoa&export=download&confirm=t",
+              "filename": "EP13_ArmorCutaway_SR71Ramjet_720p.mp4",
+              "sha256_8": "a404b2b2",
+              "directUrl": "./media/08_armor_cutaway_EP13_SR71_Moving_Spike_Ramjet_a404b2b2.mp4"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 앞 5단어 CIA + 2,200 MPH 임페리얼 단위)",
+                  "note": "CIA SR-71 엔진이 시속 2,200 MPH에서 램제트로 변신하는 이유",
+                  "text": "Why CIA SR-71 Engines Became Ramjets at 2,200 MPH"
+                },
+                {
+                  "label": "제목 2안 (스파이크 26인치 물리 훅형)",
+                  "note": "시속 2,200 MPH에서 26인치 뒤로 움직이는 CIA SR-71 티타늄 스파이크의 비밀",
+                  "text": "Why CIA SR-71 Engine Spikes Move 26 Inches at 2,200 MPH"
+                },
+                {
+                  "label": "제목 3안 (미사일 회피 + 85,000 FT 스케일형)",
+                  "note": "고도 85,000피트에서 모든 미사일을 따돌린 CIA SR-71 램제트 엔진 해부",
+                  "text": "How CIA SR-71 Ramjets Outran Every Missile at 85,000 FT"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 미군/항공 전용 태그 4개만)",
+                  "text": "Why did the CIA's SR-71 Blackbird transform its J58 jet engines into pure ramjets at 2,200 MPH?\n\nInside Lockheed Skunk Works' Mach 3+ turboramjet cutaway:\n• The Mach 3 Wall: normal jet turbines choke and shred apart when supersonic shockwaves slam straight into the compressor blades\n• 26-Inch Retracting Titanium Spike: onboard computers slid the inlet cone backward 26 inches, trapping the supersonic shockwave inside the nacelle to slow intake air down to subsonic speed\n• 800°F Air & 6 Bypass Pipes: even slowed down, intake air roasted at 800°F—so six massive bleed-bypass tubes routed 80% of the compressed airflow straight around the turbine core\n• 3,200°F Ramjet Afterburner: dumping that high-pressure bypass air straight into the afterburner turned the J58 into a pure ramjet—letting the SR-71 cruise at 85,000 feet and outrun every surface-to-air missile ever fired\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of U.S. defense, Skunk Works, and aerospace systems.\n\n#usairforce #sr71blackbird #militaryengineering #aerospace"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (미 공군·SR-71 정비사·예비역 시드)",
+                  "note": "SR-71/J58·공군 엔진 정비사 등판 유도 + SR-71 본편 롱폼 연결 체크 필수",
+                  "text": "Any former U.S. Air Force propulsion techs or SR-71 fans in here — what actually happened inside the cockpit during an inlet unstart when that spike lost the shockwave at Mach 3? 👇"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용 · 영상 언어 English (United States) 고정)",
+                  "text": "CIA,SR-71 Blackbird,J58 engine,turboramjet,moving inlet spike,Skunk Works,2200 MPH,85000 feet,Mach 3 jet engine,bypass pipes,afterburner physics,U.S. Air Force,aerospace engineering,3D cutaway,Armor Cutaway,military engineering"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "Why did the CIA's SR-71 Blackbird turn its jet engines into pure ramjets at 2,200 MPH?\n\nNormal jet engines die at Mach 3 because supersonic shockwaves shred the compressor blades. So Skunk Works built a moving titanium inlet spike that slid 26 inches backward, trapping the shockwave inside to slow the air down.\n\nEven then, intake air hit 800°F—so six massive bypass pipes routed 80% of the airflow straight around the turbine and blasted it directly into the 3,200°F afterburner. At 85,000 feet, that moving spike let the SR-71 outrun every missile ever fired.\n\nWho here knows what an SR-71 inlet unstart felt like at Mach 3? 👇\n\n#usairforce #sr71blackbird #militaryengineering #aerospace #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: at Mach 3.2, more than 50% of the SR-71's total thrust actually came from the shockwave pressure inside the inlet cone—not the turbine blades themselves! Which Skunk Works aircraft system should we cut open in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "Why CIA SR-71 engines morphed into pure ramjets at 2,200 MPH.\n\n• The Mach 3 Problem: supersonic shockwaves shred ordinary turbine blades apart\n• 26-Inch Titanium Spike: Skunk Works computers retracted the cone backward to trap the shockwave and slow intake air\n• 6 Bypass Pipes: at 800°F, 80% of compressed air bypassed the turbine core completely\n• 3,200°F Ramjet Thrust: blasting compressed air straight into the afterburner let the SR-71 cruise at 85,000 feet and outrun every missile ever fired\n\nSave this for your next aerospace propulsion breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "A jet engine that literally rewires itself into a ramjet at 2,200 MPH — is the J58 the greatest engine ever built? 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "Why CIA SR-71 engines became ramjets at 2,200 MPH ✈️🔥\n\n#usairforce #sr71blackbird #militaryengineering #aerospace #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Any Air Force jet engine mechanics here? Could anything today beat the J58 at 85,000 feet? 👇"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2026-12-26",
+          "pinned_time_pattaya": "06:30"
+        },
+        {
           "episode_id": "EP12_EMALS_Catapult",
           "episode_title": "EP12 — Why U.S. Navy Carriers Ditched Steam for 100-MW Magnets",
           "updated_at": "2026-12-24",
@@ -11164,8 +11263,7 @@
               "filename": "SF01(L)_SR71_CIA_Soviet_Titanium_261215.mp4",
               "sizeMB": 21.22,
               "viewUrl": "https://drive.google.com/file/d/1A4DXZBH3jZ3uMbzpmnrlepd6oDEYPXAI/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1A4DXZBH3jZ3uMbzpmnrlepd6oDEYPXAI&export=download&confirm=t",
-              "directUrl": "./media/08_armor_cutaway_SF01(L)_SR71_CIA_Soviet_Titanium_261215.mp4"
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1A4DXZBH3jZ3uMbzpmnrlepd6oDEYPXAI&export=download&confirm=t"
             }
           ],
           "published_at": "2026-12-17 08:00",
@@ -11791,105 +11889,6 @@
           "yt_video_id": "OtTm_MYvHTw",
           "yt_views": 1425,
           "yt_title": "Why Modern Tanks Strap Actual Explosives to the Outside of Their Own Armor"
-        },
-        {
-          "episode_id": "EP07_Cheyenne_Mountain_1319_Springs",
-          "episode_title": "EP07 — Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs",
-          "updated_at": "2026-12-09",
-          "folder_url": "https://drive.google.com/drive/folders/1u4MWIhuk9o5H7OynIUKXmt0DgOPi00Yj",
-          "schedule_note": "[2026-12-12(토)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
-          "thumbnail_guide": "1순위: 00:38.5 (화강암 지하 동굴 강철 빌딩 하부 1,319개 거대 브론즈-골드 스프링 군집 + 상단 '1,319 SPRINGS' 골드 HUD) · 2순위: 00:03.5 (2,000ft 화강암 산맥 청록 레이저 반단면 절개 + '2,000 FT DEEP' 골드 HUD) · 3순위: 00:56.0 (붉은 지진파 속 고요히 떠 있는 지하 강철 도시 풀샷 + 'FLOATING CITY' 골드 HUD)",
-          "videos": [
-            {
-              "name": "EP07_ArmorCutaway_CheyenneSprings_720p.mp4",
-              "sizeMB": 71.78,
-              "viewUrl": "https://drive.google.com/file/d/1XUFJk0XHE589JPEwTDUULuo34D6MLoAp/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1XUFJk0XHE589JPEwTDUULuo34D6MLoAp&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
-                  "note": "미국 최심부 핵벙커 건물 전체가 1,319개 거대 스프링 위에 떠 있는 이유",
-                  "text": "Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs"
-                },
-                {
-                  "label": "제목 2안 (공학 역설형)",
-                  "note": "왜 2,000ft 화강암 지하 요새를 바닥에 볼트로 고정하지 않았을까?",
-                  "text": "Why the U.S. Didn't Bolt Its Deepest Underground Bunker to the Floor"
-                },
-                {
-                  "label": "제목 3안 (스케일 충격형)",
-                  "note": "개당 1,000파운드 스프링 1,319개 위에 떠 있는 지하 강철 도시",
-                  "text": "Inside the Underground Steel City Floating on 1,000-Pound Springs"
-                },
-                {
-                  "label": "유튜브 본문 (Description · 해시태그 포함)",
-                  "text": "Buried 2,000 feet inside solid Colorado granite behind 25-ton steel blast doors, the Cheyenne Mountain Complex isn't bolted to the rock—the entire underground city floats on 1,319 giant steel coil springs.\n\nWhy solid granite creates a hidden seismic trap:\n• 2,000 FT Granite + 25-Ton Blast Doors: blocks direct surface shockwaves and electromagnetic pulses\n• The Seismic Hammer Problem: solid rock transmits violent ground shockwaves that would snap steel beams and shred command systems inside bolted buildings\n• 1,319 Giant Springs (1,000 LBS Each): fifteen three-story steel buildings sit on colossal shock-isolation coils, swaying up to 12 inches in any direction\n• Flexible Armored Utility Joints: every water, air, and power conduit bends like an accordion so nothing rips apart while the granite mountain shakes\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme defense, aerospace, and structural physics.\n\n#engineering #cheyennemountain #bunker #structuralengineering #physics #3danimation #armorcutaway #shorts"
-                },
-                {
-                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
-                  "note": "25톤 강철 방폭문 vs 1,000파운드 거대 스프링 1,319개 중 더 미친 공학 선택 토론 유도",
-                  "text": "25-ton solid steel blast doors vs. 1,319 giant 1,000-pound springs floating an entire underground city—which engineering solution is crazier? 👇\n\nWhich underground fortress or armored machine should we cut open in 3D next?"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "Cheyenne Mountain Complex,nuclear bunker engineering,1319 giant springs,25 ton blast doors,NORAD underground base,seismic isolation springs,underground steel city,2000 feet granite,flexible armored joints,structural engineering,defense engineering,3D cutaway animation,Armor Cutaway,physics"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "Why is America's toughest underground bunker—buried 2,000 feet inside solid granite—floating on 1,319 giant steel springs?\n\nEngineers carved deep into Cheyenne Mountain and sealed the tunnels behind 25-ton steel blast doors. But solid granite hides a fatal trap: a huge surface blast turns the mountain into a violent hammer, firing seismic shockwaves straight through the rock.\n\nIf the fifteen three-story steel buildings were bolted to the floor, that ground shock would snap structural beams in milliseconds. So engineers lifted the entire steel city onto 1,319 giant coil springs—each weighing 1,000 pounds—and fitted every water and power line with flexible armored joints so the buildings can safely sway 12 inches in any direction.\n\n25-ton blast doors or 1,319 giant springs—which piece of Cold War engineering blows your mind more? 👇\n\n#engineering #cheyennemountain #bunker #structuralengineering #physics #armorcutaway"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "Fun fact: each of the 1,319 steel springs under Cheyenne Mountain weighs about 1,000 pounds—roughly the weight of a grand piano! What underground fortress should we dissect in 3D next?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
-                  "text": "Why America's deepest nuclear bunker isn't bolted to the rock—it floats on 1,319 giant springs.\n\n• 2,000 FT Granite & 25-Ton Doors: built deep inside Cheyenne Mountain to block surface shockwaves and EMP\n• The Seismic Trap: solid granite transmits violent ground shockwaves that would snap bolted steel buildings\n• 1,319 Giant Springs: 15 three-story steel buildings float on 1,000-pound coil springs, swaying up to 12 inches in any direction\n• Flexible Armored Joints: every water and power pipe bends smoothly so nothing snaps when the mountain shakes\n\nSave this for your next extreme engineering breakdown."
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "25-ton blast doors vs. 1,319 giant 1,000-pound springs floating a steel city—which feature is crazier? Drop your take below 👇"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
-                  "text": "Why America's deepest nuclear bunker floats on 1,319 giant 1,000-pound steel springs inside a mountain 🏔️⚙️\n\n#engineering #cheyennemountain #bunker #physics #armorcutaway"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "25-ton blast doors or 1,319 giant springs—which one is crazier? 👇"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "published_at": "2026-12-12 22:00",
-          "yt_video_id": "EiR4cA6qF9Q",
-          "yt_views": 1240,
-          "yt_title": "Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs"
         }
       ],
       "ct_schedule": [
@@ -13975,8 +13974,8 @@
   ],
   "ct_synced_at": "2026-12-26 04:46:24 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 02:46",
-    "scanned_at": "2026-12-25T19:22:44.000Z",
+    "updated_at": "2026-12-26 02:49",
+    "scanned_at": "2026-12-25T19:49:56.492Z",
     "total_missing": 7,
     "channels": [
       {
@@ -14976,7 +14975,7 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_title": "[캡션 없음]",
                 "scanned_date": "12/25"
               },
               {
@@ -15313,7 +15312,7 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_title": "[캡션 없음]",
                 "scanned_date": "12/25"
               },
               {
