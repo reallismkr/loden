@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 16:03 (파타야)",
+  "updated_at": "2026-12-25 16:15 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -136,19 +136,11 @@
               "sha256_8": "b47ddc11"
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-25",
-            "date_label": "2026-12-25(금)",
-            "time_pattaya": "18:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "18:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "unlisted",
+          "published_at": "2026-12-25 18:07",
+          "yt_video_id": "96D1FoNRnzo",
+          "yt_views": 0,
+          "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -253,7 +245,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 65902,
+          "yt_views": 67061,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -335,7 +327,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 13925,
+          "yt_views": 13942,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -417,7 +409,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 388844,
+          "yt_views": 389732,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -587,7 +579,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 09:00",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 21563,
+          "yt_views": 21590,
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
         },
         {
@@ -671,7 +663,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 179825,
+          "yt_views": 179809,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -755,7 +747,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 368549,
+          "yt_views": 368546,
           "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유"
         },
         {
@@ -829,7 +821,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 14134
+          "yt_views": 14147
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -909,7 +901,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 23041
+          "yt_views": 23068
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -993,7 +985,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 53334
+          "yt_views": 53447
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1341,7 +1333,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 65902
+          "views": 67061
         },
         {
           "video_id": "V94wswYf0JE",
@@ -1350,7 +1342,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 14134
+          "views": 14147
         },
         {
           "video_id": "xbuPNUh_IsA",
@@ -1359,7 +1351,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 13925
+          "views": 13942
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1379,7 +1371,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 23041
+          "views": 23068
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1388,7 +1380,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 53334
+          "views": 53447
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1397,7 +1389,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 388844
+          "views": 389732
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1424,7 +1416,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 21563
+          "views": 21590
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1451,7 +1443,7 @@
           "published_at": "2026-12-15 21:00",
           "is_short": true,
           "track": "shorts",
-          "views": 25511
+          "views": 25510
         },
         {
           "video_id": "x44hlWELUfQ",
@@ -1469,7 +1461,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 179825
+          "views": 179809
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1496,7 +1488,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 368549
+          "views": 368546
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1551,15 +1543,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 9242
-        },
-        {
-          "video_id": "ThGod25_mJc",
-          "title": "“한국이 마하 6 벽을 뚫었습니다” 발칵, 中 공영방송 비판 36일만에 韓 충격발표하자 전세계 외신 ‘오직 美 그리고 韓’ 유일 괴물엔진 탄생",
-          "status": "published",
-          "published_at": "2026-12-01 14:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 85639
         }
       ],
       "capcut_queue": []
@@ -1698,13 +1681,13 @@
           "updated_at": "2026-12-25",
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "16:00",
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "schedule_note": "[2026-12-25(금)]",
           "yt_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유",
           "yt_video_id": "BW2wJbkj4gY",
           "yt_reported_at": "2026-12-25 09:49",
           "published_at": "2026-12-25 18:00",
-          "yt_views": 0
+          "yt_views": 1
         },
         {
           "episode_id": "EP20",
@@ -1955,7 +1938,7 @@
           "yt_video_id": "HGiJV0MlmR0",
           "yt_reported_at": "2026-12-24 06:34",
           "published_at": "2026-12-24 18:00",
-          "yt_views": 4014
+          "yt_views": 4096
         },
         {
           "episode_id": "SF02(L)_두부공정_기둥속스티로폼_261221",
@@ -2213,7 +2196,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 38919
+          "yt_views": 39158
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2629,7 +2612,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 121430,
+          "yt_views": 121638,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -2724,7 +2707,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 128451,
+          "yt_views": 128679,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -2824,7 +2807,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 29592,
+          "yt_views": 29619,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -2924,7 +2907,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 11913,
+          "yt_views": 11944,
           "yt_title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패"
         },
         {
@@ -3222,11 +3205,11 @@
         {
           "video_id": "BW2wJbkj4gY",
           "title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유",
-          "status": "scheduled",
+          "status": "published",
           "published_at": "2026-12-25 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 1
         },
         {
           "video_id": "zbOnMUEp25Y",
@@ -3244,7 +3227,7 @@
           "published_at": "2026-12-24 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 4014
+          "views": 4096
         },
         {
           "video_id": "r-OgxPUxsfg",
@@ -3271,7 +3254,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 38919
+          "views": 39158
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3298,7 +3281,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 121430
+          "views": 121638
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3307,7 +3290,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 29592
+          "views": 29619
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -3316,7 +3299,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 128451
+          "views": 128679
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3325,7 +3308,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 11913
+          "views": 11944
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -9281,7 +9264,7 @@
           "yt_video_id": "YsfnSMT7pIY",
           "yt_reported_at": "2026-12-24 06:38",
           "published_at": "2026-12-24 20:30",
-          "yt_views": 3204
+          "yt_views": 3229
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -10193,7 +10176,7 @@
           "published_at": "2026-12-24 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3204
+          "views": 3229
         },
         {
           "video_id": "6hdxmwAjn0M",
@@ -13078,7 +13061,7 @@
               ]
             }
           ],
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "yt_title": "식빵 곰팡이 초록 부분만 떼고 먹으면 벌어지는 충격 일",
           "yt_video_id": "1F5TG-KrXe4",
           "yt_reported_at": "2026-12-22 11:15",
@@ -13826,6 +13809,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "1F5TG-KrXe4",
+          "title": "식빵 곰팡이 초록 부분만 떼고 먹으면 벌어지는 충격 일",
+          "status": "published",
+          "published_at": "2026-12-25 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "fEU_FeM0Dfg",
           "title": "어제 남긴 밥 상온에 뒀다 볶아 먹으면 큰일나는 진짜 이유",
           "status": "published",
@@ -13851,15 +13843,6 @@
           "is_short": false,
           "track": "longform",
           "views": 5
-        },
-        {
-          "video_id": "1F5TG-KrXe4",
-          "title": "식빵 곰팡이 초록 부분만 떼고 먹으면 벌어지는 충격 일",
-          "status": "scheduled",
-          "published_at": "2026-12-25 18:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 0
         },
         {
           "video_id": "TeDTbbxda0w",
@@ -13937,9 +13920,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-25 18:00:21 KST",
+  "ct_synced_at": "2026-12-25 18:15:45 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 16:03",
+    "updated_at": "2026-12-25 16:15",
     "scanned_at": "2026-12-25T09:03:38.000Z",
     "total_missing": 0,
     "channels": [
@@ -15063,23 +15046,80 @@
         "yt_url": "https://www.youtube.com/@archgenius_kr/shorts",
         "has_lf": false,
         "youtube_sf": {
-          "id": "HGiJV0MlmR0",
-          "title": "일본·중국 동시 꺾은 3조 원 세계 1위 다리 비밀",
-          "thumb": "https://i.ytimg.com/vi/HGiJV0MlmR0/maxresdefault.jpg",
-          "date": "12/24",
-          "date_ymd": "2026-12-24",
-          "days_ago": 1,
-          "url": "https://www.youtube.com/watch?v=HGiJV0MlmR0",
+          "id": "BW2wJbkj4gY",
+          "title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유",
+          "thumb": "https://i.ytimg.com/vi/BW2wJbkj4gY/maxresdefault.jpg",
+          "date": "12/25",
+          "date_ymd": "2026-12-25",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=BW2wJbkj4gY",
           "is_scheduled": false,
           "is_long": false,
-          "duration_sec": 73,
-          "hub_episode_id": "EP19_김대한_튀르키예_차나칼레대교",
-          "hub_episode_title": "[EP19] 일본·중국 동시 꺾은 3조 원 세계 1위 다리 비밀",
-          "video_filename": "EP19_김대한_튀르키예_차나칼레대교.mp4",
+          "duration_sec": 55,
+          "hub_episode_id": "SF03(L)_두부공정_우시고가도로전복_261224",
+          "hub_episode_title": "[파생 SF03(L)] 멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유",
+          "video_filename": "SF03(L)_두부공정_우시고가도로전복_261224.mp4",
           "local_mp4_matched": false
         },
         "youtube_lf": null,
         "episodes": [
+          {
+            "yt": {
+              "id": "BW2wJbkj4gY",
+              "title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유",
+              "thumb": "https://i.ytimg.com/vi/BW2wJbkj4gY/maxresdefault.jpg",
+              "date": "12/25",
+              "date_ymd": "2026-12-25",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=BW2wJbkj4gY",
+              "is_scheduled": false,
+              "is_long": false,
+              "duration_sec": 55,
+              "hub_episode_id": "SF03(L)_두부공정_우시고가도로전복_261224",
+              "hub_episode_title": "[파생 SF03(L)] 멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유",
+              "video_filename": "SF03(L)_두부공정_우시고가도로전복_261224.mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "kimdaehan:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당시 철강 코일을 실은 170톤급 초대형 트럭 2대가 가장 바깥쪽 차선을 동시에 통과했고, 넓은 상판 중앙을 기둥 하나로만 받치는 단일 교각·1점 지지 받침 구조에 엄청난 편심 전도 모멘트가 걸리며 상판 전체가 그대로 뒤집혔습니다. 한",
+                "scanned_date": "12/25 16:00"
+              },
+              {
+                "id": "facebook",
+                "key": "kimdaehan:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당시 철강 코일을 실은 170톤급 초대형 트럭 2대가 가장 바깥쪽 차선을 동시에 통과했고, 넓은 상판 중앙을 기둥 하나로만 받치는 단일 교각·1점 지지 받침 구조에 엄청난 편심 전도 모멘트가 걸리며 상판 전체가 그대로 뒤집혔습니다. 한",
+                "scanned_date": "12/25 16:00"
+              },
+              {
+                "id": "tiktok",
+                "key": "kimdaehan:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
+                "scanned_date": "12/25 18:00"
+              }
+            ],
+            "missing_count": 0
+          },
           {
             "yt": {
               "id": "HGiJV0MlmR0",
@@ -15217,36 +15257,36 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당시 철강 코일을 실은 170톤급 초대형 트럭 2대가 가장 바깥쪽 차선을 동시에 통과했고, 넓은 상판 중앙을 기둥 하나로만 받치는 단일 교각·1점 지지 받침 구조에 엄청난 편심 전도 모멘트가 걸리며 상판 전체가 그대로 뒤집혔습니다. 한",
-                "scanned_date": "12/25 16:00"
+                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
+                "scanned_date": "12/20"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당시 철강 코일을 실은 170톤급 초대형 트럭 2대가 가장 바깥쪽 차선을 동시에 통과했고, 넓은 상판 중앙을 기둥 하나로만 받치는 단일 교각·1점 지지 받침 구조에 엄청난 편심 전도 모멘트가 걸리며 상판 전체가 그대로 뒤집혔습니다. 한",
-                "scanned_date": "12/25 16:00"
+                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
+                "scanned_date": "12/20"
               },
               {
                 "id": "tiktok",
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-                "status": "scheduled",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
-                "scanned_date": "12/25 18:00"
+                "scanned_title": "일본이 기술 숨기자 전부 국산화해 4년 뒤 세계 1위 차나칼레대교까지 따낸 한국 🇰🇷 #이순신대교 #현수교 #한국기술력 #토목공학 #건축천재김대한",
+                "scanned_date": "12/23"
               }
             ],
             "missing_count": 0
@@ -15364,67 +15404,9 @@
               }
             ],
             "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "VwzgnppEoxE",
-              "title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국",
-              "thumb": "https://i.ytimg.com/vi/VwzgnppEoxE/maxresdefault.jpg",
-              "date": "12/19",
-              "date_ymd": "2026-12-19",
-              "days_ago": 6,
-              "url": "https://www.youtube.com/watch?v=VwzgnppEoxE",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 94,
-              "hub_episode_id": "20261213_17_이순신대교",
-              "hub_episode_title": "17호 — 이순신대교 (일본이 기술 숨긴 270m 다리, 전부 국산화한 한국)",
-              "video_filename": "EP17_김대한_이순신대교.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "kimdaehan:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "facebook",
-                "key": "kimdaehan:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "tiktok",
-                "key": "kimdaehan:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "일본이 기술 숨기자 전부 국산화해 4년 뒤 세계 1위 차나칼레대교까지 따낸 한국 🇰🇷 #이순신대교 #현수교 #한국기술력 #토목공학 #건축천재김대한",
-                "scanned_date": "12/23"
-              }
-            ],
-            "missing_count": 0
           }
         ],
         "scheduled_sf": [
-          "12/25",
           "12/26"
         ],
         "scheduled_lf": [],
@@ -15434,12 +15416,12 @@
             "key": "kimdaehan:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-            "status": "ok",
+            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
-            "scanned_date": "12/24",
+            "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당시 철강 코일을 실은 170톤급 초대형 트럭 2대가 가장 바깥쪽 차선을 동시에 통과했고, 넓은 상판 중앙을 기둥 하나로만 받치는 단일 교각·1점 지지 받침 구조에 엄청난 편심 전도 모멘트가 걸리며 상판 전체가 그대로 뒤집혔습니다. 한",
+            "scanned_date": "12/25 16:00",
             "missing_count": 0
           },
           {
@@ -15447,12 +15429,12 @@
             "key": "kimdaehan:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-            "status": "ok",
+            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
-            "scanned_date": "12/24",
+            "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당시 철강 코일을 실은 170톤급 초대형 트럭 2대가 가장 바깥쪽 차선을 동시에 통과했고, 넓은 상판 중앙을 기둥 하나로만 받치는 단일 교각·1점 지지 받침 구조에 엄청난 편심 전도 모멘트가 걸리며 상판 전체가 그대로 뒤집혔습니다. 한",
+            "scanned_date": "12/25 16:00",
             "missing_count": 0
           },
           {
@@ -15460,12 +15442,12 @@
             "key": "kimdaehan:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr",
-            "status": "ok",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
-            "scanned_date": "12/24",
+            "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
+            "scanned_date": "12/25 18:00",
             "missing_count": 0
           }
         ],
