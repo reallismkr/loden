@@ -14032,8 +14032,8 @@
   "ct_synced_at": "2026-12-26 07:05:02 KST",
   "platform_missing": {
     "updated_at": "2026-12-26 05:15",
-    "scanned_at": "2026-12-25T22:15:22.000Z",
-    "total_missing": 7,
+    "scanned_at": "2026-12-25T22:15:49.000Z",
+    "total_missing": 8,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14112,12 +14112,12 @@
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
                 "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-                "scanned_date": "12/26 05:15"
+                "scanned_date": "12/26 6:00"
               },
               {
                 "id": "tiktok",
@@ -14398,11 +14398,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "내",
-                "scanned_date": "12/21"
+                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -14417,7 +14417,7 @@
                 "scanned_date": "12/21"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14556,12 +14556,12 @@
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "profile_url": "https://www.facebook.com/realism.kr/videos",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“한 발에 40억, 수출 도장도 못 찍어줘” 유럽 6개국 배짱에 한국이 1조 9천억 쏟아부어 직접 만들기로 한 괴물 미사일. 중국 PL-15와 유럽 미티어마저 긴장시킨 KF-21 국산 장거리 공대공 미사일의 진짜 비밀, 풀버전으로 공개합니다.",
-                "scanned_date": "12/18"
+                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -14600,13 +14600,13 @@
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+            "profile_url": "https://www.facebook.com/realism.kr/reels/",
             "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-            "scanned_date": "12/26 05:15",
-            "missing_count": 0
+            "scanned_date": "12/26 6:00",
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -14622,7 +14622,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 2
+        "missing_count": 3
       },
       {
         "hub_ch_id": "06_beastmode",
