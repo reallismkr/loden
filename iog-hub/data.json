@@ -1659,20 +1659,12 @@
           "updated_at": "2026-12-25",
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "16:00",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-25",
-            "date_label": "2026-12-25(금)",
-            "time_pattaya": "16:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "16:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-25(금)]"
+          "publish_status": "published",
+          "schedule_note": "[2026-12-25(금)]",
+          "yt_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유",
+          "yt_video_id": "BW2wJbkj4gY",
+          "yt_reported_at": "2026-12-25 09:49",
+          "published_at": "2026-12-25 09:49"
         },
         {
           "episode_id": "EP20",
@@ -13982,7 +13974,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-25 09:47:56 KST",
+  "ct_synced_at": "2026-12-25 09:49:31 KST",
   "platform_missing": {
     "updated_at": "2026-12-25 07:49",
     "scanned_at": "2026-12-25T00:49:13.000Z",
