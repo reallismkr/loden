@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 07:27 (파타야)",
+  "updated_at": "2026-12-25 07:28 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -12146,10 +12146,10 @@
             "date": "2026-12-27",
             "date_label": "2026-12-27(일)",
             "time_pattaya": "05:30",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "05:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -12211,10 +12211,10 @@
             "date": "2026-12-26",
             "date_label": "2026-12-26(토)",
             "time_pattaya": "05:30",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "05:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -12225,7 +12225,7 @@
           "track": "longform",
           "is_short": false,
           "updated_at": "2026-12-25",
-          "publish_status": "ready",
+          "publish_status": "published",
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "05:30",
           "schedule_note": "[2026-12-25(금)] [2026-12-25(금) 07:30 KST / 05:30 파타야 피크 슬롯] 2K 마스터 + 썸네일 A/B/C 3종 + 정식 한국어 SRT 완비 · 비공개 업로드 후 yt_schedule_video.py로 예약시간 제어",
@@ -12323,18 +12323,10 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-25",
-            "date_label": "2026-12-25(금)",
-            "time_pattaya": "05:30",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "05:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "yt_title": "새벽 3시에 꼭 깨서 화장실 가는 이유 — 방광이 아니라 '이 장기' 신호입니다 3D",
+          "yt_video_id": "KWE_54DFenc",
+          "yt_reported_at": "2026-12-25 09:28",
+          "published_at": "2026-12-25 09:28"
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠03_야식후_왼쪽눕기",
@@ -13979,9 +13971,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-25 09:25:54 KST",
+  "ct_synced_at": "2026-12-25 09:28:15 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 07:27",
+    "updated_at": "2026-12-25 07:28",
     "scanned_at": "2026-12-25T00:25:31.000Z",
     "total_missing": 6,
     "channels": [
