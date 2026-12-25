@@ -1364,66 +1364,80 @@
         },
         {
           "video_id": "bWKfO-ZNIl8",
-          "title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+          "title": "[SF20] “한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 96691
+          "views": 96691,
+          "ep_label": "SF20",
+          "draft_name": "SF20_컨테이너형천무"
         },
         {
           "video_id": "V94wswYf0JE",
-          "title": "“K2전차.. 왜 벌써 왔나요” 취재하던 독일 기자도 경악한 ‘폴란드 덮은’ 360대 K-기갑 웨이브, 폴란드 전차병 딱 '한마디'에 전 유럽이 뒤집힌 진짜 이유",
+          "title": "[LF07] “K2전차.. 왜 벌써 왔나요” 취재하던 독일 기자도 경악한 ‘폴란드 덮은’ 360대 K-기갑 웨이브, 폴란드 전차병 딱 '한마디'에 전 유럽이 뒤집힌 진짜 이유",
           "status": "published",
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 14935
+          "views": 14935,
+          "ep_label": "LF07",
+          "draft_name": "LF07_폴란드K2전차_유럽방산충격"
         },
         {
           "video_id": "xbuPNUh_IsA",
-          "title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
+          "title": "[SF18] \"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
           "status": "published",
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 14568
+          "views": 14568,
+          "ep_label": "SF18",
+          "draft_name": "SF18_페루잠수함_JMW드라이기"
         },
         {
           "video_id": "GFkv1X4ht7E",
-          "title": "미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
+          "title": "[SF19] 미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 11201
+          "views": 11201,
+          "ep_label": "SF19",
+          "draft_name": "SF19_국산_장거리레이더"
         },
         {
           "video_id": "kmAHRILsrA8",
-          "title": "일본 \"550조 쏟아 핵잠 개발\" 큰소리 치다가, 최근 한국의 '괴물' 잠수함이 15년 앞선 실물 최초공개하자 日군사전문가마저 '충격' 선언, 외신들 일제히 \"이미 한국 승리\"",
+          "title": "[LF06] 일본 \"550조 쏟아 핵잠 개발\" 큰소리 치다가, 최근 한국의 '괴물' 잠수함이 15년 앞선 실물 최초공개하자 日군사전문가마저 '충격' 선언, 외신들 일제히 \"이미 한국 승리\"",
           "status": "published",
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 23899
+          "views": 23899,
+          "ep_label": "LF06",
+          "draft_name": "LF06_일본핵잠_VLS_장보고3역전"
         },
         {
           "video_id": "0HDwdnx9ipo",
-          "title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
+          "title": "[SF17] 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "status": "published",
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 56697
+          "views": 56697,
+          "ep_label": "SF17",
+          "draft_name": "SF17_1600도_전투기엔진"
         },
         {
           "video_id": "-4DaHh68RlY",
-          "title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
+          "title": "[SF16] 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 420743
+          "views": 420743,
+          "ep_label": "SF16",
+          "draft_name": "SF16_KF21_장거리미사일_터보제트팬"
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -3247,12 +3261,14 @@
         },
         {
           "video_id": "zbOnMUEp25Y",
-          "title": "서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문",
+          "title": "[EP20] 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문",
           "status": "scheduled",
           "published_at": "2026-12-26 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 0,
+          "ep_label": "EP20",
+          "draft_name": "EP20_김대한_서울지하_30톤방폭문"
         },
         {
           "video_id": "HGiJV0MlmR0",
@@ -6865,12 +6881,14 @@
         },
         {
           "video_id": "WDuPgES1tIk",
-          "title": "Why NYC Spent 50 Years Digging 700 Feet Underground",
+          "title": "[EP16] Why NYC Spent 50 Years Digging 700 Feet Underground",
           "status": "published",
           "published_at": "2026-12-25 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 97
+          "views": 97,
+          "ep_label": "EP16",
+          "draft_name": "EP16_Boston_Big_Dig_720p"
         },
         {
           "video_id": "1bnV3KXIhjQ",
@@ -6914,12 +6932,14 @@
         },
         {
           "video_id": "RbT75XB9_ZI",
-          "title": "Why This $350M San Francisco Skyscraper Is Leaning 2.5 Feet",
+          "title": "[EP12] Why This $350M San Francisco Skyscraper Is Leaning 2.5 Feet",
           "status": "published",
           "published_at": "2026-12-18 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 75
+          "views": 75,
+          "ep_label": "EP12",
+          "draft_name": "EP12_SF_Leaning_Tower_720p"
         },
         {
           "video_id": "5sQ7S15IRfY",
@@ -11977,12 +11997,14 @@
         },
         {
           "video_id": "yhvFI0e2gKo",
-          "title": "Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies",
+          "title": "[EP11] Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies",
           "status": "published",
           "published_at": "2026-12-19 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 475
+          "views": 475,
+          "ep_label": "EP11",
+          "draft_name": "EP11_ArmorCutaway_F22Gold_720p"
         },
         {
           "video_id": "6SchU1Wb9fQ",
@@ -12702,12 +12724,14 @@
         },
         {
           "video_id": "KWE_54DFenc",
-          "title": "새벽 3시에 꼭 깨서 화장실 가는 이유 — 방광이 아니라 '이 장기' 신호입니다 3D",
+          "title": "[EP03] 새벽 3시에 꼭 깨서 화장실 가는 이유 — 방광이 아니라 '이 장기' 신호입니다 3D",
           "status": "published",
           "published_at": "2026-12-25 10:30",
           "is_short": false,
           "track": "longform",
-          "views": 3
+          "views": 3,
+          "ep_label": "EP03",
+          "draft_name": "EP03_몸속3D_새벽3시화장실"
         },
         {
           "video_id": "5eYD-O90ZXg",
@@ -13965,12 +13989,14 @@
         },
         {
           "video_id": "tJ22ldSa3XY",
-          "title": "콜라에 멘토스 넣으면 3초 만에 7m 폭발하는 충격 이유",
+          "title": "[EP02] 콜라에 멘토스 넣으면 3초 만에 7m 폭발하는 충격 이유",
           "status": "published",
           "published_at": "2026-12-19 09:00",
           "is_short": false,
           "track": "longform",
-          "views": 1
+          "views": 1,
+          "ep_label": "EP02",
+          "draft_name": "EP02_브릭연구소_콜라멘토스"
         },
         {
           "video_id": "002sbS7hjww",
