@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26 02:15 (파타야)",
+  "updated_at": "2026-12-26 02:31 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -139,7 +139,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 42930,
+          "yt_views": 44125,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -245,7 +245,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 95003,
+          "yt_views": 95145,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -327,7 +327,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 14446,
+          "yt_views": 14452,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -409,7 +409,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 417871,
+          "yt_views": 418129,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -821,7 +821,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 14849
+          "yt_views": 14853
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -901,7 +901,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 23821
+          "yt_views": 23832
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -985,7 +985,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 56330
+          "yt_views": 56357
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1081,7 +1081,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 16053,
+          "yt_views": 16051,
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1333,7 +1333,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 42930
+          "views": 44125
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1342,7 +1342,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 95003
+          "views": 95145
         },
         {
           "video_id": "V94wswYf0JE",
@@ -1351,7 +1351,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 14849
+          "views": 14853
         },
         {
           "video_id": "xbuPNUh_IsA",
@@ -1360,18 +1360,16 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 14446
+          "views": 14452
         },
         {
           "video_id": "GFkv1X4ht7E",
-          "title": "[SF19] 미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
+          "title": "미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 11159,
-          "ep_label": "SF19",
-          "draft_name": "SF19_국산_장거리레이더"
+          "views": 11159
         },
         {
           "video_id": "kmAHRILsrA8",
@@ -1380,7 +1378,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 23821
+          "views": 23832
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1389,7 +1387,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 56330
+          "views": 56357
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1398,7 +1396,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 417871
+          "views": 418129
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1407,7 +1405,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 16053
+          "views": 16051
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1554,7 +1552,15 @@
           "views": 9260
         }
       ],
-      "capcut_queue": []
+      "capcut_queue": [
+        {
+          "draft_name": "SF19_국산_장거리레이더",
+          "ep_num": 19,
+          "track": "shorts",
+          "exported": true,
+          "exported_file": "SF19_국산_장거리레이더.mp4"
+        }
+      ]
     },
     {
       "id": "02_kimdaehan",
@@ -1696,7 +1702,7 @@
           "yt_video_id": "BW2wJbkj4gY",
           "yt_reported_at": "2026-12-25 09:49",
           "published_at": "2026-12-25 18:00",
-          "yt_views": 1277
+          "yt_views": 1353
         },
         {
           "episode_id": "EP20",
@@ -2205,7 +2211,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 44616
+          "yt_views": 44664
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2621,7 +2627,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 132692,
+          "yt_views": 132835,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -2916,7 +2922,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 12712,
+          "yt_views": 12780,
           "yt_title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패"
         },
         {
@@ -3218,7 +3224,7 @@
           "published_at": "2026-12-25 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1277
+          "views": 1353
         },
         {
           "video_id": "zbOnMUEp25Y",
@@ -3263,7 +3269,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 44616
+          "views": 44664
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3290,7 +3296,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 132692
+          "views": 132835
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3317,7 +3323,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 12712
+          "views": 12780
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -3335,7 +3341,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1544
+          "views": 1546
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -9307,7 +9313,7 @@
           "yt_video_id": "YsfnSMT7pIY",
           "yt_reported_at": "2026-12-24 06:38",
           "published_at": "2026-12-24 20:30",
-          "yt_views": 4472
+          "yt_views": 4492
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -9845,7 +9851,7 @@
           "schedule_note": "[2026-12-17(목)]",
           "published_at": "2026-12-17 20:30",
           "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 3118,
+          "yt_views": 3119,
           "yt_title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts"
         },
         {
@@ -10219,7 +10225,7 @@
           "published_at": "2026-12-24 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 4472
+          "views": 4492
         },
         {
           "video_id": "6hdxmwAjn0M",
@@ -10282,7 +10288,7 @@
           "published_at": "2026-12-17 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3118
+          "views": 3119
         },
         {
           "video_id": "J30p6M9NE3A",
@@ -13967,11 +13973,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-26 04:15:37 KST",
+  "ct_synced_at": "2026-12-26 04:31:02 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 02:15",
-    "scanned_at": "2026-12-25T18:48:05.179Z",
-    "total_missing": 4,
+    "updated_at": "2026-12-26 02:31",
+    "scanned_at": "2026-12-25T19:22:44.000Z",
+    "total_missing": 7,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14066,7 +14072,7 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공학🔥 #천무 #컨테이너미사일 #K방산 #한화에어로스페이스 #리얼리즘",
+                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공...",
                 "scanned_date": "12/24"
               }
             ],
@@ -14119,11 +14125,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7722889203163352326",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공학🔥 #천무 #컨테이너미사일 #K방산 #한화에어로스페이스 #리얼리즘",
+                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공...",
                 "scanned_date": "12/24"
               }
             ],
@@ -14176,7 +14182,7 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7722461599788879125",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -14225,19 +14231,19 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유 ✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요? 텍스트 리얼리즘",
-                "scanned_date": "12/24"
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
+                "scanned_date": "12/23"
               },
               {
                 "id": "tiktok",
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7722435051568286997",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍",
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레...",
                 "scanned_date": "12/23"
               }
             ],
@@ -14290,7 +14296,7 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7722144920525360392",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -14327,8 +14333,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "🇺🇸 \"암호키 안줄거임.\" 🇰🇷 \"? 우리 방 팠음ㅋ\" 그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다. 암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠. 근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다. 전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다. 전투기만 만든 게 아니라 이제 전장 방장까지 직접 먹어버린 KF-21, 응원하신다면 댓글로 한마디 남겨주세요!",
-                "scanned_date": "12/19"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/21"
               },
               {
                 "id": "facebook",
@@ -14339,15 +14345,15 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "한국이 '24,000파운드' 차세대 전투기 엔진 독자 개발 계획을 발표하자 중국이 발칵 뒤집혔습니다. ✔️ 미국 F414와 크기는 똑같은데 최대 출력 24,000파운드, 기본 추력 15% 이상 상향 목표 ✔️ 쇳물도 녹는 1,600도 단결정 날개 — 이미 세계 5번째 대형 가스터빈 독자 개발 완료 ✔️ 45년간 항공엔진 1만 대 생산 + 미국 핵심 부품 납품하던 실전 공장 인프라 완비 ✔️ 심장까지 국산화되면 미국 수출 승인 족쇄 해제 → KF-21 글로벌 직수출 폭발 이제는 진짜 만들 것 같아서 무섭기까지 하다는 평가, 여러분 생각은 어떠신가요? 텍스트 리얼리즘",
-                "scanned_date": "12/24"
+                "scanned_title": "내",
+                "scanned_date": "12/21"
               },
               {
                 "id": "tiktok",
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7721546366584900882",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -14404,11 +14410,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7721875798604418312",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "일본이 550조 쏟아부어 원잠·VLS 선언하자 외신이 한국 장보고-3에 15년 늦었다고 경악한 진짜 이유 #장영실함 #장보고3 #일본핵잠 #한국방산 #리얼리즘",
+                "scanned_title": "일본이 550조 쏟아부어 원잠·VLS 선언하자 외신이 한국 장보고-3에 15년 늦었다고 경악한 진짜 이유 #장영실함 #장보고...",
                 "scanned_date": "12/22"
               }
             ],
@@ -14461,11 +14467,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7721224510157950226",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "한 발 40억 갑질하던 유럽 6개국이 한국 마하4 국산 미사일에 경악한 진짜 이유ㄷㄷ #KF21 #국산미사일 #한국방산 #밀리터리 #터보제트팬",
+                "scanned_title": "한 발 40억 갑질하던 유럽 6개국이 한국 마하4 국산 미사일에 경악한 진짜 이유ㄷㄷ #KF21 #국산미사일 #한국방산 #밀...",
                 "scanned_date": "12/20"
               }
             ],
@@ -14506,11 +14512,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7720307918792609032",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 #국산미사일 #한국방산 #밀리터리 #리얼리즘",
+                "scanned_title": "한 발 40억 유럽 배짱에 1조 9천억 쏟아부은 KF-21 한국판 미티어, 중국·유럽이 동시에 경악한 진짜 이유 #KF21 ...",
                 "scanned_date": "12/18"
               }
             ],
@@ -14555,7 +14561,7 @@
             "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공학🔥 #천무 #컨테이너미사일 #K방산 #한화에어로스페이스 #리얼리즘",
+            "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공...",
             "scanned_date": "12/24",
             "missing_count": 1
           }
@@ -14643,8 +14649,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "수송기 옆구리에 105mm 육군 대포를? 5톤 반동 버티고 해 뜨면 도망치는 2,200억 괴물 AC-130J 건쉽 완전 해부 ✈️ #AC130J #건쉽 #105mm곡사포 #밀리터리 #비스트모드",
-                "scanned_date": "12/27"
+                "scanned_title": "2조 8천억짜리 B-2 폭격기 조종석 뒤에 숨겨진 간이침대와 전자레인지 ㄷㄷ #B2스텔스 #스텔스폭격기 #전투기 #밀리터리 ...",
+                "scanned_date": "12/24"
               }
             ],
             "missing_count": 1
@@ -14684,11 +14690,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7722616685303172372",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2조 8천억짜리 B-2 폭격기 조종석 뒤에 숨겨진 간이침대와 전자레인지 ㄷㄷ #B2스텔스 #스텔스폭격기 #전투기 #밀리터리 #비스트모드",
+                "scanned_title": "2조 8천억짜리 B-2 폭격기 조종석 뒤에 숨겨진 간이침대와 전자레인지 ㄷㄷ #B2스텔스 #스텔스폭격기 #전투기 #밀리터리 ...",
                 "scanned_date": "12/24"
               }
             ],
@@ -14741,11 +14747,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7721891906220723474",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "52m 날개가 레이더엔 유리구슬 1개? 2조 8천억짜리 B-2 스텔스 폭격기 내부 완전 해부 ✈️ #B2스텔스 #B2스피릿 #스텔스폭격기 #밀리터리 #비스트모드",
+                "scanned_title": "52m 날개가 레이더엔 유리구슬 1개? 2조 8천억짜리 B-2 스텔스 폭격기 내부 완전 해부 ✈️ #B2스텔스 #B2스피릿 ...",
                 "scanned_date": "12/23"
               }
             ],
@@ -14786,11 +14792,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7721885757312339207",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 #비스트모드",
+                "scanned_title": "무장 0개로 미사일 4,000발을 전부 따돌린 SR-71의 한 줄 회피 매뉴얼 🚀 #SR71 #블랙버드 #미사일 #밀리터리 ...",
                 "scanned_date": "12/22"
               }
             ],
@@ -14831,11 +14837,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720931643795459336",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "CIA가 유령회사로 소련 티타늄을 몰래 사 와서 소련 정찰기를 만든 역대급 실화 🤯 #SR71 #블랙버드 #CIA #밀리터리 #비스트모드",
+                "scanned_title": "CIA가 유령회사로 소련 티타늄을 몰래 사 와서 소련 정찰기를 만든 역대급 실화 🤯 #SR71 #블랙버드 #CIA #밀리터리...",
                 "scanned_date": "12/21"
               }
             ],
@@ -14876,11 +14882,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720930954927213831",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리 #비스트모드",
+                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기 SR-71 블랙버드의 비밀 🔥 #SR71 #블랙버드 #전투기 #밀리터리...",
                 "scanned_date": "12/19"
               }
             ],
@@ -14933,11 +14939,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720344494096534791",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "활주로에 기름이 줄줄 새야만 날 수 있었던 마하 3.2 괴물 SR-71 블랙버드 내부 완전 해부 🚀 #SR71 #블랙버드 #전투기 #밀리터리 #비스트모드",
+                "scanned_title": "활주로에 기름이 줄줄 새야만 날 수 있었던 마하 3.2 괴물 SR-71 블랙버드 내부 완전 해부 🚀 #SR71 #블랙버드 #...",
                 "scanned_date": "12/19"
               }
             ],
@@ -14967,26 +14973,26 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "후배들 다 은퇴할 때 혼자 살아남은 100년 현역 상남자 기관총 🔥 본체만 38kg, 분당 500발로 콘크리트까지 찢어버리는 50구경 대물탄의 위력! 2.3km 저격 기록까지 세운 전설의 M2 브라우닝입니다. #비스트모드 #릴스 #밀리터리 #M2 #M2브라우닝 중기관총 50구경",
-                "scanned_date": ""
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/25"
               },
               {
                 "id": "tiktok",
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7722160293614193938",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "파편 구멍 150개·유압 0% 벌집 전투기로 1시간 날아 무사 착륙한 2003 바그다드 전설의 실화 🔥 #A10 #킴캠벨 #바그다드실화 #전투기 #밀리터리",
+                "scanned_title": "파편 구멍 150개·유압 0% 벌집 전투기로 1시간 날아 무사 착륙한 2003 바그다드 전설의 실화 🔥 #A10 #킴캠벨 #...",
                 "scanned_date": "12/23"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -15035,11 +15041,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7720038693003693330",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "총 먼저 만들고 비행기를 억지로 끼워 넣은 괴물 A-10 썬더볼트 II 내부 완전 해부 🔥 #A10 #GAU8 #30mm기관포 #밀리터리 #비스트모드",
+                "scanned_title": "총 먼저 만들고 비행기를 억지로 끼워 넣은 괴물 A-10 썬더볼트 II 내부 완전 해부 🔥 #A10 #GAU8 #30mm기관...",
                 "scanned_date": "12/17"
               }
             ],
@@ -15064,7 +15070,7 @@
             "scanned_ok": true,
             "scanned_title": "이 게시물에는 텍스트가 없습니다",
             "scanned_date": "12/25",
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -15075,12 +15081,12 @@
             "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "수송기 옆구리에 105mm 육군 대포를? 5톤 반동 버티고 해 뜨면 도망치는 2,200억 괴물 AC-130J 건쉽 완전 해부 ✈️ #AC130J #건쉽 #105mm곡사포 #밀리터리 #비스트모드",
-            "scanned_date": "12/27",
+            "scanned_title": "2조 8천억짜리 B-2 폭격기 조종석 뒤에 숨겨진 간이침대와 전자레인지 ㄷㄷ #B2스텔스 #스텔스폭격기 #전투기 #밀리터리 ...",
+            "scanned_date": "12/24",
             "missing_count": 1
           }
         ],
-        "missing_count": 1
+        "missing_count": 2
       },
       {
         "hub_ch_id": "02_kimdaehan",
@@ -15156,12 +15162,12 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-                "status": "scheduled",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7723037290351562005",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
-                "scanned_date": "12/25 18:00"
+                "scanned_date": "12/25"
               }
             ],
             "missing_count": 0
@@ -15213,11 +15219,11 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7722616024012459284",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
+                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교...",
                 "scanned_date": "12/24"
               }
             ],
@@ -15250,8 +15256,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-                "scanned_date": "12/20"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/25"
               },
               {
                 "id": "facebook",
@@ -15270,12 +15276,12 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-                "status": "scheduled",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7723041751304310036",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "부르즈 3.7m vs 롯데타워 6.5m! 더 낮은데 바닥 콘크리트는 왜 1.8배 두꺼울까요? #롯데월드타워 #건축공학 #부르즈할리파 #한국기술력 #건축천재김대한",
-                "scanned_date": "12/25 18:00"
+                "scanned_title": "부르즈 3.7m vs 롯데타워 6.5m! 더 낮은데 바닥 콘크리트는 왜 1.8배 두꺼울까요? #롯데월드타워 #건축공학 #부르...",
+                "scanned_date": "12/25"
               }
             ],
             "missing_count": 0
@@ -15316,11 +15322,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 기술 이전을 거부하자 아예 전부 국산화해 4년 뒤 세계 1위 입찰까지 꺾어버린 한국 🇰🇷 1️⃣ 주탑 간 거리 1,545m · 남산보다 높은 270m 콘크리트 주탑, 이순신대교 2️⃣ 5.35mm 강선 한 가닥으로 4톤 지지하는 1,860MPa급 개발 → 일본 아카시대교 세계 기록 돌파 3️⃣ 270m 공중 캣워크 장비 자체 개발 + 초속 90m 태풍 흘려보내는 트윈 박스 거더 설계 4️⃣ 2013년 세계 6번째 현수교 기술 완전 자립 → 4년 뒤 일본 꺾고 세계 최장 튀르키예 차나칼레대교 수주 기술 좀 빌려달라니까 문 걸어 잠갔던 일본을 4년 뒤 세계 1위 다리 입찰에서 정면으로 꺾어버렸으니, 이 정도면 꽤 통쾌한 복수네요.",
-                "scanned_date": "12/20"
+                "scanned_title": "우리가 매일 출퇴근하는 서울 지하철 대리석 벽 뒤에는 핵폭풍을 막아내는 30톤짜리 강철 방폭문이 숨겨져 있습니다. 지하 40미터 암반 아래 설계된 대심도 지하 요새가 1기압 초고압 폭풍파와 방사능 ",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -15328,14 +15334,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본이 기술 숨기자 전부 국산화해 4년 뒤 세계 1위 차나칼레대교까지 따낸 한국 🇰🇷 #이순신대교 #현수교 #한국기술력 #토목공학 #건축천재김대한",
-                "scanned_date": "12/23"
+                "scanned_title": "부르즈 3.7m vs 롯데타워 6.5m! 더 낮은데 바닥 콘크리트는 왜 1.8배 두꺼울까요? #롯데월드타워 #건축공학 #부르...",
+                "scanned_date": "12/25"
               }
             ],
-            "missing_count": 1
+            "missing_count": 3
           },
           {
             "yt": {
@@ -15384,11 +15390,11 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7721921536659066130",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건축천재김대한",
+                "scanned_title": "유리창 하나 안 깨지고 13층 아파트가 통째로 누워버린 충격 물리 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건...",
                 "scanned_date": "12/22"
               }
             ],
@@ -15441,11 +15447,11 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7721606342049320200",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "철판 없이 오직 공학 설계만으로 일본 함대 박살 낸 430년 전 이순신 거북선 3D 해부 ㄷㄷ 🇰🇷 #거북선 #이순신 #임진왜란 #한국기술력 #건축천재김대한",
+                "scanned_title": "철판 없이 오직 공학 설계만으로 일본 함대 박살 낸 430년 전 이순신 거북선 3D 해부 ㄷㄷ 🇰🇷 #거북선 #이순신 #임진...",
                 "scanned_date": "12/21"
               }
             ],
@@ -15481,23 +15487,23 @@
             "scanned_ok": true,
             "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당시 철강 코일을 실은 170톤급 초대형 트럭 2대가 가장 바깥쪽 차선을 동시에 통과했고, 넓은 상판 중앙을 기둥 하나로만 받치는 단일 교각·1점 지지 받침 구조에 엄청난 편심 전도 모멘트가 걸리며 상판 전체가 그대로 뒤집혔습니다. 한국 교량의 이중 전도 방지 공법과 7대 구조 결함 풀버전 3D 해부는 프로필 유튜브 채널에서 확인하세요.",
             "scanned_date": "12/25",
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "id": "tiktok",
             "key": "kimdaehan:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-            "status": "scheduled",
+            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7723037290351562005",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
-            "scanned_date": "12/25 18:00",
-            "missing_count": 0
+            "scanned_date": "12/25",
+            "missing_count": 1
           }
         ],
-        "missing_count": 1
+        "missing_count": 3
       }
     ]
   }
