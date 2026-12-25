@@ -2262,7 +2262,23 @@
       }
       const v0 = (e && e.videos && e.videos[0]) ? e.videos[0] : null;
       const fname = v0 ? String(v0.name || v0.filename || '').trim() : '';
-      return fname || String((e && (e.episode_title || e.episode_id)) || '');
+      const epTitle = String((e && (e.episode_title || e.title)) || '').trim();
+      const epId = String((e && e.episode_id) || '').trim();
+      const epCodeM = epId.match(/^((?:EP|SF|LF)\d+)/i);
+      const epCode = epCodeM ? epCodeM[1].toUpperCase() : '';
+      const withEpCode = (txt) => {
+        if (!txt) return '';
+        if (epCode && !(new RegExp('\\b' + epCode + '\\b', 'i').test(txt)) && !txt.toUpperCase().startsWith(epCode)) {
+          return epCode + ' ' + txt;
+        }
+        return txt;
+      };
+      const isPlaceholderFname = !fname || /예약\s*완료|경량\s*등록|발행\s*완료/.test(fname);
+      const isLodenLike = Boolean(e && (e.product_number || e.tolog_url));
+      if (epTitle && (isPlaceholderFname || isLodenLike)) {
+        return withEpCode(epTitle);
+      }
+      return fname || withEpCode(epTitle) || epId;
     }
 
     function buildZackHtml(ep) {
@@ -5102,15 +5118,26 @@
               if (s.type === 'existing_one') {
                 const it = s.item;
                 const isPub = it.status === 'published';
-                const clsBase = isPub ? 'published' : (it.status === 'scheduled' ? 'scheduled' : 'keep');
+                const isSched = it.status === 'scheduled';
+                const clsBase = isPub ? 'published' : (isSched ? 'scheduled' : 'keep');
+                const greenStyle = 'padding:5px 7px;background:#ecfdf5;border-color:#34d399;';
+                const shortTime = String(it.timeStr || '').replace(/\s*\(파타야\)/g, '').trim();
+                const statusBadge = isPub
+                  ? (slotNum + ' ✅ 발행 완료' + (shortTime ? ' · ' + shortTime : ''))
+                  : (isSched
+                    ? (slotNum + ' ✅ 예약 자동완료' + (shortTime ? ' · ' + shortTime : ''))
+                    : (slotNum + ' ✅ 예약 유지' + (shortTime ? ' · ' + shortTime : '')));
                 if (it.kind === 'ep' && it.ep) {
                   const isSel = selectedSlot && selectedSlot.mode === 'ep' && selectedSlot.chId === r.ch.id && selectedSlot.epId === it.ep.episode_id;
-                  html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" style="padding:4px 6px;" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + escJs(r.ch.id) + '\', \'' + escJs(it.ep.episode_id) + '\', \'' + escJs(c.day.ymd) + '\', \'' + escJs(c.day.label) + '\', \'' + escJs(r.time) + '\')">'
-                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + (it.status === 'scheduled' ? ' ⏰ ' : ' ✅ ') + esc(epShortLabel(it.ep)) + '</div>'
+                  const epDisp = epShortLabel(it.ep);
+                  html += '<div class="scard ' + clsBase + (isSel ? ' selected' : '') + '" style="' + greenStyle + '" title="' + esc(epDisplayName(it.ep)) + '" onclick="selectEpSlot(\'' + escJs(r.ch.id) + '\', \'' + escJs(it.ep.episode_id) + '\', \'' + escJs(c.day.ymd) + '\', \'' + escJs(c.day.label) + '\', \'' + escJs(it.timeStr || r.time) + '\')">'
+                    + '<div class="scard-top" style="margin-bottom:2px;"><span class="scard-tag" style="color:#047857;font-weight:800;">' + esc(statusBadge) + '</span></div>'
+                    + '<div class="scard-title" style="-webkit-line-clamp:2;word-break:keep-all;color:#064e3b;">' + esc(epDisp) + '</div>'
                     + '</div>';
                 } else if (it.ct) {
-                  html += '<div class="scard ' + clsBase + '" style="padding:4px 6px;" title="' + esc(it.ct.title || '') + '">'
-                    + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + (it.status === 'scheduled' ? ' ⏰ ' : ' ✅ ') + esc(it.ct.title || '') + '</div>'
+                  html += '<div class="scard ' + clsBase + '" style="' + greenStyle + '" title="' + esc(it.ct.title || '') + '">'
+                    + '<div class="scard-top" style="margin-bottom:2px;"><span class="scard-tag" style="color:#047857;font-weight:800;">' + esc(statusBadge) + '</span></div>'
+                    + '<div class="scard-title" style="-webkit-line-clamp:2;word-break:keep-all;color:#064e3b;">' + esc(it.ct.title || '') + '</div>'
                     + '</div>';
                 }
               } else if (s.type === 'fill') {

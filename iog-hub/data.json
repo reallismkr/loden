@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 08:06 (파타야)",
+  "updated_at": "2026-12-25 08:11 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7043,7 +7043,8 @@
           ],
           "episode_title": "EP171 벽걸이 무타공 무선 오디오 풀세트 (161번)",
           "updated_at": "2026-12-25",
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-25 12:30"
         },
         {
           "episode_id": "EP173_G_오픈하트오토매틱시계_261225",
@@ -7155,7 +7156,8 @@
               "sha256_8": "baccec59"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2026-12-25 20:30"
         },
         {
           "episode_id": "EP172_G_스티브잡스애착템4선_261224",
@@ -13977,7 +13979,7 @@
   ],
   "ct_synced_at": "2026-12-25 10:03:20 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 08:06",
+    "updated_at": "2026-12-25 08:11",
     "scanned_at": "2026-12-25T01:06:34.000Z",
     "total_missing": 0,
     "channels": [
