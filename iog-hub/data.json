@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 07:24 (파타야)",
+  "updated_at": "2026-12-25 07:25 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13977,9 +13977,9 @@
   ],
   "ct_synced_at": "2026-12-25 09:17:11 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 07:24",
-    "scanned_at": "2026-12-25T00:24:54.000Z",
-    "total_missing": 6,
+    "updated_at": "2026-12-25 07:25",
+    "scanned_at": "2026-12-25T00:25:25.000Z",
+    "total_missing": 5,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15226,8 +15226,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
-                "scanned_date": "12/24"
+                "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 #핵대피소",
+                "scanned_date": "12/26"
               }
             ],
             "missing_count": 3
@@ -15279,15 +15279,15 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
-                "scanned_date": "12/24"
+                "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 #핵대피소",
+                "scanned_date": "12/26 18:00"
               }
             ],
-            "missing_count": 3
+            "missing_count": 2
           },
           {
             "yt": {
@@ -15454,8 +15454,8 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
-                "scanned_date": "12/24"
+                "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 #핵대피소",
+                "scanned_date": "12/26"
               }
             ],
             "missing_count": 0
@@ -15501,10 +15501,10 @@
             "scanned_ok": true,
             "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
             "scanned_date": "12/24 18:00",
-            "missing_count": 2
+            "missing_count": 1
           }
         ],
-        "missing_count": 6
+        "missing_count": 5
       }
     ]
   }
