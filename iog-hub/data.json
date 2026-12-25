@@ -13985,8 +13985,8 @@
   "ct_synced_at": "2026-12-25 09:47:56 KST",
   "platform_missing": {
     "updated_at": "2026-12-25 07:49",
-    "scanned_at": "2026-12-25T00:48:59.000Z",
-    "total_missing": 6,
+    "scanned_at": "2026-12-25T00:49:13.000Z",
+    "total_missing": 5,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15229,15 +15229,15 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
-                "scanned_date": "12/24"
+                "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
+                "scanned_date": "12/25 18:00"
               }
             ],
-            "missing_count": 3
+            "missing_count": 2
           },
           {
             "yt": {
@@ -15290,8 +15290,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
-                "scanned_date": "12/24"
+                "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
+                "scanned_date": "12/25"
               }
             ],
             "missing_count": 3
@@ -15510,10 +15510,10 @@
             "scanned_ok": true,
             "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
             "scanned_date": "12/24",
-            "missing_count": 2
+            "missing_count": 1
           }
         ],
-        "missing_count": 6
+        "missing_count": 5
       }
     ]
   }
