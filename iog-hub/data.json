@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-25 08:03 (파타야)",
+  "updated_at": "2026-12-25 08:06 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13977,9 +13977,9 @@
   ],
   "ct_synced_at": "2026-12-25 10:03:20 KST",
   "platform_missing": {
-    "updated_at": "2026-12-25 08:03",
-    "scanned_at": "2026-12-25T00:49:13.000Z",
-    "total_missing": 3,
+    "updated_at": "2026-12-25 08:06",
+    "scanned_at": "2026-12-25T01:06:24.000Z",
+    "total_missing": 1,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15198,24 +15198,24 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당",
-                "scanned_date": "12/25"
+                "scanned_title": "세계 1위 부르즈 할리파(828m)보다 273m 낮은 롯데월드타워(555m). 그런데 바닥 콘크리트 두께는 왜 1.8배(3.7m vs 6.5m)나 두꺼울까요? 석촌호수 바로 옆 좁은 땅에 서울시민 전체 무게와 맞먹는 75만 톤. 지하 38m 화강암 암반에 초대형 말뚝 108개, 철근 4,200톤, 그리고 초저발열 콘크리트 8만 톤을 레미콘 5,300대가 32시간 논스톱으로 부어 하나의 통짜 바위로 만들었습니다. 부르즈보다 27",
+                "scanned_date": "12/25 08:06"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2019년 10월 장쑤성 우시시에서 멀쩡히 차가 달리던 고가도로 상판이 한쪽으로 통째로 뒤집혀 붕괴한 낙교 사고. 교량이 부서진 게 아니라 아예 시소처럼 90도 가까이 회전해 엎어져 버렸습니다. 당",
-                "scanned_date": "12/25"
+                "scanned_title": "세계 1위 부르즈 할리파(828m)보다 273m 낮은 롯데월드타워(555m). 그런데 바닥 콘크리트 두께는 왜 1.8배(3.7m vs 6.5m)나 두꺼울까요? 석촌호수 바로 옆 좁은 땅에 서울시민 전체 무게와 맞먹는 75만 톤. 지하 38m 화강암 암반에 초대형 말뚝 108개, 철근 4,200톤, 그리고 초저발열 콘크리트 8만 톤을 레미콘 5,300대가 32시간 논스톱으로 부어 하나의 통짜 바위로 만들었습니다. 부르즈보다 27",
+                "scanned_date": "12/25 08:06"
               },
               {
                 "id": "tiktok",
@@ -15230,7 +15230,7 @@
                 "scanned_date": "12/25"
               }
             ],
-            "missing_count": 3
+            "missing_count": 1
           },
           {
             "yt": {
@@ -15478,7 +15478,7 @@
             "scanned_ok": true,
             "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
             "scanned_date": "12/24",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "facebook",
@@ -15491,7 +15491,7 @@
             "scanned_ok": true,
             "scanned_title": "일본과 중국이 목숨 걸고 덤벼든 3조 원짜리 세계 최장 다리 입찰. 여기서 한국이 두 나라를 동시에 꺾고 완공한 튀르키예 1915 차나칼레대교입니다. 주탑 사이 거리만 2,023m로 일본이 24년간 지켜온 세계 1위 기록을 깬 인류 최초의 2km급 현수교. 강진 활성 단층대와 수심 94m 거친 해협을 뚫기 위해 쇠말뚝 368개 위에 6만 톤 케이슨을 일부러 분리해 올려 지진 충격을 미끄러지듯 흘려보냈습니다. 기술 안 준다고 문 걸어 잠그던 일본을 정면으로 꺾고 단 4년 만에 세계 1위에 오른 한국 건설사, 여러분은 어떻게 보시나요?",
             "scanned_date": "12/24",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -15507,7 +15507,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 3
+        "missing_count": 1
       }
     ]
   }
