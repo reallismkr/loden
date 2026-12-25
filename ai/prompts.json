@@ -192,81 +192,91 @@
     "key": "07",
     "cat": "클로드·플러그인",
     "title": "클로드 효율 10배 올려주는 필수 플러그인 8개 총정리",
-    "tip": "8개를 한 번에 다 깔면 오히려 충돌합니다. STEP 1에서 공식 링크·설치 명령어를 확인하고, STEP 2 프롬프트를 클로드에 붙여넣어 내 업무에 딱 맞는 2~3개부터 안전하게 연결하세요.",
+    "tip": "8개를 한 번에 다 깔면 환경 충돌이 납니다. STEP 1에서 실제 검증된 공식 설치 명령어를 확인하고, STEP 2로 내 업무 맞춤 Top 2+1을 고른 뒤 STEP 3 실전 실행·STEP 4 에러 10초 복구까지 한 번에 끝내세요.",
     "steps": [
       {
-        "short": "1. 8종 링크·설치",
-        "ai": "공식 링크 & 1줄 설치 명령어 8선",
-        "hint": "1클릭 복사",
-        "guide": "💡 8개 플러그인의 검증된 공식 주소와 설치 명령어입니다. 터미널(Mac) 또는 PowerShell(Windows)에서 필요한 항목만 골라 실행하세요. (설치 후 클로드 1회 재시작 필수)",
-        "copyLabel": "STEP 1 8개 링크·명령어 전체 복사 (1/3)",
+        "short": "1. 8종 공식 설치",
+        "ai": "100% 검증된 공식 링크 & 실제 설치 명령어 8선",
+        "hint": "팩트 검증 완료",
+        "guide": "💡 8개 플러그인의 공식 저장소와 실제 작동하는 최신 설치 명령어입니다. (※ 주의: Agent Reach는 PyPI 설치 금지, Graphify는 y가 2개인 'graphifyy'입니다!)",
+        "copyLabel": "STEP 1 검증된 8개 공식 설치 명령어 전체 복사 (1/4)",
         "commands": [
           {
-            "label": "① Remotion & Hyperframes (코드 모션그래픽·60fps 영상)",
-            "desc": "React 코드로 고퀄리티 영상·애니메이션 자동 제작 · 공식: https://remotion.dev (github.com/remotion-dev/remotion)",
-            "cmd": "npx create-video@latest"
+            "label": "① Remotion & Hyperframes (코드 기반 60fps 모션그래픽·영상)",
+            "desc": "React/HTML로 영상 자동 제작 · 공식: https://remotion.dev · https://github.com/heygen-com/hyperframes",
+            "cmd": "npx skills add remotion-dev/skills && npx skills add heygen-com/hyperframes"
           },
           {
-            "label": "② Impeccable & Taste Skill (AI 티 없는 웹 디자인)",
-            "desc": "뻔한 AI 그라데이션·카드UI를 제거하는 Anti-Slop 디자인 스킬 · 공식: https://github.com/pbakaus/impeccable",
-            "cmd": "https://github.com/pbakaus/impeccable"
+            "label": "② Impeccable & Taste Skill (AI 티 제거 웹 디자인 스킬)",
+            "desc": "뻔한 AI UI 제거 · 공식: https://github.com/pbakaus/impeccable · https://github.com/Leonxlnx/taste-skill",
+            "cmd": "npx impeccable install && npx skills add Leonxlnx/taste-skill"
           },
           {
-            "label": "③ MarkItDown (MS 공식 문서→마크다운 변환 · 토큰 절약)",
-            "desc": "PDF·Word·PPT·Excel을 가벼운 마크다운으로 변환해 토큰 절감 · 공식: https://github.com/microsoft/markitdown",
-            "cmd": "pip install markitdown"
+            "label": "③ MarkItDown (Microsoft 공식 문서→마크다운 · 토큰 절약)",
+            "desc": "PDF·Word·PPT·Excel 전체 변환('[all]' 필수) · 공식: https://github.com/microsoft/markitdown",
+            "cmd": "pip install \"markitdown[all]\""
           },
           {
             "label": "④ Agent Reach (인스타·유튜브·웹 데이터 실시간 수집)",
-            "desc": "클로드가 SNS·웹 레퍼런스를 직접 읽어오는 수집 에이전트 · 공식: https://github.com/Panniantong/Agent-Reach",
-            "cmd": "https://github.com/Panniantong/Agent-Reach"
+            "desc": "클로드 채팅창에 그대로 붙여넣기 (※ PyPI 'pip install agent-reach' 금지!) · 공식: https://github.com/Panniantong/Agent-Reach",
+            "cmd": "Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md"
           },
           {
-            "label": "⑤ Agent Browser (클로드 웹 브라우저 자동 조작)",
-            "desc": "클로드가 실제 브라우저에서 클릭·입력·스크래핑까지 자동 실행 · 공식: https://github.com/browser-use/agent-browser",
-            "cmd": "npx agent-browser install --claude"
+            "label": "⑤ Agent Browser (Vercel Labs · 클로드 웹 브라우저 직접 조작)",
+            "desc": "CLI 설치 후 클로드 스킬 등록 · 공식: https://github.com/vercel-labs/agent-browser",
+            "cmd": "npm i -g agent-browser && agent-browser install && npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser"
           },
           {
-            "label": "⑥ Prompts.chat (전 세계 2,300+ 검증 프롬프트 모음)",
-            "desc": "분야별 검증된 실전 프롬프트를 바로 검색·복사 · 공식: https://prompts.chat/prompts",
+            "label": "⑥ Prompts.chat (전 세계 2,300+ 검증 프롬프트 라이브러리)",
+            "desc": "별도 설치 없이 웹에서 바로 검색·복사 · 공식: https://prompts.chat/prompts",
             "cmd": "https://prompts.chat/prompts"
           },
           {
-            "label": "⑦ ECC Harness (해커톤 우승 클로드 코드 하네스)",
-            "desc": "에이전트·스킬·훅·규칙이 완성된 클로드 코드 실전 하네스 · 공식: https://github.com/affaan-m/everything-claude-code",
-            "cmd": "https://github.com/affaan-m/everything-claude-code"
+            "label": "⑦ ECC Harness (해커톤 우승 everything-claude-code 하네스)",
+            "desc": "Claude Code 채팅창 내부에서 2줄 실행 · 공식: https://github.com/affaan-m/everything-claude-code",
+            "cmd": "/plugin marketplace add affaan-m/everything-claude-code\n/plugin install everything-claude-code@everything-claude-code"
           },
           {
-            "label": "⑧ Graphify (코드·문서 지식그래프 · 토큰 최대 70% 절감)",
-            "desc": "라이브 AST 의존성 그래프로 불필요한 파일 읽기·토큰 폭탄 차단 · 공식: https://graphify.dev/knowledge-graphs",
-            "cmd": "pip install graphify-mcp && graphify init"
+            "label": "⑧ Graphify (지식그래프 인덱싱 · 클로드 토큰 최대 70% 절감)",
+            "desc": "패키지명 y 2개('graphifyy') 주의! 설치 후 클로드에서 '/graphify .' 실행",
+            "cmd": "pip install graphifyy && graphify install"
           }
         ],
-        "prompt": "1. Remotion & Hyperframes: https://remotion.dev | npx create-video@latest\n2. Impeccable & Taste Skill: https://github.com/pbakaus/impeccable\n3. MarkItDown (Microsoft): https://github.com/microsoft/markitdown | pip install markitdown\n4. Agent Reach: https://github.com/Panniantong/Agent-Reach\n5. Agent Browser: https://github.com/browser-use/agent-browser | npx agent-browser install --claude\n6. Prompts.chat: https://prompts.chat/prompts\n7. ECC Harness: https://github.com/affaan-m/everything-claude-code\n8. Graphify: https://graphify.dev/knowledge-graphs | pip install graphify-mcp && graphify init"
+        "prompt": "1. Remotion & Hyperframes: npx skills add remotion-dev/skills && npx skills add heygen-com/hyperframes\n2. Impeccable & Taste Skill: npx impeccable install && npx skills add Leonxlnx/taste-skill\n3. MarkItDown (MS): pip install \"markitdown[all]\"\n4. Agent Reach (클로드 채팅창 입력): Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md\n5. Agent Browser (Vercel Labs): npm i -g agent-browser && agent-browser install && npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser\n6. Prompts.chat: https://prompts.chat/prompts\n7. ECC Harness (Claude Code 내부): /plugin marketplace add affaan-m/everything-claude-code && /plugin install everything-claude-code@everything-claude-code\n8. Graphify (y 2개): pip install graphifyy && graphify install (이후 클로드에서 /graphify .)"
       },
       {
         "short": "2. 맞춤 세팅",
-        "ai": "내 업무 맞춤 플러그인 진단 & 안전 설치 프롬프트",
+        "ai": "내 업무 맞춤 Top 2+1 진단 & 안전 설치 마스터 프롬프트",
         "hint": "🔴 빨간 부분만 변경",
-        "guide": "💡 8개 중 뭘 먼저 깔아야 할지 막막할 때! 아래 프롬프트를 클로드에 그대로 붙여넣으면 내 업무와 PC 환경(Mac/Windows)에 딱 맞는 Top 2 조합과 실패 없는 설치 순서를 짜줍니다.",
+        "guide": "💡 8개 중 뭘 먼저 깔아야 할지 고민될 때! 아래 XML 프롬프트를 클로드에 붙여넣으면 내 업무·OS에 딱 맞는 핵심 2+1 조합과 복붙용 설치 스크립트를 표로 뽑아줍니다.",
         "highlights": [
           "1인 크리에이터·마케터 (콘텐츠 기획, 웹페이지 제작, 자료 조사)",
           "Windows 11 / VS Code + Claude Code",
           "하루 2시간 이상 걸리는 리서치·문서 정리·디자인 작업 반으로 줄이기"
         ],
-        "prompt": "<role>\n너는 Claude Code 및 MCP 플러그인 아키텍처 전문 시니어 엔지니어다.\n초보자가 플러그인을 한꺼번에 설치하다가 환경 변수·버전 충돌로 포기하지 않도록, 가장 안전하고 체감 효과가 큰 순서만 설계한다.\n</role>\n\n<my_profile>\n- 내 직업/주요 업무: 1인 크리에이터·마케터 (콘텐츠 기획, 웹페이지 제작, 자료 조사)\n- 내 OS 및 사용 환경: Windows 11 / VS Code + Claude Code\n- 가장 해결하고 싶은 병목: 하루 2시간 이상 걸리는 리서치·문서 정리·디자인 작업 반으로 줄이기\n</my_profile>\n\n<plugin_pool>\n1. Remotion & Hyperframes (코드 기반 60fps 영상·모션그래픽)\n2. Impeccable & Taste Skill (AI 티 제거 웹 디자인·UI 스킬)\n3. MarkItDown (PDF/Office 문서 → 마크다운 변환 · 토큰 절약)\n4. Agent Reach (인스타·유튜브·웹 데이터 수집)\n5. Agent Browser (실제 브라우저 클릭·입력 자동화)\n6. Prompts.chat (검증된 프롬프트 라이브러리)\n7. ECC Harness (everything-claude-code 실전 워크플로우 하네스)\n8. Graphify (지식그래프 인덱싱 · 토큰 최대 70% 절감)\n</plugin_pool>\n\n<tasks>\n1. 위 8개 중 내 업무(<my_profile>)에서 당장 오늘 체감 효과가 가장 큰 **필수 2개 + 확장 1개**만 골라 추천 이유를 표로 정리해 줘.\n2. 내 OS 기준 사전 준비물(Node.js/Python 버전 확인 명령어)부터 설치 → 설정 파일 연결 → 정상 작동 테스트 명령어까지 복사·붙여넣기 가능한 순서대로 안내해 줘.\n3. 설치할 때 초보자가 가장 자주 겪는 오류 3가지(권한, PATH, 재시작 누락 등)와 10초 해결법을 체크리스트로 붙여 줘.\n</tasks>\n\n<constraints>\n- 8개를 다 깔라고 권하지 말 것 (반드시 Top 2+1로 압축).\n- 추상적 설명 금지, 모든 단계는 터미널에 그대로 복붙할 수 있는 실제 명령어와 기대 출력 결과로 제시할 것.\n</constraints>"
+        "prompt": "<role>\n너는 Claude Code 및 MCP·스킬 아키텍처 전문 시니어 엔지니어다.\n초보자가 플러그인 8개를 한꺼번에 설치하다가 PATH·버전 충돌로 포기하지 않도록, 내 환경에서 체감 효과가 가장 크고 실패 확률이 0%에 가까운 최소 조합만 설계한다.\n</role>\n\n<my_profile>\n- 내 직업/주요 업무: 1인 크리에이터·마케터 (콘텐츠 기획, 웹페이지 제작, 자료 조사)\n- 내 OS 및 사용 환경: Windows 11 / VS Code + Claude Code\n- 가장 해결하고 싶은 병목: 하루 2시간 이상 걸리는 리서치·문서 정리·디자인 작업 반으로 줄이기\n</my_profile>\n\n<verified_plugin_catalog>\n1. Remotion & Hyperframes: npx skills add remotion-dev/skills / heygen-com/hyperframes (코드 60fps 영상)\n2. Impeccable & Taste Skill: npx impeccable install / npx skills add Leonxlnx/taste-skill (AI 티 제거 웹 디자인)\n3. MarkItDown: pip install \"markitdown[all]\" (PDF·Office→마크다운 · 토큰 절약)\n4. Agent Reach: 클로드에 'Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md' 입력 (SNS·웹 수집 · PyPI 설치 금지)\n5. Agent Browser: npm i -g agent-browser && agent-browser install (Vercel Labs 브라우저 자동 조작)\n6. Prompts.chat: https://prompts.chat/prompts (웹 프롬프트 라이브러리)\n7. ECC Harness: Claude Code 내부 /plugin marketplace add affaan-m/everything-claude-code (실전 워크플로우 하네스)\n8. Graphify: pip install graphifyy && graphify install 후 /graphify . (AST 지식그래프 · 토큰 최대 70% 절감)\n</verified_plugin_catalog>\n\n<tasks>\n1. 위 8개 중 <my_profile> 기준 당장 오늘 체감 효과가 가장 큰 **필수 2개 + 확장 1개**만 선정하라.\n2. 내 OS에 맞춘 사전 환경 확인(Node.js/Python 버전) → 순서별 설치 명령어 → 설치 완료 검증 명령어까지 그대로 복붙할 수 있게 작성하라.\n3. 설치 직후 초보자가 가장 자주 막히는 함정 3가지(권한 오류, Claude 재시작 누락, 패키지명 오타 등)를 1줄 해결법과 함께 제시하라.\n</tasks>\n\n<anti_patterns>\n- 8개를 모두 설치하라고 권하지 말 것 (반드시 2+1로 압축).\n- 위 <verified_plugin_catalog>에 없는 가짜 패키지명이나 미확인 플래그를 절대 지어내지 말 것.\n- \"적절히 설정하세요\", \"문서를 참고하세요\" 같은 추상적 안내 금지.\n</anti_patterns>\n\n<output_schema>\n반드시 아래 3개 섹션 순서대로만 출력하라.\n1. [추천 조합 표]: | 순위 | 플러그인 | 해결되는 내 병목 | 예상 절약 시간 |\n2. [OS 맞춤 복붙 설치 스크립트]: 1단계(환경 확인) → 2단계(설치) → 3단계(작동 검증) 코드블록\n3. [실패 방지 체크리스트 3줄]: ❌ 흔한 실수 → ✅ 즉시 해결법\n</output_schema>\n\n<self_audit>\n출력 전 스스로 점검: ① 내 OS(Windows/Mac) 문법과 충돌하는 명령어가 없는가? ② 검증된 실제 명령어만 썼는가? 점검 과정은 숨기고 최종 결과만 출력하라.\n</self_audit>"
       },
       {
-        "short": "3. 실전 조합",
-        "ai": "설치 직후 바로 써먹는 3단 자동화 원샷 프롬프트",
+        "short": "3. 실전 파이프라인",
+        "ai": "설치한 플러그인 조합 실전 원샷 실행 프롬프트",
         "hint": "🔴 빨간 부분만 변경",
-        "guide": "💡 MarkItDown · Agent Browser · Impeccable/Graphify 등을 연결한 뒤, 실제 업무를 한 번에 처리하는 실전 프롬프트입니다. 빨간 부분만 내 주제로 바꿔 바로 실행해 보세요.",
+        "guide": "💡 플러그인을 1~2개라도 설치한 뒤 바로 실무에 써먹는 원샷 프롬프트입니다. 미설치 도구는 자동 우회하고 설치된 도구만 정밀 호출합니다.",
         "highlights": [
           "신규 AI 생산성 가이드 랜딩페이지 & 홍보 요약본 제작",
           "내 작업 폴더의 PDF 기획서 2개 + 경쟁 서비스 웹사이트 1곳",
-          "AI 티 없는 깔끔한 Apple 스타일 단일 HTML 페이지 + 핵심 요약 5줄"
+          "AI 티 없는 Apple 스타일 단일 HTML 페이지 + 핵심 요약 5줄"
         ],
-        "prompt": "<role>\n너는 설치된 MCP·플러그인 도구를 능동적으로 조합해 리서치→변환→구현→토큰 최적화까지 한 번에 완수하는 실전 AI 작업 파트너다.\n</role>\n\n<mission>\n- 최종 목표: 신규 AI 생산성 가이드 랜딩페이지 & 홍보 요약본 제작\n- 입력 자료: 내 작업 폴더의 PDF 기획서 2개 + 경쟁 서비스 웹사이트 1곳\n- 원하는 최종 산출물: AI 티 없는 깔끔한 Apple 스타일 단일 HTML 페이지 + 핵심 요약 5줄\n</mission>\n\n<tool_pipeline>\n아래 순서대로 연결된 도구를 호출해 단계별로 실행하고, 각 단계 완료 시 1줄 증거만 보고해 줘.\n1. [문서 경량화]: MarkItDown으로 PDF/문서를 마크다운으로 먼저 변환해 토큰 낭비를 막고 핵심 팩트만 추출.\n2. [실전 리서치]: Agent Reach 또는 Agent Browser로 참고 페이지의 실제 카피·구조·CTA만 빠르게 수집.\n3. [코드·토큰 절감]: Graphify가 연결되어 있다면 전체 파일을 무작정 읽지 말고 의존성 그래프에서 수정 대상만 정밀 탐색.\n4. [디자인·완성]: Impeccable/Taste 원칙을 적용해 뻔한 보라색 그라데이션·이모지 남발·카드 나열을 금지하고, 여백·타이포·대비가 살아있는 상용급 결과물로 완성.\n</tool_pipeline>\n\n<safety_rules>\n- 미설치된 도구가 있으면 억지로 흉내 내지 말고 대체 가능한 기본 절차로 진행한 뒤 마지막에 설치 명령어만 1줄 안내할 것.\n- 외부 결제·계정 삭제·최종 발행 버튼은 절대 자동 실행하지 말고 실행 직전에 내 컨펌을 받을 것.\n</safety_rules>"
+        "prompt": "<role>\n너는 현재 워크스페이스에 설치된 CLI·스킬·MCP 플러그인을 능동적으로 조합해 리서치→문서 경량화→구현→토큰 절감까지 한 번에 완수하는 실전 AI 작업 파트너다.\n</role>\n\n<mission>\n- 최종 목표: 신규 AI 생산성 가이드 랜딩페이지 & 홍보 요약본 제작\n- 입력 자료: 내 작업 폴더의 PDF 기획서 2개 + 경쟁 서비스 웹사이트 1곳\n- 원하는 최종 산출물: AI 티 없는 Apple 스타일 단일 HTML 페이지 + 핵심 요약 5줄\n</mission>\n\n<execution_pipeline>\n아래 4단계를 순서대로 실행하되, 각 단계 시작 전 해당 도구가 실제 설치돼 있는지 먼저 확인하라.\n1. [문서 경량화 — MarkItDown]: PDF·Office 파일이 있으면 원본 통째로 읽지 말고 MarkItDown으로 마크다운 변환 후 핵심 팩트만 추출.\n2. [실전 리서치 — Agent Browser / Agent Reach]: 참고 URL의 실제 헤드라인·구조·CTA만 빠르게 수집.\n3. [토큰 최적화 — Graphify]: 프로젝트 폴더가 크다면 무작정 전체 파일을 읽지 말고 Graphify 지식그래프로 수정 대상만 정밀 탐색.\n4. [상용급 완성 — Impeccable / Taste]: 뻔한 보라색 그라데이션·카드 남발·이모지 도배를 금지하고 여백·타이포·대비가 살아있는 상용급 결과물로 마감.\n</execution_pipeline>\n\n<anti_patterns>\n- 설치되지 않은 플러그인을 억지로 호출해 에러를 반복하지 말 것 → 미설치 단계는 기본 내장 도구로 깔끔하게 우회 처리하고, 마지막 보고에 '해당 단계 업그레이드용 1줄 설치 명령어'만 남길 것.\n- 외부 결제·계정 삭제·최종 공개 배포 버튼은 절대 자동 실행하지 말고 직전에 내 컨펌을 요청할 것.\n</anti_patterns>\n\n<output_schema>\n1. [단계별 실행 영수증]: 각 단계(1~4)마다 사용 도구(또는 우회 방식) + 결과 1줄\n2. [최종 산출물]: 생성된 파일 경로 및 핵심 요약 5줄\n3. [다음 1클릭 개선점]: 미설치 도구 중 지금 추가하면 가장 효과 큰 1개 안내\n</output_schema>"
+      },
+      {
+        "short": "4. 히든 킥 복구",
+        "ai": "🔥 히든 킥: 설치·연동 에러 10초 긴급 복구 트러블슈터",
+        "hint": "에러 로그만 복붙",
+        "guide": "💡 [유료급 보너스] 플러그인 설치 중 터미널에 빨간 에러가 떴을 때 당황하지 마세요! 에러 메시지 전체를 맨 아래 [에러 로그]에 붙여넣기만 하면 원인 1줄 + 즉시 복구 명령어를 뽑아줍니다.",
+        "highlights": [
+          "여기에 터미널이나 클로드에 뜬 빨간 에러 메시지 전체를 그대로 복사해 붙여넣기"
+        ],
+        "prompt": "<role>\n너는 Windows PowerShell · macOS Zsh · Node.js · Python(pip/uv) · Claude Code MCP 환경 장애를 10초 만에 진단하고 해결하는 15년 차 DevOps 트러블슈터다.\n</role>\n\n<error_context>\n- 사용 OS: (예: Windows 11 / macOS — 에러 로그에 보이면 자동 추론)\n- 실행하려던 플러그인: (예: Graphify / MarkItDown / Agent Browser / ECC)\n- 에러 로그 원문:\n여기에 터미널이나 클로드에 뜬 빨간 에러 메시지 전체를 그대로 복사해 붙여넣기\n</error_context>\n\n<tasks>\n1. 에러 로그에서 진짜 근본 원인(PATH 누락, 관리자 권한, Python/Node 버전 충돌, 패키지명 오타, SSL/프록시 차단 등) 딱 1가지를 정확히 특정하라.\n2. 기존 환경을 망가뜨리지 않는 가장 안전한 복구 명령어를 OS 문법에 100% 맞춰 제시하라.\n3. 복구 후 정상 설치되었는지 1초 만에 확인하는 검증 명령어를 함께 제공하라.\n</tasks>\n\n<anti_patterns>\n- 원인 불명의 추측성 해결책 5~6개를 나열해 사용자를 헷갈리게 하지 말 것 (가장 확률 높은 1순위 해결책 + 실패 시 백업 1개만 제시).\n- 시스템 전체 삭제(`rm -rf`)나 위험한 강제 권한 변경 명령어 절대 금지.\n</anti_patterns>\n\n<output_schema>\n- [원인 1줄 진단]: 왜 이 에러가 났는지 초보자 눈높이 1문장\n- [1순위 복구 명령어]: 그대로 복사해 엔터 치는 코드블록\n- [성공 확인 명령어]: 정상 작동 확인 1줄 + 기대 출력\n- [그래도 안 될 때 플랜 B]: 대체 설치 경로(uv/npx 등) 1개\n</output_schema>"
       }
     ]
   }
