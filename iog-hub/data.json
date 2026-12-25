@@ -14032,8 +14032,8 @@
   "ct_synced_at": "2026-12-26 07:05:02 KST",
   "platform_missing": {
     "updated_at": "2026-12-26 05:16",
-    "scanned_at": "2026-12-25T22:16:42.000Z",
-    "total_missing": 8,
+    "scanned_at": "2026-12-25T22:16:51.000Z",
+    "total_missing": 7,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14124,15 +14124,15 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공...",
-                "scanned_date": "12/24"
+                "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
+                "scanned_date": "12/26 18:00"
               }
             ],
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14613,16 +14613,16 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr",
-            "status": "missing",
+            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공...",
-            "scanned_date": "12/24",
-            "missing_count": 1
+            "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
+            "scanned_date": "12/26 18:00",
+            "missing_count": 0
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
