@@ -13978,8 +13978,8 @@
   "ct_synced_at": "2026-12-25 10:03:20 KST",
   "platform_missing": {
     "updated_at": "2026-12-25 08:06",
-    "scanned_at": "2026-12-25T01:06:24.000Z",
-    "total_missing": 1,
+    "scanned_at": "2026-12-25T01:06:34.000Z",
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15222,15 +15222,15 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
-                "scanned_date": "12/25"
+                "scanned_title": "부르즈 3.7m vs 롯데타워 6.5m! 더 낮은데 바닥 콘크리트는 왜 1.8배 두꺼울까요? #롯데월드타워 #건축공학 #부르즈할리파 #한국기술력 #건축천재김대한",
+                "scanned_date": "12/25 18:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15504,10 +15504,10 @@
             "scanned_ok": true,
             "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
             "scanned_date": "12/24",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       }
     ]
   }
