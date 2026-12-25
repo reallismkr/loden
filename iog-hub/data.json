@@ -12058,7 +12058,7 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-25",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "05:30",
           "schedule_note": "[2026-12-27(일)] [2026-12-27(일) 07:30 KST / 05:30 파타야] 관련 동영상 → EP03 새벽 3시 화장실 본편 직결 필수",
@@ -12104,18 +12104,10 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-27",
-            "date_label": "2026-12-27(일)",
-            "time_pattaya": "05:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "05:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "yt_title": "60대부터 새벽 화장실이 느는 이유 — 뇌하수체 호르몬 잠금장치 3D",
+          "yt_video_id": "ofG2yXoI2Rc",
+          "yt_reported_at": "2026-12-26 03:34",
+          "published_at": "2026-12-27 07:30"
         },
         {
           "episode_id": "EP03_몸속3D_쇼츠01_새벽3시_다리물폭탄",
@@ -13936,7 +13928,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-26 03:34:03 KST",
+  "ct_synced_at": "2026-12-26 03:34:39 KST",
   "platform_missing": {
     "updated_at": "2026-12-26 01:34",
     "scanned_at": "2026-12-25T09:03:38.000Z",
