@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26 04:49 (파타야)",
+  "updated_at": "2026-12-26 04:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1579,15 +1579,7 @@
           "views": 9260
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "SF19_국산_장거리레이더",
-          "ep_num": 19,
-          "track": "shorts",
-          "exported": true,
-          "exported_file": "SF19_국산_장거리레이더.mp4"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "02_kimdaehan",
@@ -6853,12 +6845,14 @@
       "ct_schedule": [
         {
           "video_id": "kDq2bf9wrlk",
-          "title": "Why Chicago Secretly Forced an Entire River to Flow Backward",
+          "title": "[EP15] Why Chicago Secretly Forced an Entire River to Flow Backward",
           "status": "scheduled",
           "published_at": "2026-12-26 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 0
+          "views": 0,
+          "ep_label": "EP15",
+          "draft_name": "EP15_Chicago_River_Reversal_720p"
         },
         {
           "video_id": "n7U264424j4",
@@ -6880,12 +6874,14 @@
         },
         {
           "video_id": "1bnV3KXIhjQ",
-          "title": "Why This 915-Foot NYC Skyscraper Almost Collapsed in Secret",
+          "title": "[EP14] Why This 915-Foot NYC Skyscraper Almost Collapsed in Secret",
           "status": "published",
           "published_at": "2026-12-24 08:00",
           "is_short": true,
           "track": "shorts",
-          "views": 12
+          "views": 12,
+          "ep_label": "EP14",
+          "draft_name": "EP14_NYC_Citicorp_Secret_Weld_720p"
         },
         {
           "video_id": "x0rSYV2anuA",
@@ -6907,12 +6903,14 @@
         },
         {
           "video_id": "ktqeEZUcyrY",
-          "title": "Why This $8B Alaska Pipeline Secretly Freezes the Ground",
+          "title": "[EP13] Why This $8B Alaska Pipeline Secretly Freezes the Ground",
           "status": "published",
           "published_at": "2026-12-20 12:31",
           "is_short": true,
           "track": "shorts",
-          "views": 4407
+          "views": 4407,
+          "ep_label": "EP13",
+          "draft_name": "EP13_Trans_Alaska_Pipeline_720p"
         },
         {
           "video_id": "RbT75XB9_ZI",
@@ -13929,12 +13927,14 @@
         },
         {
           "video_id": "efovhqZcXso",
-          "title": "상한 음식 100도 팔팔 끓여도 먹으면 안 되는 충격 이유",
+          "title": "[EP03] 상한 음식 100도 팔팔 끓여도 먹으면 안 되는 충격 이유",
           "status": "published",
           "published_at": "2026-12-22 18:00",
           "is_short": false,
           "track": "longform",
-          "views": 8
+          "views": 8,
+          "ep_label": "EP03",
+          "draft_name": "EP03_브릭연구소_상한음식100도"
         },
         {
           "video_id": "TeDTbbxda0w",
@@ -14014,7 +14014,7 @@
   ],
   "ct_synced_at": "2026-12-26 06:49:25 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 04:49",
+    "updated_at": "2026-12-26 04:58",
     "scanned_at": "2026-12-25T19:49:56.492Z",
     "total_missing": 7,
     "channels": [
