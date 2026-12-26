@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26 09:42 (파타야)",
+  "updated_at": "2026-12-26 09:51 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -8810,8 +8810,8 @@
           "draft_name": "EP175_G_벽난로불멍가습기_261226",
           "ep_num": 175,
           "track": "shorts",
-          "exported": false,
-          "exported_file": ""
+          "exported": true,
+          "exported_file": "EP175_G_벽난로불멍가습기_261226.mp4"
         }
       ]
     },
@@ -14036,9 +14036,9 @@
   ],
   "ct_synced_at": "2026-12-26 11:42:54 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 09:42",
-    "scanned_at": "2026-12-25T22:16:57.000Z",
-    "total_missing": 8,
+    "updated_at": "2026-12-26 09:51",
+    "scanned_at": "2026-12-26T02:51:16.000Z",
+    "total_missing": 7,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14403,7 +14403,7 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
@@ -14422,7 +14422,7 @@
                 "scanned_date": "12/21"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14508,8 +14508,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
+                "scanned_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ 평범한 20피트 화물 컨테이너 뚜껑이 열리자 안에서 천무 다연장 로켓 발사대가 솟아오릅니다. 조 단위 군함을 새로 짓지 않고",
+                "scanned_date": "12/24"
               },
               {
                 "id": "facebook",
@@ -14520,8 +14520,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
+                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -14613,7 +14613,7 @@
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
             "scanned_date": "12/26 6:00",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -14629,7 +14629,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
