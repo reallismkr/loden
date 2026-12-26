@@ -13975,8 +13975,8 @@
   "ct_synced_at": "2026-12-26 11:42:54 KST",
   "platform_missing": {
     "updated_at": "2026-12-26 09:55",
-    "scanned_at": "2026-12-26T02:55:35.000Z",
-    "total_missing": 1,
+    "scanned_at": "2026-12-26T02:55:53.000Z",
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15335,14 +15335,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "missing",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 #핵대피소",
-                "scanned_date": "12/26"
+                "scanned_title": "콘크리트 기둥을 깨자 스티로폼이 쏟아진 충격 공학 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건축천재김대한",
+                "scanned_date": "12/26 16:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15501,10 +15501,10 @@
             "scanned_ok": true,
             "scanned_title": "멀쩡한 고가도로가 시소처럼 90도로 뒤집힌 진짜 이유 #두부공정 #건축공학 #토목공학 #3D시뮬레이션 #건축천재김대한",
             "scanned_date": "12/25",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       }
     ]
   }
