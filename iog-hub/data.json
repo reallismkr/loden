@@ -10511,19 +10511,12 @@
           ],
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "06:30",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-27",
-            "date_label": "2026-12-27(일)",
-            "time_pattaya": "06:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "06:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "published",
+          "yt_title": "Why an F-35 Jet Engine Doesn't Melt at 3,600°F",
+          "yt_video_id": "Iise1vyA9WE",
+          "yt_reported_at": "2026-12-26 10:59",
+          "published_at": "2026-12-08 22:00",
+          "yt_views": 1243
         },
         {
           "episode_id": "EP12_EMALS_Catapult",
@@ -14022,7 +14015,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-26 10:56:42 KST",
+  "ct_synced_at": "2026-12-26 10:59:43 KST",
   "platform_missing": {
     "updated_at": "2026-12-26 08:59",
     "scanned_at": "2026-12-25T22:16:57.000Z",
