@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26 08:56 (파타야)",
+  "updated_at": "2026-12-26 08:59 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10418,7 +10418,7 @@
           "episode_title": "EP13 — Why CIA SR-71 Engines Became Ramjets at 2,200 MPH",
           "updated_at": "2026-12-26",
           "folder_url": "https://drive.google.com/drive/folders/1rsBj2LnsIQEXAuczcsSXoJBKRnR8T0hZ",
-          "schedule_note": "[2026-12-26(토)] [★최상단 필수★ 관련 동영상(Related Video) → SR-71 Blackbird 본편 롱폼 연결] · 예약 슬롯: 2026-12-26(토) 06:30 ICT (08:30 KST / 미국 동부 12/25 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군/SR-71 예비역 시드 고정댓글 필수",
+          "schedule_note": "[2026-12-27(일)] [★최상단 필수★ 관련 동영상(Related Video) → SR-71 Blackbird 본편 롱폼 연결] · 예약 슬롯: 2026-12-26(토) 06:30 ICT (08:30 KST / 미국 동부 12/25 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군/SR-71 예비역 시드 고정댓글 필수",
           "thumbnail_guide": "1순위: 00:05.5 (SR-71 J58 인렛 반단면 절개 + 청록 CAD 레이저 링 + 티타늄 이동식 스파이크 + 상단 '2,200 MPH' 골드 HUD) · 2순위: 00:24.0 (6개 바이패스 파이프를 통해 800°F 압축 공기가 터빈을 우회해 흘러가는 단면 + 상단 '80% BYPASS' HUD) · 3순위: 00:38.5 (85,000ft 성층권에서 쌍발 애프터버너를 뿜으며 질주하는 SR-71 후방 샷 + 상단 '85,000 FT' HUD)",
           "videos": [
             {
@@ -10509,20 +10509,20 @@
               ]
             }
           ],
-          "pinned_date": "2026-12-26",
+          "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "06:30",
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-26",
-            "date_label": "2026-12-26(토)",
+            "date": "2026-12-27",
+            "date_label": "2026-12-27(일)",
             "time_pattaya": "06:30",
             "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "06:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
         },
         {
@@ -14024,7 +14024,7 @@
   ],
   "ct_synced_at": "2026-12-26 10:56:42 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 08:56",
+    "updated_at": "2026-12-26 08:59",
     "scanned_at": "2026-12-25T22:16:57.000Z",
     "total_missing": 8,
     "channels": [
