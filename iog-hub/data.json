@@ -14037,7 +14037,7 @@
   "ct_synced_at": "2026-12-26 11:42:54 KST",
   "platform_missing": {
     "updated_at": "2026-12-26 09:52",
-    "scanned_at": "2026-12-26T02:52:42.000Z",
+    "scanned_at": "2026-12-26T02:52:52.000Z",
     "total_missing": 5,
     "channels": [
       {
@@ -14129,7 +14129,7 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
                 "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -14620,7 +14620,7 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "profile_url": "https://www.tiktok.com/@reallismkr",
             "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
