@@ -7222,7 +7222,9 @@
             }
           ],
           "pinned_date": "2026-12-27",
-          "pinned_time_pattaya": "18:30"
+          "pinned_time_pattaya": "18:30",
+          "published_at": "2026-12-27 20:30",
+          "publish_status": "scheduled"
         },
         {
           "episode_id": "EP176_G_용암버블라바무드등_261226",
@@ -8989,15 +8991,7 @@
           "publish_status": "published"
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP177_G_원목자동플립시계_261226",
-          "ep_num": 177,
-          "track": "shorts",
-          "exported": true,
-          "exported_file": "EP177_G_원목자동플립시계_261226.mp4"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "06_beastmode",
@@ -14269,7 +14263,7 @@
   ],
   "ct_synced_at": "2026-12-26 20:27:19 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 18:32",
+    "updated_at": "2026-12-26 18:33",
     "scanned_at": "2026-12-26T02:55:53.000Z",
     "total_missing": 4,
     "channels": [
