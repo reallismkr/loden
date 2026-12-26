@@ -14264,7 +14264,7 @@
   "ct_synced_at": "2026-12-26 21:44:19 KST",
   "platform_missing": {
     "updated_at": "2026-12-26 19:57",
-    "scanned_at": "2026-12-26T12:57:02.000Z",
+    "scanned_at": "2026-12-26T12:57:08.000Z",
     "total_missing": 4,
     "channels": [
       {
@@ -14933,12 +14933,12 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-                "status": "scheduled",
-                "manual_ok": false,
+                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "꼬리날개 아예 없앤 B-2 스텔스 폭격기가 추락 안 하고 좌회전하는 천재 원리 ✈️ #B2스텔스 #전익기 #항공공학 #밀리터리 #비스트모드",
-                "scanned_date": "12/27 18:00"
+                "scanned_title": "수송기 옆구리에 105mm 육군 대포를? 5톤 반동 버티고 해 뜨면 도망치는 2,200억 괴물 AC-130J 건쉽 완전 해부 ✈️ #AC130J #건쉽 #105mm곡사포 #밀리터리 #비스트모드",
+                "scanned_date": "12/27"
               }
             ],
             "missing_count": 0
@@ -15036,11 +15036,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "1시간 날면 정비만 50시간! 65억 전용 격납고에만 들어가는 B-2 스텔스 폭격기 ㄷㄷ #B2스텔스 #스텔스폭격기 #미공군 #밀리터리 #비스트모드",
-                "scanned_date": "12/26 18:30"
+                "scanned_date": "12/26"
               }
             ],
             "missing_count": 0
@@ -15361,12 +15361,12 @@
             "key": "beastmode:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
-            "status": "scheduled",
-            "manual_ok": false,
+            "profile_url": "https://www.tiktok.com/@beastmode_kr",
+            "status": "ok",
+            "manual_ok": true,
             "scanned_ok": true,
-            "scanned_title": "꼬리날개 아예 없앤 B-2 스텔스 폭격기가 추락 안 하고 좌회전하는 천재 원리 ✈️ #B2스텔스 #전익기 #항공공학 #밀리터리 #비스트모드",
-            "scanned_date": "12/27 18:00",
+            "scanned_title": "수송기 옆구리에 105mm 육군 대포를? 5톤 반동 버티고 해 뜨면 도망치는 2,200억 괴물 AC-130J 건쉽 완전 해부 ✈️ #AC130J #건쉽 #105mm곡사포 #밀리터리 #비스트모드",
+            "scanned_date": "12/27",
             "missing_count": 0
           }
         ],
