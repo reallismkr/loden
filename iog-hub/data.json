@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-26 14:51 (파타야)",
+  "updated_at": "2026-12-26 15:01 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7389,7 +7389,7 @@
               "directUrl": "./media/05_loden_EP175_G_벽난로불멍가습기_261226_394b123c.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP174_G_박진영인생반려템4개_261225",
@@ -14214,7 +14214,7 @@
   ],
   "ct_synced_at": "2026-12-26 16:51:38 KST",
   "platform_missing": {
-    "updated_at": "2026-12-26 14:51",
+    "updated_at": "2026-12-26 15:01",
     "scanned_at": "2026-12-26T02:55:53.000Z",
     "total_missing": 3,
     "channels": [
