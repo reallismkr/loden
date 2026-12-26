@@ -279,5 +279,76 @@
         "prompt": "<role>\n너는 Windows PowerShell · macOS Zsh · Node.js · Python(pip/uv) · Claude Code MCP 환경 장애를 10초 만에 진단하고 해결하는 15년 차 DevOps 트러블슈터다.\n</role>\n\n<error_context>\n- 사용 OS: (예: Windows 11 / macOS — 에러 로그에 보이면 자동 추론)\n- 실행하려던 플러그인: (예: Graphify / MarkItDown / Agent Browser / ECC)\n- 에러 로그 원문:\n여기에 터미널이나 클로드에 뜬 빨간 에러 메시지 전체를 그대로 복사해 붙여넣기\n</error_context>\n\n<tasks>\n1. 에러 로그에서 진짜 근본 원인(PATH 누락, 관리자 권한, Python/Node 버전 충돌, 패키지명 오타, SSL/프록시 차단 등) 딱 1가지를 정확히 특정하라.\n2. 기존 환경을 망가뜨리지 않는 가장 안전한 복구 명령어를 OS 문법에 100% 맞춰 제시하라.\n3. 복구 후 정상 설치되었는지 1초 만에 확인하는 검증 명령어를 함께 제공하라.\n</tasks>\n\n<anti_patterns>\n- 원인 불명의 추측성 해결책 5~6개를 나열해 사용자를 헷갈리게 하지 말 것 (가장 확률 높은 1순위 해결책 + 실패 시 백업 1개만 제시).\n- 시스템 전체 삭제(`rm -rf`)나 위험한 강제 권한 변경 명령어 절대 금지.\n</anti_patterns>\n\n<output_schema>\n- [원인 1줄 진단]: 왜 이 에러가 났는지 초보자 눈높이 1문장\n- [1순위 복구 명령어]: 그대로 복사해 엔터 치는 코드블록\n- [성공 확인 명령어]: 정상 작동 확인 1줄 + 기대 출력\n- [그래도 안 될 때 플랜 B]: 대체 설치 경로(uv/npx 등) 1개\n</output_schema>"
       }
     ]
+  },
+  {
+    "key": "08",
+    "cat": "영상 자동화",
+    "title": "구글 안티그래비티로 0원 모션 릴스 공장 만들기 4단계",
+    "tip": "외주비 없이 무료 오픈소스 4종(HyperFrames·FFmpeg·Whisper·Edge TTS)으로 내 PC에 릴스 자동화 공장을 세팅합니다. STEP 1~3을 순서대로 복붙하고, STEP 4 히든 킥으로 무음 점프컷·에러 복구까지 끝내세요.",
+    "steps": [
+      {
+        "short": "1. 폴더·4도구 설치",
+        "ai": "1·2단계: 폴더 3칸 생성 + 무료 도구 4종 자동 설치 프롬프트",
+        "hint": "안티그래비티에 복붙",
+        "guide": "💡 구글 안티그래비티에서 '릴스 공장' 폴더를 연 뒤 아래 명령어 확인 + XML 프롬프트를 그대로 붙여넣으세요. 내 OS(Windows/macOS)에 맞춰 4개 무료 도구를 안전하게 자동 설치합니다.",
+        "copyLabel": "STEP 1 설치 프롬프트 복사 (1/4)",
+        "commands": [
+          {
+            "label": "① HyperFrames (코드 기반 모션그래픽·영상 생성)",
+            "desc": "HeyGen 공식 오픈소스 HTML→영상 프레임워크 · Node.js 필요 · https://github.com/heygen-com/hyperframes",
+            "cmd": "npx skills add heygen-com/hyperframes"
+          },
+          {
+            "label": "② FFmpeg (컷 편집·자막 합성·오디오 마스터링)",
+            "desc": "Windows(PowerShell): winget install Gyan.FFmpeg / macOS(Terminal): brew install ffmpeg",
+            "cmd": "winget install Gyan.FFmpeg"
+          },
+          {
+            "label": "③ OpenAI Whisper (음성→정밀 타임스탬프 자막 추출)",
+            "desc": "Python + FFmpeg 필요 · 로컬 무료 실행 · https://github.com/openai/whisper",
+            "cmd": "pip install -U openai-whisper"
+          },
+          {
+            "label": "④ Edge TTS (무료 한국어 자연스러운 AI 보이스 + SRT)",
+            "desc": "한국어 보이스(ko-KR-SunHiNeural / ko-KR-InJoonNeural) 지원 · https://github.com/rany2/edge-tts",
+            "cmd": "pip install edge-tts"
+          }
+        ],
+        "prompt": "<role>\n너는 내 PC 로컬 환경(Windows PowerShell 또는 macOS Zsh)에 '0원 모션 릴스 자동화 작업실'을 안전하게 구축하는 시니어 자동화 엔지니어다.\n</role>\n\n<objective>\n현재 열려 있는 작업 폴더 안에 3개의 표준 서브 폴더를 만들고, 아래 4개 공식 무료 도구가 정상 설치·작동하는지 순서대로 점검 및 설치하라.\n</objective>\n\n<folder_structure>\n- 01_원본영상 (녹음 파일, 촬영 클립, 주제 메모 보관)\n- 02_스타일참고 (벤치마킹할 레퍼런스 릴스 2~3개 보관)\n- 03_완성본 (최종 렌더링된 1080x1920 9:16 릴스 출력)\n</folder_structure>\n\n<verified_tools>\n1. HyperFrames: npx skills add heygen-com/hyperframes (Node.js v18+ 확인)\n2. FFmpeg: Windows는 'winget install Gyan.FFmpeg', macOS는 'brew install ffmpeg'\n3. OpenAI Whisper: pip install -U openai-whisper\n4. Edge TTS: pip install edge-tts\n</verified_tools>\n\n<rules>\n- 먼저 내 OS(Windows/macOS)와 Node.js, Python, FFmpeg 설치 여부를 확인하고 이미 설치된 도구는 건너뛴다.\n- 설치 명령을 실행하기 전 사용자에게 어떤 도구를 설치할지 1줄로 안내하고 승인을 받는다.\n- 설치 후 각 도구의 버전 확인 명령(ffmpeg -version, whisper --help, edge-tts --version)으로 정상 동작을 검증한다.\n</rules>\n\n<anti_patterns>\n- 확인되지 않은 비공식 패키지나 유료 API 키를 요구하지 말 것.\n- 기존 시스템 환경변수를 임의로 삭제하거나 덮어쓰지 말 것.\n</anti_patterns>\n\n<output_schema>\n1. [폴더 생성 결과]: 3개 폴더 경로 확인\n2. [4대 도구 설치 점검표]: | 도구명 | 상태(설치됨/신규설치/실패) | 버전 | 비고 |\n3. [다음 단계 안내]: 02_스타일참고 폴더에 레퍼런스 영상 2~3개를 넣은 뒤 STEP 2를 실행하라는 1줄 안내\n</output_schema>"
+      },
+      {
+        "short": "2. 내 스타일 규칙",
+        "ai": "3단계: 레퍼런스 릴스 2~3개 분석 → STYLE_GUIDE.md 규칙 고정",
+        "hint": "🔴 빨간 부분만 변경",
+        "guide": "💡 02_스타일참고 폴더에 마음에 드는 릴스 2~3개를 넣은 뒤 실행하세요. 남들과 똑같은 양산형 AI 릴스가 아니라 '내 채널 전용 스타일 규칙'으로 고정해 줍니다.",
+        "highlights": [
+          "직장인·1인 크리에이터를 위한 AI 생산성·자동화 꿀팁",
+          "딥 네이비(#0B1020) 배경 + 시안(#22D3EE) + 골든 옐로우(#FACC15) 강조"
+        ],
+        "prompt": "<role>\n너는 100만 조회수 숏폼의 시각 리듬·자막 설계·사운드 타이밍을 수치로 역설계하는 크리에이티브 디렉터다.\n</role>\n\n<channel_identity>\n- 내 채널 주제: 직장인·1인 크리에이터를 위한 AI 생산성·자동화 꿀팁\n- 내 시그니처 컬러: 딥 네이비(#0B1020) 배경 + 시안(#22D3EE) + 골든 옐로우(#FACC15) 강조\n- 목표 해상도/비율: 1080x1920 (9:16 세로형 · 60fps)\n</channel_identity>\n\n<tasks>\n`02_스타일참고/` 폴더 안의 레퍼런스 영상들을 FFmpeg으로 핵심 프레임과 오디오 파형까지 분석한 뒤, 프로젝트 루트에 `STYLE_GUIDE.md` 파일을 생성하라.\n1. [편집 리듬]: 평균 컷 전환 간격(초), 0~3초 훅 구성, 화면 전환 방식(팝인/슬라이드/줌)\n2. [자막 & 세이프존]: 상단/중앙/하단 자막 위치(인스타 UI 가림 방지 상단 160px·하단 320px 여백), 강조 키워드 컬러·크기 규칙\n3. [시각 톤 재해석]: 레퍼런스의 레이아웃 리듬은 살리되 컬러·폰트는 <channel_identity>의 내 고유 브랜드 톤으로 치환\n4. [사운드 규칙]: 나레이션 속도, BGM 볼륨 덕킹 기준, 컷 전환 효과음(팝/클릭/스파클) 타이밍\n</tasks>\n\n<anti_patterns>\n- \"세련되게\", \"감각적으로\" 같은 추상 형용사 금지 -> 반드시 px, 초(sec), HEX 컬러코드, dB 수치로 기록할 것.\n- 레퍼런스 영상의 로고·캐릭터·문구를 그대로 베끼는 규칙 작성 금지.\n</anti_patterns>\n\n<output_schema>\n- `STYLE_GUIDE.md` 저장 완료 경로\n- 핵심 스타일 규칙 5줄 요약표 (항목 | 고정 수치/규칙)\n</output_schema>"
+      },
+      {
+        "short": "3. 한 문장 완성",
+        "ai": "4단계: 녹음 파일·주제 1줄 → 릴스 1편 자동 조립 프롬프트",
+        "hint": "🔴 빨간 부분만 변경",
+        "guide": "💡 01_원본영상 폴더에 녹음 파일(녹음.mp3)을 넣거나, 아래 주제 1줄만 바꿔 보내세요. 대본→음성→자막→모션→최종 합성까지 한 번에 뽑아줍니다.",
+        "highlights": [
+          "01_원본영상/녹음.mp3 (없으면 주제: '엑셀 반복 업무 10초 만에 끝내는 무료 AI 팁 3가지')",
+          "ko-KR-SunHiNeural (차분한 여성 톤 / 남성은 ko-KR-InJoonNeural)",
+          "팔로우하고 아무 댓글이나 남기면 3초 만에 무료 가이드 DM 발송"
+        ],
+        "prompt": "<role>\n너는 `STYLE_GUIDE.md` 규칙을 100% 준수해 기획·음성·자막·모션·최종 렌더링을 원스톱으로 실행하는 AI 릴스 프로듀서다.\n</role>\n\n<inputs>\n- 입력 소스(파일 또는 주제): 01_원본영상/녹음.mp3 (없으면 주제: '엑셀 반복 업무 10초 만에 끝내는 무료 AI 팁 3가지')\n- 사용할 Edge TTS 보이스: ko-KR-SunHiNeural (차분한 여성 톤 / 남성은 ko-KR-InJoonNeural)\n- 엔딩 CTA 문구: 팔로우하고 아무 댓글이나 남기면 3초 만에 무료 가이드 DM 발송\n</inputs>\n\n<pipeline>\n반드시 아래 5단계를 순서대로 실행하라.\n1. [대본/음성]: 녹음 파일이 없으면 45~55초 분량(0~3초 훅 → 핵심 3~4단계 → CTA) 대본을 쓰고 Edge TTS로 음성(.mp3) 생성. 녹음 파일이 있으면 그대로 사용.\n2. [정밀 자막]: Whisper로 단어·어절 단위 타임스탬프(.srt) 추출 후 오타 교정 및 1줄 12자 이내로 줄바꿈 정돈.\n3. [모션 조립]: `STYLE_GUIDE.md` 규칙에 맞춰 HyperFrames로 1080x1920 모션 씬 구성(정지 슬라이드 금지, 단계별 팝인·진행 바·체크 모션 포함).\n4. [미리보기 체크]: 최종 렌더링 전 대표 프레임 4장(0초 훅 / 중반 / 후반 / CTA)을 추출해 글자 잘림·세이프존 겹침 여부를 먼저 보고.\n5. [최종 출고]: 승인 후 FFmpeg으로 H.264(yuv420p, +faststart) 인코딩해 `03_완성본/` 폴더에 저장.\n</pipeline>\n\n<self_audit>\n출력 전 점검: ① 인스타 상하단 세이프존을 침범한 자막이 없는가? ② 영상과 음성 길이가 정확히 일치하는가? 문제가 있으면 자동 수정 후 최종 파일 경로를 보고하라.\n</self_audit>"
+      },
+      {
+        "short": "4. 히든 킥 업그레이드",
+        "ai": "🔥 히든 킥: 무음 자동 점프컷 + -14 LUFS 마스터링 & 10초 에러 복구",
+        "hint": "품질 2배 + 에러 해결",
+        "guide": "💡 [유료급 보너스] AI 릴스가 지루해지는 1순위 원인은 '숨소리·무음 공백'입니다! 아래 프롬프트로 0.2초 이상 무음을 자동 점프컷하고 유튜브·인스타 표준 음량(-14 LUFS)으로 끌어올리세요. 터미널 에러가 났을 때도 바로 복구합니다.",
+        "highlights": [
+          "03_완성본/final_reel.mp4 (또는 터미널에 뜬 빨간 에러 메시지 붙여넣기)"
+        ],
+        "prompt": "<role>\n너는 숏폼 리텐션(시청 유지율)을 극대화하는 오디오·편집 마스터이자 DevOps 트러블슈터다.\n</role>\n\n<target>\n대상 파일 또는 에러 로그: 03_완성본/final_reel.mp4 (또는 터미널에 뜬 빨간 에러 메시지 붙여넣기)\n</target>\n\n<mode_a_polish>\n[입력값이 영상/음성 파일 경로일 때 실행]\n1. FFmpeg `silenceremove` 필터로 0.22초 이상 이어지는 무음·숨 고르기 공백을 자연스럽게 잘라 말의 템포를 쫀득하게 끌어올린다.\n2. BGM이 있다면 목소리 구간에서 자동으로 볼륨이 내려가는 `sidechaincompress` 덕킹을 적용한다.\n3. 최종 음량을 인스타·유튜브 숏폼 표준인 EBU R128 `-14 LUFS` (True Peak `-1.5 dBTP`)로 마스터링해 `_master.mp4`로 저장한다.\n</mode_a_polish>\n\n<mode_b_rescue>\n[입력값이 터미널 에러 로그일 때 실행]\n1. PATH 미등록(ffmpeg/python 인식 불가), 권한 오류, 패키지 충돌 중 진짜 원인 1가지만 특정한다.\n2. 내 OS에 100% 맞는 안전한 1순위 복구 명령어와 정상 확인 명령어를 코드블록으로 제공한다.\n</mode_b_rescue>\n\n<output_schema>\n- 실행 결과(또는 원인 1줄 진단)\n- 적용된 FFmpeg/복구 명령어 코드블록\n- 최종 출력 파일 경로 및 실측 음량(LUFS) 리포트\n</output_schema>"
+      }
+    ]
   }
 ]
