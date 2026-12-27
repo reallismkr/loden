@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27 18:04 (파타야)",
+  "updated_at": "2026-12-27 18:06 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7915,7 +7915,7 @@
               "directUrl": "./media/05_loden_EP176_G_용암버블라바무드등_261226_d5e7ef7e.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "skipped"
         },
         {
           "episode_id": "EP175_G_벽난로불멍가습기_261226",
@@ -14391,7 +14391,7 @@
   ],
   "ct_synced_at": "2026-12-27 20:04:34 KST",
   "platform_missing": {
-    "updated_at": "2026-12-27 18:04",
+    "updated_at": "2026-12-27 18:06",
     "scanned_at": "2026-12-27T04:31:53.000Z",
     "total_missing": 3,
     "channels": [
