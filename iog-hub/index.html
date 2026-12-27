@@ -1045,6 +1045,62 @@
       .sub-note { max-width: none; text-align: right; }
       .sub-form-grid { grid-template-columns: 1fr; }
     }
+    /* Local-only Finance & Retirement Command Section (never populated on public GitHub Pages) */
+    .local-finance-sec {
+      margin: 0 0 14px;
+      padding: 13px 15px 15px;
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      word-break: keep-all;
+    }
+    .lf-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 10px; flex-wrap: wrap;
+    }
+    .lf-title {
+      font-size: 14px; font-weight: 800; color: #0f172a;
+      display: flex; align-items: center; gap: 7px;
+    }
+    .lf-badge {
+      font-size: 11px; font-weight: 700; color: #475569;
+      background: #f1f5f9; border: 1px solid #cbd5e1;
+      padding: 2px 8px; border-radius: 999px;
+    }
+    .lf-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+    }
+    .lf-card {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+      padding: 12px 14px; border-radius: 11px;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3.5px solid #2563eb;
+      text-decoration: none; color: inherit;
+      transition: transform .14s ease, box-shadow .14s ease, border-color .14s ease, background .14s ease;
+    }
+    .lf-card:hover {
+      background: #ffffff;
+      border-color: #93c5fd;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+    }
+    .lf-card-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .lf-card-name {
+      font-size: 13.5px; font-weight: 800; color: #0f172a;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .lf-tag {
+      font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 6px;
+      background: #eff6ff; color: #1d4ed8; white-space: nowrap; flex-shrink: 0;
+    }
+    .lf-card-desc {
+      font-size: 12px; color: #475569; line-height: 1.45;
+    }
+    @media (max-width: 900px) {
+      .lf-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -1094,7 +1150,64 @@
       }
     </script>
     <div id="clip-link-banner" class="clip-link-banner"></div>
+    <section id="localFinanceSec" class="local-finance-sec" style="display:none;"></section>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
+    <script>
+      (function initLocalFinanceHub() {
+        if (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') return;
+        fetch('/api/finance/home-cards', { cache: 'no-store' })
+          .then(r => r.ok ? r.json() : null)
+          .then(d => {
+            if (!d || !d.ok || !Array.isArray(d.cards) || !d.cards.length) return;
+            const sec = document.getElementById('localFinanceSec');
+            if (!sec) return;
+            sec.dataset.loaded = '1';
+            const head = document.createElement('div');
+            head.className = 'lf-head';
+            const titleEl = document.createElement('div');
+            titleEl.className = 'lf-title';
+            titleEl.textContent = d.section_title || '';
+            const badgeEl = document.createElement('span');
+            badgeEl.className = 'lf-badge';
+            badgeEl.textContent = '🔒 ' + (d.badge || '로컬 전용');
+            head.appendChild(titleEl);
+            head.appendChild(badgeEl);
+            const grid = document.createElement('div');
+            grid.className = 'lf-grid';
+            d.cards.forEach(c => {
+              const a = document.createElement('a');
+              a.className = 'lf-card';
+              a.href = String(c.href || '#');
+              if (c.accent) a.style.borderLeftColor = String(c.accent);
+              const top = document.createElement('div');
+              top.className = 'lf-card-top';
+              const nm = document.createElement('div');
+              nm.className = 'lf-card-name';
+              nm.textContent = (c.icon ? c.icon + ' ' : '') + (c.title || '');
+              top.appendChild(nm);
+              if (c.tag) {
+                const tg = document.createElement('span');
+                tg.className = 'lf-tag';
+                tg.textContent = c.tag;
+                top.appendChild(tg);
+              }
+              const desc = document.createElement('div');
+              desc.className = 'lf-card-desc';
+              desc.textContent = c.desc || '';
+              a.appendChild(top);
+              a.appendChild(desc);
+              grid.appendChild(a);
+            });
+            sec.innerHTML = '';
+            sec.appendChild(head);
+            sec.appendChild(grid);
+            if (typeof activePage === 'undefined' || activePage === 1) {
+              sec.style.display = 'block';
+            }
+          })
+          .catch(() => {});
+      })();
+    </script>
   </div>
   <div id="toast" class="toast">복사되었습니다 ✓</div>
   <div id="subModalBackdrop" class="sub-modal-backdrop" onclick="if(event.target===this) closeSubModal()">
@@ -2943,6 +3056,10 @@
       if (t4) t4.classList.toggle('active', activePage === 4);
       if (t6) t6.classList.toggle('active', activePage === 6);
       if (t7) t7.classList.toggle('active', activePage === 7);
+      const lfSec = document.getElementById('localFinanceSec');
+      if (lfSec && lfSec.dataset.loaded === '1') {
+        lfSec.style.display = (activePage === 1) ? 'block' : 'none';
+      }
       if (badge && HUB) {
         const m = buildScheduleMatrix();
         if (m.fills.length > 0) {
