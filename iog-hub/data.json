@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27 11:39 (파타야)",
+  "updated_at": "2026-12-27 11:54 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -129,7 +129,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 39054
+          "yt_views": 39184
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -252,7 +252,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 198704,
+          "yt_views": 199121,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -358,7 +358,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 112396,
+          "yt_views": 112500,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -440,7 +440,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 17342,
+          "yt_views": 17369,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -522,7 +522,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 451056,
+          "yt_views": 451258,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -776,7 +776,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 180562,
+          "yt_views": 180558,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -934,7 +934,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 17530
+          "yt_views": 17548
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -1098,7 +1098,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 62210
+          "yt_views": 62265
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1353,7 +1353,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 39054
+          "views": 39184
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1362,7 +1362,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 198704
+          "views": 199121
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1371,7 +1371,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 112396,
+          "views": 112500,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1382,7 +1382,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 17530,
+          "views": 17548,
           "ep_label": "LF07",
           "draft_name": "LF07_폴란드K2전차_유럽방산충격"
         },
@@ -1393,7 +1393,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17342,
+          "views": 17369,
           "ep_label": "SF18",
           "draft_name": "SF18_페루잠수함_JMW드라이기"
         },
@@ -1404,7 +1404,7 @@
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 11768,
+          "views": 11767,
           "ep_label": "SF19",
           "draft_name": "SF19_국산_장거리레이더"
         },
@@ -1426,7 +1426,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 62210,
+          "views": 62265,
           "ep_label": "SF17",
           "draft_name": "SF17_1600도_전투기엔진"
         },
@@ -1437,7 +1437,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 451056,
+          "views": 451258,
           "ep_label": "SF16",
           "draft_name": "SF16_KF21_장거리미사일_터보제트팬"
         },
@@ -1511,7 +1511,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 180562
+          "views": 180558
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1556,7 +1556,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 98596
+          "views": 98606
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1870,7 +1870,7 @@
           "yt_video_id": "zbOnMUEp25Y",
           "yt_reported_at": "2026-12-25 09:25",
           "published_at": "2026-12-26 18:00",
-          "yt_views": 521
+          "yt_views": 561
         },
         {
           "episode_id": "EP19_김대한_튀르키예_차나칼레대교",
@@ -1994,7 +1994,7 @@
           "yt_video_id": "HGiJV0MlmR0",
           "yt_reported_at": "2026-12-24 06:34",
           "published_at": "2026-12-24 18:00",
-          "yt_views": 7210
+          "yt_views": 7218
         },
         {
           "episode_id": "SF02(L)_두부공정_기둥속스티로폼_261221",
@@ -2252,7 +2252,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 67057
+          "yt_views": 67207
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2574,7 +2574,7 @@
           "yt_title": "철판 없이 일본 함대 박살 낸 이순신 거북선 미친 공학",
           "published_at": "2026-12-21 18:30",
           "yt_video_id": "7TlpHtabpcA",
-          "yt_views": 579
+          "yt_views": 585
         },
         {
           "episode_id": "20261213_17_이순신대교",
@@ -2668,7 +2668,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 156458,
+          "yt_views": 156474,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -2863,7 +2863,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 18:00",
           "yt_video_id": "Qc5mRihGAs4",
-          "yt_views": 30030,
+          "yt_views": 30029,
           "yt_title": "핵 없이 북한 지하 100m 벙커 뚫는 한국 8톤 괴물 창"
         },
         {
@@ -2963,7 +2963,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 14312,
+          "yt_views": 14323,
           "yt_title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패"
         },
         {
@@ -3265,7 +3265,7 @@
           "published_at": "2026-12-26 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 521,
+          "views": 561,
           "ep_label": "EP20",
           "draft_name": "EP20_김대한_서울지하_30톤방폭문"
         },
@@ -3285,7 +3285,7 @@
           "published_at": "2026-12-24 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 7210
+          "views": 7218
         },
         {
           "video_id": "r-OgxPUxsfg",
@@ -3312,7 +3312,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 67057
+          "views": 67207
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3321,7 +3321,7 @@
           "published_at": "2026-12-21 18:30",
           "is_short": true,
           "track": "shorts",
-          "views": 579
+          "views": 585
         },
         {
           "video_id": "vj9YgJ7SLLU",
@@ -3339,7 +3339,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 156458
+          "views": 156474
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3348,7 +3348,7 @@
           "published_at": "2026-12-18 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 30030
+          "views": 30029
         },
         {
           "video_id": "rJRglB2NsH8",
@@ -3366,7 +3366,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 14312
+          "views": 14323
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -3894,7 +3894,7 @@
           "yt_video_id": "a0yy6Qv6Cl8",
           "yt_reported_at": "2026-12-22 06:47",
           "published_at": "2026-12-24 19:00",
-          "yt_views": 1245
+          "yt_views": 1250
         },
         {
           "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
@@ -4001,7 +4001,7 @@
           "schedule_note": "[2026-12-23(수)]",
           "published_at": "2026-12-23 19:00",
           "yt_video_id": "JnXXoegzILU",
-          "yt_views": 1441,
+          "yt_views": 1442,
           "yt_title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
           "yt_reported_at": "2026-12-21 13:17"
         },
@@ -4223,7 +4223,7 @@
           "yt_video_id": "Mqj2scwLEEg",
           "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
           "published_at": "2026-12-21 19:00",
-          "yt_views": 54
+          "yt_views": 55
         },
         {
           "schema_version": "1.0",
@@ -5194,7 +5194,7 @@
           "published_at": "2026-12-24 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1245
+          "views": 1250
         },
         {
           "video_id": "JnXXoegzILU",
@@ -5203,7 +5203,7 @@
           "published_at": "2026-12-23 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1441
+          "views": 1442
         },
         {
           "video_id": "Ai0zv-8yk68",
@@ -5221,7 +5221,7 @@
           "published_at": "2026-12-21 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 54
+          "views": 55
         },
         {
           "video_id": "kqVMtD6af84",
@@ -5674,7 +5674,7 @@
           "yt_video_id": "WDuPgES1tIk",
           "yt_reported_at": "2026-12-22 11:03",
           "published_at": "2026-12-25 22:00",
-          "yt_views": 283
+          "yt_views": 305
         },
         {
           "episode_id": "SF02L_Grand_Central_M42_Vault",
@@ -6888,7 +6888,7 @@
           "published_at": "2026-12-25 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 283,
+          "views": 305,
           "ep_label": "EP16",
           "draft_name": "EP16_Boston_Big_Dig_720p"
         },
@@ -9529,7 +9529,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 139,
+          "yt_views": 144,
           "yt_title": "수송기 옆구리에 105mm 육군 대포를 통째로? 5톤 반동 버티는 2,200억 괴물 AC-130J 건쉽 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -9924,7 +9924,7 @@
           "yt_video_id": "YsfnSMT7pIY",
           "yt_reported_at": "2026-12-24 06:38",
           "published_at": "2026-12-24 20:30",
-          "yt_views": 6756
+          "yt_views": 6776
         },
         {
           "episode_id": "SF06(L)_SR71_미사일4000발회피_261216",
@@ -10013,7 +10013,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF06(L)_SR71_미사일4000발회피_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-22 20:30",
           "yt_video_id": "vxrmck_kLvU",
-          "yt_views": 20525,
+          "yt_views": 20544,
           "yt_title": "무기 하나 없이 미사일 4,000발을 전부 따돌린 전투기의 황당한 회피 매뉴얼"
         },
         {
@@ -10581,7 +10581,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 139
+          "views": 144
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -10608,7 +10608,7 @@
           "published_at": "2026-12-24 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 6756
+          "views": 6776
         },
         {
           "video_id": "6hdxmwAjn0M",
@@ -10626,7 +10626,7 @@
           "published_at": "2026-12-22 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 20525
+          "views": 20544
         },
         {
           "video_id": "Xjz4n3alX2E",
@@ -12279,7 +12279,7 @@
           "published_at": "2026-12-27 08:30",
           "is_short": true,
           "track": "shorts",
-          "views": 152,
+          "views": 169,
           "ep_label": "EP13",
           "draft_name": "EP13_ArmorCutaway_SR71Ramjet_720p"
         },
@@ -14369,9 +14369,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-27 13:39:13 KST",
+  "ct_synced_at": "2026-12-27 13:54:36 KST",
   "platform_missing": {
-    "updated_at": "2026-12-27 11:39",
+    "updated_at": "2026-12-27 11:54",
     "scanned_at": "2026-12-27T04:31:53.000Z",
     "total_missing": 3,
     "channels": [
