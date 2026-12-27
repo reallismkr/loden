@@ -9108,7 +9108,7 @@
           "episode_id": "SF11(L)_AC130_대포수동장전_261226",
           "episode_title": "SF11(L) — 2,200억 최첨단 비행기 대포를 아직도 사람이 손으로 장전하는 이유 (LF04 파생 쇼츠 2)",
           "updated_at": "2026-12-26",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (3D 수동장전 및 화물칸 105mm 포탄 장전 프레임) + 전용 9:16 썸네일",
           "platforms": [
             {
@@ -9192,19 +9192,11 @@
           ],
           "pinned_date": "2026-12-28",
           "pinned_time_pattaya": "18:30",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-28",
-            "date_label": "2026-12-28(월)",
-            "time_pattaya": "18:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "18:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-28(월)]"
+          "schedule_note": "[2026-12-28(월)]",
+          "yt_title": "2,200억 최첨단 비행기 105mm 대포를 아직도 사람이 손으로 6초마다 장전하는 소름 돋는 이유",
+          "yt_video_id": "KJUciMmOl7s",
+          "yt_reported_at": "2026-12-27 13:30",
+          "published_at": "2026-12-28 20:30"
         },
         {
           "episode_id": "SF12(L)_AC130_해뜨면도망치는이유_261226",
@@ -9299,10 +9291,10 @@
             "date": "2026-12-29",
             "date_label": "2026-12-29(화)",
             "time_pattaya": "18:30",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -14355,7 +14347,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-27 13:27:39 KST",
+  "ct_synced_at": "2026-12-27 13:30:39 KST",
   "platform_missing": {
     "updated_at": "2026-12-27 11:30",
     "scanned_at": "2026-12-27T04:30:17.000Z",
