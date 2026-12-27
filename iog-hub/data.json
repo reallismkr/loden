@@ -9197,10 +9197,10 @@
             "date": "2026-12-28",
             "date_label": "2026-12-28(월)",
             "time_pattaya": "18:30",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -9299,10 +9299,10 @@
             "date": "2026-12-29",
             "date_label": "2026-12-29(화)",
             "time_pattaya": "18:30",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -9312,7 +9312,7 @@
           "episode_id": "SF10(L)_AC130_5톤반동105mm_261226",
           "episode_title": "SF10(L) — 수송기 옆구리에 105mm 대포를 쏘면 안 뒤집히는 3가지 비밀 (LF04 파생 쇼츠 1)",
           "updated_at": "2026-12-26",
-          "publish_status": "ready",
+          "publish_status": "published",
           "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (105mm 측면 발사 충격파 및 기체 옆구리 포문 프레임) + 전용 9:16 썸네일",
           "platforms": [
             {
@@ -9396,19 +9396,12 @@
           ],
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "18:30",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-27",
-            "date_label": "2026-12-27(일)",
-            "time_pattaya": "18:30",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "18:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-27(일)]"
+          "schedule_note": "[2026-12-27(일)]",
+          "yt_title": "하늘에서 빙빙 돌며 105mm 포탄을 쏟아붓는 괴물 #AC130 #건쉽",
+          "yt_video_id": "-MYIbwJ7DU4",
+          "yt_reported_at": "2026-12-27 13:27",
+          "published_at": "2026-12-13 20:30",
+          "yt_views": 4230
         },
         {
           "episode_id": "LF04_AC130_건쉽_261220",
@@ -14362,7 +14355,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-27 13:25:47 KST",
+  "ct_synced_at": "2026-12-27 13:27:39 KST",
   "platform_missing": {
     "updated_at": "2026-12-27 11:27",
     "scanned_at": "2026-12-27T04:25:59.000Z",
