@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27 17:18 (파타야)",
+  "updated_at": "2026-12-27 17:31 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7407,7 +7407,7 @@
               "directUrl": "./media/05_loden_EP179_G_장전손맛메카보조배터리_261227_710a60bc.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP178_G_손흥민자기관리애착템4선_261227",
@@ -14393,7 +14393,7 @@
   ],
   "ct_synced_at": "2026-12-27 19:18:18 KST",
   "platform_missing": {
-    "updated_at": "2026-12-27 17:18",
+    "updated_at": "2026-12-27 17:31",
     "scanned_at": "2026-12-27T04:31:53.000Z",
     "total_missing": 3,
     "channels": [
