@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27 11:23 (파타야)",
+  "updated_at": "2026-12-27 11:25 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -5461,20 +5461,12 @@
               "sha256_8": "084b8735"
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-27",
-            "date_label": "2026-12-27(일)",
-            "time_pattaya": "20:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "20:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-27(일)]"
+          "publish_status": "scheduled",
+          "schedule_note": "[2026-12-27(일)]",
+          "yt_title": "Why Boston Spent $24B to Freeze Mud Solid Under Its Own Subway",
+          "yt_video_id": "5q_fYSpd7w0",
+          "yt_reported_at": "2026-12-27 13:25",
+          "published_at": "2026-12-27 22:00"
         },
         {
           "episode_id": "EP15_Chicago_River_Reversal",
@@ -14378,9 +14370,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-27 13:23:50 KST",
+  "ct_synced_at": "2026-12-27 13:25:30 KST",
   "platform_missing": {
-    "updated_at": "2026-12-27 11:23",
+    "updated_at": "2026-12-27 11:25",
     "scanned_at": "2026-12-26T13:00:42.000Z",
     "total_missing": 3,
     "channels": [
