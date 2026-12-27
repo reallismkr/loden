@@ -1101,6 +1101,116 @@
     @media (max-width: 900px) {
       .lf-grid { grid-template-columns: 1fr; }
     }
+    /* Local-only Action Todos Checklist */
+    .lf-todos-wrap {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+    }
+    .lf-todos-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 8px; flex-wrap: wrap;
+    }
+    .lf-todos-title {
+      font-size: 13px; font-weight: 800; color: #0f172a;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .lf-todos-cnt {
+      font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 999px;
+      background: #eff6ff; color: #1d4ed8;
+    }
+    .lf-todos-actions {
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .lf-tbtn {
+      border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
+      border-radius: 8px; padding: 4px 9px; font-size: 11.5px; font-weight: 700;
+      cursor: pointer; font-family: inherit; transition: all .12s;
+    }
+    .lf-tbtn:hover { background: #f1f5f9; border-color: #94a3b8; }
+    .lf-tbtn.active { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+    .lf-tbtn.add { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+    .lf-tbtn.add:hover { background: #dbeafe; }
+    .lf-todo-list {
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .lf-todo-row {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 8px 11px; border-radius: 10px;
+      background: #f8fafc; border: 1px solid #e2e8f0;
+      transition: background .12s, border-color .12s;
+    }
+    .lf-todo-row:hover { background: #ffffff; border-color: #cbd5e1; }
+    .lf-todo-row.is-done {
+      background: #f8fafc; opacity: 0.72;
+    }
+    .lf-todo-chk {
+      width: 17px; height: 17px; margin-top: 2px; flex-shrink: 0;
+      accent-color: #059669; cursor: pointer;
+    }
+    .lf-todo-body {
+      flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px;
+    }
+    .lf-todo-top {
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .lf-dday {
+      font-size: 10.5px; font-weight: 800; padding: 1px 6px; border-radius: 5px;
+      font-variant-numeric: tabular-nums; white-space: nowrap;
+    }
+    .lf-dday.overdue { background: #fee2e2; color: #b91c1c; }
+    .lf-dday.today { background: #dc2626; color: #ffffff; }
+    .lf-dday.d1 { background: #fef3c7; color: #b45309; }
+    .lf-dday.soon { background: #dbeafe; color: #1d4ed8; }
+    .lf-dday.later { background: #e2e8f0; color: #475569; }
+    .lf-todo-dt {
+      font-size: 11.5px; font-weight: 700; color: #475569;
+      font-variant-numeric: tabular-nums; white-space: nowrap;
+    }
+    .lf-cat-badge {
+      font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px;
+      background: #f1f5f9; color: #334155; border: 1px solid #e2e8f0; white-space: nowrap;
+    }
+    .lf-cat-badge.tax { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+    .lf-cat-badge.ad { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+    .lf-cat-badge.ch { background: #fffbeb; color: #b45309; border-color: #fde68a; }
+    .lf-todo-title {
+      font-size: 13px; font-weight: 800; color: #0f172a;
+    }
+    .lf-todo-row.is-done .lf-todo-title {
+      text-decoration: line-through; color: #64748b;
+    }
+    .lf-todo-detail {
+      font-size: 11.5px; color: #64748b; line-height: 1.4;
+    }
+    .lf-todo-del {
+      border: none; background: transparent; color: #94a3b8; cursor: pointer;
+      font-size: 13px; padding: 2px 5px; border-radius: 6px; flex-shrink: 0;
+    }
+    .lf-todo-del:hover { background: #fee2e2; color: #b91c1c; }
+    .lf-todo-empty {
+      font-size: 12px; color: #64748b; padding: 10px 12px; text-align: center;
+      background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 9px;
+    }
+    .lf-add-form {
+      display: none; margin-bottom: 9px; padding: 10px 12px;
+      background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px;
+      gap: 7px; flex-direction: column;
+    }
+    .lf-add-form.open { display: flex; }
+    .lf-add-row {
+      display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+    }
+    .lf-add-form input, .lf-add-form select {
+      border: 1px solid #cbd5e1; border-radius: 7px; padding: 5px 8px;
+      font-size: 12px; font-family: inherit; background: #ffffff; color: #0f172a;
+    }
+    .lf-add-form input.grow { flex: 1; min-width: 180px; }
+    .lf-add-submit {
+      border: none; background: #2563eb; color: #ffffff; border-radius: 7px;
+      padding: 6px 13px; font-size: 12px; font-weight: 800; cursor: pointer; font-family: inherit;
+    }
+    .lf-add-submit:hover { background: #1d4ed8; }
   </style>
 </head>
 <body>
@@ -1201,11 +1311,291 @@
             sec.innerHTML = '';
             sec.appendChild(head);
             sec.appendChild(grid);
+            const todosSlot = document.createElement('div');
+            todosSlot.id = 'localFinanceTodosSlot';
+            todosSlot.className = 'lf-todos-wrap';
+            sec.appendChild(todosSlot);
             if (typeof activePage === 'undefined' || activePage === 1) {
               sec.style.display = 'block';
             }
+            initLocalFinanceTodos(todosSlot);
           })
           .catch(() => {});
+
+        function kstTodayYmd() {
+          const now = new Date();
+          const kst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
+          const y = kst.getFullYear();
+          const m = String(kst.getMonth() + 1).padStart(2, '0');
+          const d = String(kst.getDate()).padStart(2, '0');
+          return y + '-' + m + '-' + d;
+        }
+
+        function calcDdayInfo(dateStr) {
+          if (!dateStr || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return { label: '일정', cls: 'later' };
+          const today = kstTodayYmd();
+          const t0 = Date.parse(today + 'T00:00:00Z');
+          const t1 = Date.parse(dateStr + 'T00:00:00Z');
+          const diff = Math.round((t1 - t0) / 86400000);
+          if (diff < 0) return { label: '지남 +' + Math.abs(diff) + '일', cls: 'overdue' };
+          if (diff === 0) return { label: 'D-Day', cls: 'today' };
+          if (diff === 1) return { label: 'D-1', cls: 'd1' };
+          if (diff <= 3) return { label: 'D-' + diff, cls: 'soon' };
+          return { label: 'D-' + diff, cls: 'later' };
+        }
+
+        function catBadgeClass(cat) {
+          const s = String(cat || '');
+          if (s.includes('세무') || s.includes('절세')) return 'lf-cat-badge tax';
+          if (s.includes('광고') || s.includes('계약')) return 'lf-cat-badge ad';
+          if (s.includes('채널') || s.includes('업무')) return 'lf-cat-badge ch';
+          return 'lf-cat-badge';
+        }
+
+        function initLocalFinanceTodos(slot) {
+          let TODOS_ITEMS = [];
+          let showDone = false;
+          let showAddForm = false;
+
+          async function loadTodos() {
+            try {
+              const r = await fetch('/api/finance/todos', { cache: 'no-store' });
+              if (!r.ok) return;
+              const d = await r.json();
+              if (d && d.ok && Array.isArray(d.items)) {
+                TODOS_ITEMS = d.items;
+                renderTodos();
+              }
+            } catch (_) {}
+          }
+
+          async function toggleTodo(id) {
+            try {
+              const r = await fetch('/api/finance/todos/toggle', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ id })
+              });
+              const d = await r.json();
+              if (d && d.ok && Array.isArray(d.items)) {
+                TODOS_ITEMS = d.items;
+                renderTodos();
+                if (typeof showToast === 'function') {
+                  showToast(d.item && d.item.done ? '✅ 완료 처리됨 (완료됨 보기에서 복원 가능)' : '↩ 활성 목록으로 복원됨');
+                }
+              }
+            } catch (_) {}
+          }
+
+          async function deleteTodo(id, title) {
+            if (!window.confirm('이 할 일을 영구 삭제할까요?\n\n' + (title || id))) return;
+            try {
+              const r = await fetch('/api/finance/todos/delete', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ id })
+              });
+              const d = await r.json();
+              if (d && d.ok && Array.isArray(d.items)) {
+                TODOS_ITEMS = d.items;
+                renderTodos();
+                if (typeof showToast === 'function') showToast('🗑️ 할 일이 삭제되었습니다');
+              }
+            } catch (_) {}
+          }
+
+          async function addTodo(payload) {
+            try {
+              const r = await fetch('/api/finance/todos/add', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              });
+              const d = await r.json();
+              if (d && d.ok && Array.isArray(d.items)) {
+                TODOS_ITEMS = d.items;
+                showAddForm = false;
+                renderTodos();
+                if (typeof showToast === 'function') showToast('✅ 새 할 일이 추가되었습니다');
+              }
+            } catch (_) {}
+          }
+
+          function renderTodos() {
+            const activeItems = TODOS_ITEMS.filter(x => !x.done);
+            const doneItems = TODOS_ITEMS.filter(x => !!x.done);
+            const listToShow = showDone ? doneItems : activeItems;
+
+            slot.innerHTML = '';
+
+            const head = document.createElement('div');
+            head.className = 'lf-todos-head';
+
+            const titleBox = document.createElement('div');
+            titleBox.className = 'lf-todos-title';
+            titleBox.textContent = '✅ 대표님 날짜별 실행 체크리스트';
+            const cnt = document.createElement('span');
+            cnt.className = 'lf-todos-cnt';
+            cnt.textContent = '남음 ' + activeItems.length + '건';
+            titleBox.appendChild(cnt);
+
+            const acts = document.createElement('div');
+            acts.className = 'lf-todos-actions';
+
+            const doneBtn = document.createElement('button');
+            doneBtn.type = 'button';
+            doneBtn.className = 'lf-tbtn' + (showDone ? ' active' : '');
+            doneBtn.textContent = showDone ? ('← 활성 보기 (' + activeItems.length + ')') : ('완료됨 보기 (' + doneItems.length + ')');
+            doneBtn.onclick = () => { showDone = !showDone; renderTodos(); };
+
+            const addBtn = document.createElement('button');
+            addBtn.type = 'button';
+            addBtn.className = 'lf-tbtn add';
+            addBtn.textContent = showAddForm ? '✕ 입력 닫기' : '+ 할 일 추가';
+            addBtn.onclick = () => { showAddForm = !showAddForm; renderTodos(); };
+
+            acts.appendChild(doneBtn);
+            acts.appendChild(addBtn);
+            head.appendChild(titleBox);
+            head.appendChild(acts);
+            slot.appendChild(head);
+
+            // Quick Add Form
+            const form = document.createElement('form');
+            form.className = 'lf-add-form' + (showAddForm ? ' open' : '');
+            const r1 = document.createElement('div');
+            r1.className = 'lf-add-row';
+            const inDate = document.createElement('input');
+            inDate.type = 'date';
+            inDate.value = kstTodayYmd();
+            inDate.required = true;
+            const inTime = document.createElement('input');
+            inTime.type = 'time';
+            inTime.value = '10:00';
+            const inCat = document.createElement('select');
+            ['세무·절세', '광고·계약', '투자·자산', '채널·업무', '기타'].forEach(c => {
+              const opt = document.createElement('option');
+              opt.value = c;
+              opt.textContent = c;
+              inCat.appendChild(opt);
+            });
+            const inTitle = document.createElement('input');
+            inTitle.type = 'text';
+            inTitle.className = 'grow';
+            inTitle.placeholder = '할 일 제목 (필수)';
+            inTitle.required = true;
+            r1.appendChild(inDate);
+            r1.appendChild(inTime);
+            r1.appendChild(inCat);
+            r1.appendChild(inTitle);
+
+            const r2 = document.createElement('div');
+            r2.className = 'lf-add-row';
+            const inDetail = document.createElement('input');
+            inDetail.type = 'text';
+            inDetail.className = 'grow';
+            inDetail.placeholder = '상세 액션 1줄 (선택 · 금액/계좌/메모)';
+            const subBtn = document.createElement('button');
+            subBtn.type = 'submit';
+            subBtn.className = 'lf-add-submit';
+            subBtn.textContent = '추가 저장';
+            r2.appendChild(inDetail);
+            r2.appendChild(subBtn);
+
+            form.appendChild(r1);
+            form.appendChild(r2);
+            form.onsubmit = (e) => {
+              e.preventDefault();
+              const t = inTitle.value.trim();
+              if (!t) return;
+              addTodo({
+                date: inDate.value,
+                time_kst: inTime.value,
+                category: inCat.value,
+                title: t,
+                detail: inDetail.value.trim()
+              });
+            };
+            slot.appendChild(form);
+
+            const list = document.createElement('div');
+            list.className = 'lf-todo-list';
+
+            if (!listToShow.length) {
+              const emp = document.createElement('div');
+              emp.className = 'lf-todo-empty';
+              emp.textContent = showDone ? '완료된 항목이 아직 없습니다.' : '🎉 예정된 모든 실행 체크리스트를 완료했습니다!';
+              list.appendChild(emp);
+            } else {
+              listToShow.forEach(it => {
+                const row = document.createElement('div');
+                row.className = 'lf-todo-row' + (it.done ? ' is-done' : '');
+                row.dataset.todoId = String(it.id || '');
+
+                const chk = document.createElement('input');
+                chk.type = 'checkbox';
+                chk.className = 'lf-todo-chk';
+                chk.checked = !!it.done;
+                chk.title = it.done ? '체크 해제하여 활성 목록으로 복원' : '클릭하여 완료 처리';
+                chk.onchange = () => toggleTodo(it.id);
+
+                const body = document.createElement('div');
+                body.className = 'lf-todo-body';
+
+                const top = document.createElement('div');
+                top.className = 'lf-todo-top';
+
+                const dd = calcDdayInfo(it.date);
+                const dBadge = document.createElement('span');
+                dBadge.className = 'lf-dday ' + (it.done ? 'later' : dd.cls);
+                dBadge.textContent = it.done ? '완료' : dd.label;
+                top.appendChild(dBadge);
+
+                const dt = document.createElement('span');
+                dt.className = 'lf-todo-dt';
+                const shortDate = String(it.date || '').slice(5);
+                dt.textContent = shortDate + (it.time_kst ? (' ' + it.time_kst + ' KST') : '');
+                top.appendChild(dt);
+
+                if (it.category) {
+                  const cb = document.createElement('span');
+                  cb.className = catBadgeClass(it.category);
+                  cb.textContent = it.category;
+                  top.appendChild(cb);
+                }
+
+                const titleEl = document.createElement('span');
+                titleEl.className = 'lf-todo-title';
+                titleEl.textContent = it.title || '';
+                top.appendChild(titleEl);
+
+                body.appendChild(top);
+
+                if (it.detail) {
+                  const det = document.createElement('div');
+                  det.className = 'lf-todo-detail';
+                  det.textContent = it.detail;
+                  body.appendChild(det);
+                }
+
+                const delBtn = document.createElement('button');
+                delBtn.type = 'button';
+                delBtn.className = 'lf-todo-del';
+                delBtn.title = '영구 삭제';
+                delBtn.textContent = '✕';
+                delBtn.onclick = () => deleteTodo(it.id, it.title);
+
+                row.appendChild(chk);
+                row.appendChild(body);
+                row.appendChild(delBtn);
+                list.appendChild(row);
+              });
+            }
+            slot.appendChild(list);
+          }
+
+          loadTodos();
+        }
       })();
     </script>
   </div>
