@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27 07:01 (파타야)",
+  "updated_at": "2026-12-27 07:15 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7205,7 +7205,7 @@
               "sha256_8": "e7abc42b"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP177_G_원목자동플립시계_261226",
@@ -14308,7 +14308,7 @@
   ],
   "ct_synced_at": "2026-12-27 09:01:48 KST",
   "platform_missing": {
-    "updated_at": "2026-12-27 07:01",
+    "updated_at": "2026-12-27 07:15",
     "scanned_at": "2026-12-26T13:00:42.000Z",
     "total_missing": 3,
     "channels": [
