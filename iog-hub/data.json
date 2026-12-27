@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 03:19 (파타야)",
+  "updated_at": "2026-12-28 03:35 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -129,7 +129,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 45779
+          "yt_views": 45878
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -252,7 +252,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 225937,
+          "yt_views": 226363,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -358,7 +358,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 123176,
+          "yt_views": 123247,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -522,7 +522,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 459478,
+          "yt_views": 459519,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -934,7 +934,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 18483
+          "yt_views": 18516
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -1098,7 +1098,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 65783
+          "yt_views": 65797
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1341,7 +1341,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 27668,
+          "yt_views": 27669,
           "yt_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
         }
       ],
@@ -1353,7 +1353,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 45779
+          "views": 45878
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1362,7 +1362,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 225937
+          "views": 226363
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1371,7 +1371,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 123176,
+          "views": 123247,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1382,7 +1382,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 18483,
+          "views": 18516,
           "ep_label": "LF07",
           "draft_name": "LF07_폴란드K2전차_유럽방산충격"
         },
@@ -1426,7 +1426,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 65783,
+          "views": 65797,
           "ep_label": "SF17",
           "draft_name": "SF17_1600도_전투기엔진"
         },
@@ -1437,7 +1437,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 459478,
+          "views": 459519,
           "ep_label": "SF16",
           "draft_name": "SF16_KF21_장거리미사일_터보제트팬"
         },
@@ -1502,7 +1502,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 27668
+          "views": 27669
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1556,7 +1556,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 99025
+          "views": 99032
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -2124,7 +2124,7 @@
           "yt_video_id": "HGiJV0MlmR0",
           "yt_reported_at": "2026-12-24 06:34",
           "published_at": "2026-12-24 18:00",
-          "yt_views": 8120
+          "yt_views": 8154
         },
         {
           "episode_id": "SF02(L)_두부공정_기둥속스티로폼_261221",
@@ -2507,7 +2507,7 @@
           "yt_video_id": "r-OgxPUxsfg",
           "yt_reported_at": "2026-12-22 11:03",
           "published_at": "2026-12-23 18:00",
-          "yt_views": 2023
+          "yt_views": 2024
         },
         {
           "episode_id": "LF01_중국_두부공정_공학해부",
@@ -2893,7 +2893,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 18:00",
           "yt_video_id": "rJRglB2NsH8",
-          "yt_views": 131752,
+          "yt_views": 131789,
           "yt_title": "중국 헐값 꺾고 최고가 써내고도 30km 다리 딴 한국"
         },
         {
@@ -3093,7 +3093,7 @@
           "publish_status": "published",
           "published_at": "2026-12-16 18:00",
           "yt_video_id": "MutQ4DFixQw",
-          "yt_views": 14712,
+          "yt_views": 14722,
           "yt_title": "북한 26억 톤 물폭탄을 막으려 한국이 만든 괴물 방패"
         },
         {
@@ -3324,7 +3324,7 @@
           "published_at": "2026-12-24 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8120
+          "views": 8154
         },
         {
           "video_id": "r-OgxPUxsfg",
@@ -3333,7 +3333,7 @@
           "published_at": "2026-12-23 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2023
+          "views": 2024
         },
         {
           "video_id": "qaTqTLLPzH8",
@@ -3396,7 +3396,7 @@
           "published_at": "2026-12-17 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 131752
+          "views": 131789
         },
         {
           "video_id": "MutQ4DFixQw",
@@ -3405,7 +3405,7 @@
           "published_at": "2026-12-16 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 14712
+          "views": 14722
         },
         {
           "video_id": "FSc3a55U-M0",
@@ -9579,7 +9579,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 8628,
+          "yt_views": 8790,
           "yt_title": "수송기 옆구리에 105mm 육군 대포를 통째로? 5톤 반동 버티는 2,200억 괴물 AC-130J 건쉽 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -9883,7 +9883,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF08(L)_B2_1시간비행50시간정비_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-25 20:30",
           "yt_video_id": "8eviPr05kQU",
-          "yt_views": 38,
+          "yt_views": 40,
           "yt_title": "1시간 날고 나면 정비만 50시간? 일반 격납고에도 못 들어가는 2조 8천억 폭격기"
         },
         {
@@ -10631,7 +10631,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 8628
+          "views": 8790
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -10649,7 +10649,7 @@
           "published_at": "2026-12-25 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 38
+          "views": 40
         },
         {
           "video_id": "YsfnSMT7pIY",
@@ -10766,7 +10766,7 @@
           "published_at": "2026-12-12 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1988
+          "views": 1990
         },
         {
           "video_id": "wy30_NTMHSE",
@@ -14430,9 +14430,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 05:19:45 KST",
+  "ct_synced_at": "2026-12-28 05:35:09 KST",
   "platform_missing": {
-    "updated_at": "2026-12-28 03:19",
+    "updated_at": "2026-12-28 03:35",
     "scanned_at": "2026-12-27T15:56:22.000Z",
     "total_missing": 3,
     "channels": [
