@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27 22:26 (파타야)",
+  "updated_at": "2026-12-27 22:29 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10910,19 +10910,12 @@
               "directUrl": "./media/08_armor_cutaway_EP14_GBU57_Bunker_Buster_d3e8c5b4.mp4"
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-28",
-            "date_label": "2026-12-28(월)",
-            "time_pattaya": "06:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "06:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "published",
+          "yt_title": "Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs",
+          "yt_video_id": "EiR4cA6qF9Q",
+          "yt_reported_at": "2026-12-28 00:29",
+          "published_at": "2026-12-12 22:00",
+          "yt_views": 1242
         },
         {
           "episode_id": "EP13_SR71_Moving_Spike_Ramjet",
@@ -14435,9 +14428,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 00:26:57 KST",
+  "ct_synced_at": "2026-12-28 00:29:33 KST",
   "platform_missing": {
-    "updated_at": "2026-12-27 22:26",
+    "updated_at": "2026-12-27 22:29",
     "scanned_at": "2026-12-27T04:31:53.000Z",
     "total_missing": 3,
     "channels": [
