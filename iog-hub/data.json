@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-27 11:31 (파타야)",
+  "updated_at": "2026-12-27 11:32 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9202,7 +9202,7 @@
           "episode_id": "SF12(L)_AC130_해뜨면도망치는이유_261226",
           "episode_title": "SF12(L) — 2,200억 최강 공중 전함이 해만 뜨면 무조건 도망치는 피의 실화 (LF04 파생 쇼츠 3)",
           "updated_at": "2026-12-26",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (주간 AC-130J 노출 비행 및 걸프전 실화 프레임) + 전용 9:16 썸네일",
           "platforms": [
             {
@@ -9286,19 +9286,11 @@
           ],
           "pinned_date": "2026-12-29",
           "pinned_time_pattaya": "18:30",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-29",
-            "date_label": "2026-12-29(화)",
-            "time_pattaya": "18:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "18:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-29(화)]"
+          "schedule_note": "[2026-12-29(화)]",
+          "yt_title": "2,200억 최강 공중 전함 AC-130이 해만 뜨면 작전 중에도 무조건 도망쳐야 하는 피의 실화",
+          "yt_video_id": "V9Q8hWp64zY",
+          "yt_reported_at": "2026-12-27 13:32",
+          "published_at": "2026-12-29 20:30"
         },
         {
           "episode_id": "SF10(L)_AC130_5톤반동105mm_261226",
@@ -14347,9 +14339,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-27 13:30:39 KST",
+  "ct_synced_at": "2026-12-27 13:32:12 KST",
   "platform_missing": {
-    "updated_at": "2026-12-27 11:31",
+    "updated_at": "2026-12-27 11:32",
     "scanned_at": "2026-12-27T04:31:53.000Z",
     "total_missing": 3,
     "channels": [
