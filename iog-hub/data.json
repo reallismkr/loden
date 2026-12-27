@@ -1736,20 +1736,12 @@
               "origSizeMB": 103.51
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-28",
-            "date_label": "2026-12-28(월)",
-            "time_pattaya": "16:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "16:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-28(월)]"
+          "publish_status": "scheduled",
+          "schedule_note": "[2026-12-28(월)]",
+          "yt_title": "새 아파트 기둥이 안에서 터져 무너진 바닷모래 비밀",
+          "yt_video_id": "4mthQUb1P08",
+          "yt_reported_at": "2026-12-28 00:56",
+          "published_at": "2026-12-28 18:00"
         },
         {
           "episode_id": "SF03(L)_두부공정_우시고가도로전복_261224",
@@ -14437,7 +14429,7 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 00:42:24 KST",
+  "ct_synced_at": "2026-12-28 00:56:44 KST",
   "platform_missing": {
     "updated_at": "2026-12-27 22:56",
     "scanned_at": "2026-12-27T15:56:22.000Z",
