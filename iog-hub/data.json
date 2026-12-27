@@ -14440,7 +14440,7 @@
   "ct_synced_at": "2026-12-28 00:42:24 KST",
   "platform_missing": {
     "updated_at": "2026-12-27 22:56",
-    "scanned_at": "2026-12-27T15:56:15.000Z",
+    "scanned_at": "2026-12-27T15:56:22.000Z",
     "total_missing": 3,
     "channels": [
       {
@@ -15626,11 +15626,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 #핵대피소",
-                "scanned_date": "12/26 16:00"
+                "scanned_date": "12/26"
               }
             ],
             "missing_count": 0
@@ -15854,11 +15854,11 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "콘크리트 기둥을 깨자 스티로폼이 쏟아진 충격 공학 원리 #두부공정 #건축공학 #구조공학 #3D시뮬레이션 #건축천재김대한",
-                "scanned_date": "12/26 16:00"
+                "scanned_date": "12/26"
               }
             ],
             "missing_count": 0
@@ -15956,11 +15956,11 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@archgenius.kr",
-            "status": "scheduled",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 #핵대피소",
-            "scanned_date": "12/26 16:00",
+            "scanned_date": "12/26",
             "missing_count": 0
           }
         ],
