@@ -1082,7 +1082,17 @@
         <span>💳 구독 관리</span>
         <span id="ptab7-badge" class="p-badge" style="display:none"></span>
       </button>
+      <a id="ptab-stocks" class="page-tab" href="/stocks/" style="display:none;text-decoration:none;">
+        <span class="p-num">5</span>
+        <span>📈 투자 사령부</span>
+      </a>
     </div>
+    <script>
+      if (location.hostname === '127.0.0.1' || location.hostname === 'localhost') {
+        const stBtn = document.getElementById('ptab-stocks');
+        if (stBtn) stBtn.style.display = '';
+      }
+    </script>
     <div id="clip-link-banner" class="clip-link-banner"></div>
     <div id="app"><div class="loading">데이터를 불러오는 중입니다...</div></div>
   </div>
