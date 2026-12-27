@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 01:31 (파타야)",
+  "updated_at": "2026-12-28 01:47 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -129,7 +129,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 45143
+          "yt_views": 45208
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -252,7 +252,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 223509,
+          "yt_views": 223884,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -358,7 +358,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 122601,
+          "yt_views": 122696,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -440,7 +440,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 18329,
+          "yt_views": 18340,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -522,7 +522,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 459175,
+          "yt_views": 459224,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -934,7 +934,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 18460
+          "yt_views": 18467
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -1098,7 +1098,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 65635
+          "yt_views": 65654
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1353,7 +1353,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 45143
+          "views": 45208
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1362,7 +1362,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 223509
+          "views": 223884
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1371,7 +1371,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 122601,
+          "views": 122696,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1382,7 +1382,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 18460,
+          "views": 18467,
           "ep_label": "LF07",
           "draft_name": "LF07_폴란드K2전차_유럽방산충격"
         },
@@ -1393,7 +1393,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 18329,
+          "views": 18340,
           "ep_label": "SF18",
           "draft_name": "SF18_페루잠수함_JMW드라이기"
         },
@@ -1426,7 +1426,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 65635,
+          "views": 65654,
           "ep_label": "SF17",
           "draft_name": "SF17_1600도_전투기엔진"
         },
@@ -1437,7 +1437,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 459175,
+          "views": 459224,
           "ep_label": "SF16",
           "draft_name": "SF16_KF21_장거리미사일_터보제트팬"
         },
@@ -1556,7 +1556,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 98936
+          "views": 98945
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -2124,7 +2124,7 @@
           "yt_video_id": "HGiJV0MlmR0",
           "yt_reported_at": "2026-12-24 06:34",
           "published_at": "2026-12-24 18:00",
-          "yt_views": 8120
+          "yt_views": 8122
         },
         {
           "episode_id": "SF02(L)_두부공정_기둥속스티로폼_261221",
@@ -3283,7 +3283,7 @@
           "publish_status": "published",
           "published_at": "2026-12-11 18:00",
           "yt_video_id": "SfzyTHsRYzY",
-          "yt_views": 2788,
+          "yt_views": 2789,
           "yt_title": "중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리"
         }
       ],
@@ -3324,7 +3324,7 @@
           "published_at": "2026-12-24 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 8120
+          "views": 8122
         },
         {
           "video_id": "r-OgxPUxsfg",
@@ -3432,7 +3432,7 @@
           "published_at": "2026-12-13 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2264
+          "views": 2266
         },
         {
           "video_id": "u6uqCbYLwDQ",
@@ -3450,7 +3450,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2788
+          "views": 2789
         },
         {
           "video_id": "SVdIgLRmxJ4",
@@ -3608,7 +3608,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 19:00",
           "yt_video_id": "gseERiS9TTo",
-          "yt_views": 1470,
+          "yt_views": 1472,
           "yt_title": "滑走路の真下を現役の高速道路が貫く？｜成田空港の地下化"
         },
         {
@@ -3710,7 +3710,7 @@
           "yt_video_id": "1RIJAOSFfTw",
           "yt_reported_at": "2026-12-25 03:34",
           "published_at": "2026-12-27 19:00",
-          "yt_views": 1243
+          "yt_views": 1279
         },
         {
           "episode_id": "SF04(L)_Tokyo_Subway_Earthquake_Joint",
@@ -3816,7 +3816,7 @@
           "pinned_time_pattaya": "17:00",
           "published_at": "2026-12-26 19:00",
           "yt_video_id": "z5Mwmb2k-Tg",
-          "yt_views": 1220,
+          "yt_views": 1225,
           "yt_title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手"
         },
         {
@@ -5197,7 +5197,7 @@
           "published_at": "2026-12-27 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1243
+          "views": 1279
         },
         {
           "video_id": "z5Mwmb2k-Tg",
@@ -5206,7 +5206,7 @@
           "published_at": "2026-12-26 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1220
+          "views": 1225
         },
         {
           "video_id": "gseERiS9TTo",
@@ -5215,7 +5215,7 @@
           "published_at": "2026-12-25 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1470
+          "views": 1472
         },
         {
           "video_id": "a0yy6Qv6Cl8",
@@ -9579,7 +9579,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 7551,
+          "yt_views": 7669,
           "yt_title": "수송기 옆구리에 105mm 육군 대포를 통째로? 5톤 반동 버티는 2,200억 괴물 AC-130J 건쉽 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -10604,7 +10604,7 @@
           "published_at": "2026-12-27 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1600
+          "views": 1603
         },
         {
           "video_id": "V9Q8hWp64zY",
@@ -10631,7 +10631,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 7551
+          "views": 7669
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -14430,9 +14430,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 03:31:55 KST",
+  "ct_synced_at": "2026-12-28 03:47:20 KST",
   "platform_missing": {
-    "updated_at": "2026-12-28 01:31",
+    "updated_at": "2026-12-28 01:47",
     "scanned_at": "2026-12-27T15:56:22.000Z",
     "total_missing": 3,
     "channels": [
