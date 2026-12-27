@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 03:50 (파타야)",
+  "updated_at": "2026-12-28 04:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -129,7 +129,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 45952
+          "yt_views": 46024
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -252,7 +252,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 226568,
+          "yt_views": 226934,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -358,7 +358,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 123300,
+          "yt_views": 123379,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -440,7 +440,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 18409,
+          "yt_views": 18418,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -522,7 +522,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 459555,
+          "yt_views": 459578,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -776,7 +776,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 180712,
+          "yt_views": 180713,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1014,7 +1014,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 25162
+          "yt_views": 25192
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -1098,7 +1098,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 65812
+          "yt_views": 65823
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1341,7 +1341,7 @@
           ],
           "publish_status": "published",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 27669,
+          "yt_views": 27667,
           "yt_title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유"
         }
       ],
@@ -1353,7 +1353,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 45952
+          "views": 46024
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1362,7 +1362,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 226568
+          "views": 226934
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1371,7 +1371,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 123300,
+          "views": 123379,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1393,7 +1393,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 18409,
+          "views": 18418,
           "ep_label": "SF18",
           "draft_name": "SF18_페루잠수함_JMW드라이기"
         },
@@ -1415,7 +1415,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 25162,
+          "views": 25192,
           "ep_label": "LF06",
           "draft_name": "LF06_일본핵잠_VLS_장보고3역전"
         },
@@ -1426,7 +1426,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 65812,
+          "views": 65823,
           "ep_label": "SF17",
           "draft_name": "SF17_1600도_전투기엔진"
         },
@@ -1437,7 +1437,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 459555,
+          "views": 459578,
           "ep_label": "SF16",
           "draft_name": "SF16_KF21_장거리미사일_터보제트팬"
         },
@@ -1502,7 +1502,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 27669
+          "views": 27667
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1511,7 +1511,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 180712
+          "views": 180713
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1556,7 +1556,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 99041
+          "views": 99050
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -3423,7 +3423,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1580
+          "views": 1584
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -3710,7 +3710,7 @@
           "yt_video_id": "1RIJAOSFfTw",
           "yt_reported_at": "2026-12-25 03:34",
           "published_at": "2026-12-27 19:00",
-          "yt_views": 1300
+          "yt_views": 1301
         },
         {
           "episode_id": "SF04(L)_Tokyo_Subway_Earthquake_Joint",
@@ -5197,7 +5197,7 @@
           "published_at": "2026-12-27 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1300
+          "views": 1301
         },
         {
           "video_id": "z5Mwmb2k-Tg",
@@ -9579,7 +9579,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 8893,
+          "yt_views": 9014,
           "yt_title": "수송기 옆구리에 105mm 육군 대포를 통째로? 5톤 반동 버티는 2,200억 괴물 AC-130J 건쉽 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -10155,7 +10155,7 @@
           "yt_title": "소련 훔쳐보려고 만든 미국 정찰기, 알고 보니 소련 금속으로 만들었더니...ㄷㄷ",
           "published_at": "2026-12-21 20:30",
           "yt_video_id": "Xjz4n3alX2E",
-          "yt_views": 8220
+          "yt_views": 8372
         },
         {
           "episode_id": "SF04(L)_SR71_기름새는이유_261216",
@@ -10604,7 +10604,7 @@
           "published_at": "2026-12-27 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1659
+          "views": 1665
         },
         {
           "video_id": "V9Q8hWp64zY",
@@ -10631,7 +10631,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 8893
+          "views": 9014
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -10685,7 +10685,7 @@
           "published_at": "2026-12-21 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 8220
+          "views": 8372
         },
         {
           "video_id": "30GYWQMLPOw",
@@ -10739,7 +10739,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 69
+          "views": 71
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -10748,7 +10748,7 @@
           "published_at": "2026-12-14 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 94
+          "views": 95
         },
         {
           "video_id": "-MYIbwJ7DU4",
@@ -12319,7 +12319,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 22:00",
           "yt_video_id": "MGFnPwpHYUY",
-          "yt_views": 1256,
+          "yt_views": 1259,
           "yt_title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH"
         }
       ],
@@ -12340,7 +12340,7 @@
           "published_at": "2026-12-27 08:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1210,
+          "views": 1216,
           "ep_label": "EP13",
           "draft_name": "EP13_ArmorCutaway_SR71Ramjet_720p"
         },
@@ -12459,7 +12459,7 @@
           "published_at": "2026-12-13 22:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1256
+          "views": 1259
         },
         {
           "video_id": "EiR4cA6qF9Q",
@@ -12584,7 +12584,7 @@
           "yt_video_id": "ofG2yXoI2Rc",
           "yt_reported_at": "2026-12-26 03:34",
           "published_at": "2026-12-27 07:30",
-          "yt_views": 70
+          "yt_views": 81
         },
         {
           "episode_id": "EP03_몸속3D_쇼츠01_새벽3시_다리물폭탄",
@@ -13103,7 +13103,7 @@
           "published_at": "2026-12-27 07:30",
           "is_short": true,
           "track": "shorts",
-          "views": 70
+          "views": 81
         },
         {
           "video_id": "g7IS9rqpudM",
@@ -14430,9 +14430,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 05:50:34 KST",
+  "ct_synced_at": "2026-12-28 06:05:57 KST",
   "platform_missing": {
-    "updated_at": "2026-12-28 03:50",
+    "updated_at": "2026-12-28 04:05",
     "scanned_at": "2026-12-27T15:56:22.000Z",
     "total_missing": 3,
     "channels": [
