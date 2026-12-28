@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 16:38 (파타야)",
+  "updated_at": "2026-12-28 16:39 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14632,9 +14632,9 @@
   ],
   "ct_synced_at": "2026-12-28 18:25:53 KST",
   "platform_missing": {
-    "updated_at": "2026-12-28 16:38",
+    "updated_at": "2026-12-28 16:39",
     "scanned_at": "2026-12-28T09:38:45.000Z",
-    "total_missing": 5,
+    "total_missing": 0,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14702,8 +14702,8 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/videos",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
                 "scanned_date": "12/26"
@@ -14714,14 +14714,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
                 "scanned_date": "12/26"
               }
             ],
-            "missing_count": 2
+            "missing_count": 0
           },
           {
             "yt": {
@@ -14747,8 +14747,8 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/videos",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
                 "scanned_date": "12/26"
@@ -14759,14 +14759,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
                 "scanned_date": "12/26"
               }
             ],
-            "missing_count": 2
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15195,7 +15195,7 @@
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
             "scanned_date": "12/26 18:00",
-            "missing_count": 2
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -15208,10 +15208,10 @@
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
             "scanned_date": "12/26 18:00",
-            "missing_count": 2
+            "missing_count": 0
           }
         ],
-        "missing_count": 4
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -16011,8 +16011,8 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "missing",
-                "manual_ok": false,
+                "status": "ok",
+                "manual_ok": true,
                 "scanned_ok": true,
                 "scanned_title": "지진도 태풍도 없었는데 새 아파트 기둥이 안쪽에서부터 쩍쩍 갈라지며 껍질처럼 뜯겨 나갑니다. 3D X-Ray로 해부한 원인은 씻지 않은 바닷모래 속 염화이온이 철근 보호막을 녹여 부피를 최대 6배까",
                 "scanned_date": "12/28"
@@ -16042,7 +16042,7 @@
                 "scanned_date": "12/25"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -16116,7 +16116,7 @@
             "scanned_ok": true,
             "scanned_title": "지진도 태풍도 없었는데 새 아파트 기둥이 안쪽에서부터 쩍쩍 갈라지며 껍질처럼 뜯겨 나갑니다. 3D X-Ray로 해부한 원인은 씻지 않은 바닷모래 속 염화이온이 철근 보호막을 녹여 부피를 최대 6배까지 부풀리는 염해 팽창(콘크리트 암)입니다. 모래 한 줌의 소금기가 건물 수명을 50년에서 5년으로 줄여버리는 재료역학 원리와 한국 KS 0.04% 이하 담수 세척 기준의 차이를 정리했습니다. 겉만 번지르르한 저가 시공, 여러분이라면",
             "scanned_date": "12/28 16:00",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "facebook",
@@ -16145,7 +16145,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       }
     ]
   }
