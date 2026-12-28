@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 14:07 (파타야)",
+  "updated_at": "2026-12-28 14:22 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -93,10 +93,10 @@
               ]
             }
           ],
-          "publish_status": "unlisted",
-          "published_at": "2026-12-28 14:55",
+          "publish_status": "published",
+          "published_at": "2026-12-28 16:08",
           "yt_video_id": "5PplBZlPKm8",
-          "yt_views": 0,
+          "yt_views": 184,
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”"
         },
         {
@@ -210,7 +210,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 48883
+          "yt_views": 48921
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -333,7 +333,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 238900,
+          "yt_views": 239204,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -439,7 +439,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 127687,
+          "yt_views": 127840,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -603,7 +603,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 462265,
+          "yt_views": 462374,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -941,7 +941,7 @@
           "publish_status": "published",
           "published_at": "2026-12-07 16:03",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 369675,
+          "yt_views": 369683,
           "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유"
         },
         {
@@ -1179,7 +1179,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 66738
+          "yt_views": 66767
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1357,11 +1357,22 @@
           "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
-          "yt_views": 39196,
+          "yt_views": 39215,
           "yt_title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초"
         }
       ],
       "ct_schedule": [
+        {
+          "video_id": "5PplBZlPKm8",
+          "title": "[LF08] “중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
+          "status": "published",
+          "published_at": "2026-12-28 16:08",
+          "is_short": false,
+          "track": "longform",
+          "views": 184,
+          "ep_label": "LF08",
+          "draft_name": "LF08_중국방공망무력화_K방공역전"
+        },
         {
           "video_id": "P1HD5XQYmCc",
           "title": "(통합본) “KF21 단 1년만에 美 항공 100년 업적급”  실전 기동중 예상 못한 ‘급선회’ 포착되자 美·유럽도 韓이 앞섰다고 말한 진짜 이유",
@@ -1369,7 +1380,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 48883
+          "views": 48921
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1378,7 +1389,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 238900
+          "views": 239204
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1387,7 +1398,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 127687,
+          "views": 127840,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1442,7 +1453,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 66738
+          "views": 66767
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1451,7 +1462,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 462265
+          "views": 462374
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1469,7 +1480,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 39196
+          "views": 39215
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1541,7 +1552,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 28520
+          "views": 28522
         },
         {
           "video_id": "5rM53phEF6o",
@@ -1550,7 +1561,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 369675
+          "views": 369683
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1568,7 +1579,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 99264
+          "views": 99269
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1877,7 +1888,7 @@
           "yt_video_id": "BW2wJbkj4gY",
           "yt_reported_at": "2026-12-25 09:49",
           "published_at": "2026-12-25 18:00",
-          "yt_views": 1603
+          "yt_views": 1608
         },
         {
           "episode_id": "EP20",
@@ -2385,7 +2396,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 69702
+          "yt_views": 69752
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -2707,7 +2718,7 @@
           "yt_title": "철판 없이 일본 함대 박살 낸 이순신 거북선 미친 공학",
           "published_at": "2026-12-21 18:30",
           "yt_video_id": "7TlpHtabpcA",
-          "yt_views": 616
+          "yt_views": 612
         },
         {
           "episode_id": "20261213_17_이순신대교",
@@ -2801,7 +2812,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 158197,
+          "yt_views": 158204,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         },
         {
@@ -3318,7 +3329,7 @@
           "published_at": "2026-12-25 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1603
+          "views": 1608
         },
         {
           "video_id": "HGiJV0MlmR0",
@@ -3354,7 +3365,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 69702
+          "views": 69752
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3363,7 +3374,7 @@
           "published_at": "2026-12-21 18:30",
           "is_short": true,
           "track": "shorts",
-          "views": 616
+          "views": 612
         },
         {
           "video_id": "vj9YgJ7SLLU",
@@ -3381,7 +3392,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 158197
+          "views": 158204
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -9850,7 +9861,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 14396,
+          "yt_views": 14466,
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -10426,7 +10437,7 @@
           "yt_title": "소련 훔쳐보려고 만든 미국 정찰기, 알고 보니 소련 금속으로 만들었더니...ㄷㄷ",
           "published_at": "2026-12-21 20:30",
           "yt_video_id": "Xjz4n3alX2E",
-          "yt_views": 8398
+          "yt_views": 8411
         },
         {
           "episode_id": "SF04(L)_SR71_기름새는이유_261216",
@@ -10822,7 +10833,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 14396
+          "views": 14466
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -10876,7 +10887,7 @@
           "published_at": "2026-12-21 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 8398
+          "views": 8411
         },
         {
           "video_id": "30GYWQMLPOw",
@@ -14619,11 +14630,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 16:07:15 KST",
+  "ct_synced_at": "2026-12-28 16:22:39 KST",
   "platform_missing": {
-    "updated_at": "2026-12-28 14:07",
+    "updated_at": "2026-12-28 14:22",
     "scanned_at": "2026-12-27T15:56:22.000Z",
-    "total_missing": 3,
+    "total_missing": 5,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14651,22 +14662,67 @@
           "local_mp4_matched": false
         },
         "youtube_lf": {
-          "id": "P1HD5XQYmCc",
-          "title": "(통합본) “KF21 단 1년만에 美 항공 100년 업적급”  실전 기동중 예상 못한 ‘급선회’ 포착되자 美·유럽도 韓이 앞섰다고 말한 진짜 이유",
-          "thumb": "https://i.ytimg.com/vi/P1HD5XQYmCc/maxresdefault.jpg",
-          "date": "12/26",
-          "date_ymd": "2026-12-26",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=P1HD5XQYmCc",
+          "id": "5PplBZlPKm8",
+          "title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
+          "thumb": "https://i.ytimg.com/vi/5PplBZlPKm8/maxresdefault.jpg",
+          "date": "12/28",
+          "date_ymd": "2026-12-28",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=5PplBZlPKm8",
           "is_scheduled": false,
           "is_long": true,
-          "duration_sec": 4205,
-          "hub_episode_id": "LF_통합본_261227_K항공우주",
-          "hub_episode_title": "LF 통합본 (70분) — “한국 전투기? 10년 안에 못 난다” 비웃던 강대국들이 KF-21 양산·AI 무인편대 보고 경악한 진짜 이유 (통합본)",
-          "video_filename": "LF_통합본_261227_K항공우주_2K.mp4 (2K · 1:10:04 · 로컬 D:\\캡컷\\내보내기\\)",
+          "duration_sec": 1492,
+          "hub_episode_id": "LF08_중국방공망무력화_K방공역전",
+          "hub_episode_title": "LF08 (롱폼) — \"중국산 샀다가 큰일났다\" 실전서 눈 먼 중국 방공망, 전 세계가 한국 천궁-2로 급히 갈아탄 진짜 이유",
+          "video_filename": "LF08_중국방공망무력화_K방공역전.mp4 (2K · 24:51 · Drive 업로드)",
           "local_mp4_matched": false
         },
         "episodes": [
+          {
+            "yt": {
+              "id": "5PplBZlPKm8",
+              "title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
+              "thumb": "https://i.ytimg.com/vi/5PplBZlPKm8/maxresdefault.jpg",
+              "date": "12/28",
+              "date_ymd": "2026-12-28",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=5PplBZlPKm8",
+              "is_scheduled": false,
+              "is_long": true,
+              "duration_sec": 1492,
+              "hub_episode_id": "LF08_중국방공망무력화_K방공역전",
+              "hub_episode_title": "LF08 (롱폼) — \"중국산 샀다가 큰일났다\" 실전서 눈 먼 중국 방공망, 전 세계가 한국 천궁-2로 급히 갈아탄 진짜 이유",
+              "video_filename": "LF08_중국방공망무력화_K방공역전.mp4 (2K · 24:51 · Drive 업로드)",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/realism.kr/videos",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
+                "scanned_date": "12/26"
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
+                "scanned_date": "12/26"
+              }
+            ],
+            "missing_count": 2
+          },
           {
             "yt": {
               "id": "P1HD5XQYmCc",
@@ -15056,63 +15112,6 @@
           },
           {
             "yt": {
-              "id": "kmAHRILsrA8",
-              "title": "일본 \"550조 쏟아 핵잠 개발\" 큰소리 치다가, 최근 한국의 '괴물' 잠수함이 15년 앞선 실물 최초공개하자 日군사전문가마저 '충격' 선언, 외신들 일제히 \"이미 한국 승리\"",
-              "thumb": "https://i.ytimg.com/vi/kmAHRILsrA8/maxresdefault.jpg",
-              "date": "12/21",
-              "date_ymd": "2026-12-21",
-              "days_ago": 7,
-              "url": "https://www.youtube.com/watch?v=kmAHRILsrA8",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 928,
-              "hub_episode_id": "LF06_일본핵잠_VLS_장보고3역전",
-              "hub_episode_title": "LF06 (롱폼) — 일본이 550조 쏟아부어 핵잠·수직발사 선언하자, 외신이 \"한국 장보고-III에 15년 늦었다\" 경악한 진짜 이유",
-              "video_filename": "LF06_일본핵잠_VLS_장보고3역전(1).mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP 풀옵션 괴물 '장영실함'의 진짜 비밀, 풀버전으로 공개합니다.",
-                "scanned_date": "12/22"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "일본이 550조를 쏟아부어 10년 뒤 수직발사 잠수함과 원잠 검토를 선언하자, 서방 전문가들이 오히려 한국을 가리킨 진짜 이유. 일본 타이게이급(0셀)을 압도하는 10셀 VLS + 리튬이온·AIP 풀옵션 괴물 '장영실함'의 진짜 비밀, 풀버전으로 공개합니다.",
-                "scanned_date": "12/22"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "일본이 550조 쏟아부어 원잠·VLS 선언하자 외신이 한국 장보고-3에 15년 늦었다고 경악한 진짜 이유 #장영실함 #장보고3 #일본핵잠 #한국방산 #리얼리즘",
-                "scanned_date": "12/22"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
               "id": "-4DaHh68RlY",
               "title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
               "thumb": "https://i.ytimg.com/vi/-4DaHh68RlY/maxresdefault.jpg",
@@ -15196,7 +15195,7 @@
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
             "scanned_date": "12/26 18:00",
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "id": "tiktok",
@@ -15209,10 +15208,10 @@
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
             "scanned_date": "12/26 18:00",
-            "missing_count": 1
+            "missing_count": 2
           }
         ],
-        "missing_count": 2
+        "missing_count": 4
       },
       {
         "hub_ch_id": "06_beastmode",
