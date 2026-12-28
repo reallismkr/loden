@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 11:02 (파타야)",
+  "updated_at": "2026-12-28 11:04 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9304,6 +9304,138 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1rkV6c5J9FGKISChgnm6nn9uqohJ9ZoHy",
       "episodes": [
         {
+          "episode_id": "LF05_AH64E_아파치_261228",
+          "episode_title": "LF05 — 전차 16대 녹이는 1,000억 아파치 헬기가 구식 소총에 29대나 털렸던 충격 실화 · AH-64E 아파치 가디언 내부 완전 해부 (10분 05초 2K 롱폼)",
+          "updated_at": "2026-12-28",
+          "publish_status": "ready",
+          "track": "longform",
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube 롱폼 (2K)",
+              "items": [
+                {
+                  "label": "제목 1안 (A안 짝꿍 · '소총에 당함' 치명적 약점 역설 훅)",
+                  "text": "전차 16대 녹이는 1,000억 아파치 헬기가 구식 소총에 29대나 털렸던 충격 실화 — AH-64E 내부 완전 해부"
+                },
+                {
+                  "label": "제목 2안 (B안 짝꿍 · '두 눈 분리' 인간 한계 호기심 훅)",
+                  "text": "왼쪽 눈과 오른쪽 눈을 따로 굴려야 조종 가능한 1,000억 헬기 — AH-64E 아파치 조종석의 소름 돋는 비밀"
+                },
+                {
+                  "label": "제목 3안 (C안 짝꿍 · '1분에 16대' 압도적 화력 역설 훅)",
+                  "text": "산 뒤에 숨어서 머리만 내밀고 1분 만에 전차 16대 증발? 1,000억 탱크 킬러 AH-64E 아파치 완전 해부"
+                },
+                {
+                  "label": "썸네일 A/B 3종 문구 & 조합 가이드 (YouTube 테스트 및 비교용)",
+                  "text": "【A/B 1안 (1순위 · 확정) · 코발트 편대 실사+X-Ray (비모전용 V6)】\n- 메인 문구: 소총에 당함 (순백 Paperlogy 8 ExtraBold · 프로펠러/롱보우 입체 교차)\n- 추천 제목 페어: 제목 1안 (전차 16대 녹이는 1,000억 아파치 헬기가 구식 소총에 29대나 털렸던 충격 실화 — AH-64E 내부 완전 해부)\n\n【A/B 2안 · 야간 조종석 실사+X-Ray (비모전용 V6)】\n- 메인 문구: 두 눈 분리 (순백 타이포 · 로터/기체 입체 교차)\n- 추천 제목 페어: 제목 2안 (왼쪽 눈과 오른쪽 눈을 따로 굴려야 조종 가능한 1,000억 헬기 — AH-64E 아파치 조종석의 소름 돋는 비밀)\n\n【A/B 3안 · 미 육군 공식 아카이브 실사 (비모전용 V6)】\n- 메인 문구: 1분에 16대 (순백 타이포 · 로터/기체 입체 교차)\n- 추천 제목 페어: 제목 3안 (산 뒤에 숨어서 머리만 내밀고 1분 만에 전차 16대 증발? 1,000억 탱크 킬러 AH-64E 아파치 완전 해부)"
+                },
+                {
+                  "label": "유튜브 설명란 (5챕터 타임스탬프 포함 · 외부 URL 금지)",
+                  "text": "산 능선 뒤로 버섯처럼 생긴 레이더 머리만 살짝 내밉니다. 그리고 단 1분 만에 지상에 있던 적 전차 16대가 흔적도 없이 사라집니다. 무장과 정비 패키지를 포함한 최신 도입가 기준 대당 무려 1,000억 원대 — 세계 최강의 탱크 킬러 AH-64E 아파치 가디언입니다.\n\n그런데 이 괴물 헬기를 몰려면 조종사가 왼쪽 눈과 오른쪽 눈을 아예 따로 굴려야 한다는 사실, 알고 계셨습니까? 심지어 무적이라 불리던 아파치 31대가 2003년 이라크 카르발라 상공에서 구식 AK-47 소총과 대공포 앞에서 29대나 피탄되고 돌아왔던 충격적인 실화까지.\n\n신참 조종사 전원이 겪는 '아파치 두통'과 IHADSS 우안 단안경·30mm M230 체인건 시선 연동 공학, 능선 위로 딱 1m만 내밀어 8km 내 표적 128개를 스캔하고 상위 16대를 동시 격파하는 AN/APG-78 롱보우 레이더와 헬파이어 16발 + 동체 하부 1,200발 탄약고, 케블라·붕소탄화물 복합장갑과 윤활유 0%로 30분을 날아가는 드라이런 기어박스·자가밀봉 연료탱크·46km/h 수직 추락 완충 구조, 2003년 카르발라 야간 매복전의 뼈아픈 교훈, 그리고 드론 시대의 해법 MUM-T 유무인 복합 작전과 대한민국 육군 AH-64E 36대 운용 현황까지 3D 내부 해부와 공식 아카이브 실사로 낱낱이 뜯어봤습니다.\n\n[타임스탬프]\n00:00 인트로 & 두 눈을 따로 굴려야 조종 가능한 아파치 두통의 비밀 (IHADSS & 30mm 체인건)\n02:32 산 뒤에 숨어서 1분 만에 전차 16대 증발? 롱보우 레이더 & 헬파이어 16발\n04:37 날아다니는 장갑차 — 복합장갑 · 드라이런 기어박스 · 자가밀봉 연료탱크\n06:35 2003년 카르발라의 악몽 — 1,000억 아파치 31대 중 29대가 소총에 당한 실화\n08:39 드론 시대의 역습 — MUM-T 유무인 복합 작전 & 대한민국 육군 아파치 36대\n\n#아파치 #AH64E #아파치가디언 #공격헬기 #롱보우 #헬파이어 #IHADSS #카르발라 #MUMT #대한민국육군 #밀리터리 #무기해부 #3D해부 #비스트모드"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (토론 유도 · 외부 URL 금지)",
+                  "text": "1,000억대 AH-64E 아파치 가디언의 미친 공학 중에서 뭐가 제일 충격적이셨나요? ① 왼쪽·오른쪽 눈을 따로 굴리는 IHADSS 헬멧 & 30mm 시선 연동 ② 능선 위 1m만 내밀어 1분 만에 전차 16대 격파 ③ 윤활유 0%로 30분 비행하는 드라이런 기어박스 ④ 2003 카르발라 29대 피탄 실화와 MUM-T 드론 지휘모함 진화! 다음 롱폼으로 속까지 뜯어보고 싶은 괴물 무기가 있다면 댓글로 추천해 주세요!"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용)",
+                  "text": "아파치, AH-64E, AH64E, 아파치가디언, 공격헬기, 롱보우레이더, 헬파이어, IHADSS, 30mm체인건, M230, 카르발라, 드라이런기어박스, MUM-T, 유무인복합, 대한민국육군, 미육군, 밀리터리, 무기해부, 3D해부, 비스트모드"
+                },
+                {
+                  "label": "유튜브 업로드 체크리스트 (Studio)",
+                  "text": "1) 카테고리: 과학기술 (Science & Technology) 고정 · 예약 시 Premieres(최초 공개) 체크 해제 | 2) 2K(2560x1440) 본편 업로드 + 비모전용 V6 실제 공식 아카이브 3종 A/B 테스트 썸네일 & 짝꿍 제목 3종 적용 (1안: 소총에 당함 / 2안: 두 눈 분리 / 3안: 1분에 16대 · 모두 1920x1080) | 3) 미드롤 수동 배치: 02:32 / 04:37 / 06:35 / 08:39 (챕터 전환 직후 4곳) | 4) 자막 탭에서 LF05_AH64E_아파치_261228_FINAL.srt(312줄) 한국어 CC 업로드 | 5) 최종 화면(End Screen): 마지막 14초에 구독 + LF04 AC-130J 건쉽 추천 영상 배치 | 6) 파생 쇼츠 SF13~15(L) 3편 관련 동영상을 본 LF05 롱폼에 직결!"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook",
+              "items": [
+                {
+                  "label": "페이스북 본문 (4050 토론·스토리텔링형)",
+                  "text": "형님들, 무장·정비 패키지 포함 대당 1,000억 원대 세계 최강 공격헬기 AH-64E 아파치가, 2003년 이라크 전쟁에서 구식 AK-47 소총과 대공포 앞에서 출격 31대 중 무려 29대나 피탄돼 돌아왔던 실화 아십니까?\n\n하늘의 탱크 킬러라 불리는 아파치의 미친 공학과 치명적 약점을 10분 2K 풀영상으로 속까지 뜯어봤습니다.\n\n✅ 두 눈을 따로 굴리는 조종석: 우안 IHADSS 열화상 단안경 + 좌안 맨눈 시야 동시 해석('아파치 두통' 극복 필수) · 고개 돌리면 턱밑 30mm 기관포가 0.1초 만에 시선 따라 자동 조준\n✅ 1분에 전차 16대 말살: 산 뒤에 동체 숨기고 로터 위 롱보우 레이더만 1m 노출 → 8km 내 128개 스캔 → 헬파이어 16발 동시 발사 + 30mm 포탄 1,200발 탄약고\n✅ 날아다니는 장갑차: 케블라·붕소탄화물 복합장갑 + 윤활유 0%로 30분 날아가는 드라이런 기어박스 + 1초 자가밀봉 연료탱크\n✅ 카르발라의 악몽과 MUM-T 역습: 가로등 2회 점멸 수동 경보에 당한 29대 피탄 교훈 → 이제는 드론을 앞세우는 '하늘의 드론 지휘모함'으로 진화(대한민국 육군 36대 운용)\n\n형님들은 FPV 드론이 판치는 현대전에서 1,000억대 아파치의 '유무인 복합(MUM-T)' 진화, 앞으로도 전장의 최상위 포식자로 살아남을 거라 보십니까?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개 · 모바일 훅)",
+                  "text": "산 능선 뒤로 버섯 레이더 머리만 딱 1m 내밀고, 1분 만에 적 전차 16대를 증발시키는 1,000억대 괴물 헬기.\n\n오른쪽 눈으로 열화상을 보고 왼쪽 눈으로 밤길 지형을 읽는 '양안 분리' 조종석,\n윤활유가 한 방울도 안 남아도 30분을 날아 기지로 복귀하는 드라이런 기어박스까지.\n\n그런데 이 철벽같은 하늘의 장갑차가 2003년 이라크 밤하늘에서 구식 소총 탄막 앞에 31대 중 29대나 피탄됐던 충격 실화가 있습니다.\n\nIHADSS 시선 연동 30mm 체인건부터 롱보우 16발 동시 격파, 카르발라의 악몽과 MUM-T 드론 지휘모함 진화까지 — AH-64E 아파치 가디언 내부 완전 해부 2K 풀영상을 공개합니다."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개 · 외부 URL 금지)",
+                  "text": "1분 만에 전차 16대 녹이는 1,000억 아파치가 구식 소총에 29대나 털렸던 충격 실화 🚁 AH-64E 내부 완전 해부 #아파치 #AH64E #공격헬기 #밀리터리 #비스트모드"
+                }
+              ]
+            }
+          ],
+          "thumbnail_guide": "비모전용 V6 공식 아카이브 3종 분리 (1920x1080 · 타채널 중복 0% · 3D 입체교차) — A안(1순위): 소총에 당함 / B안: 두 눈 분리 / C안: 1분에 16대 (+ 페북/인스타 9:16 1장)",
+          "pinned_date": "2026-12-30",
+          "pinned_time_pattaya": "18:30",
+          "midroll_slots": [
+            "02:32",
+            "04:37",
+            "06:35",
+            "08:39"
+          ],
+          "ab_titles": [
+            "전차 16대 녹이는 1,000억 아파치 헬기가 구식 소총에 29대나 털렸던 충격 실화 — AH-64E 내부 완전 해부",
+            "왼쪽 눈과 오른쪽 눈을 따로 굴려야 조종 가능한 1,000억 헬기 — AH-64E 아파치 조종석의 소름 돋는 비밀",
+            "산 뒤에 숨어서 머리만 내밀고 1분 만에 전차 16대 증발? 1,000억 탱크 킬러 AH-64E 아파치 완전 해부"
+          ],
+          "drive_folder_url": "https://drive.google.com/drive/folders/1F3XYU09-AqVr_ER-tg1_XWgS9qPEwhiU",
+          "videos": [
+            {
+              "filename": "LF05_AH64E_아파치_261228_FINAL_2K.mp4",
+              "sizeMB": 1148.56,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1XABspPTXINjXYgVGmGbqGm4rJHP_kvaZ&export=download&confirm=t",
+              "viewUrl": "https://drive.google.com/file/d/1XABspPTXINjXYgVGmGbqGm4rJHP_kvaZ/view",
+              "name": "LF05_AH64E_아파치_261228_FINAL_2K.mp4",
+              "sha256_8": "7e3ddedc"
+            },
+            {
+              "filename": "LF05_AH64E_아파치_261228_THUMB_V6_A_소총에당함_1920x1080.jpg",
+              "sizeMB": 0.51,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1fvS6Vl7zVfmbzQAsY4GfSNnaXWgIVxky&export=download&confirm=t",
+              "viewUrl": "https://drive.google.com/file/d/1fvS6Vl7zVfmbzQAsY4GfSNnaXWgIVxky/view"
+            },
+            {
+              "filename": "LF05_AH64E_아파치_261228_THUMB_V6_B_두눈분리_1920x1080.jpg",
+              "sizeMB": 0.57,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1d5UGFyktySTwA-sCZRdrJZbTQAUDXQWh&export=download&confirm=t",
+              "viewUrl": "https://drive.google.com/file/d/1d5UGFyktySTwA-sCZRdrJZbTQAUDXQWh/view"
+            },
+            {
+              "filename": "LF05_AH64E_아파치_261228_THUMB_V6_C_1분에16대_1920x1080.jpg",
+              "sizeMB": 0.48,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1J8oCL0lbeKVOotfafDZSDVDxtceQ1I11&export=download&confirm=t",
+              "viewUrl": "https://drive.google.com/file/d/1J8oCL0lbeKVOotfafDZSDVDxtceQ1I11/view"
+            },
+            {
+              "filename": "LF05_AH64E_아파치_261228_THUMB_9x16_FB_IG_소총에당함_1080x1920.jpg",
+              "sizeMB": 0.34,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1G0gWA0IQ8ZwTHWZ8TyaiI54nElVXI44N&export=download&confirm=t",
+              "viewUrl": "https://drive.google.com/file/d/1G0gWA0IQ8ZwTHWZ8TyaiI54nElVXI44N/view"
+            },
+            {
+              "filename": "LF05_AH64E_아파치_261228_FINAL.srt",
+              "sizeMB": 0.02,
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1HsjSJH64xWtE8sMlRrUoP5xyoNteBvxw&export=download&confirm=t",
+              "viewUrl": "https://drive.google.com/file/d/1HsjSJH64xWtE8sMlRrUoP5xyoNteBvxw/view"
+            }
+          ]
+        },
+        {
           "episode_id": "SF11(L)_AC130_대포수동장전_261226",
           "episode_title": "SF11(L) — 2,200억 최첨단 비행기 대포를 아직도 사람이 손으로 장전하는 이유 (LF04 파생 쇼츠 2)",
           "updated_at": "2026-12-26",
@@ -10653,86 +10785,6 @@
           "yt_video_id": "6lxDYD2iDBg",
           "yt_views": 3126,
           "yt_title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts"
-        },
-        {
-          "episode_id": "SF01(L)_A10_앞바퀴비대칭_261215",
-          "episode_title": "SF01(L) — A-10 앞바퀴가 오른쪽으로 삐딱하게 달린 진짜 이유 (50초)",
-          "updated_at": "2026-12-15",
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 (끝에 #shorts)",
-                  "text": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts"
-                },
-                {
-                  "label": "설명란 (본편 유도 · 외부 URL 금지)",
-                  "text": "4.5톤짜리 30mm 기관포 반동을 잡기 위해\n착륙장치까지 옆으로 밀어버린 미군의 변태적 공학 설계!\n\n👇 탄피 100% 자동 회수 & 엔진 꺼짐 해결법까지 담긴 풀버전은 아래 [관련 동영상] 클릭!\n#A10 #GAU8 #전투기 #밀리터리 #군사공학 #비스트모드"
-                },
-                {
-                  "label": "고정 댓글 (외부 URL 금지)",
-                  "text": "총을 똑바로 쏘겠다고 앞바퀴를 오른쪽으로 30cm나 치워버린 미군 공학자들… 진짜 광기 아닙니까? 풀버전에서는 탄피 100% 자동 회수와 2003년 바그다드 실화까지 싹 다 뜯어봤습니다!"
-                },
-                {
-                  "label": "유튜브 태그",
-                  "text": "A-10, GAU-8, 어벤저, 전투기, 밀리터리, 군사공학, 비스트모드"
-                },
-                {
-                  "label": "업로드 체크 (필수)",
-                  "text": "1) 카테고리: 과학기술 고정 | 2) 관련 동영상: LF01 A-10 본편 롱폼 직결 | 3) 권장 예약: 본편 공개 +2시간 (오늘 22:30 KST)"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문 (4050 토론형 · 인스타 차별화)",
-                  "text": "형님들, A-10 전투기 정면 사진 자세히 보신 적 있으십니까?\n기관포는 왼쪽에 치우쳐 있고, 앞바퀴는 오른쪽으로 30cm나 삐딱하게 밀려나 있습니다.\n\n이유가 기가 맥힙니다. 4.5톤짜리 30mm 개틀링 반동이 기체 정중앙에서 몇 cm만 어긋나도 쏘는 순간 비행기가 옆으로 확 틀어져 버리거든요.\n그래서 일곱 개 포신 중 딱 9시 방향 발사 포신 하나만 비행기 정중앙에 칼같이 맞추고, 자리 뺏긴 앞바퀴를 옆으로 쫓아내 버린 겁니다.\n\n형님들 보시기에 이 정도면 천재 설계입니까, 변태 설계입니까?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (해시태그 0개 · 모바일 훅)",
-                  "text": "앞바퀴가 오른쪽으로 삐딱하게 달린 전투기.\n\n불량품이 아닙니다.\n4.5톤짜리 반동 때문에 쏘자마자 기수가 옆으로 틀어지자,\n발사되는 9시 방향 포신 하나를 기체 정중앙에 맞추고\n앞바퀴를 30cm 옆으로 치워버린 미군의 광기 설계.\n\n오직 총을 똑바로 쏘기 위해 비행기 전체를 다시 짠 A-10의 비밀입니다."
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개)",
-                  "text": "오직 총을 똑바로 쏘기 위해 앞바퀴를 옆으로 30cm 치워버린 A-10의 변태적 설계 🔥 #A10 #GAU8 #전투기 #밀리터리 #비스트모드"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "videos": [
-            {
-              "name": "SF01(L)_A10_앞바퀴비대칭_261215.mp4",
-              "filename": "SF01(L)_A10_앞바퀴비대칭_261215.mp4",
-              "sizeMB": 49.1,
-              "viewUrl": "https://drive.google.com/file/d/1-UET4SB6YWqJ542nU9sCvKCvlE4U7K5a/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1-UET4SB6YWqJ542nU9sCvKCvlE4U7K5a&export=download&confirm=t"
-            }
-          ],
-          "track": "shorts",
-          "is_short": true,
-          "schedule_note": "[2026-12-16(수)]",
-          "published_at": "2026-12-16 20:30",
-          "yt_video_id": "J30p6M9NE3A",
-          "yt_views": 49,
-          "yt_title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts"
         }
       ],
       "ct_schedule": [
