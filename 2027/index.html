@@ -643,24 +643,44 @@ a:focus-visible,
 .stat-val { font-size: 17px; font-weight: 900; font-variant-numeric: tabular-nums; }
 .stat-lbl { font-size: 11px; color: var(--text-sub); margin-top: 2px; font-weight: 600; }
 
-.heatmap-scroll { overflow-x: auto; padding-bottom: 6px; }
+.heatmap-scroll {
+  overflow-x: auto; padding-bottom: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-hi) transparent;
+}
+.heatmap-scroll::-webkit-scrollbar { height: 4px; }
+.heatmap-scroll::-webkit-scrollbar-track { background: transparent; }
+.heatmap-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-hi); border-radius: 999px;
+}
 .heatmap-months {
   display: flex; justify-content: space-between; font-size: 10px; color: var(--text-muted);
-  margin-bottom: 5px; min-width: 490px; padding: 0 2px; font-weight: 700;
+  margin-bottom: 5px; width: 100%; padding: 0 2px; font-weight: 700;
 }
 .heatmap-grid {
   display: grid;
-  grid-template-rows: repeat(7, 10px);
+  grid-template-rows: repeat(7, 6.5px);
   grid-auto-flow: column;
-  grid-auto-columns: 10px;
-  gap: 3px;
-  min-width: 490px;
-  padding: 2px;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 2px;
+  width: 100%;
+  padding: 2px 0;
 }
 .heat-cell {
-  width: 10px; height: 10px; border-radius: 3px;
+  width: 100%; height: 6.5px; border-radius: 2px;
   background: var(--heat-0); cursor: pointer;
   transition: transform 0.14s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+@media (max-width: 1023px) {
+  .heatmap-months { min-width: 490px; }
+  .heatmap-grid {
+    grid-template-rows: repeat(7, 10px);
+    grid-auto-columns: 10px;
+    gap: 3px;
+    min-width: 490px;
+    width: max-content;
+  }
+  .heat-cell { width: 10px; height: 10px; border-radius: 3px; }
 }
 .heat-cell:hover { transform: scale(1.32); outline: 1.5px solid var(--text); z-index: 2; }
 .heat-cell[data-lv="1"] { background: var(--heat-1); }
@@ -1004,9 +1024,51 @@ a:focus-visible,
           <strong id="wheelLowestText">-</strong>
         </div>
       </section>
+
+      <section class="card hide-on-mobile-today" data-mtab="export">
+        <div class="card-head">
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
+            </span>
+            <span>0원 킬러 도구</span>
+          </div>
+          <span class="card-badge">100% 로컬 처리</span>
+        </div>
+        <div class="killer-grid">
+          <button class="killer-card featured" id="btnOpenWallpaper">
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </span>
+            <span class="killer-name">잠금화면 월페이퍼</span>
+            <span class="killer-desc">내 목표 박힌 9:16 PNG 1초 생성</span>
+          </button>
+          <button class="killer-card" id="btnOpenMonthly">
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </span>
+            <span class="killer-name">월간 결산 카드</span>
+            <span class="killer-desc">스토리 공유용 4:5 결산 PNG 자동 생성</span>
+          </button>
+          <button class="killer-card" id="btnOpenCoach">
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </span>
+            <span class="killer-name">AI 코치 프롬프트</span>
+            <span class="killer-desc">달성률·밸런스 기반 주간 회고 복사</span>
+          </button>
+          <button class="killer-card" id="btnOpenBackup">
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
+            <span class="killer-name">캘린더 .ics · 백업</span>
+            <span class="killer-desc">구글/애플 캘린더 & JSON 백업·복원</span>
+          </button>
+        </div>
+      </section>
     </div>
 
-    <!-- Column 3: 365 Grass + 2027 Goals + Killer Tools -->
+    <!-- Column 3: 365 Grass + 2027 Goals -->
     <div class="col-stack">
       <section class="card" data-mtab="today grass">
         <div class="card-head">
@@ -1067,48 +1129,6 @@ a:focus-visible,
         <div class="inline-add">
           <input class="text-field" id="newGoalInput" placeholder="2027 핵심 목표 추가" maxlength="40" />
           <button class="btn btn-sm" id="btnAddGoal">추가</button>
-        </div>
-      </section>
-
-      <section class="card hide-on-mobile-today" data-mtab="export">
-        <div class="card-head">
-          <div class="card-title">
-            <span class="title-icon">
-              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
-            </span>
-            <span>0원 킬러 도구</span>
-          </div>
-          <span class="card-badge">100% 로컬 처리</span>
-        </div>
-        <div class="killer-grid">
-          <button class="killer-card featured" id="btnOpenWallpaper">
-            <span class="killer-ico">
-              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-            </span>
-            <span class="killer-name">잠금화면 월페이퍼</span>
-            <span class="killer-desc">내 목표 박힌 9:16 PNG 1초 생성</span>
-          </button>
-          <button class="killer-card" id="btnOpenMonthly">
-            <span class="killer-ico">
-              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-            </span>
-            <span class="killer-name">월간 결산 카드</span>
-            <span class="killer-desc">스토리 공유용 4:5 결산 PNG 자동 생성</span>
-          </button>
-          <button class="killer-card" id="btnOpenCoach">
-            <span class="killer-ico">
-              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </span>
-            <span class="killer-name">AI 코치 프롬프트</span>
-            <span class="killer-desc">달성률·밸런스 기반 주간 회고 복사</span>
-          </button>
-          <button class="killer-card" id="btnOpenBackup">
-            <span class="killer-ico">
-              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            </span>
-            <span class="killer-name">캘린더 .ics · 백업</span>
-            <span class="killer-desc">구글/애플 캘린더 & JSON 백업·복원</span>
-          </button>
         </div>
       </section>
     </div>
