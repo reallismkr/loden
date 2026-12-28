@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 10:28 (파타야)",
+  "updated_at": "2026-12-28 10:31 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -92,7 +92,20 @@
                 }
               ]
             }
-          ]
+          ],
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-28",
+            "date_label": "2026-12-28(월)",
+            "time_pattaya": "18:00",
+            "rank": 1,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "18:00",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF_통합본_261227_K항공우주",
@@ -205,7 +218,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 48045
+          "yt_views": 48119
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -328,7 +341,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 236089,
+          "yt_views": 236294,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -434,7 +447,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 126076,
+          "yt_views": 126218,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -516,7 +529,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 18771,
+          "yt_views": 18795,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -598,7 +611,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 461001,
+          "yt_views": 461084,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -683,7 +696,7 @@
           "publish_status": "published",
           "published_at": "2026-12-17 19:00",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 9493,
+          "yt_views": 9492,
           "yt_title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ"
         },
         {
@@ -852,7 +865,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 180753,
+          "yt_views": 180751,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1010,7 +1023,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 18801
+          "yt_views": 18813
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -1174,7 +1187,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 66429
+          "yt_views": 66461
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1352,7 +1365,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
-          "yt_views": 39158,
+          "yt_views": 39188,
           "yt_title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초"
         }
       ],
@@ -1364,7 +1377,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 48045
+          "views": 48119
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1373,7 +1386,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 236089
+          "views": 236294
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1382,7 +1395,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 126076,
+          "views": 126218,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1393,7 +1406,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 18801,
+          "views": 18813,
           "ep_label": "LF07",
           "draft_name": "LF07_폴란드K2전차_유럽방산충격"
         },
@@ -1404,7 +1417,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 18771
+          "views": 18795
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1413,7 +1426,7 @@
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 11957,
+          "views": 11964,
           "ep_label": "SF19",
           "draft_name": "SF19_국산_장거리레이더"
         },
@@ -1435,7 +1448,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 66429
+          "views": 66461
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1444,7 +1457,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 461001
+          "views": 461084
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1462,7 +1475,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 39158
+          "views": 39188
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1480,7 +1493,7 @@
           "published_at": "2026-12-17 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 9493
+          "views": 9492
         },
         {
           "video_id": "l46HZIMt6k8",
@@ -1516,7 +1529,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 180753
+          "views": 180751
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1552,7 +1565,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 13861
+          "views": 13865
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -1592,13 +1605,6 @@
         }
       ],
       "capcut_queue": [
-        {
-          "draft_name": "LF08_중국방공망무력화_K방공역전",
-          "ep_num": 8,
-          "track": "longform",
-          "exported": true,
-          "exported_file": "LF08_중국방공망무력화_K방공역전.mp4"
-        },
         {
           "draft_name": "LF09_천무_유럽330문_발트해실사격",
           "ep_num": 9,
@@ -1886,7 +1892,7 @@
           "yt_video_id": "BW2wJbkj4gY",
           "yt_reported_at": "2026-12-25 09:49",
           "published_at": "2026-12-25 18:00",
-          "yt_views": 1597
+          "yt_views": 1603
         },
         {
           "episode_id": "EP20",
@@ -2519,7 +2525,7 @@
           "yt_video_id": "r-OgxPUxsfg",
           "yt_reported_at": "2026-12-22 11:03",
           "published_at": "2026-12-23 18:00",
-          "yt_views": 2024
+          "yt_views": 2025
         },
         {
           "episode_id": "LF01_중국_두부공정_공학해부",
@@ -3327,7 +3333,7 @@
           "published_at": "2026-12-25 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1597
+          "views": 1603
         },
         {
           "video_id": "HGiJV0MlmR0",
@@ -3345,7 +3351,7 @@
           "published_at": "2026-12-23 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2024
+          "views": 2025
         },
         {
           "video_id": "qaTqTLLPzH8",
@@ -9712,7 +9718,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 12224,
+          "yt_views": 12410,
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -10737,7 +10743,7 @@
           "published_at": "2026-12-27 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1730
+          "views": 1738
         },
         {
           "video_id": "V9Q8hWp64zY",
@@ -10764,7 +10770,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 12224
+          "views": 12410
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -12464,7 +12470,7 @@
           "published_at": "2026-12-28 08:30",
           "is_short": true,
           "track": "shorts",
-          "views": 79
+          "views": 88
         },
         {
           "video_id": "FkSMXqm7aSg",
@@ -14561,9 +14567,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 12:16:09 KST",
+  "ct_synced_at": "2026-12-28 12:31:33 KST",
   "platform_missing": {
-    "updated_at": "2026-12-28 10:16",
+    "updated_at": "2026-12-28 10:31",
     "scanned_at": "2026-12-27T15:56:22.000Z",
     "total_missing": 3,
     "channels": [
