@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-28 12:04 (파타야)",
+  "updated_at": "2026-12-28 12:19 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -218,7 +218,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 48496
+          "yt_views": 48563
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -341,7 +341,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 237177,
+          "yt_views": 237389,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -447,7 +447,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 126750,
+          "yt_views": 126892,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -529,7 +529,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 18804,
+          "yt_views": 18856,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -611,7 +611,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 461551,
+          "yt_views": 461648,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -1187,7 +1187,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 66575
+          "yt_views": 66593
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1283,7 +1283,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 17425,
+          "yt_views": 17441,
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1377,7 +1377,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 48496
+          "views": 48563
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1386,7 +1386,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 237177
+          "views": 237389
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1395,7 +1395,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 126750,
+          "views": 126892,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1417,7 +1417,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 18804,
+          "views": 18856,
           "ep_label": "SF18",
           "draft_name": "SF18_페루잠수함_JMW드라이기"
         },
@@ -1445,14 +1445,12 @@
         },
         {
           "video_id": "0HDwdnx9ipo",
-          "title": "[SF17] 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
+          "title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "status": "published",
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 66575,
-          "ep_label": "SF17",
-          "draft_name": "SF17_1600도_전투기엔진"
+          "views": 66593
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1461,7 +1459,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 461551
+          "views": 461648
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1470,7 +1468,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17425
+          "views": 17441
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1569,7 +1567,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 13865
+          "views": 13875
         },
         {
           "video_id": "qxjRyKAIRWU",
@@ -9869,7 +9867,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 13378,
+          "yt_views": 13501,
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -10084,7 +10082,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF09(L)_B2_꼬리없이나는이유_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-26 12:30",
           "yt_video_id": "J2t4YBshBO0",
-          "yt_views": 2152,
+          "yt_views": 2178,
           "yt_title": "꼬리날개를 통째로 없앤 2조 8천억 폭격기가 추락 안 하고 좌회전하는 소름 돋는 원리"
         },
         {
@@ -10841,7 +10839,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 13378
+          "views": 13501
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -10850,7 +10848,7 @@
           "published_at": "2026-12-26 12:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2152
+          "views": 2178
         },
         {
           "video_id": "8eviPr05kQU",
@@ -10949,7 +10947,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 79
+          "views": 82
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -12541,7 +12539,7 @@
           "published_at": "2026-12-28 08:30",
           "is_short": true,
           "track": "shorts",
-          "views": 134
+          "views": 138
         },
         {
           "video_id": "FkSMXqm7aSg",
@@ -14638,9 +14636,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-28 14:04:01 KST",
+  "ct_synced_at": "2026-12-28 14:19:26 KST",
   "platform_missing": {
-    "updated_at": "2026-12-28 12:04",
+    "updated_at": "2026-12-28 12:19",
     "scanned_at": "2026-12-27T15:56:22.000Z",
     "total_missing": 3,
     "channels": [
