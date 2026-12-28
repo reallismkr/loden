@@ -1,4 +1,4 @@
-const CACHE_NAME = "iog-2027-v2";
+const CACHE_NAME = "iog-2027-v75";
 const ASSETS = ["/2027/", "/2027/index.html", "/2027/manifest.webmanifest", "/2027/icon-192.png", "/2027/icon-512.png"];
 
 self.addEventListener("install", (e) => {
