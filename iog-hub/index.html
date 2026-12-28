@@ -1123,8 +1123,6 @@
       { key: '08_armor_cutaway_long', id: '08_armor_cutaway', track: 'longform', label: 'Armor Cutaway · 롱폼', time: '오전 6시 (파타야)' },
       { key: '09_body3d_long', id: '09_body3d', track: 'longform', label: '몸속 3D · 롱폼', time: '오후 5시 (파타야)' },
       { key: '09_body3d_shorts', id: '09_body3d', track: 'shorts', label: '몸속 3D · 쇼츠', time: '오후 5시 (파타야)' },
-      { key: '10_bricklab_long', id: '10_bricklab', track: 'longform', label: '브릭연구소 · 롱폼', time: '오후 4시 (파타야)' },
-      { key: '10_bricklab_shorts', id: '10_bricklab', track: 'shorts', label: '브릭연구소 · 쇼츠', time: '오후 4시 (파타야)' },
       { key: '03_danmen_jp', id: '03_danmen_jp', track: 'all', label: '断面と理 (일본)', time: '오후 5시 (파타야)' },
       { key: '06_beastmode', id: '06_beastmode', track: 'all', label: '비스트모드', time: '오후 6시 30분 (파타야)' },
       { key: '05_loden', id: '05_loden', track: 'all', perDay: 4, slots: ['오전 6시 할인·캐러셀', '오전 10:30 남성·릴스', '오후 4:30 레시피·캐러셀', '오후 7:30 가족·릴스'], label: '로덴스튜디오 (1일 4편)', time: '오전 6시 · 10:30 · 오후 4:30 · 7:30 (파타야 / 한국 08:00·12:30·18:30·21:30)' }
@@ -1242,7 +1240,7 @@
         }
 
         if (HUB.channels) {
-          HUB.channels = HUB.channels.filter(c => c.id !== '07_imsua');
+          HUB.channels = HUB.channels.filter(c => c.id !== '07_imsua' && c.id !== '10_bricklab');
         }
 
         if (!forceLive && qCh && HUB.channels) {
