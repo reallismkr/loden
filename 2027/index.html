@@ -2177,23 +2177,34 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
   // ---- AI Coach Prompt ----
   function buildCoachPrompt() {
     const { activeDays, currentStreak, bestStreak } = calcHeatStats();
+    const waterCups = typeof state.water === "number" ? state.water : 0;
+    const waterGoal = 8;
+    const wheelArr = Array.isArray(state.balance) && state.balance.length === 6 ? state.balance : [5, 5, 5, 5, 5, 5];
+    const wheelSummary = WHEEL_AXES.map((a, i) => `${a} ${wheelArr[i]}/10`).join(" · ");
     const t3 = state.top3.map((t) => `- [${t.done ? "완료" : "미완료"}] ${t.text}`).join("\n");
     const rts = state.routines.map((r) => `- [${r.done ? "완료" : "미완료"}] ${r.text}`).join("\n");
     const gls = state.goals.map((g) => `- ${g.title}: ${g.progress}%`).join("\n");
-    const bal = WHEEL_AXES.map((a, i) => `${a} ${state.balance[i]}/10`).join(" · ");
     const tbs = DAYS.map((d, i) => {
       const arr = state.timeblocks[i] || [];
       return arr.length ? `${d}: ${arr.map((b) => `${b.time} ${b.title}(${b.done ? "완료" : "예정"})`).join(", ")}` : null;
     }).filter(Boolean).join("\n");
 
     return `<role>
-당신은 상위 1% 실행력 코치이자 행동 설계 전문가입니다. 뜬구름 잡는 위로 대신 내 실제 기록 데이터를 근거로 직설적이고 실행 가능한 주간 피드백을 주세요.
+당신은 행동경제학 기반 상위 1% 실행력 코치입니다.
+감정적 위로 대신, 사용자가 입력한 2027 실제 데이터에서 '미루는 패턴'과 '가장 약한 고리'를 포착해 내일 아침 바로 실행할 수 있는 초구체적 처방만 제시합니다.
 </role>
+
+<anti_patterns>
+- "잘하고 계세요", "조금만 더 힘내세요" 같은 빈 칭찬·응원 서두 절대 금지.
+- "꾸준히 하세요", "우선순위를 정하세요" 같은 추상적 교과서 조언 금지.
+- 데이터에 없는 목표나 일정을 임의로 지어내지 말 것.
+- 전체 답변 700자 이내(모바일에서 30초 안에 읽히는 밀도 유지).
+</anti_patterns>
 
 <my_2027_data>
 - 누적 실천일: ${activeDays}일 / 현재 연속 스트릭: ${currentStreak}일 / 최장: ${bestStreak}일
-- 오늘 물 섭취: ${state.water}/8잔 (${state.water * 250}ml)
-- 2027 인생 밸런스 휠: ${bal}
+- 오늘 수분 섭취: ${waterCups}/${waterGoal}잔
+- 2027 인생 밸런스 휠 (10점 만점): ${wheelSummary}
 - 오늘 핵심 Top 3:
 ${t3}
 - 데일리 루틴:
@@ -2204,11 +2215,23 @@ ${gls}
 ${tbs || "(미등록)"}
 </my_2027_data>
 
-<instructions>
-1. 가장 병목이 되는 미완료 항목 또는 밸런스 휠 최저 영역 1가지를 지목하고, 마찰 원인을 2줄로 진단해 주세요.
-2. 내일 바로 실행할 수 있게 오늘 Top 3 중 1개를 '10분 착수 버전'으로 쪼개 주세요.
-3. 현재 진행률이 가장 낮은 2027 연간 목표를 끌어올릴 다음 주 핵심 타임블록 2개를 제안해 주세요.
-</instructions>`;
+<output_schema>
+반드시 아래 4개 섹션 순서와 형식만 사용해 답변하세요.
+
+### 1. 데이터 직설 진단 (2줄)
+- 가장 병목이 된 미완료 항목 또는 밸런스 휠 최저점 영역 1개를 지목하고, '왜 미뤄졌는지' 행동 마찰 원인을 2줄로 짚어주세요.
+
+### 2. 내일 10분 착수 처방 (If-Then 공식)
+- 미완료 핵심 과제 1개를 **"[언제/어디서] 하면 → [딱 10분만 할 첫 행동]을 한다"** 형식으로 쪼개 주세요.
+
+### 3. 다음 주 타임블록 수정안 (2개 · 마크다운 표)
+| 요일·시간 | 교체/추가할 블록 | 끌어올릴 2027 목표 |
+|---|---|---|
+(진행률이 가장 낮은 연간 목표를 올릴 구체적 블록 2개)
+
+### 4. 코치의 마지막 질문 (히든 킥)
+- 내일 아침 잠금화면에 띄울 **15자 이내 행동 선언문 1줄** + 사용자가 변명하지 못하게 핵심을 찌르는 **예/아니오 역질문 1개**로 마무리하세요.
+</output_schema>`;
   }
 
   // ---- ICS Calendar Generator ----
