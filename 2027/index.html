@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="dark">
+<html lang="ko" data-theme="neon">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
 <title>2027 AI 대시보드 — 가입 0초 무료 평생 플래너 · OneClip</title>
-<meta name="description" content="유료 노션 사지 마세요. 이메일·가입 0초로 PC·모바일에서 1년 내내 쓰는 무료 2027 AI 대시보드. QR 3초 기기 동기화, 365일 잔디, 잠금화면 월페이퍼 PNG, 캘린더(.ics), AI 코치 프롬프트까지 100% 무료." />
-<meta name="theme-color" content="#090d16" />
+<meta name="description" content="유료 노션 사지 마세요. 이메일·가입 0초로 PC·모바일에서 1년 내내 쓰는 무료 2027 AI 대시보드. 3테마 스킨, 365일 잔디, 인생 밸런스 휠, 물 트래커, QR 3초 기기 동기화, 잠금화면 월페이퍼 PNG, 캘린더(.ics), AI 코치 프롬프트까지 100% 무료." />
+<meta name="theme-color" content="#070B0E" />
 <link rel="canonical" href="https://tolog.kr/2027/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="가입 0초로 평생 쓰는 무료 2027 AI 대시보드 — OneClip" />
-<meta property="og:description" content="PC 3단 보드 · 모바일 4탭 PWA · QR 3초 기기 동기화 · 365일 잔디 · 잠금화면 월페이퍼 1초 생성 · 캘린더(.ics) · AI 코치 프롬프트" />
+<meta property="og:description" content="3테마 스킨 · 365일 잔디 · 인생 밸런스 휠 · 물 트래커 · QR 3초 기기 동기화 · 잠금화면 월페이퍼 1초 생성 · 캘린더(.ics) · AI 코치" />
 <meta property="og:url" content="https://tolog.kr/2027/" />
-<meta property="og:image" content="https://tolog.kr/2027/og_2027.jpg?v=1" />
+<meta property="og:image" content="https://tolog.kr/2027/og_2027.jpg?v=2" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://tolog.kr/2027/og_2027.jpg?v=1" />
+<meta name="twitter:image" content="https://tolog.kr/2027/og_2027.jpg?v=2" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -24,180 +24,312 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>
-:root {
-  --bg: #070b14;
-  --bg-grad-1: rgba(37, 99, 235, 0.22);
-  --bg-grad-2: rgba(16, 185, 129, 0.16);
-  --bg-grad-3: rgba(124, 58, 237, 0.14);
-  --glass: rgba(15, 23, 42, 0.68);
-  --glass-strong: rgba(15, 23, 42, 0.86);
-  --glass-soft: rgba(255, 255, 255, 0.045);
-  --border: rgba(255, 255, 255, 0.10);
-  --border-hi: rgba(255, 255, 255, 0.18);
-  --text: #f8fafc;
-  --text-sub: #94a3b8;
-  --text-muted: #64748b;
-  --accent: #38bdf8;
-  --accent-solid: #2563eb;
-  --accent-soft: rgba(56, 189, 248, 0.14);
-  --green: #34d399;
-  --green-soft: rgba(52, 211, 153, 0.15);
-  --amber: #fbbf24;
-  --violet: #a78bfa;
-  --danger: #f87171;
-  --shadow: 0 18px 42px rgba(2, 6, 23, 0.45);
-  --heat-0: rgba(255, 255, 255, 0.06);
-  --heat-1: rgba(52, 211, 153, 0.28);
-  --heat-2: rgba(52, 211, 153, 0.52);
-  --heat-3: rgba(16, 185, 129, 0.78);
-  --heat-4: #34d399;
+/* =========================================================
+   3-THEME SKIN SYSTEM (Clevr Neon Dark / Rose Glass / Apple White)
+   ========================================================= */
+:root,
+[data-theme="neon"] {
+  --bg: #070B0E;
+  --bg-page: #070B0E;
+  --bg-grad-1: rgba(192, 248, 56, 0.14);
+  --bg-grad-2: rgba(16, 185, 129, 0.13);
+  --bg-grad-3: rgba(56, 189, 248, 0.08);
+  --glass: rgba(16, 22, 28, 0.78);
+  --glass-strong: rgba(13, 19, 24, 0.94);
+  --glass-soft: rgba(255, 255, 255, 0.04);
+  --glass-hover: rgba(192, 248, 56, 0.08);
+  --border: rgba(192, 248, 56, 0.18);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-hi: rgba(192, 248, 56, 0.42);
+  --text: #F4F7F5;
+  --text-sub: #9BA8A5;
+  --text-muted: #657472;
+  --accent: #C0F838;
+  --accent-2: #34D399;
+  --accent-ink: #070B0E;
+  --accent-soft: rgba(192, 248, 56, 0.13);
+  --accent-glow: rgba(192, 248, 56, 0.36);
+  --done-bg: rgba(52, 211, 153, 0.11);
+  --done-border: rgba(52, 211, 153, 0.30);
+  --done-ink: #34D399;
+  --danger: #FB7185;
+  --shadow: 0 20px 48px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --card-blur: 22px;
+  --heat-0: rgba(255, 255, 255, 0.055);
+  --heat-1: rgba(192, 248, 56, 0.22);
+  --heat-2: rgba(192, 248, 56, 0.46);
+  --heat-3: rgba(192, 248, 56, 0.74);
+  --heat-4: #C0F838;
+  --water-fill: #38BDF8;
+  --water-fill-2: #C0F838;
+  --wheel-grid: rgba(255, 255, 255, 0.10);
+  --wheel-fill: rgba(192, 248, 56, 0.28);
+  --wheel-stroke: #C0F838;
+  --pill-bg: rgba(255, 255, 255, 0.05);
   --radius: 22px;
   --radius-sm: 14px;
 }
 
-[data-theme="light"] {
-  --bg: #f3f6fb;
-  --bg-grad-1: rgba(37, 99, 235, 0.12);
-  --bg-grad-2: rgba(16, 185, 129, 0.10);
-  --bg-grad-3: rgba(124, 58, 237, 0.08);
-  --glass: rgba(255, 255, 255, 0.78);
-  --glass-strong: rgba(255, 255, 255, 0.92);
-  --glass-soft: rgba(15, 23, 42, 0.038);
-  --border: rgba(15, 23, 42, 0.085);
-  --border-hi: rgba(15, 23, 42, 0.16);
-  --text: #0f172a;
-  --text-sub: #475569;
-  --text-muted: #64748b;
-  --accent: #2563eb;
-  --accent-solid: #2563eb;
-  --accent-soft: rgba(37, 99, 235, 0.10);
-  --green: #059669;
-  --green-soft: rgba(5, 150, 105, 0.12);
-  --amber: #d97706;
-  --violet: #7c3aed;
-  --danger: #dc2626;
-  --shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
-  --heat-0: rgba(15, 23, 42, 0.07);
-  --heat-1: #a7f3d0;
-  --heat-2: #6ee7b7;
-  --heat-3: #10b981;
+[data-theme="rose"] {
+  --bg: #2A0A1B;
+  --bg-page: linear-gradient(145deg, #2A0A1B 0%, #3E1028 48%, #4D1533 100%);
+  --bg-grad-1: rgba(255, 143, 177, 0.24);
+  --bg-grad-2: rgba(255, 209, 102, 0.16);
+  --bg-grad-3: rgba(244, 114, 182, 0.18);
+  --glass: rgba(66, 18, 43, 0.56);
+  --glass-strong: rgba(54, 13, 35, 0.92);
+  --glass-soft: rgba(255, 240, 246, 0.075);
+  --glass-hover: rgba(255, 143, 177, 0.14);
+  --border: rgba(255, 182, 206, 0.22);
+  --border-subtle: rgba(255, 214, 228, 0.12);
+  --border-hi: rgba(255, 143, 177, 0.48);
+  --text: #FFF5F8;
+  --text-sub: #E4B8C8;
+  --text-muted: #B68297;
+  --accent: #FF8FB1;
+  --accent-2: #FFD166;
+  --accent-ink: #2A0A1B;
+  --accent-soft: rgba(255, 143, 177, 0.18);
+  --accent-glow: rgba(255, 143, 177, 0.42);
+  --done-bg: rgba(255, 209, 102, 0.13);
+  --done-border: rgba(255, 209, 102, 0.34);
+  --done-ink: #FFD166;
+  --danger: #FDA4AF;
+  --shadow: 0 22px 50px rgba(24, 3, 15, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --card-blur: 18px;
+  --heat-0: rgba(255, 255, 255, 0.09);
+  --heat-1: rgba(255, 143, 177, 0.28);
+  --heat-2: rgba(255, 143, 177, 0.54);
+  --heat-3: rgba(255, 143, 177, 0.80);
+  --heat-4: #FFD166;
+  --water-fill: #FF8FB1;
+  --water-fill-2: #FFD166;
+  --wheel-grid: rgba(255, 214, 228, 0.16);
+  --wheel-fill: rgba(255, 143, 177, 0.34);
+  --wheel-stroke: #FFD166;
+  --pill-bg: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="white"] {
+  --bg: #F5F6F8;
+  --bg-page: #F5F6F8;
+  --bg-grad-1: rgba(15, 23, 42, 0.035);
+  --bg-grad-2: rgba(16, 185, 129, 0.055);
+  --bg-grad-3: rgba(99, 102, 241, 0.04);
+  --glass: rgba(255, 255, 255, 0.94);
+  --glass-strong: rgba(255, 255, 255, 0.98);
+  --glass-soft: #F3F5F8;
+  --glass-hover: #ECEFF4;
+  --border: rgba(15, 23, 42, 0.09);
+  --border-subtle: rgba(15, 23, 42, 0.07);
+  --border-hi: rgba(15, 23, 42, 0.22);
+  --text: #111827;
+  --text-sub: #4B5563;
+  --text-muted: #6B7280;
+  --accent: #111827;
+  --accent-2: #059669;
+  --accent-ink: #FFFFFF;
+  --accent-soft: rgba(17, 24, 39, 0.07);
+  --accent-glow: rgba(17, 24, 39, 0.16);
+  --done-bg: rgba(5, 150, 105, 0.08);
+  --done-border: rgba(5, 150, 105, 0.24);
+  --done-ink: #059669;
+  --danger: #DC2626;
+  --shadow: 0 10px 28px rgba(15, 23, 42, 0.055), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --card-blur: 16px;
+  --heat-0: #E5E7EB;
+  --heat-1: #A7F3D0;
+  --heat-2: #6EE7B7;
+  --heat-3: #10B981;
   --heat-4: #047857;
+  --water-fill: #0EA5E9;
+  --water-fill-2: #0284C7;
+  --wheel-grid: rgba(15, 23, 42, 0.10);
+  --wheel-fill: rgba(17, 24, 39, 0.14);
+  --wheel-stroke: #111827;
+  --pill-bg: #E9ECF1;
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
 html, body {
   margin: 0; padding: 0;
   font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   background: var(--bg);
+  background-image: var(--bg-page);
+  background-attachment: fixed;
   color: var(--text);
   min-height: 100dvh;
   overflow-x: hidden;
-  transition: background 0.28s ease, color 0.25s ease;
+  word-break: keep-all;
+  transition: background 0.35s ease, color 0.25s ease;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .bg-mesh {
   position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
   background:
-    radial-gradient(620px 440px at 8% -4%, var(--bg-grad-1), transparent 70%),
-    radial-gradient(560px 420px at 94% 12%, var(--bg-grad-2), transparent 72%),
-    radial-gradient(520px 380px at 52% 105%, var(--bg-grad-3), transparent 72%);
+    radial-gradient(680px 460px at 6% -6%, var(--bg-grad-1), transparent 70%),
+    radial-gradient(620px 460px at 94% 10%, var(--bg-grad-2), transparent 72%),
+    radial-gradient(560px 420px at 50% 106%, var(--bg-grad-3), transparent 72%);
+  transition: background 0.35s ease, opacity 0.35s ease;
 }
 
 .app-shell {
   position: relative; z-index: 1;
   max-width: 1420px;
   margin: 0 auto;
-  padding: 18px 20px 32px;
+  padding: 16px 20px 32px;
 }
+
+.svg-ico {
+  width: 17px; height: 17px; flex-shrink: 0;
+  display: inline-block; vertical-align: middle;
+}
+.svg-ico-sm { width: 15px; height: 15px; }
+.svg-ico-lg { width: 20px; height: 20px; }
 
 /* Header */
 .topbar {
   display: flex; align-items: center; justify-content: space-between; gap: 14px;
-  padding: 12px 18px;
+  padding: 11px 16px;
   border-radius: 20px;
   background: var(--glass);
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  backdrop-filter: blur(var(--card-blur)) saturate(160%);
+  -webkit-backdrop-filter: blur(var(--card-blur)) saturate(160%);
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   flex-wrap: wrap;
+  transition: background 0.35s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.brand {
-  display: flex; align-items: center; gap: 11px;
-}
+.brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
 .brand-badge {
-  width: 38px; height: 38px; border-radius: 12px;
-  background: linear-gradient(135deg, #2563eb, #0ea5e9 60%, #10b981);
+  width: 38px; height: 38px; border-radius: 12px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
   display: grid; place-items: center;
-  color: #fff; font-weight: 900; font-size: 16px; letter-spacing: -0.04em;
-  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+  color: var(--accent-ink); font-weight: 900; font-size: 16px; letter-spacing: -0.05em;
+  box-shadow: 0 6px 18px var(--accent-glow);
+  transition: background 0.35s ease, color 0.25s ease, box-shadow 0.35s ease;
 }
-.brand-title { font-weight: 800; font-size: 16px; letter-spacing: -0.03em; line-height: 1.15; }
+.brand-title { font-weight: 800; font-size: 15.5px; letter-spacing: -0.03em; line-height: 1.15; }
 .brand-sub { font-size: 11.5px; color: var(--text-sub); margin-top: 2px; }
 
 .year-progress-wrap {
-  flex: 1; min-width: 240px; max-width: 440px;
+  flex: 1; min-width: 210px; max-width: 360px;
   padding: 8px 14px; border-radius: 14px;
-  background: var(--glass-soft); border: 1px solid var(--border);
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  transition: background 0.35s ease, border-color 0.3s ease;
 }
 .year-progress-top {
-  display: flex; align-items: center; justify-content: space-between;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
   font-size: 12px; font-weight: 700; margin-bottom: 6px; font-variant-numeric: tabular-nums;
 }
 .year-progress-top span:last-child { color: var(--accent); }
+[data-theme="white"] .year-progress-top span:last-child { color: var(--accent-2); }
 .progress-track {
-  height: 7px; border-radius: 999px; background: var(--heat-0); overflow: hidden;
+  height: 6px; border-radius: 999px; background: var(--heat-0); overflow: hidden;
 }
 .progress-fill {
   height: 100%; border-radius: 999px;
-  background: linear-gradient(90deg, #2563eb, #38bdf8, #34d399);
-  transition: width 0.45s cubic-bezier(.22,1,.36,1);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  box-shadow: 0 0 12px var(--accent-glow);
+  transition: width 0.5s cubic-bezier(.22,1,.36,1), background 0.35s ease;
 }
+
+/* 3-Theme Pill Switcher (Liquid Sliding Pill) */
+.theme-switcher {
+  position: relative;
+  display: inline-grid; grid-template-columns: repeat(3, 1fr);
+  padding: 4px; border-radius: 999px;
+  background: var(--pill-bg);
+  border: 1px solid var(--border-subtle);
+  gap: 2px;
+  transition: background 0.35s ease, border-color 0.3s ease;
+}
+.theme-pill-indicator {
+  position: absolute; top: 4px; left: 4px; bottom: 4px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 4px 14px var(--accent-glow);
+  transition: transform 0.38s cubic-bezier(0.34, 1.4, 0.64, 1), width 0.38s cubic-bezier(0.34, 1.4, 0.64, 1), background 0.35s ease;
+  z-index: 0; pointer-events: none;
+}
+.theme-btn {
+  position: relative; z-index: 1;
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  padding: 6px 11px; border: none; background: transparent;
+  color: var(--text-sub); font-size: 11.5px; font-weight: 700; font-family: inherit;
+  border-radius: 999px; cursor: pointer; white-space: nowrap;
+  transition: color 0.22s ease;
+}
+.theme-btn.active { color: var(--accent-ink); }
+.theme-dot {
+  width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,0.35);
+}
+.theme-dot.d-neon { background: #C0F838; }
+.theme-dot.d-rose { background: #FF8FB1; }
+.theme-dot.d-white { background: #F8FAFC; border-color: rgba(15,23,42,0.28); }
+.theme-btn.active .theme-dot { border-color: rgba(0,0,0,0.22); }
 
 .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .pill-streak {
-  display: inline-flex; align-items: center; gap: 5px;
-  padding: 8px 12px; border-radius: 999px;
-  background: var(--green-soft); border: 1px solid rgba(52, 211, 153, 0.28);
-  color: var(--green); font-weight: 800; font-size: 12.5px; font-variant-numeric: tabular-nums;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 12px; border-radius: 999px;
+  background: var(--done-bg); border: 1px solid var(--done-border);
+  color: var(--done-ink); font-weight: 800; font-size: 12px; font-variant-numeric: tabular-nums;
+  transition: background 0.35s ease, color 0.25s ease, border-color 0.3s ease;
 }
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-  border: 1px solid var(--border); background: var(--glass-soft); color: var(--text);
+  border: 1px solid var(--border-subtle); background: var(--glass-soft); color: var(--text);
   padding: 8px 13px; border-radius: 12px; font-size: 12.5px; font-weight: 700;
-  cursor: pointer; transition: all 0.18s ease; font-family: inherit;
+  cursor: pointer; transition: all 0.2s cubic-bezier(.22,1,.36,1); font-family: inherit;
+  min-height: 36px;
 }
-.btn:hover { border-color: var(--border-hi); transform: translateY(-1px); }
-.btn:active { transform: translateY(0); }
+.btn:hover { border-color: var(--border-hi); background: var(--glass-hover); transform: translateY(-1px); }
+.btn:active { transform: translateY(0) scale(0.98); }
 .btn-primary {
-  background: linear-gradient(135deg, #2563eb, #0284c7);
-  border-color: rgba(255,255,255,0.22); color: #fff;
-  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+  background: var(--accent);
+  border-color: transparent; color: var(--accent-ink);
+  box-shadow: 0 8px 22px var(--accent-glow);
 }
-.btn-primary:hover { filter: brightness(1.08); }
-.btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 10px; }
-.btn-icon { width: 36px; height: 36px; padding: 0; border-radius: 11px; font-size: 15px; }
+.btn-primary:hover {
+  background: var(--accent);
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 10px; min-height: 32px; }
 
 /* PC 3-Column Bento Grid */
 .bento-grid {
   display: grid;
-  grid-template-columns: 1.05fr 1.15fr 1.15fr;
+  grid-template-columns: 1.02fr 1.08fr 1.12fr;
   gap: 16px;
   align-items: start;
 }
-.col-stack { display: flex; flex-direction: column; gap: 16px; }
+.col-stack { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 
 .card {
   background: var(--glass);
-  backdrop-filter: blur(22px) saturate(155%);
-  -webkit-backdrop-filter: blur(22px) saturate(155%);
+  backdrop-filter: blur(var(--card-blur)) saturate(160%);
+  -webkit-backdrop-filter: blur(var(--card-blur)) saturate(160%);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 18px;
   box-shadow: var(--shadow);
+  min-width: 0;
+  transition: background 0.35s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 .card-head {
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
@@ -205,121 +337,313 @@ html, body {
 }
 .card-title {
   display: flex; align-items: center; gap: 8px;
-  font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
+  font-size: 14.5px; font-weight: 800; letter-spacing: -0.025em;
+  min-width: 0;
 }
+.title-icon {
+  width: 28px; height: 28px; border-radius: 9px; flex-shrink: 0;
+  display: grid; place-items: center;
+  background: var(--accent-soft); color: var(--accent);
+  transition: background 0.35s ease, color 0.25s ease;
+}
+[data-theme="white"] .title-icon { color: var(--accent-2); background: rgba(5, 150, 105, 0.10); }
+
 .card-badge {
-  font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+  font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
   background: var(--accent-soft); color: var(--accent); font-variant-numeric: tabular-nums;
+  white-space: nowrap; flex-shrink: 0;
+  transition: background 0.35s ease, color 0.25s ease;
 }
+[data-theme="white"] .card-badge { color: var(--accent-2); background: rgba(5, 150, 105, 0.10); }
 
 /* Task Items */
-.task-list { display: flex; flex-direction: column; gap: 9px; }
+.task-list { display: flex; flex-direction: column; gap: 8px; }
 .task-item {
   display: flex; align-items: center; gap: 10px;
-  padding: 11px 12px; border-radius: var(--radius-sm);
-  background: var(--glass-soft); border: 1px solid var(--border);
-  transition: all 0.2s ease;
+  padding: 10px 12px; border-radius: var(--radius-sm);
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  transition: background 0.22s ease, border-color 0.22s ease, transform 0.18s ease;
+  min-width: 0;
 }
+.task-item:hover { border-color: var(--border); }
 .task-item.done {
-  background: var(--green-soft); border-color: rgba(52, 211, 153, 0.26);
+  background: var(--done-bg); border-color: var(--done-border);
 }
 .check-btn {
-  width: 22px; height: 22px; border-radius: 8px; flex-shrink: 0;
-  border: 2px solid var(--border-hi); background: transparent;
-  display: grid; place-items: center; cursor: pointer; color: #fff; font-size: 13px; font-weight: 900;
-  transition: all 0.18s ease; padding: 0;
+  width: 22px; height: 22px; border-radius: 7px; flex-shrink: 0;
+  border: 1.8px solid var(--border-hi); background: transparent;
+  display: grid; place-items: center; cursor: pointer; color: var(--accent-ink);
+  transition: all 0.2s cubic-bezier(0.34, 1.5, 0.64, 1); padding: 0;
 }
-.task-item.done .check-btn {
-  background: #10b981; border-color: #10b981;
-  box-shadow: 0 0 12px rgba(16, 185, 129, 0.4);
+.task-item.done .check-btn,
+.tb-item.done .check-btn {
+  background: var(--accent); border-color: var(--accent);
+  box-shadow: 0 0 12px var(--accent-glow);
+  transform: scale(1.04);
+}
+[data-theme="white"] .task-item.done .check-btn,
+[data-theme="white"] .tb-item.done .check-btn {
+  background: var(--accent-2); border-color: var(--accent-2); color: #fff;
 }
 .task-input {
   flex: 1; background: transparent; border: none; outline: none;
-  color: var(--text); font-size: 13.5px; font-weight: 600; font-family: inherit;
-  min-width: 0;
+  color: var(--text); font-size: 13px; font-weight: 600; font-family: inherit;
+  min-width: 0; width: 100%; padding: 2px 0;
+  text-overflow: ellipsis;
 }
-.task-item.done .task-input { text-decoration: line-through; opacity: 0.68; }
+.task-item.done .task-input { text-decoration: line-through; opacity: 0.65; }
 .del-mini {
   border: none; background: transparent; color: var(--text-muted); cursor: pointer;
-  font-size: 14px; padding: 2px 5px; border-radius: 6px; opacity: 0.65;
+  width: 26px; height: 26px; display: grid; place-items: center;
+  border-radius: 7px; opacity: 0.6; flex-shrink: 0;
+  transition: opacity 0.16s ease, color 0.16s ease, background 0.16s ease;
 }
-.del-mini:hover { opacity: 1; color: var(--danger); background: rgba(248,113,113,0.12); }
+.del-mini:hover { opacity: 1; color: var(--danger); background: rgba(251, 113, 133, 0.12); }
 
-.inline-add {
-  display: flex; gap: 8px; margin-top: 10px;
-}
+.inline-add { display: flex; gap: 8px; margin-top: 10px; }
 .text-field {
-  flex: 1; background: var(--glass-soft); border: 1px solid var(--border);
-  border-radius: 11px; padding: 9px 12px; color: var(--text); font-size: 13px;
+  flex: 1; background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  border-radius: 11px; padding: 9px 12px; color: var(--text); font-size: 12.5px;
   font-family: inherit; outline: none; min-width: 0;
+  transition: border-color 0.2s ease, background 0.25s ease;
 }
 .text-field:focus { border-color: var(--accent); }
+.text-field::placeholder { color: var(--text-muted); }
 
-/* Goals */
-.goal-item {
-  padding: 12px; border-radius: var(--radius-sm);
-  background: var(--glass-soft); border: 1px solid var(--border);
-  margin-bottom: 9px;
+/* =========================================================
+   WIDGET 1: WATER QUICK TRACKER (8 Animated SVG Cups)
+   ========================================================= */
+.water-grid {
+  display: grid; grid-template-columns: repeat(8, 1fr); gap: 7px;
 }
+.water-cup-btn {
+  position: relative;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 8px 4px 6px; border-radius: 13px;
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  cursor: pointer; font-family: inherit; color: var(--text-muted);
+  transition: transform 0.22s cubic-bezier(0.34, 1.5, 0.64, 1), border-color 0.22s ease, background 0.22s ease;
+  min-height: 62px;
+}
+.water-cup-btn:hover { transform: translateY(-2px); border-color: var(--border-hi); }
+.water-cup-btn:active { transform: scale(0.93); }
+.water-cup-btn.filled {
+  background: var(--accent-soft);
+  border-color: var(--border-hi);
+  color: var(--text);
+}
+.cup-svg { width: 28px; height: 34px; overflow: visible; }
+.cup-liquid-rect {
+  transition: y 0.45s cubic-bezier(0.34, 1.35, 0.64, 1), height 0.45s cubic-bezier(0.34, 1.35, 0.64, 1);
+}
+.water-cup-btn.slosh .cup-svg {
+  animation: cupSlosh 0.48s cubic-bezier(0.34, 1.5, 0.64, 1);
+}
+@keyframes cupSlosh {
+  0% { transform: scale(1) rotate(0deg); }
+  30% { transform: scale(1.16) rotate(-6deg); }
+  65% { transform: scale(1.06) rotate(4deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+.cup-num {
+  font-size: 10px; font-weight: 800; margin-top: 3px; font-variant-numeric: tabular-nums;
+}
+.water-meta {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-top: 10px; font-size: 11.5px; color: var(--text-sub);
+}
+.water-meta strong { color: var(--accent); font-variant-numeric: tabular-nums; }
+[data-theme="white"] .water-meta strong { color: var(--accent-2); }
+
+/* =========================================================
+   WIDGET 2: 2027 LIFE BALANCE WHEEL (Interactive SVG Polar)
+   ========================================================= */
+.wheel-wrap {
+  display: grid; grid-template-columns: 184px 1fr; gap: 14px; align-items: center;
+}
+.wheel-svg-box {
+  width: 184px; height: 184px; margin: 0 auto; position: relative;
+}
+.wheel-svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.wheel-wedge {
+  cursor: pointer;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+.wheel-wedge:hover { filter: brightness(1.18); }
+.wheel-label {
+  font-size: 10.5px; font-weight: 800; fill: var(--text-sub);
+  text-anchor: middle; dominant-baseline: central; pointer-events: none;
+}
+.wheel-chips {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 7px;
+}
+.wheel-chip {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  padding: 8px 10px; border-radius: 12px;
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  color: var(--text); font-family: inherit; font-size: 12px; font-weight: 700;
+  cursor: pointer; transition: all 0.2s cubic-bezier(0.34, 1.4, 0.64, 1);
+  min-height: 36px;
+}
+.wheel-chip:hover { border-color: var(--border-hi); transform: translateY(-1px); }
+.wheel-chip:active { transform: scale(0.96); }
+.wheel-chip.lowest {
+  border-color: var(--border-hi);
+  background: var(--accent-soft);
+}
+.wheel-score {
+  font-size: 12px; font-weight: 900; color: var(--accent); font-variant-numeric: tabular-nums;
+}
+[data-theme="white"] .wheel-score { color: var(--accent-2); }
+.wheel-insight {
+  margin-top: 12px; padding: 9px 12px; border-radius: 12px;
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  font-size: 12px; color: var(--text-sub);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.wheel-insight strong { color: var(--accent); font-weight: 800; }
+[data-theme="white"] .wheel-insight strong { color: var(--accent-2); }
+
+/* =========================================================
+   CUSTOM GLOW SLIDERS (Goals)
+   ========================================================= */
+.goal-item {
+  padding: 12px 13px; border-radius: var(--radius-sm);
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  margin-bottom: 9px;
+  transition: border-color 0.2s ease, background 0.25s ease;
+}
+.goal-item:hover { border-color: var(--border); }
 .goal-item:last-child { margin-bottom: 0; }
 .goal-top {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 9px;
 }
 .goal-name {
   flex: 1; background: transparent; border: none; outline: none;
-  color: var(--text); font-weight: 700; font-size: 13.5px; font-family: inherit;
+  color: var(--text); font-weight: 700; font-size: 13px; font-family: inherit; min-width: 0;
 }
-.goal-pct { font-size: 12.5px; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+.goal-pct {
+  font-size: 12.5px; font-weight: 900; color: var(--accent);
+  font-variant-numeric: tabular-nums; min-width: 38px; text-align: right;
+  transition: transform 0.18s ease;
+}
+[data-theme="white"] .goal-pct { color: var(--accent-2); }
+.goal-pct.bump { transform: scale(1.16); }
+
 .goal-slider {
-  width: 100%; accent-color: #2563eb; cursor: pointer; height: 5px;
+  -webkit-appearance: none; appearance: none;
+  width: 100%; height: 7px; border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--accent) 0%,
+    var(--accent-2) var(--val, 50%),
+    var(--heat-0) var(--val, 50%),
+    var(--heat-0) 100%
+  );
+  outline: none; cursor: pointer;
+  transition: box-shadow 0.2s ease;
+}
+[data-theme="white"] .goal-slider {
+  background: linear-gradient(
+    90deg,
+    #111827 0%,
+    #059669 var(--val, 50%),
+    #E5E7EB var(--val, 50%),
+    #E5E7EB 100%
+  );
+}
+.goal-slider::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--accent);
+  border: 2.5px solid var(--bg);
+  box-shadow: 0 0 0 2px var(--accent-glow), 0 3px 10px rgba(0,0,0,0.35);
+  cursor: grab;
+  transition: transform 0.18s cubic-bezier(0.34, 1.5, 0.64, 1), box-shadow 0.18s ease;
+}
+.goal-slider::-webkit-slider-thumb:hover,
+.goal-slider:active::-webkit-slider-thumb {
+  transform: scale(1.22);
+  box-shadow: 0 0 0 6px var(--accent-glow), 0 4px 14px rgba(0,0,0,0.4);
+  cursor: grabbing;
+}
+.goal-slider::-moz-range-thumb {
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--accent);
+  border: 2.5px solid var(--bg);
+  box-shadow: 0 0 0 2px var(--accent-glow), 0 3px 10px rgba(0,0,0,0.35);
+  cursor: grab;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.goal-slider:active::-moz-range-thumb {
+  transform: scale(1.22);
+  box-shadow: 0 0 0 6px var(--accent-glow);
 }
 
-/* Weekly Timeblock */
+/* =========================================================
+   WEEKLY TIMEBLOCK (Liquid Sliding Pill on Day Tabs)
+   ========================================================= */
+.day-pills-wrap {
+  position: relative;
+  padding: 4px; border-radius: 14px;
+  background: var(--pill-bg);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 12px;
+}
+.day-pill-indicator {
+  position: absolute; top: 4px; left: 4px; bottom: 4px;
+  border-radius: 10px;
+  background: var(--accent);
+  box-shadow: 0 5px 16px var(--accent-glow);
+  transition: transform 0.36s cubic-bezier(0.34, 1.4, 0.64, 1), width 0.36s cubic-bezier(0.34, 1.4, 0.64, 1), background 0.35s ease;
+  z-index: 0; pointer-events: none;
+}
 .day-pills {
-  display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-bottom: 12px;
+  position: relative; z-index: 1;
+  display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px;
 }
 .day-pill {
-  padding: 8px 4px; border-radius: 11px; border: 1px solid var(--border);
-  background: var(--glass-soft); color: var(--text-sub);
-  font-size: 12px; font-weight: 700; cursor: pointer; text-align: center;
-  transition: all 0.16s ease; font-family: inherit;
+  padding: 8px 4px; border-radius: 10px; border: none;
+  background: transparent; color: var(--text-sub);
+  font-size: 12px; font-weight: 800; cursor: pointer; text-align: center;
+  transition: color 0.2s ease; font-family: inherit;
 }
-.day-pill.active {
-  background: var(--accent-solid); color: #fff; border-color: transparent;
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.32);
-}
-.tb-list { display: flex; flex-direction: column; gap: 8px; max-height: 410px; overflow-y: auto; padding-right: 2px; }
+.day-pill.active { color: var(--accent-ink); }
+
+.tb-list { display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow-y: auto; padding-right: 2px; }
 .tb-item {
   display: flex; align-items: center; gap: 10px;
   padding: 10px 12px; border-radius: 13px;
-  background: var(--glass-soft); border: 1px solid var(--border);
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  transition: background 0.22s ease, border-color 0.22s ease;
 }
-.tb-item.done { background: var(--green-soft); border-color: rgba(52, 211, 153, 0.25); }
+.tb-item.done { background: var(--done-bg); border-color: var(--done-border); }
 .tb-time {
   font-size: 11.5px; font-weight: 800; color: var(--accent);
   background: var(--accent-soft); padding: 4px 8px; border-radius: 8px;
   font-variant-numeric: tabular-nums; flex-shrink: 0;
 }
+[data-theme="white"] .tb-time { color: var(--accent-2); background: rgba(5, 150, 105, 0.10); }
 .tb-title { flex: 1; font-size: 13px; font-weight: 600; min-width: 0; }
 .tb-item.done .tb-title { text-decoration: line-through; opacity: 0.65; }
 .tb-add-row {
-  display: grid; grid-template-columns: 82px 1fr auto; gap: 7px; margin-top: 12px;
+  display: grid; grid-template-columns: 78px 1fr auto; gap: 7px; margin-top: 12px;
 }
 
-/* 365 Heatmap */
+/* =========================================================
+   365 HEATMAP (Scale Pop + Glow on Click)
+   ========================================================= */
 .heat-stats {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px;
 }
 .stat-box {
-  padding: 10px; border-radius: 13px; background: var(--glass-soft); border: 1px solid var(--border);
-  text-align: center;
+  padding: 10px 8px; border-radius: 13px; background: var(--glass-soft);
+  border: 1px solid var(--border-subtle); text-align: center;
 }
 .stat-val { font-size: 17px; font-weight: 900; font-variant-numeric: tabular-nums; }
 .stat-lbl { font-size: 11px; color: var(--text-sub); margin-top: 2px; font-weight: 600; }
 
-.heatmap-scroll {
-  overflow-x: auto; padding-bottom: 6px;
-}
+.heatmap-scroll { overflow-x: auto; padding-bottom: 6px; }
 .heatmap-months {
   display: flex; justify-content: space-between; font-size: 10px; color: var(--text-muted);
   margin-bottom: 5px; min-width: 490px; padding: 0 2px; font-weight: 700;
@@ -331,51 +655,65 @@ html, body {
   grid-auto-columns: 10px;
   gap: 3px;
   min-width: 490px;
+  padding: 2px;
 }
 .heat-cell {
   width: 10px; height: 10px; border-radius: 3px;
   background: var(--heat-0); cursor: pointer;
-  transition: transform 0.12s ease;
+  transition: transform 0.14s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
-.heat-cell:hover { transform: scale(1.35); outline: 1.5px solid var(--text); }
+.heat-cell:hover { transform: scale(1.32); outline: 1.5px solid var(--text); z-index: 2; }
 .heat-cell[data-lv="1"] { background: var(--heat-1); }
 .heat-cell[data-lv="2"] { background: var(--heat-2); }
 .heat-cell[data-lv="3"] { background: var(--heat-3); }
-.heat-cell[data-lv="4"] { background: var(--heat-4); }
+.heat-cell[data-lv="4"] { background: var(--heat-4); box-shadow: 0 0 6px var(--accent-glow); }
 .heat-cell.is-today { outline: 1.5px solid var(--accent); outline-offset: 1px; }
+.heat-cell.pop {
+  animation: heatPop 0.36s cubic-bezier(0.34, 1.6, 0.64, 1);
+}
+@keyframes heatPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.36); box-shadow: 0 0 14px var(--accent-glow); }
+  100% { transform: scale(1); }
+}
 
 .heat-legend {
-  display: flex; align-items: center; justify-content: space-between;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
   margin-top: 8px; font-size: 11px; color: var(--text-muted);
 }
-.legend-dots { display: flex; align-items: center; gap: 4px; }
+.legend-dots { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
 .legend-dots i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
 
 /* Killer Actions 2x2 */
-.killer-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-}
+.killer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .killer-card {
   display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
-  padding: 14px; border-radius: 16px; text-align: left;
-  background: var(--glass-soft); border: 1px solid var(--border);
-  color: var(--text); cursor: pointer; transition: all 0.2s ease; font-family: inherit;
+  padding: 13px; border-radius: 16px; text-align: left;
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
+  color: var(--text); cursor: pointer; font-family: inherit;
+  transition: all 0.22s cubic-bezier(.22,1,.36,1);
 }
 .killer-card:hover {
-  border-color: var(--accent); transform: translateY(-2px);
-  background: var(--accent-soft);
+  border-color: var(--border-hi); transform: translateY(-2px);
+  background: var(--glass-hover);
 }
 .killer-card.featured {
-  background: linear-gradient(135deg, rgba(37,99,235,0.22), rgba(14,165,233,0.14));
-  border-color: rgba(56, 189, 248, 0.35);
+  background: var(--accent-soft);
+  border-color: var(--border-hi);
 }
-.killer-ico { font-size: 20px; line-height: 1; }
-.killer-name { font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em; }
-.killer-desc { font-size: 11.5px; color: var(--text-sub); line-height: 1.35; }
+.killer-ico {
+  width: 32px; height: 32px; border-radius: 10px;
+  display: grid; place-items: center;
+  background: var(--glass); border: 1px solid var(--border-subtle);
+  color: var(--accent);
+}
+[data-theme="white"] .killer-ico { color: var(--accent-2); }
+.killer-name { font-size: 13px; font-weight: 800; letter-spacing: -0.02em; }
+.killer-desc { font-size: 11.5px; color: var(--text-sub); line-height: 1.38; }
 
 /* Footer Brand Banner */
 .made-by-banner {
-  margin-top: 18px;
+  margin-top: 16px;
   display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
   padding: 12px 18px; border-radius: 16px;
   background: var(--glass); border: 1px solid var(--border);
@@ -383,15 +721,16 @@ html, body {
 }
 .made-by-link {
   color: var(--accent); font-weight: 800; text-decoration: none;
-  display: inline-flex; align-items: center; gap: 6px;
+  display: inline-flex; align-items: center; gap: 5px;
 }
+[data-theme="white"] .made-by-link { color: var(--accent-2); }
 .made-by-link:hover { text-decoration: underline; }
 
 /* Modal */
 .modal-backdrop {
   position: fixed; inset: 0; z-index: 90;
-  background: rgba(2, 6, 23, 0.68);
-  backdrop-filter: blur(10px);
+  background: rgba(2, 6, 12, 0.72);
+  backdrop-filter: blur(12px);
   display: none; align-items: center; justify-content: center; padding: 16px;
 }
 .modal-backdrop.open { display: flex; }
@@ -403,9 +742,12 @@ html, body {
   box-shadow: 0 28px 64px rgba(0, 0, 0, 0.55);
 }
 .modal-head {
-  display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;
+  display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 8px;
 }
-.modal-title { font-size: 17px; font-weight: 900; letter-spacing: -0.02em; }
+.modal-title {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 16.5px; font-weight: 900; letter-spacing: -0.02em;
+}
 .qr-stage {
   display: flex; flex-direction: column; align-items: center; gap: 12px;
   padding: 18px; border-radius: 18px; background: #ffffff; color: #0f172a;
@@ -414,26 +756,25 @@ html, body {
 .qr-stage canvas { display: block; max-width: 240px; height: auto; }
 .preview-canvas-wrap {
   display: flex; justify-content: center; margin: 12px 0;
-  background: var(--glass-soft); border-radius: 16px; padding: 12px; border: 1px solid var(--border);
+  background: var(--glass-soft); border-radius: 16px; padding: 12px; border: 1px solid var(--border-subtle);
 }
 .preview-canvas-wrap canvas {
-  max-height: 410px; width: auto; max-width: 100%; border-radius: 14px;
+  max-height: 400px; width: auto; max-width: 100%; border-radius: 14px;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 }
-.seg-row {
-  display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;
-}
+.seg-row { display: flex; gap: 7px; margin-bottom: 12px; flex-wrap: wrap; }
 .seg-btn {
-  flex: 1; min-width: 90px; padding: 9px 12px; border-radius: 11px;
-  border: 1px solid var(--border); background: var(--glass-soft); color: var(--text-sub);
-  font-weight: 700; font-size: 12.5px; cursor: pointer; font-family: inherit;
+  flex: 1; min-width: 84px; padding: 9px 10px; border-radius: 11px;
+  border: 1px solid var(--border-subtle); background: var(--glass-soft); color: var(--text-sub);
+  font-weight: 700; font-size: 12px; cursor: pointer; font-family: inherit;
+  transition: all 0.18s ease;
 }
 .seg-btn.active {
-  background: var(--accent-solid); color: #fff; border-color: transparent;
+  background: var(--accent); color: var(--accent-ink); border-color: transparent;
 }
 .prompt-box {
   width: 100%; min-height: 220px; padding: 12px; border-radius: 14px;
-  background: var(--glass-soft); border: 1px solid var(--border);
+  background: var(--glass-soft); border: 1px solid var(--border-subtle);
   color: var(--text); font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 12px; line-height: 1.55; resize: vertical;
 }
@@ -442,34 +783,37 @@ html, body {
 .toast {
   position: fixed; left: 50%; bottom: 86px; transform: translateX(-50%) translateY(20px);
   z-index: 120; padding: 11px 18px; border-radius: 999px;
-  background: #0f172a; color: #fff; border: 1px solid rgba(255,255,255,0.18);
-  font-size: 13px; font-weight: 700; box-shadow: 0 14px 36px rgba(0,0,0,0.4);
+  background: var(--glass-strong); color: var(--text); border: 1px solid var(--border-hi);
+  font-size: 12.5px; font-weight: 700; box-shadow: 0 14px 36px rgba(0,0,0,0.42);
   opacity: 0; pointer-events: none; transition: all 0.25s ease; white-space: nowrap;
+  max-width: calc(100vw - 32px); overflow: hidden; text-overflow: ellipsis;
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-/* Mobile 4-Tab Native App UI */
+/* Mobile 4-Tab Native App UI (Liquid Sliding Pill) */
 .mobile-nav { display: none; }
-.mobile-only { display: none; }
 
 @media (max-width: 1023px) {
   .app-shell { padding: 12px 14px 96px; }
-  .topbar { padding: 11px 14px; gap: 10px; margin-bottom: 14px; }
-  .year-progress-wrap { order: 3; max-width: none; width: 100%; flex-basis: 100%; }
+  .topbar { padding: 12px 14px; gap: 10px; margin-bottom: 14px; }
+  .year-progress-wrap { order: 4; max-width: none; width: 100%; flex-basis: 100%; }
+  .top-actions { width: 100%; justify-content: space-between; order: 3; }
+  .theme-switcher { flex: 1; max-width: 230px; }
+  .theme-btn { padding: 6px 6px; font-size: 11px; }
   .bento-grid { display: block; }
   .col-stack { gap: 14px; }
-  .mobile-only { display: block; }
-  .pc-only { display: none !important; }
+  .col-stack + .col-stack { margin-top: 14px; }
 
-  /* Mobile tab visibility rules */
   [data-mtab] { display: none; }
   body[data-active-tab="today"] [data-mtab~="today"] { display: block; }
   body[data-active-tab="week"] [data-mtab~="week"] { display: block; }
   body[data-active-tab="grass"] [data-mtab~="grass"] { display: block; }
   body[data-active-tab="export"] [data-mtab~="export"] { display: block; }
-
-  /* Mobile first screen simplification: ONLY Top 3 + 365 Grass */
   body[data-active-tab="today"] .hide-on-mobile-today { display: none !important; }
+
+  .water-grid { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .wheel-wrap { grid-template-columns: 1fr; gap: 14px; }
+  .killer-grid { grid-template-columns: 1fr; }
 
   .mobile-nav {
     display: grid; grid-template-columns: repeat(4, 1fr);
@@ -479,15 +823,32 @@ html, body {
     backdrop-filter: blur(26px) saturate(180%);
     -webkit-backdrop-filter: blur(26px) saturate(180%);
     border: 1px solid var(--border-hi);
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+  }
+  .mnav-indicator {
+    position: absolute; top: 6px; left: 6px; bottom: 6px;
+    border-radius: 14px;
+    background: var(--accent-soft);
+    border: 1px solid var(--border-hi);
+    transition: transform 0.36s cubic-bezier(0.34, 1.4, 0.64, 1), width 0.36s cubic-bezier(0.34, 1.4, 0.64, 1);
+    z-index: 0; pointer-events: none;
   }
   .mnav-btn {
+    position: relative; z-index: 1;
     display: flex; flex-direction: column; align-items: center; gap: 3px;
     padding: 7px 4px; border-radius: 14px; border: none; background: transparent;
     color: var(--text-sub); font-size: 11px; font-weight: 700; cursor: pointer; font-family: inherit;
+    transition: color 0.2s ease;
   }
-  .mnav-btn .ico { font-size: 17px; line-height: 1; }
-  .mnav-btn.active { background: var(--accent-soft); color: var(--accent); }
+  .mnav-btn.active { color: var(--accent); }
+  [data-theme="white"] .mnav-btn.active { color: var(--accent-2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 </style>
 </head>
@@ -515,28 +876,75 @@ html, body {
       </div>
     </div>
 
+    <!-- 3-Theme Liquid Pill Switcher -->
+    <div class="theme-switcher" id="themeSwitcher" role="tablist" aria-label="테마 스킨 선택">
+      <div class="theme-pill-indicator" id="themePillIndicator"></div>
+      <button class="theme-btn active" data-set-theme="neon" role="tab" aria-selected="true">
+        <span class="theme-dot d-neon"></span><span>네온</span>
+      </button>
+      <button class="theme-btn" data-set-theme="rose" role="tab" aria-selected="false">
+        <span class="theme-dot d-rose"></span><span>로즈</span>
+      </button>
+      <button class="theme-btn" data-set-theme="white" role="tab" aria-selected="false">
+        <span class="theme-dot d-white"></span><span>화이트</span>
+      </button>
+    </div>
+
     <div class="top-actions">
-      <div class="pill-streak" id="streakBadge">🔥 0일 연속</div>
-      <button class="btn btn-primary" id="btnOpenQR">📱 QR 동기화</button>
-      <button class="btn btn-icon" id="btnToggleTheme" title="다크/라이트 전환">☀️</button>
+      <div class="pill-streak" id="streakBadge">
+        <svg class="svg-ico svg-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c.5 3.5-2 5.5-2 8.5a4 4 0 0 0 8 0c0-3-2-5-2.5-6.5 2 1.5 4.5 4 4.5 8.5a8 8 0 1 1-16 0c0-4.5 3.5-7.5 8-10.5Z"/></svg>
+        <span id="streakBadgeText">0일 연속</span>
+      </div>
+      <button class="btn btn-primary" id="btnOpenQR">
+        <svg class="svg-ico svg-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14v3h-1M14 20h6v-1"/></svg>
+        <span>QR 동기화</span>
+      </button>
     </div>
   </header>
 
   <!-- Main 3-Column Bento (PC) / 4-Tab (Mobile) -->
   <main class="bento-grid">
-    <!-- Column 1: Today Top 3 + Routines + 2027 Goals -->
+    <!-- Column 1: Today Top 3 + Water Quick Tracker + Daily Routines -->
     <div class="col-stack">
       <section class="card" data-mtab="today">
         <div class="card-head">
-          <div class="card-title">🎯 오늘 핵심 3가지</div>
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+            </span>
+            <span>오늘 핵심 3가지</span>
+          </div>
           <span class="card-badge" id="todayBadge">0 / 3</span>
         </div>
         <div class="task-list" id="top3List"></div>
       </section>
 
+      <!-- NEW Widget 1: Water Quick Tracker -->
+      <section class="card" data-mtab="today">
+        <div class="card-head">
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </span>
+            <span>오늘의 물 트래커</span>
+          </div>
+          <span class="card-badge" id="waterBadge">0 / 8잔</span>
+        </div>
+        <div class="water-grid" id="waterGrid"></div>
+        <div class="water-meta">
+          <span>컵을 탭해 수분 섭취를 기록하세요</span>
+          <strong id="waterMlText">0 ml</strong>
+        </div>
+      </section>
+
       <section class="card hide-on-mobile-today" data-mtab="grass">
         <div class="card-head">
-          <div class="card-title">⚡ 데일리 루틴</div>
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </span>
+            <span>데일리 루틴</span>
+          </div>
           <span class="card-badge" id="routineBadge">0 / 0</span>
         </div>
         <div class="task-list" id="routineList"></div>
@@ -547,49 +955,76 @@ html, body {
       </section>
     </div>
 
-    <!-- Column 2: Weekly Timeblock + 2027 Goals -->
+    <!-- Column 2: Weekly Timeblock + 2027 Life Balance Wheel -->
     <div class="col-stack">
       <section class="card" data-mtab="week">
         <div class="card-head">
-          <div class="card-title">🗓️ 주간 타임블록</div>
-          <button class="btn btn-sm" id="btnQuickIcs">📅 .ics 저장</button>
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
+            <span>주간 타임블록</span>
+          </div>
+          <button class="btn btn-sm" id="btnQuickIcs">
+            <svg class="svg-ico svg-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>.ics 저장</span>
+          </button>
         </div>
-        <div class="day-pills" id="dayPills"></div>
+        <div class="day-pills-wrap">
+          <div class="day-pill-indicator" id="dayPillIndicator"></div>
+          <div class="day-pills" id="dayPills"></div>
+        </div>
         <div class="tb-list" id="tbList"></div>
         <div class="tb-add-row">
-          <input class="text-field" id="tbTimeInput" value="09:00" placeholder="09:00" maxlength="5" />
-          <input class="text-field" id="tbTitleInput" placeholder="집중 타임블록 입력" maxlength="45" />
+          <input class="text-field" id="tbTimeInput" value="09:00" placeholder="09:00" maxlength="5" aria-label="시간" />
+          <input class="text-field" id="tbTitleInput" placeholder="집중 타임블록 입력" maxlength="45" aria-label="일정 제목" />
           <button class="btn btn-primary btn-sm" id="btnAddTb">추가</button>
         </div>
       </section>
 
+      <!-- NEW Widget 2: 2027 Life Balance Wheel -->
       <section class="card hide-on-mobile-today" data-mtab="grass">
         <div class="card-head">
-          <div class="card-title">🚀 2027 연간 핵심 목표</div>
-          <span class="card-badge" id="goalAvgBadge">평균 0%</span>
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </span>
+            <span>2027 인생 밸런스 휠</span>
+          </div>
+          <span class="card-badge" id="wheelAvgBadge">평균 0.0</span>
         </div>
-        <div id="goalsList"></div>
-        <div class="inline-add">
-          <input class="text-field" id="newGoalInput" placeholder="2027 핵심 목표 추가" maxlength="40" />
-          <button class="btn btn-sm" id="btnAddGoal">추가</button>
+        <div class="wheel-wrap">
+          <div class="wheel-svg-box">
+            <svg class="wheel-svg" id="balanceWheelSvg" viewBox="-115 -115 230 230" role="img" aria-label="2027 인생 밸런스 휠"></svg>
+          </div>
+          <div class="wheel-chips" id="wheelChips"></div>
+        </div>
+        <div class="wheel-insight">
+          <span>지금 가장 채워야 할 영역</span>
+          <strong id="wheelLowestText">-</strong>
         </div>
       </section>
     </div>
 
-    <!-- Column 3: 365 Grass + Killer Tools -->
+    <!-- Column 3: 365 Grass + 2027 Goals + Killer Tools -->
     <div class="col-stack">
       <section class="card" data-mtab="today grass">
         <div class="card-head">
-          <div class="card-title">🌱 2027 365일 잔디밭</div>
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+            </span>
+            <span>2027 365일 잔디밭</span>
+          </div>
           <span class="card-badge" id="grassYearBadge">2027</span>
         </div>
         <div class="heat-stats">
           <div class="stat-box">
-            <div class="stat-val" id="statActiveDays">0</div>
+            <div class="stat-val" id="statActiveDays">0일</div>
             <div class="stat-lbl">기록한 날</div>
           </div>
           <div class="stat-box">
-            <div class="stat-val" id="statStreak" style="color:var(--green)">0일</div>
+            <div class="stat-val" id="statStreak" style="color:var(--done-ink)">0일</div>
             <div class="stat-lbl">연속 스트릭</div>
           </div>
           <div class="stat-box">
@@ -618,31 +1053,61 @@ html, body {
         </div>
       </section>
 
+      <section class="card hide-on-mobile-today" data-mtab="grass">
+        <div class="card-head">
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </span>
+            <span>2027 연간 핵심 목표</span>
+          </div>
+          <span class="card-badge" id="goalAvgBadge">평균 0%</span>
+        </div>
+        <div id="goalsList"></div>
+        <div class="inline-add">
+          <input class="text-field" id="newGoalInput" placeholder="2027 핵심 목표 추가" maxlength="40" />
+          <button class="btn btn-sm" id="btnAddGoal">추가</button>
+        </div>
+      </section>
+
       <section class="card hide-on-mobile-today" data-mtab="export">
         <div class="card-head">
-          <div class="card-title">✨ 0원 킬러 도구</div>
+          <div class="card-title">
+            <span class="title-icon">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
+            </span>
+            <span>0원 킬러 도구</span>
+          </div>
           <span class="card-badge">100% 로컬 처리</span>
         </div>
         <div class="killer-grid">
           <button class="killer-card featured" id="btnOpenWallpaper">
-            <span class="killer-ico">📱</span>
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </span>
             <span class="killer-name">잠금화면 월페이퍼</span>
-            <span class="killer-desc">내 목표 박힌 9:16 PNG 1초 생성 (시계 세이프존)</span>
+            <span class="killer-desc">내 목표 박힌 9:16 PNG 1초 생성</span>
           </button>
           <button class="killer-card" id="btnOpenMonthly">
-            <span class="killer-ico">🏆</span>
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </span>
             <span class="killer-name">월간 결산 카드</span>
-            <span class="killer-desc">매월 말 스토리 공유용 4:5 결산 PNG 자동 생성</span>
+            <span class="killer-desc">스토리 공유용 4:5 결산 PNG 자동 생성</span>
           </button>
           <button class="killer-card" id="btnOpenCoach">
-            <span class="killer-ico">🤖</span>
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </span>
             <span class="killer-name">AI 코치 프롬프트</span>
-            <span class="killer-desc">내 달성률 기반 주간 회고 프롬프트 1클릭 복사</span>
+            <span class="killer-desc">달성률·밸런스 기반 주간 회고 복사</span>
           </button>
           <button class="killer-card" id="btnOpenBackup">
-            <span class="killer-ico">📅</span>
+            <span class="killer-ico">
+              <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
             <span class="killer-name">캘린더 .ics · 백업</span>
-            <span class="killer-desc">구글/애플 캘린더 일괄 등록 & JSON 백업·복원</span>
+            <span class="killer-desc">구글/애플 캘린더 & JSON 백업·복원</span>
           </button>
         </div>
       </section>
@@ -655,28 +1120,41 @@ html, body {
       <strong>Made by OneClip</strong> · 모든 데이터는 내 기기(브라우저)에만 안전하게 저장됩니다.
     </div>
     <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
-      <button class="btn btn-sm" id="btnResetClean">🧹 내 계획으로 비우기</button>
+      <button class="btn btn-sm" id="btnResetClean">내 계획으로 비우기</button>
       <a class="made-by-link" href="https://tolog.kr/app/" target="_blank" rel="noopener">OneClip 무료 크롬 확장 보기 →</a>
     </div>
   </footer>
 </div>
 
-<!-- Mobile 4-Tab Bottom Navigation -->
-<nav class="mobile-nav" aria-label="하단 내비게이션">
-  <button class="mnav-btn active" data-tab="today"><span class="ico">🎯</span><span>오늘</span></button>
-  <button class="mnav-btn" data-tab="week"><span class="ico">🗓️</span><span>주간</span></button>
-  <button class="mnav-btn" data-tab="grass"><span class="ico">🌱</span><span>365잔디</span></button>
-  <button class="mnav-btn" data-tab="export"><span class="ico">✨</span><span>내보내기</span></button>
+<!-- Mobile 4-Tab Bottom Navigation (Liquid Sliding Pill) -->
+<nav class="mobile-nav" id="mobileNav" aria-label="하단 내비게이션">
+  <div class="mnav-indicator" id="mnavIndicator"></div>
+  <button class="mnav-btn active" data-tab="today">
+    <svg class="svg-ico svg-ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></svg>
+    <span>오늘</span>
+  </button>
+  <button class="mnav-btn" data-tab="week">
+    <svg class="svg-ico svg-ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    <span>주간</span>
+  </button>
+  <button class="mnav-btn" data-tab="grass">
+    <svg class="svg-ico svg-ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+    <span>365잔디</span>
+  </button>
+  <button class="mnav-btn" data-tab="export">
+    <svg class="svg-ico svg-ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
+    <span>내보내기</span>
+  </button>
 </nav>
 
 <!-- Modal: QR Sync -->
 <div class="modal-backdrop" id="modalQR">
   <div class="modal-box">
     <div class="modal-head">
-      <div class="modal-title">📱 QR / 링크 3초 기기 동기화</div>
+      <div class="modal-title">QR / 링크 3초 기기 동기화</div>
       <button class="btn btn-sm" data-close>닫기</button>
     </div>
-    <p style="font-size:13px;color:var(--text-sub);margin:0 0 10px;line-height:1.5;">
+    <p style="font-size:13px;color:var(--text-sub);margin:0 0 10px;line-height:1.55;">
       회원가입·서버 없이 현재 대시보드 전체 데이터를 압축했습니다.<br/>
       <strong>폰 카메라로 QR을 찍으면 1초 만에 폰으로 그대로 복제</strong>됩니다.
     </p>
@@ -685,8 +1163,8 @@ html, body {
       <div style="font-size:12px;font-weight:700;color:#475569;" id="qrMetaText">데이터 압축 완료</div>
     </div>
     <div style="display:flex;gap:8px;margin-top:12px;">
-      <button class="btn btn-primary" style="flex:1;" id="btnCopySyncLink">🔗 동기화 링크 복사</button>
-      <button class="btn" id="btnDownloadQR">⬇️ QR 이미지 저장</button>
+      <button class="btn btn-primary" style="flex:1;" id="btnCopySyncLink">동기화 링크 복사</button>
+      <button class="btn" id="btnDownloadQR">QR 이미지 저장</button>
     </div>
   </div>
 </div>
@@ -695,12 +1173,12 @@ html, body {
 <div class="modal-backdrop" id="modalSyncImport">
   <div class="modal-box">
     <div class="modal-head">
-      <div class="modal-title">⚡ 기기 동기화 데이터 도착!</div>
+      <div class="modal-title">기기 동기화 데이터 도착</div>
       <button class="btn btn-sm" data-close>취소</button>
     </div>
     <p id="syncImportDesc" style="font-size:13.5px;color:var(--text-sub);line-height:1.6;margin:0 0 16px;"></p>
     <div style="display:flex;gap:8px;">
-      <button class="btn btn-primary" style="flex:1;" id="btnConfirmSyncImport">✅ 1초 만에 이 기기로 불러오기</button>
+      <button class="btn btn-primary" style="flex:1;" id="btnConfirmSyncImport">1초 만에 이 기기로 불러오기</button>
       <button class="btn" data-close>유지하기</button>
     </div>
   </div>
@@ -710,20 +1188,21 @@ html, body {
 <div class="modal-backdrop" id="modalWallpaper">
   <div class="modal-box">
     <div class="modal-head">
-      <div class="modal-title">📱 2027 폰 잠금화면 월페이퍼 (9:16)</div>
+      <div class="modal-title">2027 폰 잠금화면 월페이퍼 (9:16)</div>
       <button class="btn btn-sm" data-close>닫기</button>
     </div>
     <p style="font-size:12.5px;color:var(--text-sub);margin:0 0 10px;">
       상단 28% 시계 영역을 완벽히 비운 1170×2532 고해상도 PNG입니다.
     </p>
     <div class="seg-row">
-      <button class="seg-btn active" data-wp-theme="dark">🌑 옵시디언 다크</button>
-      <button class="seg-btn" data-wp-theme="light">🤍 에디토리얼 화이트</button>
+      <button class="seg-btn active" data-wp-theme="neon">네온 다크</button>
+      <button class="seg-btn" data-wp-theme="rose">로즈 글래스</button>
+      <button class="seg-btn" data-wp-theme="white">애플 화이트</button>
     </div>
     <div class="preview-canvas-wrap">
       <canvas id="wpCanvas" width="1170" height="2532"></canvas>
     </div>
-    <button class="btn btn-primary" style="width:100%;padding:12px;" id="btnDownloadWallpaper">⬇️ 잠금화면 PNG 바로 저장</button>
+    <button class="btn btn-primary" style="width:100%;padding:12px;" id="btnDownloadWallpaper">잠금화면 PNG 바로 저장</button>
   </div>
 </div>
 
@@ -731,14 +1210,14 @@ html, body {
 <div class="modal-backdrop" id="modalMonthly">
   <div class="modal-box">
     <div class="modal-head">
-      <div class="modal-title">🏆 월간 결산 카드 (4:5 PNG)</div>
+      <div class="modal-title">월간 결산 카드 (4:5 PNG)</div>
       <button class="btn btn-sm" data-close>닫기</button>
     </div>
     <div class="seg-row" id="monthPills" style="gap:5px;"></div>
     <div class="preview-canvas-wrap">
       <canvas id="monthlyCanvas" width="1080" height="1350"></canvas>
     </div>
-    <button class="btn btn-primary" style="width:100%;padding:12px;" id="btnDownloadMonthly">⬇️ 월간 결산 PNG 저장 (스토리 공유)</button>
+    <button class="btn btn-primary" style="width:100%;padding:12px;" id="btnDownloadMonthly">월간 결산 PNG 저장 (스토리 공유)</button>
   </div>
 </div>
 
@@ -746,14 +1225,14 @@ html, body {
 <div class="modal-backdrop" id="modalCoach">
   <div class="modal-box">
     <div class="modal-head">
-      <div class="modal-title">🤖 1:1 AI 생산성 코치 프롬프트</div>
+      <div class="modal-title">1:1 AI 생산성 코치 프롬프트</div>
       <button class="btn btn-sm" data-close>닫기</button>
     </div>
     <p style="font-size:12.5px;color:var(--text-sub);margin:0 0 10px;">
-      내 실제 달성률·스트릭·목표·타임블록이 자동 조립되었습니다. 클로드나 챗GPT에 바로 붙여넣으세요.
+      내 실제 달성률·스트릭·목표·밸런스 휠이 자동 조립되었습니다. 클로드나 챗GPT에 바로 붙여넣으세요.
     </p>
     <textarea class="prompt-box" id="coachPromptArea" readonly></textarea>
-    <button class="btn btn-primary" style="width:100%;padding:12px;margin-top:10px;" id="btnCopyCoachPrompt">📋 AI 코치 프롬프트 1클릭 복사</button>
+    <button class="btn btn-primary" style="width:100%;padding:12px;margin-top:10px;" id="btnCopyCoachPrompt">AI 코치 프롬프트 1클릭 복사</button>
   </div>
 </div>
 
@@ -761,14 +1240,14 @@ html, body {
 <div class="modal-backdrop" id="modalBackup">
   <div class="modal-box">
     <div class="modal-head">
-      <div class="modal-title">📅 캘린더(.ics) & 백업/복원</div>
+      <div class="modal-title">캘린더(.ics) & 백업/복원</div>
       <button class="btn btn-sm" data-close>닫기</button>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px;">
-      <button class="btn btn-primary" style="padding:12px;" id="btnDownloadIcs">📅 주간 타임블록 구글/애플 캘린더(.ics) 다운로드</button>
-      <button class="btn" style="padding:11px;" id="btnExportJson">💾 전체 데이터 파일 백업 (.json)</button>
+      <button class="btn btn-primary" style="padding:12px;" id="btnDownloadIcs">주간 타임블록 구글/애플 캘린더(.ics) 다운로드</button>
+      <button class="btn" style="padding:11px;" id="btnExportJson">전체 데이터 파일 백업 (.json)</button>
       <label class="btn" style="padding:11px;cursor:pointer;">
-        📂 백업 파일 불러오기 (.json)
+        백업 파일 불러오기 (.json)
         <input type="file" id="jsonImportInput" accept=".json,application/json" style="display:none;" />
       </label>
     </div>
@@ -796,50 +1275,59 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 (() => {
   const STORAGE_KEY = "iog_2027_dashboard_v1";
   const DAYS = ["월", "화", "수", "목", "금", "토", "일"];
+  const WHEEL_AXES = ["건강", "일", "돈", "관계", "성장", "여가"];
+  const CHECK_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`;
+  const CLOSE_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`;
 
   function pad2(n) { return String(n).padStart(2, "0"); }
 
+  function normalizeTheme(t) {
+    if (t === "rose" || t === 2) return "rose";
+    if (t === "white" || t === "light" || t === 1) return "white";
+    return "neon";
+  }
+
   function getActiveYearDate() {
     const now = new Date();
-    // Always map to a 2027 date key for the 365-day 2027 heatmap
     if (now.getFullYear() === 2027) {
       return `2027-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
     }
-    return "2027-01-14"; // Clean showcase anchor date before 2027 starts
+    return "2027-01-14";
   }
 
   function createDefaultState() {
     const heat = {};
-    // Pre-populate realistic 14-day streak in Jan 2027 so first impression looks alive
     const seedLevels = [2, 3, 4, 3, 2, 4, 4, 3, 4, 3, 2, 4, 4, 3];
     for (let d = 1; d <= 14; d++) {
       heat[`2027-01-${pad2(d)}`] = seedLevels[d - 1];
     }
     return {
-      theme: "dark",
+      theme: "neon",
       selectedDay: 0,
+      water: 5,
+      balance: [7, 8, 5, 6, 8, 4],
       top3: [
-        { id: "t1", text: "오전 딥워크 2시간 — 핵심 프로젝트 1단계 완료", done: true },
-        { id: "t2", text: "2027 Q1 로드맵 핵심 지표 3가지 점검", done: true },
-        { id: "t3", text: "저녁 러닝 30분 + 10분 회고 기록", done: false },
+        { id: "t1", text: "오전 딥워크 2시간 집중 완료", done: true },
+        { id: "t2", text: "2027 Q1 핵심 지표 3개 점검", done: true },
+        { id: "t3", text: "저녁 러닝 30분 + 10분 회고", done: false },
       ],
       routines: [
         { id: "r1", text: "기상 직후 물 500ml & 스트레칭", done: true },
-        { id: "r2", text: "AI 뉴스·트렌드 15분 인사이트 스크랩", done: true },
-        { id: "r3", text: "독서 20페이지", done: false },
+        { id: "r2", text: "AI 트렌드 15분 인사이트 정리", done: true },
+        { id: "r3", text: "매일 독서 20페이지", done: false },
         { id: "r4", text: "취침 전 스마트폰 멀리두기", done: false },
       ],
       goals: [
-        { id: "g1", title: "1인 사이드 프로젝트 월 매출 300만 달성", progress: 42 },
-        { id: "g2", title: "주 4회 근력·러닝 루틴 (체지방 -5%)", progress: 65 },
+        { id: "g1", title: "1인 사이드 프로젝트 월 매출 300만", progress: 45 },
+        { id: "g2", title: "주 4회 근력·러닝 (체지방 -5%)", progress: 65 },
         { id: "g3", title: "AI 자동화 워크플로우 12개 구축", progress: 50 },
-        { id: "g4", title: "연간 독서 24권 & 요약 아카이브", progress: 25 },
+        { id: "g4", title: "연간 독서 24권 & 요약 아카이브", progress: 30 },
       ],
       timeblocks: {
         0: [
           { id: "b1", time: "07:30", title: "모닝 루틴 & 오늘 Top 3 확정", done: true },
           { id: "b2", time: "09:30", title: "딥워크 세션 #1 (핵심 기획·개발)", done: true },
-          { id: "b3", time: "14:00", title: "콘텐츠 제작 · 클라이언트 피드백", done: false },
+          { id: "b3", time: "14:00", title: "콘텐츠 제작 · 피드백 반영", done: false },
           { id: "b4", time: "20:00", title: "운동 40분 & AI 코치 주간 점검", done: false },
         ],
         1: [
@@ -857,7 +1345,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
   }
 
   let state = loadState();
-  let wpTheme = "dark";
+  let wpTheme = normalizeTheme(state.theme);
   let selectedMonth = 1;
   let pendingSyncState = null;
 
@@ -866,7 +1354,14 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
-        if (parsed && Array.isArray(parsed.top3)) return parsed;
+        if (parsed && Array.isArray(parsed.top3)) {
+          parsed.theme = normalizeTheme(parsed.theme);
+          if (typeof parsed.water !== "number") parsed.water = 5;
+          if (!Array.isArray(parsed.balance) || parsed.balance.length !== 6) {
+            parsed.balance = [7, 8, 5, 6, 8, 4];
+          }
+          return parsed;
+        }
       }
     } catch {}
     return createDefaultState();
@@ -881,15 +1376,53 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     el.textContent = msg;
     el.classList.add("show");
     clearTimeout(showToast._t);
-    showToast._t = setTimeout(() => el.classList.remove("show"), 2400);
+    showToast._t = setTimeout(() => el.classList.remove("show"), 2300);
+  }
+
+  function animateNumber(el, fromVal, toVal, suffix = "", duration = 260) {
+    if (!el) return;
+    if (fromVal === toVal) {
+      el.textContent = `${toVal}${suffix}`;
+      return;
+    }
+    const start = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      const cur = Math.round(fromVal + (toVal - fromVal) * eased);
+      el.textContent = `${cur}${suffix}`;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  function moveSlidingIndicator(containerEl, activeEl, indicatorEl, pad = 4) {
+    if (!containerEl || !activeEl || !indicatorEl) return;
+    const x = activeEl.offsetLeft - pad;
+    const w = activeEl.offsetWidth;
+    if (w <= 0) return;
+    indicatorEl.style.width = `${w}px`;
+    indicatorEl.style.transform = `translateX(${x}px)`;
   }
 
   function applyTheme() {
-    document.documentElement.setAttribute("data-theme", state.theme || "dark");
-    const btn = document.getElementById("btnToggleTheme");
-    btn.textContent = state.theme === "light" ? "🌙" : "☀️";
+    const th = normalizeTheme(state.theme);
+    state.theme = th;
+    document.documentElement.setAttribute("data-theme", th);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", state.theme === "light" ? "#f3f6fb" : "#090d16");
+    const colors = { neon: "#070B0E", rose: "#2A0A1B", white: "#F5F6F8" };
+    if (meta) meta.setAttribute("content", colors[th]);
+
+    const switcher = document.getElementById("themeSwitcher");
+    const indicator = document.getElementById("themePillIndicator");
+    let activeBtn = null;
+    switcher.querySelectorAll("[data-set-theme]").forEach((btn) => {
+      const isAct = btn.dataset.setTheme === th;
+      btn.classList.toggle("active", isAct);
+      btn.setAttribute("aria-selected", String(isAct));
+      if (isAct) activeBtn = btn;
+    });
+    requestAnimationFrame(() => moveSlidingIndicator(switcher, activeBtn, indicator, 4));
   }
 
   function updateYearProgress() {
@@ -904,9 +1437,9 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const diffDays = Math.ceil((start2027 - now) / 86400000);
       lbl.textContent = "2027년 0.0% · 사전 준비 모드";
       dLeft.textContent = `개막 D-${diffDays}`;
-      fill.style.width = "4%";
+      fill.style.width = "6%";
     } else if (now >= end2027) {
-      lbl.textContent = "2027년 100.0% 완주!";
+      lbl.textContent = "2027년 100.0% 완주";
       dLeft.textContent = "D-0";
       fill.style.width = "100%";
     } else {
@@ -914,7 +1447,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const rem = Math.ceil((end2027 - now) / 86400000);
       lbl.textContent = `2027년 ${pct.toFixed(1)}% 지남`;
       dLeft.textContent = `D-${rem}`;
-      fill.style.width = `${Math.max(2, Math.min(100, pct))}%`;
+      fill.style.width = `${Math.max(3, Math.min(100, pct))}%`;
     }
   }
 
@@ -943,7 +1476,6 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         cur = 0;
       }
     }
-    // Current streak ending at active anchor date
     const anchor = getActiveYearDate();
     const idx = dates.indexOf(anchor);
     let currentStreak = 0;
@@ -963,7 +1495,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const row = document.createElement("div");
       row.className = `task-item ${item.done ? "done" : ""}`;
       row.innerHTML = `
-        <button class="check-btn" aria-label="완료 체크">${item.done ? "✓" : ""}</button>
+        <button class="check-btn" aria-label="핵심 할 일 ${idx + 1} 완료 체크">${item.done ? CHECK_SVG : ""}</button>
         <input class="task-input" value="${item.text.replace(/"/g, "&quot;")}" placeholder="핵심 할 일 ${idx + 1}" />
       `;
       row.querySelector(".check-btn").onclick = () => {
@@ -971,7 +1503,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         syncTodayHeat();
         saveState();
         renderAll();
-        if (item.done) showToast("완료! 365일 잔디에 바로 반영됐어요 🌱");
+        if (item.done) showToast("완료! 365일 잔디에 바로 반영됐습니다");
       };
       row.querySelector(".task-input").oninput = (e) => {
         item.text = e.target.value;
@@ -979,6 +1511,142 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       };
       list.appendChild(row);
     });
+  }
+
+  /* ---- NEW Widget 1: Water Quick Tracker ---- */
+  function renderWater(clickedIdx = -1) {
+    const grid = document.getElementById("waterGrid");
+    const count = Math.max(0, Math.min(8, Number(state.water || 0)));
+    document.getElementById("waterBadge").textContent = `${count} / 8잔`;
+    const mlEl = document.getElementById("waterMlText");
+    const prevMl = parseInt(mlEl.dataset.val || "0", 10);
+    const nextMl = count * 250;
+    mlEl.dataset.val = String(nextMl);
+    animateNumber(mlEl, prevMl, nextMl, " ml", 240);
+
+    if (grid.children.length !== 8) {
+      grid.innerHTML = "";
+      for (let i = 0; i < 8; i++) {
+        const btn = document.createElement("button");
+        btn.className = "water-cup-btn";
+        btn.setAttribute("aria-label", `물 ${i + 1}잔 기록`);
+        btn.innerHTML = `
+          <svg class="cup-svg" viewBox="0 0 32 38" fill="none">
+            <defs>
+              <clipPath id="cupClip${i}">
+                <path d="M5 6h22l-2.4 25a3 3 0 0 1-3 2.7H10.4a3 3 0 0 1-3-2.7L5 6z"/>
+              </clipPath>
+              <linearGradient id="cupGrad${i}" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--water-fill)"/>
+                <stop offset="100%" stop-color="var(--water-fill-2)"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="url(#cupClip${i})">
+              <rect class="cup-liquid-rect" x="3" y="36" width="26" height="0" fill="url(#cupGrad${i})" opacity="0.88"/>
+            </g>
+            <path d="M5 6h22l-2.4 25a3 3 0 0 1-3 2.7H10.4a3 3 0 0 1-3-2.7L5 6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <line x1="3.5" y1="6" x2="28.5" y2="6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span class="cup-num">${i + 1}</span>
+        `;
+        btn.onclick = () => {
+          const target = i + 1;
+          state.water = state.water === target ? target - 1 : target;
+          saveState();
+          renderWater(i);
+          if (state.water === 8) showToast("오늘 목표 수분 2,000ml 달성!");
+        };
+        grid.appendChild(btn);
+      }
+    }
+
+    Array.from(grid.children).forEach((btn, i) => {
+      const filled = i < count;
+      btn.classList.toggle("filled", filled);
+      const rect = btn.querySelector(".cup-liquid-rect");
+      if (rect) {
+        rect.setAttribute("y", filled ? "12" : "36");
+        rect.setAttribute("height", filled ? "24" : "0");
+      }
+      if (i === clickedIdx) {
+        btn.classList.remove("slosh");
+        void btn.offsetWidth;
+        btn.classList.add("slosh");
+      }
+    });
+  }
+
+  /* ---- NEW Widget 2: 2027 Life Balance Wheel ---- */
+  function renderBalanceWheel() {
+    const scores = state.balance || [7, 8, 5, 6, 8, 4];
+    const avg = (scores.reduce((a, b) => a + b, 0) / 6).toFixed(1);
+    document.getElementById("wheelAvgBadge").textContent = `평균 ${avg}`;
+
+    let minIdx = 0;
+    for (let i = 1; i < 6; i++) {
+      if (scores[i] < scores[minIdx]) minIdx = i;
+    }
+    document.getElementById("wheelLowestText").textContent = `${WHEEL_AXES[minIdx]} (${scores[minIdx]}/10)`;
+
+    const svg = document.getElementById("balanceWheelSvg");
+    const maxR = 82;
+    let html = "";
+
+    // Concentric guide rings (2, 4, 6, 8, 10)
+    [0.2, 0.4, 0.6, 0.8, 1.0].forEach((f) => {
+      html += `<circle cx="0" cy="0" r="${(maxR * f).toFixed(1)}" fill="none" stroke="var(--wheel-grid)" stroke-width="1"/>`;
+    });
+
+    // 6 radial spokes + polar area wedges
+    const step = (Math.PI * 2) / 6;
+    for (let i = 0; i < 6; i++) {
+      const a0 = -Math.PI / 2 + i * step;
+      const a1 = a0 + step;
+      const mid = (a0 + a1) / 2;
+
+      // Spoke line
+      const sx = (Math.cos(a0) * maxR).toFixed(1);
+      const sy = (Math.sin(a0) * maxR).toFixed(1);
+      html += `<line x1="0" y1="0" x2="${sx}" y2="${sy}" stroke="var(--wheel-grid)" stroke-width="1"/>`;
+
+      // Wedge path (radius proportional to score 1..10)
+      const r = Math.max(12, (scores[i] / 10) * maxR);
+      const x1 = (Math.cos(a0) * r).toFixed(1);
+      const y1 = (Math.sin(a0) * r).toFixed(1);
+      const x2 = (Math.cos(a1) * r).toFixed(1);
+      const y2 = (Math.sin(a1) * r).toFixed(1);
+      const isLow = i === minIdx;
+      const fillOpacity = isLow ? "0.18" : (0.22 + (scores[i] / 10) * 0.42).toFixed(2);
+      const strokeW = isLow ? "2" : "1.4";
+      html += `<path class="wheel-wedge" data-widx="${i}" d="M0,0 L${x1},${y1} A${r.toFixed(1)},${r.toFixed(1)} 0 0,1 ${x2},${y2} Z" fill="var(--wheel-stroke)" fill-opacity="${fillOpacity}" stroke="var(--wheel-stroke)" stroke-width="${strokeW}"/>`;
+
+      // Outer label
+      const lx = (Math.cos(mid) * (maxR + 18)).toFixed(1);
+      const ly = (Math.sin(mid) * (maxR + 18)).toFixed(1);
+      html += `<text class="wheel-label" x="${lx}" y="${ly}">${WHEEL_AXES[i]}</text>`;
+    }
+    html += `<circle cx="0" cy="0" r="4" fill="var(--wheel-stroke)"/>`;
+    svg.innerHTML = html;
+
+    svg.querySelectorAll(".wheel-wedge").forEach((el) => {
+      el.onclick = () => bumpBalanceAxis(Number(el.dataset.widx));
+    });
+
+    const chips = document.getElementById("wheelChips");
+    chips.innerHTML = "";
+    WHEEL_AXES.forEach((name, idx) => {
+      const btn = document.createElement("button");
+      btn.className = `wheel-chip ${idx === minIdx ? "lowest" : ""}`;
+      btn.innerHTML = `<span>${name}</span><span class="wheel-score">${scores[idx]}/10</span>`;
+      btn.onclick = () => bumpBalanceAxis(idx);
+      chips.appendChild(btn);
+    });
+  }
+
+  function bumpBalanceAxis(idx) {
+    state.balance[idx] = (state.balance[idx] % 10) + 1;
+    saveState();
+    renderBalanceWheel();
   }
 
   function renderRoutines() {
@@ -990,9 +1658,9 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const row = document.createElement("div");
       row.className = `task-item ${item.done ? "done" : ""}`;
       row.innerHTML = `
-        <button class="check-btn" aria-label="루틴 체크">${item.done ? "✓" : ""}</button>
+        <button class="check-btn" aria-label="루틴 체크">${item.done ? CHECK_SVG : ""}</button>
         <input class="task-input" value="${item.text.replace(/"/g, "&quot;")}" />
-        <button class="del-mini" title="삭제">✕</button>
+        <button class="del-mini" aria-label="루틴 삭제" title="삭제">${CLOSE_SVG}</button>
       `;
       row.querySelector(".check-btn").onclick = () => {
         item.done = !item.done;
@@ -1025,14 +1693,21 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         <div class="goal-top">
           <input class="goal-name" value="${g.title.replace(/"/g, "&quot;")}" />
           <span class="goal-pct">${g.progress}%</span>
-          <button class="del-mini" title="삭제">✕</button>
+          <button class="del-mini" aria-label="목표 삭제" title="삭제">${CLOSE_SVG}</button>
         </div>
-        <input type="range" min="0" max="100" step="5" value="${g.progress}" class="goal-slider" />
+        <input type="range" min="0" max="100" step="5" value="${g.progress}" class="goal-slider" style="--val:${g.progress}%" aria-label="${g.title.replace(/"/g, "&quot;")} 진행률" />
       `;
+      const pctEl = box.querySelector(".goal-pct");
+      const sliderEl = box.querySelector(".goal-slider");
       box.querySelector(".goal-name").oninput = (e) => { g.title = e.target.value; saveState(); };
-      box.querySelector(".goal-slider").oninput = (e) => {
-        g.progress = Number(e.target.value);
-        box.querySelector(".goal-pct").textContent = `${g.progress}%`;
+      sliderEl.oninput = (e) => {
+        const val = Number(e.target.value);
+        g.progress = val;
+        sliderEl.style.setProperty("--val", `${val}%`);
+        pctEl.textContent = `${val}%`;
+        pctEl.classList.add("bump");
+        clearTimeout(pctEl._t);
+        pctEl._t = setTimeout(() => pctEl.classList.remove("bump"), 180);
         const newAvg = Math.round(state.goals.reduce((a, x) => a + Number(x.progress || 0), 0) / state.goals.length);
         document.getElementById("goalAvgBadge").textContent = `평균 ${newAvg}%`;
         saveState();
@@ -1046,22 +1721,39 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     });
   }
 
+  function updateDayIndicator() {
+    const wrap = document.querySelector(".day-pills-wrap");
+    const activeBtn = document.querySelector(".day-pill.active");
+    const indicator = document.getElementById("dayPillIndicator");
+    requestAnimationFrame(() => moveSlidingIndicator(wrap, activeBtn, indicator, 4));
+  }
+
   function renderTimeblocks() {
     const pills = document.getElementById("dayPills");
-    pills.innerHTML = "";
-    DAYS.forEach((d, idx) => {
-      const b = document.createElement("button");
-      b.className = `day-pill ${state.selectedDay === idx ? "active" : ""}`;
-      b.textContent = d;
-      b.onclick = () => { state.selectedDay = idx; saveState(); renderTimeblocks(); };
-      pills.appendChild(b);
+    if (pills.children.length !== 7) {
+      pills.innerHTML = "";
+      DAYS.forEach((d, idx) => {
+        const b = document.createElement("button");
+        b.className = "day-pill";
+        b.textContent = d;
+        b.onclick = () => {
+          state.selectedDay = idx;
+          saveState();
+          renderTimeblocks();
+        };
+        pills.appendChild(b);
+      });
+    }
+    Array.from(pills.children).forEach((b, idx) => {
+      b.classList.toggle("active", state.selectedDay === idx);
     });
+    updateDayIndicator();
 
     const list = document.getElementById("tbList");
     list.innerHTML = "";
     const items = state.timeblocks[state.selectedDay] || [];
     if (items.length === 0) {
-      list.innerHTML = `<div style="padding:26px 12px;text-align:center;color:var(--text-muted);font-size:13px;">${DAYS[state.selectedDay]}요일 타임블록이 비어 있어요. 아래에서 추가해 보세요!</div>`;
+      list.innerHTML = `<div style="padding:24px 12px;text-align:center;color:var(--text-muted);font-size:12.5px;">${DAYS[state.selectedDay]}요일 타임블록이 비어 있습니다. 아래에서 추가해 보세요.</div>`;
       return;
     }
     items.sort((a, b) => (a.time || "").localeCompare(b.time || ""));
@@ -1069,10 +1761,10 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const row = document.createElement("div");
       row.className = `tb-item ${it.done ? "done" : ""}`;
       row.innerHTML = `
-        <button class="check-btn">${it.done ? "✓" : ""}</button>
+        <button class="check-btn" aria-label="타임블록 완료 체크">${it.done ? CHECK_SVG : ""}</button>
         <span class="tb-time">${it.time}</span>
         <span class="tb-title">${it.title}</span>
-        <button class="del-mini">✕</button>
+        <button class="del-mini" aria-label="타임블록 삭제">${CLOSE_SVG}</button>
       `;
       row.querySelector(".check-btn").onclick = () => {
         it.done = !it.done;
@@ -1088,12 +1780,17 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     });
   }
 
-  function renderHeatmap() {
-    const { activeDays, currentStreak, bestStreak, dates } = calcHeatStats();
+  function updateHeatStatText() {
+    const { activeDays, currentStreak, bestStreak } = calcHeatStats();
     document.getElementById("statActiveDays").textContent = `${activeDays}일`;
     document.getElementById("statStreak").textContent = `${currentStreak}일`;
     document.getElementById("statBestStreak").textContent = `${bestStreak}일`;
-    document.getElementById("streakBadge").textContent = `🔥 ${currentStreak}일 연속`;
+    document.getElementById("streakBadgeText").textContent = `${currentStreak}일 연속`;
+  }
+
+  function renderHeatmap() {
+    const { dates } = calcHeatStats();
+    updateHeatStatText();
 
     const grid = document.getElementById("heatmapGrid");
     grid.innerHTML = "";
@@ -1106,27 +1803,47 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       cell.className = `heat-cell ${k === anchor ? "is-today" : ""}`;
       cell.dataset.lv = String(lv);
       cell.title = `${k} · 단계 ${lv}/4`;
-      cell.onmouseenter = () => { hoverInfo.textContent = `${k} · 달성 단계 ${lv}/4 (클릭해 변경)`; };
+      cell.onmouseenter = () => {
+        const curLv = state.heat[k] || 0;
+        hoverInfo.textContent = `${k} · 달성 단계 ${curLv}/4 (클릭해 변경)`;
+      };
       cell.onclick = () => {
-        state.heat[k] = ((state.heat[k] || 0) + 1) % 5;
+        const nextLv = ((state.heat[k] || 0) + 1) % 5;
+        state.heat[k] = nextLv;
+        cell.dataset.lv = String(nextLv);
+        cell.title = `${k} · 단계 ${nextLv}/4`;
+        hoverInfo.textContent = `${k} · 달성 단계 ${nextLv}/4`;
+        cell.classList.remove("pop");
+        void cell.offsetWidth;
+        cell.classList.add("pop");
         saveState();
-        renderHeatmap();
+        updateHeatStatText();
       };
       grid.appendChild(cell);
     });
+  }
+
+  function updateMobileNavIndicator() {
+    const nav = document.getElementById("mobileNav");
+    const activeBtn = nav.querySelector(".mnav-btn.active");
+    const indicator = document.getElementById("mnavIndicator");
+    requestAnimationFrame(() => moveSlidingIndicator(nav, activeBtn, indicator, 6));
   }
 
   function renderAll() {
     applyTheme();
     updateYearProgress();
     renderTop3();
+    renderWater();
+    renderBalanceWheel();
     renderRoutines();
     renderGoals();
     renderTimeblocks();
     renderHeatmap();
+    updateMobileNavIndicator();
   }
 
-  // ---- QR Sync (Ultra-compact schema for fast 0.2s phone camera scan) ----
+  // ---- QR Sync (Backward-compatible + 3-theme, water, balance) ----
   function buildSyncUrl() {
     const tbCompact = {};
     for (let d = 0; d < 7; d++) {
@@ -1137,8 +1854,11 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     for (const [k, v] of Object.entries(state.heat || {})) {
       if (v > 0 && k.startsWith("2027-")) htCompact[k.slice(5).replace("-", "")] = v;
     }
+    const thMap = { neon: 0, white: 1, rose: 2 };
     const compact = {
-      th: state.theme === "light" ? 1 : 0,
+      th: thMap[state.theme] ?? 0,
+      wt: state.water ?? 5,
+      bl: state.balance || [7, 8, 5, 6, 8, 4],
       t3: state.top3.map((x) => [x.text, x.done ? 1 : 0]),
       rt: state.routines.map((x) => [x.text, x.done ? 1 : 0]),
       gl: state.goals.map((x) => [x.title, x.progress]),
@@ -1169,8 +1889,10 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       htOut[fullKey] = v;
     }
     return {
-      theme: c.th === 1 || c.th === "light" ? "light" : "dark",
+      theme: normalizeTheme(c.th),
       selectedDay: 0,
+      water: typeof c.wt === "number" ? c.wt : 5,
+      balance: Array.isArray(c.bl) && c.bl.length === 6 ? c.bl : [7, 8, 5, 6, 8, 4],
       top3: c.t3.map((x, i) => ({ id: `t${i + 1}`, text: x[0], done: !!x[1] })),
       routines: (c.rt || []).map((x, i) => ({ id: `r${i + 1}`, text: x[0], done: !!x[1] })),
       goals: (c.gl || []).map((x, i) => ({ id: `g${i + 1}`, title: x[0], progress: Number(x[1] || 0) })),
@@ -1207,116 +1929,121 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     openModal("modalQR");
   }
 
-  // ---- Wallpaper 9:16 PNG Generator (Safe Zone Top 28%) ----
+  // ---- Wallpaper 9:16 PNG Generator (3 Themes · Safe Zone Top 28%) ----
   function drawWallpaper() {
     const canvas = document.getElementById("wpCanvas");
     const ctx = canvas.getContext("2d");
     const W = 1170, H = 2532;
-    const isDark = wpTheme === "dark";
 
-    // Background
-    ctx.fillStyle = isDark ? "#070b14" : "#f3f6fb";
+    const pal = {
+      neon: {
+        bg: "#070B0E", g1: "rgba(192,248,56,0.24)", g2: "rgba(16,185,129,0.22)",
+        card: "rgba(16,22,28,0.86)", stroke: "rgba(192,248,56,0.28)",
+        text: "#F4F7F5", sub: "#9BA8A5", accent: "#C0F838", accent2: "#34D399",
+        pillBg: "rgba(192,248,56,0.14)", track: "rgba(255,255,255,0.09)"
+      },
+      rose: {
+        bg: "#2A0A1B", g1: "rgba(255,143,177,0.34)", g2: "rgba(255,209,102,0.24)",
+        card: "rgba(66,18,43,0.72)", stroke: "rgba(255,143,177,0.34)",
+        text: "#FFF5F8", sub: "#E4B8C8", accent: "#FF8FB1", accent2: "#FFD166",
+        pillBg: "rgba(255,143,177,0.18)", track: "rgba(255,255,255,0.12)"
+      },
+      white: {
+        bg: "#F5F6F8", g1: "rgba(16,185,129,0.12)", g2: "rgba(15,23,42,0.06)",
+        card: "rgba(255,255,255,0.95)", stroke: "rgba(15,23,42,0.10)",
+        text: "#111827", sub: "#4B5563", accent: "#059669", accent2: "#111827",
+        pillBg: "rgba(5,150,105,0.10)", track: "rgba(15,23,42,0.08)"
+      }
+    }[wpTheme] || {};
+
+    ctx.fillStyle = pal.bg;
     ctx.fillRect(0, 0, W, H);
 
-    // Soft Liquid Glow
-    const g1 = ctx.createRadialGradient(220, 620, 40, 220, 620, 640);
-    g1.addColorStop(0, isDark ? "rgba(37,99,235,0.34)" : "rgba(37,99,235,0.14)");
+    const g1 = ctx.createRadialGradient(220, 640, 40, 220, 640, 660);
+    g1.addColorStop(0, pal.g1);
     g1.addColorStop(1, "transparent");
     ctx.fillStyle = g1;
     ctx.fillRect(0, 0, W, H);
 
-    const g2 = ctx.createRadialGradient(980, 1920, 40, 980, 1920, 680);
-    g2.addColorStop(0, isDark ? "rgba(16,185,129,0.26)" : "rgba(16,185,129,0.12)");
+    const g2 = ctx.createRadialGradient(960, 1940, 40, 960, 1940, 680);
+    g2.addColorStop(0, pal.g2);
     g2.addColorStop(1, "transparent");
     ctx.fillStyle = g2;
     ctx.fillRect(0, 0, W, H);
 
-    const roundRect = (x, y, w, h, r) => {
-      ctx.beginPath();
-      ctx.roundRect(x, y, w, h, r);
-    };
-
+    const roundRect = (x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
     const { currentStreak, activeDays } = calcHeatStats();
 
-    // Start strictly BELOW top 28% clock safe zone (y >= 760)
     let y = 760;
-
-    // Top Tag Pill
     roundRect(84, y, 420, 62, 31);
-    ctx.fillStyle = isDark ? "rgba(56,189,248,0.16)" : "rgba(37,99,235,0.10)";
+    ctx.fillStyle = pal.pillBg;
     ctx.fill();
-    ctx.strokeStyle = isDark ? "rgba(56,189,248,0.42)" : "rgba(37,99,235,0.25)";
+    ctx.strokeStyle = pal.stroke;
     ctx.lineWidth = 2;
     ctx.stroke();
-    ctx.fillStyle = isDark ? "#7dd3fc" : "#2563eb";
+    ctx.fillStyle = pal.accent;
     ctx.font = "800 28px Pretendard, sans-serif";
-    ctx.fillText(`2027 FOCUS · 🔥 ${currentStreak}일 연속`, 114, y + 41);
+    ctx.fillText(`2027 FOCUS · ${currentStreak}일 연속`, 118, y + 41);
 
     y += 148;
-    ctx.fillStyle = isDark ? "#f8fafc" : "#0f172a";
+    ctx.fillStyle = pal.text;
     ctx.font = "900 66px Pretendard, sans-serif";
     ctx.fillText("올해 내가 끝낼 목표", 84, y);
     y += 56;
 
-    // Goals Glass Card
     const cardH = Math.max(460, state.goals.slice(0, 4).length * 142 + 64);
     roundRect(84, y, W - 168, cardH, 42);
-    ctx.fillStyle = isDark ? "rgba(15,23,42,0.78)" : "rgba(255,255,255,0.88)";
+    ctx.fillStyle = pal.card;
     ctx.fill();
-    ctx.strokeStyle = isDark ? "rgba(255,255,255,0.14)" : "rgba(15,23,42,0.10)";
+    ctx.strokeStyle = pal.stroke;
     ctx.lineWidth = 2.5;
     ctx.stroke();
 
     let gy = y + 74;
     state.goals.slice(0, 4).forEach((g, i) => {
-      ctx.fillStyle = isDark ? "#f8fafc" : "#0f172a";
+      ctx.fillStyle = pal.text;
       ctx.font = "800 34px Pretendard, sans-serif";
-      const label = `${i + 1}. ${g.title.slice(0, 22)}`;
-      ctx.fillText(label, 132, gy);
-      ctx.fillStyle = isDark ? "#38bdf8" : "#2563eb";
+      ctx.fillText(`${i + 1}. ${g.title.slice(0, 22)}`, 132, gy);
+      ctx.fillStyle = pal.accent;
       ctx.textAlign = "right";
       ctx.fillText(`${g.progress}%`, W - 132, gy);
       ctx.textAlign = "left";
 
-      // Progress bar
       roundRect(132, gy + 24, W - 264, 18, 9);
-      ctx.fillStyle = isDark ? "rgba(255,255,255,0.09)" : "rgba(15,23,42,0.08)";
+      ctx.fillStyle = pal.track;
       ctx.fill();
       roundRect(132, gy + 24, Math.max(24, (W - 264) * (g.progress / 100)), 18, 9);
       const grad = ctx.createLinearGradient(132, 0, W - 132, 0);
-      grad.addColorStop(0, "#2563eb");
-      grad.addColorStop(1, "#34d399");
+      grad.addColorStop(0, pal.accent);
+      grad.addColorStop(1, pal.accent2);
       ctx.fillStyle = grad;
       ctx.fill();
       gy += 142;
     });
 
     y += cardH + 46;
-
-    // Today Top 3 Card
     roundRect(84, y, W - 168, 360, 42);
-    ctx.fillStyle = isDark ? "rgba(15,23,42,0.72)" : "rgba(255,255,255,0.84)";
+    ctx.fillStyle = pal.card;
     ctx.fill();
-    ctx.strokeStyle = isDark ? "rgba(255,255,255,0.12)" : "rgba(15,23,42,0.09)";
+    ctx.strokeStyle = pal.stroke;
     ctx.stroke();
 
-    ctx.fillStyle = isDark ? "#94a3b8" : "#475569";
+    ctx.fillStyle = pal.sub;
     ctx.font = "800 28px Pretendard, sans-serif";
     ctx.fillText("TODAY TOP 3", 132, y + 66);
 
     let ty = y + 136;
     state.top3.slice(0, 3).forEach((t) => {
-      ctx.fillStyle = t.done ? "#10b981" : (isDark ? "#475569" : "#94a3b8");
+      ctx.fillStyle = t.done ? pal.accent : pal.sub;
       ctx.font = "900 32px Pretendard, sans-serif";
       ctx.fillText(t.done ? "✓" : "○", 132, ty);
-      ctx.fillStyle = isDark ? "#e2e8f0" : "#1e293b";
+      ctx.fillStyle = pal.text;
       ctx.font = "700 31px Pretendard, sans-serif";
       ctx.fillText(t.text.slice(0, 26), 182, ty);
       ty += 82;
     });
 
-    // Bottom subtle watermark
-    ctx.fillStyle = isDark ? "rgba(148,163,184,0.65)" : "rgba(71,85,105,0.7)";
+    ctx.fillStyle = pal.sub;
     ctx.font = "700 26px Pretendard, sans-serif";
     ctx.textAlign = "center";
     ctx.fillText(`기록 ${activeDays}일째 · tolog.kr/2027 · Made by OneClip`, W / 2, H - 140);
@@ -1329,55 +2056,53 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     const ctx = canvas.getContext("2d");
     const W = 1080, H = 1350;
 
-    ctx.fillStyle = "#080d18";
+    ctx.fillStyle = "#070B0E";
     ctx.fillRect(0, 0, W, H);
 
     const g1 = ctx.createRadialGradient(180, 180, 20, 180, 180, 560);
-    g1.addColorStop(0, "rgba(37,99,235,0.35)");
+    g1.addColorStop(0, "rgba(192,248,56,0.22)");
     g1.addColorStop(1, "transparent");
     ctx.fillStyle = g1;
     ctx.fillRect(0, 0, W, H);
 
     const g2 = ctx.createRadialGradient(920, 1140, 20, 920, 1140, 560);
-    g2.addColorStop(0, "rgba(16,185,129,0.28)");
+    g2.addColorStop(0, "rgba(16,185,129,0.22)");
     g2.addColorStop(1, "transparent");
     ctx.fillStyle = g2;
     ctx.fillRect(0, 0, W, H);
 
     const daysInMonth = new Date(2027, selectedMonth, 0).getDate();
-    let monthActive = 0, monthSum = 0;
+    let monthActive = 0;
     for (let d = 1; d <= daysInMonth; d++) {
       const lv = state.heat[`2027-${pad2(selectedMonth)}-${pad2(d)}`] || 0;
       if (lv > 0) monthActive++;
-      monthSum += lv;
     }
     const rate = Math.round((monthActive / daysInMonth) * 100);
     const { bestStreak } = calcHeatStats();
 
-    ctx.fillStyle = "#7dd3fc";
+    ctx.fillStyle = "#C0F838";
     ctx.font = "800 30px Pretendard, sans-serif";
     ctx.fillText(`2027 MONTHLY REPORT · ${pad2(selectedMonth)}월`, 82, 118);
 
-    ctx.fillStyle = "#f8fafc";
+    ctx.fillStyle = "#F4F7F5";
     ctx.font = "900 72px Pretendard, sans-serif";
     ctx.fillText(`${selectedMonth}월 결산 리포트`, 82, 206);
 
-    // 3 Metric Cards
     const metrics = [
-      ["실천한 날", `${monthActive} / ${daysInMonth}일`, "#34d399"],
-      ["월 달성률", `${rate}%`, "#38bdf8"],
-      ["최장 연속", `${bestStreak}일`, "#fbbf24"],
+      ["실천한 날", `${monthActive} / ${daysInMonth}일`, "#C0F838"],
+      ["월 달성률", `${rate}%`, "#34D399"],
+      ["최장 연속", `${bestStreak}일`, "#FFD166"],
     ];
     metrics.forEach((m, i) => {
       const x = 82 + i * 314;
       ctx.beginPath();
       ctx.roundRect(x, 260, 290, 178, 28);
-      ctx.fillStyle = "rgba(15,23,42,0.82)";
+      ctx.fillStyle = "rgba(16,22,28,0.88)";
       ctx.fill();
-      ctx.strokeStyle = "rgba(255,255,255,0.14)";
+      ctx.strokeStyle = "rgba(192,248,56,0.22)";
       ctx.lineWidth = 2;
       ctx.stroke();
-      ctx.fillStyle = "#94a3b8";
+      ctx.fillStyle = "#9BA8A5";
       ctx.font = "700 26px Pretendard, sans-serif";
       ctx.fillText(m[0], x + 28, 316);
       ctx.fillStyle = m[2];
@@ -1385,18 +2110,17 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       ctx.fillText(m[1], x + 28, 392);
     });
 
-    // Monthly Grass Grid
     ctx.beginPath();
     ctx.roundRect(82, 476, W - 164, 340, 32);
-    ctx.fillStyle = "rgba(15,23,42,0.76)";
+    ctx.fillStyle = "rgba(16,22,28,0.82)";
     ctx.fill();
-    ctx.strokeStyle = "rgba(255,255,255,0.12)";
+    ctx.strokeStyle = "rgba(192,248,56,0.18)";
     ctx.stroke();
-    ctx.fillStyle = "#cbd5e1";
+    ctx.fillStyle = "#CBD5E1";
     ctx.font = "800 28px Pretendard, sans-serif";
     ctx.fillText(`${selectedMonth}월 잔디 기록`, 122, 534);
 
-    const heatCols = ["rgba(255,255,255,0.08)", "#065f46", "#059669", "#10b981", "#34d399"];
+    const heatCols = ["rgba(255,255,255,0.07)", "rgba(192,248,56,0.24)", "rgba(192,248,56,0.48)", "rgba(192,248,56,0.74)", "#C0F838"];
     for (let d = 1; d <= daysInMonth; d++) {
       const idx = d - 1;
       const col = idx % 11;
@@ -1406,46 +2130,44 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       ctx.roundRect(122 + col * 76, 568 + row * 74, 58, 58, 14);
       ctx.fillStyle = heatCols[lv];
       ctx.fill();
-      ctx.fillStyle = lv >= 2 ? "#052e16" : "#64748b";
+      ctx.fillStyle = lv >= 2 ? "#070B0E" : "#657472";
       ctx.font = "800 22px Pretendard, sans-serif";
       ctx.textAlign = "center";
       ctx.fillText(String(d), 122 + col * 76 + 29, 568 + row * 74 + 37);
     }
     ctx.textAlign = "left";
 
-    // Goals snapshot
     ctx.beginPath();
     ctx.roundRect(82, 852, W - 164, 340, 32);
-    ctx.fillStyle = "rgba(15,23,42,0.76)";
+    ctx.fillStyle = "rgba(16,22,28,0.82)";
     ctx.fill();
-    ctx.strokeStyle = "rgba(255,255,255,0.12)";
+    ctx.strokeStyle = "rgba(192,248,56,0.18)";
     ctx.stroke();
-    ctx.fillStyle = "#cbd5e1";
+    ctx.fillStyle = "#CBD5E1";
     ctx.font = "800 28px Pretendard, sans-serif";
     ctx.fillText("2027 핵심 목표 진행률", 122, 910);
 
     let gy = 972;
     state.goals.slice(0, 3).forEach((g) => {
-      ctx.fillStyle = "#f8fafc";
+      ctx.fillStyle = "#F4F7F5";
       ctx.font = "700 28px Pretendard, sans-serif";
       ctx.fillText(g.title.slice(0, 26), 122, gy);
-      ctx.fillStyle = "#38bdf8";
+      ctx.fillStyle = "#C0F838";
       ctx.textAlign = "right";
       ctx.fillText(`${g.progress}%`, W - 122, gy);
       ctx.textAlign = "left";
       ctx.beginPath();
       ctx.roundRect(122, gy + 16, W - 244, 14, 7);
-      ctx.fillStyle = "rgba(255,255,255,0.10)";
+      ctx.fillStyle = "rgba(255,255,255,0.09)";
       ctx.fill();
       ctx.beginPath();
       ctx.roundRect(122, gy + 16, Math.max(18, (W - 244) * (g.progress / 100)), 14, 7);
-      ctx.fillStyle = "#34d399";
+      ctx.fillStyle = "#C0F838";
       ctx.fill();
       gy += 74;
     });
 
-    // Watermark
-    ctx.fillStyle = "#94a3b8";
+    ctx.fillStyle = "#9BA8A5";
     ctx.font = "800 26px Pretendard, sans-serif";
     ctx.textAlign = "center";
     ctx.fillText("tolog.kr/2027 · Made by OneClip · @iog_studio", W / 2, H - 72);
@@ -1458,6 +2180,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     const t3 = state.top3.map((t) => `- [${t.done ? "완료" : "미완료"}] ${t.text}`).join("\n");
     const rts = state.routines.map((r) => `- [${r.done ? "완료" : "미완료"}] ${r.text}`).join("\n");
     const gls = state.goals.map((g) => `- ${g.title}: ${g.progress}%`).join("\n");
+    const bal = WHEEL_AXES.map((a, i) => `${a} ${state.balance[i]}/10`).join(" · ");
     const tbs = DAYS.map((d, i) => {
       const arr = state.timeblocks[i] || [];
       return arr.length ? `${d}: ${arr.map((b) => `${b.time} ${b.title}(${b.done ? "완료" : "예정"})`).join(", ")}` : null;
@@ -1469,6 +2192,8 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 
 <my_2027_data>
 - 누적 실천일: ${activeDays}일 / 현재 연속 스트릭: ${currentStreak}일 / 최장: ${bestStreak}일
+- 오늘 물 섭취: ${state.water}/8잔 (${state.water * 250}ml)
+- 2027 인생 밸런스 휠: ${bal}
 - 오늘 핵심 Top 3:
 ${t3}
 - 데일리 루틴:
@@ -1480,7 +2205,7 @@ ${tbs || "(미등록)"}
 </my_2027_data>
 
 <instructions>
-1. 가장 병목이 되는 미완료 항목 1가지를 지목하고, '왜 미뤄졌는지' 마찰 원인을 2줄로 진단해 주세요.
+1. 가장 병목이 되는 미완료 항목 또는 밸런스 휠 최저 영역 1가지를 지목하고, 마찰 원인을 2줄로 진단해 주세요.
 2. 내일 바로 실행할 수 있게 오늘 Top 3 중 1개를 '10분 착수 버전'으로 쪼개 주세요.
 3. 현재 진행률이 가장 낮은 2027 연간 목표를 끌어올릴 다음 주 핵심 타임블록 2개를 제안해 주세요.
 </instructions>`;
@@ -1494,7 +2219,6 @@ ${tbs || "(미등록)"}
       "PRODID:-//OneClip//2027 AI Dashboard//KO",
       "CALSCALE:GREGORIAN",
     ];
-    // Anchor next Monday in 2027 (2027-01-04 is Monday)
     const baseMonday = new Date(2027, 0, 4);
     let count = 0;
     DAYS.forEach((_, dayIdx) => {
@@ -1522,16 +2246,12 @@ ${tbs || "(미등록)"}
     lines.push("END:VCALENDAR");
     const blob = new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8" });
     triggerDownload(blob, "2027_AI_Dashboard_Schedule.ics");
-    showToast(`캘린더(.ics) ${count}개 일정 저장 완료! 📅`);
+    showToast(`캘린더(.ics) ${count}개 일정 저장 완료`);
   }
 
   function triggerDownload(blobOrUrl, filename) {
     const a = document.createElement("a");
-    if (typeof blobOrUrl === "string") {
-      a.href = blobOrUrl;
-    } else {
-      a.href = URL.createObjectURL(blobOrUrl);
-    }
+    a.href = typeof blobOrUrl === "string" ? blobOrUrl : URL.createObjectURL(blobOrUrl);
     a.download = filename;
     document.body.appendChild(a);
     a.click();
@@ -1542,29 +2262,31 @@ ${tbs || "(미등록)"}
   // ---- Modal Helpers ----
   function openModal(id) { document.getElementById(id).classList.add("open"); }
   function closeAllModals() { document.querySelectorAll(".modal-backdrop.open").forEach((m) => m.classList.remove("open")); }
-
   document.querySelectorAll(".modal-backdrop").forEach((m) => {
     m.addEventListener("click", (e) => { if (e.target === m) closeAllModals(); });
   });
   document.querySelectorAll("[data-close]").forEach((b) => b.addEventListener("click", closeAllModals));
 
   // ---- Event Bindings ----
-  document.getElementById("btnToggleTheme").onclick = () => {
-    state.theme = state.theme === "light" ? "dark" : "light";
-    saveState();
-    applyTheme();
-  };
+  document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+    btn.onclick = () => {
+      state.theme = btn.dataset.setTheme;
+      wpTheme = state.theme;
+      saveState();
+      applyTheme();
+    };
+  });
 
   document.getElementById("btnOpenQR").onclick = openQRModal;
   document.getElementById("btnCopySyncLink").onclick = async () => {
     const url = document.getElementById("qrCanvas").dataset.syncUrl;
     try { await navigator.clipboard.writeText(url); } catch {}
-    showToast("동기화 링크 복사 완료! 폰으로 보내 열어보세요 🔗");
+    showToast("동기화 링크 복사 완료! 폰으로 보내 열어보세요");
   };
   document.getElementById("btnDownloadQR").onclick = () => {
     const c = document.getElementById("qrCanvas");
     triggerDownload(c.toDataURL("image/png"), "2027_sync_qr.png");
-    showToast("QR 이미지 저장 완료!");
+    showToast("QR 이미지 저장 완료");
   };
 
   document.getElementById("btnAddRoutine").onclick = () => {
@@ -1598,13 +2320,15 @@ ${tbs || "(미등록)"}
     titleInp.value = "";
     saveState();
     renderTimeblocks();
-    showToast("타임블록 추가 완료!");
+    showToast("타임블록 추가 완료");
   };
 
   document.getElementById("btnQuickIcs").onclick = downloadICS;
   document.getElementById("btnDownloadIcs").onclick = downloadICS;
 
   document.getElementById("btnOpenWallpaper").onclick = () => {
+    wpTheme = normalizeTheme(state.theme);
+    document.querySelectorAll("[data-wp-theme]").forEach((b) => b.classList.toggle("active", b.dataset.wpTheme === wpTheme));
     drawWallpaper();
     openModal("modalWallpaper");
   };
@@ -1618,7 +2342,7 @@ ${tbs || "(미등록)"}
   document.getElementById("btnDownloadWallpaper").onclick = () => {
     const c = document.getElementById("wpCanvas");
     triggerDownload(c.toDataURL("image/png"), `2027_lockscreen_${wpTheme}.png`);
-    showToast("잠금화면 9:16 PNG 저장 완료! 📱");
+    showToast("잠금화면 9:16 PNG 저장 완료");
   };
 
   document.getElementById("btnOpenMonthly").onclick = () => {
@@ -1643,7 +2367,7 @@ ${tbs || "(미등록)"}
   document.getElementById("btnDownloadMonthly").onclick = () => {
     const c = document.getElementById("monthlyCanvas");
     triggerDownload(c.toDataURL("image/png"), `2027_${pad2(selectedMonth)}월_결산카드.png`);
-    showToast("월간 결산 카드 PNG 저장 완료! 🏆");
+    showToast("월간 결산 카드 PNG 저장 완료");
   };
 
   document.getElementById("btnOpenCoach").onclick = () => {
@@ -1653,14 +2377,14 @@ ${tbs || "(미등록)"}
   document.getElementById("btnCopyCoachPrompt").onclick = async () => {
     const txt = document.getElementById("coachPromptArea").value;
     try { await navigator.clipboard.writeText(txt); } catch {}
-    showToast("AI 코치 프롬프트 복사 완료! 클로드/GPT에 붙여넣으세요 🤖");
+    showToast("AI 코치 프롬프트 복사 완료! 클로드/GPT에 붙여넣으세요");
   };
 
   document.getElementById("btnOpenBackup").onclick = () => openModal("modalBackup");
   document.getElementById("btnExportJson").onclick = () => {
     const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
     triggerDownload(blob, "2027_AI_Dashboard_Backup.json");
-    showToast("JSON 백업 파일 저장 완료!");
+    showToast("JSON 백업 파일 저장 완료");
   };
   document.getElementById("jsonImportInput").onchange = (e) => {
     const file = e.target.files?.[0];
@@ -1670,11 +2394,14 @@ ${tbs || "(미등록)"}
       try {
         const parsed = JSON.parse(String(reader.result));
         if (parsed && Array.isArray(parsed.top3)) {
+          parsed.theme = normalizeTheme(parsed.theme);
+          if (typeof parsed.water !== "number") parsed.water = 0;
+          if (!Array.isArray(parsed.balance) || parsed.balance.length !== 6) parsed.balance = [5, 5, 5, 5, 5, 5];
           state = parsed;
           saveState();
           renderAll();
           closeAllModals();
-          showToast("백업 데이터 복원 완료! ✅");
+          showToast("백업 데이터 복원 완료");
         }
       } catch { showToast("올바른 JSON 백업 파일이 아닙니다."); }
     };
@@ -1685,6 +2412,8 @@ ${tbs || "(미등록)"}
     state = {
       theme: state.theme,
       selectedDay: 0,
+      water: 0,
+      balance: [5, 5, 5, 5, 5, 5],
       top3: [
         { id: "t1", text: "", done: false },
         { id: "t2", text: "", done: false },
@@ -1697,17 +2426,25 @@ ${tbs || "(미등록)"}
     };
     saveState();
     renderAll();
-    showToast("깔끔하게 비웠습니다! 이제 내 2027 계획을 채워보세요 ✨");
+    showToast("깔끔하게 비웠습니다. 이제 내 2027 계획을 채워보세요");
   };
 
-  // Mobile 4-Tab switching
+  // Mobile 4-Tab switching with Liquid Sliding Pill
   document.querySelectorAll(".mnav-btn").forEach((btn) => {
     btn.onclick = () => {
       const tab = btn.dataset.tab;
       document.body.setAttribute("data-active-tab", tab);
       document.querySelectorAll(".mnav-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      updateMobileNavIndicator();
+      if (tab === "week") updateDayIndicator();
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
+  });
+
+  window.addEventListener("resize", () => {
+    applyTheme();
+    updateDayIndicator();
+    updateMobileNavIndicator();
   });
 
   // Check incoming ?sync=... on load
@@ -1730,10 +2467,9 @@ ${tbs || "(미등록)"}
     renderAll();
     closeAllModals();
     try { history.replaceState(null, "", location.pathname); } catch {}
-    showToast("1초 만에 기기 동기화 완료! 🎉");
+    showToast("1초 만에 기기 동기화 완료");
   };
 
-  // Register Service Worker for PWA
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
   }
