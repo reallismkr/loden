@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 05:58 (파타야)",
+  "updated_at": "2026-12-30 06:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1753,20 +1753,13 @@
               "origSizeMB": 90.81
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-30",
-            "date_label": "2026-12-30(수)",
-            "time_pattaya": "16:00",
-            "rank": 4,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "16:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-30(수)]"
+          "publish_status": "published",
+          "schedule_note": "[2026-12-30(수)]",
+          "yt_title": "중국 일본 꺾고 한국이 4개국 국경에 휘어 지은 다리",
+          "yt_video_id": "SfzyTHsRYzY",
+          "yt_reported_at": "2026-12-30 08:05",
+          "published_at": "2026-12-11 18:00",
+          "yt_views": 2799
         },
         {
           "episode_id": "SF04(L)",
@@ -14250,9 +14243,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 07:58:01 KST",
+  "ct_synced_at": "2026-12-30 08:05:35 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 05:58",
+    "updated_at": "2026-12-30 06:05",
     "scanned_at": "2026-12-29T05:13:29.000Z",
     "total_missing": 3,
     "channels": [
