@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-29 11:12 (파타야)",
+  "updated_at": "2026-12-29 11:13 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13737,9 +13737,9 @@
   ],
   "ct_synced_at": "2026-12-29 13:12:04 KST",
   "platform_missing": {
-    "updated_at": "2026-12-29 11:12",
-    "scanned_at": "2026-12-29T04:11:54.000Z",
-    "total_missing": 0,
+    "updated_at": "2026-12-29 11:13",
+    "scanned_at": "2026-12-29T04:13:07.366Z",
+    "total_missing": 2,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -13810,8 +13810,8 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
-                "scanned_date": "12/26"
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
+                "scanned_date": "12/23"
               },
               {
                 "id": "tiktok",
@@ -13855,8 +13855,8 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
-                "scanned_date": "12/26"
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
+                "scanned_date": "12/23"
               },
               {
                 "id": "tiktok",
@@ -13896,24 +13896,24 @@
                 "key": "realism:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-                "scanned_date": "12/26 18:00"
+                "scanned_date": "12/26"
               },
               {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-                "scanned_date": "12/26 18:00"
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -14194,7 +14194,7 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
@@ -14213,7 +14213,7 @@
                 "scanned_date": "12/21"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -14242,8 +14242,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
-                "scanned_date": "12/26"
+                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
+                "scanned_date": "12/20"
               },
               {
                 "id": "facebook",
@@ -14254,8 +14254,8 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
-                "scanned_date": "12/26"
+                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
+                "scanned_date": "12/20"
               },
               {
                 "id": "tiktok",
@@ -14281,12 +14281,12 @@
             "key": "realism:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-            "status": "scheduled",
+            "profile_url": "https://www.instagram.com/realism.kr/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-            "scanned_date": "12/26 18:00",
+            "scanned_date": "12/26",
             "missing_count": 0
           },
           {
@@ -14294,13 +14294,13 @@
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-            "status": "scheduled",
+            "profile_url": "https://www.facebook.com/realism.kr/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-            "scanned_date": "12/26 18:00",
-            "missing_count": 0
+            "scanned_date": "12/26",
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -14316,7 +14316,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 0
+        "missing_count": 1
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -14383,12 +14383,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
                 "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "AC-130 건쉽이 원칙적으로 밤에만 뜨는 진짜 이유. 1991년 걸프전 카프지 전투에서 포위된 해병대를 엄호하기 위해 일출 후에도 하늘에 남았던 스피릿 03. 저속 선회 중 맨눈에 노출돼 휴대용 대공미사일에 피격되며 14명 전원이 전사하는 비극을 겪었습니다. 이 사건 이후 탄생한 적외선 레이저 방어체계와 천사의 날개 플레어의 비밀은 프로필 링크 본편에서 확인하세요.",
-                "scanned_date": "12/29 18:30"
+                "scanned_date": "12/30 6:30"
               },
               {
                 "id": "tiktok",
@@ -14428,12 +14428,12 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/posts/scheduled_posts?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "평범한 화물 수송기 옆구리에 육군 105mm 대포를 통째로 박아놨습니다. 한 발 쏠 때마다 5톤 트럭이 들이받는 반동을 유압 레일과 74톤 체급으로 받아내고, 2,200억짜리 최첨단 기체 안에서 승무원이 15kg 포탄을 6초마다 맨손으로 밀어 넣고, 30mm 기관포와 헬파이어, 후방 램프 미사일까지 꽉 채운 '대포 달린 폭탄 트럭'. 그런데 이 무적의 하늘의 사신이 해만 뜨면 1분도 못 버티고 도망쳐야 하는 치명적 약점이 있습",
-                "scanned_date": "12/27 18:30"
+                "scanned_title": "5톤 트럭이 옆구리를 들이받는 충격에도 끄떡없는 공중 전함. 육군 105mm 곡사포를 하늘에서 쏘기 위해 AC-130J는 거대한 유압·공압 완충 레일로 폭발 충격을 늘려 흡수하고, 바닥 보강 프레임과 74톤 체급으로 반동을 상쇄합니다. 그런데 이 2,200억 최첨단 비행기 대포를 아직도 사람이 손으로 장전한다는 사실. 전체 해부는 프로필 링크 본편에서 확인하세요.",
+                "scanned_date": "12/28"
               },
               {
                 "id": "tiktok",
@@ -14478,7 +14478,7 @@
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "이 게시물에는 텍스트가 없습니다",
-                "scanned_date": "12/26"
+                "scanned_date": "12/27"
               },
               {
                 "id": "tiktok",
@@ -14518,24 +14518,24 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "5톤 트럭이 옆구리를 들이받는 충격에도 끄떡없는 공중 전함. 육군 105mm 곡사포를 하늘에서 쏘기 위해 AC-130J는 거대한 유압·공압 완충 레일로 폭발 충격을 늘려 흡수하고, 바닥 보강 프레임과 74톤 체급으로 반동을 상쇄합니다. 그런데 이 2,200억 최첨단 비행기 대포를 아직도 사람이 손으로 장전한다는 사실. 전체 해부는 프로필 링크 본편에서 확인하세요.",
-                "scanned_date": "12/27 18:30"
+                "scanned_title": "평범한 화물 수송기 옆구리에 육군 105mm 대포를 통째로 박아놨습니다. 한 발 쏠 때마다 5톤 트럭이 들이받는 반동을 유압 레일과 74톤 체급으로 받아내고, 2,200억짜리 최첨단 기체 안에서 승무원이 15kg 포탄을 6초마다 맨손으로 밀어 넣고, 30mm 기관포와 헬파이어, 후방 램프 미사일까지 꽉 채운 '대포 달린 폭탄 트럭'. 그런데 이 무적의 하늘의 사신이 해만 뜨면 1분도 못 버티고 도망쳐야 하는 치명적 약점이 있습니다. 1991년 스피릿 03의 비극부터 밤하늘을 수놓는 '천사의 날개' 생존 방패까지, AC-130J 고스트라이더 건쉽 내부 완전 해부 2K 풀영상을 공개합니다.",
+                "scanned_date": "12/27"
               },
               {
                 "id": "facebook",
                 "key": "beastmode:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/posts/scheduled_posts?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/beastmode18sk/videos",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "평범한 화물 수송기 옆구리에 육군 105mm 대포를 통째로 박아놨습니다. 한 발 쏠 때마다 5톤 트럭이 들이받는 반동을 유압 레일과 74톤 체급으로 받아내고, 2,200억짜리 최첨단 기체 안에서 승무원이 15kg 포탄을 6초마다 맨손으로 밀어 넣고, 30mm 기관포와 헬파이어, 후방 램프 미사일까지 꽉 채운 '대포 달린 폭탄 트럭'. 그런데 이 무적의 하늘의 사신이 해만 뜨면 1분도 못 버티고 도망쳐야 하는 치명적 약점이 있습",
-                "scanned_date": "12/27 18:30"
+                "scanned_title": "평범한 화물 수송기 옆구리에 육군 105mm 대포를 통째로 박아놨습니다. 한 발 쏠 때마다 5톤 트럭이 들이받는 반동을 유압 레일과 74톤 체급으로 받아내고, 2,200억짜리 최첨단 기체 안에서 승무원이 15kg 포탄을 6초마다 맨손으로 밀어 넣고, 30mm 기관포와 헬파이어, 후방 램프 미사일까지 꽉 채운 '대포 달린 폭탄 트럭'. 그런데 이 무적의 하늘의 사신이 해만 뜨면 1분도 못 버티고 도망쳐야 하는 치명적 약점이 있습니다. 1991년 스피릿 03의 비극부터 밤하늘을 수놓는 '천사의 날개' 생존 방패까지, AC-130J 고스트라이더 건쉽 내부 완전 해부 2K 풀영상을 공개합니다.",
+                "scanned_date": "12/27"
               },
               {
                 "id": "tiktok",
@@ -14580,7 +14580,7 @@
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "이 게시물에는 텍스트가 없습니다",
-                "scanned_date": "12/25"
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -14783,8 +14783,8 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "평범한 화물 수송기 옆구리에 육군 105mm 대포를 통째로 박아놨습니다. 한 발 쏠 때마다 5톤 트럭이 들이받는 반동을 유압 레일과 74톤 체급으로 받아내고, 2,200억짜리 최첨단 기체 안에서 승",
-                "scanned_date": "12/27"
+                "scanned_title": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기. 시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고, 엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고, 소련 하늘을 훔쳐보려고 만든 기체를 정작 CIA가 소련에서 몰래 사 온 티타늄으로 만들고, 무기는 단 하나도 없는데 미사일 4,000발을 맞고도 격추 기록은 0대. 50년째 깨지지 않는 인류 최후의 속도 괴물, SR-71 블랙버드 내부 완전 해부 2K 풀영상을 공개합니다.",
+                "scanned_date": "12/22"
               },
               {
                 "id": "tiktok",
@@ -14812,12 +14812,12 @@
             "key": "beastmode:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
             "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "AC-130 건쉽이 원칙적으로 밤에만 뜨는 진짜 이유. 1991년 걸프전 카프지 전투에서 포위된 해병대를 엄호하기 위해 일출 후에도 하늘에 남았던 스피릿 03. 저속 선회 중 맨눈에 노출돼 휴대용 대공미사일에 피격되며 14명 전원이 전사하는 비극을 겪었습니다. 이 사건 이후 탄생한 적외선 레이저 방어체계와 천사의 날개 플레어의 비밀은 프로필 링크 본편에서 확인하세요.",
-            "scanned_date": "12/29 18:30",
+            "scanned_date": "12/30 6:30",
             "missing_count": 0
           },
           {
@@ -14886,24 +14886,24 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "지진도 태풍도 없었는데 새 아파트 기둥이 안쪽에서부터 쩍쩍 갈라지며 껍질처럼 뜯겨 나갑니다. 3D X-Ray로 해부한 원인은 씻지 않은 바닷모래 속 염화이온이 철근 보호막을 녹여 부피를 최대 6배까지 부풀리는 염해 팽창(콘크리트 암)입니다. 모래 한 줌의 소금기가 건물 수명을 50년에서 5년으로 줄여버리는 재료역학 원리와 한국 KS 0.04% 이하 담수 세척 기준의 차이를 정리했습니다. 겉만 번지르르한 저가 시공, 여러분이라면",
-                "scanned_date": "12/28 16:00"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/28"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "지진도 태풍도 없었는데 새 아파트 기둥이 안쪽에서부터 쩍쩍 갈라지며 껍질처럼 뜯겨 나갑니다. 3D X-Ray로 해부한 원인은 씻지 않은 바닷모래 속 염화이온이 철근 보호막을 녹여 부피를 최대 6배까지 부풀리는 염해 팽창(콘크리트 암)입니다. 모래 한 줌의 소금기가 건물 수명을 50년에서 5년으로 줄여버리는 재료역학 원리와 한국 KS 0.04% 이하 담수 세척 기준의 차이를 정리했습니다. 겉만 번지르르한 저가 시공, 여러분이라면",
-                "scanned_date": "12/28 16:00"
+                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -14918,7 +14918,7 @@
                 "scanned_date": "12/28"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -15114,12 +15114,12 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
                 "status": "scheduled",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "전 세계 건설 강국들이 포기한 극한의 현장 7곳··· 한국 공학자들이 물리 법칙을 아군으로 끌어들이며 세계 1위로 뒤집어버린 7가지 초극한 건축 공법을 3D 단면으로 해부했습니다. 1. 인천국제공항 갯벌 PBD 압밀 2. 1915 차나칼레대교 트윈 박스 거더 3. 페트로나스 트윈타워 35일 역전 & 750톤 공중 인양 4. 유라시아 해저터널 11기압 & 면진 조인트 5. 부르즈 할리파 얼음 콘크리트 & 600m+ 압송 6. 카",
-                "scanned_date": "12/29 16:00"
+                "scanned_title": "전 세계 건설 강국들이 포기한 극한의 현장 7곳··· 한국 공학자들이 물리 법칙을 아군으로 끌어들이며 세계 1위로 뒤집어버린 7가지 초극한 건축 공법을 3D 단면으로 해부했습니다. 1. 인천국제공항 갯벌 PBD 압밀 2. 1915 차나칼레대교 트윈 박스 거더 3. 페트로나스 트윈타워 35일 역전 & 750톤 공중 인양 4. 유라시아 해저터널 11기압 & 면진 조인트 5. 부르즈 할리파 얼음 콘크리트 & 600m+ 압송 6. 카타르 국립박물관 항공기용 CATIA 3D BIM 7. 싱가포르 주롱 해저기지 수벽 공법 7가지 중 가장 소름 돋는 공법은 몇 번인가요?",
+                "scanned_date": "12/29 4:00"
               },
               {
                 "id": "facebook",
@@ -15171,12 +15171,12 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 하중이 남은 얇은 콘크리트 테두리로 한꺼번에 쏠립니다. 작은 지진이나 미세한 침하로 옆에서 미는 힘이 더해지는 순간, 얇아진 벽면이 종이 빨대처럼 안쪽으로 꺾이는 좌굴 파괴가 일어나며 기둥 전체가 순식간에 주저앉습니다. 7가지 구조",
-                "scanned_date": "12/26 16:00"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/26"
               },
               {
                 "id": "facebook",
@@ -15214,12 +15214,12 @@
             "key": "kimdaehan:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-            "status": "scheduled",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "지진도 태풍도 없었는데 새 아파트 기둥이 안쪽에서부터 쩍쩍 갈라지며 껍질처럼 뜯겨 나갑니다. 3D X-Ray로 해부한 원인은 씻지 않은 바닷모래 속 염화이온이 철근 보호막을 녹여 부피를 최대 6배까지 부풀리는 염해 팽창(콘크리트 암)입니다. 모래 한 줌의 소금기가 건물 수명을 50년에서 5년으로 줄여버리는 재료역학 원리와 한국 KS 0.04% 이하 담수 세척 기준의 차이를 정리했습니다. 겉만 번지르르한 저가 시공, 여러분이라면",
-            "scanned_date": "12/28 16:00",
+            "scanned_title": "이 게시물에는 텍스트가 없습니다",
+            "scanned_date": "12/28",
             "missing_count": 0
           },
           {
@@ -15227,13 +15227,13 @@
             "key": "kimdaehan:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-            "status": "scheduled",
+            "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "지진도 태풍도 없었는데 새 아파트 기둥이 안쪽에서부터 쩍쩍 갈라지며 껍질처럼 뜯겨 나갑니다. 3D X-Ray로 해부한 원인은 씻지 않은 바닷모래 속 염화이온이 철근 보호막을 녹여 부피를 최대 6배까지 부풀리는 염해 팽창(콘크리트 암)입니다. 모래 한 줌의 소금기가 건물 수명을 50년에서 5년으로 줄여버리는 재료역학 원리와 한국 KS 0.04% 이하 담수 세척 기준의 차이를 정리했습니다. 겉만 번지르르한 저가 시공, 여러분이라면",
-            "scanned_date": "12/28 16:00",
-            "missing_count": 0
+            "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
+            "scanned_date": "12/26",
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -15249,7 +15249,7 @@
             "missing_count": 0
           }
         ],
-        "missing_count": 0
+        "missing_count": 1
       }
     ]
   }
