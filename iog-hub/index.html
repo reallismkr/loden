@@ -2830,8 +2830,10 @@
             for (let sIdx = 0; sIdx < perDay; sIdx++) {
               if (slotsArr[sIdx]) continue;
               const lbl = slotLabels[sIdx] || '';
-              const slotWantsCarousel = /캐러셀/.test(lbl);
-              const slotWantsReels = /릴스/.test(lbl);
+              const hasCarWord = /캐러셀/.test(lbl);
+              const hasReelsWord = /릴스/.test(lbl);
+              const slotWantsCarousel = hasCarWord && !hasReelsWord;
+              const slotWantsReels = hasReelsWord && !hasCarWord;
               let pickedIdx = -1;
               for (let ri = 0; ri < readyQueue.length; ri++) {
                 if (usedReadyIdx.has(ri)) continue;
@@ -5191,8 +5193,12 @@
               } else if (s.type === 'capcut') {
                 const dName = s.draft.draft_name;
                 const isExp = !!s.draft.exported;
+                const expFile = String(s.draft.exported_file || '');
                 const shortD = dName.replace(/_?(720p|1080p|4k)$/i, '').replace(/[_]+/g, ' ').trim();
-                html += '<div class="scard capcut" style="padding:4px 6px;' + (isExp ? 'border-color:#0d9488;background:#f0fdfa;' : '') + '" title="' + (isExp ? '내보내기 완료(미업로드): ' : '캡컷: ') + esc(dName) + '" onclick="openCapcutApp(\'' + esc(dName).replace(/'/g, "\\'") + '\', null)">'
+                const multiCardClick = (isExp && expFile)
+                  ? ('launchExportedDraft(this, \'' + escJs(r.ch.id) + '\', \'' + escJs(expFile) + '\', \'' + escJs(shortD) + '\', ' + (s.isLong ? 'true' : 'false') + ')')
+                  : ('openCapcutApp(\'' + escJs(dName) + '\', null)');
+                html += '<div class="scard capcut" style="padding:4px 6px;' + (isExp ? 'border-color:#0d9488;background:#f0fdfa;' : '') + '" title="' + (isExp ? ('내보내기 완료(바로 업로드): ' + esc(expFile || dName)) : ('캡컷: ' + esc(dName))) + '" onclick="' + multiCardClick + '">'
                   + '<div class="scard-title" style="-webkit-line-clamp:1;">' + slotNum + (isExp ? ' 📦 ' : ' 🎬 ') + esc(shortD) + '</div>'
                   + '</div>';
               }
