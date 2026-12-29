@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-29 11:58 (파타야)",
+  "updated_at": "2026-12-29 12:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7152,14 +7152,12 @@
         },
         {
           "video_id": "ktqeEZUcyrY",
-          "title": "[EP13] Why This $8B Alaska Pipeline Secretly Freezes the Ground",
+          "title": "Why This $8B Alaska Pipeline Secretly Freezes the Ground",
           "status": "published",
           "published_at": "2026-12-20 12:31",
           "is_short": true,
           "track": "shorts",
-          "views": 4409,
-          "ep_label": "EP13",
-          "draft_name": "EP13_Trans_Alaska_Pipeline_720p"
+          "views": 4409
         },
         {
           "video_id": "RbT75XB9_ZI",
@@ -7458,7 +7456,7 @@
               "directUrl": "./media/05_loden_EP182_G_전동관절인체공학의자_261228_6f274b89.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP183_G_풀메탈MIP태양광시계_261228",
@@ -9706,7 +9704,15 @@
           "publish_status": "ready"
         }
       ],
-      "capcut_queue": []
+      "capcut_queue": [
+        {
+          "draft_name": "EP13_수아_원핸드병뚜껑오프너",
+          "ep_num": 13,
+          "track": "shorts",
+          "exported": false,
+          "exported_file": ""
+        }
+      ]
     },
     {
       "id": "06_beastmode",
@@ -13888,7 +13894,7 @@
   ],
   "ct_synced_at": "2026-12-29 13:58:18 KST",
   "platform_missing": {
-    "updated_at": "2026-12-29 11:58",
+    "updated_at": "2026-12-29 12:05",
     "scanned_at": "2026-12-29T04:13:07.366Z",
     "total_missing": 2,
     "channels": [
