@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 06:05 (파타야)",
+  "updated_at": "2026-12-30 06:13 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -96,7 +96,7 @@
           "publish_status": "published",
           "published_at": "2026-12-28 16:08",
           "yt_video_id": "5PplBZlPKm8",
-          "yt_views": 15040,
+          "yt_views": 15061,
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”"
         },
         {
@@ -210,7 +210,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 53194
+          "yt_views": 53207
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -333,7 +333,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 281590,
+          "yt_views": 281657,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -439,7 +439,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 138427,
+          "yt_views": 138441,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -603,7 +603,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 477079,
+          "yt_views": 477120,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -1179,7 +1179,7 @@
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
           "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 68007
+          "yt_views": 68032
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
@@ -1357,7 +1357,7 @@
           "publish_status": "published",
           "published_at": "2026-12-18 21:30",
           "yt_video_id": "dVtN-63z7jE",
-          "yt_views": 39506,
+          "yt_views": 39511,
           "yt_title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초"
         }
       ],
@@ -1369,7 +1369,7 @@
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 15040,
+          "views": 15061,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1380,7 +1380,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 53194
+          "views": 53207
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1389,7 +1389,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 281590
+          "views": 281657
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1398,7 +1398,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 138427,
+          "views": 138441,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1451,7 +1451,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 68007
+          "views": 68032
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1460,7 +1460,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 477079
+          "views": 477120
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1478,7 +1478,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 39506
+          "views": 39511
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -3504,6 +3504,15 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "SzJ8tVmRY_Q",
+          "title": "중국·일본 손든 50도 바다 vs 한국 36km 다리 공법",
+          "status": "scheduled",
+          "published_at": "2026-12-30 18:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 0
+        },
+        {
           "video_id": "DA_lec_mGsY",
           "title": "11m 가라앉은 일본 vs 침하 제로 한국··· 세계 토목 역사를 갈아치운 대한민국 7대 초극한 공법 3D 해부",
           "status": "published",
@@ -3826,7 +3835,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 2902
+          "yt_views": 3262
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -5398,7 +5407,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2902
+          "views": 3262
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -6430,7 +6439,7 @@
           "yt_title": "Why This $8B Alaska Pipeline Secretly Freezes the Ground",
           "published_at": "2026-12-20 12:31",
           "yt_video_id": "ktqeEZUcyrY",
-          "yt_views": 4409
+          "yt_views": 4411
         },
         {
           "episode_id": "EP12_SF_Leaning_Tower",
@@ -7166,7 +7175,7 @@
           "published_at": "2026-12-20 12:31",
           "is_short": true,
           "track": "shorts",
-          "views": 4409
+          "views": 4411
         },
         {
           "video_id": "RbT75XB9_ZI",
@@ -10118,7 +10127,7 @@
           "yt_video_id": "KJUciMmOl7s",
           "yt_reported_at": "2026-12-27 13:30",
           "published_at": "2026-12-29 20:30",
-          "yt_views": 3511
+          "yt_views": 3792
         },
         {
           "episode_id": "SF12(L)_AC130_해뜨면도망치는이유_261226",
@@ -10440,7 +10449,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 26115,
+          "yt_views": 26127,
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -11107,7 +11116,7 @@
           "yt_title": "출격 전 활주로에 기름을 줄줄 흘리는 미군 전투기의 소름 돋는 비밀",
           "published_at": "2026-12-20 20:30",
           "yt_video_id": "30GYWQMLPOw",
-          "yt_views": 3421
+          "yt_views": 3425
         },
         {
           "episode_id": "LF02_SR71_블랙버드_261216",
@@ -11385,7 +11394,7 @@
           "published_at": "2026-12-29 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3511
+          "views": 3792
         },
         {
           "video_id": "wJc1EjLdJy0",
@@ -11421,7 +11430,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 26115
+          "views": 26127
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -11484,7 +11493,7 @@
           "published_at": "2026-12-20 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 3421
+          "views": 3425
         },
         {
           "video_id": "AvyoSnXWzSc",
@@ -13489,7 +13498,7 @@
           "yt_video_id": "g7IS9rqpudM",
           "yt_reported_at": "2026-12-26 03:30",
           "published_at": "2026-12-26 07:30",
-          "yt_views": 1130
+          "yt_views": 1132
         },
         {
           "episode_id": "EP03_몸속3D_새벽3시화장실",
@@ -13968,7 +13977,7 @@
           "published_at": "2026-12-26 07:30",
           "is_short": true,
           "track": "shorts",
-          "views": 1130
+          "views": 1132
         },
         {
           "video_id": "KWE_54DFenc",
@@ -14243,9 +14252,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 08:05:35 KST",
+  "ct_synced_at": "2026-12-30 08:13:27 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 06:05",
+    "updated_at": "2026-12-30 06:13",
     "scanned_at": "2026-12-29T05:13:29.000Z",
     "total_missing": 3,
     "channels": [
@@ -15714,7 +15723,9 @@
             "missing_count": 0
           }
         ],
-        "scheduled_sf": [],
+        "scheduled_sf": [
+          "12/30"
+        ],
         "scheduled_lf": [],
         "platforms": [
           {
