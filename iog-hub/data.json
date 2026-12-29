@@ -13729,8 +13729,8 @@
   "ct_synced_at": "2026-12-29 12:56:39 KST",
   "platform_missing": {
     "updated_at": "2026-12-29 10:56",
-    "scanned_at": "2026-12-29T03:56:53.000Z",
-    "total_missing": 2,
+    "scanned_at": "2026-12-29T03:56:57.000Z",
+    "total_missing": 1,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14902,14 +14902,14 @@
                 "name": "틱톡",
                 "launch": "tiktok",
                 "profile_url": "https://www.tiktok.com/@archgenius.kr",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "아이디어",
-                "scanned_date": "12/29"
+                "scanned_title": "지진도 없는데 새 아파트 기둥이 안에서 터진 바닷모래 콘크리트 암의 충격 공학 원리 #건축천재김대한 #바닷모래 #콘크리트암 #중국두부공정 #한국공학",
+                "scanned_date": "12/28"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15232,15 +15232,15 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@archgenius.kr",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "아이디어",
-            "scanned_date": "12/29",
-            "missing_count": 1
+            "scanned_title": "지진도 없는데 새 아파트 기둥이 안에서 터진 바닷모래 콘크리트 암의 충격 공학 원리 #건축천재김대한 #바닷모래 #콘크리트암 #중국두부공정 #한국공학",
+            "scanned_date": "12/28",
+            "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 0
       }
     ]
   }
