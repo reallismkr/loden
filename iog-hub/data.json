@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-29 12:08 (파타야)",
+  "updated_at": "2026-12-29 12:12 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9720,7 +9720,7 @@
           "episode_id": "LF05_AH64E_아파치_261228",
           "episode_title": "LF05 — 전차 16대 녹이는 1,000억 아파치 헬기가 구식 소총에 29대나 털렸던 충격 실화 · AH-64E 아파치 가디언 내부 완전 해부 (10분 05초 2K 롱폼)",
           "updated_at": "2026-12-28",
-          "publish_status": "ready",
+          "publish_status": "published",
           "track": "longform",
           "platforms": [
             {
@@ -9847,19 +9847,12 @@
               "viewUrl": "https://drive.google.com/file/d/1HsjSJH64xWtE8sMlRrUoP5xyoNteBvxw/view"
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-30",
-            "date_label": "2026-12-30(수)",
-            "time_pattaya": "18:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "18:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-30(수)]"
+          "schedule_note": "[2026-12-30(수)]",
+          "yt_title": "총 먼저 만들고 비행기를 끼웠다? 전차를 종잇장처럼 찢는 A-10 내부 해부",
+          "yt_video_id": "vFEsc83j5r4",
+          "yt_reported_at": "2026-12-29 14:12",
+          "published_at": "2026-12-15 20:30",
+          "yt_views": 120
         },
         {
           "episode_id": "SF11(L)_AC130_대포수동장전_261226",
@@ -13884,9 +13877,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-29 14:07:44 KST",
+  "ct_synced_at": "2026-12-29 14:12:08 KST",
   "platform_missing": {
-    "updated_at": "2026-12-29 12:08",
+    "updated_at": "2026-12-29 12:12",
     "scanned_at": "2026-12-29T04:13:07.366Z",
     "total_missing": 2,
     "channels": [
