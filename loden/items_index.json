@@ -2574,6 +2574,18 @@
   {
     "kind": "short",
     "group": "imsua",
+    "slug": "i2",
+    "code": "수아2",
+    "title": "상부장 밑 숨김 원핸드 병뚜껑 오프너",
+    "subtitle": "",
+    "badge": "임수아",
+    "href": "./i2/",
+    "thumb": "./assets/s_i2.jpg",
+    "updated_at": "2026-12-29 16:14"
+  },
+  {
+    "kind": "short",
+    "group": "imsua",
     "slug": "i1",
     "code": "수아1",
     "title": "기내 머리고정 팔해먹 수면안대",
