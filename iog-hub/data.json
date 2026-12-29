@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-29 08:39 (파타야)",
+  "updated_at": "2026-12-29 08:43 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -12834,7 +12834,7 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-29",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "pinned_date": "2026-12-29",
           "pinned_time_pattaya": "17:00",
           "schedule_note": "[2026-12-29(화) 19:00 KST / 17:00 파타야 · 저녁 식사 직후 피크] 관련 동영상 → EP03 새벽 3시 화장실 본편(KWE_54DFenc) 직결 필수",
@@ -12880,18 +12880,10 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-29",
-            "date_label": "2026-12-29(화)",
-            "time_pattaya": "17:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "17:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "yt_title": "물 안 마셔도 새벽 3시에 깨는 이유 — 저녁 '이 국물'이 콩팥 깨웁니다 3D",
+          "yt_video_id": "CsBamgUxhrc",
+          "yt_reported_at": "2026-12-29 10:43",
+          "published_at": "2026-12-29 19:00"
         },
         {
           "episode_id": "EP03_몸속3D_쇼츠02_뇌하수체_호르몬잠금",
@@ -13565,9 +13557,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-29 10:37:17 KST",
+  "ct_synced_at": "2026-12-29 10:43:37 KST",
   "platform_missing": {
-    "updated_at": "2026-12-29 08:39",
+    "updated_at": "2026-12-29 08:43",
     "scanned_at": "2026-12-28T09:38:45.000Z",
     "total_missing": 1,
     "channels": [
