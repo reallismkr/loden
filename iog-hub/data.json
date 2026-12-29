@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-29 21:11 (파타야)",
+  "updated_at": "2026-12-29 21:12 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14077,6 +14077,43 @@
           "episode_id": "EP01",
           "track": "longform",
           "drive_folder_url": "https://drive.google.com/drive/folders/1KLPsJ_ZXN1NMo8seyzXEHoZfLDchqwPM",
+          "videos": [
+            {
+              "filename": "EP01_그곳에있었다면_타이타닉_3등칸.mp4",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Y1wg3S9bTA4R5VqbnkuVCXDpPD6AsoAq&export=download&confirm=t",
+              "sizeMB": 1664.29,
+              "name": "EP01_그곳에있었다면_타이타닉_3등칸.mp4",
+              "sha256_8": "d2797884"
+            },
+            {
+              "filename": "EP01_mag_01_A_survival_split.jpg",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1XosqlICafsgJi5KJeuRAVev305e7QeiZ&export=download&confirm=t",
+              "sizeMB": 0.44,
+              "directUrl": "./media/11_pov_history_EP01_01_2b534828.jpg",
+              "sha256_8": "2b534828"
+            },
+            {
+              "filename": "EP01_mag_02_B_pov_gate.jpg",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1G0WExwkovoLQk3wqrS6NQkyMrsbuLHO0&export=download&confirm=t",
+              "sizeMB": 0.38,
+              "directUrl": "./media/11_pov_history_EP01_02_954e548d.jpg",
+              "sha256_8": "954e548d"
+            },
+            {
+              "filename": "EP01_mag_03_C_lifeboat_truth.jpg",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1NbDrKwMr6D-aAJlCg80EWp0YClER_Jhc&export=download&confirm=t",
+              "sizeMB": 0.26,
+              "directUrl": "./media/11_pov_history_EP01_03_d2c223ba.jpg",
+              "sha256_8": "d2c223ba"
+            },
+            {
+              "filename": "EP01_mag_04_vertical_9x16.jpg",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1vBljCwn5Uo9i9zvHf73v_kFaWPYnAkU3&export=download&confirm=t",
+              "sizeMB": 0.32,
+              "directUrl": "./media/11_pov_history_EP01_04_60cdd5c0.jpg",
+              "sha256_8": "60cdd5c0"
+            }
+          ],
           "title": "1등칸 62% vs 3등칸 25%··· 침몰 10분 전, 타이타닉 하얀 철문 앞에서 벌어진 충격적 진실",
           "ab_titles": [
             "1등칸 62% vs 3등칸 25%··· 침몰 10분 전, 타이타닉 하얀 철문 앞에서 벌어진 충격적 진실",
@@ -14207,36 +14244,6 @@
           ],
           "pinned_date": "2026-12-30",
           "pinned_time_pattaya": "18:00",
-          "videos": [
-            {
-              "name": "EP01_mag_01_A_survival_split.jpg",
-              "directUrl": "./media/11_pov_history_EP01_01_2b534828.jpg",
-              "filename": "EP01_mag_01_A_survival_split.jpg",
-              "sizeMB": 0.44,
-              "sha256_8": "2b534828"
-            },
-            {
-              "name": "EP01_mag_02_B_pov_gate.jpg",
-              "directUrl": "./media/11_pov_history_EP01_02_954e548d.jpg",
-              "filename": "EP01_mag_02_B_pov_gate.jpg",
-              "sizeMB": 0.38,
-              "sha256_8": "954e548d"
-            },
-            {
-              "name": "EP01_mag_03_C_lifeboat_truth.jpg",
-              "directUrl": "./media/11_pov_history_EP01_03_d2c223ba.jpg",
-              "filename": "EP01_mag_03_C_lifeboat_truth.jpg",
-              "sizeMB": 0.26,
-              "sha256_8": "d2c223ba"
-            },
-            {
-              "name": "EP01_mag_04_vertical_9x16.jpg",
-              "directUrl": "./media/11_pov_history_EP01_04_60cdd5c0.jpg",
-              "filename": "EP01_mag_04_vertical_9x16.jpg",
-              "sizeMB": 0.32,
-              "sha256_8": "60cdd5c0"
-            }
-          ],
           "publish_status": "ready"
         }
       ]
