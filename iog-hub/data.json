@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-29 10:56 (파타야)",
+  "updated_at": "2026-12-29 10:57 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13728,8 +13728,8 @@
   ],
   "ct_synced_at": "2026-12-29 12:56:39 KST",
   "platform_missing": {
-    "updated_at": "2026-12-29 10:56",
-    "scanned_at": "2026-12-29T03:56:57.000Z",
+    "updated_at": "2026-12-29 10:57",
+    "scanned_at": "2026-12-29T03:57:06.000Z",
     "total_missing": 1,
     "channels": [
       {
@@ -15105,12 +15105,12 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "지진도 태풍도 없었는데 새 아파트 기둥이 안쪽에서부터 쩍쩍 갈라지며 껍질처럼 뜯겨 나갑니다. 3D X-Ray로 해부한 원인은 씻지 않은 바닷모래 속 염화이온이 철근 보호막을 녹여 부피를 최대 6배까",
-                "scanned_date": "12/28"
+                "scanned_title": "전 세계 건설 강국들이 포기한 극한의 현장 7곳··· 한국 공학자들이 물리 법칙을 아군으로 끌어들이며 세계 1위로 뒤집어버린 7가지 초극한 건축 공법을 3D 단면으로 해부했습니다. 1. 인천국제공항 갯벌 PBD 압밀 2. 1915 차나칼레대교 트윈 박스 거더 3. 페트로나스 트윈타워 35일 역전 & 750톤 공중 인양 4. 유라시아 해저터널 11기압 & 면진 조인트 5. 부르즈 할리파 얼음 콘크리트 & 600m+ 압송 6. 카",
+                "scanned_date": "12/29 10:57"
               },
               {
                 "id": "facebook",
