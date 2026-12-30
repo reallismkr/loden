@@ -1833,11 +1833,11 @@
       <!-- 8 Col: YouTube Playlist Auto-Resume Player -->
       <section class="glass-card tilt-card span-8">
         <div class="card-kicker">
-          <span>유튜브 영상 공부방 — 멈춘 지점을 자동 기억해 이어서 봅니다</span>
+          <span>영상 · 인강 공부방 — 유튜브는 바로 재생, EBSi·인강은 항상 위 미니 필기창으로 이어봅니다</span>
           <span class="k-accent" id="studyTotalTime">오늘 누적 공부 42분</span>
         </div>
         <div class="wish-form">
-          <input class="wish-input" id="ytUrlInput" placeholder="유튜브 영상 또는 재생목록 링크 붙여넣기 (예: https://youtube.com/watch?v=...)" />
+          <input class="wish-input" id="ytUrlInput" placeholder="유튜브 · EBSi · 메가스터디 등 강의 링크 붙여넣기" />
           <button class="wish-btn" id="ytAddBtn">공부방에 넣기</button>
         </div>
         <div class="yt-stage" id="ytStage">
@@ -1847,6 +1847,22 @@
           </div>
           <div class="yt-player-frame">
             <div id="ytPlayerMount"></div>
+            <div id="ytExtStage" style="display:none;position:absolute;inset:0;padding:24px 20px;background:radial-gradient(circle at 20% 15%, rgba(56,189,248,0.18), rgba(15,23,42,0.96) 62%);color:#f8fafc;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px;">
+              <div style="display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:rgba(56,189,248,0.16);border:1px solid rgba(125,211,252,0.35);font-size:11.5px;font-weight:700;color:#7dd3fc;">
+                <span id="ytExtSiteBadge">외부 인강 연동</span>
+                <span id="ytExtDoneBadge" style="display:none;color:#34d399;">· ✓ 완강</span>
+              </div>
+              <div id="ytExtTitle" style="font-size:18px;font-weight:800;letter-spacing:-0.02em;max-width:460px;word-break:keep-all;">외부 인강</div>
+              <div id="ytExtTimerBig" style="font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-0.03em;color:#fff;">00:00</div>
+              <div style="font-size:12px;color:rgba(241,245,249,0.72);max-width:430px;line-height:1.5;word-break:keep-all;">
+                EBSi·인강 사이트는 보안 정책상 외부 임베드가 차단됩니다.<br />아래 버튼으로 <b>항상 위 미니 필기창</b>을 띄우면 창 전환 없이 공부시간·필기·진도를 바로 기록합니다.
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:4px;">
+                <button class="yt-btn" id="ytExtOpenBtn" style="background:#2563eb;color:#fff;padding:10px 16px;font-size:12.5px;">▶ 인강 창 나란히 열기</button>
+                <button class="yt-btn" id="ytExtPipBtn" style="background:#0f766e;color:#fff;padding:10px 16px;font-size:12.5px;">📌 항상 위 미니 필기창</button>
+                <button class="yt-btn" id="ytExtDoneBtn" style="background:rgba(255,255,255,0.14);color:#fff;padding:10px 14px;font-size:12.5px;">✓ 완강 체크</button>
+              </div>
+            </div>
             <div class="yt-error-overlay" id="ytErrorOverlay">
               <div id="ytErrorMsg">이 영상은 소유자가 외부 퍼가기를 제한했습니다.</div>
               <a class="yt-ext-link" id="ytExtLink" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube에서 직접 보기 ↗</a>
@@ -1864,6 +1880,7 @@
                 <button class="yt-btn" id="ytBack10">-10초</button>
                 <button class="yt-btn" id="ytFwd10">+10초</button>
                 <button class="yt-btn" id="ytNextBtn">다음 영상 ›</button>
+                <button class="yt-btn" id="ytPipQuickBtn" title="다른 창 위에 항상 떠 있는 미니 필기·타이머 위젯">📌 미니 필기창</button>
               </div>
               <button class="yt-btn" id="ytStampBtn" style="background:var(--accent);">+ 현재 시간 필기</button>
             </div>
@@ -4158,13 +4175,221 @@
     });
   }
 
+  // ==================== EXTERNAL LECTURE (EBSi / 인강) + ALWAYS-ON-TOP MINI STUDY PiP ====================
+  let extTimerInt = null;
+  let extSecAccum = 0;
+  let studyPipWin = null;
+
+  function detectExternalLabel(rawUrl) {
+    try {
+      const u = new URL(rawUrl);
+      const h = u.hostname.toLowerCase();
+      if (h.includes("ebsi.co.kr") || h.includes("ebs.co.kr")) {
+        const lid = u.searchParams.get("lessonId") || u.searchParams.get("sbjtId") || "";
+        return { site: "EBSi 고교강의", title: lid ? `EBSi 인강 (${lid.slice(-6)})` : "EBSi 고교강의" };
+      }
+      if (h.includes("megastudy")) return { site: "메가스터디", title: "메가스터디 인강" };
+      if (h.includes("mimacstudy")) return { site: "대성마이맥", title: "대성마이맥 인강" };
+      if (h.includes("etoos")) return { site: "이투스", title: "이투스 인강" };
+      if (h.includes("inflearn")) return { site: "인프런", title: "인프런 강의" };
+      if (h.includes("class101")) return { site: "클래스101", title: "클래스101 강의" };
+      return { site: h.replace(/^www\./, ""), title: `${h.replace(/^www\./, "")} 강의` };
+    } catch {
+      return { site: "외부 인강", title: "외부 강의" };
+    }
+  }
+
+  function stopExtTimer() {
+    if (extTimerInt) { clearInterval(extTimerInt); extTimerInt = null; }
+    syncStudyPipUI();
+  }
+
+  function startExtTimer() {
+    if (extTimerInt) return;
+    extTimerInt = setInterval(() => {
+      const v = state.ytQueue[state.ytActiveIdx];
+      if (!v) { stopExtTimer(); return; }
+      v.cur = Math.min(v.dur || 3600, (Number(v.cur) || 0) + 1);
+      extSecAccum++;
+      if (extSecAccum >= 60) {
+        extSecAccum = 0;
+        state.ytStudyMin = (Number(state.ytStudyMin) || 0) + 1;
+      }
+      updateYtTimeUI(v);
+      syncStudyPipUI();
+      if (v.cur % 5 === 0) saveAll();
+    }, 1000);
+    syncStudyPipUI();
+  }
+
+  function toggleExtTimer() {
+    if (extTimerInt) {
+      stopExtTimer();
+      saveAll();
+      showToast("공부 타이머 일시정지 · 진도 저장됨");
+    } else {
+      startExtTimer();
+      showToast("공부 타이머 시작 · 1분마다 누적 공부시간 자동 기록");
+    }
+  }
+
+  function openExternalLectureWindow(v) {
+    if (!v || !safeUrl(v.url)) return;
+    const sw = window.screen?.availWidth || 1440;
+    const sh = window.screen?.availHeight || 900;
+    const w = Math.max(760, Math.round(sw * 0.64));
+    window.open(v.url, "iog_ext_lecture_win", `left=0,top=0,width=${w},height=${sh},resizable=yes,scrollbars=yes`);
+    startExtTimer();
+    showToast("인강 창을 왼쪽에 띄우고 공부 타이머를 시작했습니다");
+  }
+
+  function syncStudyPipUI() {
+    if (!studyPipWin || studyPipWin.closed) return;
+    const d = studyPipWin.document;
+    const v = state.ytQueue[state.ytActiveIdx];
+    if (!v) return;
+    const pct = Math.min(100, Math.round(((Number(v.cur) || 0) / Math.max(1, Number(v.dur) || 1)) * 100));
+    const elTitle = d.getElementById("pipTitle");
+    const elClock = d.getElementById("pipClock");
+    const elTotal = d.getElementById("pipTotal");
+    const elToggle = d.getElementById("pipToggleBtn");
+    const elProg = d.getElementById("pipProg");
+    const elPct = d.getElementById("pipPct");
+    const elDone = d.getElementById("pipDoneBtn");
+    const elNotes = d.getElementById("pipNotes");
+    if (elTitle) elTitle.textContent = v.title;
+    if (elClock) elClock.textContent = fmtSec(v.cur);
+    if (elTotal) elTotal.textContent = `오늘 누적 ${state.ytStudyMin}분`;
+    if (elToggle) elToggle.textContent = extTimerInt ? "⏸ 일시정지" : "▶ 타이머 시작";
+    if (elProg) elProg.value = String(pct);
+    if (elPct) elPct.textContent = v.done ? "완강 ✓" : `${pct}%`;
+    if (elDone) elDone.textContent = v.done ? "✓ 완강됨" : "완강 체크";
+    if (elNotes) {
+      elNotes.textContent = "";
+      state.ytNotes.slice(0, 5).forEach((n) => {
+        const row = d.createElement("div");
+        row.className = "pip-note-row";
+        const tm = d.createElement("span");
+        tm.className = "pip-note-t";
+        tm.textContent = `[${fmtSec(n.time)}]`;
+        const tx = d.createElement("span");
+        tx.textContent = n.text;
+        row.appendChild(tm);
+        row.appendChild(tx);
+        elNotes.appendChild(row);
+      });
+    }
+  }
+
+  async function openAlwaysOnTopStudyPip() {
+    if (!("documentPictureInPicture" in window)) {
+      showToast("이 브라우저는 항상 위 미니창(PiP)을 지원하지 않습니다. Chrome/Edge 데스크톱에서 이용해 주세요.");
+      return;
+    }
+    try {
+      if (studyPipWin && !studyPipWin.closed) {
+        studyPipWin.focus();
+        syncStudyPipUI();
+        return;
+      }
+      studyPipWin = await window.documentPictureInPicture.requestWindow({ width: 340, height: 430 });
+      const d = studyPipWin.document;
+      d.title = "2027 미니 공부방";
+      const st = d.createElement("style");
+      st.textContent = `
+        * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif; }
+        body { margin: 0; padding: 14px; background: #0f172a; color: #f8fafc; display: flex; flex-direction: column; gap: 10px; height: 100vh; }
+        .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+        .badge { font-size: 11px; font-weight: 700; color: #7dd3fc; background: rgba(56,189,248,0.14); padding: 3px 8px; border-radius: 999px; }
+        .title { font-size: 13.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .timer-box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+        .clock-row { display: flex; justify-content: space-between; align-items: baseline; }
+        .clock { font-size: 28px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+        .btns { display: flex; gap: 6px; }
+        button { border: none; border-radius: 10px; padding: 7px 10px; font-size: 12px; font-weight: 700; cursor: pointer; font-family: inherit; }
+        .b-pri { background: #2563eb; color: #fff; flex: 1; }
+        .b-ok { background: rgba(16,185,129,0.2); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.35); }
+        .prog-row { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: #cbd5e1; }
+        input[type=range] { flex: 1; accent-color: #38bdf8; }
+        .note-form { display: flex; gap: 6px; }
+        .note-inp { flex: 1; min-width: 0; border-radius: 10px; border: 1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.08); color: #fff; padding: 8px 10px; font-size: 12px; outline: none; }
+        .note-inp:focus { border-color: #38bdf8; }
+        .notes { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 5px; }
+        .pip-note-row { display: flex; gap: 6px; font-size: 11.5px; background: rgba(255,255,255,0.05); padding: 6px 8px; border-radius: 8px; line-height: 1.4; }
+        .pip-note-t { color: #38bdf8; font-weight: 700; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+      `;
+      d.head.appendChild(st);
+      d.body.innerHTML = `
+        <div class="top">
+          <span class="badge">📌 항상 위 미니 공부방</span>
+          <span id="pipTotal" style="font-size:11.5px;font-weight:700;color:#34d399;">오늘 누적 0분</span>
+        </div>
+        <div id="pipTitle" class="title">강의</div>
+        <div class="timer-box">
+          <div class="clock-row">
+            <span id="pipClock" class="clock">00:00</span>
+            <span id="pipPct" style="font-size:12px;font-weight:700;color:#7dd3fc;">0%</span>
+          </div>
+          <div class="prog-row">
+            <span>진도</span>
+            <input id="pipProg" type="range" min="0" max="100" value="0" />
+          </div>
+          <div class="btns">
+            <button id="pipToggleBtn" class="b-pri">▶ 타이머 시작</button>
+            <button id="pipDoneBtn" class="b-ok">완강 체크</button>
+          </div>
+        </div>
+        <div class="note-form">
+          <input id="pipNoteInp" class="note-inp" placeholder="창 전환 없이 바로 필기 (Enter)..." />
+          <button id="pipNoteBtn" class="b-pri" style="flex:0 0 auto;padding:8px 12px;">기록</button>
+        </div>
+        <div id="pipNotes" class="notes"></div>
+      `;
+      d.getElementById("pipToggleBtn").addEventListener("click", () => toggleExtTimer());
+      d.getElementById("pipDoneBtn").addEventListener("click", () => {
+        const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+        v.done = !v.done;
+        if (v.done) v.cur = v.dur || v.cur;
+        renderYT(); saveAll(); syncStudyPipUI();
+      });
+      d.getElementById("pipProg").addEventListener("input", (e) => {
+        const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+        const pct = Number(e.target.value) || 0;
+        v.cur = Math.round(((v.dur || 2700) * pct) / 100);
+        v.done = pct >= 100;
+        updateYtTimeUI(v); saveAll(); syncStudyPipUI();
+      });
+      const savePipNote = () => {
+        const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+        const inp = d.getElementById("pipNoteInp");
+        const txt = (inp.value || "").trim();
+        if (!txt) return;
+        const curSec = (v.kind !== "external" && ytPlayer && typeof ytPlayer.getCurrentTime === "function")
+          ? Math.floor(ytPlayer.getCurrentTime() || v.cur) : Math.floor(v.cur || 0);
+        snapshot();
+        state.ytNotes.unshift({ time: curSec, text: txt });
+        inp.value = "";
+        renderYT(); saveAll(); syncStudyPipUI();
+      };
+      d.getElementById("pipNoteBtn").addEventListener("click", savePipNote);
+      d.getElementById("pipNoteInp").addEventListener("keydown", (e) => { if (e.key === "Enter") savePipNote(); });
+      studyPipWin.addEventListener("pagehide", () => { studyPipWin = null; });
+      syncStudyPipUI();
+    } catch {
+      showToast("미니 필기창을 열지 못했습니다. 팝업 허용을 확인해 주세요.");
+    }
+  }
+
   function updateYtTimeUI(v) {
-    document.getElementById("ytSavedBadge").textContent = `이어보기 기억됨 · ${fmtSec(v.cur)}`;
+    document.getElementById("ytSavedBadge").textContent = v.done ? `✓ 완강 · ${fmtSec(v.cur)}` : `이어보기 기억됨 · ${fmtSec(v.cur)}`;
     document.getElementById("ytCurTime").textContent = fmtSec(v.cur);
     document.getElementById("ytDurTime").textContent = fmtSec(v.dur);
     const sc = document.getElementById("ytScrub");
     if (sc) { sc.max = Math.max(1, v.dur || 1); sc.value = Math.min(v.dur || 1, v.cur || 0); }
     document.getElementById("studyTotalTime").textContent = `오늘 누적 공부 ${state.ytStudyMin}분`;
+    const extClock = document.getElementById("ytExtTimerBig");
+    if (extClock) extClock.textContent = fmtSec(v.cur);
+    syncStudyPipUI();
   }
 
   function renderYT() {
@@ -4174,14 +4399,35 @@
     if (!v) return;
     document.getElementById("ytCurrentTitle").textContent = v.title;
     updateYtTimeUI(v);
-    mountOrLoadYT(v);
+
+    const extStage = document.getElementById("ytExtStage");
+    const ytMount = document.getElementById("ytPlayerMount");
+    if (v.kind === "external") {
+      hideYtError();
+      if (ytPlayer && typeof ytPlayer.pauseVideo === "function") { try { ytPlayer.pauseVideo(); } catch {} }
+      if (ytMount) ytMount.style.display = "none";
+      if (extStage) {
+        extStage.style.display = "flex";
+        document.getElementById("ytExtSiteBadge").textContent = v.site || "외부 인강 연동";
+        document.getElementById("ytExtTitle").textContent = v.title;
+        document.getElementById("ytExtDoneBadge").style.display = v.done ? "inline" : "none";
+        document.getElementById("ytExtDoneBtn").textContent = v.done ? "✓ 완강 취소" : "✓ 완강 체크";
+      }
+      document.getElementById("ytPlayBtn").textContent = extTimerInt ? "타이머 일시정지" : "타이머 시작";
+    } else {
+      stopExtTimer();
+      if (extStage) extStage.style.display = "none";
+      if (ytMount) ytMount.style.display = "block";
+      document.getElementById("ytPlayBtn").textContent = "재생/정지";
+      mountOrLoadYT(v);
+    }
 
     const ql = document.getElementById("ytQueueList");
     ql.innerHTML = state.ytQueue.map((item, i) => `
       <div class="row-item has-del" data-ytidx="${i}" style="${i === state.ytActiveIdx ? 'box-shadow:inset 0 0 0 1.5px var(--accent);' : ''}">
         <div class="row-left">
           <span class="row-num">${i + 1}</span>
-          <div style="min-width:0;"><div class="row-txt" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(item.title)}</div><div class="row-sub">멈춘 위치 ${fmtSec(item.cur)} / ${fmtSec(item.dur)}</div></div>
+          <div style="min-width:0;"><div class="row-txt" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${item.done ? "✓ " : ""}${esc(item.title)}</div><div class="row-sub">${item.kind === "external" ? `${esc(item.site || "외부 인강")} · ` : ""}진도 ${fmtSec(item.cur)} / ${fmtSec(item.dur)}</div></div>
         </div>
         <button class="del-x" data-delyt="${i}" aria-label="삭제">×</button>
       </div>
@@ -4229,6 +4475,11 @@
   document.getElementById("ytPlayBtn").addEventListener("click", () => {
     const v = state.ytQueue[state.ytActiveIdx];
     if (!v) return;
+    if (v.kind === "external") {
+      toggleExtTimer();
+      document.getElementById("ytPlayBtn").textContent = extTimerInt ? "타이머 일시정지" : "타이머 시작";
+      return;
+    }
     if (ytPlayer && typeof ytPlayer.getPlayerState === "function") {
       if (ytPlayer.getPlayerState() === 1) {
         ytPlayer.pauseVideo();
@@ -4242,6 +4493,19 @@
       mountOrLoadYT(v);
       showToast("영상 플레이어를 준비 중입니다");
     }
+  });
+  document.getElementById("ytExtOpenBtn").addEventListener("click", () => {
+    const v = state.ytQueue[state.ytActiveIdx];
+    if (v && v.kind === "external") openExternalLectureWindow(v);
+  });
+  document.getElementById("ytExtPipBtn").addEventListener("click", openAlwaysOnTopStudyPip);
+  document.getElementById("ytPipQuickBtn").addEventListener("click", openAlwaysOnTopStudyPip);
+  document.getElementById("ytExtDoneBtn").addEventListener("click", () => {
+    const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+    v.done = !v.done;
+    if (v.done) { v.cur = v.dur || v.cur; stopExtTimer(); }
+    renderYT(); saveAll();
+    showToast(v.done ? "✓ 완강으로 체크했습니다!" : "수강 중 상태로 되돌렸습니다");
   });
   document.getElementById("ytScrub").addEventListener("input", (e) => {
     const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
@@ -4272,23 +4536,46 @@
     const inp = document.getElementById("ytUrlInput"), raw = inp.value.trim();
     if (!raw) return;
     const videoId = parseYouTubeId(raw);
-    if (!videoId) {
-      showToast("유효한 YouTube 영상 링크(watch?v=... / youtu.be/...)를 붙여넣어 주세요");
+    if (videoId) {
+      snapshot();
+      state.ytQueue.push({
+        id: "v" + Date.now(),
+        kind: "youtube",
+        videoId,
+        title: `YouTube 영상 (${videoId})`,
+        dur: 1800,
+        cur: 0,
+        done: false
+      });
+      state.ytActiveIdx = state.ytQueue.length - 1;
+      ytLoadedVideoId = null;
+      inp.value = "";
+      renderYT(); saveAll();
+      showToast("유튜브 영상이 공부방에 추가됨");
       return;
     }
-    snapshot();
-    state.ytQueue.push({
-      id: "v" + Date.now(),
-      videoId,
-      title: `YouTube 영상 (${videoId})`,
-      dur: 1800,
-      cur: 0
-    });
-    state.ytActiveIdx = state.ytQueue.length - 1;
-    ytLoadedVideoId = null;
-    inp.value = "";
-    renderYT(); saveAll();
-    showToast("공부방 재생목록에 추가됨");
+    const extUrl = safeUrl(raw);
+    if (extUrl) {
+      const meta = detectExternalLabel(extUrl);
+      snapshot();
+      state.ytQueue.push({
+        id: "ext" + Date.now(),
+        kind: "external",
+        url: extUrl,
+        site: meta.site,
+        title: meta.title,
+        dur: 2700,
+        cur: 0,
+        done: false
+      });
+      state.ytActiveIdx = state.ytQueue.length - 1;
+      ytLoadedVideoId = null;
+      inp.value = "";
+      renderYT(); saveAll();
+      showToast(`${meta.site} 추가됨 · '항상 위 미니 필기창'으로 창 전환 없이 공부하세요!`);
+      return;
+    }
+    showToast("유효한 YouTube 또는 https:// 인강 링크를 붙여넣어 주세요");
   });
   function addStudyNote() {
     const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
