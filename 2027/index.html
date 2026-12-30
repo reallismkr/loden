@@ -1053,6 +1053,7 @@
   /* Space 3: YouTube Study Room */
   #space-study .card-kicker { margin-bottom: 12px; }
   #space-study .wish-form { gap: 10px; margin-bottom: 16px; }
+  .yt-stage:has(.yt-player-frame.is-ext) #ytPipQuickBtn { display: none; }
   .yt-stage {
     position: relative; border-radius: 18px; overflow: hidden;
     background: radial-gradient(circle at 25% 20%, #1e293b, #090d16 70%);
@@ -1632,7 +1633,7 @@
           </div>
           <div class="wish-compose">
             <div class="wish-form">
-              <input class="wish-input" id="wishInput" placeholder="예: 10월 28일 약속 · 금요일 7시 러닝" />
+              <input class="wish-input" id="wishInput" placeholder="예: 10/28 약속 · 금 7시 러닝" />
               <button class="wish-btn" id="wishSubmit">자동 배치</button>
             </div>
             <div class="live-parse-bar" id="liveParseBar"></div>
@@ -2470,7 +2471,7 @@
   });
 
   // ==================== SPACE SWITCHING (macOS DOCK + LAST PAGE MEMORY) ====================
-  const SPACE_NAMES = { home: "홈 · 주간 플래너", life: "인생 바퀴 · 독서 서재 · 사람", study: "유튜브 영상 공부방" };
+  const SPACE_NAMES = { home: "홈 · 주간 플래너", life: "인생 바퀴 · 독서 서재 · 사람", study: "영상 · 인강 공부방" };
   function activateSpace(sp, skipScroll) {
     uiPrefs.activeSpace = sp;
     document.querySelectorAll(".space-view").forEach((v) => v.classList.toggle("active", v.id === "space-" + sp));
@@ -3782,7 +3783,7 @@
             <div>
               <div class="bar-track"><div class="bar-fill" style="width:${b.done ? 100 : pct}%"></div></div>
               <div style="display:flex;justify-content:space-between;align-items:center;gap:4px;flex-wrap:nowrap;">
-                ${b.done ? `<span class="book-done-badge">✓ 완독</span>` : `<span style="font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;">${b.cur}/${b.total}쪽</span>`}
+                ${b.done ? `<span class="book-done-badge">✓ 완독</span>` : `<span style="font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;">${Number(b.cur) || 0}/${Number(b.total) || 0}쪽</span>`}
                 <div style="display:flex;gap:3px;flex-shrink:0;">
                   ${!b.done ? `<button class="mini-btn" data-bkminus="${i}" aria-label="20쪽 되돌리기">-20</button><button class="mini-btn" data-bkplus="${i}" aria-label="20쪽 추가">+20</button><button class="mini-btn" data-bkdone="${i}">완독</button>` : `<button class="mini-btn" data-bkreset="${i}">처음부터</button>`}
                 </div>
@@ -3915,8 +3916,8 @@
               title: d.title || q,
               author,
               publisher: (d.publisher && d.publisher[0]) || "",
-              total: d.number_of_pages_median || 280,
-              cover: d.cover_i ? `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg` : "",
+              total: Number(d.number_of_pages_median) || 280,
+              cover: /^\d+$/.test(String(d.cover_i || "")) ? `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg` : "",
               fallback: makeEditorialCover(d.title || q, author, pal[0], pal[1], pal[2])
             };
           });
@@ -3937,7 +3938,7 @@
               title: info.title || q,
               author: (info.authors && info.authors[0]) || "저자 미상",
               publisher: info.publisher || "",
-              total: info.pageCount || 280,
+              total: Number(info.pageCount) || 280,
               cover: (info.imageLinks?.thumbnail || "").replace("http://", "https://"),
               fallback: makeEditorialCover(info.title || q, (info.authors && info.authors[0]) || "", pal[0], pal[1], pal[2])
             };
