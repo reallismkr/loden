@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 14:26 (파타야)",
+  "updated_at": "2026-12-30 14:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -139,11 +139,21 @@
               "sha256_8": "af7b3345"
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-30 15:18",
+          "publish_status": "ready",
           "yt_video_id": "skjkKI2uA-s",
-          "yt_views": 617,
-          "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ"
+          "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-30",
+            "date_label": "2026-12-30(수)",
+            "time_pattaya": "13:30",
+            "rank": 15,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "13:30",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -155,7 +165,7 @@
           "status": "ready",
           "pinned_date": "2026-12-28",
           "pinned_time_pattaya": "18:00",
-          "schedule_note": "[2026-12-28(월)] 오늘(월) 파타야 18:00 (한국 20:00 KST) 예약 발행 · 롱폼 본편 (24:51 · 2K · 2.59GB · mp4_gate0 PASS)",
+          "schedule_note": "[2027-01-12(화)] 오늘(월) 파타야 18:00 (한국 20:00 KST) 예약 발행 · 롱폼 본편 (24:51 · 2K · 2.59GB · mp4_gate0 PASS)",
           "thumbnail_guide": "\"중국산 샀다가 큰일났다\" / 한국 방공망 96% 실전 대박 / 전 세계가 줄 선 진짜 이유 (0822.psd 원복 · 타히르 이크발 0초 인물 일치 · LF08_썸네일_0822원복_타히르이크발_최종.jpg)",
           "ab_titles": [
             "\"중국산 샀다가 큰일났다\" 실전서 눈 먼 중국 방공망, 전 세계가 한국 천궁-2로 급히 갈아탄 진짜 이유",
@@ -220,11 +230,21 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-28 16:08",
+          "publish_status": "ready",
           "yt_video_id": "5PplBZlPKm8",
-          "yt_views": 15740,
-          "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”"
+          "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-12",
+            "date_label": "2027-01-12(화)",
+            "time_pattaya": "18:00",
+            "rank": 14,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #14",
+            "recommended_at": "18:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF_통합본_261227_K항공우주",
@@ -235,7 +255,7 @@
           "folder_url": "https://drive.google.com/drive/folders/1eMLOGUwMSIUH0MTAZc6LZUeLm3AY5ewk",
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "18:00",
-          "schedule_note": "[2026-12-27(일)] 일요일 파타야 18:00 (한국 20:00 KST) 예약 발행 · K-항공우주 70분 통합본 단독 슬롯 (1:10:04 · 2K 2560x1440 · 6.65GB · D:\\캡컷\\내보내기\\LF_통합본_261227_K항공우주_2K.mp4) · 재생목록 2개(최신 롱폼 정주행 + 01 KF-21 보라매) & 최종화면 4칸 재생목록(1:09:52~1:10:04) 연결 필수",
+          "schedule_note": "[2027-01-11(월)] 일요일 파타야 18:00 (한국 20:00 KST) 예약 발행 · K-항공우주 70분 통합본 단독 슬롯 (1:10:04 · 2K 2560x1440 · 6.65GB · D:\\캡컷\\내보내기\\LF_통합본_261227_K항공우주_2K.mp4) · 재생목록 2개(최신 롱폼 정주행 + 01 KF-21 보라매) & 최종화면 4칸 재생목록(1:09:52~1:10:04) 연결 필수",
           "thumbnail_guide": "0822.psd 스타일 · KF-21 + U-2 편대 실물 + '70분 풀버전' 배지 + 3줄 대비 카피 (A/B 테스트용 3종: 10년 비웃음 역관광 / 23대 동시조립 / 미군 U-2 선두 비행)",
           "ab_titles": [
             "“한국 전투기? 10년 안에 못 난다” 비웃던 강대국들이 KF-21 양산·AI 무인편대 보고 경악한 진짜 이유 (통합본)",
@@ -332,12 +352,22 @@
             }
           ],
           "updated_at": "2026-12-26",
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "(통합본) “KF21 단 1년만에 美 항공 100년 업적급”  실전 기동중 예상 못한 ‘급선회’ 포착되자 美·유럽도 韓이 앞섰다고 말한 진짜 이유",
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
-          "published_at": "2026-12-26 14:00",
-          "yt_views": 53430
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-11",
+            "date_label": "2027-01-11(월)",
+            "time_pattaya": "18:00",
+            "rank": 13,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #13",
+            "recommended_at": "18:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -346,7 +376,7 @@
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "18:00",
           "thumbnail_guide": "SF21_썸네일_1순위_00m04s_KF21분신술9대.jpg (00:04 KF-21 1대로 9대 유령분신술 · 대표님 확정 배너)",
-          "schedule_note": "[2026-12-25(금)] [2026-12-25(금) 20:00 KST (파타야 18:00)] 트랙 C 2분 다큐+커머스 (125.7초 · 리얼20 tolog.kr/realism/20 · 대시보드 태양광 차량 성에제거기) · YT쇼핑 제품 태그 필수",
+          "schedule_note": "[2027-01-10(일)] [2026-12-25(금) 20:00 KST (파타야 18:00)] 트랙 C 2분 다큐+커머스 (125.7초 · 리얼20 tolog.kr/realism/20 · 대시보드 태양광 차량 성에제거기) · YT쇼핑 제품 태그 필수",
           "dm_automation": {
             "platform": "zorcha",
             "product_number": 20,
@@ -457,11 +487,21 @@
               "sha256_8": "b47ddc11"
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-25 20:00",
+          "publish_status": "ready",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 284551,
-          "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
+          "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-10",
+            "date_label": "2027-01-10(일)",
+            "time_pattaya": "18:00",
+            "rank": 12,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #12",
+            "recommended_at": "18:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -471,7 +511,7 @@
           "pinned_date": "2026-12-24",
           "pinned_time_pattaya": "18:00",
           "thumbnail_guide": "SF20_썸네일_1순위_01m08s_해상시험발사.jpg (01:08 美 해상 시험발사 성공)",
-          "schedule_note": "[2026-12-24(목)] [2026-12-24(목) 20:00 KST (파타야 18:00)] 트랙 C 2분 다큐+커머스 (117.98초 · 리얼19 tolog.kr/realism/19 · 쿠팡 9585326476) · 단독일 황금 슬롯 · YT쇼핑 제품 태그 필수",
+          "schedule_note": "[2027-01-09(토)] [2026-12-24(목) 20:00 KST (파타야 18:00)] 트랙 C 2분 다큐+커머스 (117.98초 · 리얼19 tolog.kr/realism/19 · 쿠팡 9585326476) · 단독일 황금 슬롯 · YT쇼핑 제품 태그 필수",
           "videos": [
             {
               "name": "SF20_컨테이너형천무(2).mp4",
@@ -563,18 +603,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-25 00:14",
+          "publish_status": "ready",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 139141,
-          "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
+          "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-09",
+            "date_label": "2027-01-09(토)",
+            "time_pattaya": "18:00",
+            "rank": 11,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #11",
+            "recommended_at": "18:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
           "episode_title": "SF18 (2M · 리얼12) — 잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ",
           "updated_at": "2026-12-20",
           "folder_url": "https://drive.google.com/drive/folders/1ETCCiPpRQdnanEyZvnu8Wss2R6Rfe010",
-          "schedule_note": "[2026-12-21(월) 09:00 KST (파타야 07:00)] 트랙 C 2분 다큐+커머스 (113.48초 · 리얼12 tolog.kr/realism/12 · 쿠팡 3675802) · 유튜브 [관련 동영상] 최신 롱폼 연결 권장",
+          "schedule_note": "[2027-01-06(수)] [2026-12-21(월) 09:00 KST (파타야 07:00)] 트랙 C 2분 다큐+커머스 (113.48초 · 리얼12 tolog.kr/realism/12 · 쿠팡 3675802) · 유튜브 [관련 동영상] 최신 롱폼 연결 권장",
           "videos": [
             {
               "name": "SF18_페루잠수함_JMW드라이기.mp4",
@@ -645,18 +695,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-23 12:00",
+          "publish_status": "ready",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 19735,
-          "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
+          "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-06",
+            "date_label": "2027-01-06(수)",
+            "time_pattaya": "오전 7시 (파타야)",
+            "rank": 8,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #8",
+            "recommended_at": "오전 7시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
           "episode_title": "SF16 (2M · 리얼11) — 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "updated_at": "2026-12-19",
           "folder_url": "https://drive.google.com/drive/folders/1FY6Dbwq-2On-_ceD8D3bSEURFqC4OQ1m",
-          "schedule_note": "[2026-12-20(일) 09:00 KST (파타야 07:00)] 트랙 C 2분 다큐+커머스 (130.22초 · 리얼11 tolog.kr/realism/11 · 쿠팡 8886095508) · 유튜브 [관련 동영상] LF05_KF21_장거리공대공미사일 본편 직결",
+          "schedule_note": "[2027-01-04(월)] [2026-12-20(일) 09:00 KST (파타야 07:00)] 트랙 C 2분 다큐+커머스 (130.22초 · 리얼11 tolog.kr/realism/11 · 쿠팡 8886095508) · 유튜브 [관련 동영상] LF05_KF21_장거리공대공미사일 본편 직결",
           "videos": [
             {
               "name": "SF16_KF21_장거리미사일_터보제트팬.mp4",
@@ -727,18 +787,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-20 12:38",
+          "publish_status": "ready",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 478365,
-          "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
+          "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-04",
+            "date_label": "2027-01-04(월)",
+            "time_pattaya": "오전 7시 (파타야)",
+            "rank": 6,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #6",
+            "recommended_at": "오전 7시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
           "episode_title": "SF14 (LF04 파생② · 2분 커머스) — “이건 반칙이지;;” 가성비 자랑하던 중국 자주포, K9 30초 사격 앞에 무너진 이유ㄷㄷ × 초강력 자석 차량용 고속충전 거치대",
           "updated_at": "2026-12-15",
           "folder_url": "https://drive.google.com/drive/folders/1bGXRP-_BR2eRXE6rIsrRTKC5FBp-X25W",
-          "schedule_note": "[2026-12-26(토)] LF04 파생② (2분 커머스 · 117.77초 · 유튜브 [관련 동영상]에 LF04 본편 롱폼 연결 + 제품 스티커: 차량용 자석 고속충전 거치대 · 리얼13 tolog.kr/realism/13)",
+          "schedule_note": "[2027-01-01(금)] LF04 파생② (2분 커머스 · 117.77초 · 유튜브 [관련 동영상]에 LF04 본편 롱폼 연결 + 제품 스티커: 차량용 자석 고속충전 거치대 · 리얼13 tolog.kr/realism/13)",
           "videos": [
             {
               "name": "SF14_LF04파생2_2분_K9중국SH15비교.mp4",
@@ -812,18 +882,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-17 19:00",
+          "publish_status": "ready",
           "yt_video_id": "sw25OvSLX1U",
-          "yt_views": 9533,
-          "yt_title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ"
+          "yt_title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "오후 6시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "recommended_at": "오후 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF12_정조대왕함_점프스타터에어펌프",
           "episode_title": "SF12 (2분 커머스) — “화력 줄었네?” 비웃더니 韓 이지스함 실체에 경악ㄷㄷ × 4in1 차량용 점프스타터 무선 에어펌프",
           "updated_at": "2026-12-16",
           "folder_url": "https://drive.google.com/drive/folders/1YsNrsiLgFoZtBETGMs8IvkkUe1cbxE1x",
-          "schedule_note": "[2026-12-19(토)] [추천: 2026-12-16(수) 20:00~21:00 KST (파타야 18:00~19:00) 또는 12-17(목) 20:00 KST] 독립 해군 이지스함 2분 커머스 (107.07초 · K9 소재 중복 0%) · 유튜브 [관련 동영상]에 LF04(K9 제트포탄 롱폼) 연결 + 제품 스티커: 4in1 차량용 점프스타터 무선 에어펌프(tolog.kr/realism/10)",
+          "schedule_note": "[2027-01-02(토)] [추천: 2026-12-16(수) 20:00~21:00 KST (파타야 18:00~19:00) 또는 12-17(목) 20:00 KST] 독립 해군 이지스함 2분 커머스 (107.07초 · K9 소재 중복 0%) · 유튜브 [관련 동영상]에 LF04(K9 제트포탄 롱폼) 연결 + 제품 스티커: 4in1 차량용 점프스타터 무선 에어펌프(tolog.kr/realism/10)",
           "videos": [
             {
               "name": "SF12_정조대왕함_점프스타터에어펌프(1).mp4",
@@ -897,18 +977,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-18 09:00",
+          "publish_status": "ready",
           "yt_video_id": "xZuoISsX2NE",
-          "yt_views": 22631,
-          "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ"
+          "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-02",
+            "date_label": "2027-01-02(토)",
+            "time_pattaya": "오후 6시~오후 7시 (파타야)",
+            "rank": 4,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "recommended_at": "오후 6시~오후 7시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
           "episode_title": "SF09 (2M_09) — “고작 4.5세대” 비웃던 한국, KF-21에 AI 무인기 12대+국산 AI 반도체까지 × 양면 55도 조약돌 손난로",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1vrGhr64y6aYzC0gLKJxxzQoKOzm4FNLL",
-          "schedule_note": "[2026-12-25(금)] 권장 예약: 오늘 20:00 KST (트랙 C 2분 다큐 역주행+커머스 정규 슬롯) · 쿠팡 인플루언서 (리얼9) · Tolog 순번: 9 (https://tolog.kr/realism/9)",
+          "schedule_note": "[2026-12-31(목)] 권장 예약: 오늘 20:00 KST (트랙 C 2분 다큐 역주행+커머스 정규 슬롯) · 쿠팡 인플루언서 (리얼9) · Tolog 순번: 9 (https://tolog.kr/realism/9)",
           "videos": [
             {
               "name": "SF09_KF21_AI무인편대_카일럿_V2(1).mp4",
@@ -981,18 +1071,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-13 19:00",
+          "publish_status": "ready",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 180923,
-          "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
+          "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-31",
+            "date_label": "2026-12-31(목)",
+            "time_pattaya": "오후 6시 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
           "episode_title": "SF07 (2M_07) — “찍어내는 수준입니다” KF-21 벌써 6대 인도 × KAI FASS 0.025mm × 100% 국내산 충전드릴",
           "updated_at": "2026-12-07",
           "folder_url": "https://drive.google.com/drive/folders/1F-piGh27Gx2hYKtSbxPP6we-y8OhgEne",
-          "schedule_note": "[2026-12-24(목)] 권장 예약: 오늘 20:00 KST (트랙 C 2분 다큐 정규 슬롯) · 쿠팡 인플루언서 (리얼8) · Tolog 순번: 8 (https://tolog.kr/realism/8)",
+          "schedule_note": "[2026-12-30(수)] 권장 예약: 오늘 20:00 KST (트랙 C 2분 다큐 정규 슬롯) · 쿠팡 인플루언서 (리얼8) · Tolog 순번: 8 (https://tolog.kr/realism/8)",
           "videos": [
             {
               "name": "SF07_KF21_6호기_FASS.mp4",
@@ -1065,11 +1165,21 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-07 16:03",
+          "publish_status": "ready",
           "yt_video_id": "5rM53phEF6o",
-          "yt_views": 370254,
-          "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유"
+          "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-30",
+            "date_label": "2026-12-30(수)",
+            "time_pattaya": "오후 6시 (파타야)",
+            "rank": 1,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "오후 6시 (파타야)",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF07_폴란드K2전차_유럽방산충격",
@@ -1081,7 +1191,7 @@
           "status": "ready",
           "pinned_date": "2026-12-23",
           "pinned_time_pattaya": "19:30",
-          "schedule_note": "[2026-12-23(수)] 오늘(수) 파타야 19:30 (한국 21:30 KST) 예약 발행 · 롱폼 본편 (15:55 · 2K · 1.66GB · mp4_gate0 PASS)",
+          "schedule_note": "[2027-01-08(금)] 오늘(수) 파타야 19:30 (한국 21:30 KST) 예약 발행 · 롱폼 본편 (15:55 · 2K · 1.66GB · mp4_gate0 PASS)",
           "thumbnail_guide": "독일 10년 기다릴 때 / 한국 K2 180대 완납 / 유럽 방산 대충격! (0822.psd 최종본)",
           "ab_titles": [
             "독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유",
@@ -1137,12 +1247,22 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "“K2전차.. 왜 벌써 왔나요” 취재하던 독일 기자도 경악한 ‘폴란드 덮은’ 360대 K-기갑 웨이브, 폴란드 전차병 딱 '한마디'에 전 유럽이 뒤집힌 진짜 이유",
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
-          "published_at": "2026-12-23 20:00",
-          "yt_views": 19608
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-08",
+            "date_label": "2027-01-08(금)",
+            "time_pattaya": "19:30",
+            "rank": 10,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #10",
+            "recommended_at": "19:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -1151,7 +1271,7 @@
           "track": "longform",
           "is_short": false,
           "status": "ready",
-          "schedule_note": "[2026-12-21(월)] 오늘(월) 파타야 19:30 (한국 21:30 KST) 예약 발행 · 롱폼 본편 (15:27 · 2K · 1.62GB · 소리 재편집본)",
+          "schedule_note": "[2027-01-07(목)] 오늘(월) 파타야 19:30 (한국 21:30 KST) 예약 발행 · 롱폼 본편 (15:27 · 2K · 1.62GB · 소리 재편집본)",
           "videos": [
             {
               "name": "LF06_일본핵잠_VLS_장보고3역전(1).mp4",
@@ -1214,22 +1334,32 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "pinned_date": "2026-12-21",
           "pinned_time_pattaya": "19:30",
           "thumbnail_guide": "日 550조 핵잠 만든다! 큰소리치더니 / 韓 괴물잠수함 15년 앞선 실물 충격 / 외신 이미 한국 승 경악한 진짜 이유 (0822.psd 최종본)",
           "yt_title": "일본 \"550조 쏟아 핵잠 개발\" 큰소리 치다가, 최근 한국의 '괴물' 잠수함이 15년 앞선 실물 최초공개하자 日군사전문가마저 '충격' 선언, 외신들 일제히 \"이미 한국 승리\"",
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
-          "published_at": "2026-12-21 21:30",
-          "yt_views": 25736
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-07",
+            "date_label": "2027-01-07(목)",
+            "time_pattaya": "19:30",
+            "rank": 9,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #9",
+            "recommended_at": "19:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
           "episode_title": "SF17 (1M · 역주행 연금) — 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ",
           "updated_at": "2026-12-19",
           "folder_url": "https://drive.google.com/drive/folders/1gZ7NCDFL_dTWC0WGab_mH9T9_oPSTIt6",
-          "schedule_note": "[2026-12-21(월)] [2026-12-20(일) 20:00 KST (파타야 18:00)] 이후 또는 정규 [2026-12-22(화) 09:00 KST (파타야 07:00)] 트랙 A 1분 역주행 연금 (58.70초 · 광고 0초 · 아웃트로 0초 · 유튜브 [관련 동영상] LF05 본편 연결 권장)",
+          "schedule_note": "[2027-01-05(화)] [2026-12-20(일) 20:00 KST (파타야 18:00)] 이후 또는 정규 [2026-12-22(화) 09:00 KST (파타야 07:00)] 트랙 A 1분 역주행 연금 (58.70초 · 광고 0초 · 아웃트로 0초 · 유튜브 [관련 동영상] LF05 본편 연결 권장)",
           "videos": [
             {
               "name": "SF17_1600도_전투기엔진.mp4",
@@ -1302,18 +1432,28 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
-          "published_at": "2026-12-21 12:00",
           "yt_video_id": "0HDwdnx9ipo",
-          "yt_views": 68101
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-05",
+            "date_label": "2027-01-05(화)",
+            "time_pattaya": "오후 6시 (파타야)",
+            "rank": 7,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #7",
+            "recommended_at": "오후 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF15_KF21_링크K_전술통신망",
           "episode_title": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
           "updated_at": "2026-12-18",
           "folder_url": "https://drive.google.com/drive/folders/1Hzr3TxObe_UpOepB2lIJylgP4WfWGKw3",
-          "schedule_note": "[2026-12-19(토)] 권장 예약: 12/20(일) 20:00 KST (12/18 PPL 보호 버퍼 이후 · 트랙 A 1분 역주행 연금 전용 · 57.66초 · 광고 0초)",
+          "schedule_note": "[2027-01-03(일)] 권장 예약: 12/20(일) 20:00 KST (12/18 PPL 보호 버퍼 이후 · 트랙 A 1분 역주행 연금 전용 · 57.66초 · 광고 0초)",
           "videos": [
             {
               "name": "SF15_KF21_링크K_전술통신망.mp4",
@@ -1399,250 +1539,24 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-19 19:00",
+          "publish_status": "ready",
           "yt_video_id": "VbrOBXeosPw",
-          "yt_views": 17730,
-          "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
+          "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-03",
+            "date_label": "2027-01-03(일)",
+            "time_pattaya": "오후 6시 (파타야)",
+            "rank": 5,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #5",
+            "recommended_at": "오후 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         }
       ],
-      "ct_schedule": [
-        {
-          "video_id": "skjkKI2uA-s",
-          "title": "[SF23] 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-30 15:18",
-          "is_short": true,
-          "track": "shorts",
-          "views": 617,
-          "ep_label": "SF23",
-          "draft_name": "SF23_FA50_모델하우스역관광"
-        },
-        {
-          "video_id": "5PplBZlPKm8",
-          "title": "[LF08] “중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
-          "status": "published",
-          "published_at": "2026-12-28 16:08",
-          "is_short": false,
-          "track": "longform",
-          "views": 15740,
-          "ep_label": "LF08",
-          "draft_name": "LF08_중국방공망무력화_K방공역전"
-        },
-        {
-          "video_id": "P1HD5XQYmCc",
-          "title": "(통합본) “KF21 단 1년만에 美 항공 100년 업적급”  실전 기동중 예상 못한 ‘급선회’ 포착되자 美·유럽도 韓이 앞섰다고 말한 진짜 이유",
-          "status": "published",
-          "published_at": "2026-12-26 14:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 53430
-        },
-        {
-          "video_id": "96D1FoNRnzo",
-          "title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-25 20:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 284551
-        },
-        {
-          "video_id": "bWKfO-ZNIl8",
-          "title": "[SF20] “한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-25 00:14",
-          "is_short": true,
-          "track": "shorts",
-          "views": 139141,
-          "ep_label": "SF20",
-          "draft_name": "SF20_컨테이너형천무"
-        },
-        {
-          "video_id": "V94wswYf0JE",
-          "title": "[LF07] “K2전차.. 왜 벌써 왔나요” 취재하던 독일 기자도 경악한 ‘폴란드 덮은’ 360대 K-기갑 웨이브, 폴란드 전차병 딱 '한마디'에 전 유럽이 뒤집힌 진짜 이유",
-          "status": "published",
-          "published_at": "2026-12-23 20:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 19608,
-          "ep_label": "LF07",
-          "draft_name": "LF07_폴란드K2전차_유럽방산충격"
-        },
-        {
-          "video_id": "xbuPNUh_IsA",
-          "title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
-          "status": "published",
-          "published_at": "2026-12-23 12:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 19735
-        },
-        {
-          "video_id": "GFkv1X4ht7E",
-          "title": "[SF19] 미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-22 17:53",
-          "is_short": true,
-          "track": "shorts",
-          "views": 12170,
-          "ep_label": "SF19",
-          "draft_name": "SF19_국산_장거리레이더"
-        },
-        {
-          "video_id": "kmAHRILsrA8",
-          "title": "일본 \"550조 쏟아 핵잠 개발\" 큰소리 치다가, 최근 한국의 '괴물' 잠수함이 15년 앞선 실물 최초공개하자 日군사전문가마저 '충격' 선언, 외신들 일제히 \"이미 한국 승리\"",
-          "status": "published",
-          "published_at": "2026-12-21 21:30",
-          "is_short": false,
-          "track": "longform",
-          "views": 25736
-        },
-        {
-          "video_id": "0HDwdnx9ipo",
-          "title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
-          "status": "published",
-          "published_at": "2026-12-21 12:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 68101
-        },
-        {
-          "video_id": "-4DaHh68RlY",
-          "title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-20 12:38",
-          "is_short": true,
-          "track": "shorts",
-          "views": 478365
-        },
-        {
-          "video_id": "VbrOBXeosPw",
-          "title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-19 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 17730
-        },
-        {
-          "video_id": "dVtN-63z7jE",
-          "title": "“공대공도 없는 KF-21이 전투기?” 비웃던 중국, 예상못한 한국 KF21의 마하4 괴물 국산 미사일 정체 드러나자 경악, 외신 “역대급 미사일” 극찬한 단 1초",
-          "status": "published",
-          "published_at": "2026-12-18 21:30",
-          "is_short": false,
-          "track": "longform",
-          "views": 39550
-        },
-        {
-          "video_id": "xZuoISsX2NE",
-          "title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-18 09:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 22631
-        },
-        {
-          "video_id": "sw25OvSLX1U",
-          "title": "“K9=적자(?)” 비웃던 中 자주포 실사격 까봤더니 오히려 역관광 당한 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-17 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 9533
-        },
-        {
-          "video_id": "l46HZIMt6k8",
-          "title": "미국이 10년 포기한 '제트엔진 포탄' 한국이 뚫자 경악한 진짜 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-16 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 7356
-        },
-        {
-          "video_id": "IeVLIr46c9E",
-          "title": "한국이 '2,000원 레이저' 심장까지 독자 개발하자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-15 21:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 25668
-        },
-        {
-          "video_id": "x44hlWELUfQ",
-          "title": "“K9, 포탄이 아닌 미사일을 쏘네요” 美 10년 포기한 ‘100km 제트포탄’ 韓 뚫자 中 “이건 반칙” 경악한 이유",
-          "status": "published",
-          "published_at": "2026-12-15 19:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 27848
-        },
-        {
-          "video_id": "UKw805NMnPo",
-          "title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-13 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 180923
-        },
-        {
-          "video_id": "cV7Qa-yUcL4",
-          "title": "美만 만든다던 괴물 전자전기, 한국이 직접 개발하자 전세계가 경악한 진짜 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-12 00:26",
-          "is_short": true,
-          "track": "shorts",
-          "views": 69592
-        },
-        {
-          "video_id": "coOvbS8IVXw",
-          "title": "KF-21 전투기 초비상(?), 유럽 “티타늄 못준다” 하자 KAI 단 5개월 만에 6호기 끝낸 충격 이유! 100년 독점 깬 ‘꿈의 물질’에 中 경악",
-          "status": "published",
-          "published_at": "2026-12-09 19:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 28729
-        },
-        {
-          "video_id": "5rM53phEF6o",
-          "title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
-          "status": "published",
-          "published_at": "2026-12-07 16:03",
-          "is_short": true,
-          "track": "shorts",
-          "views": 370254
-        },
-        {
-          "video_id": "ti3-nGVCwRk",
-          "title": "“오직 美 그리고 韓” 마하 6 괴물엔진에 中 초비상사태!! 28조 핵잠까지 터지자 생방송 방송중단위기 EU 의원 “한국의 모든것을 우리는 보고 배워야한다”",
-          "status": "published",
-          "published_at": "2026-12-07 15:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 13949
-        },
-        {
-          "video_id": "qxjRyKAIRWU",
-          "title": "美 “KF21 부품 못줘”, 韓 “오히려좋아” 120년 항공역사중 최초로 한국 선정 에中 ·日  “완전히 생각조차 못했다” 경악",
-          "status": "published",
-          "published_at": "2026-12-07 14:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 100002
-        },
-        {
-          "video_id": "_Sfylzbu5-4",
-          "title": "중동, 천궁 또 실전 대박… “세계최고” 대놓고 극찬하자 사우디가 한국에 매달린 이유ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-04 19:39",
-          "is_short": true,
-          "track": "shorts",
-          "views": 24218
-        }
-      ],
+      "ct_schedule": [],
       "capcut_queue": [
         {
           "draft_name": "LF09_천무_유럽330문_발트해실사격",
@@ -3890,13 +3804,23 @@
           "updated_at": "2026-12-29",
           "pinned_date": "2026-12-29",
           "pinned_time_pattaya": "17:00",
-          "publish_status": "published",
+          "publish_status": "ready",
           "schedule_note": "[2027-01-13(수)]",
           "yt_title": "屋根のない木造舞台が400年腐らない？｜清水寺の床勾配",
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
-          "published_at": "2026-12-29 19:00",
-          "yt_views": 16359
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-13",
+            "date_label": "2027-01-13(수)",
+            "time_pattaya": "17:00",
+            "rank": 15,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #15",
+            "recommended_at": "17:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -3993,12 +3917,22 @@
           "updated_at": "2026-12-27",
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "17:00",
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_video_id": "gseERiS9TTo",
           "yt_title": "滑走路の真下を現役の高速道路が貫く？｜成田空港の地下化",
           "schedule_note": "[2027-01-12(화)]",
-          "published_at": "2026-12-25 19:00",
-          "yt_views": 1490
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-12",
+            "date_label": "2027-01-12(화)",
+            "time_pattaya": "17:00",
+            "rank": 14,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #14",
+            "recommended_at": "17:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP15_Linear_Shinagawa_40m",
@@ -4093,13 +4027,23 @@
           "updated_at": "2026-12-24",
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "17:00",
-          "publish_status": "published",
+          "publish_status": "ready",
           "schedule_note": "[2027-01-11(월)]",
           "yt_title": "走る新幹線を止めず真下40mを掘る？｜リニア品川駅工事",
           "yt_video_id": "1RIJAOSFfTw",
           "yt_reported_at": "2026-12-25 03:34",
-          "published_at": "2026-12-27 19:00",
-          "yt_views": 1501
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-11",
+            "date_label": "2027-01-11(월)",
+            "time_pattaya": "17:00",
+            "rank": 13,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #13",
+            "recommended_at": "17:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF04(L)_Tokyo_Subway_Earthquake_Joint",
@@ -4198,14 +4142,24 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "published",
+          "publish_status": "ready",
           "schedule_note": "[2027-01-10(일)]",
           "pinned_date": "2026-12-26",
           "pinned_time_pattaya": "17:00",
           "yt_video_id": "z5Mwmb2k-Tg",
           "yt_title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手",
-          "published_at": "2026-12-26 19:00",
-          "yt_views": 1253
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-10",
+            "date_label": "2027-01-10(일)",
+            "time_pattaya": "17:00",
+            "rank": 12,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #12",
+            "recommended_at": "17:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF03(L)_Tokyo_Subway_6m_Flood_Defense",
@@ -4304,15 +4258,25 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "published",
+          "publish_status": "ready",
           "schedule_note": "[2027-01-09(토)]",
           "pinned_date": "2026-12-24",
           "pinned_time_pattaya": "17:00",
           "yt_title": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁",
           "yt_video_id": "a0yy6Qv6Cl8",
           "yt_reported_at": "2026-12-22 06:47",
-          "published_at": "2026-12-24 19:00",
-          "yt_views": 1312
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-09",
+            "date_label": "2027-01-09(토)",
+            "time_pattaya": "17:00",
+            "rank": 11,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #11",
+            "recommended_at": "17:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
@@ -4415,13 +4379,23 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "published",
+          "publish_status": "ready",
           "schedule_note": "[2027-01-08(금)]",
           "yt_video_id": "JnXXoegzILU",
           "yt_title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
           "yt_reported_at": "2026-12-21 13:17",
-          "published_at": "2026-12-23 19:00",
-          "yt_views": 1458
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-08",
+            "date_label": "2027-01-08(금)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 10,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #10",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF01(L)_Tokyo_Subway_94cm_Underpinning",
@@ -4520,15 +4494,25 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "published",
+          "publish_status": "ready",
           "schedule_note": "[2027-01-07(목)]",
           "pinned_date": "2026-12-22",
           "pinned_time_pattaya": "17:00",
           "yt_title": "東京地下鉄、隙間94cmの真下を運休ゼロで掘った衝撃工法",
           "yt_video_id": "Ai0zv-8yk68",
           "yt_reported_at": "2026-12-22 06:46",
-          "published_at": "2026-12-22 19:00",
-          "yt_views": 1984
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-07",
+            "date_label": "2027-01-07(목)",
+            "time_pattaya": "17:00",
+            "rank": 9,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #9",
+            "recommended_at": "17:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -4636,12 +4620,22 @@
             "[필수] 설명란 7챕터 타임라인(00:00~08:28) 및 고정댓글 정상 노출 확인."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "published",
+          "publish_status": "ready",
           "schedule_note": "[2027-01-06(수)]",
           "yt_video_id": "Mqj2scwLEEg",
           "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
-          "published_at": "2026-12-21 19:00",
-          "yt_views": 91
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-06",
+            "date_label": "2027-01-06(수)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 8,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #8",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -4757,11 +4751,21 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
           "yt_video_id": "kqVMtD6af84",
-          "published_at": "2026-12-19 19:00",
-          "yt_views": 3937
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-05",
+            "date_label": "2027-01-05(화)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 7,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #7",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -4873,11 +4877,21 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_video_id": "jgqtWUA8opQ",
           "yt_title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造",
-          "published_at": "2026-12-18 18:42",
-          "yt_views": 2560
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-04",
+            "date_label": "2027-01-04(월)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 6,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #6",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -4989,11 +5003,21 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_video_id": "G9JPGhpTyx4",
           "yt_title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか",
-          "published_at": "2026-12-17 19:00",
-          "yt_views": 4517
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-03",
+            "date_label": "2027-01-03(일)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 5,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #5",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -5105,11 +5129,21 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_video_id": "YK9yYRLwBYE",
           "yt_title": "すでに14m沈み続けている海上空港で、なぜ1.7kmの建物が全く傾かないのか",
-          "published_at": "2026-12-16 19:00",
-          "yt_views": 1281
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-02",
+            "date_label": "2027-01-02(토)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 4,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -5221,11 +5255,21 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_video_id": "vk6QNpErc0g",
           "yt_title": "水深63mの海底に壁を築いたのに、なぜ中央に300mの隙間を空けたのか",
-          "published_at": "2026-12-12 19:00",
-          "yt_views": 8099
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -5337,11 +5381,21 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_video_id": "i5lIjzJ7ngc",
           "yt_title": "海面下60mの泥の海底に、なぜ直径14mのトンネルが崩れず通っているのか",
-          "published_at": "2026-12-14 19:00",
-          "yt_views": 11176
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-31",
+            "date_label": "2026-12-31(목)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "schema_version": "1.0",
@@ -5454,195 +5508,24 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_video_id": "DB1JZA4epU4",
           "yt_title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
-          "published_at": "2026-12-15 19:00",
-          "yt_views": 1563
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-30",
+            "date_label": "2026-12-30(수)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 1,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          }
         }
       ],
-      "ct_schedule": [
-        {
-          "video_id": "d3ov-o_mBfs",
-          "title": "屋根のない木造舞台が400年腐らない？｜清水寺の床勾配",
-          "status": "published",
-          "published_at": "2026-12-29 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 16359
-        },
-        {
-          "video_id": "1RIJAOSFfTw",
-          "title": "走る新幹線を止めず真下40mを掘る？｜リニア品川駅工事",
-          "status": "published",
-          "published_at": "2026-12-27 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1501
-        },
-        {
-          "video_id": "z5Mwmb2k-Tg",
-          "title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手",
-          "status": "published",
-          "published_at": "2026-12-26 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1253
-        },
-        {
-          "video_id": "gseERiS9TTo",
-          "title": "滑走路の真下を現役の高速道路が貫く？｜成田空港の地下化",
-          "status": "published",
-          "published_at": "2026-12-25 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1490
-        },
-        {
-          "video_id": "a0yy6Qv6Cl8",
-          "title": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁",
-          "status": "published",
-          "published_at": "2026-12-24 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1312
-        },
-        {
-          "video_id": "JnXXoegzILU",
-          "title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
-          "status": "published",
-          "published_at": "2026-12-23 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1458
-        },
-        {
-          "video_id": "Ai0zv-8yk68",
-          "title": "東京地下鉄、隙間94cmの真下を運休ゼロで掘った衝撃工法",
-          "status": "published",
-          "published_at": "2026-12-22 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1984
-        },
-        {
-          "video_id": "Mqj2scwLEEg",
-          "title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
-          "status": "published",
-          "published_at": "2026-12-21 19:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 91
-        },
-        {
-          "video_id": "kqVMtD6af84",
-          "title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
-          "status": "published",
-          "published_at": "2026-12-19 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 3937
-        },
-        {
-          "video_id": "jgqtWUA8opQ",
-          "title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造",
-          "status": "published",
-          "published_at": "2026-12-18 18:42",
-          "is_short": true,
-          "track": "shorts",
-          "views": 2560
-        },
-        {
-          "video_id": "G9JPGhpTyx4",
-          "title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか",
-          "status": "published",
-          "published_at": "2026-12-17 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 4517
-        },
-        {
-          "video_id": "YK9yYRLwBYE",
-          "title": "すでに14m沈み続けている海上空港で、なぜ1.7kmの建物が全く傾かないのか",
-          "status": "published",
-          "published_at": "2026-12-16 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1281
-        },
-        {
-          "video_id": "DB1JZA4epU4",
-          "title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
-          "status": "published",
-          "published_at": "2026-12-15 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1563
-        },
-        {
-          "video_id": "i5lIjzJ7ngc",
-          "title": "海面下60mの泥の海底に、なぜ直径14mのトンネルが崩れず通っているのか",
-          "status": "published",
-          "published_at": "2026-12-14 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 11176
-        },
-        {
-          "video_id": "2XuMathNBb4",
-          "title": "釘ゼロで、2本の木を何百年も外れなくする日本の最強木組み「金輪継ぎ」",
-          "status": "published",
-          "published_at": "2026-12-13 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 11276
-        },
-        {
-          "video_id": "vk6QNpErc0g",
-          "title": "水深63mの海底に壁を築いたのに、なぜ中央に300mの隙間を空けたのか",
-          "status": "published",
-          "published_at": "2026-12-12 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 8099
-        },
-        {
-          "video_id": "G0mcPvSV6oc",
-          "title": "数万トンの高層ビルを、なぜ柔らかいゴムの上に乗せるのか",
-          "status": "published",
-          "published_at": "2026-12-11 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1329
-        },
-        {
-          "video_id": "xqAXMrgaNh0",
-          "title": "新幹線のトンネル入口にある「穴だらけの箱」が防いでいる“爆発”の正体",
-          "status": "published",
-          "published_at": "2026-12-07 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1477
-        },
-        {
-          "video_id": "JP4mfaoYLOU",
-          "title": "東京の地下50mに隠された、500トンの柱59本「地下神殿」の正体",
-          "status": "published",
-          "published_at": "2026-12-05 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1393
-        },
-        {
-          "video_id": "LMIH7Gw_9gs",
-          "title": "1,300年間、大地震で一度も倒れていない木造の塔の秘密",
-          "status": "published",
-          "published_at": "2026-12-03 21:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1476
-        }
-      ],
+      "ct_schedule": [],
       "capcut_queue": []
     },
     {
@@ -14538,11 +14421,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 16:26:42 KST",
+  "ct_synced_at": "2026-12-30 16:41:56 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 14:26",
+    "updated_at": "2026-12-30 14:41",
     "scanned_at": "2026-12-30T06:09:52.000Z",
-    "total_missing": 4,
+    "total_missing": 2,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14553,529 +14436,9 @@
         "mono": "리",
         "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
         "has_lf": true,
-        "youtube_sf": {
-          "id": "skjkKI2uA-s",
-          "title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/skjkKI2uA-s/maxresdefault.jpg",
-          "date": "12/30",
-          "date_ymd": "2026-12-30",
-          "days_ago": 0,
-          "url": "https://www.youtube.com/watch?v=skjkKI2uA-s",
-          "is_scheduled": false,
-          "is_long": false,
-          "duration_sec": 114,
-          "hub_episode_id": "SF23_FA50_모델하우스역관광",
-          "hub_episode_title": "SF23 (2M · 리얼21) — 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
-          "video_filename": "SF23_FA50_모델하우스역관광.mp4",
-          "local_mp4_matched": false
-        },
-        "youtube_lf": {
-          "id": "5PplBZlPKm8",
-          "title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
-          "thumb": "https://i.ytimg.com/vi/5PplBZlPKm8/maxresdefault.jpg",
-          "date": "12/28",
-          "date_ymd": "2026-12-28",
-          "days_ago": 2,
-          "url": "https://www.youtube.com/watch?v=5PplBZlPKm8",
-          "is_scheduled": false,
-          "is_long": true,
-          "duration_sec": 1492,
-          "hub_episode_id": "LF08_중국방공망무력화_K방공역전",
-          "hub_episode_title": "LF08 (롱폼) — \"중국산 샀다가 큰일났다\" 실전서 눈 먼 중국 방공망, 전 세계가 한국 천궁-2로 급히 갈아탄 진짜 이유",
-          "video_filename": "LF08_중국방공망무력화_K방공역전.mp4 (2K · 24:51 · Drive 업로드)",
-          "local_mp4_matched": false
-        },
-        "episodes": [
-          {
-            "yt": {
-              "id": "skjkKI2uA-s",
-              "title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/skjkKI2uA-s/maxresdefault.jpg",
-              "date": "12/30",
-              "date_ymd": "2026-12-30",
-              "days_ago": 0,
-              "url": "https://www.youtube.com/watch?v=skjkKI2uA-s",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 114,
-              "hub_episode_id": "SF23_FA50_모델하우스역관광",
-              "hub_episode_title": "SF23 (2M · 리얼21) — 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
-              "video_filename": "SF23_FA50_모델하우스역관광.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "missing",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
-                "scanned_date": "12/26"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-                "status": "scheduled",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7억 달러 추가 계약, 말레이시아 국빈급 호위, 그리고 AI 무인 편대 지휘까지 실전과 연비 효율로 완벽히 뒤집어 버렸습니다.",
-                "scanned_date": "12/30 13:09"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 #경공격기 #밀리터리 #리얼리즘",
-                "scanned_date": "12/30"
-              }
-            ],
-            "missing_count": 1
-          },
-          {
-            "yt": {
-              "id": "5PplBZlPKm8",
-              "title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
-              "thumb": "https://i.ytimg.com/vi/5PplBZlPKm8/maxresdefault.jpg",
-              "date": "12/28",
-              "date_ymd": "2026-12-28",
-              "days_ago": 2,
-              "url": "https://www.youtube.com/watch?v=5PplBZlPKm8",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 1492,
-              "hub_episode_id": "LF08_중국방공망무력화_K방공역전",
-              "hub_episode_title": "LF08 (롱폼) — \"중국산 샀다가 큰일났다\" 실전서 눈 먼 중국 방공망, 전 세계가 한국 천궁-2로 급히 갈아탄 진짜 이유",
-              "video_filename": "LF08_중국방공망무력화_K방공역전.mp4 (2K · 24:51 · Drive 업로드)",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/videos",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
-                "scanned_date": "12/23"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "게시물 20개",
-                "scanned_date": "12/30"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "P1HD5XQYmCc",
-              "title": "(통합본) “KF21 단 1년만에 美 항공 100년 업적급”  실전 기동중 예상 못한 ‘급선회’ 포착되자 美·유럽도 韓이 앞섰다고 말한 진짜 이유",
-              "thumb": "https://i.ytimg.com/vi/P1HD5XQYmCc/maxresdefault.jpg",
-              "date": "12/26",
-              "date_ymd": "2026-12-26",
-              "days_ago": 4,
-              "url": "https://www.youtube.com/watch?v=P1HD5XQYmCc",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 4205,
-              "hub_episode_id": "LF_통합본_261227_K항공우주",
-              "hub_episode_title": "LF 통합본 (70분) — “한국 전투기? 10년 안에 못 난다” 비웃던 강대국들이 KF-21 양산·AI 무인편대 보고 경악한 진짜 이유 (통합본)",
-              "video_filename": "LF_통합본_261227_K항공우주_2K.mp4 (2K · 1:10:04 · 로컬 D:\\캡컷\\내보내기\\)",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/videos",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
-                "scanned_date": "12/23"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": true,
-                "scanned_ok": true,
-                "scanned_title": "게시물 20개",
-                "scanned_date": "12/30"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "96D1FoNRnzo",
-              "title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/96D1FoNRnzo/maxresdefault.jpg",
-              "date": "12/25",
-              "date_ymd": "2026-12-25",
-              "days_ago": 5,
-              "url": "https://www.youtube.com/watch?v=96D1FoNRnzo",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 126,
-              "hub_episode_id": "SF21_수동형레이더기만재밍",
-              "hub_episode_title": "SF21 (2M · 리얼20) — “KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ",
-              "video_filename": "SF21_수동형레이더기만재밍.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-                "scanned_date": "12/26"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-                "scanned_date": "12/26"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
-                "scanned_date": "12/26"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "bWKfO-ZNIl8",
-              "title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/bWKfO-ZNIl8/maxresdefault.jpg",
-              "date": "12/25",
-              "date_ymd": "2026-12-25",
-              "days_ago": 5,
-              "url": "https://www.youtube.com/watch?v=bWKfO-ZNIl8",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 119,
-              "hub_episode_id": "SF20_컨테이너형천무",
-              "hub_episode_title": "SF20 (2M · 리얼19) — “한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
-              "video_filename": "SF20_컨테이너형천무(2).mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ 평범한 20피트 화물 컨테이너 뚜껑이 열리자 안에서 천무 다연장 로켓 발사대가 솟아오릅니다. 조 단위 군함을 새로 짓지 않고도 상륙함·무인 함정을 몇 시간 만에 미사일 전함으로 바꿔버리는 한국식 가성비 공학, 미국 앞바다 해상 실사격으로 먼저 증명해 버렸습니다.",
-                "scanned_date": "12/24"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ 평범한 20피트 화물 컨테이너 뚜껑이 열리자 안에서 천무 다연장 로켓 발사대가 솟아오릅니다. 조 단위 군함을 새로 짓지 않고도 상륙함·무인 함정을 몇 시간 만에 미사일 전함으로 바꿔버리는 한국식 가성비 공학, 미국 앞바다 해상 실사격으로 먼저 증명해 버렸습니다.",
-                "scanned_date": "12/24"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공학🔥 #천무 #컨테이너미사일 #K방산 #한화에어로스페이스 #리얼리즘",
-                "scanned_date": "12/24"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "xbuPNUh_IsA",
-              "title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
-              "thumb": "https://i.ytimg.com/vi/xbuPNUh_IsA/maxresdefault.jpg",
-              "date": "12/23",
-              "date_ymd": "2026-12-23",
-              "days_ago": 7,
-              "url": "https://www.youtube.com/watch?v=xbuPNUh_IsA",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 114,
-              "hub_episode_id": "SF18_페루잠수함_JMW드라이기",
-              "hub_episode_title": "SF18 (2M · 리얼12) — 잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ",
-              "video_filename": "SF18_페루잠수함_JMW드라이기.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로 뒤엎어 버렸습니다.",
-                "scanned_date": "12/24"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "잠수함 기술료까지 깎아줬는데 한국이 웃고 유럽만 경악한 진짜 이유🚢 독일·프랑스가 40년 독점하던 남미 안방을 한국 HD현대중공업이 2조 원 잠수함 공동건조로 통째로 뒤엎어 버렸습니다.",
-                "scanned_date": "12/24"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "잠수함 기술료 깎아주자 유럽이 경악한 진짜 이유ㄷㄷ #한국방산 #K잠수함 #HD현대중공업 #밀리터리 #항공모터드라이기",
-                "scanned_date": "12/24"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "V94wswYf0JE",
-              "title": "“K2전차.. 왜 벌써 왔나요” 취재하던 독일 기자도 경악한 ‘폴란드 덮은’ 360대 K-기갑 웨이브, 폴란드 전차병 딱 '한마디'에 전 유럽이 뒤집힌 진짜 이유",
-              "thumb": "https://i.ytimg.com/vi/V94wswYf0JE/maxresdefault.jpg",
-              "date": "12/23",
-              "date_ymd": "2026-12-23",
-              "days_ago": 7,
-              "url": "https://www.youtube.com/watch?v=V94wswYf0JE",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 956,
-              "hub_episode_id": "LF07_폴란드K2전차_유럽방산충격",
-              "hub_episode_title": "LF07 (롱폼) — 독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유",
-              "video_filename": "LF07_폴란드K2전차_유럽방산충격.mp4 (2K · 15:55 · 로컬 내보내기)",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
-                "scanned_date": "12/23"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
-                "scanned_date": "12/23"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍",
-                "scanned_date": "12/23"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "GFkv1X4ht7E",
-              "title": "미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/GFkv1X4ht7E/maxresdefault.jpg",
-              "date": "12/22",
-              "date_ymd": "2026-12-22",
-              "days_ago": 8,
-              "url": "https://www.youtube.com/watch?v=GFkv1X4ht7E",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 57,
-              "hub_episode_id": "",
-              "hub_episode_title": "",
-              "video_filename": "",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-                "scanned_date": "12/22"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-                "scanned_date": "12/22"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "미국이 그냥 사서 쓰라던 레이더, 한국이 세계 5번째로 뚫어버린 이유ㄷㄷ",
-                "scanned_date": "12/22"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
-              "id": "0HDwdnx9ipo",
-              "title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
-              "thumb": "https://i.ytimg.com/vi/0HDwdnx9ipo/maxresdefault.jpg",
-              "date": "12/21",
-              "date_ymd": "2026-12-21",
-              "days_ago": 9,
-              "url": "https://www.youtube.com/watch?v=0HDwdnx9ipo",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 59,
-              "hub_episode_id": "SF17_1600도_전투기엔진",
-              "hub_episode_title": "SF17 (1M · 역주행 연금) — 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ",
-              "video_filename": "SF17_1600도_전투기엔진.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "이 게시물에는 텍스트가 없습니다",
-                "scanned_date": "12/21"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "missing",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7",
-                "scanned_date": "12/30"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7721546366584900882",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "한국이 '24,000파운드' 엔진 발표하자 중국이 경악한 진짜 이유ㄷㄷ #KF21 #전투기엔진 #K방산 #국산화 #밀리터리",
-                "scanned_date": "12/21"
-              }
-            ],
-            "missing_count": 1
-          }
-        ],
+        "youtube_sf": null,
+        "youtube_lf": null,
+        "episodes": [],
         "scheduled_sf": [],
         "scheduled_lf": [],
         "platforms": [
@@ -15085,12 +14448,12 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "missing",
+            "status": "unknown",
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
             "scanned_date": "12/26",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "facebook",
@@ -15098,12 +14461,12 @@
             "name": "페북",
             "launch": "meta_business",
             "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-            "status": "scheduled",
+            "status": "unknown",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7억 달러 추가 계약, 말레이시아 국빈급 호위, 그리고 AI 무인 편대 지휘까지 실전과 연비 효율로 완벽히 뒤집어 버렸습니다.",
-            "scanned_date": "12/30 13:09",
-            "missing_count": 1
+            "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7",
+            "scanned_date": "12/30",
+            "missing_count": 0
           },
           {
             "id": "tiktok",
@@ -15111,15 +14474,15 @@
             "name": "틱톡",
             "launch": "tiktok",
             "profile_url": "https://www.tiktok.com/@reallismkr",
-            "status": "ok",
+            "status": "unknown",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 #경공격기 #밀리터리 #리얼리즘",
+            "scanned_title": "게시물 20개",
             "scanned_date": "12/30",
             "missing_count": 0
           }
         ],
-        "missing_count": 2
+        "missing_count": 0
       },
       {
         "hub_ch_id": "06_beastmode",
