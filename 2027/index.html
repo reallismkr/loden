@@ -332,8 +332,11 @@
   .tint-dot {
     width: 16px; height: 16px; border-radius: 50%;
     border: 1px solid rgba(15,23,42,0.14); cursor: pointer; padding: 0;
+    caret-color: transparent; user-select: none; -webkit-user-select: none;
     transition: transform 0.18s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.18s ease;
   }
+  .tint-dot:focus:not(:focus-visible) { outline: none; }
+  button { caret-color: transparent; }
   .tint-dot:hover { transform: scale(1.2); }
   .tint-dot.active { transform: scale(1.14); box-shadow: 0 0 0 2px var(--bg-base), 0 0 0 3.5px var(--text); }
   .td-light   { background: linear-gradient(135deg, #ffffff, #cbd5e1); }
