@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 14:11 (파타야)",
+  "updated_at": "2026-12-30 14:26 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3890,23 +3890,13 @@
           "updated_at": "2026-12-29",
           "pinned_date": "2026-12-29",
           "pinned_time_pattaya": "17:00",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2027-01-13(수)]",
           "yt_title": "屋根のない木造舞台が400年腐らない？｜清水寺の床勾配",
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-13",
-            "date_label": "2027-01-13(수)",
-            "time_pattaya": "17:00",
-            "rank": 15,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #15",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-29 19:00",
+          "yt_views": 16359
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -4003,22 +3993,12 @@
           "updated_at": "2026-12-27",
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "17:00",
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_video_id": "gseERiS9TTo",
           "yt_title": "滑走路の真下を現役の高速道路が貫く？｜成田空港の地下化",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-12",
-            "date_label": "2027-01-12(화)",
-            "time_pattaya": "17:00",
-            "rank": 14,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #14",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2027-01-12(화)]"
+          "schedule_note": "[2027-01-12(화)]",
+          "published_at": "2026-12-25 19:00",
+          "yt_views": 1490
         },
         {
           "episode_id": "EP15_Linear_Shinagawa_40m",
@@ -4113,23 +4093,13 @@
           "updated_at": "2026-12-24",
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "17:00",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2027-01-11(월)]",
           "yt_title": "走る新幹線を止めず真下40mを掘る？｜リニア品川駅工事",
           "yt_video_id": "1RIJAOSFfTw",
           "yt_reported_at": "2026-12-25 03:34",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-11",
-            "date_label": "2027-01-11(월)",
-            "time_pattaya": "17:00",
-            "rank": 13,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #13",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-27 19:00",
+          "yt_views": 1501
         },
         {
           "episode_id": "SF04(L)_Tokyo_Subway_Earthquake_Joint",
@@ -4228,24 +4198,14 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2027-01-10(일)]",
           "pinned_date": "2026-12-26",
           "pinned_time_pattaya": "17:00",
           "yt_video_id": "z5Mwmb2k-Tg",
           "yt_title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-10",
-            "date_label": "2027-01-10(일)",
-            "time_pattaya": "17:00",
-            "rank": 12,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #12",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-26 19:00",
+          "yt_views": 1253
         },
         {
           "episode_id": "SF03(L)_Tokyo_Subway_6m_Flood_Defense",
@@ -4344,25 +4304,15 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2027-01-09(토)]",
           "pinned_date": "2026-12-24",
           "pinned_time_pattaya": "17:00",
           "yt_title": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁",
           "yt_video_id": "a0yy6Qv6Cl8",
           "yt_reported_at": "2026-12-22 06:47",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-09",
-            "date_label": "2027-01-09(토)",
-            "time_pattaya": "17:00",
-            "rank": 11,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #11",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-24 19:00",
+          "yt_views": 1312
         },
         {
           "episode_id": "SF02(L)_Tokyo_Subway_Roppongi_42m",
@@ -4465,23 +4415,13 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2027-01-08(금)]",
           "yt_video_id": "JnXXoegzILU",
           "yt_title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
           "yt_reported_at": "2026-12-21 13:17",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-08",
-            "date_label": "2027-01-08(금)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 10,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #10",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-23 19:00",
+          "yt_views": 1458
         },
         {
           "episode_id": "SF01(L)_Tokyo_Subway_94cm_Underpinning",
@@ -4580,25 +4520,15 @@
             "[필수] YouTube Studio에서 「관련 동영상(Related Video)」을 본편 롱폼 LF01 (東京の地下42m、13路線が重なる立体迷宮の6つの構造)으로 직결 연결할 것."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2027-01-07(목)]",
           "pinned_date": "2026-12-22",
           "pinned_time_pattaya": "17:00",
           "yt_title": "東京地下鉄、隙間94cmの真下を運休ゼロで掘った衝撃工法",
           "yt_video_id": "Ai0zv-8yk68",
           "yt_reported_at": "2026-12-22 06:46",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-07",
-            "date_label": "2027-01-07(목)",
-            "time_pattaya": "17:00",
-            "rank": 9,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #9",
-            "recommended_at": "17:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-22 19:00",
+          "yt_views": 1984
         },
         {
           "episode_id": "LF01_Tokyo_Subway_42m",
@@ -4706,22 +4636,12 @@
             "[필수] 설명란 7챕터 타임라인(00:00~08:28) 및 고정댓글 정상 노출 확인."
           ],
           "updated_at": "2026-12-21",
-          "publish_status": "ready",
+          "publish_status": "published",
           "schedule_note": "[2027-01-06(수)]",
           "yt_video_id": "Mqj2scwLEEg",
           "yt_title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-06",
-            "date_label": "2027-01-06(수)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 8,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #8",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-21 19:00",
+          "yt_views": 91
         },
         {
           "schema_version": "1.0",
@@ -4837,21 +4757,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
           "yt_video_id": "kqVMtD6af84",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-05",
-            "date_label": "2027-01-05(화)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 7,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #7",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-19 19:00",
+          "yt_views": 3937
         },
         {
           "schema_version": "1.0",
@@ -4963,21 +4873,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_video_id": "jgqtWUA8opQ",
           "yt_title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-04",
-            "date_label": "2027-01-04(월)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 6,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #6",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-18 18:42",
+          "yt_views": 2560
         },
         {
           "schema_version": "1.0",
@@ -5089,21 +4989,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_video_id": "G9JPGhpTyx4",
           "yt_title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-03",
-            "date_label": "2027-01-03(일)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 5,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #5",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-17 19:00",
+          "yt_views": 4517
         },
         {
           "schema_version": "1.0",
@@ -5215,21 +5105,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_video_id": "YK9yYRLwBYE",
           "yt_title": "すでに14m沈み続けている海上空港で、なぜ1.7kmの建物が全く傾かないのか",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-02",
-            "date_label": "2027-01-02(토)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 4,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #4",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-16 19:00",
+          "yt_views": 1281
         },
         {
           "schema_version": "1.0",
@@ -5341,21 +5221,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_video_id": "vk6QNpErc0g",
           "yt_title": "水深63mの海底に壁を築いたのに、なぜ中央に300mの隙間を空けたのか",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-01",
-            "date_label": "2027-01-01(금)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 3,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-12 19:00",
+          "yt_views": 8099
         },
         {
           "schema_version": "1.0",
@@ -5467,21 +5337,11 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_video_id": "i5lIjzJ7ngc",
           "yt_title": "海面下60mの泥の海底に、なぜ直径14mのトンネルが崩れず通っているのか",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-31",
-            "date_label": "2026-12-31(목)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 2,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-14 19:00",
+          "yt_views": 11176
         },
         {
           "schema_version": "1.0",
@@ -5594,24 +5454,195 @@
               ]
             }
           ],
-          "publish_status": "ready",
+          "publish_status": "published",
           "yt_video_id": "DB1JZA4epU4",
           "yt_title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-30",
-            "date_label": "2026-12-30(수)",
-            "time_pattaya": "오후 5시 (파타야)",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "오후 5시 (파타야)",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "published_at": "2026-12-15 19:00",
+          "yt_views": 1563
         }
       ],
-      "ct_schedule": [],
+      "ct_schedule": [
+        {
+          "video_id": "d3ov-o_mBfs",
+          "title": "屋根のない木造舞台が400年腐らない？｜清水寺の床勾配",
+          "status": "published",
+          "published_at": "2026-12-29 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 16359
+        },
+        {
+          "video_id": "1RIJAOSFfTw",
+          "title": "走る新幹線を止めず真下40mを掘る？｜リニア品川駅工事",
+          "status": "published",
+          "published_at": "2026-12-27 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1501
+        },
+        {
+          "video_id": "z5Mwmb2k-Tg",
+          "title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手",
+          "status": "published",
+          "published_at": "2026-12-26 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1253
+        },
+        {
+          "video_id": "gseERiS9TTo",
+          "title": "滑走路の真下を現役の高速道路が貫く？｜成田空港の地下化",
+          "status": "published",
+          "published_at": "2026-12-25 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1490
+        },
+        {
+          "video_id": "a0yy6Qv6Cl8",
+          "title": "東京の地下鉄はなぜ水没しない？海抜ゼロmを守る三重の防水壁",
+          "status": "published",
+          "published_at": "2026-12-24 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1312
+        },
+        {
+          "video_id": "JnXXoegzILU",
+          "title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
+          "status": "published",
+          "published_at": "2026-12-23 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1458
+        },
+        {
+          "video_id": "Ai0zv-8yk68",
+          "title": "東京地下鉄、隙間94cmの真下を運休ゼロで掘った衝撃工法",
+          "status": "published",
+          "published_at": "2026-12-22 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1984
+        },
+        {
+          "video_id": "Mqj2scwLEEg",
+          "title": "東京の地下42m、13路線が重なる立体迷宮の6つの構造",
+          "status": "published",
+          "published_at": "2026-12-21 19:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 91
+        },
+        {
+          "video_id": "kqVMtD6af84",
+          "title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
+          "status": "published",
+          "published_at": "2026-12-19 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 3937
+        },
+        {
+          "video_id": "jgqtWUA8opQ",
+          "title": "高速道路の20%は穴だった、豪雨でも水しぶきが消える構造",
+          "status": "published",
+          "published_at": "2026-12-18 18:42",
+          "is_short": true,
+          "track": "shorts",
+          "views": 2560
+        },
+        {
+          "video_id": "G9JPGhpTyx4",
+          "title": "厚さわずか8.1mで2億トンの水を止める黒部ダム、なぜ両端だけ直角に折れているのか",
+          "status": "published",
+          "published_at": "2026-12-17 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 4517
+        },
+        {
+          "video_id": "YK9yYRLwBYE",
+          "title": "すでに14m沈み続けている海上空港で、なぜ1.7kmの建物が全く傾かないのか",
+          "status": "published",
+          "published_at": "2026-12-16 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1281
+        },
+        {
+          "video_id": "DB1JZA4epU4",
+          "title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
+          "status": "published",
+          "published_at": "2026-12-15 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1563
+        },
+        {
+          "video_id": "i5lIjzJ7ngc",
+          "title": "海面下60mの泥の海底に、なぜ直径14mのトンネルが崩れず通っているのか",
+          "status": "published",
+          "published_at": "2026-12-14 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 11176
+        },
+        {
+          "video_id": "2XuMathNBb4",
+          "title": "釘ゼロで、2本の木を何百年も外れなくする日本の最強木組み「金輪継ぎ」",
+          "status": "published",
+          "published_at": "2026-12-13 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 11276
+        },
+        {
+          "video_id": "vk6QNpErc0g",
+          "title": "水深63mの海底に壁を築いたのに、なぜ中央に300mの隙間を空けたのか",
+          "status": "published",
+          "published_at": "2026-12-12 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 8099
+        },
+        {
+          "video_id": "G0mcPvSV6oc",
+          "title": "数万トンの高層ビルを、なぜ柔らかいゴムの上に乗せるのか",
+          "status": "published",
+          "published_at": "2026-12-11 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1329
+        },
+        {
+          "video_id": "xqAXMrgaNh0",
+          "title": "新幹線のトンネル入口にある「穴だらけの箱」が防いでいる“爆発”の正体",
+          "status": "published",
+          "published_at": "2026-12-07 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1477
+        },
+        {
+          "video_id": "JP4mfaoYLOU",
+          "title": "東京の地下50mに隠された、500トンの柱59本「地下神殿」の正体",
+          "status": "published",
+          "published_at": "2026-12-05 19:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1393
+        },
+        {
+          "video_id": "LMIH7Gw_9gs",
+          "title": "1,300年間、大地震で一度も倒れていない木造の塔の秘密",
+          "status": "published",
+          "published_at": "2026-12-03 21:00",
+          "is_short": true,
+          "track": "shorts",
+          "views": 1476
+        }
+      ],
       "capcut_queue": []
     },
     {
@@ -5733,13 +5764,23 @@
               "sha256_8": "084b8735"
             }
           ],
-          "publish_status": "published",
-          "schedule_note": "[2026-12-27(일)]",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-14(목)]",
           "yt_title": "Why Boston Spent $24B to Freeze Mud Solid Under Its Own Subway",
           "yt_video_id": "5q_fYSpd7w0",
           "yt_reported_at": "2026-12-27 13:25",
-          "published_at": "2026-12-27 22:00",
-          "yt_views": 20
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-14",
+            "date_label": "2027-01-14(목)",
+            "time_pattaya": "20:00",
+            "rank": 15,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #15",
+            "recommended_at": "20:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP15_Chicago_River_Reversal",
@@ -5850,24 +5891,34 @@
               "sha256_8": "ae86f0e9"
             }
           ],
-          "publish_status": "published",
-          "schedule_note": "[2026-12-26(토)]",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-13(수)]",
           "yt_title": "Why Engineers Sit Entire Skyscrapers on Giant Rubber Pads",
           "yt_video_id": "oJSkGWI50lM",
           "yt_reported_at": "2026-12-26 03:33",
-          "published_at": "2026-12-10 10:00",
-          "yt_views": 58
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-13",
+            "date_label": "2027-01-13(수)",
+            "time_pattaya": "20:00",
+            "rank": 14,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #14",
+            "recommended_at": "20:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF01L_NYC_Water_Tunnel_No3",
           "episode_title": "SF01(L) · Why NYC Spent 50 Years Digging 700 Feet Underground (LF01 파생 1호)",
           "updated_at": "2026-12-21",
           "duration_sec": 58.68,
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "derived_short",
           "is_short": true,
           "drive_url": "https://drive.google.com/drive/folders/18FIC7guzihjjuljDdqq1rfZ0FX8_FID4",
-          "schedule_note": "[2026-12-22(화)] ★필수: 업로드 직후 YouTube Studio → 쇼츠 세부정보 → 「관련 동영상(Related Video)」에서 본편 LF01 [Inside New York's 6 Hidden Underground Megastructures] 반드시 직결 연결! | 언어: English (United States) | 권장 시각: 22:00 KST (13:00 UTC / 20:00 ICT)",
+          "schedule_note": "[2027-01-10(일)] ★필수: 업로드 직후 YouTube Studio → 쇼츠 세부정보 → 「관련 동영상(Related Video)」에서 본편 LF01 [Inside New York's 6 Hidden Underground Megastructures] 반드시 직결 연결! | 언어: English (United States) | 권장 시각: 22:00 KST (13:00 UTC / 20:00 ICT)",
           "thumbnail_guide": "2.0s (700-ft vertical bedrock shaft dive + 'WHY NYC SPENT 50 YEARS / DIGGING 700 FT DEEP') or 42.0s (pressurized glowing cyan concrete tunnel with amber stress cracks)",
           "videos": [
             {
@@ -5953,19 +6004,29 @@
           "yt_title": "Why NYC Spent 50 Years Digging 700 Feet Underground",
           "yt_video_id": "WDuPgES1tIk",
           "yt_reported_at": "2026-12-22 11:03",
-          "published_at": "2026-12-25 22:00",
-          "yt_views": 362
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-10",
+            "date_label": "2027-01-10(일)",
+            "time_pattaya": "20:00",
+            "rank": 11,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #11",
+            "recommended_at": "20:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF02L_Grand_Central_M42_Vault",
           "episode_title": "SF02(L) · The Secret Room 10 Floors Under Grand Central (LF01 파생 2호)",
           "updated_at": "2026-12-21",
           "duration_sec": 58.01,
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "derived_short",
           "is_short": true,
           "drive_url": "https://drive.google.com/drive/folders/1x6DHyX2-fsVPUlz-gKk0z6uxCmD5T5d-",
-          "schedule_note": "[2026-12-23(수)] ★필수: 업로드 직후 YouTube Studio → 쇼츠 세부정보 → 「관련 동영상(Related Video)」에서 본편 LF01 [Inside New York's 6 Hidden Underground Megastructures] 반드시 직결 연결! | 언어: English (United States) | 권장 시각: 22:00 KST (13:00 UTC / 20:00 ICT)",
+          "schedule_note": "[2027-01-11(월)] ★필수: 업로드 직후 YouTube Studio → 쇼츠 세부정보 → 「관련 동영상(Related Video)」에서 본편 LF01 [Inside New York's 6 Hidden Underground Megastructures] 반드시 직결 연결! | 언어: English (United States) | 권장 시각: 22:00 KST (13:00 UTC / 20:00 ICT)",
           "thumbnail_guide": "2.2s (105-ft cutaway dive beneath Grand Central's stacked train tracks) or 28.0s (colossal 15-ton spinning copper rotary converters inside M42)",
           "videos": [
             {
@@ -6051,19 +6112,29 @@
           "yt_title": "The Secret Room 10 Floors Under Grand Central",
           "yt_video_id": "x0rSYV2anuA",
           "yt_reported_at": "2026-12-22 10:57",
-          "published_at": "2026-12-23 22:00",
-          "yt_views": 22
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-11",
+            "date_label": "2027-01-11(월)",
+            "time_pattaya": "20:00",
+            "rank": 12,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #12",
+            "recommended_at": "20:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF03L_NYC_Subway_Flood_Gates",
           "episode_title": "SF03(L) · How NYC Hid Flood Gates Under Its Sidewalks (LF01 파생 3호)",
           "updated_at": "2026-12-21",
           "duration_sec": 58.0,
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "derived_short",
           "is_short": true,
           "drive_url": "https://drive.google.com/drive/folders/1EST8-A7YGkyp6777xvNQPj9gfunkLF1S",
-          "schedule_note": "[2026-12-24(목)] ★필수: 업로드 직후 YouTube Studio → 쇼츠 세부정보 → 「관련 동영상(Related Video)」에서 본편 LF01 [Inside New York's 6 Hidden Underground Megastructures] 반드시 직결 연결! | 언어: English (United States) | 권장 시각: 22:00 KST (13:00 UTC / 20:00 ICT)",
+          "schedule_note": "[2027-01-12(화)] ★필수: 업로드 직후 YouTube Studio → 쇼츠 세부정보 → 「관련 동영상(Related Video)」에서 본편 LF01 [Inside New York's 6 Hidden Underground Megastructures] 반드시 직결 연결! | 언어: English (United States) | 권장 시각: 22:00 KST (13:00 UTC / 20:00 ICT)",
           "thumbnail_guide": "29.0s (Buoyant aluminum auto-float sidewalk vent panels X-Ray) or 51.9s (3,000-lb stainless-steel submarine door inside Lower Manhattan subway)",
           "videos": [
             {
@@ -6149,8 +6220,18 @@
           "yt_title": "How NYC Hid Flood Gates Under Its Sidewalks",
           "yt_video_id": "n7U264424j4",
           "yt_reported_at": "2026-12-22 11:11",
-          "published_at": "2026-12-25 22:00",
-          "yt_views": 93
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-12",
+            "date_label": "2027-01-12(화)",
+            "time_pattaya": "20:00",
+            "rank": 13,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #13",
+            "recommended_at": "20:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF01_NYC_Underground_Megastructures",
@@ -6161,7 +6242,7 @@
           "track": "longform",
           "is_short": false,
           "drive_url": "https://drive.google.com/drive/folders/19GbSIt-GMRHNP7fZgAFOVoSJywzla7Ha",
-          "schedule_note": "[2026-12-31(목)] 예약 시각: 22:00 KST (13:00 UTC / 파타야 20:00 ICT) | 동영상 언어: English (United States) | 발행 즉시 기발행 히트 쇼츠 상위 10편 '관련 동영상(Related Video)' → LF01 본편 직결 필수",
+          "schedule_note": "[2027-01-09(토)] 예약 시각: 22:00 KST (13:00 UTC / 파타야 20:00 ICT) | 동영상 언어: English (United States) | 발행 즉시 기발행 히트 쇼츠 상위 10편 '관련 동영상(Related Video)' → LF01 본편 직결 필수",
           "thumbnail_guide": "동봉된 16:9 전용 썸네일 [LF01_thumbnail_700FT_BELOW.jpg] 바로 적용 (소장 100/100 PASS · 700 FT BELOW 수직 X-Ray 단면)",
           "videos": [
             {
@@ -6259,13 +6340,13 @@
           "yt_reported_at": "2026-12-21 15:08",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2026-12-31",
-            "date_label": "2026-12-31(목)",
+            "date": "2027-01-09",
+            "date_label": "2027-01-09(토)",
             "time_pattaya": "20:00",
-            "rank": 1,
+            "rank": 10,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "headline": "1일 1쇼츠 빈칸 채우기 #10",
             "recommended_at": "20:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           }
@@ -6369,12 +6450,22 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "schedule_note": "[2026-12-22(화)]",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-08(금)]",
           "yt_title": "Why This 915-Foot NYC Skyscraper Almost Collapsed in Secret",
-          "published_at": "2026-12-24 08:00",
           "yt_video_id": "1bnV3KXIhjQ",
-          "yt_views": 13
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-08",
+            "date_label": "2027-01-08(금)",
+            "time_pattaya": "오전 6시 (파타야)",
+            "rank": 9,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #9",
+            "recommended_at": "오전 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP13_Trans_Alaska_Pipeline",
@@ -6475,19 +6566,29 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "schedule_note": "[2026-12-21(월)]",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-07(목)]",
           "yt_title": "Why This $8B Alaska Pipeline Secretly Freezes the Ground",
-          "published_at": "2026-12-20 12:31",
           "yt_video_id": "ktqeEZUcyrY",
-          "yt_views": 4411
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-07",
+            "date_label": "2027-01-07(목)",
+            "time_pattaya": "오전 6시 (파타야)",
+            "rank": 8,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #8",
+            "recommended_at": "오전 6시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP12_SF_Leaning_Tower",
           "episode_title": "EP12 — Why This $350M San Francisco Skyscraper Is Sinking & Leaning 2.5 Feet (Millennium Tower)",
           "updated_at": "2026-12-17",
           "folder_url": "https://drive.google.com/drive/folders/19YjMCcBMhsvQXt9GOynE2TB7Rmbn8c_J",
-          "schedule_note": "[2026-12-18(금)] ★12/15 확정 고정 예약 시각: 한국 07:00~09:00 KST (= 파타야 05:00~07:00 ICT / 미국 동부 17:00~19:00 EST 퇴근 피크 직격 · 인도/필리핀 취침시간) · YouTube 영상 언어 English (United States) 고정 · VPN 절대 금지",
+          "schedule_note": "[2027-01-06(수)] ★12/15 확정 고정 예약 시각: 한국 07:00~09:00 KST (= 파타야 05:00~07:00 ICT / 미국 동부 17:00~19:00 EST 퇴근 피크 직격 · 인도/필리핀 취침시간) · YouTube 영상 언어 English (United States) 고정 · VPN 절대 금지",
           "thumbnail_guide": "1순위: 00:03.2 (58층 블루-그레이 사각 유리 밀레니엄 타워 정면 + 시안 수직 기준선 대비 '2.5 FT LEAN' 적색 화살표) · 2순위: 00:24.0 (거대 적색 하중 화살표에 눌려 파란 지하수가 짜여 나오는 진흙층 + 'WET SPONGE') · 3순위: 00:56.0 (밀레니엄 타워·세일즈포스 타워·샌프란시스코 만 전경 아래 지하 적색 지진 단층선 + 'EARTHQUAKE FAULT')",
           "videos": [
             {
@@ -6569,18 +6670,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-18 08:00",
+          "publish_status": "ready",
           "yt_video_id": "RbT75XB9_ZI",
-          "yt_views": 75,
-          "yt_title": "Why This $350M San Francisco Skyscraper Is Leaning 2.5 Feet"
+          "yt_title": "Why This $350M San Francisco Skyscraper Is Leaning 2.5 Feet",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-06",
+            "date_label": "2027-01-06(수)",
+            "time_pattaya": "오전 5시~오전 7시 (파타야)",
+            "rank": 7,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #7",
+            "recommended_at": "오전 5시~오전 7시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP10_NYC_Empty_Floors",
           "episode_title": "EP10 — Why This $100M New York Skyscraper Has 5 Completely Empty Floors (432 Park Ave)",
           "updated_at": "2026-12-12",
           "folder_url": "https://drive.google.com/drive/folders/1a3CzDn2Ua_lYHbAUI_bhm3vQUmuJdqx_",
-          "schedule_note": "[2026-12-17(목)] ★영미권 직격 황금 예약 타임: 1순위 파타야 05:00~07:00 (= 미국 동부 17:00~19:00 퇴근 직후 · 인도 새벽 취침시간) / 2순위 파타야 23:30~01:00 (= 미국 동부 점심 · 영국 퇴근) · YouTube 영상 언어 English (United States) 고정 · VPN 절대 금지",
+          "schedule_note": "[2027-01-05(화)] ★영미권 직격 황금 예약 타임: 1순위 파타야 05:00~07:00 (= 미국 동부 17:00~19:00 퇴근 직후 · 인도 새벽 취침시간) / 2순위 파타야 23:30~01:00 (= 미국 동부 점심 · 영국 퇴근) · YouTube 영상 언어 English (United States) 고정 · VPN 절대 금지",
           "thumbnail_guide": "1순위: 00:01.0 (맨해튼 초슬림 사각 그리드 타워 정면 한가운데 뻥 뚫린 빈 층 + '$100M TOWER') · 2순위: 00:34.5 (번개 치는 90층 펜트하우스 내부에서 벽을 짚고 균형 잡는 무광 화이트 마네킹 + '3 FT PENTHOUSE SWAY') · 3순위: 00:41.5 (수직 엘리베이터 샤프트 속 스파크 튀기는 채찍 케이블 & 갇힌 마네킹 2명 + 'WHIPPING CABLES')",
           "videos": [
             {
@@ -6663,18 +6774,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-17 08:00",
+          "publish_status": "ready",
           "yt_video_id": "5sQ7S15IRfY",
-          "yt_views": 124,
-          "yt_title": "Why This $100M New York Skyscraper Has 5 Completely Empty Floors"
+          "yt_title": "Why This $100M New York Skyscraper Has 5 Completely Empty Floors",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-05",
+            "date_label": "2027-01-05(화)",
+            "time_pattaya": "오전 5시~오전 7시 (파타야)",
+            "rank": 6,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #6",
+            "recommended_at": "오전 5시~오전 7시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP09_Hoover_Dam_Cooling",
           "episode_title": "EP09 — Why Engineers Had to Freeze Hoover Dam From the Inside (125-Year Heat Trap)",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1qb99IudYjsVM8J-HR34X3Y9SGzvxPu-K",
-          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2027-01-04(월)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:03.2 (거대 댐 레이저 절개 내부에서 펄펄 끓는 붉은 수화열 코어 + '125 YEARS HOT') · 2순위: 00:15.5 (불릿타임으로 댐 벽체가 쪼개지며 강물이 폭발하는 단면 + 'STRUCTURAL FAILURE') · 3순위: 00:28.2 (강철 냉각 파이프 내부로 청색 얼음물이 질주하며 적색 열균열을 급냉시키는 FPV 컷 + 'ICE-WATER COOLING')",
           "videos": [
             {
@@ -6757,18 +6878,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-15 08:00",
+          "publish_status": "ready",
           "yt_video_id": "Uy7CrZeqc_I",
-          "yt_views": 1191,
-          "yt_title": "Why Engineers Had to Freeze Hoover Dam From the Inside"
+          "yt_title": "Why Engineers Had to Freeze Hoover Dam From the Inside",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-04",
+            "date_label": "2027-01-04(월)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 5,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #5",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP08_Windowless_Skyscraper",
           "episode_title": "EP08 — Why Does This 550-Foot New York Skyscraper Have Zero Windows? (33 Thomas St)",
           "updated_at": "2026-12-09",
           "folder_url": "https://drive.google.com/drive/folders/1FevMZYQ-p-6nagG2DPHJh-gGAwcahOMf",
-          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2027-01-03(일)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:08.5 (핵충격파를 막아내는 무창 화강암 요새 + 빨간 3D 타이틀 'NUCLEAR FORTRESS') · 2순위: 00:01.8 (맑은 낮 맨해튼 도심 속 550피트 무창 거인 + 골드 3D 타이틀 '550 FT · 0 WINDOWS') · 3순위: 00:39.5 (상부 대형 팬 & 방폭 필터로 청색 냉기가 적색 발열을 진압하는 X-Ray 단면 + 'BLAST FILTERS')",
           "videos": [
             {
@@ -6851,18 +6982,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-13 22:00",
+          "publish_status": "ready",
           "yt_video_id": "3PgzSuSy-So",
-          "yt_views": 2639,
-          "yt_title": "Why This 550-Foot New York Skyscraper Has ZERO Windows"
+          "yt_title": "Why This 550-Foot New York Skyscraper Has ZERO Windows",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-03",
+            "date_label": "2027-01-03(일)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 4,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP07_Tunnel_Boring_Machine",
           "episode_title": "EP07 — How a 1,000-Ton Tunnel Machine Digs Under Skyscrapers (And Gets Buried Forever)",
           "updated_at": "2026-12-08",
           "folder_url": "https://drive.google.com/drive/folders/1LARxUr0CVOyBYDL-J-4sKzGbo0m2KEpS",
-          "schedule_note": "[2026-12-11(금)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2027-01-02(토)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:46.8 (지하에 영구 매립되는 거대 강철 TBM 단면 + 빨간 3D 타이틀 'BURIED FOREVER') · 2순위: 00:17.2 (거대 회전 커터헤드 불꽃 암반 굴착 + 'CUTTERHEAD') · 3순위: 00:50.5 (맑은 낮 도심 보도블록 위 마네킹 2명 발밑에 묻힌 거대 TBM 단면 엔딩)",
           "videos": [
             {
@@ -6946,18 +7087,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-11 22:00",
+          "publish_status": "ready",
           "yt_video_id": "16yCq3hLT-8",
-          "yt_views": 186,
-          "yt_title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever"
+          "yt_title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-02",
+            "date_label": "2027-01-02(토)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP06_Burj_Khalifa_Wind",
           "episode_title": "EP06 — How the Burj Khalifa Confuses the Wind (Vortex Shedding & 192 Piles)",
           "updated_at": "2026-12-08",
           "folder_url": "https://drive.google.com/drive/folders/1KtTmqDwktfk6GMfUzf93-KM4jEdPFrQz",
-          "schedule_note": "[2026-12-14(월)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2027-01-01(금)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:02.0 (맑은 사막 하늘 위 버즈 칼리파 첨탑 + 파란 강풍 기류 + '2,700 FT' 골드 3D 타이틀) · 2순위: 00:35.0 (다크 풍동 X-Ray 나선형 타워 + 청록 CAD 그래프 + '-40% SWAY') · 3순위: 00:49.5 (지하 X-Ray 192개 거대 콘크리트 말뚝 숲 + '160 FT DEEP')",
           "videos": [
             {
@@ -7040,18 +7191,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-16 08:00",
+          "publish_status": "ready",
           "yt_video_id": "8kjOqqFpPAM",
-          "yt_views": 158,
-          "yt_title": "How the Burj Khalifa Confuses the Wind at 2,700 Feet"
+          "yt_title": "How the Burj Khalifa Confuses the Wind at 2,700 Feet",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP05_Roman_vs_Modern_Concrete",
           "episode_title": "EP05 — Why 2,000-Year-Old Roman Concrete Gets Stronger (Modern vs Roman)",
           "updated_at": "2026-12-06",
           "folder_url": "https://drive.google.com/drive/folders/1TbFkJT7xLJJgEQTMJn6N3lPNDOzAY1ic",
-          "schedule_note": "[2026-12-12(토)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-31(목)] 미국 동부 황금 타임 = 파타야 20:00~24:00 (KST 22:00~02:00) 또는 파타야 05:00~07:00 (KST 07:00~09:00) · VPN 절대 금지(현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:01.8 (맑은 낮 좌측 현대 부두 붕괴 '50 YEARS' vs 우측 2,000년 로마 석조 방파제 Clash 분할) · 2순위: 00:25.0 (화이트 스튜디오 로마 콘크리트 단면 + 하얀 구형 'LIME POCKETS') · 3순위: 00:35.0 (균열 속 광물 결정 자가 치유 타임랩스 '2 WEEKS HEAL')",
           "videos": [
             {
@@ -7134,181 +7295,24 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-12 22:00",
+          "publish_status": "ready",
           "yt_video_id": "c_3d9Gs03pU",
-          "yt_views": 1224,
-          "yt_title": "Why 2,000-Year-Old Roman Concrete Outlasts Modern Concrete"
+          "yt_title": "Why 2,000-Year-Old Roman Concrete Outlasts Modern Concrete",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-31",
+            "date_label": "2026-12-31(목)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         }
       ],
-      "ct_schedule": [
-        {
-          "video_id": "5q_fYSpd7w0",
-          "title": "Why Boston Spent $24B to Freeze Mud Solid Under Its Own Subway",
-          "status": "published",
-          "published_at": "2026-12-27 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 20
-        },
-        {
-          "video_id": "kDq2bf9wrlk",
-          "title": "[EP15] Why Chicago Secretly Forced an Entire River to Flow Backward",
-          "status": "published",
-          "published_at": "2026-12-26 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 312,
-          "ep_label": "EP15",
-          "draft_name": "EP15_Chicago_River_Reversal_720p"
-        },
-        {
-          "video_id": "n7U264424j4",
-          "title": "How NYC Hid Flood Gates Under Its Sidewalks",
-          "status": "published",
-          "published_at": "2026-12-25 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 93
-        },
-        {
-          "video_id": "WDuPgES1tIk",
-          "title": "[EP16] Why NYC Spent 50 Years Digging 700 Feet Underground",
-          "status": "published",
-          "published_at": "2026-12-25 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 362,
-          "ep_label": "EP16",
-          "draft_name": "EP16_Boston_Big_Dig_720p"
-        },
-        {
-          "video_id": "1bnV3KXIhjQ",
-          "title": "Why This 915-Foot NYC Skyscraper Almost Collapsed in Secret",
-          "status": "published",
-          "published_at": "2026-12-24 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 13
-        },
-        {
-          "video_id": "x0rSYV2anuA",
-          "title": "The Secret Room 10 Floors Under Grand Central",
-          "status": "published",
-          "published_at": "2026-12-23 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 22
-        },
-        {
-          "video_id": "ktqeEZUcyrY",
-          "title": "Why This $8B Alaska Pipeline Secretly Freezes the Ground",
-          "status": "published",
-          "published_at": "2026-12-20 12:31",
-          "is_short": true,
-          "track": "shorts",
-          "views": 4411
-        },
-        {
-          "video_id": "RbT75XB9_ZI",
-          "title": "Why This $350M San Francisco Skyscraper Is Leaning 2.5 Feet",
-          "status": "published",
-          "published_at": "2026-12-18 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 75
-        },
-        {
-          "video_id": "5sQ7S15IRfY",
-          "title": "Why This $100M New York Skyscraper Has 5 Completely Empty Floors",
-          "status": "published",
-          "published_at": "2026-12-17 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 124
-        },
-        {
-          "video_id": "8kjOqqFpPAM",
-          "title": "How the Burj Khalifa Confuses the Wind at 2,700 Feet",
-          "status": "published",
-          "published_at": "2026-12-16 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 158
-        },
-        {
-          "video_id": "Uy7CrZeqc_I",
-          "title": "Why Engineers Had to Freeze Hoover Dam From the Inside",
-          "status": "published",
-          "published_at": "2026-12-15 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1191
-        },
-        {
-          "video_id": "3PgzSuSy-So",
-          "title": "Why This 550-Foot New York Skyscraper Has ZERO Windows",
-          "status": "published",
-          "published_at": "2026-12-13 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 2639
-        },
-        {
-          "video_id": "c_3d9Gs03pU",
-          "title": "Why 2,000-Year-Old Roman Concrete Outlasts Modern Concrete",
-          "status": "published",
-          "published_at": "2026-12-12 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1224
-        },
-        {
-          "video_id": "16yCq3hLT-8",
-          "title": "Why Engineers Bury 1,000-Ton Tunnel Machines Underground Forever",
-          "status": "published",
-          "published_at": "2026-12-11 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 186
-        },
-        {
-          "video_id": "oJSkGWI50lM",
-          "title": "Why Engineers Sit Entire Skyscrapers on Giant Rubber Pads",
-          "status": "published",
-          "published_at": "2026-12-10 10:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 58
-        },
-        {
-          "video_id": "2IcAnkCOKPE",
-          "title": "How This London Skyscraper Accidentally Melted a Parked Jaguar",
-          "status": "published",
-          "published_at": "2026-12-08 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 34
-        },
-        {
-          "video_id": "mfFVvP7SvcA",
-          "title": "How Engineers Pour Concrete Underwater Without It Washing Away",
-          "status": "published",
-          "published_at": "2026-12-05 23:37",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1277
-        },
-        {
-          "video_id": "QdYyEvCrk4w",
-          "title": "Why Is There a 660-Ton Golden Ball Inside This Skyscraper?",
-          "status": "published",
-          "published_at": "2026-12-04 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 405
-        }
-      ],
+      "ct_schedule": [],
       "capcut_queue": []
     },
     {
@@ -11941,7 +11945,7 @@
           "episode_id": "EP14_GBU57_Bunker_Buster",
           "episode_title": "EP14 — Why America's 30,000-LB Bunker Buster Waits Before Exploding",
           "updated_at": "2026-12-27",
-          "schedule_note": "[2026-12-28(월)] [★최상단 필수★ 관련 동영상(Related Video) → B-2 Stealth Bomber 본편 롱폼 연결] · 예약 슬롯: 2026-12-28(월) 06:30 ICT (08:30 KST / 미국 동부 12/27 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군 병기·B-2 예비역 시드 고정댓글 필수",
+          "schedule_note": "[2027-01-14(목)] [★최상단 필수★ 관련 동영상(Related Video) → B-2 Stealth Bomber 본편 롱폼 연결] · 예약 슬롯: 2026-12-28(월) 06:30 ICT (08:30 KST / 미국 동부 12/27 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군 병기·B-2 예비역 시드 고정댓글 필수",
           "thumbnail_guide": "1순위: 00:04.5 (20피트 GBU-57 강철 탄체 청록 CAD 레이저 반단면 절개 + 80% 단조 강철 외벽 노출 + 상단 '30,000 LBS' 앰버골드 타이포) · 2순위: 00:41.5 (지하 밀폐 콘크리트 벙커 내부 5,000 LBS 초고압 화염구·충격파 4면 반사 클라이맥스 + 상단 '5,000 LBS' 타이포) · 3순위: 00:20.5 (성층권 50,000피트에서 수직 낙하해 철근 콘크리트 단면을 스파크를 튀기며 관통하는 GBU-57 + 상단 '50K FT' 타이포)",
           "platforms": [
             {
@@ -12032,19 +12036,29 @@
               "directUrl": "./media/08_armor_cutaway_EP14_GBU57_Bunker_Buster_d3e8c5b4.mp4"
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs",
           "yt_video_id": "EiR4cA6qF9Q",
           "yt_reported_at": "2026-12-28 00:29",
-          "published_at": "2026-12-12 22:00",
-          "yt_views": 1245
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-14",
+            "date_label": "2027-01-14(목)",
+            "time_pattaya": "06:30",
+            "rank": 15,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #15",
+            "recommended_at": "06:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP13_SR71_Moving_Spike_Ramjet",
           "episode_title": "EP13 — Why CIA SR-71 Engines Became Ramjets at 2,200 MPH",
           "updated_at": "2026-12-26",
           "folder_url": "https://drive.google.com/drive/folders/1rsBj2LnsIQEXAuczcsSXoJBKRnR8T0hZ",
-          "schedule_note": "[2026-12-27(일)] [★최상단 필수★ 관련 동영상(Related Video) → SR-71 Blackbird 본편 롱폼 연결] · 예약 슬롯: 2026-12-26(토) 06:30 ICT (08:30 KST / 미국 동부 12/25 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군/SR-71 예비역 시드 고정댓글 필수",
+          "schedule_note": "[2027-01-13(수)] [★최상단 필수★ 관련 동영상(Related Video) → SR-71 Blackbird 본편 롱폼 연결] · 예약 슬롯: 2026-12-26(토) 06:30 ICT (08:30 KST / 미국 동부 12/25 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군/SR-71 예비역 시드 고정댓글 필수",
           "thumbnail_guide": "1순위: 00:05.5 (SR-71 J58 인렛 반단면 절개 + 청록 CAD 레이저 링 + 티타늄 이동식 스파이크 + 상단 '2,200 MPH' 골드 HUD) · 2순위: 00:24.0 (6개 바이패스 파이프를 통해 800°F 압축 공기가 터빈을 우회해 흘러가는 단면 + 상단 '80% BYPASS' HUD) · 3순위: 00:38.5 (85,000ft 성층권에서 쌍발 애프터버너를 뿜으며 질주하는 SR-71 후방 샷 + 상단 '85,000 FT' HUD)",
           "videos": [
             {
@@ -12137,12 +12151,22 @@
           ],
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "06:30",
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "Why an F-35 Jet Engine Doesn't Melt at 3,600°F",
           "yt_video_id": "Iise1vyA9WE",
           "yt_reported_at": "2026-12-26 10:59",
-          "published_at": "2026-12-08 22:00",
-          "yt_views": 1243
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-13",
+            "date_label": "2027-01-13(수)",
+            "time_pattaya": "06:30",
+            "rank": 14,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #14",
+            "recommended_at": "06:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP12_EMALS_Catapult",
@@ -12151,7 +12175,7 @@
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "06:30",
           "folder_url": "https://drive.google.com/drive/folders/1GroKuDvLN0nK_IpNEv3HFYNjb8XJvgii",
-          "schedule_note": "[2026-12-25(금)] [필수 체크] ① 예약: 2026-12-25(금) 06:30 ICT (미국 동부 전날 18:30 EST · 단일 골든 슬롯 고정 · 20:00 ICT 영구 폐지) · ② 영상 언어: English (United States) 고정 · VPN 절대 금지 · ③ 관련 동영상(Related Video): YouTube Studio 쇼츠 설정에서 최신 본편 롱폼(Inside the U.S. Air Force B-2 Spirit) 연결 필수 (향후 LF03 USS Gerald R. Ford 발행 시 즉시 교체) · ④ 발행 직후 미 해군 항모 비행갑판 예비역(ABE/ABH) 시드 고정댓글 등록",
+          "schedule_note": "[2027-01-12(화)] [필수 체크] ① 예약: 2026-12-25(금) 06:30 ICT (미국 동부 전날 18:30 EST · 단일 골든 슬롯 고정 · 20:00 ICT 영구 폐지) · ② 영상 언어: English (United States) 고정 · VPN 절대 금지 · ③ 관련 동영상(Related Video): YouTube Studio 쇼츠 설정에서 최신 본편 롱폼(Inside the U.S. Air Force B-2 Spirit) 연결 필수 (향후 LF03 USS Gerald R. Ford 발행 시 즉시 교체) · ④ 발행 직후 미 해군 항모 비행갑판 예비역(ABE/ABH) 시드 고정댓글 등록",
           "thumbnail_guide": "1순위: 00:04.2 (USS 제럴드 R. 포드 비행갑판 강철을 청록 3D CAD 레이저가 반단면 절개하며 지하 100-MW 구리 자기 레일이 드러나는 순간) · 2순위: 00:31.5 (지하 방폭 격실 속 6,400 RPM 대형 에너지 저장 플라이휠 4기가 청록 에너지 글로우와 함께 회전하는 순간) · 3순위: 00:13.0 (70,000-LB 전투기가 160 MPH 가속 충격파를 일으키며 갑판을 박차고 이륙하는 순간)",
           "videos": [
             {
@@ -12239,18 +12263,28 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "Why the U.S. Navy Hides Submarine Propellers Under Black Tarps",
           "yt_video_id": "qehwO3RUmC8",
           "yt_reported_at": "2026-12-24 12:59",
-          "published_at": "2026-12-05 22:00",
-          "yt_views": 7279
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-12",
+            "date_label": "2027-01-12(화)",
+            "time_pattaya": "06:30",
+            "rank": 13,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #13",
+            "recommended_at": "06:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF05(L)_B2_44Hour_Cockpit_Secret_261220",
           "episode_title": "SF05(L) — Inside America's $2.1B B-2 Bomber Built for 44-Hour Flights (55s)",
           "updated_at": "2026-12-20",
-          "schedule_note": "[2026-12-27(일)] 파타야 06:30 ICT 단일 고정 · 정규 일요일 파생 쇼츠 슬롯 (3편) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
+          "schedule_note": "[2027-01-11(월)] 파타야 06:30 ICT 단일 고정 · 정규 일요일 파생 쇼츠 슬롯 (3편) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
           "thumbnail_guide": "전용 [D] 황혼 활주로 9:16 썸네일(SF05_thumb_FINAL · 44 HOURS) 첨부 완료 · 프레임 피커 대체 시 17.5초(조종석·침대·화장실 3D 단면)",
           "platforms": [
             {
@@ -12314,7 +12348,7 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "shorts",
           "is_short": true,
           "videos": [
@@ -12345,14 +12379,24 @@
           "yt_title": "Inside America's $2.1B B-2 Bomber Built for 44-Hour Flights",
           "yt_video_id": "uuXOQJgKnwk",
           "yt_reported_at": "2026-12-21 10:38",
-          "published_at": "2026-12-23 08:00",
-          "yt_views": 329
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-11",
+            "date_label": "2027-01-11(월)",
+            "time_pattaya": "오전 6시 30분 (파타야)",
+            "rank": 12,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #12",
+            "recommended_at": "오전 6시 30분 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF04(L)_B2_Tailless_Flying_Wing_261220",
           "episode_title": "SF04(L) — Why America's 172-FT B-2 Bomber Flies Without a Tail (55s)",
           "updated_at": "2026-12-20",
-          "schedule_note": "[2026-12-24(목)] 파타야 06:30 ICT 단일 고정 · 정규 목요일 파생 쇼츠 슬롯 (2편) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
+          "schedule_note": "[2027-01-10(일)] 파타야 06:30 ICT 단일 고정 · 정규 목요일 파생 쇼츠 슬롯 (2편) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
           "thumbnail_guide": "전용 [D] 코발트 블루 고고도 9:16 썸네일(SF04_thumb_FINAL · IMPOSSIBLE) 첨부 완료 · 프레임 피커 대체 시 34.0초(스플릿 러더 3D 단면)",
           "platforms": [
             {
@@ -12416,7 +12460,7 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "shorts",
           "is_short": true,
           "videos": [
@@ -12447,14 +12491,24 @@
           "yt_title": "Why America's 172-FT B-2 Stealth Bomber Flies Without a Tail",
           "yt_video_id": "qAadLbt47Vw",
           "yt_reported_at": "2026-12-21 10:36",
-          "published_at": "2026-12-22 08:00",
-          "yt_views": 287
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-10",
+            "date_label": "2027-01-10(일)",
+            "time_pattaya": "오전 6시 30분 (파타야)",
+            "rank": 11,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #11",
+            "recommended_at": "오전 6시 30분 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF03(L)_B2_Hidden_S_Ducts_261220",
           "episode_title": "SF03(L) — How the U.S. Air Force B-2 Hides 4 Jet Engines (53s)",
           "updated_at": "2026-12-20",
-          "schedule_note": "[2026-12-21(월)] 파타야 06:30 ICT 단일 고정 · LF02 본편 초반 유입 점화 (1편) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
+          "schedule_note": "[2027-01-09(토)] 파타야 06:30 ICT 단일 고정 · LF02 본편 초반 유입 점화 (1편) | 관련 동영상: LF02 Inside the B-2 Spirit 본편 직결 필수",
           "thumbnail_guide": "전용 [D] VANITY FAIR 크림슨 9:16 썸네일(SF03_thumb_FINAL) 첨부 완료 · 프레임 피커 대체 시 10.6초(S-덕트 3D CAD 단면)",
           "platforms": [
             {
@@ -12514,7 +12568,7 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "shorts",
           "is_short": true,
           "videos": [
@@ -12540,19 +12594,29 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1TDZIw_hR1TBX0MdkjIFiEWM3MMWQg6ky&export=download&confirm=t"
             }
           ],
-          "published_at": "2026-12-21 10:33",
           "yt_video_id": "u1Z-2VOK3sM",
-          "yt_views": 261,
           "yt_title": "How the U.S. Air Force B-2 Hides 4 Jet Engines From Radar",
           "pinned_date": "2026-12-21",
-          "pinned_time_pattaya": "오전 6시 30분 (파타야)"
+          "pinned_time_pattaya": "오전 6시 30분 (파타야)",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-09",
+            "date_label": "2027-01-09(토)",
+            "time_pattaya": "오전 6시 30분 (파타야)",
+            "rank": 10,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #10",
+            "recommended_at": "오전 6시 30분 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF02_Inside_B2_Spirit",
           "episode_title": "LF02 — Inside the U.S. Air Force B-2 Spirit: How $2.1 Billion Vanishes (2K 롱폼)",
           "updated_at": "2026-12-19",
           "folder_url": "https://drive.google.com/drive/folders/1UJYtn0a3s26pN6ZuinnGCjFFGuctkcRF",
-          "schedule_note": "[2026-12-21(월)] [LF02 · Armor Cutaway 2번째 롱폼 · AVP 42%+ 수술 적용] 파타야 06:00~07:00 ICT 단일 고정 (미국 동부 전날 18:00~19:00 · 20:00 ICT 금지 · VPN 금지) · 영상 언어 English (United States) 고정 · 자막 탭에 동반 LF02_ArmorCutaway_B2_Spirit_EN_CC.srt 업로드(하드섭 0%) · 최종 화면(End Screen) 10:38~10:48 마지막 10초 배치 · 목/일 파생 쇼츠 2편 [관련 동영상]으로 이 본편 직결 필수",
+          "schedule_note": "[2027-01-08(금)] [LF02 · Armor Cutaway 2번째 롱폼 · AVP 42%+ 수술 적용] 파타야 06:00~07:00 ICT 단일 고정 (미국 동부 전날 18:00~19:00 · 20:00 ICT 금지 · VPN 금지) · 영상 언어 English (United States) 고정 · 자막 탭에 동반 LF02_ArmorCutaway_B2_Spirit_EN_CC.srt 업로드(하드섭 0%) · 최종 화면(End Screen) 10:38~10:48 마지막 10초 배치 · 목/일 파생 쇼츠 2편 [관련 동영상]으로 이 본편 직결 필수",
           "thumbnail_guide": "YouTube 스튜디오 3종 A/B 테스트 확정 세트 (하단 3장 동시 업로드): 1순위 #1 (LF02_thumb_01_BrightSky_Cutaway.jpg · $2.1 BILLION INVISIBLE) · 2순위 #2 (LF02_thumb_02_RadarLaser_Split.jpg · HOW IT VANISHES) · 3순위 #3 (LF02_thumb_03_Animagraffs_NoText.jpg · 무텍스트 3D 단면)",
           "videos": [
             {
@@ -12660,18 +12724,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-20 11:30",
+          "publish_status": "ready",
           "yt_video_id": "7rpjmQvL6Gw",
-          "yt_views": 47,
-          "yt_title": "Inside the U.S. Air Force B-2 Spirit: How $2.1 Billion Vanishes"
+          "yt_title": "Inside the U.S. Air Force B-2 Spirit: How $2.1 Billion Vanishes",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-08",
+            "date_label": "2027-01-08(금)",
+            "time_pattaya": "오전 6시~오전 7시 (파타야)",
+            "rank": 9,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #9",
+            "recommended_at": "오전 6시~오전 7시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP11_F22_Gold_Canopy",
           "episode_title": "EP11 — Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies",
           "updated_at": "2026-12-17",
           "folder_url": "https://drive.google.com/drive/folders/1tIsG8M-NKNk_sTfyAfXHQnenQv1GkICQ",
-          "schedule_note": "[2026-12-19(토)] [단일 골든 슬롯 고정] 파타야 06:00~07:00 ICT (미국 동부 전날 18:00~19:00 · 태국/인도 새벽 · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군 예비역/정비사 시드 고정댓글 필수 · 관련 롱폼 발행 시 YouTube Studio 쇼츠 '관련 동영상(Related Video)' 연결",
+          "schedule_note": "[2027-01-07(목)] [단일 골든 슬롯 고정] 파타야 06:00~07:00 ICT (미국 동부 전날 18:00~19:00 · 태국/인도 새벽 · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 공군 예비역/정비사 시드 고정댓글 필수 · 관련 롱폼 발행 시 YouTube Studio 쇼츠 '관련 동영상(Related Video)' 연결",
           "thumbnail_guide": "1순위: 00:03.5 (F-22 랩터 황금 캐노피를 청록 3D CAD 레이저가 반단면 절개하며 정면 조종사 마네킹이 드러나는 순간 + 상단 '0.75 INCHES' HUD) · 2순위: 00:21.0 (스컹크웍스 로봇 증착 노즐이 투명 곡면 캐노피에 기화 금 박막을 코팅하는 순간 + 상단 'VAPORIZED GOLD' HUD) · 3순위: 00:39.5 (1,500 MPH 야간 성층권 비행 F-22의 청록 레이더 와이어프레임이 단일 유리구슬 크기로 수축하는 순간 + 상단 '1,500 MPH' HUD)",
           "videos": [
             {
@@ -12763,17 +12837,27 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "yt_title": "Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies",
-          "published_at": "2026-12-19 08:00",
           "yt_video_id": "yhvFI0e2gKo",
-          "yt_views": 475
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-07",
+            "date_label": "2027-01-07(목)",
+            "time_pattaya": "오전 6시~오전 7시 (파타야)",
+            "rank": 8,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #8",
+            "recommended_at": "오전 6시~오전 7시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF02(L)_SR71_4000_Missiles_Manual_261215",
           "episode_title": "SF02(L) — The SR-71's Insane Missile Evasion Manual (39s)",
           "updated_at": "2026-12-15",
-          "schedule_note": "[2026-12-18(금)] 파타야 06:30~07:30 (EST 18:30~19:30 최강 슬롯 · SF01 24시간 후 투하) | 관련 동영상: LF01 SR-71 본편 직결 필수",
+          "schedule_note": "[2027-01-06(수)] 파타야 06:30~07:30 (EST 18:30~19:30 최강 슬롯 · SF01 24시간 후 투하) | 관련 동영상: LF01 SR-71 본편 직결 필수",
           "thumbnail_guide": "추천 썸네일 프레임: 1.5초 (NASA SR-71 비행 실사) / 27.5초 (SR-71 vs SAM 미사일 3D 궤적) / 37.8초 (SR-71 성층권 X-Ray 단면)",
           "platforms": [
             {
@@ -12833,7 +12917,7 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "shorts",
           "is_short": true,
           "videos": [
@@ -12845,16 +12929,26 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1TA5rKjlYaO0BUQZk3pMcpHYbwI4EDI0y&export=download&confirm=t"
             }
           ],
-          "published_at": "2026-12-18 08:00",
           "yt_video_id": "6SchU1Wb9fQ",
-          "yt_views": 1364,
-          "yt_title": "Why the U.S. SR-71 Blackbird's Missile Evasion Manual Was Just 1 Step #shorts"
+          "yt_title": "Why the U.S. SR-71 Blackbird's Missile Evasion Manual Was Just 1 Step #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-06",
+            "date_label": "2027-01-06(수)",
+            "time_pattaya": "오전 6시 30분~오전 7시 30분 (파타야)",
+            "rank": 7,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #7",
+            "recommended_at": "오전 6시 30분~오전 7시 30분 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "SF01(L)_SR71_CIA_Soviet_Titanium_261215",
           "episode_title": "SF01(L) — How the CIA Stole Soviet Titanium for the SR-71 (41s)",
           "updated_at": "2026-12-15",
-          "schedule_note": "[2026-12-17(목)] 파타야 21:00~22:00 (EST 09:00~10:00) 또는 12/16(수) 06:30 (EST 18:30 최강 슬롯) | 관련 동영상: LF01 SR-71 본편 직결 필수",
+          "schedule_note": "[2027-01-05(화)] 파타야 21:00~22:00 (EST 09:00~10:00) 또는 12/16(수) 06:30 (EST 18:30 최강 슬롯) | 관련 동영상: LF01 SR-71 본편 직결 필수",
           "thumbnail_guide": "추천 썸네일 프레임: 1.5초 (티타늄 3D 단면) / 11.8초 (NASA SR-71 활주로 실사) / 25.5초 (소련 티타늄 광석 & 85% 프레임)",
           "platforms": [
             {
@@ -12914,7 +13008,7 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "shorts",
           "is_short": true,
           "videos": [
@@ -12926,17 +13020,27 @@
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1A4DXZBH3jZ3uMbzpmnrlepd6oDEYPXAI&export=download&confirm=t"
             }
           ],
-          "published_at": "2026-12-17 08:00",
           "yt_video_id": "Gc1QjpQktkE",
-          "yt_views": 1836,
-          "yt_title": "How the CIA Secretly Bought Soviet Titanium to Build the U.S. SR-71 #shorts"
+          "yt_title": "How the CIA Secretly Bought Soviet Titanium to Build the U.S. SR-71 #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-05",
+            "date_label": "2027-01-05(화)",
+            "time_pattaya": "오후 9시~오후 10시 (파타야)",
+            "rank": 6,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #6",
+            "recommended_at": "오후 9시~오후 10시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "LF01_Inside_SR71_Blackbird",
           "episode_title": "LF01 — Inside the SR-71 Blackbird: How Engineers Solved Mach 3.2 (2K 롱폼)",
           "updated_at": "2026-12-13",
           "folder_url": "https://drive.google.com/drive/folders/1dyy8pdL_zANC8CDYm05uOo38Fqq0BhBf",
-          "schedule_note": "[2026-12-14(월)] [2026-12-13 · Armor Cutaway 첫 롱폼] 미국 동부 황금시간대 권장 (파타야 06:00~08:00 [EST 18:00~20:00] 또는 21:00~23:00 · 영상 언어 English (United States) 고정 · 자막 탭에 동반 EN_CC.srt 업로드 · 최종 화면은 11:22~11:32 여백에 구독+추천영상 배치 · 내일 파생 쇼츠 1편 '관련 동영상'으로 이 본편 직결 필수)",
+          "schedule_note": "[2027-01-04(월)] [2026-12-13 · Armor Cutaway 첫 롱폼] 미국 동부 황금시간대 권장 (파타야 06:00~08:00 [EST 18:00~20:00] 또는 21:00~23:00 · 영상 언어 English (United States) 고정 · 자막 탭에 동반 EN_CC.srt 업로드 · 최종 화면은 11:22~11:32 여백에 구독+추천영상 배치 · 내일 파생 쇼츠 1편 '관련 동영상'으로 이 본편 직결 필수)",
           "thumbnail_guide": "YouTube 스튜디오 3종 A/B 테스트 확정 조합 (하단 파일 3장 동시 업로드): 1순위 #5 (LF01_thumb_05_BrightSky_Cutaway.jpg · 단독 1순위) · 2순위 #2 (LF01_thumb_02_RealEng_Split.jpg) · 3순위 #1 (LF01_thumb_01_Animagraffs_NoText.jpg)",
           "videos": [
             {
@@ -13047,20 +13151,30 @@
               ]
             }
           ],
-          "publish_status": "published",
+          "publish_status": "ready",
           "track": "longform",
           "is_short": false,
-          "published_at": "2026-12-14 08:00",
           "yt_video_id": "j5pRIJx62XQ",
-          "yt_views": 230,
-          "yt_title": "Why the U.S. Air Force SR-71 Was Built to Leak Fuel at Mach 3.2"
+          "yt_title": "Why the U.S. Air Force SR-71 Was Built to Leak Fuel at Mach 3.2",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-04",
+            "date_label": "2027-01-04(월)",
+            "time_pattaya": "오전 6시~오전 8시 (파타야)",
+            "rank": 5,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #5",
+            "recommended_at": "오전 6시~오전 8시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP10_Carrier_Full_Throttle_Mk7",
           "episode_title": "EP10 — Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land",
           "updated_at": "2026-12-12",
           "folder_url": "https://drive.google.com/drive/folders/1E3QbgFdweDCJFKCOufW9Gol5pQkPy2Cw",
-          "schedule_note": "[2026-12-15(화)] 미국 퇴근+인도 취침 최강 골든 슬롯 권장 (파타야 06:00~08:00 [EST 18:00~20:00] 1순위 / 21:00~23:00 2순위 · 영상 언어 English (United States) 고정 · VPN 절대 금지)",
+          "schedule_note": "[2027-01-03(일)] 미국 퇴근+인도 취침 최강 골든 슬롯 권장 (파타야 06:00~08:00 [EST 18:00~20:00] 1순위 / 21:00~23:00 2순위 · 영상 언어 English (United States) 고정 · VPN 절대 금지)",
           "thumbnail_guide": "1순위: 00:03.5 (F/A-18 슈퍼호넷 반단면 엔진 + 쌍발 풀스로틀 화염 + 테일훅 스파크 폭발 + 상단 'FULL THROTTLE' 골드 HUD) · 2순위: 00:24.0 (4,700만 ft-lbs 장력으로 V자 당겨진 강철 와이어 청록 CAD 메쉬·붉은 응력 파동 + 상단 '47M FT-LBS' 레드 HUD) · 3순위: 00:44.5 (Mk-7 유압 실린더 단면 내부에서 고압 유체가 정밀 밸브를 통과하며 주황색 열에너지로 변환되는 순간 + 상단 'MK-7 HYDRAULIC' 골드 HUD)",
           "videos": [
             {
@@ -13148,18 +13262,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-15 21:00",
+          "publish_status": "ready",
           "yt_video_id": "K4_v-6OE868",
-          "yt_views": 1295,
-          "yt_title": "Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land"
+          "yt_title": "Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-03",
+            "date_label": "2027-01-03(일)",
+            "time_pattaya": "오전 6시~오전 8시 (파타야)",
+            "rank": 4,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "recommended_at": "오전 6시~오전 8시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP09_SR71_Leaks_Fuel",
           "episode_title": "EP09 — Why the Fastest Jet in History Was Built to Leak Fuel on the Runway",
           "updated_at": "2026-12-11",
           "folder_url": "https://drive.google.com/drive/folders/1JcxTxMDCQvLzU-eTQEMxi2JuPRiwPhro",
-          "schedule_note": "[2026-12-15(화)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2027-01-02(토)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:11.5 (성층권 지구 곡선 위 마하 3.2로 비행하며 기수가 600°F 마찰열로 붉게 달아오르는 SR-71 블랙버드 + 상단 '600°F FRICTION' 레드 HUD) · 2순위: 00:39.5 (활주로 JP-7 연료 웅덩이 위에서 불꽃이 꺼진 성냥개비와 피어오르는 연기 + 상단 'JP-7 FUEL' 시안 HUD) · 3순위: 00:49.5 (쌍발 J58 애프터버너 불꽃과 함께 기체 틈새가 시안·골드 레이저 라인으로 완벽 밀폐되는 순간 + 상단 'SEALS AT MACH 3' 골드 HUD)",
           "videos": [
             {
@@ -13247,18 +13371,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-16 08:00",
+          "publish_status": "ready",
           "yt_video_id": "T5gS3mURtSk",
-          "yt_views": 1296,
-          "yt_title": "Why the Fastest Jet in History Was Built to Leak Fuel on the Runway"
+          "yt_title": "Why the Fastest Jet in History Was Built to Leak Fuel on the Runway",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-02",
+            "date_label": "2027-01-02(토)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP05_Canopy_Explosive_Cord_MDC",
           "episode_title": "EP05 — Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
           "updated_at": "2026-12-10",
           "folder_url": "https://drive.google.com/drive/folders/1TMkDLPEbzAReKct-CWoLazRDfXLxMqmM",
-          "schedule_note": "[2026-12-11(금)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2026-12-31(목)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:04.0 (전투기 캐노피 청록 레이저 반단면 절개 + 조종석 천장 지그재그 폭약선 노출 & 상단 'EXPLOSIVE CORD' 골드 HUD) · 2순위: 00:22.0 (15,000 MPH 초고속 폭굉 화염 파동이 아크릴 유리를 가르는 순간 + '15,000 MPH' 골드 HUD) · 3순위: 00:44.0 (상방 V자형 납 피복 성형작약 + 하부 실리콘 보호 실드 단면 분해 + 'UPWARD V-SHAPED' 골드 HUD)",
           "videos": [
             {
@@ -13346,18 +13480,28 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-11 22:30",
+          "publish_status": "ready",
           "yt_video_id": "akJ6yTDTibY",
-          "yt_views": 1245,
-          "yt_title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head"
+          "yt_title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-31",
+            "date_label": "2026-12-31(목)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 1,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
           "episode_title": "EP06 — The Underwater Missile That Flies Inside a Bubble at 230 MPH",
           "updated_at": "2026-12-10",
           "folder_url": "https://drive.google.com/drive/folders/1eR6ajV27eKJnlCsbIoa2zvb6oPJsODTF",
-          "schedule_note": "[2026-12-13(일)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
+          "schedule_note": "[2027-01-01(금)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
           "thumbnail_guide": "1순위: 00:04.5 (심해 속 은빛 초공동 거품에 싸여 230 MPH로 질주하는 수중 로켓 반단면 + 상단 '230 MPH' 골드 HUD) · 2순위: 00:18.5 (평평한 금속 원판 캐비테이터가 물을 찢으며 거대 은빛 기포를 팽창시키는 순간 + 'SUPERCAVITY' 골드 HUD) · 3순위: 00:41.5 (기포 내벽을 스치며 조향하는 4개 하이드로 스키 핀 노출 + 'HYDRO-SKID FINS' 골드 HUD)",
           "videos": [
             {
@@ -13445,206 +13589,24 @@
               ]
             }
           ],
-          "publish_status": "published",
-          "published_at": "2026-12-13 22:00",
+          "publish_status": "ready",
           "yt_video_id": "MGFnPwpHYUY",
-          "yt_views": 1260,
-          "yt_title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH"
+          "yt_title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "오후 8시~오전 12시 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 8시~오전 12시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         }
       ],
-      "ct_schedule": [
-        {
-          "video_id": "iVDLCyJZvvw",
-          "title": "Why America's 30,000-LB Bunker Buster Waits Before Exploding",
-          "status": "published",
-          "published_at": "2026-12-28 08:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1032
-        },
-        {
-          "video_id": "FkSMXqm7aSg",
-          "title": "[EP13] Why CIA SR-71 Engines Became Ramjets at 2,200 MPH",
-          "status": "published",
-          "published_at": "2026-12-27 08:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1530,
-          "ep_label": "EP13",
-          "draft_name": "EP13_ArmorCutaway_SR71Ramjet_720p"
-        },
-        {
-          "video_id": "sh3mtHpTgco",
-          "title": "Why U.S. Navy Carriers Ditched Steam for 100-MW Magnets",
-          "status": "published",
-          "published_at": "2026-12-25 08:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 257
-        },
-        {
-          "video_id": "uuXOQJgKnwk",
-          "title": "Inside America's $2.1B B-2 Bomber Built for 44-Hour Flights",
-          "status": "published",
-          "published_at": "2026-12-23 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 329
-        },
-        {
-          "video_id": "qAadLbt47Vw",
-          "title": "Why America's 172-FT B-2 Stealth Bomber Flies Without a Tail",
-          "status": "published",
-          "published_at": "2026-12-22 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 287
-        },
-        {
-          "video_id": "u1Z-2VOK3sM",
-          "title": "How the U.S. Air Force B-2 Hides 4 Jet Engines From Radar",
-          "status": "published",
-          "published_at": "2026-12-21 10:33",
-          "is_short": true,
-          "track": "shorts",
-          "views": 261
-        },
-        {
-          "video_id": "7rpjmQvL6Gw",
-          "title": "Inside the U.S. Air Force B-2 Spirit: How $2.1 Billion Vanishes",
-          "status": "published",
-          "published_at": "2026-12-20 11:30",
-          "is_short": false,
-          "track": "longform",
-          "views": 47
-        },
-        {
-          "video_id": "yhvFI0e2gKo",
-          "title": "Why U.S. Air Force F-22s Have 0.75-Inch Gold-Coated Canopies",
-          "status": "published",
-          "published_at": "2026-12-19 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 475
-        },
-        {
-          "video_id": "6SchU1Wb9fQ",
-          "title": "Why the U.S. SR-71 Blackbird's Missile Evasion Manual Was Just 1 Step #shorts",
-          "status": "published",
-          "published_at": "2026-12-18 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1364
-        },
-        {
-          "video_id": "Gc1QjpQktkE",
-          "title": "How the CIA Secretly Bought Soviet Titanium to Build the U.S. SR-71 #shorts",
-          "status": "published",
-          "published_at": "2026-12-17 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1836
-        },
-        {
-          "video_id": "T5gS3mURtSk",
-          "title": "Why the Fastest Jet in History Was Built to Leak Fuel on the Runway",
-          "status": "published",
-          "published_at": "2026-12-16 08:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1296
-        },
-        {
-          "video_id": "K4_v-6OE868",
-          "title": "Why U.S. Navy Pilots Slam Full Throttle the Exact Moment They Land",
-          "status": "published",
-          "published_at": "2026-12-15 21:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1295
-        },
-        {
-          "video_id": "OtTm_MYvHTw",
-          "title": "Why Modern Tanks Strap Actual Explosives to the Outside of Their Own Armor",
-          "status": "published",
-          "published_at": "2026-12-14 23:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1425
-        },
-        {
-          "video_id": "j5pRIJx62XQ",
-          "title": "Why the U.S. Air Force SR-71 Was Built to Leak Fuel at Mach 3.2",
-          "status": "published",
-          "published_at": "2026-12-14 08:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 230
-        },
-        {
-          "video_id": "MGFnPwpHYUY",
-          "title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH",
-          "status": "published",
-          "published_at": "2026-12-13 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1260
-        },
-        {
-          "video_id": "EiR4cA6qF9Q",
-          "title": "Why America's Deepest Nuclear Bunker Floats on 1,319 Giant Springs",
-          "status": "published",
-          "published_at": "2026-12-12 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1245
-        },
-        {
-          "video_id": "akJ6yTDTibY",
-          "title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
-          "status": "published",
-          "published_at": "2026-12-11 22:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1245
-        },
-        {
-          "video_id": "X5M-omJLlfI",
-          "title": "Why the U.S. President's Car Doors Are 8 Inches Thick",
-          "status": "published",
-          "published_at": "2026-12-10 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1292
-        },
-        {
-          "video_id": "Iise1vyA9WE",
-          "title": "Why an F-35 Jet Engine Doesn't Melt at 3,600°F",
-          "status": "published",
-          "published_at": "2026-12-08 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1243
-        },
-        {
-          "video_id": "QSd01vDARSw",
-          "title": "Why Fighter Pilots Shrink 2 Inches When They Eject",
-          "status": "published",
-          "published_at": "2026-12-06 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1304
-        },
-        {
-          "video_id": "qehwO3RUmC8",
-          "title": "Why the U.S. Navy Hides Submarine Propellers Under Black Tarps",
-          "status": "published",
-          "published_at": "2026-12-05 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 7279
-        }
-      ],
+      "ct_schedule": [],
       "capcut_queue": []
     },
     {
@@ -14576,9 +14538,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 16:11:24 KST",
+  "ct_synced_at": "2026-12-30 16:26:42 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 14:11",
+    "updated_at": "2026-12-30 14:26",
     "scanned_at": "2026-12-30T06:09:52.000Z",
     "total_missing": 4,
     "channels": [
