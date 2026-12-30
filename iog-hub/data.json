@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 13:25 (파타야)",
+  "updated_at": "2026-12-30 13:40 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -13603,10 +13603,10 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-29",
-          "publish_status": "published",
+          "publish_status": "ready",
           "pinned_date": "2026-12-29",
           "pinned_time_pattaya": "17:00",
-          "schedule_note": "[2026-12-29(화) 19:00 KST / 17:00 파타야 · 저녁 식사 직후 피크] 관련 동영상 → EP03 새벽 3시 화장실 본편(KWE_54DFenc) 직결 필수",
+          "schedule_note": "[2027-01-10(일)] [2026-12-29(화) 19:00 KST / 17:00 파타야 · 저녁 식사 직후 피크] 관련 동영상 → EP03 새벽 3시 화장실 본편(KWE_54DFenc) 직결 필수",
           "thumbnail_guide": "0:12 김 모락모락 나는 뚝배기 찌개 국물 또는 0:19 투명 3D 혈관 속 하얀 나트륨 결정·파란 물 분자 프레임",
           "drive_folder_url": "https://drive.google.com/drive/folders/1dhXlhPowVX0wRNecjqonIZO2XRuRXLzt",
           "youtube": {
@@ -13652,8 +13652,18 @@
           "yt_title": "물 안 마셔도 새벽 3시에 깨는 이유 — 저녁 '이 국물'이 콩팥 깨웁니다 3D",
           "yt_video_id": "CsBamgUxhrc",
           "yt_reported_at": "2026-12-29 10:43",
-          "published_at": "2026-12-29 19:00",
-          "yt_views": 70
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-10",
+            "date_label": "2027-01-10(일)",
+            "time_pattaya": "17:00",
+            "rank": 12,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #12",
+            "recommended_at": "17:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP03_몸속3D_쇼츠02_뇌하수체_호르몬잠금",
@@ -13661,10 +13671,10 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-25",
-          "publish_status": "published",
+          "publish_status": "ready",
           "pinned_date": "2026-12-27",
           "pinned_time_pattaya": "05:30",
-          "schedule_note": "[2026-12-27(일)] [2026-12-27(일) 07:30 KST / 05:30 파타야] 관련 동영상 → EP03 새벽 3시 화장실 본편 직결 필수",
+          "schedule_note": "[2027-01-09(토)] [2026-12-27(일) 07:30 KST / 05:30 파타야] 관련 동영상 → EP03 새벽 3시 화장실 본편 직결 필수",
           "thumbnail_guide": "0:04 뇌하수체 ADH 호르몬 불빛이 꺼지며 콩팥 밸브가 열리는 3D 대비 프레임",
           "drive_folder_url": "https://drive.google.com/drive/folders/1dhXlhPowVX0wRNecjqonIZO2XRuRXLzt",
           "youtube": {
@@ -13710,8 +13720,18 @@
           "yt_title": "60대부터 새벽 화장실이 느는 이유 — 뇌하수체 호르몬 잠금장치 3D",
           "yt_video_id": "ofG2yXoI2Rc",
           "yt_reported_at": "2026-12-26 03:34",
-          "published_at": "2026-12-27 07:30",
-          "yt_views": 101
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-09",
+            "date_label": "2027-01-09(토)",
+            "time_pattaya": "05:30",
+            "rank": 11,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #11",
+            "recommended_at": "05:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP03_몸속3D_쇼츠01_새벽3시_다리물폭탄",
@@ -13719,10 +13739,10 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-25",
-          "publish_status": "published",
+          "publish_status": "ready",
           "pinned_date": "2026-12-26",
           "pinned_time_pattaya": "05:30",
-          "schedule_note": "[2026-12-26(토)] [2026-12-26(토) 07:30 KST / 05:30 파타야] 관련 동영상 → EP03 새벽 3시 화장실 본편 직결 필수",
+          "schedule_note": "[2027-01-08(금)] [2026-12-26(토) 07:30 KST / 05:30 파타야] 관련 동영상 → EP03 새벽 3시 화장실 본편 직결 필수",
           "thumbnail_guide": "0:03 다리 정맥에서 푸른 수분이 심장·콩팥으로 치솟는 3D 투시 프레임",
           "drive_folder_url": "https://drive.google.com/drive/folders/1dhXlhPowVX0wRNecjqonIZO2XRuRXLzt",
           "youtube": {
@@ -13767,8 +13787,18 @@
           "yt_title": "물 안 마셔도 새벽 3시에 소변 마려운 진짜 이유 — 다리 혈관 3D",
           "yt_video_id": "g7IS9rqpudM",
           "yt_reported_at": "2026-12-26 03:30",
-          "published_at": "2026-12-26 07:30",
-          "yt_views": 1132
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-08",
+            "date_label": "2027-01-08(금)",
+            "time_pattaya": "05:30",
+            "rank": 10,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #10",
+            "recommended_at": "05:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP03_몸속3D_새벽3시화장실",
@@ -13776,10 +13806,10 @@
           "track": "longform",
           "is_short": false,
           "updated_at": "2026-12-25",
-          "publish_status": "published",
+          "publish_status": "ready",
           "pinned_date": "2026-12-25",
           "pinned_time_pattaya": "08:30",
-          "schedule_note": "[2026-12-25(금)] [2026-12-25(금) 07:30 KST / 05:30 파타야 피크 슬롯] 2K 마스터 + 썸네일 A/B/C 3종 + 정식 한국어 SRT 완비 · 비공개 업로드 후 yt_schedule_video.py로 예약시간 제어",
+          "schedule_note": "[2027-01-07(목)] [2026-12-25(금) 07:30 KST / 05:30 파타야 피크 슬롯] 2K 마스터 + 썸네일 A/B/C 3종 + 정식 한국어 SRT 완비 · 비공개 업로드 후 yt_schedule_video.py로 예약시간 제어",
           "thumbnail_guide": "A안(5:5 스플릿: 방광이 아니다) · B안(IMAX 3D: 다리 물이 새벽 3시에 쏟아진다) · C안(에디토리얼 3점 투시) — YouTube A/B/C 테스트 3종 등록",
           "ab_titles": [
             "새벽 3시에 꼭 깨서 화장실 가는 이유 — 방광이 아니라 '이 장기' 신호입니다 3D",
@@ -13877,8 +13907,18 @@
           "yt_title": "새벽 3시에 꼭 깨서 화장실 가는 이유 — 방광이 아니라 '이 장기' 신호입니다 3D",
           "yt_video_id": "KWE_54DFenc",
           "yt_reported_at": "2026-12-25 09:28",
-          "published_at": "2026-12-25 10:30",
-          "yt_views": 6
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-07",
+            "date_label": "2027-01-07(목)",
+            "time_pattaya": "08:30",
+            "rank": 9,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #9",
+            "recommended_at": "08:30",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠03_야식후_왼쪽눕기",
@@ -13886,8 +13926,8 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-18(금) 한국 저녁 7시 / 파타야 오후 5시 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 본편 직결 필수",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-06(수)] [2026-12-18(금) 한국 저녁 7시 / 파타야 오후 5시 추천 · 가족 카톡 공유 1티어] 관련 동영상 → EP02 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -13922,10 +13962,20 @@
               ]
             }
           ],
-          "published_at": "2026-12-18 19:00",
           "yt_video_id": "_iauHeuMQLg",
-          "yt_views": 752,
-          "yt_title": "야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 의학적 이유 3D #shorts"
+          "yt_title": "야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 의학적 이유 3D #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-06",
+            "date_label": "2027-01-06(수)",
+            "time_pattaya": "오후 3시 (파타야)",
+            "rank": 8,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #8",
+            "recommended_at": "오후 3시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠02_밤라면_야간혈압",
@@ -13933,8 +13983,8 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-17(목) 한국 저녁 7시 / 파타야 오후 5시 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-05(화)] [2026-12-17(목) 한국 저녁 7시 / 파타야 오후 5시 추천] 관련 동영상 → EP02 밤 라면 6시간 본편 직결 필수",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -13969,10 +14019,20 @@
               ]
             }
           ],
-          "published_at": "2026-12-19 19:00",
           "yt_video_id": "5eYD-O90ZXg",
-          "yt_views": 6,
-          "yt_title": "밤에 라면 먹고 자면 새벽 혈압이 안 떨어지는 진짜 이유 3D #shorts"
+          "yt_title": "밤에 라면 먹고 자면 새벽 혈압이 안 떨어지는 진짜 이유 3D #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-05",
+            "date_label": "2027-01-05(화)",
+            "time_pattaya": "오후 3시 (파타야)",
+            "rank": 7,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #7",
+            "recommended_at": "오후 3시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP02_몸속3D_쇼츠01_라면후_위장역류",
@@ -13980,8 +14040,8 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-16",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-16(수)] 게시 완료",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-04(월)] 게시 완료",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -14016,10 +14076,20 @@
               ]
             }
           ],
-          "published_at": "2026-12-16 19:46",
           "yt_video_id": "g20Ky8M5gAE",
-          "yt_views": 1231,
-          "yt_title": "라면 먹고 바로 누우면 20분 뒤 위장에서 벌어지는 일 3D #shorts"
+          "yt_title": "라면 먹고 바로 누우면 20분 뒤 위장에서 벌어지는 일 3D #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-04",
+            "date_label": "2027-01-04(월)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 6,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #6",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP02_몸속3D_밤라면_수면6시간",
@@ -14027,8 +14097,8 @@
           "track": "longform",
           "is_short": false,
           "updated_at": "2026-12-16",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-16(수)] 게시 완료",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-03(일)] 게시 완료",
           "drive_folder_url": "https://drive.google.com/drive/folders/1rWTofevjhnYpm3x5ayXceT37kwFiNRDZ",
           "videos": [
             {
@@ -14083,10 +14153,20 @@
               ]
             }
           ],
-          "published_at": "2026-12-16 19:19",
           "yt_video_id": "5z0mPkjS7yI",
-          "yt_views": 12,
-          "yt_title": "60대 야식 라면 후 바로 누웠더니, 새벽 3시 심장과 식도에서 벌어진 충격 변화 3D"
+          "yt_title": "60대 야식 라면 후 바로 누웠더니, 새벽 3시 심장과 식도에서 벌어진 충격 변화 3D",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-03",
+            "date_label": "2027-01-03(일)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 5,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #5",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP01_몸속3D_공복커피_vs_물",
@@ -14094,8 +14174,8 @@
           "track": "longform",
           "is_short": false,
           "updated_at": "2026-12-13",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-20(일)] 몸속 3D 첫 롱폼 업로드 완료 · 파생 쇼츠 3편 관련 동영상 직결용 본편",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-30(수)] 몸속 3D 첫 롱폼 업로드 완료 · 파생 쇼츠 3편 관련 동영상 직결용 본편",
           "videos": [
             {
               "name": "EP01_몸속3D_공복커피_vs_물.mp4",
@@ -14119,10 +14199,20 @@
               ]
             }
           ],
-          "published_at": "2026-12-13 17:00",
           "yt_video_id": "uFicIvKV5VA",
-          "yt_views": 260,
-          "yt_title": "무심코 마신 모닝커피 몸속 3D로 해부해보니 ···"
+          "yt_title": "무심코 마신 모닝커피 몸속 3D로 해부해보니 ···",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-30",
+            "date_label": "2026-12-30(수)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 1,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠01_공복커피vs물_10분차이",
@@ -14130,8 +14220,8 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-13",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-14(월)] 관련 동영상 → EP01 공복커피 vs 물 본편 직결 필수",
+          "publish_status": "ready",
+          "schedule_note": "[2026-12-31(목)] 관련 동영상 → EP01 공복커피 vs 물 본편 직결 필수",
           "videos": [
             {
               "name": "EP01_몸속3D_쇼츠01_공복커피vs물_10분차이.mp4",
@@ -14151,10 +14241,20 @@
               ]
             }
           ],
-          "published_at": "2026-12-13 19:00",
           "yt_video_id": "EZVD_cbx8Qg",
-          "yt_views": 685,
-          "yt_title": "공복 커피 vs 물 한 잔, 딱 10분 뒤 몸속 차이 3D #shorts"
+          "yt_title": "공복 커피 vs 물 한 잔, 딱 10분 뒤 몸속 차이 3D #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2026-12-31",
+            "date_label": "2026-12-31(목)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠02_빈속커피_위장10분",
@@ -14162,8 +14262,8 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-13",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-15(화)] 관련 동영상 → EP01 공복커피 vs 물 본편 직결 필수",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-01(금)] 관련 동영상 → EP01 공복커피 vs 물 본편 직결 필수",
           "videos": [
             {
               "name": "EP01_몸속3D_쇼츠02_빈속커피_위장10분.mp4",
@@ -14183,10 +14283,20 @@
               ]
             }
           ],
-          "published_at": "2026-12-14 19:30",
           "yt_video_id": "0kyl6357RoA",
-          "yt_views": 1229,
-          "yt_title": "빈속에 커피 마시면 딱 10분 뒤 위장에서 벌어지는 일 3D #shorts"
+          "yt_title": "빈속에 커피 마시면 딱 10분 뒤 위장에서 벌어지는 일 3D #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 3,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         },
         {
           "episode_id": "EP01_몸속3D_쇼츠03_아침찬물_혈관수축",
@@ -14194,8 +14304,8 @@
           "track": "shorts",
           "is_short": true,
           "updated_at": "2026-12-13",
-          "publish_status": "published",
-          "schedule_note": "[2026-12-16(수)] 관련 동영상 → EP01 공복커피 vs 물 본편 직결 필수",
+          "publish_status": "ready",
+          "schedule_note": "[2027-01-02(토)] 관련 동영상 → EP01 공복커피 vs 물 본편 직결 필수",
           "videos": [
             {
               "name": "EP01_몸속3D_쇼츠03_아침찬물_혈관수축.mp4",
@@ -14216,123 +14326,22 @@
             }
           ],
           "yt_video_id": "Lar34mpA-DY",
-          "published_at": "2026-12-15 19:30",
-          "yt_views": 310,
-          "yt_title": "아침에 '찬물' 벌컥벌컥 마시면 60대 혈관에 생기는 일 3D #shorts"
+          "yt_title": "아침에 '찬물' 벌컥벌컥 마시면 60대 혈관에 생기는 일 3D #shorts",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-02",
+            "date_label": "2027-01-02(토)",
+            "time_pattaya": "오후 5시 (파타야)",
+            "rank": 4,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "recommended_at": "오후 5시 (파타야)",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          }
         }
       ],
-      "ct_schedule": [
-        {
-          "video_id": "CsBamgUxhrc",
-          "title": "물 안 마셔도 새벽 3시에 깨는 이유 — 저녁 '이 국물'이 콩팥 깨웁니다 3D",
-          "status": "published",
-          "published_at": "2026-12-29 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 70
-        },
-        {
-          "video_id": "ofG2yXoI2Rc",
-          "title": "60대부터 새벽 화장실이 느는 이유 — 뇌하수체 호르몬 잠금장치 3D",
-          "status": "published",
-          "published_at": "2026-12-27 07:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 101
-        },
-        {
-          "video_id": "g7IS9rqpudM",
-          "title": "물 안 마셔도 새벽 3시에 소변 마려운 진짜 이유 — 다리 혈관 3D",
-          "status": "published",
-          "published_at": "2026-12-26 07:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1132
-        },
-        {
-          "video_id": "KWE_54DFenc",
-          "title": "[EP03] 새벽 3시에 꼭 깨서 화장실 가는 이유 — 방광이 아니라 '이 장기' 신호입니다 3D",
-          "status": "published",
-          "published_at": "2026-12-25 10:30",
-          "is_short": false,
-          "track": "longform",
-          "views": 6,
-          "ep_label": "EP03",
-          "draft_name": "EP03_몸속3D_새벽3시화장실"
-        },
-        {
-          "video_id": "5eYD-O90ZXg",
-          "title": "밤에 라면 먹고 자면 새벽 혈압이 안 떨어지는 진짜 이유 3D #shorts",
-          "status": "published",
-          "published_at": "2026-12-19 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 6
-        },
-        {
-          "video_id": "_iauHeuMQLg",
-          "title": "야식 먹고 도저히 졸릴 때 왼쪽으로 누워야 하는 의학적 이유 3D #shorts",
-          "status": "published",
-          "published_at": "2026-12-18 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 752
-        },
-        {
-          "video_id": "g20Ky8M5gAE",
-          "title": "라면 먹고 바로 누우면 20분 뒤 위장에서 벌어지는 일 3D #shorts",
-          "status": "published",
-          "published_at": "2026-12-16 19:46",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1231
-        },
-        {
-          "video_id": "5z0mPkjS7yI",
-          "title": "60대 야식 라면 후 바로 누웠더니, 새벽 3시 심장과 식도에서 벌어진 충격 변화 3D",
-          "status": "published",
-          "published_at": "2026-12-16 19:19",
-          "is_short": false,
-          "track": "longform",
-          "views": 12
-        },
-        {
-          "video_id": "Lar34mpA-DY",
-          "title": "아침에 '찬물' 벌컥벌컥 마시면 60대 혈관에 생기는 일 3D #shorts",
-          "status": "published",
-          "published_at": "2026-12-15 19:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 310
-        },
-        {
-          "video_id": "0kyl6357RoA",
-          "title": "빈속에 커피 마시면 딱 10분 뒤 위장에서 벌어지는 일 3D #shorts",
-          "status": "published",
-          "published_at": "2026-12-14 19:30",
-          "is_short": true,
-          "track": "shorts",
-          "views": 1229
-        },
-        {
-          "video_id": "EZVD_cbx8Qg",
-          "title": "공복 커피 vs 물 한 잔, 딱 10분 뒤 몸속 차이 3D #shorts",
-          "status": "published",
-          "published_at": "2026-12-13 19:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 685
-        },
-        {
-          "video_id": "uFicIvKV5VA",
-          "title": "무심코 마신 모닝커피 몸속 3D로 해부해보니 ···",
-          "status": "published",
-          "published_at": "2026-12-13 17:00",
-          "is_short": false,
-          "track": "longform",
-          "views": 260
-        }
-      ],
+      "ct_schedule": [],
       "capcut_queue": []
     },
     {
@@ -14507,9 +14516,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 15:25:29 KST",
+  "ct_synced_at": "2026-12-30 15:40:48 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 13:25",
+    "updated_at": "2026-12-30 13:40",
     "scanned_at": "2026-12-30T06:09:52.000Z",
     "total_missing": 4,
     "channels": [
