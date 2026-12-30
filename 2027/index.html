@@ -1374,6 +1374,9 @@
     .dock-tip { display: none !important; }
     .yt-btn-row { flex-wrap: wrap; gap: 6px; }
     .yt-top-bar { flex-wrap: wrap; }
+    .yt-player-frame.is-ext { aspect-ratio: auto; min-height: 300px; }
+    #ytExtStage { position: relative !important; inset: auto !important; padding: 20px 14px !important; }
+    .pip-only-btn { display: none !important; }
   }
   @media (max-width: 480px) {
     .brand-year { font-size: 20px; }
@@ -1853,13 +1856,21 @@
                 <span id="ytExtDoneBadge" style="display:none;color:#34d399;">· ✓ 완강</span>
               </div>
               <div id="ytExtTitle" style="font-size:18px;font-weight:800;letter-spacing:-0.02em;max-width:460px;word-break:keep-all;">외부 인강</div>
-              <div id="ytExtTimerBig" style="font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-0.03em;color:#fff;">00:00</div>
-              <div style="font-size:12px;color:rgba(241,245,249,0.72);max-width:430px;line-height:1.5;word-break:keep-all;">
-                EBSi·인강 사이트는 보안 정책상 외부 임베드가 차단됩니다.<br />아래 버튼으로 <b>항상 위 미니 필기창</b>을 띄우면 창 전환 없이 공부시간·필기·진도를 바로 기록합니다.
+              <div style="display:flex;align-items:baseline;gap:8px;justify-content:center;flex-wrap:wrap;">
+                <button type="button" id="ytExtTimerBig" title="클릭해서 현재 시청 시간 직접 입력 (예: 28:30)" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);border-radius:12px;padding:4px 14px;font-size:32px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-0.03em;color:#fff;cursor:pointer;font-family:inherit;">00:00</button>
+                <button type="button" id="ytExtDurEditBtn" title="클릭해서 강의 총 길이 입력 (예: 46:28)" style="background:transparent;border:none;color:rgba(241,245,249,0.72);font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;cursor:pointer;font-family:inherit;text-decoration:underline dotted;">/ 45:00</button>
               </div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:4px;">
-                <button class="yt-btn" id="ytExtOpenBtn" style="background:#2563eb;color:#fff;padding:10px 16px;font-size:12.5px;">▶ 인강 창 나란히 열기</button>
-                <button class="yt-btn" id="ytExtPipBtn" style="background:#0f766e;color:#fff;padding:10px 16px;font-size:12.5px;">📌 항상 위 미니 필기창</button>
+              <div id="ytExtTimeEditor" style="display:none;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap;">
+                <input id="ytExtCurInp" placeholder="현재 (예: 28:30)" style="width:118px;padding:6px 10px;border-radius:9px;border:1px solid rgba(125,211,252,0.5);background:rgba(15,23,42,0.85);color:#fff;font-size:12px;font-weight:700;text-align:center;" />
+                <input id="ytExtDurInp" placeholder="총길이 (예: 46:28)" style="width:124px;padding:6px 10px;border-radius:9px;border:1px solid rgba(255,255,255,0.25);background:rgba(15,23,42,0.85);color:#fff;font-size:12px;font-weight:700;text-align:center;" />
+                <button type="button" class="yt-btn" id="ytExtTimeSaveBtn" style="background:#38bdf8;color:#0f172a;padding:6px 12px;font-size:12px;">맞춤</button>
+              </div>
+              <div style="font-size:11.5px;color:rgba(241,245,249,0.72);max-width:430px;line-height:1.5;word-break:keep-all;">
+                시간 숫자를 누르면 시청 위치(예: 28:30)를 1초 만에 맞출 수 있습니다.
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:2px;">
+                <button class="yt-btn" id="ytExtOpenBtn" style="background:#2563eb;color:#fff;padding:10px 16px;font-size:12.5px;">▶ 인강 창 열기</button>
+                <button class="yt-btn pip-only-btn" id="ytExtPipBtn" style="background:#0f766e;color:#fff;padding:10px 16px;font-size:12.5px;">📌 항상 위 미니 필기창</button>
                 <button class="yt-btn" id="ytExtDoneBtn" style="background:rgba(255,255,255,0.14);color:#fff;padding:10px 14px;font-size:12.5px;">✓ 완강 체크</button>
               </div>
             </div>
@@ -1880,7 +1891,7 @@
                 <button class="yt-btn" id="ytBack10">-10초</button>
                 <button class="yt-btn" id="ytFwd10">+10초</button>
                 <button class="yt-btn" id="ytNextBtn">다음 영상 ›</button>
-                <button class="yt-btn" id="ytPipQuickBtn" title="다른 창 위에 항상 떠 있는 미니 필기·타이머 위젯">📌 미니 필기창</button>
+                <button class="yt-btn pip-only-btn" id="ytPipQuickBtn" title="다른 창 위에 항상 떠 있는 미니 필기·타이머 위젯">📌 미니 필기창</button>
               </div>
               <button class="yt-btn" id="ytStampBtn" style="background:var(--accent);">+ 현재 시간 필기</button>
             </div>
@@ -4233,8 +4244,26 @@
     }
   }
 
+  function parseTimeStrToSec(raw) {
+    const s = String(raw || "").trim();
+    if (!s) return null;
+    if (/^\d+$/.test(s)) return Number(s) * 60;
+    const parts = s.split(":").map((x) => Number(x.trim()));
+    if (parts.some((n) => !Number.isFinite(n) || n < 0)) return null;
+    if (parts.length === 2) return parts[0] * 60 + parts[1];
+    if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+    return null;
+  }
+
   function openExternalLectureWindow(v) {
     if (!v || !safeUrl(v.url)) return;
+    const isMobile = window.innerWidth <= 768 || /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
+    if (isMobile) {
+      window.open(v.url, "_blank", "noopener,noreferrer");
+      startExtTimer();
+      showToast("인강을 새 탭으로 열고 공부 타이머를 시작했습니다");
+      return;
+    }
     const sw = window.screen?.availWidth || 1440;
     const sh = window.screen?.availHeight || 900;
     const w = Math.max(760, Math.round(sw * 0.64));
@@ -4251,6 +4280,7 @@
     const pct = Math.min(100, Math.round(((Number(v.cur) || 0) / Math.max(1, Number(v.dur) || 1)) * 100));
     const elTitle = d.getElementById("pipTitle");
     const elClock = d.getElementById("pipClock");
+    const elDur = d.getElementById("pipDur");
     const elTotal = d.getElementById("pipTotal");
     const elToggle = d.getElementById("pipToggleBtn");
     const elProg = d.getElementById("pipProg");
@@ -4259,6 +4289,7 @@
     const elNotes = d.getElementById("pipNotes");
     if (elTitle) elTitle.textContent = v.title;
     if (elClock) elClock.textContent = fmtSec(v.cur);
+    if (elDur) elDur.textContent = `/ ${fmtSec(v.dur)}`;
     if (elTotal) elTotal.textContent = `오늘 누적 ${state.ytStudyMin}분`;
     if (elToggle) elToggle.textContent = extTimerInt ? "⏸ 일시정지" : "▶ 타이머 시작";
     if (elProg) elProg.value = String(pct);
@@ -4327,8 +4358,16 @@
         <div id="pipTitle" class="title">강의</div>
         <div class="timer-box">
           <div class="clock-row">
-            <span id="pipClock" class="clock">00:00</span>
+            <div style="display:flex;align-items:baseline;gap:6px;">
+              <button id="pipClock" title="클릭해 현재 시청 시간 직접 입력 (예: 28:30)" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);color:#fff;border-radius:8px;padding:2px 8px;font-size:24px;font-weight:800;font-variant-numeric:tabular-nums;cursor:pointer;">00:00</button>
+              <button id="pipDur" title="클릭해 총 길이 입력 (예: 46:28)" style="background:transparent;border:none;color:#94a3b8;font-size:12px;font-weight:700;cursor:pointer;text-decoration:underline dotted;">/ 45:00</button>
+            </div>
             <span id="pipPct" style="font-size:12px;font-weight:700;color:#7dd3fc;">0%</span>
+          </div>
+          <div id="pipSyncRow" style="display:none;gap:5px;align-items:center;">
+            <input id="pipCurInp" class="note-inp" style="padding:5px 7px;font-size:11.5px;text-align:center;" placeholder="현재 28:30" />
+            <input id="pipDurInp" class="note-inp" style="padding:5px 7px;font-size:11.5px;text-align:center;" placeholder="총길이 46:28" />
+            <button id="pipSyncSave" class="b-pri" style="flex:0 0 auto;padding:5px 9px;font-size:11px;">맞춤</button>
           </div>
           <div class="prog-row">
             <span>진도</span>
@@ -4346,6 +4385,34 @@
         <div id="pipNotes" class="notes"></div>
       `;
       d.getElementById("pipToggleBtn").addEventListener("click", () => toggleExtTimer());
+      const openPipSync = () => {
+        const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+        const row = d.getElementById("pipSyncRow");
+        const curI = d.getElementById("pipCurInp");
+        const durI = d.getElementById("pipDurInp");
+        const isOpen = row.style.display === "flex";
+        row.style.display = isOpen ? "none" : "flex";
+        if (!isOpen) {
+          curI.value = fmtSec(v.cur);
+          durI.value = fmtSec(v.dur);
+          curI.focus();
+          curI.select();
+        }
+      };
+      const applyPipSync = () => {
+        const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+        const cSec = parseTimeStrToSec(d.getElementById("pipCurInp").value);
+        const dSec = parseTimeStrToSec(d.getElementById("pipDurInp").value);
+        if (dSec !== null && dSec > 0) v.dur = dSec;
+        if (cSec !== null) v.cur = Math.min(v.dur || 7200, Math.max(0, cSec));
+        d.getElementById("pipSyncRow").style.display = "none";
+        updateYtTimeUI(v); saveAll(); syncStudyPipUI();
+      };
+      d.getElementById("pipClock").addEventListener("click", openPipSync);
+      d.getElementById("pipDur").addEventListener("click", openPipSync);
+      d.getElementById("pipSyncSave").addEventListener("click", applyPipSync);
+      d.getElementById("pipCurInp").addEventListener("keydown", (e) => { if (e.key === "Enter") applyPipSync(); });
+      d.getElementById("pipDurInp").addEventListener("keydown", (e) => { if (e.key === "Enter") applyPipSync(); });
       d.getElementById("pipDoneBtn").addEventListener("click", () => {
         const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
         v.done = !v.done;
@@ -4389,6 +4456,8 @@
     document.getElementById("studyTotalTime").textContent = `오늘 누적 공부 ${state.ytStudyMin}분`;
     const extClock = document.getElementById("ytExtTimerBig");
     if (extClock) extClock.textContent = fmtSec(v.cur);
+    const extDur = document.getElementById("ytExtDurEditBtn");
+    if (extDur) extDur.textContent = `/ ${fmtSec(v.dur)}`;
     syncStudyPipUI();
   }
 
@@ -4402,9 +4471,11 @@
 
     const extStage = document.getElementById("ytExtStage");
     const ytMount = document.getElementById("ytPlayerMount");
+    const frameEl = extStage ? extStage.closest(".yt-player-frame") : null;
     if (v.kind === "external") {
       hideYtError();
       if (ytPlayer && typeof ytPlayer.pauseVideo === "function") { try { ytPlayer.pauseVideo(); } catch {} }
+      if (frameEl) frameEl.classList.add("is-ext");
       if (ytMount) ytMount.style.display = "none";
       if (extStage) {
         extStage.style.display = "flex";
@@ -4416,6 +4487,7 @@
       document.getElementById("ytPlayBtn").textContent = extTimerInt ? "타이머 일시정지" : "타이머 시작";
     } else {
       stopExtTimer();
+      if (frameEl) frameEl.classList.remove("is-ext");
       if (extStage) extStage.style.display = "none";
       if (ytMount) ytMount.style.display = "block";
       document.getElementById("ytPlayBtn").textContent = "재생/정지";
@@ -4507,6 +4579,32 @@
     renderYT(); saveAll();
     showToast(v.done ? "✓ 완강으로 체크했습니다!" : "수강 중 상태로 되돌렸습니다");
   });
+  const toggleMainExtTimeEditor = () => {
+    const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+    const ed = document.getElementById("ytExtTimeEditor");
+    const open = ed.style.display === "flex";
+    ed.style.display = open ? "none" : "flex";
+    if (!open) {
+      document.getElementById("ytExtCurInp").value = fmtSec(v.cur);
+      document.getElementById("ytExtDurInp").value = fmtSec(v.dur);
+      document.getElementById("ytExtCurInp").focus();
+    }
+  };
+  const saveMainExtTime = () => {
+    const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
+    const cSec = parseTimeStrToSec(document.getElementById("ytExtCurInp").value);
+    const dSec = parseTimeStrToSec(document.getElementById("ytExtDurInp").value);
+    if (dSec !== null && dSec > 0) v.dur = dSec;
+    if (cSec !== null) v.cur = Math.min(v.dur || 7200, Math.max(0, cSec));
+    document.getElementById("ytExtTimeEditor").style.display = "none";
+    updateYtTimeUI(v); renderYT(); saveAll();
+    showToast(`시청 위치 ${fmtSec(v.cur)} / ${fmtSec(v.dur)}로 맞춤 완료`);
+  };
+  document.getElementById("ytExtTimerBig").addEventListener("click", toggleMainExtTimeEditor);
+  document.getElementById("ytExtDurEditBtn").addEventListener("click", toggleMainExtTimeEditor);
+  document.getElementById("ytExtTimeSaveBtn").addEventListener("click", saveMainExtTime);
+  document.getElementById("ytExtCurInp").addEventListener("keydown", (e) => { if (e.key === "Enter") saveMainExtTime(); });
+  document.getElementById("ytExtDurInp").addEventListener("keydown", (e) => { if (e.key === "Enter") saveMainExtTime(); });
   document.getElementById("ytScrub").addEventListener("input", (e) => {
     const v = state.ytQueue[state.ytActiveIdx]; if (!v) return;
     v.cur = Number(e.target.value) || 0;
