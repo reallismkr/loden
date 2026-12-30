@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 11:06 (파타야)",
+  "updated_at": "2026-12-30 11:10 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7450,7 +7450,7 @@
               "directUrl": "./media/05_loden_EP185_G_거미다리메카닉스피커_261230_b99924ed.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP186_G_초모자연발효애사비스틱_261229",
@@ -14440,7 +14440,7 @@
   ],
   "ct_synced_at": "2026-12-30 13:06:22 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 11:06",
+    "updated_at": "2026-12-30 11:10",
     "scanned_at": "2026-12-29T05:13:29.000Z",
     "total_missing": 3,
     "channels": [
