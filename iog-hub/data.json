@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 13:10 (파타야)",
+  "updated_at": "2026-12-30 13:25 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -139,11 +139,11 @@
               "sha256_8": "af7b3345"
             }
           ],
-          "publish_status": "unlisted",
-          "published_at": "2026-12-30 15:09",
-          "yt_video_id": "n6IMGuOs5_k",
-          "yt_views": 0,
-          "yt_title": "01 realism SF23 FA50 모델하우스역관광 9cf81587"
+          "publish_status": "published",
+          "published_at": "2026-12-30 15:18",
+          "yt_video_id": "skjkKI2uA-s",
+          "yt_views": 20,
+          "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ"
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -223,7 +223,7 @@
           "publish_status": "published",
           "published_at": "2026-12-28 16:08",
           "yt_video_id": "5PplBZlPKm8",
-          "yt_views": 15675,
+          "yt_views": 15697,
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”"
         },
         {
@@ -460,7 +460,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 284290,
+          "yt_views": 284360,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -566,7 +566,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 139092,
+          "yt_views": 139111,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -730,7 +730,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 478267,
+          "yt_views": 478291,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -1142,7 +1142,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 19577
+          "yt_views": 19603
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -1408,13 +1408,24 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "skjkKI2uA-s",
+          "title": "[SF23] 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
+          "status": "published",
+          "published_at": "2026-12-30 15:18",
+          "is_short": true,
+          "track": "shorts",
+          "views": 20,
+          "ep_label": "SF23",
+          "draft_name": "SF23_FA50_모델하우스역관광"
+        },
+        {
           "video_id": "5PplBZlPKm8",
           "title": "[LF08] “중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
           "status": "published",
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 15675,
+          "views": 15697,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1434,7 +1445,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 284290
+          "views": 284360
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1443,7 +1454,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 139092,
+          "views": 139111,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1454,7 +1465,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 19577,
+          "views": 19603,
           "ep_label": "LF07",
           "draft_name": "LF07_폴란드K2전차_유럽방산충격"
         },
@@ -1503,7 +1514,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 478267
+          "views": 478291
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1521,7 +1532,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 39541
+          "views": 39543
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1593,7 +1604,7 @@
           "published_at": "2026-12-09 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 28723
+          "views": 28729
         },
         {
           "video_id": "5rM53phEF6o",
@@ -3102,7 +3113,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 72113
+          "yt_views": 72111
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -3604,7 +3615,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 72113
+          "views": 72111
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3855,7 +3866,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 13340
+          "yt_views": 13629
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -4162,7 +4173,7 @@
           "pinned_time_pattaya": "17:00",
           "published_at": "2026-12-26 19:00",
           "yt_video_id": "z5Mwmb2k-Tg",
-          "yt_views": 1247,
+          "yt_views": 1253,
           "yt_title": "首都直下地震で東京の地下鉄が折れない理由、あえて柔らかな継ぎ手"
         },
         {
@@ -4719,7 +4730,7 @@
           "yt_title": "渋谷駅の地下2階、頭上を本物の川が流れる理由",
           "published_at": "2026-12-19 19:00",
           "yt_video_id": "kqVMtD6af84",
-          "yt_views": 3890
+          "yt_views": 3937
         },
         {
           "schema_version": "1.0",
@@ -5427,7 +5438,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 13340
+          "views": 13629
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -5445,7 +5456,7 @@
           "published_at": "2026-12-26 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1247
+          "views": 1253
         },
         {
           "video_id": "gseERiS9TTo",
@@ -5499,7 +5510,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3890
+          "views": 3937
         },
         {
           "video_id": "jgqtWUA8opQ",
@@ -10386,7 +10397,7 @@
           "yt_video_id": "KJUciMmOl7s",
           "yt_reported_at": "2026-12-27 13:30",
           "published_at": "2026-12-29 20:30",
-          "yt_views": 7819
+          "yt_views": 7845
         },
         {
           "episode_id": "SF12(L)_AC130_해뜨면도망치는이유_261226",
@@ -10708,7 +10719,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 26729,
+          "yt_views": 26752,
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -11653,7 +11664,7 @@
           "published_at": "2026-12-29 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 7819
+          "views": 7845
         },
         {
           "video_id": "wJc1EjLdJy0",
@@ -11689,7 +11700,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 26729
+          "views": 26752
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -14496,11 +14507,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 15:10:03 KST",
+  "ct_synced_at": "2026-12-30 15:25:29 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 13:10",
+    "updated_at": "2026-12-30 13:25",
     "scanned_at": "2026-12-30T06:09:52.000Z",
-    "total_missing": 3,
+    "total_missing": 4,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14512,19 +14523,19 @@
         "yt_url": "https://studio.youtube.com/channel/UCdyUS2pj9b4FUCC2HdtuVIA",
         "has_lf": true,
         "youtube_sf": {
-          "id": "96D1FoNRnzo",
-          "title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
-          "thumb": "https://i.ytimg.com/vi/96D1FoNRnzo/maxresdefault.jpg",
-          "date": "12/25",
-          "date_ymd": "2026-12-25",
-          "days_ago": 5,
-          "url": "https://www.youtube.com/watch?v=96D1FoNRnzo",
+          "id": "skjkKI2uA-s",
+          "title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
+          "thumb": "https://i.ytimg.com/vi/skjkKI2uA-s/maxresdefault.jpg",
+          "date": "12/30",
+          "date_ymd": "2026-12-30",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=skjkKI2uA-s",
           "is_scheduled": false,
           "is_long": false,
-          "duration_sec": 126,
-          "hub_episode_id": "SF21_수동형레이더기만재밍",
-          "hub_episode_title": "SF21 (2M · 리얼20) — “KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ",
-          "video_filename": "SF21_수동형레이더기만재밍.mp4",
+          "duration_sec": 114,
+          "hub_episode_id": "SF23_FA50_모델하우스역관광",
+          "hub_episode_title": "SF23 (2M · 리얼21) — 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
+          "video_filename": "SF23_FA50_모델하우스역관광.mp4",
           "local_mp4_matched": false
         },
         "youtube_lf": {
@@ -14544,6 +14555,63 @@
           "local_mp4_matched": false
         },
         "episodes": [
+          {
+            "yt": {
+              "id": "skjkKI2uA-s",
+              "title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
+              "thumb": "https://i.ytimg.com/vi/skjkKI2uA-s/maxresdefault.jpg",
+              "date": "12/30",
+              "date_ymd": "2026-12-30",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=skjkKI2uA-s",
+              "is_scheduled": false,
+              "is_long": false,
+              "duration_sec": 114,
+              "hub_episode_id": "SF23_FA50_모델하우스역관광",
+              "hub_episode_title": "SF23 (2M · 리얼21) — 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
+              "video_filename": "SF23_FA50_모델하우스역관광.mp4",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "instagram",
+                "key": "realism:instagram",
+                "name": "인스타",
+                "launch": "meta_business",
+                "profile_url": "https://www.instagram.com/realism.kr/reels/",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
+                "scanned_date": "12/26"
+              },
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+                "status": "scheduled",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7억 달러 추가 계약, 말레이시아 국빈급 호위, 그리고 AI 무인 편대 지휘까지 실전과 연비 효율로 완벽히 뒤집어 버렸습니다.",
+                "scanned_date": "12/30 13:09"
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "status": "ok",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 #경공격기 #밀리터리 #리얼리즘",
+                "scanned_date": "12/30"
+              }
+            ],
+            "missing_count": 1
+          },
           {
             "yt": {
               "id": "5PplBZlPKm8",
@@ -14975,63 +15043,6 @@
               }
             ],
             "missing_count": 1
-          },
-          {
-            "yt": {
-              "id": "-4DaHh68RlY",
-              "title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
-              "thumb": "https://i.ytimg.com/vi/-4DaHh68RlY/maxresdefault.jpg",
-              "date": "12/20",
-              "date_ymd": "2026-12-20",
-              "days_ago": 10,
-              "url": "https://www.youtube.com/watch?v=-4DaHh68RlY",
-              "is_scheduled": false,
-              "is_long": false,
-              "duration_sec": 131,
-              "hub_episode_id": "SF16_KF21_장거리미사일_터보제트팬",
-              "hub_episode_title": "SF16 (2M · 리얼11) — 한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
-              "video_filename": "SF16_KF21_장거리미사일_터보제트팬.mp4",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "“1발 40억 줘” 갑질하던 유럽 6개국이 KF-21 마하4 국산 미사일에 발칵 뒤집힌 이유✈️ 한국이 1조 9천억 원팀으로 공기흡입 마하 4 국산 장거리 미사일을 직접 뚫어버렸습니다.",
-                "scanned_date": "12/20"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr/video/7721224510157950226",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "한 발 40억 갑질하던 유럽 6개국이 한국 마하4 국산 미사일에 경악한 진짜 이유ㄷㄷ #KF21 #국산미사일 #한국방산 #밀...",
-                "scanned_date": "12/20"
-              }
-            ],
-            "missing_count": 0
           }
         ],
         "scheduled_sf": [],
@@ -15043,24 +15054,24 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "ok",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
+            "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
             "scanned_date": "12/26",
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "id": "facebook",
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://www.facebook.com/realism.kr/reels/",
-            "status": "ok",
+            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
+            "status": "scheduled",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소가 적 레이더의 사전 정보 없이도 화면에 수십 개의 가짜 전투기 분신을 띄워버리는 기만 재밍 기술을 세계 최초로 완성해 미국 특허까지 등록해 버렸습니다.",
-            "scanned_date": "12/26",
+            "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7억 달러 추가 계약, 말레이시아 국빈급 호위, 그리고 AI 무인 편대 지휘까지 실전과 연비 효율로 완벽히 뒤집어 버렸습니다.",
+            "scanned_date": "12/30 13:09",
             "missing_count": 1
           },
           {
@@ -15072,12 +15083,12 @@
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
-            "scanned_date": "12/26",
+            "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 #경공격기 #밀리터리 #리얼리즘",
+            "scanned_date": "12/30",
             "missing_count": 0
           }
         ],
-        "missing_count": 1
+        "missing_count": 2
       },
       {
         "hub_ch_id": "06_beastmode",
