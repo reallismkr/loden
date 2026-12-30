@@ -1411,11 +1411,22 @@
 
       if (isMultiDirect) {
         const isImgBatch = vidList.every(v => /\.(jpg|jpeg|png|webp|gif)\b/i.test((v.filename || v.name || v.directUrl || '')));
+        const videoOnly = vidList.filter(v => /\.(mp4|mov|webm)\b/i.test((v.filename || v.name || v.directUrl || '')));
         const totalMB = vidList.reduce((acc, v) => acc + (Number(v.sizeMB) || 0), 0);
         const unit = isImgBatch ? '장' : '개';
         const szTxt = totalMB > 0 ? ' · ' + totalMB.toFixed(2) + 'MB' : '';
-        html += '<button class="btn-save-photo" onclick="saveAllMediaToPhotos(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\')">'
-          + '📱 전체 사진첩 저장 (' + vidList.length + unit + szTxt + ')</button>';
+        if (!isImgBatch && videoOnly.length === 1) {
+          const v0 = videoOnly[0];
+          const v0Fname = (v0.filename || v0.name || 'video.mp4').trim().replace(/\.mp4.*$/i, '') + '.mp4';
+          const v0Sz = v0.sizeMB ? ' (' + v0.sizeMB + 'MB)' : '';
+          html += '<button class="btn-save-photo" onclick="saveVideoToPhotos(this, \'' + escJs(v0.directUrl) + '\', \'' + escJs(v0Fname) + '\')">'
+            + '📱 영상 바로 저장' + esc(v0Sz) + '</button>';
+          html += '<button class="btn-dl" style="font-weight:700;" onclick="saveAllMediaToPhotos(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\')">'
+            + '📦 영상+썸네일 전체 저장 (' + vidList.length + unit + szTxt + ')</button>';
+        } else {
+          html += '<button class="btn-save-photo" onclick="saveAllMediaToPhotos(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\')">'
+            + '📱 전체 사진첩 저장 (' + vidList.length + unit + szTxt + ')</button>';
+        }
         html += '<details style="width:100%;margin-top:4px;"><summary style="font-size:12px;color:#64748b;cursor:pointer;user-select:none;">개별 파일 ' + vidList.length + unit + ' 보기</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">';
         vidList.forEach((v, vi) => {
           const rawFname = (v.filename || v.name || ('file_' + (vi + 1))).trim();
