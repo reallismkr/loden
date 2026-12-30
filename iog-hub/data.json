@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 13:09 (파타야)",
+  "updated_at": "2026-12-30 13:10 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -139,19 +139,11 @@
               "sha256_8": "af7b3345"
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-30",
-            "date_label": "2026-12-30(수)",
-            "time_pattaya": "13:30",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "13:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          }
+          "publish_status": "unlisted",
+          "published_at": "2026-12-30 15:09",
+          "yt_video_id": "n6IMGuOs5_k",
+          "yt_views": 0,
+          "yt_title": "01 realism SF23 FA50 모델하우스역관광 9cf81587"
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -231,7 +223,7 @@
           "publish_status": "published",
           "published_at": "2026-12-28 16:08",
           "yt_video_id": "5PplBZlPKm8",
-          "yt_views": 15651,
+          "yt_views": 15675,
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”"
         },
         {
@@ -468,7 +460,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 20:00",
           "yt_video_id": "96D1FoNRnzo",
-          "yt_views": 284233,
+          "yt_views": 284290,
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ"
         },
         {
@@ -574,7 +566,7 @@
           "publish_status": "published",
           "published_at": "2026-12-25 00:14",
           "yt_video_id": "bWKfO-ZNIl8",
-          "yt_views": 139080,
+          "yt_views": 139092,
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ"
         },
         {
@@ -656,7 +648,7 @@
           "publish_status": "published",
           "published_at": "2026-12-23 12:00",
           "yt_video_id": "xbuPNUh_IsA",
-          "yt_views": 19735,
+          "yt_views": 19734,
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유"
         },
         {
@@ -738,7 +730,7 @@
           "publish_status": "published",
           "published_at": "2026-12-20 12:38",
           "yt_video_id": "-4DaHh68RlY",
-          "yt_views": 478223,
+          "yt_views": 478267,
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ"
         },
         {
@@ -992,7 +984,7 @@
           "publish_status": "published",
           "published_at": "2026-12-13 19:00",
           "yt_video_id": "UKw805NMnPo",
-          "yt_views": 180923,
+          "yt_views": 180922,
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ"
         },
         {
@@ -1230,7 +1222,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 25731
+          "yt_views": 25736
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -1422,7 +1414,7 @@
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 15651,
+          "views": 15675,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1442,7 +1434,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 284233
+          "views": 284290
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1451,7 +1443,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 139080,
+          "views": 139092,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1473,7 +1465,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 19735
+          "views": 19734
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1493,7 +1485,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 25731
+          "views": 25736
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1511,7 +1503,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 478223
+          "views": 478267
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1529,7 +1521,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 39518
+          "views": 39541
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1583,7 +1575,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 180923
+          "views": 180922
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -1628,7 +1620,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 99991
+          "views": 100002
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -1638,15 +1630,6 @@
           "is_short": true,
           "track": "shorts",
           "views": 24218
-        },
-        {
-          "video_id": "8Wd24E9N7M0",
-          "title": "외신 '마하 15, TNT 2.4톤' 경악…한국 극초음속 미사일이 현무-5 결합하면 벌어지는 일ㄷㄷ",
-          "status": "published",
-          "published_at": "2026-12-03 22:00",
-          "is_short": true,
-          "track": "shorts",
-          "views": 18237
         }
       ],
       "capcut_queue": [
@@ -3119,7 +3102,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 72111
+          "yt_views": 72113
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -3621,7 +3604,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 72111
+          "views": 72113
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3872,7 +3855,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 13057
+          "yt_views": 13340
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -5444,7 +5427,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 13057
+          "views": 13340
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -10403,7 +10386,7 @@
           "yt_video_id": "KJUciMmOl7s",
           "yt_reported_at": "2026-12-27 13:30",
           "published_at": "2026-12-29 20:30",
-          "yt_views": 7803
+          "yt_views": 7819
         },
         {
           "episode_id": "SF12(L)_AC130_해뜨면도망치는이유_261226",
@@ -10725,7 +10708,7 @@
           "schedule_note": "[2026-12-26(토)]",
           "published_at": "2026-12-26 20:30",
           "yt_video_id": "_jOHkTo4CF8",
-          "yt_views": 26711,
+          "yt_views": 26729,
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20"
         },
@@ -11670,7 +11653,7 @@
           "published_at": "2026-12-29 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 7803
+          "views": 7819
         },
         {
           "video_id": "wJc1EjLdJy0",
@@ -11706,7 +11689,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 26711
+          "views": 26729
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -14513,9 +14496,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 14:54:40 KST",
+  "ct_synced_at": "2026-12-30 15:10:03 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 13:09",
+    "updated_at": "2026-12-30 13:10",
     "scanned_at": "2026-12-30T06:09:52.000Z",
     "total_missing": 3,
     "channels": [
