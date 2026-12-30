@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-30 21:51 (파타야)",
+  "updated_at": "2026-12-30 21:56 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -143,7 +143,7 @@
           "yt_video_id": "skjkKI2uA-s",
           "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-30 15:18",
-          "yt_views": 15319
+          "yt_views": 15778
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -224,7 +224,7 @@
           "yt_video_id": "5PplBZlPKm8",
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
           "published_at": "2026-12-28 16:08",
-          "yt_views": 16318
+          "yt_views": 16326
         },
         {
           "episode_id": "LF_통합본_261227_K항공우주",
@@ -337,7 +337,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 53778
+          "yt_views": 53806
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -461,7 +461,7 @@
           "yt_video_id": "96D1FoNRnzo",
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 20:00",
-          "yt_views": 287231
+          "yt_views": 287409
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -567,7 +567,7 @@
           "yt_video_id": "bWKfO-ZNIl8",
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 00:14",
-          "yt_views": 139749
+          "yt_views": 139787
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -731,7 +731,7 @@
           "yt_video_id": "-4DaHh68RlY",
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-20 12:38",
-          "yt_views": 479986
+          "yt_views": 480057
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -901,7 +901,7 @@
           "yt_video_id": "xZuoISsX2NE",
           "yt_title": "“화력 줄었네?” 비웃던 미국, 韓 이지스함 실체 보고 기겁한 이유ㄷㄷ",
           "published_at": "2026-12-18 09:00",
-          "yt_views": 22634
+          "yt_views": 22639
         },
         {
           "episode_id": "2M_09_KF21_AI무인편대_조약돌손난로",
@@ -985,7 +985,7 @@
           "yt_video_id": "UKw805NMnPo",
           "yt_title": "한국이 KF-21에 'AI 무인기 12대' 붙이자, 미국·중국이 경악한 진짜 이유ㄷㄷ",
           "published_at": "2026-12-13 19:00",
-          "yt_views": 180937
+          "yt_views": 180943
         },
         {
           "episode_id": "2M_07_KF21_6호기_FASS_아임삭드릴",
@@ -1414,7 +1414,7 @@
           "published_at": "2026-12-30 15:18",
           "is_short": true,
           "track": "shorts",
-          "views": 15319,
+          "views": 15778,
           "ep_label": "SF23",
           "draft_name": "SF23_FA50_모델하우스역관광"
         },
@@ -1425,7 +1425,7 @@
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 16318,
+          "views": 16326,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1436,7 +1436,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 53778
+          "views": 53806
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1445,7 +1445,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 287231
+          "views": 287409
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1454,7 +1454,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 139749,
+          "views": 139787,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1480,14 +1480,12 @@
         },
         {
           "video_id": "GFkv1X4ht7E",
-          "title": "[SF19] 미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
+          "title": "미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 12187,
-          "ep_label": "SF19",
-          "draft_name": "SF19_국산_장거리레이더"
+          "views": 12187
         },
         {
           "video_id": "kmAHRILsrA8",
@@ -1514,7 +1512,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 479986
+          "views": 480057
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1541,7 +1539,7 @@
           "published_at": "2026-12-18 09:00",
           "is_short": true,
           "track": "shorts",
-          "views": 22634
+          "views": 22639
         },
         {
           "video_id": "sw25OvSLX1U",
@@ -1586,7 +1584,7 @@
           "published_at": "2026-12-13 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 180937
+          "views": 180943
         },
         {
           "video_id": "cV7Qa-yUcL4",
@@ -3542,7 +3540,7 @@
           "published_at": "2026-12-30 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 125
+          "views": 129
         },
         {
           "video_id": "DA_lec_mGsY",
@@ -3867,7 +3865,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 39084
+          "yt_views": 39728
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -4070,7 +4068,7 @@
           "yt_video_id": "1RIJAOSFfTw",
           "yt_reported_at": "2026-12-25 03:34",
           "published_at": "2026-12-27 19:00",
-          "yt_views": 1525
+          "yt_views": 1527
         },
         {
           "episode_id": "SF04(L)_Tokyo_Subway_Earthquake_Joint",
@@ -5440,7 +5438,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 39084
+          "views": 39728
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -5449,7 +5447,7 @@
           "published_at": "2026-12-27 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1525
+          "views": 1527
         },
         {
           "video_id": "z5Mwmb2k-Tg",
@@ -10098,7 +10096,7 @@
           "exported_file": ""
         },
         {
-          "draft_name": "EP16_수아_연예인릴스_원본모음",
+          "draft_name": "EP16_수아_이혜영_미국바디워시",
           "ep_num": 16,
           "track": "shorts",
           "exported": false,
@@ -10347,7 +10345,7 @@
           "yt_video_id": "KJUciMmOl7s",
           "yt_reported_at": "2026-12-27 13:30",
           "published_at": "2026-12-29 20:30",
-          "yt_views": 8206
+          "yt_views": 8199
         },
         {
           "episode_id": "SF12(L)_AC130_해뜨면도망치는이유_261226",
@@ -10671,7 +10669,7 @@
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20",
           "published_at": "2026-12-26 20:30",
-          "yt_views": 27608
+          "yt_views": 27747
         },
         {
           "episode_id": "LF03_B2_스텔스_261219",
@@ -10797,7 +10795,7 @@
           "yt_title": "날개 폭 52m가 레이더엔 유리구슬 1개? 꼬리 없는 2조 8천억 괴물 B-2 스텔스 폭격기 내부 완전 해부",
           "schedule_note": "[2026-12-31(목)]",
           "published_at": "2026-12-23 20:30",
-          "yt_views": 1196
+          "yt_views": 1205
         },
         {
           "episode_id": "SF09(L)_B2_꼬리없이나는이유_261220",
@@ -10885,7 +10883,7 @@
           "thumbnail_guide": "전용 9:16 썸네일 업로드 완료 (SF09(L)_B2_꼬리없이나는이유_THUMB_9x16.jpg) · 초반 0.5~2.8초 훅",
           "published_at": "2026-12-26 12:30",
           "yt_video_id": "J2t4YBshBO0",
-          "yt_views": 2557,
+          "yt_views": 2561,
           "yt_title": "꼬리날개를 통째로 없앤 2조 8천억 폭격기가 추락 안 하고 좌회전하는 소름 돋는 원리"
         },
         {
@@ -11624,7 +11622,7 @@
           "published_at": "2026-12-29 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 8206
+          "views": 8199
         },
         {
           "video_id": "V9Q8hWp64zY",
@@ -11651,7 +11649,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 27608
+          "views": 27747
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -11660,7 +11658,7 @@
           "published_at": "2026-12-26 12:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2557
+          "views": 2561
         },
         {
           "video_id": "8eviPr05kQU",
@@ -11687,7 +11685,7 @@
           "published_at": "2026-12-23 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 1196
+          "views": 1205
         },
         {
           "video_id": "vxrmck_kLvU",
@@ -11795,7 +11793,7 @@
           "published_at": "2026-12-11 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 114
+          "views": 115
         },
         {
           "video_id": "gzMtqvk8qRI",
@@ -14458,9 +14456,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-30 23:40:55 KST",
+  "ct_synced_at": "2026-12-30 23:56:30 KST",
   "platform_missing": {
-    "updated_at": "2026-12-30 21:40",
+    "updated_at": "2026-12-30 21:56",
     "scanned_at": "2026-12-30T06:09:52.000Z",
     "total_missing": 6,
     "channels": [
