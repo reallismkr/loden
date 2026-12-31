@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 21:04 (파타야)",
+  "updated_at": "2026-12-31 21:20 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -90,11 +90,11 @@
             }
           ],
           "updated_at": "2026-12-31",
-          "publish_status": "unlisted",
-          "published_at": "2026-12-31 22:32",
+          "publish_status": "published",
+          "published_at": "2026-12-31 23:11",
           "yt_video_id": "jqxZg1JJAcM",
-          "yt_views": 0,
-          "yt_title": "LF10 FA50 중국조롱 3국역관광"
+          "yt_views": 294,
+          "yt_title": "“F-35에도 없는게 왜 FA-50에 있습니까” 외신이 포착한 FA-50 실전 저공 기동의 '대반전'에 한국 전투기 비판하던 중국 “이럴수가” 역폭풍!"
         },
         {
           "episode_id": "SF23_FA50_모델하우스역관광",
@@ -221,7 +221,7 @@
           "yt_video_id": "skjkKI2uA-s",
           "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-30 15:18",
-          "yt_views": 25361
+          "yt_views": 25413
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -302,7 +302,7 @@
           "yt_video_id": "5PplBZlPKm8",
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
           "published_at": "2026-12-28 16:08",
-          "yt_views": 18658
+          "yt_views": 18856
         },
         {
           "episode_id": "LF_통합본_261227_K항공우주",
@@ -415,7 +415,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 55763
+          "yt_views": 55809
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -539,7 +539,7 @@
           "yt_video_id": "96D1FoNRnzo",
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 20:00",
-          "yt_views": 291184
+          "yt_views": 291276
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -645,7 +645,7 @@
           "yt_video_id": "bWKfO-ZNIl8",
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 00:14",
-          "yt_views": 141073
+          "yt_views": 141113
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -809,7 +809,7 @@
           "yt_video_id": "-4DaHh68RlY",
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-20 12:38",
-          "yt_views": 481877
+          "yt_views": 481905
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -1147,7 +1147,7 @@
           "yt_video_id": "5rM53phEF6o",
           "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
           "published_at": "2026-12-07 16:03",
-          "yt_views": 370396
+          "yt_views": 370403
         },
         {
           "episode_id": "LF07_폴란드K2전차_유럽방산충격",
@@ -1389,13 +1389,24 @@
       ],
       "ct_schedule": [
         {
+          "video_id": "jqxZg1JJAcM",
+          "title": "[LF10] “F-35에도 없는게 왜 FA-50에 있습니까” 외신이 포착한 FA-50 실전 저공 기동의 '대반전'에 한국 전투기 비판하던 중국 “이럴수가” 역폭풍!",
+          "status": "published",
+          "published_at": "2026-12-31 23:11",
+          "is_short": false,
+          "track": "longform",
+          "views": 294,
+          "ep_label": "LF10",
+          "draft_name": "LF10_FA50_중국조롱_3국역관광"
+        },
+        {
           "video_id": "skjkKI2uA-s",
           "title": "[SF23] 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-30 15:18",
           "is_short": true,
           "track": "shorts",
-          "views": 25361,
+          "views": 25413,
           "ep_label": "SF23",
           "draft_name": "SF23_FA50_모델하우스역관광"
         },
@@ -1406,7 +1417,7 @@
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 18658,
+          "views": 18856,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1417,7 +1428,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 55763
+          "views": 55809
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1426,7 +1437,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 291184
+          "views": 291276
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1435,7 +1446,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 141073,
+          "views": 141113,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1466,7 +1477,7 @@
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 12222
+          "views": 12224
         },
         {
           "video_id": "kmAHRILsrA8",
@@ -1493,7 +1504,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 481877
+          "views": 481905
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1592,7 +1603,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 370396
+          "views": 370403
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -1753,7 +1764,7 @@
           "yt_video_id": "SfzyTHsRYzY",
           "yt_reported_at": "2026-12-30 08:05",
           "published_at": "2026-12-11 18:00",
-          "yt_views": 2805
+          "yt_views": 2807
         },
         {
           "episode_id": "SF04(L)",
@@ -2688,7 +2699,7 @@
           "yt_video_id": "zbOnMUEp25Y",
           "yt_reported_at": "2026-12-25 09:25",
           "published_at": "2026-12-26 18:00",
-          "yt_views": 989
+          "yt_views": 990
         },
         {
           "episode_id": "EP19_김대한_튀르키예_차나칼레대교",
@@ -3070,7 +3081,7 @@
           "yt_video_id": "ptlBGv0D-HA",
           "yt_reported_at": "2026-12-22 09:39",
           "published_at": "2026-12-22 12:00",
-          "yt_views": 74053
+          "yt_views": 74109
         },
         {
           "episode_id": "EP18_김대한_롯데월드타워_기초매트",
@@ -3486,7 +3497,7 @@
           "publish_status": "published",
           "published_at": "2026-12-19 18:00",
           "yt_video_id": "VwzgnppEoxE",
-          "yt_views": 158638,
+          "yt_views": 158642,
           "yt_title": "일본이 기술 숨긴 270m 다리, 전부 국산화한 한국"
         }
       ],
@@ -3498,7 +3509,7 @@
           "published_at": "2026-12-31 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1006
+          "views": 1044
         },
         {
           "video_id": "SzJ8tVmRY_Q",
@@ -3507,7 +3518,7 @@
           "published_at": "2026-12-30 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1362
+          "views": 1405
         },
         {
           "video_id": "DA_lec_mGsY",
@@ -3534,7 +3545,7 @@
           "published_at": "2026-12-26 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 989,
+          "views": 990,
           "ep_label": "EP20",
           "draft_name": "EP20_김대한_서울지하_30톤방폭문"
         },
@@ -3581,7 +3592,7 @@
           "published_at": "2026-12-22 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 74053
+          "views": 74109
         },
         {
           "video_id": "7TlpHtabpcA",
@@ -3608,7 +3619,7 @@
           "published_at": "2026-12-19 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 158638
+          "views": 158642
         },
         {
           "video_id": "Qc5mRihGAs4",
@@ -3653,7 +3664,7 @@
           "published_at": "2026-12-14 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1625
+          "views": 1627
         },
         {
           "video_id": "KmaEkQxkBdg",
@@ -3680,7 +3691,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2805
+          "views": 2807
         },
         {
           "video_id": "SVdIgLRmxJ4",
@@ -3832,7 +3843,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 69423
+          "yt_views": 70038
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -5405,7 +5416,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 69423
+          "views": 70038
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -10664,7 +10675,7 @@
           "yt_video_id": "vFEsc83j5r4",
           "yt_reported_at": "2026-12-29 14:12",
           "published_at": "2026-12-15 20:30",
-          "yt_views": 183
+          "yt_views": 189
         },
         {
           "episode_id": "SF11(L)_AC130_대포수동장전_261226",
@@ -11081,7 +11092,7 @@
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20",
           "published_at": "2026-12-26 20:30",
-          "yt_views": 29747
+          "yt_views": 29797
         },
         {
           "episode_id": "LF03_B2_스텔스_261219",
@@ -11794,7 +11805,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 29747
+          "views": 29797
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -11902,7 +11913,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 183
+          "views": 189
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -14954,11 +14965,11 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-31 23:04:51 KST",
+  "ct_synced_at": "2026-12-31 23:20:14 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 21:04",
+    "updated_at": "2026-12-31 21:20",
     "scanned_at": "2026-12-31T05:07:46.000Z",
-    "total_missing": 7,
+    "total_missing": 9,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -14986,22 +14997,67 @@
           "local_mp4_matched": false
         },
         "youtube_lf": {
-          "id": "5PplBZlPKm8",
-          "title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
-          "thumb": "https://i.ytimg.com/vi/5PplBZlPKm8/maxresdefault.jpg",
-          "date": "12/28",
-          "date_ymd": "2026-12-28",
-          "days_ago": 3,
-          "url": "https://www.youtube.com/watch?v=5PplBZlPKm8",
+          "id": "jqxZg1JJAcM",
+          "title": "“F-35에도 없는게 왜 FA-50에 있습니까” 외신이 포착한 FA-50 실전 저공 기동의 '대반전'에 한국 전투기 비판하던 중국 “이럴수가” 역폭풍!",
+          "thumb": "https://i.ytimg.com/vi/jqxZg1JJAcM/maxresdefault.jpg",
+          "date": "12/31",
+          "date_ymd": "2026-12-31",
+          "days_ago": 0,
+          "url": "https://www.youtube.com/watch?v=jqxZg1JJAcM",
           "is_scheduled": false,
           "is_long": true,
-          "duration_sec": 1492,
-          "hub_episode_id": "LF08_중국방공망무력화_K방공역전",
-          "hub_episode_title": "LF08 (롱폼) — \"중국산 샀다가 큰일났다\" 실전서 눈 먼 중국 방공망, 전 세계가 한국 천궁-2로 급히 갈아탄 진짜 이유",
-          "video_filename": "LF08_중국방공망무력화_K방공역전.mp4 (2K · 24:51 · Drive 업로드)",
+          "duration_sec": 1108,
+          "hub_episode_id": "LF10_FA50_중국조롱_3국역관광",
+          "hub_episode_title": "LF10 (롱폼) — “F-35도 못 다는 걸 달았다” 폴란드 FA-50 가동률 87% 대반전, 2만 달러 로켓에 유럽 최전선 발칵 뒤집힌 이유",
+          "video_filename": "LF10_FA50_중국조롱_3국역관광.mp4 (로컬 D:\\캡컷\\내보내기\\ · 2K · 18:27 · 1.92GB · mp4_gate0 PASS)",
           "local_mp4_matched": false
         },
         "episodes": [
+          {
+            "yt": {
+              "id": "jqxZg1JJAcM",
+              "title": "“F-35에도 없는게 왜 FA-50에 있습니까” 외신이 포착한 FA-50 실전 저공 기동의 '대반전'에 한국 전투기 비판하던 중국 “이럴수가” 역폭풍!",
+              "thumb": "https://i.ytimg.com/vi/jqxZg1JJAcM/maxresdefault.jpg",
+              "date": "12/31",
+              "date_ymd": "2026-12-31",
+              "days_ago": 0,
+              "url": "https://www.youtube.com/watch?v=jqxZg1JJAcM",
+              "is_scheduled": false,
+              "is_long": true,
+              "duration_sec": 1108,
+              "hub_episode_id": "LF10_FA50_중국조롱_3국역관광",
+              "hub_episode_title": "LF10 (롱폼) — “F-35도 못 다는 걸 달았다” 폴란드 FA-50 가동률 87% 대반전, 2만 달러 로켓에 유럽 최전선 발칵 뒤집힌 이유",
+              "video_filename": "LF10_FA50_중국조롱_3국역관광.mp4 (로컬 D:\\캡컷\\내보내기\\ · 2K · 18:27 · 1.92GB · mp4_gate0 PASS)",
+              "local_mp4_matched": false
+            },
+            "platforms": [
+              {
+                "id": "facebook",
+                "key": "realism:facebook",
+                "name": "페북",
+                "launch": "meta_business",
+                "profile_url": "https://www.facebook.com/realism.kr/videos",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 ",
+                "scanned_date": "12/23"
+              },
+              {
+                "id": "tiktok",
+                "key": "realism:tiktok",
+                "name": "틱톡",
+                "launch": "tiktok",
+                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "status": "missing",
+                "manual_ok": false,
+                "scanned_ok": true,
+                "scanned_title": "게시물 20개",
+                "scanned_date": "12/30"
+              }
+            ],
+            "missing_count": 2
+          },
           {
             "yt": {
               "id": "skjkKI2uA-s",
@@ -15322,63 +15378,6 @@
           },
           {
             "yt": {
-              "id": "V94wswYf0JE",
-              "title": "“K2전차.. 왜 벌써 왔나요” 취재하던 독일 기자도 경악한 ‘폴란드 덮은’ 360대 K-기갑 웨이브, 폴란드 전차병 딱 '한마디'에 전 유럽이 뒤집힌 진짜 이유",
-              "thumb": "https://i.ytimg.com/vi/V94wswYf0JE/maxresdefault.jpg",
-              "date": "12/23",
-              "date_ymd": "2026-12-23",
-              "days_ago": 8,
-              "url": "https://www.youtube.com/watch?v=V94wswYf0JE",
-              "is_scheduled": false,
-              "is_long": true,
-              "duration_sec": 956,
-              "hub_episode_id": "LF07_폴란드K2전차_유럽방산충격",
-              "hub_episode_title": "LF07 (롱폼) — 독일 \"10년 기다려\" 배짱 부리더니, 폴란드가 한국 K2에 9조 더 붓고 공장까지 맡긴 진짜 이유",
-              "video_filename": "LF07_폴란드K2전차_유럽방산충격.mp4 (2K · 15:55 · 로컬 내보내기)",
-              "local_mp4_matched": false
-            },
-            "platforms": [
-              {
-                "id": "instagram",
-                "key": "realism:instagram",
-                "name": "인스타",
-                "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
-                "scanned_date": "12/23"
-              },
-              {
-                "id": "facebook",
-                "key": "realism:facebook",
-                "name": "페북",
-                "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/realism.kr/reels/",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍어내고 공장까지 세워주는 현실, 여러분은 어떻게 보시나요?",
-                "scanned_date": "12/23"
-              },
-              {
-                "id": "tiktok",
-                "key": "realism:tiktok",
-                "name": "틱톡",
-                "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
-                "status": "ok",
-                "manual_ok": false,
-                "scanned_ok": true,
-                "scanned_title": "✔️ 폴란드, 한국 K2 전차 1차 180대 초고속 완납 직후 65억 달러(약 9조 원) 규모 2차 계약 체결 ✔️ 독일 레오파르트2A8 대당 4천억·수년 대기 vs 한국 K2 30% 저렴·압도적 자동화 생산 납기 ✔️ 부마르-와벤디 공장 61대 현지 생산 + 북동부 최전선 브라니에보 현역병 극찬(\"트라반트에서 벤츠로 갈아탄 격\") 70년 전 전차 한 대 없던 나라가 유럽 최전선의 방패를 찍",
-                "scanned_date": "12/23"
-              }
-            ],
-            "missing_count": 0
-          },
-          {
-            "yt": {
               "id": "GFkv1X4ht7E",
               "title": "미국이 절대 개발못할거라던 레이더, 한국이 세계 5번째로 뚫어버린 진짜 이유ㄷㄷ",
               "thumb": "https://i.ytimg.com/vi/GFkv1X4ht7E/maxresdefault.jpg",
@@ -15519,7 +15518,7 @@
             "scanned_ok": true,
             "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7억 달러 추가 계약, 말레이시아 국빈급 호위, 그리고 AI 무인 편대 지휘까지 실전과 연비 효율로 완벽히 뒤집어 버렸습니다.",
             "scanned_date": "12/30 13:09",
-            "missing_count": 1
+            "missing_count": 2
           },
           {
             "id": "tiktok",
@@ -15532,10 +15531,10 @@
             "scanned_ok": true,
             "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 #경공격기 #밀리터리 #리얼리즘",
             "scanned_date": "12/30",
-            "missing_count": 0
+            "missing_count": 1
           }
         ],
-        "missing_count": 2
+        "missing_count": 4
       },
       {
         "hub_ch_id": "06_beastmode",
