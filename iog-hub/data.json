@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 14:23 (파타야)",
+  "updated_at": "2026-12-31 14:38 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9770,11 +9770,18 @@
           "pinned_time_pattaya": "18:00",
           "videos": [
             {
-              "name": "EP16_수아_이혜영_미국바디워시.mp4",
-              "filename": "EP16_수아_이혜영_미국바디워시.mp4",
-              "sizeMB": 21.58,
-              "sha256_8": "ac5d3b0c",
-              "directUrl": "./media/07_imsua_EP16_수아_이혜영_미국바디워시_ac5d3b0c.mp4"
+              "name": "EP16_수아_이혜영_미국바디워시_16대9.mp4",
+              "filename": "EP16_수아_이혜영_미국바디워시_16대9.mp4",
+              "sizeMB": 21.63,
+              "sha256_8": "8c097a04",
+              "directUrl": "./media/07_imsua_EP16_수아_이혜영_미국바디워시_8c097a04.mp4"
+            },
+            {
+              "name": "EP16_수아_이혜영_미국바디워시_16대9(1).png",
+              "directUrl": "./media/07_imsua_EP16_수아_이혜영_미국바디워시_01_347ea86b.png",
+              "filename": "EP16_수아_이혜영_미국바디워시_16대9(1).png",
+              "sizeMB": 4.25,
+              "sha256_8": "347ea86b"
             }
           ],
           "publish_status": "ready"
