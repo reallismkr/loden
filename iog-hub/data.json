@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 21:42 (파타야)",
+  "updated_at": "2026-12-31 21:43 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10235,7 +10235,7 @@
           "episode_id": "SF13(L)_아파치_두눈분리_261229",
           "episode_title": "SF13(L) — 왼쪽 눈과 오른쪽 눈을 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 비밀 (LF05 파생 쇼츠 1)",
           "updated_at": "2026-12-31",
-          "publish_status": "ready",
+          "publish_status": "published",
           "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (아파치 조종사 IHADSS 우안 단안경 초근접 클로즈업 프레임) + 전용 9:16 썸네일",
           "pinned_date": "2026-12-31",
           "pinned_time_pattaya": "18:30",
@@ -10320,19 +10320,12 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-31",
-            "date_label": "2026-12-31(목)",
-            "time_pattaya": "18:30",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "18:30",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-31(목)]"
+          "schedule_note": "[2026-12-31(목)]",
+          "yt_title": "A-10 전투기 앞바퀴가 오른쪽으로 삐딱하게 달린 소름 돋는 이유 #shorts",
+          "yt_video_id": "J30p6M9NE3A",
+          "yt_reported_at": "2026-12-31 23:43",
+          "published_at": "2026-12-16 20:30",
+          "yt_views": 60
         },
         {
           "episode_id": "SF14(L)_아파치_1분전차16대_261229",
@@ -10428,10 +10421,10 @@
             "date": "2027-01-01",
             "date_label": "2027-01-01(금)",
             "time_pattaya": "18:30",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "18:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -10530,10 +10523,10 @@
             "date": "2027-01-02",
             "date_label": "2027-01-02(토)",
             "time_pattaya": "10:30",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "10:30",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -14965,9 +14958,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-31 23:35:38 KST",
+  "ct_synced_at": "2026-12-31 23:43:20 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 21:42",
+    "updated_at": "2026-12-31 21:43",
     "scanned_at": "2026-12-31T14:42:57.000Z",
     "total_missing": 7,
     "channels": [
