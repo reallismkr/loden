@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 11:33 (파타야)",
+  "updated_at": "2026-12-31 11:48 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -143,7 +143,7 @@
           "yt_video_id": "skjkKI2uA-s",
           "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-30 15:18",
-          "yt_views": 24089
+          "yt_views": 24139
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -337,7 +337,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 54994
+          "yt_views": 55016
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -461,7 +461,7 @@
           "yt_video_id": "96D1FoNRnzo",
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 20:00",
-          "yt_views": 289968
+          "yt_views": 289993
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -567,7 +567,7 @@
           "yt_video_id": "bWKfO-ZNIl8",
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 00:14",
-          "yt_views": 140512
+          "yt_views": 140524
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -649,7 +649,7 @@
           "yt_video_id": "xbuPNUh_IsA",
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
           "published_at": "2026-12-23 12:00",
-          "yt_views": 19942
+          "yt_views": 19945
         },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
@@ -1142,7 +1142,7 @@
           "yt_video_id": "V94wswYf0JE",
           "yt_reported_at": "2026-12-23 17:58",
           "published_at": "2026-12-23 20:00",
-          "yt_views": 19813
+          "yt_views": 19814
         },
         {
           "episode_id": "LF06_일본핵잠_VLS_장보고3역전",
@@ -1222,7 +1222,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 25824
+          "yt_views": 25829
         },
         {
           "episode_id": "SF17_1600도_전투기엔진",
@@ -1414,7 +1414,7 @@
           "published_at": "2026-12-30 15:18",
           "is_short": true,
           "track": "shorts",
-          "views": 24089,
+          "views": 24139,
           "ep_label": "SF23",
           "draft_name": "SF23_FA50_모델하우스역관광"
         },
@@ -1436,7 +1436,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 54994
+          "views": 55016
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1445,7 +1445,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 289968
+          "views": 289993
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1454,7 +1454,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 140512,
+          "views": 140524,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1465,7 +1465,7 @@
           "published_at": "2026-12-23 20:00",
           "is_short": false,
           "track": "longform",
-          "views": 19813,
+          "views": 19814,
           "ep_label": "LF07",
           "draft_name": "LF07_폴란드K2전차_유럽방산충격"
         },
@@ -1476,7 +1476,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 19942
+          "views": 19945
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1494,7 +1494,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 25824
+          "views": 25829
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1629,7 +1629,7 @@
           "published_at": "2026-12-07 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 100129
+          "views": 100132
         },
         {
           "video_id": "_Sfylzbu5-4",
@@ -3540,7 +3540,7 @@
           "published_at": "2026-12-30 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 461
+          "views": 468
         },
         {
           "video_id": "DA_lec_mGsY",
@@ -3865,7 +3865,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 59840
+          "yt_views": 59935
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -5438,7 +5438,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 59840
+          "views": 59935
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -10099,8 +10099,8 @@
           "draft_name": "EP16_수아_이혜영_미국바디워시_16대9",
           "ep_num": 16,
           "track": "shorts",
-          "exported": false,
-          "exported_file": ""
+          "exported": true,
+          "exported_file": "EP16_수아_이혜영_미국바디워시_16대9.mp4"
         }
       ]
     },
@@ -10250,7 +10250,7 @@
           "yt_video_id": "vFEsc83j5r4",
           "yt_reported_at": "2026-12-29 14:12",
           "published_at": "2026-12-15 20:30",
-          "yt_views": 165
+          "yt_views": 167
         },
         {
           "episode_id": "SF11(L)_AC130_대포수동장전_261226",
@@ -11757,7 +11757,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 165
+          "views": 167
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -14456,9 +14456,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-31 13:33:33 KST",
+  "ct_synced_at": "2026-12-31 13:48:58 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 11:33",
+    "updated_at": "2026-12-31 11:48",
     "scanned_at": "2026-12-30T06:09:52.000Z",
     "total_missing": 6,
     "channels": [
