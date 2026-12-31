@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 12:07 (파타야)",
+  "updated_at": "2026-12-31 12:08 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1904,20 +1904,13 @@
               "origSizeMB": 101.48
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2026-12-31",
-            "date_label": "2026-12-31(목)",
-            "time_pattaya": "16:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "16:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2026-12-31(목)]"
+          "publish_status": "published",
+          "schedule_note": "[2026-12-31(목)]",
+          "yt_title": "일본 공항 11m 가라앉는데 인천공항만 멀쩡한 이유",
+          "yt_video_id": "ZlWMRxPOfJ0",
+          "yt_reported_at": "2026-12-31 14:08",
+          "published_at": "2026-12-06 06:00",
+          "yt_views": 9145
         },
         {
           "episode_id": "SF06(L)",
@@ -2038,10 +2031,10 @@
             "date": "2027-01-02",
             "date_label": "2027-01-02(토)",
             "time_pattaya": "16:00",
-            "rank": 3,
+            "rank": 2,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #3",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -2166,10 +2159,10 @@
             "date": "2027-01-01",
             "date_label": "2027-01-01(금)",
             "time_pattaya": "16:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -14456,9 +14449,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-31 14:04:24 KST",
+  "ct_synced_at": "2026-12-31 14:08:20 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 12:07",
+    "updated_at": "2026-12-31 12:08",
     "scanned_at": "2026-12-31T05:07:46.000Z",
     "total_missing": 6,
     "channels": [
