@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 12:19 (파타야)",
+  "updated_at": "2026-12-31 12:32 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10117,6 +10117,275 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1rkV6c5J9FGKISChgnm6nn9uqohJ9ZoHy",
       "episodes": [
         {
+          "episode_id": "SF13(L)_아파치_두눈분리_261229",
+          "episode_title": "SF13(L) — 왼쪽 눈과 오른쪽 눈을 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 비밀 (LF05 파생 쇼츠 1)",
+          "updated_at": "2026-12-31",
+          "publish_status": "ready",
+          "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (아파치 조종사 IHADSS 우안 단안경 초근접 클로즈업 프레임) + 전용 9:16 썸네일",
+          "pinned_date": "2026-12-31",
+          "pinned_time_pattaya": "18:30",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1QDqLLhbW5OKEUQnH4kVQAobR6q7Qwf-v",
+          "videos": [
+            {
+              "name": "SF13_아파치_두눈분리_261229.mp4 (LF05 파생 쇼츠 1)",
+              "filename": "SF13_mobile.mp4",
+              "sizeMB": 19.15,
+              "viewUrl": "https://drive.google.com/file/d/194YCfcPKPk-JHnr_4IMVzF0APvM606vq/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=194YCfcPKPk-JHnr_4IMVzF0APvM606vq&export=download&confirm=t",
+              "sha256_8": "a354843d",
+              "directUrl": "./media/06_beastmode_SF13(L)_아파치_두눈분리_261229_a354843d.mp4"
+            },
+            {
+              "name": "SF13(L) 9:16 썸네일 (.jpg · 1080x1920)",
+              "filename": "SF13_아파치_두눈분리_261229_THUMB_9x16.jpg",
+              "sizeMB": 0.21,
+              "viewUrl": "https://drive.google.com/file/d/19taQQNgQKwzgVCZyp-r1I-1l9pnIQNRO/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=19taQQNgQKwzgVCZyp-r1I-1l9pnIQNRO&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts (LF05 관련동영상 직결)",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목 (1안 추천)",
+                  "text": "왼쪽 눈과 오른쪽 눈을 아예 따로 굴려야 조종할 수 있는 1,000억 괴물 헬기의 소름 돋는 비밀"
+                },
+                {
+                  "label": "유튜브 쇼츠 제목 (2안)",
+                  "text": "신참 조종사 전원이 10분 만에 극심한 두통에 시달린다는 아파치 헬멧의 충격 구조"
+                },
+                {
+                  "label": "유튜브 설명란 (관련 동영상 LF05 직결)",
+                  "text": "오른쪽 눈 앞 유리 단안경(IHADSS)에는 흑백 열화상과 계기판이 실시간으로 뜨고, 왼쪽 눈은 맨눈으로 칠흑 같은 밤길 지형을 읽어야 하는 AH-64E 아파치 조종석.\n시속 260km 저공비행 중에 양쪽 눈에 완전히 다른 화면이 들어오다 보니 신참 조종사 전원이 10분 만에 극심한 '아파치 두통'을 겪습니다.\n\n👉 고개만 돌리면 턱밑 30mm 기관포가 0.1초 만에 시선을 따라오는 원리까지, 풀버전은 아래 관련 동영상에서 바로 확인하세요!\n\n#아파치 #AH64E #IHADSS #공격헬기 #밀리터리 #비스트모드"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "아파치, AH-64E, IHADSS, 아파치두통, 공격헬기, 조종사, 30mm체인건, M230, 열화상, 밀리터리, 무기해부, 과학기술, 비스트모드"
+                },
+                {
+                  "label": "고정 댓글",
+                  "text": "오른쪽 눈은 내비게이션 보고 왼쪽 눈은 시속 260km 밤길 운전하는 급 ㄷㄷ 신참들이 10분 만에 두통·멀미 오는 게 이해가 가네요. 고개만 돌려도 30mm 기관포가 눈 따라 움직이는 소름 돋는 원리는 아래 관련 동영상 풀버전에서 확인해 보세요!"
+                },
+                {
+                  "label": "업로드 체크리스트",
+                  "text": "1) 예약: 2026-12-31(목) 20:30 KST (18:30 파타야) | 2) 카테고리: 과학기술 | 3) 관련 동영상(Related Video): LF05 AH-64E 아파치 2K 본편(wJc1EjLdJy0) 반드시 직결!"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (4050 스토리텔링형)",
+                  "text": "형님들, 세계 최강 공격헬기 아파치 조종사들이 입문할 때 예외 없이 치른다는 '아파치 두통' 이야기 들어보셨습니까?\n\n아파치 헬멧 오른쪽 눈 앞에는 IHADSS라는 특수 유리 단안경이 달려 있어 흑백 열화상과 각종 계기 수치가 쉴 새 없이 쏟아집니다. 반대로 왼쪽 눈은 아무것도 안 쓴 맨눈으로 칠흑 같은 밤길 산과 전선을 피해 시속 260km로 날아야 하죠.\n\n쉽게 말해 오른쪽 눈으로는 스마트폰 내비를 보고, 왼쪽 눈으로는 캄캄한 고속도로를 운전하는 셈이라 처음 타면 10분도 안 돼 뇌가 찢어지는 두통과 멀미가 몰려온다고 합니다.\n\n형님들은 억대 연봉 준다고 해도 두 눈 따로 굴리며 밤하늘 나는 아파치 조종석, 한 번 도전해 보실 수 있으십니까?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개)",
+                  "text": "오른쪽 눈에는 열화상 HUD, 왼쪽 눈에는 칠흑 같은 밤하늘.\n\nAH-64E 아파치 조종사는 시속 260km 저공비행 중 양쪽 눈으로 완전히 다른 두 세상을 동시에 해석해야 합니다.\n\n신참 조종사 전원이 10분 만에 극심한 멀미와 두통을 겪는다는 '양안 분리' 조종석의 비밀, 그리고 고개만 돌리면 시선을 따라 조준되는 30mm 체인건의 충격 공학까지 확인해 보세요."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개)",
+                  "text": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHADSS #밀리터리 #비스트모드"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "SF14(L)_아파치_1분전차16대_261229",
+          "episode_title": "SF14(L) — 산 뒤에 숨어서 머리만 1m 내밀고 1분 만에 전차 16대 증발시키는 법 (LF05 파생 쇼츠 2)",
+          "updated_at": "2026-12-31",
+          "publish_status": "ready",
+          "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (능선 매복 비행 및 롱보우 레이더 3D 단면 프레임) + 전용 9:16 썸네일",
+          "pinned_date": "2027-01-01",
+          "pinned_time_pattaya": "18:30",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1d4dkWTRHYwHfyD0Yp20MOlXJYR_J0hkM",
+          "videos": [
+            {
+              "name": "SF14_아파치_1분전차16대_261229.mp4 (LF05 파생 쇼츠 2)",
+              "filename": "SF14_mobile.mp4",
+              "sizeMB": 16.74,
+              "viewUrl": "https://drive.google.com/file/d/1pJJnrA5nNJliBywatN2lmlr9MeEpkrGg/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1pJJnrA5nNJliBywatN2lmlr9MeEpkrGg&export=download&confirm=t",
+              "sha256_8": "859599e4",
+              "directUrl": "./media/06_beastmode_SF14(L)_아파치_1분전차16대_261229_859599e4.mp4"
+            },
+            {
+              "name": "SF14(L) 9:16 썸네일 (.jpg · 1080x1920)",
+              "filename": "SF14_아파치_1분전차16대_261229_THUMB_9x16.jpg",
+              "sizeMB": 0.18,
+              "viewUrl": "https://drive.google.com/file/d/1Hesnpdp8ddSdwicV679rjdxtx3kIdlRl/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Hesnpdp8ddSdwicV679rjdxtx3kIdlRl&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts (LF05 관련동영상 직결)",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목 (1안 추천)",
+                  "text": "산 뒤에 숨어서 머리만 1m 내밀고 1분 만에 전차 16대를 증발시키는 괴물 헬기의 비밀"
+                },
+                {
+                  "label": "유튜브 쇼츠 제목 (2안)",
+                  "text": "적 전차가 쏘기도 전에 1개 중대가 사라진다 — 아파치 롱보우 레이더와 헬파이어 16발의 공포"
+                },
+                {
+                  "label": "유튜브 설명란 (관련 동영상 LF05 직결)",
+                  "text": "동체는 산 능선 뒤에 100% 숨기고, 프로펠러 꼭대기 버섯 모양의 AN/APG-78 롱보우 레이더만 딱 1m 내미는 팝업 매복 전술.\n반경 8km 안의 표적 128개를 동시에 스캔해 최위험 16대를 골라내고, AGM-114L 헬파이어 16발을 1분도 안 돼 쏟아붓고 그대로 숨어버립니다.\n\n👉 전차 16대를 지우고도 동체 하부에 30mm 포탄 1,200발이 남아 있는 아파치의 전체 내부 해부는 아래 관련 동영상(풀버전)에서 확인하세요!\n\n#아파치 #AH64E #롱보우레이더 #헬파이어 #공격헬기 #비스트모드"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "아파치, AH-64E, 롱보우레이더, AN/APG-78, 헬파이어, AGM-114L, 공격헬기, 탱크킬러, 대한민국육군, 밀리터리, 무기해부, 과학기술, 비스트모드"
+                },
+                {
+                  "label": "고정 댓글",
+                  "text": "동체는 아예 보이지도 않는데 레이더 머리만 1m 쓱 내밀었다가 1분 만에 전차 1개 중대를 통째로 지워버리는 사기 스펙 ㄷㄷ 거기다 30mm 포탄 1,200발까지 품고 있는 아파치 내부 구조, 아래 관련 동영상 풀버전에서 확인해 보세요!"
+                },
+                {
+                  "label": "업로드 체크리스트",
+                  "text": "1) 예약: 2027-01-01(금) 20:30 KST (18:30 파타야) | 2) 카테고리: 과학기술 | 3) 관련 동영상(Related Video): LF05 AH-64E 아파치 2K 본편(wJc1EjLdJy0) 반드시 직결!"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (4050 스토리텔링형)",
+                  "text": "형님들, 전차병들이 전장에서 제일 공포에 떠는 순간이 언제인지 아십니까? 적이 눈앞에 보일 때가 아니라, 산 너머에서 프로펠러 위 버섯 머리만 1m 살짝 올라왔다가 사라졌을 때입니다.\n\nAH-64E 아파치 꼭대기에 달린 AN/APG-78 롱보우 레이더가 단 몇 초 만에 반경 8km 안의 표적 128개를 싹 훑어 위험 순위 16대를 자동 지정하고, 곧바로 롱보우 헬파이어 16발이 날아와 전차의 가장 얇은 천장을 수직으로 뚫어버리거든요.\n\n아파치 딱 한 대가 1분도 안 걸려 적 전차 1개 중대를 증발시키는 셈인데, 대한민국 육군도 이 괴물을 36대나 굴리고 있습니다. 형님들은 한반도 지형에서 아파치의 산악 매복 화력, 전차 부대 입장에서 막아낼 방법이 있다고 보십니까?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개)",
+                  "text": "보이지 않는 적에게 1분 만에 전차 16대가 사라지는 법.\n\n아파치는 동체를 산 뒤에 완전히 숨긴 채 로터 위 롱보우 레이더만 1m 올려 8km 반경 128개 표적을 스캔합니다.\n\n가장 위험한 16대를 골라 파이어 앤 포겟 헬파이어 16발을 연달아 발사하고 즉시 하강.\n\n전차 1개 중대를 지우고도 뱃속에 30mm 기관포탄 1,200발이 고스란히 남아 있는 1,000억 탱크 킬러의 화력 공학을 확인해 보세요."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개)",
+                  "text": "산 뒤에 숨어서 레이더만 1m 내밀고 1분 만에 전차 16대 증발시키는 아파치 사기 전술 ㄷㄷ #아파치 #AH64E #롱보우 #헬파이어 #비스트모드"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "episode_id": "SF15(L)_아파치_카르발라참사_261229",
+          "episode_title": "SF15(L) — 1,000억 무적 아파치 31대가 구식 소총 탄막에 29대나 털렸던 그날 밤 (LF05 파생 쇼츠 3)",
+          "updated_at": "2026-12-31",
+          "publish_status": "ready",
+          "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (야간 정전 아파치 출격 및 카르발라 탄막 프레임) + 전용 9:16 썸네일",
+          "pinned_date": "2027-01-02",
+          "pinned_time_pattaya": "10:30",
+          "drive_folder_url": "https://drive.google.com/drive/folders/1tyH4rG5gfHNcLMxgZWwu6WoI_MtB0sM-",
+          "videos": [
+            {
+              "name": "SF15_아파치_카르발라참사_261229.mp4 (LF05 파생 쇼츠 3)",
+              "filename": "SF15_mobile.mp4",
+              "sizeMB": 17.83,
+              "viewUrl": "https://drive.google.com/file/d/1iNmgWYNeKz9RUdlnggmI-ORkBhWfuDln/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1iNmgWYNeKz9RUdlnggmI-ORkBhWfuDln&export=download&confirm=t",
+              "sha256_8": "be31c1b3"
+            },
+            {
+              "name": "SF15(L) 9:16 썸네일 (.jpg · 1080x1920)",
+              "filename": "SF15_아파치_카르발라참사_261229_THUMB_9x16.jpg",
+              "sizeMB": 0.17,
+              "viewUrl": "https://drive.google.com/file/d/1PrGKV7qnctpjiGR5Lqts6A4A96y4Jbmo/view",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1PrGKV7qnctpjiGR5Lqts6A4A96y4Jbmo&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts (LF05 관련동영상 직결)",
+              "items": [
+                {
+                  "label": "유튜브 쇼츠 제목 (1안 추천)",
+                  "text": "1,000억 무적 아파치 31대가 구식 AK-47 소총 탄막에 29대나 털렸던 충격 실화"
+                },
+                {
+                  "label": "유튜브 쇼츠 제목 (2안)",
+                  "text": "무전기 대신 가로등 2번 깜빡임에 당했다 — 2003년 아파치 29대 피탄 참사의 전말"
+                },
+                {
+                  "label": "유튜브 설명란 (관련 동영상 LF05 직결)",
+                  "text": "2003년 이라크 카르발라 밤하늘, 무적이라 불리던 1,000억대 아파치 공격헬기 31대가 야간 침투에 나섰습니다.\n하지만 도시 전체가 정전된 직후 가로등이 딱 두 번 깜빡였고, 무전을 100% 끊은 구식 수동 경보에 미군 전자전 감시망은 완전히 속아 넘어갔습니다.\n\n👉 그날 밤의 교훈 이후 아파치가 '하늘의 드론 지휘모함(MUM-T)'으로 진화한 반전까지, 풀버전은 아래 관련 동영상에서 바로 확인하세요!\n\n#아파치 #AH64E #카르발라 #공격헬기 #밀리터리 #비스트모드"
+                },
+                {
+                  "label": "유튜브 태그",
+                  "text": "아파치, AH-64E, 카르발라, 이라크전쟁, 공격헬기, AK-47, 대공포, MUM-T, 미육군, 밀리터리, 무기해부, 과학기술, 비스트모드"
+                },
+                {
+                  "label": "고정 댓글",
+                  "text": "무전 한 마디 안 쓰고 '가로등 2번 점멸'로 최첨단 미군 전자전 감시망을 뚫어버린 원시적 매복 ㄷㄷ 그런데 이 뼈아픈 패배 이후 아파치가 어떻게 드론 지휘모함으로 환골탈태했는지, 아래 관련 동영상 풀버전에서 확인해 보세요!"
+                },
+                {
+                  "label": "업로드 체크리스트",
+                  "text": "1) 예약: 2027-01-02(토) 12:30 KST (10:30 파타야) | 2) 카테고리: 과학기술 | 3) 관련 동영상(Related Video): LF05 AH-64E 아파치 2K 본편(wJc1EjLdJy0) 반드시 직결!"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (4050 스토리텔링형)",
+                  "text": "형님들, 아무리 대당 1,000억짜리 최첨단 공격헬기라도 전쟁터에서 자만하면 어떤 꼴이 나는지 보여주는 소름 돋는 실화가 있습니다.\n\n2003년 이라크 카르발라 야간 작전 당시 아파치 31대가 저공 침투를 감행했는데, 이라크군이 무전기를 아예 꺼버리고 '가로등 2회 점멸'이라는 원시적인 신호 하나로 미군 전자전 감시망을 완벽히 속여버렸습니다.\n\n그 순간 사방 옥상에서 쏟아진 AK-47 소총과 RPG, 23mm 대공포 수만 발의 탄막 속에 출격한 31대 중 무려 29대가 구멍이 뚫린 채 겨우 기지로 기어 돌아왔죠.\n\n형님들은 첨단 장비보다 무서운 이런 재래식 매복 전술, 현대 드론 전쟁에서도 여전히 통한다고 보십니까?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개)",
+                  "text": "정전된 도시에서 가로등이 딱 두 번 깜빡인 순간.\n\n무전 신호가 0이었기에 미군 최첨단 감시망은 아무것도 눈치채지 못했습니다.\n\n옥상마다 숨어 있던 소총과 대공포가 밤하늘로 탄막을 쏟아부었고, 1,000억대 최강 공격헬기 아파치 31대 중 29대가 피탄되며 작전은 전면 중단됐습니다.\n\n2003년 카르발라의 악몽과, 그날 이후 아파치가 드론 지휘모함으로 진화하게 된 반전까지 지금 확인해 보세요."
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개)",
+                  "text": "1,000억 무적 아파치 31대가 가로등 2번 깜빡임에 29대나 털린 2003년 충격 실화 ㄷㄷ #아파치 #AH64E #카르발라 #밀리터리 #비스트모드"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "episode_id": "LF05_AH64E_아파치_261228",
           "episode_title": "LF05 — 전차 16대 녹이는 1,000억 아파치 헬기가 구식 소총에 29대나 털렸던 충격 실화 · AH-64E 아파치 가디언 내부 완전 해부 (10분 05초 2K 롱폼)",
           "updated_at": "2026-12-28",
@@ -10329,8 +10598,7 @@
               "sizeMB": 20.04,
               "viewUrl": "https://drive.google.com/file/d/1ncY2eVRa9SM5_0ueKmOj4smq4IaAgCol/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1ncY2eVRa9SM5_0ueKmOj4smq4IaAgCol&export=download&confirm=t",
-              "sha256_8": "8ded076d",
-              "directUrl": "./media/06_beastmode_SF11(L)_AC130_대포수동장전_261226_8ded076d.mp4"
+              "sha256_8": "8ded076d"
             },
             {
               "name": "SF11(L) 9:16 썸네일 (.jpg · 1080x1920)",
@@ -10424,8 +10692,7 @@
               "sizeMB": 33.47,
               "viewUrl": "https://drive.google.com/file/d/1vi3dZz9BGJRCHG5LYhFBw53FBJHPtJyL/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1vi3dZz9BGJRCHG5LYhFBw53FBJHPtJyL&export=download&confirm=t",
-              "sha256_8": "a821d048",
-              "directUrl": "./media/06_beastmode_SF12(L)_AC130_해뜨면도망치는이유_261226_a821d048.mp4"
+              "sha256_8": "a821d048"
             },
             {
               "name": "SF12(L) 9:16 썸네일 (.jpg · 1080x1920)",
@@ -11338,273 +11605,6 @@
           "published_at": "2026-12-20 20:30",
           "yt_video_id": "30GYWQMLPOw",
           "yt_views": 3435
-        },
-        {
-          "episode_id": "LF02_SR71_블랙버드_261216",
-          "episode_title": "LF02 — 활주로에서 기름이 줄줄 새는 전투기? 미사일 4,000발을 따돌린 SR-71 블랙버드 내부 완전 해부 (8분 38초 2K 롱폼)",
-          "updated_at": "2026-12-17",
-          "publish_status": "published",
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube 롱폼 (2K)",
-              "items": [
-                {
-                  "label": "제목 1안 (메인 추천 · 역설+생존 훅)",
-                  "text": "활주로에서 기름이 줄줄 새는 전투기? 미사일 4,000발을 따돌린 SR-71 블랙버드 내부 완전 해부"
-                },
-                {
-                  "label": "제목 2안 (소련 티타늄+속도 훅)",
-                  "text": "소련에서 훔친 금속으로 만들어 미사일보다 빠르게 날았다! SR-71 블랙버드 미친 공학 해부"
-                },
-                {
-                  "label": "제목 3안 (정통 공학 미스터리형)",
-                  "text": "50년째 아무도 못 깬 마하 3.2의 괴물 — SR-71 블랙버드 내부를 뜯어보면 소름 돋는 이유"
-                },
-                {
-                  "label": "유튜브 설명란 (5챕터 타임스탬프 포함 · 외부 URL 금지)",
-                  "text": "출격 전 활주로 바닥에 기름을 줄줄 흘리는 전투기가 있습니다. 불량품이냐고요? 아닙니다. 땅에서 기름이 안 새면 하늘에서 기체가 산산조각 나거든요.\n\n마하 3.2(시속 3,529km) 비행 시 315°C 마찰열로 동체가 10cm 가까이 늘어나는 열팽창을 견디기 위해 일부러 주름진 티타늄 판 사이에 틈새를 남겨둔 전설의 정찰기, SR-71 블랙버드.\n\n불붙은 성냥을 던져도 꺼지는 전용 연료 JP-7부터, 마하 1.6에서 66cm 후퇴하며 충격파를 가두는 J58 터보램제트 변신 엔진, CIA가 전 세계 유령회사를 차려 소련산 티타늄을 밀수해 소련 정찰기를 만든 냉전 역대급 블랙코미디, 우주복을 입고 고도 26km 상공에서 무장 0개로 지대공 미사일 4,000발을 전부 따돌린 실화까지 3D 내부 해부와 NASA·미 공군 공식 실사로 낱낱이 뜯어봤습니다.\n\n[타임스탬프]\n00:00 인트로 & 일부러 구멍 뚫어 만든 비행기 (315°C 열팽창 & JP-7)\n01:52 엔진이 하늘에서 변신한다 — J58 터보램제트 & 66cm 스파이크\n04:00 소련 금속으로 만든 미국 정찰기 — CIA 유령회사 & 검은 페인트\n05:52 우주복 입고 26km 상공 — 기름 냉각 & 미사일 4,000발 회피 매뉴얼\n07:36 50년째 안 깨지는 세계 기록 & 결론\n\n#SR71 #블랙버드 #SR71블랙버드 #J58엔진 #마하3 #미공군 #밀리터리 #전투기 #정찰기 #항공공학 #비스트모드"
-                },
-                {
-                  "label": "유튜브 고정 댓글 (토론 유도 · 외부 URL 금지)",
-                  "text": "SR-71 블랙버드의 미친 공학 중에서 뭐가 제일 소름 돋으셨나요? ① 일부러 기름 새게 만든 열팽창 설계 ② 66cm 후퇴하는 J58 변신 엔진 ③ CIA 유령회사로 소련 티타늄 밀수 ④ 매뉴얼 한 줄 \"스로틀 밀고 도망쳐라\"! 다음 롱폼으로 내부까지 뜯어보고 싶은 괴물 무기가 있다면 댓글로 추천해 주세요!"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "SR71, SR-71, 블랙버드, Blackbird, J58, 터보램제트, JP7, 마하3, 정찰기, 전투기, 록히드, 스컹크웍스, 티타늄, CIA, 미공군, NASA, 밀리터리, 항공공학, 무기해부, 3D해부, 비스트모드"
-                },
-                {
-                  "label": "유튜브 업로드 체크리스트 (Studio)",
-                  "text": "1) 카테고리: 과학기술 (Science & Technology) 고정 · 예약 시 Premieres(최초 공개) 체크 해제 | 2) 2K(2560x1440) 본편 업로드 + 메인 썸네일 1안(LF02_SR71_블랙버드_261217_THUMB_V3_1_기름누수_1280x720.jpg) 적용 (선택: 2안 마하3.2 화염과 A/B 테스트 가능) | 3) 자막 탭에서 LF02_SR71_블랙버드_261217_FINAL.srt(284줄) 한국어 CC 업로드 | 4) 최종 화면(End Screen): 마지막 14초(08:24~08:38)에 구독 + 추천 영상 배치 | 5) 파생 쇼츠 SF04~06(L) 3편 관련 동영상을 본 LF02 롱폼에 직결!"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문 (4050 토론·스토리텔링형)",
-                  "text": "형님들, 출격 전 활주로 바닥에 기름을 줄줄 흘리는데 정비병들이 아무도 안 닦고 그냥 구경만 하는 미군 정찰기 이야기 들어보셨습니까?\n\n인류 역사상 가장 빠른 유인 제트기, SR-71 블랙버드입니다.\n\n✅ 열팽창 설계: 마하 3.2 마찰열 315°C → 하늘에서 동체 10cm 팽창 → 일부러 틈새 남겨 지상 누수·고속 밀봉\n✅ J58 변신 엔진: 66cm 후퇴하는 스파이크 콘 + 6개 바이패스로 추력 80% 생성 · 에메랄드 녹색 점화 TEB 딱 16발\n✅ 냉전 블랙코미디: CIA가 전 세계 유령회사를 차려 소련산 티타늄을 밀수해 소련 정찰기를 제작\n✅ 무장 0개 생존 전설: 고도 26km 우주복 비행 · 미사일 4,000발 피격 시도 → 격추 0대\n\n서울에서 부산까지 딱 5분 30초 만에 주파하는 괴물 정찰기의 내부를 8분 2K 풀영상으로 완벽 해부했습니다.\n형님들은 1960년대에 이런 기체를 컴퓨터 시뮬레이션도 없이 자와 계산자로 설계한 스컹크웍스, 진짜 외계인 고문설이 사실 같지 않으십니까?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (해시태그 0개 · 모바일 훅)",
-                  "text": "땅에서 기름이 안 새면 하늘에서 산산조각 나는 전투기.\n\n시속 3,529km 마찰열 때문에 비행 중 동체가 10cm 늘어나고,\n엔진은 하늘에서 66cm씩 모양이 실시간으로 변신하고,\n소련 하늘을 훔쳐보려고 만든 기체를 정작 CIA가 소련에서 몰래 사 온 티타늄으로 만들고,\n무기는 단 하나도 없는데 미사일 4,000발을 맞고도 격추 기록은 0대.\n\n50년째 깨지지 않는 인류 최후의 속도 괴물, SR-71 블랙버드 내부 완전 해부 2K 풀영상을 공개합니다."
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개 · 외부 URL 금지)",
-                  "text": "활주로에 기름이 줄줄 새야만 날 수 있었던 마하 3.2 괴물 SR-71 블랙버드 내부 완전 해부 🚀 #SR71 #블랙버드 #전투기 #밀리터리 #비스트모드"
-                }
-              ]
-            }
-          ],
-          "videos": [
-            {
-              "name": "LF02_SR71_블랙버드_261217_FINAL_2K.mp4 (2K V4 최종본 · 8분 38초)",
-              "filename": "LF02_SR71_블랙버드_261217_FINAL_2K.mp4",
-              "sizeMB": 1130.37,
-              "viewUrl": "https://drive.google.com/file/d/1Ip4ict99v9AhbJz4kUIaAbysf-vtqCIP/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Ip4ict99v9AhbJz4kUIaAbysf-vtqCIP&export=download&confirm=t"
-            },
-            {
-              "name": "LF02 확정 메인 썸네일 1안 — 기름누수 (.jpg · 1280x720)",
-              "filename": "LF02_SR71_블랙버드_261217_THUMB_V3_1_기름누수_1280x720.jpg",
-              "sizeMB": 0.35,
-              "viewUrl": "https://drive.google.com/file/d/1ErtD_RLGrL-YnXi6pezF1PcDpTyv7LJF/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1ErtD_RLGrL-YnXi6pezF1PcDpTyv7LJF&export=download&confirm=t"
-            },
-            {
-              "name": "LF02 A/B 테스트 서브 썸네일 2안 — 마하3.2 화염 (.jpg · 1280x720)",
-              "filename": "LF02_SR71_블랙버드_261217_THUMB_V3_2_마하32화염_1280x720.jpg",
-              "sizeMB": 0.25,
-              "viewUrl": "https://drive.google.com/file/d/1BhbDlsDQkbY-LDoCGN4Hj9kD1_okuEJS/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1BhbDlsDQkbY-LDoCGN4Hj9kD1_okuEJS&export=download&confirm=t"
-            },
-            {
-              "name": "LF02 유튜브 CC 자막 (.srt · 284줄)",
-              "filename": "LF02_SR71_블랙버드_261217_FINAL.srt",
-              "sizeMB": 0.02,
-              "viewUrl": "https://drive.google.com/file/d/1klSC0dVGDQNr1oHaaR6BOTmkjcezxiv-/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1klSC0dVGDQNr1oHaaR6BOTmkjcezxiv-&export=download&confirm=t"
-            }
-          ],
-          "schedule_note": "[2026-12-30(수)]",
-          "yt_video_id": "AvyoSnXWzSc",
-          "yt_title": "미사일 4,000발 쐈는데 한 발도 못 맞혔다? 총 한 자루 없는 전설의 정찰기 SR-71 내부 해부",
-          "published_at": "2026-12-19 20:30",
-          "yt_views": 727
-        },
-        {
-          "episode_id": "SF03(L)_A10_킴캠벨바그다드_261215",
-          "episode_title": "SF03(L) — 유압 0% 벌집 전투기로 1시간 날아온 전설의 실화 (53초)",
-          "updated_at": "2026-12-15",
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 (끝에 #shorts)",
-                  "text": "유압 0% 벌집이 된 전투기로 1시간 날아온 전설의 실화 #shorts"
-                },
-                {
-                  "label": "설명란 (본편 유도 · 외부 URL 금지)",
-                  "text": "2003년 4월 7일 바그다드 상공.\n파편 구멍 150개, 꼬리 날개 대파, 유압 100% 상실 상태에서도\n오직 두 팔의 근력으로 기지까지 무사 귀환한 킴 캠벨 대위와 A-10의 전설!\n\n👇 미 공군이 50년째 A-10을 은퇴 못 시키는 진짜 이유, 풀버전은 아래 [관련 동영상] 클릭!\n#A10 #킴캠벨 #바그다드 #전투기 #실화 #밀리터리"
-                },
-                {
-                  "label": "고정 댓글 (외부 URL 금지)",
-                  "text": "유압 0%로 곤두박질치는 전투기에서 비상탈출 대신 강철 와이어 수동 모드를 당긴 킴 캠벨 대위… 진짜 영화보다 더 영화 같은 실화입니다. 540kg 티타늄 욕조부터 50년째 은퇴 못 하는 이유까지 아래 관련 영상에서 풀버전으로 확인하세요!"
-                },
-                {
-                  "label": "유튜브 태그",
-                  "text": "A-10, 킴캠벨, 바그다드실화, 티타늄욕조, 전투기, 밀리터리, 비스트모드"
-                },
-                {
-                  "label": "업로드 체크 (필수)",
-                  "text": "1) 카테고리: 과학기술 고정 | 2) 관련 동영상: LF01 A-10 본편 롱폼 직결 | 3) 권장 예약: 모레 12/17 20:30 KST"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문 (4050 실화·토론형 · 인스타 차별화)",
-                  "text": "형님들, 전투기 꼬리 날개가 미사일 파편에 150발 넘게 뚫려 벌집이 됐는데 그 상태로 1시간을 날아 무사 착륙한 실화 아십니까?\n\n2003년 4월 7일 이라크 바그다드 상공에서 지상군을 엄호하던 킴 캠벨 대위의 A-10 이야기입니다.\n양쪽 유압 계통이 100% 끊어져 기체가 땅으로 곤두박질치던 절체절명의 순간, 대위는 비상탈출 대신 '수동 기계식 모드' 스위치를 당겼습니다.\n\n유압 없이 수백 kg짜리 날개를 순수 강철 와이어와 두 팔 근력으로 버텨내며 기지까지 돌아온 A-10.\n형님들은 이런 괴물 전투기를 미 공군이 50년째 은퇴시키지 못하는 진짜 이유가 뭐라고 보십니까?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (해시태그 0개 · 모바일 훅)",
-                  "text": "파편 구멍 150개, 꼬리 날개 대파, 유압 0%.\n\n보통 전투기라면 그 즉시 추락했을 최악의 상황.\n2003년 바그다드 상공에서 킴 캠벨 대위는 비상탈출 대신 강철 와이어 수동 조종 스위치를 당겼습니다.\n\n오직 두 팔의 근력으로 만신창이가 된 기체를 1시간 동안 몰고 기지에 착륙한 인류 유일의 전투기 A-10.\n\n미 공군이 50년째 이 괴물을 놓지 못하는 진짜 이유를 확인해 보세요."
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개)",
-                  "text": "파편 구멍 150개·유압 0% 벌집 전투기로 1시간 날아 무사 착륙한 2003 바그다드 전설의 실화 🔥 #A10 #킴캠벨 #바그다드실화 #전투기 #밀리터리"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "videos": [
-            {
-              "name": "SF03(L)_A10_킴캠벨바그다드_261215.mp4",
-              "filename": "SF03(L)_A10_킴캠벨바그다드_261215.mp4",
-              "sizeMB": 54.94,
-              "viewUrl": "https://drive.google.com/file/d/1HJo8bSTfajgejtx7tV4slcY_NkyeQrrl/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1HJo8bSTfajgejtx7tV4slcY_NkyeQrrl&export=download&confirm=t"
-            }
-          ],
-          "track": "shorts",
-          "is_short": true,
-          "schedule_note": "[2026-12-18(금)]",
-          "published_at": "2026-12-18 20:30",
-          "yt_video_id": "AocNOGYjYKE",
-          "yt_views": 5405,
-          "yt_title": "유압 0% 벌집이 된 전투기로 1시간 날아온 전설의 실화 #shorts"
-        },
-        {
-          "episode_id": "SF02(L)_A10_탄피자동회수_261215",
-          "episode_title": "SF02(L) — K2 탄피 회수 뺨치는 전투기의 변태적 설계 (40초)",
-          "updated_at": "2026-12-15",
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 (끝에 #shorts)",
-                  "text": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts"
-                },
-                {
-                  "label": "설명란 (본편 유도 · 외부 URL 금지)",
-                  "text": "초당 65발씩 쏟아지는 30mm 빈 탄피를 하늘에 버리지 않고\n드럼 속으로 100% 다시 감아 넣는 A-10의 미친 공학!\n그런데 1970년대 테스트에서 방아쇠를 당기자마자 양쪽 엔진이 꺼져버린 진짜 이유는?\n\n👇 풀버전 본편은 아래 [관련 동영상]에서 바로 확인하세요!\n#A10 #탄피회수 #K2 #GAU8 #전투기 #밀리터리"
-                },
-                {
-                  "label": "고정 댓글 (외부 URL 금지)",
-                  "text": "군대 사격장에서 탄피 하나 잃어버려 온 중대가 기어 다닌 기억 있으신 분들 손! A-10은 하늘 한가운데서 1,174발을 100% 자동 회수합니다. 방아쇠 당겼더니 엔진 시동이 꺼진 대참사의 해결법은 아래 관련 영상에서 확인하세요!"
-                },
-                {
-                  "label": "유튜브 태그",
-                  "text": "A-10, 탄피회수, K2, GAU-8, 전투기, 밀리터리, 비스트모드"
-                },
-                {
-                  "label": "업로드 체크 (필수)",
-                  "text": "1) 카테고리: 과학기술 고정 | 2) 관련 동영상: LF01 A-10 본편 롱폼 직결 | 3) 권장 예약: 내일 12/16 20:30 KST"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook",
-              "items": [
-                {
-                  "label": "페이스북 본문 (4050 공감·토론형 · 인스타 차별화)",
-                  "text": "형님들, 군대 사격장에서 K2 탄피 하나 사라지면 온 중대가 땅바닥 기어 다니던 그 악몽 다들 기억하시죠?\n\n미 공군 A-10은 그 탄피 회수를 하늘 한가운데서 100% 자동으로 해냅니다.\n30mm 알루미늄 빈 탄피를 하늘에 버리면 기체 무게중심이 확 무너지고 엔진에 빨려 들어가기 때문에, 쏘고 나온 빈 탄피를 반대쪽 통로로 다시 드럼 빈자리에 감아 넣는 변태적 설계를 만들었죠.\n\n그런데 1970년대 초기 실사격 테스트에서 방아쇠를 길게 당기자마자 양쪽 제트 엔진 시동이 툭 꺼져버리는 대참사가 터집니다. 이유가 뭐였을까요?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (해시태그 0개 · 모바일 훅)",
-                  "text": "한국 군대 사격장 탄피 회수 뺨치는 전투기가 있습니다.\n\n초당 65발씩 쏟아지는 30mm 빈 탄피를 하늘에 한 발도 버리지 않고,\n컨베이어처럼 반대쪽 통로로 그대로 드럼에 다시 감아 넣는 A-10의 자동 회수 시스템.\n\n하지만 탄피를 잡자마자 더 끔찍한 문제가 터졌습니다.\n방아쇠를 당기면 양쪽 제트 엔진 시동이 꺼져버린 겁니다."
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 · 네이버 클립 본문 (해시태그 딱 5개)",
-                  "text": "K2 탄피 회수 뺨치는 A-10의 100% 빈 탄피 자동 회수 시스템! 근데 방아쇠 당기면 엔진이 꺼진다? 🔥 #A10 #탄피회수 #GAU8 #전투기 #밀리터리"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "videos": [
-            {
-              "name": "SF02(L)_A10_탄피자동회수_261215.mp4",
-              "filename": "SF02(L)_A10_탄피자동회수_261215.mp4",
-              "sizeMB": 38.54,
-              "viewUrl": "https://drive.google.com/file/d/1Fayvp2vDTflgoA0wDGv0pjhIk_St9g9d/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1Fayvp2vDTflgoA0wDGv0pjhIk_St9g9d&export=download&confirm=t"
-            }
-          ],
-          "track": "shorts",
-          "is_short": true,
-          "schedule_note": "[2026-12-17(목)]",
-          "published_at": "2026-12-17 20:30",
-          "yt_video_id": "6lxDYD2iDBg",
-          "yt_views": 3144,
-          "yt_title": "K2 탄피 회수 뺨치는 전투기! 1,174발 빈 탄피를 안 버리는 이유 #shorts"
         }
       ],
       "ct_schedule": [
