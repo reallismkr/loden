@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 21:35 (파타야)",
+  "updated_at": "2026-12-31 21:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14967,9 +14967,9 @@
   ],
   "ct_synced_at": "2026-12-31 23:35:38 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 21:35",
-    "scanned_at": "2026-12-31T05:07:46.000Z",
-    "total_missing": 9,
+    "updated_at": "2026-12-31 21:42",
+    "scanned_at": "2026-12-31T14:42:23.000Z",
+    "total_missing": 8,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15625,15 +15625,15 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2,200억 최첨단 비행기 105mm 대포를 아직도 사람이 6초마다 맨손 장전하는 이유 ㄷㄷ #AC130J #건쉽 #수동장전...",
-                "scanned_date": "12/28"
+                "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHADSS #밀리터리 #비스트모드",
+                "scanned_date": "12/31"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15719,8 +15719,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2,200억 최첨단 비행기 105mm 대포를 아직도 사람이 6초마다 맨손 장전하는 이유 ㄷㄷ #AC130J #건쉽 #수동장전...",
-                "scanned_date": "12/28"
+                "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHADSS #밀리터리 #비스트모드",
+                "scanned_date": "12/31"
               }
             ],
             "missing_count": 1
@@ -16047,10 +16047,10 @@
             "scanned_ok": true,
             "scanned_title": "2,200억 최첨단 비행기 105mm 대포를 아직도 사람이 6초마다 맨손 장전하는 이유 ㄷㄷ #AC130J #건쉽 #수동장전...",
             "scanned_date": "12/28",
-            "missing_count": 2
+            "missing_count": 1
           }
         ],
-        "missing_count": 2
+        "missing_count": 1
       },
       {
         "hub_ch_id": "02_kimdaehan",
