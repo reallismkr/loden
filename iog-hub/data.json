@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 12:04 (파타야)",
+  "updated_at": "2026-12-31 12:07 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14458,8 +14458,8 @@
   ],
   "ct_synced_at": "2026-12-31 14:04:24 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 12:04",
-    "scanned_at": "2026-12-30T06:09:52.000Z",
+    "updated_at": "2026-12-31 12:07",
+    "scanned_at": "2026-12-31T05:07:18.000Z",
     "total_missing": 6,
     "channels": [
       {
@@ -15634,7 +15634,7 @@
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "아이디어",
-                "scanned_date": "12/29"
+                "scanned_date": "12/31"
               }
             ],
             "missing_count": 2
@@ -15964,7 +15964,7 @@
             "manual_ok": false,
             "scanned_ok": true,
             "scanned_title": "아이디어",
-            "scanned_date": "12/29",
+            "scanned_date": "12/31",
             "missing_count": 1
           }
         ],
