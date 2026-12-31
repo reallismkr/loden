@@ -1123,6 +1123,8 @@
       { key: '08_armor_cutaway_long', id: '08_armor_cutaway', track: 'longform', label: 'Armor Cutaway · 롱폼', time: '오전 6시 (파타야)' },
       { key: '09_body3d_long', id: '09_body3d', track: 'longform', label: '몸속 3D · 롱폼', time: '오후 5시 (파타야)' },
       { key: '09_body3d_shorts', id: '09_body3d', track: 'shorts', label: '몸속 3D · 쇼츠', time: '오후 5시 (파타야)' },
+      { key: '11_pov_history_long', id: '11_pov_history', track: 'longform', label: '그곳에 있었다면 · 롱폼', time: '오후 4시 (파타야)' },
+      { key: '11_pov_history_shorts', id: '11_pov_history', track: 'shorts', label: '그곳에 있었다면 · 쇼츠', time: '오후 4시 (파타야)' },
       { key: '03_danmen_jp', id: '03_danmen_jp', track: 'all', label: '断面と理 (일본)', time: '오후 5시 (파타야)' },
       { key: '06_beastmode', id: '06_beastmode', track: 'all', label: '비스트모드', time: '오후 6시 30분 (파타야)' },
       { key: '05_loden', id: '05_loden', track: 'all', perDay: 4, slots: ['오전 6시 할인·캐러셀', '오전 10:30 남성·릴스', '오후 4:30 레시피·캐러셀', '오후 7:30 가족·릴스'], label: '로덴스튜디오 (1일 4편)', time: '오전 6시 · 10:30 · 오후 4:30 · 7:30 (파타야 / 한국 08:00·12:30·18:30·21:30)' },
@@ -1392,7 +1394,7 @@
           const v0Name = ((ep.videos && ep.videos[0]) ? (ep.videos[0].filename || ep.videos[0].name || '') : '').trim();
           const isLongThumb = /^LF\d+/i.test(ep.episode_id || '')
             || /long|롱폼/i.test(String(ep.format || ''))
-            || ((ch.id === '09_body3d' || ch.id === '10_bricklab') && !/(?:^|_)SH\d+|쇼츠|shorts/i.test(ep.episode_id || ''));
+            || ((ch.id === '09_body3d' || ch.id === '11_pov_history') && !/(?:^|_)S(?:H)?\d+|쇼츠|shorts/i.test(ep.episode_id || ''));
           const thumbBtnLabel = isLongThumb ? '📂 썸네일 위치 열기' : '📸 1·2·3순위 썸네일 사진 받기';
           const thumbBtnHtml = !/iPhone|iPad|Android/i.test(navigator.userAgent || '')
             ? '<div><button class="btn-thumb-dl" onclick="extractThumbTop1(this, \'' + escJs(ch.id) + '\', \'' + escJs(ep.episode_id) + '\', \'' + escJs(v0Name) + '\')">' + thumbBtnLabel + '</button></div><div id="thumbPreviewGrid" class="thumb-preview-grid" style="display:none;"></div>'
@@ -2341,6 +2343,7 @@
       '04_why_engineers': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] },
       '08_armor_cutaway': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] },
       '09_body3d': { label: '🚀 유튜브 열기', platforms: ['youtube'] },
+      '11_pov_history': { label: '🚀 유튜브 열기', platforms: ['youtube'] },
       '03_danmen_jp': { label: '🚀 전체 열기', platforms: ['youtube', 'tiktok'] }
     };
 
@@ -2669,14 +2672,15 @@
       return fmt12hKr(parseInt(m[1], 10) - 2, parseInt(m[2], 10)) + ' (파타야)';
     }
 
-    function isLongformEp(ep) {
+    function isLongformEp(ep, chId) {
       if (!ep) return false;
       if (ep.track === 'longform' || ep.is_short === false) return true;
       if (ep.track === 'shorts' || ep.is_short === true) return false;
       const eid = String(ep.episode_id || '').trim();
-      const title = String(ep.episode_title || '').trim();
-      // SF13_LF04파생1 / 2M_09 등 숏폼 접두어·파생 쇼츠는 무조건 쇼츠 처리
-      if (/^(?:SF|2M|SH)_?\d+/i.test(eid) || /파생/.test(eid) || /파생/.test(title)) return false;
+      const title = String(ep.episode_title || ep.title || '').trim();
+      // SF13_LF04파생1 / 2M_09 / EP01_S01 등 숏폼 접두어·파생 쇼츠는 무조건 쇼츠 처리
+      if (/^(?:SF|2M|SH)_?\d+/i.test(eid) || /(?:^|_)S(?:H)?\d+/i.test(eid) || /파생|쇼츠|shorts/i.test(eid) || /파생|#shorts/i.test(title)) return false;
+      if ((chId === '11_pov_history' || chId === '09_body3d') && /^EP_?\d+$/i.test(eid)) return true;
       return /^LF_?\d+/i.test(eid) || /^\[?LF_?\d+/i.test(title) || /롱폼/.test(title);
     }
 
@@ -2695,8 +2699,8 @@
         if (!ch) return;
 
         const allEps = (ch.episodes || []).filter(e => {
-          if (spec.track === 'longform') return isLongformEp(e);
-          if (spec.track === 'shorts') return !isLongformEp(e);
+          if (spec.track === 'longform') return isLongformEp(e, ch.id);
+          if (spec.track === 'shorts') return !isLongformEp(e, ch.id);
           return true;
         });
 
@@ -3869,7 +3873,7 @@
         '07_imsua': [18, 0],
         '08_armor_cutaway': [6, 0],
         '09_body3d': [17, 0],
-        '10_bricklab': [16, 0]
+        '11_pov_history': [16, 0]
       };
       const [gh, gm] = GOLDEN[chId] || [18, 0];
       // 현재 시각을 파타야(UTC+7) 기준 연월일시분으로 계산
@@ -5041,6 +5045,7 @@
         '04_why_engineers': 'https://studio.youtube.com/channel/UC_3Ru1srjRfXcoJQzUgMfwg/videos/short',
         '08_armor_cutaway': 'https://studio.youtube.com/channel/UC5kJiVgrWj-qaHwkbT2GKcw/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
         '09_body3d': 'https://studio.youtube.com/channel/UCdEO6a8A7xGg-QeFzQxSkhQ/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
+        '11_pov_history': 'https://studio.youtube.com/channel/UCwXVMfWkaPnN7FiofnDDcbQ/' + (track === 'longform' ? 'videos/upload' : 'videos/short'),
         '03_danmen_jp': 'https://studio.youtube.com/channel/UC48XyOSlXhkPvC8uqed6PiA/videos/short',
         '06_beastmode': 'https://studio.youtube.com/channel/UC07A7W6QpC_7sxZZQnBn5WA/videos/short',
         '05_loden': 'https://www.instagram.com/loden.studios/',

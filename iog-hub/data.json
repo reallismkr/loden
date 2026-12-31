@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 04:47 (파타야)",
+  "updated_at": "2027-01-01 04:53 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14544,7 +14544,20 @@
           ],
           "pinned_date": "2026-12-31",
           "pinned_time_pattaya": "22:00",
-          "publish_status": "ready"
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-02",
+            "date_label": "2027-01-02(토)",
+            "time_pattaya": "22:00",
+            "rank": 2,
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "recommended_at": "22:00",
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
+          },
+          "schedule_note": "[2027-01-02(토)]"
         },
         {
           "episode_id": "EP01_S02",
@@ -14662,7 +14675,20 @@
           ],
           "pinned_date": "2027-01-01",
           "pinned_time_pattaya": "07:00",
-          "publish_status": "ready"
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "07:00",
+            "rank": 3,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "07:00",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          },
+          "schedule_note": "[2027-01-01(금)]"
         },
         {
           "episode_id": "EP01_S03",
@@ -14779,7 +14805,20 @@
           ],
           "pinned_date": "2027-01-01",
           "pinned_time_pattaya": "16:00",
-          "publish_status": "ready"
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "16:00",
+            "rank": 4,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "16:00",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          },
+          "schedule_note": "[2027-01-01(금)]"
         },
         {
           "episode_id": "EP01",
@@ -14937,15 +14976,39 @@
           ],
           "pinned_date": "2026-12-31",
           "pinned_time_pattaya": "16:00",
-          "publish_status": "ready"
+          "publish_status": "ready",
+          "zack_rec": {
+            "mode": "daily_shorts",
+            "date": "2027-01-01",
+            "date_label": "2027-01-01(금)",
+            "time_pattaya": "16:00",
+            "rank": 1,
+            "emoji": "🔥",
+            "signal": "GO",
+            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "recommended_at": "16:00",
+            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+          },
+          "schedule_note": "[2027-01-01(금)]"
         }
       ],
-      "capcut_queue": []
+      "capcut_queue": [],
+      "ct_schedule": [
+        {
+          "video_id": "C7m9AFRPOFE",
+          "title": "타이타닉 3등칸에서 눈을 떴다··· 침몰까지 2시간 40분, 당신은 살아남을 수 있을까",
+          "status": "published",
+          "published_at": "2026-12-31 18:00",
+          "is_short": false,
+          "track": "longform",
+          "views": 2
+        }
+      ]
     }
   ],
   "ct_synced_at": "2027-01-01 06:47:38 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 04:47",
+    "updated_at": "2027-01-01 04:53",
     "scanned_at": "2026-12-31T21:41:42.000Z",
     "total_missing": 9,
     "channels": [
