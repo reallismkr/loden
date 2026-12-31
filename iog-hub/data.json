@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 04:32 (파타야)",
+  "updated_at": "2027-01-01 04:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14952,9 +14952,9 @@
   ],
   "ct_synced_at": "2027-01-01 06:32:12 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 04:32",
-    "scanned_at": "2026-12-31T14:42:57.000Z",
-    "total_missing": 10,
+    "updated_at": "2027-01-01 04:41",
+    "scanned_at": "2026-12-31T21:41:08.000Z",
+    "total_missing": 9,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -16160,8 +16160,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본 간사이공항은 누적 11m 넘게 가라앉아 지금도 잭으로 기둥을 받치고 있지만, 똑같은 갯벌 위에 세운 한국 인천국제공항은 20년 넘게 활주로 침하 제로를 지키고 있습니다. 수천만 개 수직배수판으",
-                "scanned_date": "12/31"
+                "scanned_title": "왼쪽 타워 1은 일본, 오른쪽 타워 2는 한국. 35일이나 늦게 출발해 모두가 일본의 승리를 점쳤던 452m 페트로나스 트윈타워 동시 시공 대결. 4일 1층 톱니바퀴 공정과 170m 상공 750톤 ",
+                "scanned_date": "1/1"
               },
               {
                 "id": "tiktok",
@@ -16201,24 +16201,24 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "ok",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "이 게시물에는 텍스트가 없습니다",
-                "scanned_date": "12/28"
+                "scanned_title": "왼쪽 타워 1은 일본, 오른쪽 타워 2는 한국. 35일이나 늦게 출발해 모두가 일본의 승리를 점쳤던 452m 페트로나스 트윈타워 동시 시공 대결. 4일 1층 톱니바퀴 공정과 170m 상공 750톤 스카이브리지 32시간 정밀 인양으로 일본을 추월한 한국 삼성물산의 역전극을 3D 단면으로 해부합니다. 7대 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
+                "scanned_date": "1/1 16:00"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본 간사이공항은 누적 11m 넘게 가라앉아 지금도 잭으로 기둥을 받치고 있지만, 똑같은 갯벌 위에 세운 한국 인천국제공항은 20년 넘게 활주로 침하 제로를 지키고 있습니다. 수천만 개 수직배수판으",
-                "scanned_date": "12/31"
+                "scanned_title": "왼쪽 타워 1은 일본, 오른쪽 타워 2는 한국. 35일이나 늦게 출발해 모두가 일본의 승리를 점쳤던 452m 페트로나스 트윈타워 동시 시공 대결. 4일 1층 톱니바퀴 공정과 170m 상공 750톤 스카이브리지 32시간 정밀 인양으로 일본을 추월한 한국 삼성물산의 역전극을 3D 단면으로 해부합니다. 7대 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
+                "scanned_date": "1/1 16:00"
               },
               {
                 "id": "tiktok",
@@ -16233,7 +16233,7 @@
                 "scanned_date": "12/28"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -16434,7 +16434,7 @@
             "scanned_ok": true,
             "scanned_title": "일본 간사이공항은 누적 11m 넘게 가라앉아 지금도 잭으로 기둥을 받치고 있지만, 똑같은 갯벌 위에 세운 한국 인천국제공항은 20년 넘게 활주로 침하 제로를 지키고 있습니다. 수천만 개 수직배수판으로 수십 년 걸릴 지반 침하를 짓기 전에 미리 끝내버린 한국 토목 공학 3D 해부. 나머지 6가지 한국 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
             "scanned_date": "12/31 16:00",
-            "missing_count": 2
+            "missing_count": 1
           },
           {
             "id": "tiktok",
@@ -16450,7 +16450,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       }
     ]
   }
