@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 14:38 (파타야)",
+  "updated_at": "2026-12-31 14:54 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -143,7 +143,7 @@
           "yt_video_id": "skjkKI2uA-s",
           "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-30 15:18",
-          "yt_views": 24693
+          "yt_views": 24728
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -224,7 +224,7 @@
           "yt_video_id": "5PplBZlPKm8",
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
           "published_at": "2026-12-28 16:08",
-          "yt_views": 16938
+          "yt_views": 16948
         },
         {
           "episode_id": "LF_통합본_261227_K항공우주",
@@ -337,7 +337,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 55281
+          "yt_views": 55297
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -461,7 +461,7 @@
           "yt_video_id": "96D1FoNRnzo",
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 20:00",
-          "yt_views": 290320
+          "yt_views": 290333
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -567,7 +567,7 @@
           "yt_video_id": "bWKfO-ZNIl8",
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 00:14",
-          "yt_views": 140682
+          "yt_views": 140699
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -649,7 +649,7 @@
           "yt_video_id": "xbuPNUh_IsA",
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
           "published_at": "2026-12-23 12:00",
-          "yt_views": 19964
+          "yt_views": 19966
         },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
@@ -731,7 +731,7 @@
           "yt_video_id": "-4DaHh68RlY",
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-20 12:38",
-          "yt_views": 481488
+          "yt_views": 481506
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -1414,7 +1414,7 @@
           "published_at": "2026-12-30 15:18",
           "is_short": true,
           "track": "shorts",
-          "views": 24693,
+          "views": 24728,
           "ep_label": "SF23",
           "draft_name": "SF23_FA50_모델하우스역관광"
         },
@@ -1425,7 +1425,7 @@
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 16938,
+          "views": 16948,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1436,7 +1436,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 55281
+          "views": 55297
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1445,7 +1445,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 290320
+          "views": 290333
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1454,7 +1454,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 140682,
+          "views": 140699,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1476,7 +1476,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 19964
+          "views": 19966
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1512,7 +1512,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 481488
+          "views": 481506
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -3542,7 +3542,7 @@
           "published_at": "2026-12-30 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 833
+          "views": 845
         },
         {
           "video_id": "DA_lec_mGsY",
@@ -3867,7 +3867,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 62796
+          "yt_views": 63221
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -4070,7 +4070,7 @@
           "yt_video_id": "1RIJAOSFfTw",
           "yt_reported_at": "2026-12-25 03:34",
           "published_at": "2026-12-27 19:00",
-          "yt_views": 1575
+          "yt_views": 1597
         },
         {
           "episode_id": "SF04(L)_Tokyo_Subway_Earthquake_Joint",
@@ -5440,7 +5440,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 62796
+          "views": 63221
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -5449,7 +5449,7 @@
           "published_at": "2026-12-27 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1575
+          "views": 1597
         },
         {
           "video_id": "z5Mwmb2k-Tg",
@@ -10699,7 +10699,7 @@
           "yt_video_id": "vFEsc83j5r4",
           "yt_reported_at": "2026-12-29 14:12",
           "published_at": "2026-12-15 20:30",
-          "yt_views": 167
+          "yt_views": 178
         },
         {
           "episode_id": "SF11(L)_AC130_대포수동장전_261226",
@@ -11937,7 +11937,7 @@
           "published_at": "2026-12-15 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 167
+          "views": 178
         },
         {
           "video_id": "NR7L5T3L1B8",
@@ -14989,9 +14989,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-31 16:38:52 KST",
+  "ct_synced_at": "2026-12-31 16:54:18 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 14:38",
+    "updated_at": "2026-12-31 14:54",
     "scanned_at": "2026-12-31T05:07:46.000Z",
     "total_missing": 6,
     "channels": [
