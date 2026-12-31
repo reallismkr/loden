@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 19:47 (파타야)",
+  "updated_at": "2026-12-31 19:57 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7495,7 +7495,7 @@
               "sha256_8": "d0b88e04"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP187_G_투명IPS스마트액자_261230",
@@ -14991,7 +14991,7 @@
   ],
   "ct_synced_at": "2026-12-31 21:47:39 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 19:47",
+    "updated_at": "2026-12-31 19:57",
     "scanned_at": "2026-12-31T05:07:46.000Z",
     "total_missing": 7,
     "channels": [
