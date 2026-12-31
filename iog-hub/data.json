@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 16:26 (파타야)",
+  "updated_at": "2026-12-31 16:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -143,7 +143,7 @@
           "yt_video_id": "skjkKI2uA-s",
           "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-30 15:18",
-          "yt_views": 24903
+          "yt_views": 24939
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -224,7 +224,7 @@
           "yt_video_id": "5PplBZlPKm8",
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
           "published_at": "2026-12-28 16:08",
-          "yt_views": 17051
+          "yt_views": 17094
         },
         {
           "episode_id": "LF_통합본_261227_K항공우주",
@@ -337,7 +337,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 55409
+          "yt_views": 55423
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -461,7 +461,7 @@
           "yt_video_id": "96D1FoNRnzo",
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 20:00",
-          "yt_views": 290547
+          "yt_views": 290575
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -567,7 +567,7 @@
           "yt_video_id": "bWKfO-ZNIl8",
           "yt_title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 00:14",
-          "yt_views": 140802
+          "yt_views": 140820
         },
         {
           "episode_id": "SF18_페루잠수함_JMW드라이기",
@@ -731,7 +731,7 @@
           "yt_video_id": "-4DaHh68RlY",
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-20 12:38",
-          "yt_views": 481601
+          "yt_views": 481615
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -1069,7 +1069,7 @@
           "yt_video_id": "5rM53phEF6o",
           "yt_title": "KF-21 벌써 6대 인도 반전에 전세계 경악한 진짜 이유",
           "published_at": "2026-12-07 16:03",
-          "yt_views": 370384
+          "yt_views": 370391
         },
         {
           "episode_id": "LF07_폴란드K2전차_유럽방산충격",
@@ -1403,7 +1403,7 @@
           "yt_video_id": "VbrOBXeosPw",
           "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
           "published_at": "2026-12-19 19:00",
-          "yt_views": 17836
+          "yt_views": 17839
         }
       ],
       "ct_schedule": [
@@ -1414,7 +1414,7 @@
           "published_at": "2026-12-30 15:18",
           "is_short": true,
           "track": "shorts",
-          "views": 24903,
+          "views": 24939,
           "ep_label": "SF23",
           "draft_name": "SF23_FA50_모델하우스역관광"
         },
@@ -1425,7 +1425,7 @@
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 17051,
+          "views": 17094,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1436,7 +1436,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 55409
+          "views": 55423
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1445,7 +1445,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 290547
+          "views": 290575
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1454,7 +1454,7 @@
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 140802,
+          "views": 140820,
           "ep_label": "SF20",
           "draft_name": "SF20_컨테이너형천무"
         },
@@ -1512,7 +1512,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 481601
+          "views": 481615
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1521,7 +1521,7 @@
           "published_at": "2026-12-19 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 17836
+          "views": 17839
         },
         {
           "video_id": "dVtN-63z7jE",
@@ -1575,7 +1575,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": false,
           "track": "longform",
-          "views": 27929
+          "views": 27930
         },
         {
           "video_id": "UKw805NMnPo",
@@ -1611,7 +1611,7 @@
           "published_at": "2026-12-07 16:03",
           "is_short": true,
           "track": "shorts",
-          "views": 370384
+          "views": 370391
         },
         {
           "video_id": "ti3-nGVCwRk",
@@ -3326,7 +3326,7 @@
           "yt_title": "겉은 멀쩡한데 왜 통째로 넘어질까? 중국 두부공정 7가지 치명적 원리",
           "yt_video_id": "vj9YgJ7SLLU",
           "published_at": "2026-12-20 18:00",
-          "yt_views": 2001
+          "yt_views": 2005
         },
         {
           "episode_id": "20261213_16_콜라보5호_이순신_거북선",
@@ -3542,7 +3542,7 @@
           "published_at": "2026-12-30 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 960
+          "views": 979
         },
         {
           "video_id": "DA_lec_mGsY",
@@ -3634,7 +3634,7 @@
           "published_at": "2026-12-20 18:00",
           "is_short": false,
           "track": "longform",
-          "views": 2001
+          "views": 2005
         },
         {
           "video_id": "VwzgnppEoxE",
@@ -3867,7 +3867,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 64669
+          "yt_views": 64936
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -5429,7 +5429,7 @@
           "yt_video_id": "DB1JZA4epU4",
           "yt_title": "長さ1991mの明石海峡大橋は、なぜ風速80mの暴風でも崩れないのか",
           "published_at": "2026-12-15 19:00",
-          "yt_views": 1582
+          "yt_views": 1584
         }
       ],
       "ct_schedule": [
@@ -5440,7 +5440,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 64669
+          "views": 64936
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -5548,7 +5548,7 @@
           "published_at": "2026-12-15 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1582
+          "views": 1584
         },
         {
           "video_id": "i5lIjzJ7ngc",
@@ -11820,7 +11820,7 @@
           "published_at": "2026-12-27 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 2552
+          "views": 2558
         },
         {
           "video_id": "_jOHkTo4CF8",
@@ -11901,7 +11901,7 @@
           "published_at": "2026-12-19 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 730
+          "views": 732
         },
         {
           "video_id": "AocNOGYjYKE",
@@ -14989,9 +14989,9 @@
       "capcut_queue": []
     }
   ],
-  "ct_synced_at": "2026-12-31 18:26:54 KST",
+  "ct_synced_at": "2026-12-31 18:42:19 KST",
   "platform_missing": {
-    "updated_at": "2026-12-31 16:26",
+    "updated_at": "2026-12-31 16:42",
     "scanned_at": "2026-12-31T05:07:46.000Z",
     "total_missing": 7,
     "channels": [
