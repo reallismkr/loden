@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-31 20:18 (파타야)",
+  "updated_at": "2026-12-31 20:22 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -18,6 +18,80 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1eMLOGUwMSIUH0MTAZc6LZUeLm3AY5ewk",
       "episodes": [
+        {
+          "episode_id": "LF10_FA50_중국조롱_3국역관광",
+          "episode_title": "LF10 (롱폼) — “F-35도 못 다는 걸 달았다” 폴란드 FA-50 가동률 87% 대반전, 2만 달러 로켓에 유럽 최전선 발칵 뒤집힌 이유",
+          "track": "longform",
+          "is_short": false,
+          "status": "ready",
+          "pinned_date": "2027-01-01",
+          "pinned_time_pattaya": "18:00",
+          "schedule_note": "2027-01-01(금) 파타야 18:00 (한국 20:00 KST) 신정 황금 슬롯 예약 발행 권장 (또는 오늘 밤 즉시 공개 가능) · 본진 롱폼 (18:27 · 2K 2560x1440 · 1.92GB · mp4_gate0 PASS)",
+          "thumbnail_guide": "A안: LF10_썸네일_A안_폴란드극찬.jpg (폴란드 Defence24 기자 · 9.17초 등장 · F-35도 못 다는 걸 달았다 / 가동률 87% 대반전) | B안: LF10_썸네일_B안_중국조롱역관광.jpg (중국 CCTV-7 두원룽 · 한국 전투기 껍데기라더니 / 50일 만에 3국 역관광)",
+          "ab_titles": [
+            "“F-35도 못 다는 걸 달았다” 폴란드 FA-50 가동률 87% 대반전, 2만 달러 로켓에 유럽 최전선 발칵 뒤집힌 이유",
+            "“한국 전투기 모델하우스라더니” 中 국영방송 공개 조롱 직후, 3개국 릴레이 계약으로 역대급 참교육 터진 이유",
+            "“FA-50 조립품” 비웃던 중국, 필리핀·말레이시아·폴란드·페루 4개 대륙 줄 세운 한국 전투기 실체에 초비상"
+          ],
+          "midroll_slots": [
+            "02:29",
+            "05:04",
+            "07:17",
+            "11:05",
+            "13:31",
+            "14:45"
+          ],
+          "folder_url": "https://drive.google.com/drive/folders/11rc3EJX167nSkmn0xlEf6C9ai4Xxd26S",
+          "videos": [
+            {
+              "name": "LF10_FA50_중국조롱_3국역관광.mp4 (로컬 D:\\캡컷\\내보내기\\ · 2K · 18:27 · 1.92GB · mp4_gate0 PASS)",
+              "filename": "LF10_FA50_중국조롱_3국역관광.mp4",
+              "sizeMB": 1924.61,
+              "viewUrl": "https://drive.google.com/drive/folders/11rc3EJX167nSkmn0xlEf6C9ai4Xxd26S",
+              "sha256_8": "88b02836"
+            },
+            {
+              "name": "LF10_썸네일_A안_폴란드극찬.jpg (0822.psd 원복 · 폴란드 Defence24)",
+              "filename": "LF10_썸네일_A안_폴란드극찬.jpg",
+              "sizeMB": 0.37,
+              "viewUrl": "https://drive.google.com/drive/folders/11rc3EJX167nSkmn0xlEf6C9ai4Xxd26S",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1CRJ5wXpeWv0Hk4HUzLB8xhZNAy9Y0eV9&export=download&confirm=t"
+            },
+            {
+              "name": "LF10_썸네일_B안_중국조롱역관광.jpg (0822.psd 원복 · 중국 CCTV-7 두원룽)",
+              "filename": "LF10_썸네일_B안_중국조롱역관광.jpg",
+              "sizeMB": 0.42,
+              "viewUrl": "https://drive.google.com/drive/folders/11rc3EJX167nSkmn0xlEf6C9ai4Xxd26S",
+              "downloadUrl": "https://drive.usercontent.google.com/download?id=1jbiqJyrvQbeA358SYZ1Y6RNnvGx5qDzk&export=download&confirm=t"
+            }
+          ],
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "유튜브",
+              "items": [
+                {
+                  "label": "제목",
+                  "text": "“F-35도 못 다는 걸 달았다” 폴란드 FA-50 가동률 87% 대반전, 2만 달러 로켓에 유럽 최전선 발칵 뒤집힌 이유"
+                },
+                {
+                  "label": "설명",
+                  "text": "중국 국영 군사방송 CCTV-7이 대한민국 FA-50을 두고 “해외 기술만 조립한 모델하우스 수준”, “열대 기후에서 버티지 못한다”고 공개 조롱한 직후, 오히려 전 세계 4개 대륙의 공군들이 실전 데이터와 릴레이 계약으로 답해버렸습니다.\n\n사상 첫 공랭식 AESA 레이더 탑재 후 플레어를 터뜨리며 고기동하는 FA-50의 최신 비행부터, 폴란드 제23전술항공기지 공식 발표(누적 출격 1,452회 · 가동률 87% vs 이탈리아 M-346 47.3%), F-35도 통합하지 못한 2만 달러 APKWS 드론 킬러 방정식, 필리핀 7억 달러 추가 12대 본계약과 말레이시아 국방장관 활주로 극찬, 페루 전 공군 총사령관 3회 시승 증언, 그리고 AI 무인기 편대 지휘와 KF-21 락인 생태계까지 팩트 기반으로 짚어봅니다.\n\n[타임스탬프]\n00:00 사상 첫 AESA 탑재 FA-50 플레어 고기동 & 폴란드 극찬·중국 조롱\n01:22 플레어 8발·AESA 비행 & 폴란드 납기 지연의 진짜 이유\n02:29 누적 1,452회 출격·가동률 87% vs 이탈리아 M-346 47.3%\n04:42 F-35도 못 하는 FA-50의 비밀 — 2만 달러 드론 킬러 APKWS\n05:04 폴란드 Defence24 전문기자 대담 (14억 미사일 vs 2만 달러 로켓)\n05:47 임시 땜빵에서 에이스로 — 폴란드 공군이 부르는 애칭 ‘파픽(Fafik)’\n07:17 중국이 FA-50을 죽어라 깎아내리는 진짜 속내\n08:17 CCTV-7 두원룽 3대 조롱 원문 vs 중국 L-15·JF-17 민낯\n11:05 필리핀 7억 달러 반박문 & 말레이시아 Su-30·F-18 호위 입국\n12:51 말레이시아 국방장관 TV3 활주로 극찬 인터뷰\n13:05 남미 안데스 페루까지 번진 반박 — 전 공군 총사령관 3회 시승 증언\n14:45 공랭식 AESA·AI 무인기 지휘·KF-21 30년 락인 생태계\n18:09 오늘의 한 줄 평"
+                },
+                {
+                  "label": "태그",
+                  "text": "FA-50, FA50, 폴란드 FA-50, FA-50 AESA, 팬텀스트라이크, KAI, 한국항공우주산업, 중국 CCTV-7, 두원룽, 필리핀 FA-50PH, 말레이시아 FA-50M, 페루 공군, APKWS, KF-21, K-방산, 대한민국 방산, 밀리터리, 국방, 리얼리즘"
+                },
+                {
+                  "label": "고정 댓글",
+                  "text": "“모델하우스 수준”이라 조롱하던 방송 직후 필리핀·말레이시아·폴란드·페루까지 4개 대륙이 실전 데이터로 답해버렸습니다.\n\n여러분은 FA-50의 가장 결정적인 한 방이 ‘87% 압도적 가동률’이라고 보시나요, 아니면 ‘공랭식 AESA + AI 무인기 지휘’라고 보시나요? 댓글로 의견 남겨주세요!"
+                }
+              ]
+            }
+          ],
+          "updated_at": "2026-12-31",
+          "publish_status": "ready"
+        },
         {
           "episode_id": "SF23_FA50_모델하우스역관광",
           "episode_title": "SF23 (2M · 리얼21) — 中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
@@ -1307,103 +1381,6 @@
           "yt_video_id": "0HDwdnx9ipo",
           "published_at": "2026-12-21 12:00",
           "yt_views": 68351
-        },
-        {
-          "episode_id": "SF15_KF21_링크K_전술통신망",
-          "episode_title": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "updated_at": "2026-12-18",
-          "folder_url": "https://drive.google.com/drive/folders/1Hzr3TxObe_UpOepB2lIJylgP4WfWGKw3",
-          "schedule_note": "[2027-01-03(일)] 권장 예약: 12/20(일) 20:00 KST (12/18 PPL 보호 버퍼 이후 · 트랙 A 1분 역주행 연금 전용 · 57.66초 · 광고 0초)",
-          "videos": [
-            {
-              "name": "SF15_KF21_링크K_전술통신망.mp4",
-              "filename": "SF15_KF21_링크K_전술통신망.mp4",
-              "sizeMB": 65.35,
-              "viewUrl": "https://drive.google.com/file/d/1sRJOiEe9aV6-cnuPfniJJzk559vEZMIV/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1sRJOiEe9aV6-cnuPfniJJzk559vEZMIV&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "실제 유튜브 등록 제목",
-                  "text": "SF15 (1M_10) — 한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
-                },
-                {
-                  "label": "제목 1안 (확정 · 총괄 93점 · 39자 모바일 무잘림)",
-                  "note": "날짜 0% + '비밀 단톡방' 비유 + 미국 경악 직구 훅",
-                  "text": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ"
-                },
-                {
-                  "label": "제목 2안 (최종 배너 100% 싱크 · 39자)",
-                  "note": "최종 0초 배너 '암호키 안줄거임 / 우리 방 팠음' 핑퐁 직결",
-                  "text": "미국 “암호키 안 줘” 갑질에 한국이 KF-21 독자망 뚫자 경악한 이유ㄷㄷ"
-                },
-                {
-                  "label": "유튜브 본문 (설명란 · 2026-12-11 역주행 완전 공백 규칙)",
-                  "text": ""
-                },
-                {
-                  "label": "유튜브 고정 댓글 (외부 URL 절대 금지 · 토론 유도)",
-                  "text": "전투기만 국산화한 게 아니라 아예 전장 비밀 단톡방 방장까지 직접 먹어버렸네요ㅋㅋ\n링크-16·22랑 같이 쓰는 듀얼 통신망으로 수출 족쇄까지 싹 푼 KF-21, 여러분은 어떻게 보시나요?"
-                },
-                {
-                  "label": "유튜브 태그 (2026-12-11 역주행 완전 공백 규칙)",
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (45~65세 팩트 요약 · 토론 유도형)",
-                  "text": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ\n\n현대 공중전은 눈으로 싸우는 시대가 아닙니다. 전투기와 이지스함, 지상 레이더가 실시간 전술 데이터링크로 연결돼 눈에 안 보이는 적기 좌표를 띄워놓고 버튼만 누르는 네트워크전입니다.\n\n✔️ 그동안 서방 전투기 통신망은 미국 링크-16 독점 구조 → 암호키 권한 때문에 KF-21 해외 수출 때마다 미국 승인 필수\n✔️ 한국, 5,740억 원 투입해 독자 개발 중인 '링크-K(JTDLS) 완성형' KF-21 통합 전격 확정\n✔️ 단순 좌표 공유를 넘어 전장 정지영상·음성 실시간 전송 + 적 GPS 전파 교란을 뚫는 강력한 항재밍 기술 탑재\n✔️ 기존 미국 링크-16·링크-22와 함께 쓰는 듀얼 통신망 설계 → 한미 연합작전은 100% 유지하면서 해외 수출 미국 눈치 0%\n\n육군·해군·이지스함·공군 KF-21을 한국 독자망으로 한 몸처럼 묶는 한국판 전장 네트워크, 끝까지 보신 분들은 마지막 한 줄 평 어떻게 보셨나요?"
-                },
-                {
-                  "label": "페이스북 고정 댓글 (18자 초단문 위트 · ㅋㅋ 금지)",
-                  "text": "전투기 넘어 전장 방장까지 접수⚡"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 릴스 본문 (해시태그 0개 엄수 · 페이스북과 완전 차별화)",
-                  "text": "🇺🇸 \"암호키 안줄거임.\"\n🇰🇷 \"? 우리 방 팠음ㅋ\"\n\n그동안 서방 전투기 전술 단톡방은 미국 링크-16이 싹 다 독점해 왔습니다.\n암호키를 미국이 쥐고 있으니 한국이 KF-21을 외국에 팔려 해도 매번 미국 허락을 받아야 했죠.\n\n근데 한국이 아예 5,740억 원을 들여 독자 개발 중인 '링크-K 완성형'을 KF-21에 통째로 심기로 확정해 버렸습니다.\n\n전장 정지영상과 음성 실시간 공유에 GPS 전파 교란 뚫는 항재밍까지 얹었고, 기존 미국 링크-16·22랑 같이 쓰는 듀얼 통신망이라 한미 연합작전은 그대로 하면서 해외 수출 족쇄만 싹 풀었습니다."
-                },
-                {
-                  "label": "인스타그램 고정 댓글 (링크·해시태그 금지)",
-                  "text": "5,740억 들여 전투기 비밀 단톡방까지 독자 개발이라니\n이제 진짜 해외 수출 미국 눈치 볼 일 0% 인정 아닌가요?⚡"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 · 네이버 클립 본문 (초단문 + 해시태그 딱 5개!)",
-                  "text": "미국 링크-16 암호키 족쇄 뚫어버린 한국ㄷㄷ 5,740억 링크-K 완성형 KF-21 탑재로 해외 수출 눈치 0%⚡\n\n#KF21 #링크K #K방산 #밀리터리 #리얼리즘"
-                },
-                {
-                  "label": "틱톡 · 네이버 클립 고정 댓글 (외부 URL 금지)",
-                  "text": "전투기만 만든 게 아니라 이젠 전장 방장까지 먹어버렸네⚡"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "yt_video_id": "VbrOBXeosPw",
-          "yt_title": "한국이 KF-21에 '비밀 단톡방' 심자, 미국이 경악한 진짜 이유ㄷㄷ",
-          "published_at": "2026-12-19 19:00",
-          "yt_views": 17840
         }
       ],
       "ct_schedule": [
@@ -1648,13 +1625,6 @@
           "track": "longform",
           "exported": false,
           "exported_file": ""
-        },
-        {
-          "draft_name": "LF10_FA50_중국조롱_3국역관광",
-          "ep_num": 10,
-          "track": "longform",
-          "exported": true,
-          "exported_file": "LF10_FA50_중국조롱_3국역관광.mp4"
         }
       ]
     },
