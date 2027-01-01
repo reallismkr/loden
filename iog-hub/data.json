@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 11:43 (파타야)",
+  "updated_at": "2027-01-01 11:54 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9592,6 +9592,49 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
+        {
+          "episode_id": "EP15_수아_원목슬라이딩소파베드",
+          "title": "EP15 평소엔 원목 소파, 당기면 3초 만에 침대 변신 (수아5번)",
+          "product_number": "수아5",
+          "product_alias": "원목 슬라이딩 접이식 소파베드",
+          "dm_url": "https://tolog.kr/loden/i5/",
+          "tolog_url": "https://tolog.kr/loden/i5/",
+          "instagram": {
+            "caption": "좁은 거실이나 원룸에\n소파랑 침대 둘 다 두고 싶을 때\n딱 필요한 변신 가구예요 🛋️\n\n평소엔 깔끔한 원목 소파로 쓰다가\n손님 오거나 누워 쉬고 싶을 때\n쓱 당기기만 하면 3초 만에 침대가 돼요\n\n공간 활용도랑 원목 감성까지\n둘 다 잡은 실용템이에요\n\n이 소파베드 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "dm_message": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 수아5번 · 원목 슬라이딩 접이식 소파베드\n🔗 https://tolog.kr/loden/i5/",
+          "episode_title": "EP15 평소엔 원목 소파, 당기면 3초 만에 침대 변신 (수아5번)",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개)",
+                  "text": "좁은 거실이나 원룸에\n소파랑 침대 둘 다 두고 싶을 때\n딱 필요한 변신 가구예요 🛋️\n\n평소엔 깔끔한 원목 소파로 쓰다가\n손님 오거나 누워 쉬고 싶을 때\n쓱 당기기만 하면 3초 만에 침대가 돼요\n\n공간 활용도랑 원목 감성까지\n둘 다 잡은 실용템이에요\n\n이 소파베드 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-01",
+          "pinned_time_pattaya": "12:10",
+          "videos": [
+            {
+              "name": "EP15_수아_원목슬라이딩소파베드_270101.mp4",
+              "filename": "EP15_수아_원목슬라이딩소파베드_270101.mp4",
+              "sizeMB": 17.15,
+              "sha256_8": "d0843721",
+              "directUrl": "./media/07_imsua_EP15_수아_원목슬라이딩소파베드_d0843721.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
         {
           "episode_id": "EP16_수아_이혜영_미국바디워시",
           "title": "EP16 이혜영이 LA 갈 때마다 한 박스씩 쟁여놓는다는 바디워시 (수아4번)",
