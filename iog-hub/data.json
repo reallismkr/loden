@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 11:36 (파타야)",
+  "updated_at": "2027-01-01 11:39 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14553,20 +14553,12 @@
           ],
           "pinned_date": "2027-01-01",
           "pinned_time_pattaya": "08:00",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-01",
-            "date_label": "2027-01-01(금)",
-            "time_pattaya": "08:00",
-            "rank": 2,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "08:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2027-01-01(금)]"
+          "publish_status": "published",
+          "schedule_note": "[2027-01-01(금)]",
+          "yt_title": "타이타닉 3등칸 700명이 함께 쓴 욕조는 딱 2개··· 침몰 10분 전 충격 실화",
+          "yt_video_id": "_a5ViwzKXLs",
+          "yt_reported_at": "2027-01-01 13:39",
+          "published_at": "2027-01-01 13:39"
         },
         {
           "episode_id": "EP01_S02",
@@ -14690,7 +14682,7 @@
             "date": "2027-01-01",
             "date_label": "2027-01-01(금)",
             "time_pattaya": "16:00",
-            "rank": 3,
+            "rank": 2,
             "emoji": "🔥",
             "signal": "GO",
             "headline": "1일 1쇼츠 오늘 빈칸 채우기",
@@ -14820,10 +14812,10 @@
             "date": "2027-01-02",
             "date_label": "2027-01-02(토)",
             "time_pattaya": "16:00",
-            "rank": 4,
+            "rank": 3,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #4",
+            "headline": "1일 1쇼츠 빈칸 채우기 #3",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -14988,17 +14980,17 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2027-01-01",
-            "date_label": "2027-01-01(금)",
+            "date": "2027-01-02",
+            "date_label": "2027-01-02(토)",
             "time_pattaya": "16:00",
             "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "16:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2027-01-01(금)]"
+          "schedule_note": "[2027-01-02(토)]"
         }
       ],
       "capcut_queue": [],
@@ -15015,9 +15007,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-01 13:31:41 KST",
+  "ct_synced_at": "2027-01-01 13:39:28 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 11:36",
+    "updated_at": "2027-01-01 11:39",
     "scanned_at": "2027-01-01T04:33:11.002Z",
     "total_missing": 10,
     "channels": [
