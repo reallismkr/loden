@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 14:50 (파타야)",
+  "updated_at": "2027-01-01 14:58 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9550,7 +9550,7 @@
               "directUrl": "./media/07_imsua_EP15_수아_원목슬라이딩소파베드_d0843721.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP16_수아_이혜영_미국바디워시",
@@ -14993,7 +14993,7 @@
   ],
   "ct_synced_at": "2027-01-01 16:50:32 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 14:50",
+    "updated_at": "2027-01-01 14:58",
     "scanned_at": "2027-01-01T04:33:11.002Z",
     "total_missing": 10,
     "channels": [
