@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 23:56 (파타야)",
+  "updated_at": "2027-01-01 23:57 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -10044,7 +10044,7 @@
           "episode_id": "SF15(L)_아파치_카르발라참사_261229",
           "episode_title": "SF15(L) — 1,000억 무적 아파치 31대가 구식 소총 탄막에 29대나 털렸던 그날 밤 (LF05 파생 쇼츠 3)",
           "updated_at": "2026-12-31",
-          "publish_status": "ready",
+          "publish_status": "scheduled",
           "thumbnail_guide": "초반 앞쪽 0.5초 · 1.5초 · 2.8초 (야간 정전 아파치 출격 및 카르발라 탄막 프레임) + 전용 9:16 썸네일",
           "pinned_date": "2027-01-02",
           "pinned_time_pattaya": "10:30",
@@ -10128,19 +10128,11 @@
               ]
             }
           ],
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-02",
-            "date_label": "2027-01-02(토)",
-            "time_pattaya": "10:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "10:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2027-01-02(토)]"
+          "schedule_note": "[2027-01-02(토)]",
+          "yt_title": "1,000억 무적 아파치 31대가 구식 AK-47 소총 탄막에 29대나 털렸던 충격 실화",
+          "yt_video_id": "9DsRduYdlBg",
+          "yt_reported_at": "2027-01-02 01:57",
+          "published_at": "2027-01-02 12:30"
         },
         {
           "episode_id": "LF05_AH64E_아파치_261228",
@@ -14659,9 +14651,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-02 01:49:55 KST",
+  "ct_synced_at": "2027-01-02 01:57:24 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 23:56",
+    "updated_at": "2027-01-01 23:57",
     "scanned_at": "2027-01-01T16:56:49.000Z",
     "total_missing": 11,
     "channels": [
