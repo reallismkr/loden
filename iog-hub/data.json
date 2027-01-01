@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 19:52 (파타야)",
+  "updated_at": "2027-01-01 19:53 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9240,6 +9240,51 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
         {
+          "episode_id": "EP28_수아_화사_파래김",
+          "title": "(수아17번) 화사 40kg대 감량 식단 구운 파래김",
+          "product_name": "화사 40kg대 감량 식단 구운 파래김",
+          "product_url": "https://tolog.kr/loden/i17/",
+          "tolog_url": "https://tolog.kr/loden/i17/",
+          "code_badge": "수아17",
+          "instagram": {
+            "caption": "화사가 40kg대 몸매 관리할 때\n입 터짐 막아준다는 식단 킥템이에요 🥗\n\n기름·소금 듬뿍 발린 조미김 말고\n100% 국내산 원초를 바삭하게 구운 파래김이라\n그냥 뜯어 먹어도 고소함이 살아있어요\n\n리뷰 1,200개 넘게 극찬받는\n다이어트 필수 쟁여템이에요\n\n이 파래김 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "caption": "화사가 40kg대 몸매 관리할 때\n입 터짐 막아준다는 식단 킥템이에요 🥗\n\n기름·소금 듬뿍 발린 조미김 말고\n100% 국내산 원초를 바삭하게 구운 파래김이라\n그냥 뜯어 먹어도 고소함이 살아있어요\n\n리뷰 1,200개 넘게 극찬받는\n다이어트 필수 쟁여템이에요\n\n이 파래김 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+          "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)",
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 화사 40kg대 감량 식단 구운 파래김\n🔗 https://tolog.kr/loden/i17/",
+          "episode_title": "(수아17번) 화사 40kg대 감량 식단 구운 파래김",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개)",
+                  "text": "화사가 40kg대 몸매 관리할 때\n입 터짐 막아준다는 식단 킥템이에요 🥗\n\n기름·소금 듬뿍 발린 조미김 말고\n100% 국내산 원초를 바삭하게 구운 파래김이라\n그냥 뜯어 먹어도 고소함이 살아있어요\n\n리뷰 1,200개 넘게 극찬받는\n다이어트 필수 쟁여템이에요\n\n이 파래김 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-06",
+          "pinned_time_pattaya": "11:30",
+          "videos": [
+            {
+              "name": "EP28_수아_화사파래김_270101.mp4",
+              "filename": "EP28_수아_화사파래김_270101.mp4",
+              "sizeMB": 7.83,
+              "sha256_8": "57a860a2",
+              "directUrl": "./media/07_imsua_EP28_수아_화사_파래김_57a860a2.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP27_수아_물광뷰티밤",
           "title": "(수아16번) 톡톡 바르면 광채 올라오는 물광 뷰티밤",
           "product_name": "톡톡 바르면 광채 올라오는 물광 뷰티밤",
@@ -9582,8 +9627,7 @@
               "name": "EP17_수아_장윤정쌩얼파우더_270101.mp4",
               "filename": "EP17_수아_장윤정쌩얼파우더_270101.mp4",
               "sizeMB": 13.33,
-              "sha256_8": "a4f2d012",
-              "directUrl": "./media/07_imsua_EP17_수아_장윤정_쌩얼파우더_a4f2d012.mp4"
+              "sha256_8": "a4f2d012"
             }
           ],
           "publish_status": "scheduled",
