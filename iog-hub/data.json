@@ -11991,6 +11991,8 @@
           "episode_id": "EP15_Trident_Submarine_Launch",
           "episode_title": "EP15 — How U.S. Navy Submarines Launch 130,000-LB Missiles Underwater",
           "updated_at": "2027-01-01",
+          "pinned_date": "2027-01-02",
+          "pinned_time_pattaya": "06:30",
           "schedule_note": "[★최상단 필수★ 관련 동영상(Related Video) → 최근 대표 롱폼 연결] · 예약 슬롯: 2027-01-02(토) 06:30 ICT (08:30 KST / 미국 동부 01/01 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 해군 오하이오급 잠수함 MT(Missile Technician)·예비역 시드 고정댓글 필수",
           "thumbnail_guide": "1순위: 00:03.5 (심해 오하이오급 핵잠수함 선체 청록 CAD 레이저 수직 반단면 절개 + 내부 수직 발사관 트라이던트 미사일 노출 + 상단 '130,000 LBS' 앰버골드 타이포) · 2순위: 00:38.5 (햇살 비치는 바다 수면을 뚫고 공중에서 1단 메인 로켓 엔진이 눈부신 화염을 뿜으며 점화되는 순간) · 3순위: 00:32.5 (순수 백색 초고압 스팀에 밀려 7피트 발사관 돔 멤브레인을 산산조각 돌파하며 솟구치는 콜드 런치 순간)",
           "platforms": [
@@ -12075,7 +12077,7 @@
             {
               "name": "EP15_ArmorCutaway_Trident_Submarine_Launch.mp4",
               "filename": "EP15_ArmorCutaway_Trident_Submarine_Launch.mp4",
-              "sizeMB": 21.58,
+              "sizeMB": 21.59,
               "sha256_8": "351ea395",
               "directUrl": "./media/08_armor_cutaway_EP15_Trident_Submarine_Launch_351ea395.mp4",
               "origSizeMB": 68.01
