@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 11:33 (파타야)",
+  "updated_at": "2027-01-01 11:36 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7862,7 +7862,7 @@
               "sha256_8": "36fc6335"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "published"
         },
         {
           "episode_id": "EP184_G_손바닥정사각형세컨폰_261229",
@@ -15017,7 +15017,7 @@
   ],
   "ct_synced_at": "2027-01-01 13:31:41 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 11:33",
+    "updated_at": "2027-01-01 11:36",
     "scanned_at": "2027-01-01T04:33:11.002Z",
     "total_missing": 10,
     "channels": [
