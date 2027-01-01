@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 07:21 (파타야)",
+  "updated_at": "2027-01-01 07:25 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -11988,6 +11988,102 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1Ef3W6XeskBsdePcPZR75oovomB8NKyCp",
       "episodes": [
         {
+          "episode_id": "EP15_Trident_Submarine_Launch",
+          "episode_title": "EP15 — How U.S. Navy Submarines Launch 130,000-LB Missiles Underwater",
+          "updated_at": "2027-01-01",
+          "schedule_note": "[★최상단 필수★ 관련 동영상(Related Video) → 최근 대표 롱폼 연결] · 예약 슬롯: 2027-01-02(토) 06:30 ICT (08:30 KST / 미국 동부 01/01 18:30 EST · 20:00 ICT 영구 폐지) · 영상 언어 English (United States) 고정 · VPN 절대 금지 · 미 해군 오하이오급 잠수함 MT(Missile Technician)·예비역 시드 고정댓글 필수",
+          "thumbnail_guide": "1순위: 00:03.5 (심해 오하이오급 핵잠수함 선체 청록 CAD 레이저 수직 반단면 절개 + 내부 수직 발사관 트라이던트 미사일 노출 + 상단 '130,000 LBS' 앰버골드 타이포) · 2순위: 00:38.5 (햇살 비치는 바다 수면을 뚫고 공중에서 1단 메인 로켓 엔진이 눈부신 화염을 뿜으며 점화되는 순간) · 3순위: 00:32.5 (순수 백색 초고압 스팀에 밀려 7피트 발사관 돔 멤브레인을 산산조각 돌파하며 솟구치는 콜드 런치 순간)",
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (추천 · 앞 3단어 U.S. Navy + 130,000-LB 임페리얼 단위 + 말줄임표 ···)",
+                  "note": "미 해군 핵잠수함이 침수 없이 130,000파운드 미사일을 수중 발사하는 법",
+                  "text": "How U.S. Navy Submarines Launch 130,000-LB Missiles Underwater···"
+                },
+                {
+                  "label": "제목 2안 (침수 없는 수중 발사 직격형)",
+                  "note": "미 해군 오하이오급 잠수함이 50피트 심해에서 130,000파운드 미사일을 쏘는 원리",
+                  "text": "How U.S. Navy Submarines Fire 130,000-LB Rockets From 50 FT Deep"
+                },
+                {
+                  "label": "제목 3안 (콜드 런치 증기 대포 미스터리형)",
+                  "note": "미 해군 잠수함이 로켓 엔진 대신 고압 증기로 미사일을 쏘아 올리는 이유",
+                  "text": "Why U.S. Navy Submarines Launch 130,000-LB Missiles With Steam"
+                },
+                {
+                  "label": "유튜브 본문 (Description · 미군/해군 전용 태그 4개만)",
+                  "text": "How does a U.S. Navy Ohio-Class nuclear submarine launch a 130,000-LB Trident missile from 50 feet underwater without flooding the entire hull?\n\nInside the U.S. Navy's underwater cold-launch physics cutaway:\n• 7-FT Hatch & Dome Seal: open a 7-foot steel hatch underwater and crushing ocean pressure rushes in—so a pressurized fiberglass dome membrane and nitrogen gas equalize the sea outside\n• The 3,000°F Trap: firing a main rocket engine inside a sealed submarine silo would melt the pressure hull instantly\n• Steam Gas Generator: a tiny side solid-fuel gas generator blasts fiery exhaust straight through a pressurized cooling water tank, flash-boiling massive superheated steam\n• Giant Pneumatic Piston: superheated steam floods beneath the 44-foot rocket, punching it cleanly through the dome seal and 50 feet of ocean—igniting the main first-stage engine only in open air\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of U.S. Navy, aerospace, and defense physics.\n\n#usnavy #submarine #militaryengineering #aerospace"
+                },
+                {
+                  "label": "유튜브 고정 댓글 (미 해군 잠수함 MT·승조원·예비역 시드)",
+                  "note": "미 해군 오하이오급 잠수함 승조원·MT(Missile Technician) 경험담 등판 유도",
+                  "text": "Any former U.S. Navy submariners or Missile Technicians (MTs) in here — what does the hull actually feel like inside when a 130,000-LB Trident cold-launches 50 feet underwater? 👇"
+                },
+                {
+                  "label": "유튜브 태그 (Studio 상세설정용 · 영상 언어 English (United States) 고정)",
+                  "text": "U.S. Navy,Ohio class submarine,Trident missile,Trident II D5,cold launch,submarine missile launch,130000 pounds,50 feet underwater,steam gas generator,pressure hull,naval engineering,3D cutaway,Armor Cutaway,military engineering,aerospace"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
+                  "text": "How do U.S. Navy Ohio-Class nuclear submarines launch a 130,000-LB Trident missile 50 feet underwater without flooding?\n\nOpen a 7-foot hatch beneath the ocean and crushing water pressure rushes in—so a pressurized fiberglass dome seal holds back the sea. Firing the main rocket inside would melt the submarine at 3,000°F, so engineers use a cold steam cannon instead.\n\nA tiny side gas generator blasts fiery exhaust into a water cooling tank, flash-boiling superheated steam that acts like a giant pneumatic piston—punching the 44-foot rocket through the seal and 50 feet of ocean before the main engine finally ignites in open air.\n\nWould you ever volunteer for submarine duty on an Ohio-Class boomer? 👇\n\n#usnavy #submarine #militaryengineering #aerospace #armorcutaway"
+                },
+                {
+                  "label": "페이스북 고정 댓글",
+                  "text": "Fun fact: an Ohio-Class submarine carries up to 24 vertical launch tubes, and the steam generator turns water into supersonic launch pressure in a fraction of a second! Which U.S. Navy or Air Force system should we cut open in 3D next?"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
+                  "text": "How U.S. Navy submarines launch 130,000-LB missiles underwater without flooding.\n\n• 7-FT Hatch Seal: a pressurized fiberglass dome membrane and internal nitrogen hold back crushing ocean pressure\n• 3,000°F Inside Risk: firing a rocket engine inside a closed steel silo would melt the submarine hull\n• Cold Steam Cannon: a compact gas generator blasts fiery exhaust through a water tank to flash-boil superheated steam\n• Open-Air Ignition: steam blasts the missile through the seal and 50 feet of ocean—igniting the main rocket only above the waves\n\nSave this for your next naval engineering cutaway breakdown."
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "Launching a 130,000-pound rocket from 50 feet underwater using a giant steam air-cannon — genius naval engineering or pure physics madness? 👇"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
+                  "text": "How U.S. Navy submarines fire 130,000-LB missiles underwater without flooding 🌊🚀\n\n#usnavy #submarine #militaryengineering #engineering #armorcutaway"
+                },
+                {
+                  "label": "틱톡 고정 댓글",
+                  "text": "Any U.S. Navy submariners here? What does it feel like inside the hull during a cold steam launch? 👇"
+                }
+              ]
+            }
+          ],
+          "videos": [
+            {
+              "name": "EP15_ArmorCutaway_Trident_Submarine_Launch.mp4",
+              "filename": "EP15_ArmorCutaway_Trident_Submarine_Launch.mp4",
+              "sizeMB": 21.58,
+              "sha256_8": "351ea395",
+              "directUrl": "./media/08_armor_cutaway_EP15_Trident_Submarine_Launch_351ea395.mp4",
+              "origSizeMB": 68.01
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP14_GBU57_Bunker_Buster",
           "episode_title": "EP14 — Why America's 30,000-LB Bunker Buster Waits Before Exploding",
           "updated_at": "2026-12-27",
@@ -12103,8 +12199,7 @@
               "viewUrl": "https://drive.google.com/file/d/18lAub1nP_5PfcRG4RIxSFllkLDF-7Yoa/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=18lAub1nP_5PfcRG4RIxSFllkLDF-7Yoa&export=download&confirm=t",
               "filename": "EP13_ArmorCutaway_SR71Ramjet_720p.mp4",
-              "sha256_8": "a404b2b2",
-              "directUrl": "./media/08_armor_cutaway_EP13_SR71_Moving_Spike_Ramjet_a404b2b2.mp4"
+              "sha256_8": "a404b2b2"
             }
           ],
           "platforms": [
@@ -13401,105 +13496,6 @@
           "yt_title": "Why Fighter Jets Glue Explosives Right Above the Pilot's Head",
           "published_at": "2026-12-11 22:30",
           "yt_views": 1245
-        },
-        {
-          "episode_id": "EP06_Supercavitation_Torpedo_230MPH",
-          "episode_title": "EP06 — The Underwater Missile That Flies Inside a Bubble at 230 MPH",
-          "updated_at": "2026-12-10",
-          "folder_url": "https://drive.google.com/drive/folders/1eR6ajV27eKJnlCsbIoa2zvb6oPJsODTF",
-          "schedule_note": "[2027-01-01(금)] 미국 동부 황금 타임 권장 (파타야 20:00~24:00 / KST 22:00~02:00 · VPN 절대 금지, 현지 IP 그대로 업로드)",
-          "thumbnail_guide": "1순위: 00:04.5 (심해 속 은빛 초공동 거품에 싸여 230 MPH로 질주하는 수중 로켓 반단면 + 상단 '230 MPH' 골드 HUD) · 2순위: 00:18.5 (평평한 금속 원판 캐비테이터가 물을 찢으며 거대 은빛 기포를 팽창시키는 순간 + 'SUPERCAVITY' 골드 HUD) · 3순위: 00:41.5 (기포 내벽을 스치며 조향하는 4개 하이드로 스키 핀 노출 + 'HYDRO-SKID FINS' 골드 HUD)",
-          "videos": [
-            {
-              "name": "EP06_ArmorCutaway_Supercavitation_720p(1).mp4",
-              "sizeMB": 64.21,
-              "viewUrl": "https://drive.google.com/file/d/1b1gd5ROTc84aVgnd9QYUL3Ou1WyMi9Pz/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1b1gd5ROTc84aVgnd9QYUL3Ou1WyMi9Pz&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천 · 0초 훅 100% 싱크)",
-                  "note": "거품 터널 속을 시속 230 MPH로 날아가는 수중 미사일의 비밀",
-                  "text": "The Underwater Missile That Flies Inside a Bubble at 230 MPH"
-                },
-                {
-                  "label": "제목 2안 (공학 역설형)",
-                  "note": "왜 세계에서 가장 빠른 수중 어뢰는 날카로운 코 대신 평평한 원판을 달았을까?",
-                  "text": "Why the Fastest Underwater Torpedo Has a Completely Flat Nose"
-                },
-                {
-                  "label": "제목 3안 (속도 비교형)",
-                  "note": "일반 어뢰보다 4배 빠른 시속 230 MPH 초공동 물리 해부",
-                  "text": "How Supercavitation Turns Deep Ocean Into Open Air at 230 MPH"
-                },
-                {
-                  "label": "유튜브 본문 (Description · 해시태그 포함)",
-                  "text": "This underwater rocket missile flies inside a man-made silver bubble at 230 MPH—four times faster than any standard propeller torpedo on Earth.\n\nHow naval engineers beat water's crushing 800x density wall:\n• The 60 MPH Drag Wall: water is 800 times denser than air, stopping normal propeller torpedoes cold past 60 MPH\n• Flat Nose Cavitator + Rocket Gas: replacing a sharp nose with a flat metal disk rips water outward while forward vents inflate one giant silver supercavity bubble\n• Zero Skin Friction: wrapped inside an air tunnel, the hull barely touches a single drop—letting a solid-fuel rocket scream underwater\n• Steering Inside Air: normal rudders fail inside a gas pocket, so a tilting nose disk and four tiny hydro-skid fins gently skim the bubble's inner edge\n\nSubscribe to Armor Cutaway for 3D engineering cutaways of extreme naval, aerospace, and defense physics.\n\n#engineering #supercavitation #torpedo #navalengineering #physics #3danimation #armorcutaway #shorts"
-                },
-                {
-                  "label": "유튜브 고정 댓글 (댓글 배틀 유도)",
-                  "note": "시속 230 MPH 초공동 로켓 어뢰 vs 소음 0dB 스텔스 펌프젯 잠수함 대결 토론 유도",
-                  "text": "A 230 MPH rocket torpedo flying inside an air bubble vs. an ultra-quiet stealth submarine—which naval physics is crazier? 👇\n\nWhat naval or aerospace machine should we dissect in 3D next?"
-                },
-                {
-                  "label": "유튜브 태그 (Studio 상세설정용)",
-                  "text": "supercavitation torpedo,230 mph underwater missile,VA-111 Shkval physics,flat nose cavitator,supercavity bubble,hydro skid fins,naval hydrodynamics,water 800x denser than air,underwater rocket engineering,3D cutaway animation,Armor Cutaway,defense engineering,physics"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (공유·토론 유도형)",
-                  "text": "How does an underwater missile fly at 230 MPH—four times faster than any normal torpedo on Earth?\n\nWater is 800 times denser than air. Push a standard torpedo past 60 MPH and crushing drag stops it cold. So naval engineers threw out the sharp nose and bolted on a flat metal disk that rips water outward, while rocket gas inflates one giant silver bubble around the entire hull.\n\nWrapped inside that supercavity, the body touches almost zero water—turning deep ocean into open air. And since normal rudders fail inside an air pocket, a tilting nose disk and four tiny hydro-skid fins gently skim the bubble's inner wall to steer smoothly at highway speeds underwater.\n\nFlat nose faster than a sharp nose—have you ever seen a wilder fluid-dynamics paradox? 👇\n\n#engineering #supercavitation #torpedo #navalengineering #physics #armorcutaway"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "Fun fact: because a supercavitating torpedo is powered by a solid-fuel rocket inside a gas bubble, it's loud—trading stealth for sheer 230 MPH speed! What extreme naval tech should we cut open in 3D next?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 릴스 본문 (해시태그 0개 · 저장 유도형)",
-                  "text": "The underwater missile that flies inside a silver bubble at 230 MPH.\n\n• The 800x Drag Wall: water is 800 times denser than air, capping standard torpedoes near 60 MPH\n• Flat Metal Cavitator: a flat nose disk rips water outward while rocket gas inflates one giant supercavity bubble\n• Zero Hull Friction: wrapped in an air tunnel, a solid-fuel rocket screams through deep ocean without touching water\n• Hydro-Skid Steering: a tilting nose disk and four tiny skid fins gently skim the bubble's inner edge to steer\n\nSave this for your next fluid-dynamics engineering breakdown."
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "A flat nose going 4x faster underwater than a sharp nose—wildest physics paradox ever? Drop your take below 👇"
-                }
-              ]
-            },
-            {
-              "id": "tiktok_clip",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 본문 (초단문 훅 + 해시태그 딱 5개)",
-                  "text": "This underwater missile flies inside a giant silver bubble at 230 MPH 🌊🚀\n\n#engineering #supercavitation #torpedo #physics #armorcutaway"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "A flat nose going 4x faster underwater than a sharp nose—how crazy is supercavitation? 👇"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "yt_video_id": "MGFnPwpHYUY",
-          "yt_title": "The Underwater Missile That Flies Inside a Bubble at 230 MPH",
-          "published_at": "2026-12-13 22:00",
-          "yt_views": 1260
         }
       ],
       "ct_schedule": [
