@@ -9621,7 +9621,8 @@
               "sha256_8": "2346876a"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2027-01-03 20:00"
         },
         {
           "episode_id": "EP25_수아_껍질수납필러",
