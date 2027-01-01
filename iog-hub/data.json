@@ -9240,6 +9240,47 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
         {
+          "episode_id": "EP20_수아_정재형_발열터틀넥",
+          "title": "(수아9번) 정재형 100만원대 착각 발열 터틀넥",
+          "product_name": "정재형 100만원대 착각 발열 터틀넥",
+          "product_url": "https://tolog.kr/loden/i9/",
+          "tolog_url": "https://tolog.kr/loden/i9/",
+          "code_badge": "수아9",
+          "instagram": {
+            "caption": "",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "caption": "",
+          "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)",
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 정재형 100만원대 착각 발열 터틀넥\n🔗 https://tolog.kr/loden/i9/",
+          "episode_title": "(수아9번) 정재형 100만원대 착각 발열 터틀넥",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-05",
+          "pinned_time_pattaya": "11:30",
+          "videos": [
+            {
+              "name": "EP20_수아_정재형터틀넥_270101.mp4",
+              "filename": "EP20_수아_정재형터틀넥_270101.mp4",
+              "sizeMB": 7.22,
+              "sha256_8": "3af7009e",
+              "directUrl": "./media/07_imsua_EP20_수아_정재형_발열터틀넥_3af7009e.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP26_수아_무선미니빗고데기",
           "title": "(수아15번) 파우치에 쏙 무선 미니 앞머리 빗고데기",
           "product_name": "파우치에 쏙 무선 미니 앞머리 빗고데기",
@@ -9586,8 +9627,7 @@
               "name": "EP15_수아_원목슬라이딩소파베드_270101.mp4",
               "filename": "EP15_수아_원목슬라이딩소파베드_270101.mp4",
               "sizeMB": 17.15,
-              "sha256_8": "d0843721",
-              "directUrl": "./media/07_imsua_EP15_수아_원목슬라이딩소파베드_d0843721.mp4"
+              "sha256_8": "d0843721"
             }
           ],
           "publish_status": "published"
