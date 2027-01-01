@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 13:16 (파타야)",
+  "updated_at": "2027-01-01 13:19 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7290,6 +7290,53 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
         {
+          "episode_id": "EP190_G_포켓이북리더기_270101",
+          "title": "EP190 약 58g 5mm 초슬림 포켓 전자책 (176번)",
+          "episode_title": "EP190 약 58g 5mm 초슬림 포켓 전자책 (176번)",
+          "product_number": "176",
+          "product_name": "약 58g 5mm 초슬림 포켓 전자책",
+          "dm_url": "https://tolog.kr/loden/176/",
+          "tolog_url": "https://tolog.kr/loden/176/",
+          "tolog_slug": "176",
+          "thumbnail_guide": "9:16 릴스 0프레임 (배지: 2027년 새해 독서 치트키 📖 / 타이틀: 약 58g 5mm · 한손에 전자책) · InstantDM 1:1 카드 opt_176.jpg",
+          "music_picks": [
+            {
+              "title": "영상 자체 내레이션·BGM 삽입 완료",
+              "artist": "N/A",
+              "mix": "0%",
+              "note": "최종본에 오디오 포함 완료 (인스타 추가 음원 불필요)"
+            }
+          ],
+          "videos": [
+            {
+              "label": "최종 릴스 MP4 (Meta 2027-01-01 20:30 KST 예약 완료)",
+              "filename": "EP190_G_포켓이북리더기_270101.mp4",
+              "local_path": "D:\\캡컷\\내보내기\\EP190_G_포켓이북리더기_270101.mp4",
+              "name": "EP190_G_포켓이북리더기_270101.mp4",
+              "sizeMB": 26.83,
+              "sha256_8": "5ad9b18e",
+              "directUrl": "./media/05_loden_EP190_G_포켓이북리더기_270101_5ad9b18e.mp4"
+            }
+          ],
+          "instagram": {
+            "caption": "새해엔 책 좀 읽어보려고 샀는데\n이거 진짜 물건이더라고요.\n\n언뜻 보면 그냥 미니폰 같은데\n화면이 진짜 종이책 같은\n전자잉크예요.\n\n두께 5.5mm에 무게도 약 58g이라\n주머니에 쏙 들어가고,\n출퇴근길 폰 보다가 눈 침침할 때\n한 손으로 쏙 꺼내 읽기 딱 좋더라고요.\n\n밝기랑 색온도까지 맞춰지니까\n밤에 불 끄고 봐도 눈이 편안해요.\n\n사이트 싹 뒤져서 최저가 알아냈는데\n같이 쓰실 분은 댓글에 \"나도\" 남겨주세요!",
+            "pinned_comment": "팔로우해주셔야 DM이 보내져요🙌\n못받으셨으면 요청함도 확인부탁드려요!"
+          },
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 약 58g 5mm 초슬림 포켓 전자책\n🔗 https://tolog.kr/loden/176/",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "caption": "새해엔 책 좀 읽어보려고 샀는데\n이거 진짜 물건이더라고요.\n\n언뜻 보면 그냥 미니폰 같은데\n화면이 진짜 종이책 같은\n전자잉크예요.\n\n두께 5.5mm에 무게도 약 58g이라\n주머니에 쏙 들어가고,\n출퇴근길 폰 보다가 눈 침침할 때\n한 손으로 쏙 꺼내 읽기 딱 좋더라고요.\n\n밝기랑 색온도까지 맞춰지니까\n밤에 불 끄고 봐도 눈이 편안해요.\n\n사이트 싹 뒤져서 최저가 알아냈는데\n같이 쓰실 분은 댓글에 \"나도\" 남겨주세요!",
+              "pinned_comment": "팔로우해주셔야 DM이 보내져요🙌\n못받으셨으면 요청함도 확인부탁드려요!"
+            }
+          ],
+          "updated_at": "2027-01-01",
+          "pinned_date": "2027-01-01",
+          "pinned_time_pattaya": "18:30",
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP189_G_이병헌신동엽수제만두_261230",
           "title": "EP189 이병헌·신동엽 수제 왕만두 세트 (175번 · 2장 영상캐러셀)",
           "episode_title": "EP189 이병헌·신동엽 수제 왕만두 세트 (175번 · 2장 영상캐러셀)",
@@ -8884,8 +8931,7 @@
               "name": "EP180_G_렉사마그네틱SSD_261227.mp4",
               "filename": "EP180_G_렉사마그네틱SSD_261227.mp4",
               "sizeMB": 28.32,
-              "sha256_8": "ca4e38bb",
-              "directUrl": "./media/05_loden_EP180_G_렉사마그네틱SSD_261227_ca4e38bb.mp4"
+              "sha256_8": "ca4e38bb"
             }
           ],
           "publish_status": "published"
@@ -9397,182 +9443,6 @@
           "pinned_time_pattaya": "19:10",
           "publish_status": "published",
           "published_at": "2026-12-26 21:11"
-        },
-        {
-          "episode_id": "EP176_G_용암버블라바무드등_261226",
-          "title": "EP176 몽글몽글 움직이는 용암 버블 무드등 (163번)",
-          "product_number": "163",
-          "product_name": "몽글몽글 움직이는 용암 버블 무드등",
-          "dm_url": "https://tolog.kr/loden/163/",
-          "tolog_url": "https://tolog.kr/loden/163/",
-          "thumbnail_guide": "0프레임: 거실 무드등 클로즈업 + 배지 '거실 무드 종결 ✨' + 메인 '불 끄고 켜두면 / 시간 순삭이에요'",
-          "music_picks": [
-            {
-              "title": "Sunset Rollercoaster - My Jinji (Instrumental)",
-              "artist": "Sunset Rollercoaster",
-              "mix": "12~15%",
-              "note": "레트로 웜톤 왁스 버블 무드와 몽환적 거실 분위기에 찰떡"
-            },
-            {
-              "title": "Khruangbin - White Gloves (Instrumental)",
-              "artist": "Khruangbin",
-              "mix": "12~15%",
-              "note": "물 흐르듯 천천히 움직이는 왁스 리듬에 맞는 아날로그 그루브"
-            },
-            {
-              "title": "Mac DeMarco - Chamber of Reflection (Instrumental)",
-              "artist": "Mac DeMarco",
-              "mix": "10~14%",
-              "note": "밤에 불 끄고 멍 때리는 감성을 극대화하는 빈티지 신스"
-            },
-            {
-              "title": "Honne - Warm on a Cold Night (Instrumental)",
-              "artist": "HONNE",
-              "mix": "12~15%",
-              "note": "겨울 거실·침실 간접조명 릴스 몰입감을 살리는 R&B 비트"
-            },
-            {
-              "title": "Tycho - Awake",
-              "artist": "Tycho",
-              "mix": "10~14%",
-              "note": "나레이션 전달력을 해치지 않으면서 세련된 인테리어 무드 강조"
-            }
-          ],
-          "instagram": {
-            "caption": "거실 한쪽에 이거 하나 뒀는데\n놀러 온 친구들마다 어디서 샀냐고\n꼭 한 번씩 물어보더라고요 ✨\n\n콘센트만 꽂아서 유리병 올려두면\n열기에 왁스가 천천히 녹으면서\n용암처럼 몽글몽글 피어오르는데,\n\n밤에 불 끄고 켜두면 거실 분위기가\n완전히 달라져서 시간 가는 줄 몰라요 💡\n\n궁금하시면 댓글에 '나도' 남겨주세요!",
-            "pinned_comment": "유일한 단점은 불 끄고 멍 때리다가 잘 타이밍 놓친다는 겁니다 😅\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-          },
-          "tiktok": {
-            "caption": "거실에 이거 하나 뒀는데 다들 어디서 샀냐고 물어봐요 💡 열기에 왁스가 녹으면서 몽글몽글 움직이는 레트로 용암 무드등 ✨ #무드등추천 #거실인테리어 #감성조명 #집들이선물 #불멍무드등",
-            "pinned_comment": "제품 정보는 프로필 링크 163번에서 바로 확인하실 수 있어요! ✨"
-          },
-          "facebook": {
-            "caption": "거실 한쪽에 이거 하나 뒀더니 놀러 온 친구들마다 어디서 샀냐고 꼭 물어보더라고요 ✨\n콘센트만 꽂아서 유리병을 올려두면 열기에 왁스가 천천히 녹으면서 마치 용암처럼 몽글몽글 계속 피어오르는데, 밤에 불 끄고 켜두면 거실·침실 분위기가 완전히 달라집니다 💡\n\n제품 정보는 첫 번째 댓글 링크에서 바로 확인해 보세요!",
-            "pinned_comment": "✨ 몽글몽글 움직이는 용암 버블 무드등 👉 https://tolog.kr/loden/163/"
-          },
-          "naver_clip": {
-            "title": "불 끄고 켜두면 멍 때리게 되는 용암 버블 무드등 💡",
-            "caption": "콘센트만 꽂고 유리병을 올려두면 열기에 왁스가 녹으면서 물 흐르듯 몽글몽글 피어오르는 감성 인테리어 무드등입니다. 거실 TV장이나 침실 협탁 포인트 조명으로 딱이에요!",
-            "tags": [
-              "무드등추천",
-              "거실인테리어",
-              "감성조명",
-              "집들이선물",
-              "탁상조명"
-            ]
-          },
-          "youtube": {
-            "title": "거실에 이거 하나 뒀더니 다들 어디서 샀냐고 물어보는 무드등 💡",
-            "description": "콘센트만 꽂아서 올려두면 열기에 왁스가 녹으면서 몽글몽글 움직이는 용암 버블 무드등입니다.\n\n✨ 제품 정보 (163번): https://tolog.kr/loden/163/\n\n* 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.",
-            "tags": [
-              "무드등",
-              "거실인테리어",
-              "감성조명",
-              "인테리어소품",
-              "집들이선물",
-              "용암무드등",
-              "로덴스튜디오"
-            ],
-            "pinned_comment": "✨ 몽글몽글 움직이는 용암 버블 무드등 (163번) 👉 https://tolog.kr/loden/163/"
-          },
-          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 몽글몽글 움직이는 용암 버블 무드등\n🔗 https://tolog.kr/loden/163/",
-          "episode_title": "EP176 몽글몽글 움직이는 용암 버블 무드등 (163번)",
-          "updated_at": "2026-12-26",
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (해시태그 0개)",
-                  "text": "거실 한쪽에 이거 하나 뒀는데\n놀러 온 친구들마다 어디서 샀냐고\n꼭 한 번씩 물어보더라고요 ✨\n\n콘센트만 꽂아서 유리병 올려두면\n열기에 왁스가 천천히 녹으면서\n용암처럼 몽글몽글 피어오르는데,\n\n밤에 불 끄고 켜두면 거실 분위기가\n완전히 달라져서 시간 가는 줄 몰라요 💡\n\n궁금하시면 댓글에 '나도' 남겨주세요!"
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "유일한 단점은 불 끄고 멍 때리다가 잘 타이밍 놓친다는 겁니다 😅\n댓글에 \"나도\" 남기시면 3초 만에 DM 가요 🙌 (안 뜨면 디엠 요청함 확인!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "거실에 이거 하나 뒀는데 다들 어디서 샀냐고 물어봐요 💡 열기에 왁스가 녹으면서 몽글몽글 움직이는 레트로 용암 무드등 ✨ #무드등추천 #거실인테리어 #감성조명 #집들이선물 #불멍무드등"
-                },
-                {
-                  "label": "틱톡 고정 댓글",
-                  "text": "제품 정보는 프로필 링크 163번에서 바로 확인하실 수 있어요! ✨"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문",
-                  "text": "거실 한쪽에 이거 하나 뒀더니 놀러 온 친구들마다 어디서 샀냐고 꼭 물어보더라고요 ✨\n콘센트만 꽂아서 유리병을 올려두면 열기에 왁스가 천천히 녹으면서 마치 용암처럼 몽글몽글 계속 피어오르는데, 밤에 불 끄고 켜두면 거실·침실 분위기가 완전히 달라집니다 💡\n\n제품 정보는 첫 번째 댓글 링크에서 바로 확인해 보세요!"
-                },
-                {
-                  "label": "페이스북 고정 댓글",
-                  "text": "✨ 몽글몽글 움직이는 용암 버블 무드등 👉 https://tolog.kr/loden/163/"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 제목",
-                  "text": "불 끄고 켜두면 멍 때리게 되는 용암 버블 무드등 💡"
-                },
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "콘센트만 꽂고 유리병을 올려두면 열기에 왁스가 녹으면서 물 흐르듯 몽글몽글 피어오르는 감성 인테리어 무드등입니다. 거실 TV장이나 침실 협탁 포인트 조명으로 딱이에요!"
-                },
-                {
-                  "label": "네이버 클립 태그",
-                  "text": "무드등추천 거실인테리어 감성조명 집들이선물 탁상조명"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천)",
-                  "text": "거실에 이거 하나 뒀더니 다들 어디서 샀냐고 물어보는 무드등 💡"
-                },
-                {
-                  "label": "유튜브 본문 (설명란)",
-                  "text": "콘센트만 꽂아서 올려두면 열기에 왁스가 녹으면서 몽글몽글 움직이는 용암 버블 무드등입니다.\n\n✨ 제품 정보 (163번): https://tolog.kr/loden/163/\n\n* 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다."
-                },
-                {
-                  "label": "유튜브 고정 댓글",
-                  "text": "✨ 몽글몽글 움직이는 용암 버블 무드등 (163번) 👉 https://tolog.kr/loden/163/"
-                },
-                {
-                  "label": "유튜브 태그",
-                  "text": "무드등, 거실인테리어, 감성조명, 인테리어소품, 집들이선물, 용암무드등, 로덴스튜디오"
-                }
-              ]
-            }
-          ],
-          "pinned_date": "2026-12-26",
-          "pinned_time_pattaya": "18:30",
-          "videos": [
-            {
-              "name": "EP176_G_용암버블라바무드등_261226.mp4",
-              "filename": "EP176_G_용암버블라바무드등_261226.mp4",
-              "sizeMB": 15.3,
-              "sha256_8": "d5e7ef7e"
-            }
-          ],
-          "publish_status": "skipped"
         }
       ],
       "capcut_queue": []
