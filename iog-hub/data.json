@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 19:44 (파타야)",
+  "updated_at": "2027-01-01 19:50 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9240,6 +9240,51 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
         {
+          "episode_id": "EP25_수아_껍질수납필러",
+          "title": "(수아14번) 껍질 안 튀고 통에 쏙 담기는 수납 필러",
+          "product_name": "껍질 안 튀고 통에 쏙 담기는 수납 필러",
+          "product_url": "https://tolog.kr/loden/i14/",
+          "tolog_url": "https://tolog.kr/loden/i14/",
+          "code_badge": "수아14",
+          "instagram": {
+            "caption": "사과나 오이 한 번 깎고 나면\n싱크대 주변에 껍질 치우기 귀찮으셨죠 🍎\n\n이건 깎는 순간 껍질이 바닥으로 안 떨어지고\n투명 커버 통 안에 깔끔하게 모여요\n\n다 깎고 뚜껑만 열어서 쓰레기통에\n톡 털어주면 뒷정리 1초 만에 끝나요\n\n이 수납 필러 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "caption": "사과나 오이 한 번 깎고 나면\n싱크대 주변에 껍질 치우기 귀찮으셨죠 🍎\n\n이건 깎는 순간 껍질이 바닥으로 안 떨어지고\n투명 커버 통 안에 깔끔하게 모여요\n\n다 깎고 뚜껑만 열어서 쓰레기통에\n톡 털어주면 뒷정리 1초 만에 끝나요\n\n이 수납 필러 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+          "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)",
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 껍질 안 튀고 통에 쏙 담기는 수납 필러\n🔗 https://tolog.kr/loden/i14/",
+          "episode_title": "(수아14번) 껍질 안 튀고 통에 쏙 담기는 수납 필러",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개)",
+                  "text": "사과나 오이 한 번 깎고 나면\n싱크대 주변에 껍질 치우기 귀찮으셨죠 🍎\n\n이건 깎는 순간 껍질이 바닥으로 안 떨어지고\n투명 커버 통 안에 깔끔하게 모여요\n\n다 깎고 뚜껑만 열어서 쓰레기통에\n톡 털어주면 뒷정리 1초 만에 끝나요\n\n이 수납 필러 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-03",
+          "pinned_time_pattaya": "11:30",
+          "videos": [
+            {
+              "name": "EP25_수아_껍질수납필러_270101.mp4",
+              "filename": "EP25_수아_껍질수납필러_270101.mp4",
+              "sizeMB": 26.25,
+              "sha256_8": "3dbc2c5b",
+              "directUrl": "./media/07_imsua_EP25_수아_껍질수납필러_3dbc2c5b.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP24_수아_블랙헤드코팩",
           "title": "(수아13번) 피지 송송 뽑히는 원스텝 블랙헤드 코팩",
           "product_name": "피지 송송 뽑히는 원스텝 블랙헤드 코팩",
@@ -9897,8 +9942,7 @@
               "sizeMB": 17.78,
               "viewUrl": "https://drive.google.com/file/d/1Nb9t7bvHhCGZ6ekWkLcZlWkZTIMKVGcq/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1Nb9t7bvHhCGZ6ekWkLcZlWkZTIMKVGcq&export=download&confirm=t",
-              "sha256_8": "dffb13a2",
-              "directUrl": "./media/07_imsua_EP12_수아_비행기수면안대_dffb13a2.mp4"
+              "sha256_8": "dffb13a2"
             }
           ],
           "coupang_highlight_url": "https://influencers.coupang.com/s/Loden_studio?track=WMm95GUDX8nnNlEkWMCtN0djIeVz7toS-57UGTzRBi1WLZmmkLY5QkbTz13ppbv-pwDYYLXXaUk49wkuMh1dKUjuFCoNokrJZJBuAPGQUUSVsCygT9e6meA9GFypiDzP9Vea8g2im_sDASqSsEc0lRxN4NhJyTk4Kg4c7jq6XEnD6JhwKivnFW_M5Sc=",
@@ -10031,15 +10075,7 @@
           "publish_status": "published"
         }
       ],
-      "capcut_queue": [
-        {
-          "draft_name": "EP25_수아_껍질수납필러_데이지테스트",
-          "ep_num": 25,
-          "track": "shorts",
-          "exported": true,
-          "exported_file": "EP25_수아_껍질수납필러_데이지테스트.mp4"
-        }
-      ]
+      "capcut_queue": []
     },
     {
       "id": "06_beastmode",
