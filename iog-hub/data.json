@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 17:40 (파타야)",
+  "updated_at": "2027-01-01 17:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9330,6 +9330,51 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
         {
+          "episode_id": "EP24_수아_블랙헤드코팩",
+          "title": "(수아13번) 피지 송송 뽑히는 원스텝 블랙헤드 코팩",
+          "product_name": "피지 송송 뽑히는 원스텝 블랙헤드 코팩",
+          "product_url": "https://tolog.kr/loden/i13/",
+          "tolog_url": "https://tolog.kr/loden/i13/",
+          "code_badge": "수아13",
+          "instagram": {
+            "caption": "거울 볼 때마다 콕콕 박힌 코 피지\n손으로 짜다가 붉어지셨죠 🍓\n\n번거롭게 3단계 붙일 필요 없이\n원스텝 한 장으로 묵은 블랙헤드만\n깔끔하게 정리해 주는 모공 케어템이에요\n\n주 1회만 관리해 줘도\n파운데이션 끼임이 확 줄어들어요\n\n이 코팩 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "caption": "거울 볼 때마다 콕콕 박힌 코 피지\n손으로 짜다가 붉어지셨죠 🍓\n\n번거롭게 3단계 붙일 필요 없이\n원스텝 한 장으로 묵은 블랙헤드만\n깔끔하게 정리해 주는 모공 케어템이에요\n\n주 1회만 관리해 줘도\n파운데이션 끼임이 확 줄어들어요\n\n이 코팩 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+          "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)",
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 피지 송송 뽑히는 원스텝 블랙헤드 코팩\n🔗 https://tolog.kr/loden/i13/",
+          "episode_title": "(수아13번) 피지 송송 뽑히는 원스텝 블랙헤드 코팩",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개)",
+                  "text": "거울 볼 때마다 콕콕 박힌 코 피지\n손으로 짜다가 붉어지셨죠 🍓\n\n번거롭게 3단계 붙일 필요 없이\n원스텝 한 장으로 묵은 블랙헤드만\n깔끔하게 정리해 주는 모공 케어템이에요\n\n주 1회만 관리해 줘도\n파운데이션 끼임이 확 줄어들어요\n\n이 코팩 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-02",
+          "pinned_time_pattaya": "20:00",
+          "videos": [
+            {
+              "name": "EP24_수아_블랙헤드코팩_270101.mp4",
+              "filename": "EP24_수아_블랙헤드코팩_270101.mp4",
+              "sizeMB": 22.21,
+              "sha256_8": "96df2cd5",
+              "directUrl": "./media/07_imsua_EP24_수아_블랙헤드코팩_96df2cd5.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP17_수아_장윤정_쌩얼파우더",
           "title": "(수아6번) 장윤정 24시간 쌩얼 파우더",
           "product_name": "장윤정 24시간 쌩얼 파우더",
@@ -10076,13 +10121,6 @@
         }
       ],
       "capcut_queue": [
-        {
-          "draft_name": "EP24_수아_블랙헤드코팩_데이지1대1",
-          "ep_num": 24,
-          "track": "shorts",
-          "exported": false,
-          "exported_file": ""
-        },
         {
           "draft_name": "EP25_수아_껍질수납필러_데이지테스트",
           "ep_num": 25,
