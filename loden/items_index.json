@@ -2754,6 +2754,18 @@
   {
     "kind": "short",
     "group": "imsua",
+    "slug": "i10",
+    "code": "수아10",
+    "title": "침대 위 팔걸이 노트북 쿠션",
+    "subtitle": "",
+    "badge": "임수아",
+    "href": "./i10/",
+    "thumb": "./assets/s_i10.jpg",
+    "updated_at": "2027-01-01 19:53"
+  },
+  {
+    "kind": "short",
+    "group": "imsua",
     "slug": "i9",
     "code": "수아9",
     "title": "정재형 100만원대 착각 발열 터틀넥",
