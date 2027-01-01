@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 23:34 (파타야)",
+  "updated_at": "2027-01-01 23:45 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7303,6 +7303,27 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "EP195_G_온러닝3만보운동화_270101",
+          "episode_title": "3만 보 걸어도 발 안 아픈 올블랙 운동화",
+          "title": "3만 보 걸어도 발 안 아픈 올블랙 운동화",
+          "product_number": "195",
+          "product_name": "3만 보 걸어도 발 안 아픈 올블랙 운동화",
+          "dm_url": "https://tolog.kr/loden/181/",
+          "tolog_url": "https://tolog.kr/loden/181/",
+          "dm_text": "",
+          "dm_automation": {
+            "product_number": "195",
+            "product_name": "3만 보 걸어도 발 안 아픈 올블랙 운동화",
+            "tolog_url": "https://tolog.kr/loden/181/"
+          },
+          "updated_at": "2027-01-02 01:44",
+          "publish_status": "scheduled",
+          "published_at": "2027-01-02 12:00",
+          "platforms": [],
+          "videos": [],
+          "lightweight_stub": true
+        },
         {
           "episode_id": "EP194_G_투명닉시관탁상시계_270101",
           "episode_title": "투명 기판 6유리관 닉시관 탁상시계",
@@ -14724,7 +14745,7 @@
   ],
   "ct_synced_at": "2027-01-02 01:34:31 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 23:34",
+    "updated_at": "2027-01-01 23:45",
     "scanned_at": "2027-01-01T12:14:51.000Z",
     "total_missing": 11,
     "channels": [
