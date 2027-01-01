@@ -12013,19 +12013,12 @@
               "origSizeMB": 68.01
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-02",
-            "date_label": "2027-01-02(토)",
-            "time_pattaya": "06:30",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "06:30",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          }
+          "publish_status": "published",
+          "yt_title": "Why U.S. Navy Carriers Ditched Steam for 100-MW Magnets",
+          "yt_video_id": "sh3mtHpTgco",
+          "yt_reported_at": "2027-01-01 17:06",
+          "published_at": "2026-12-25 08:30",
+          "yt_views": 257
         },
         {
           "episode_id": "EP14_GBU57_Bunker_Buster",
@@ -14989,7 +14982,7 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-01 17:06:01 KST",
+  "ct_synced_at": "2027-01-01 17:06:53 KST",
   "platform_missing": {
     "updated_at": "2027-01-01 15:06",
     "scanned_at": "2027-01-01T08:05:34.000Z",
