@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 14:58 (파타야)",
+  "updated_at": "2027-01-01 15:05 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1627,6 +1627,13 @@
           "draft_name": "LF09_천무_유럽330문_발트해실사격",
           "ep_num": 9,
           "track": "longform",
+          "exported": false,
+          "exported_file": ""
+        },
+        {
+          "draft_name": "SF24_KF21_99일8대_AESA역수출",
+          "ep_num": 24,
+          "track": "shorts",
           "exported": false,
           "exported_file": ""
         }
@@ -14993,9 +15000,9 @@
   ],
   "ct_synced_at": "2027-01-01 16:50:32 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 14:58",
-    "scanned_at": "2027-01-01T04:33:11.002Z",
-    "total_missing": 10,
+    "updated_at": "2027-01-01 15:05",
+    "scanned_at": "2027-01-01T08:05:08.000Z",
+    "total_missing": 8,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -16144,8 +16151,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
-                "scanned_date": "12/26"
+                "scanned_title": "강철 탱크도 콘크리트 방수벽도 없이 바다 밑 150m 화강암 동굴에 원유 900만 배럴을 저장한 싱가포르 주롱 해저 유류비축기지. 바위 틈 밖에서 고압 지하수를 밀어 넣어 보이지 않는 물의 벽으로 ",
+                "scanned_date": "1/1"
               },
               {
                 "id": "tiktok",
@@ -16185,24 +16192,24 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "[캡션 없음]",
-                "scanned_date": "12/31"
+                "scanned_title": "강철 탱크도 콘크리트 방수벽도 없이 바다 밑 150m 화강암 동굴에 원유 900만 배럴을 저장한 싱가포르 주롱 해저 유류비축기지. 바위 틈 밖에서 고압 지하수를 밀어 넣어 보이지 않는 물의 벽으로 기름을 완벽하게 가둔 현대건설의 수벽 공법을 3D 단면으로 해부합니다. 한국 7대 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
+                "scanned_date": "1/1 15:05"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
-                "status": "missing",
+                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
-                "scanned_date": "12/26"
+                "scanned_title": "강철 탱크도 콘크리트 방수벽도 없이 바다 밑 150m 화강암 동굴에 원유 900만 배럴을 저장한 싱가포르 주롱 해저 유류비축기지. 바위 틈 밖에서 고압 지하수를 밀어 넣어 보이지 않는 물의 벽으로 기름을 완벽하게 가둔 현대건설의 수벽 공법을 3D 단면으로 해부합니다. 한국 7대 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
+                "scanned_date": "1/1 15:05"
               },
               {
                 "id": "tiktok",
@@ -16217,7 +16224,7 @@
                 "scanned_date": "12/31"
               }
             ],
-            "missing_count": 3
+            "missing_count": 1
           },
           {
             "yt": {
@@ -16258,8 +16265,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
-                "scanned_date": "12/26"
+                "scanned_title": "강철 탱크도 콘크리트 방수벽도 없이 바다 밑 150m 화강암 동굴에 원유 900만 배럴을 저장한 싱가포르 주롱 해저 유류비축기지. 바위 틈 밖에서 고압 지하수를 밀어 넣어 보이지 않는 물의 벽으로 ",
+                "scanned_date": "1/1"
               },
               {
                 "id": "tiktok",
@@ -16464,7 +16471,7 @@
             "scanned_ok": true,
             "scanned_title": "이 게시물에는 텍스트가 없습니다",
             "scanned_date": "12/31",
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "id": "facebook",
@@ -16475,9 +16482,9 @@
             "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
-            "scanned_date": "12/26",
-            "missing_count": 3
+            "scanned_title": "강철 탱크도 콘크리트 방수벽도 없이 바다 밑 150m 화강암 동굴에 원유 900만 배럴을 저장한 싱가포르 주롱 해저 유류비축기지. 바위 틈 밖에서 고압 지하수를 밀어 넣어 보이지 않는 물의 벽으로 ",
+            "scanned_date": "1/1",
+            "missing_count": 2
           },
           {
             "id": "tiktok",
@@ -16493,7 +16500,7 @@
             "missing_count": 1
           }
         ],
-        "missing_count": 5
+        "missing_count": 3
       }
     ]
   }
