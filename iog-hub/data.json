@@ -9240,6 +9240,47 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
         {
+          "episode_id": "EP19_수아_유리알립글로스",
+          "title": "(수아8번) 유리알 탕후루 광택 립글로스",
+          "product_name": "유리알 탕후루 광택 립글로스",
+          "product_url": "https://tolog.kr/loden/i8/",
+          "tolog_url": "https://tolog.kr/loden/i8/",
+          "code_badge": "수아8",
+          "instagram": {
+            "caption": "",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "caption": "",
+          "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)",
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 유리알 탕후루 광택 립글로스\n🔗 https://tolog.kr/loden/i8/",
+          "episode_title": "(수아8번) 유리알 탕후루 광택 립글로스",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-04",
+          "pinned_time_pattaya": "11:30",
+          "videos": [
+            {
+              "name": "EP19_수아_유리알립글로스_270101.mp4",
+              "filename": "EP19_수아_유리알립글로스_270101.mp4",
+              "sizeMB": 23.74,
+              "sha256_8": "39684768",
+              "directUrl": "./media/07_imsua_EP19_수아_유리알립글로스_39684768.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP18_수아_한가인_꽃송이효소",
           "title": "(수아7번) 한가인 10년째 소화 1번 효소",
           "product_name": "한가인 10년째 소화 1번 효소",
@@ -9679,8 +9720,7 @@
               "sizeMB": 14.71,
               "viewUrl": "https://drive.google.com/file/d/1u3TZLu9YCHcb5dU8GzTUgoAEBWVJh2Uh/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=1u3TZLu9YCHcb5dU8GzTUgoAEBWVJh2Uh&export=download&confirm=t",
-              "sha256_8": "93d922f6",
-              "directUrl": "./media/07_imsua_EP14_수아_무선미니블렌더보틀_93d922f6.mp4"
+              "sha256_8": "93d922f6"
             }
           ],
           "coupang_highlight_url": "https://influencers.coupang.com/s/Loden_studio?track=s9WyWXXWNKMmyqVZs2MfAiFZBXVERfAFWsyOx1c5X4kZyPmmqZBbsNlD6F14kFNw2gDa0A25YOpfrysPam5jkKqGqFPfWd8yb2zmwxQL_ZzbK-J5f5PWk8zIdnYoqOIowtIQcZ289MFSAbGoOUJ9ZVnzuhWWGAAL0ES2XT1Ql_eOkelD_OBt3YegmdA=",
