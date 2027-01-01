@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 12:00 (파타야)",
+  "updated_at": "2027-01-01 12:02 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -14729,20 +14729,12 @@
           ],
           "pinned_date": "2027-01-01",
           "pinned_time_pattaya": "16:00",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-01",
-            "date_label": "2027-01-01(금)",
-            "time_pattaya": "16:00",
-            "rank": 2,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "16:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2027-01-01(금)]"
+          "publish_status": "scheduled",
+          "schedule_note": "[2027-01-01(금)]",
+          "yt_title": "영화처럼 총으로 가둔 게 아니었다··· 타이타닉 3등칸 하얀 철문의 충격적 진실",
+          "yt_video_id": "kQtMUwKo1B8",
+          "yt_reported_at": "2027-01-01 14:02",
+          "published_at": "2027-01-01 18:00"
         },
         {
           "episode_id": "EP01_S01",
@@ -15026,17 +15018,17 @@
           "publish_status": "ready",
           "zack_rec": {
             "mode": "daily_shorts",
-            "date": "2027-01-01",
-            "date_label": "2027-01-01(금)",
+            "date": "2027-01-03",
+            "date_label": "2027-01-03(일)",
             "time_pattaya": "16:00",
             "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
+            "emoji": "📅",
+            "signal": "QUEUE",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "16:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
+            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
-          "schedule_note": "[2027-01-01(금)]"
+          "schedule_note": "[2027-01-03(일)]"
         }
       ],
       "capcut_queue": [],
@@ -15053,9 +15045,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-01 14:00:45 KST",
+  "ct_synced_at": "2027-01-01 14:02:08 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 12:00",
+    "updated_at": "2027-01-01 12:02",
     "scanned_at": "2027-01-01T04:33:11.002Z",
     "total_missing": 10,
     "channels": [
