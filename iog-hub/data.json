@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 23:53 (파타야)",
+  "updated_at": "2027-01-01 23:54 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9216,7 +9216,8 @@
               "directUrl": "./media/07_imsua_EP30_수아_자석속눈썹클립_676fb334.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2027-01-03 20:00"
         },
         {
           "episode_id": "EP22_수아_김성령_다이어트수프",
@@ -14657,7 +14658,7 @@
   ],
   "ct_synced_at": "2027-01-02 01:49:55 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 23:49",
+    "updated_at": "2027-01-01 23:54",
     "scanned_at": "2027-01-01T12:14:51.000Z",
     "total_missing": 11,
     "channels": [
