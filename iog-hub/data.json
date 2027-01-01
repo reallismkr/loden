@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 11:31 (파타야)",
+  "updated_at": "2027-01-01 11:33 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -15017,9 +15017,9 @@
   ],
   "ct_synced_at": "2027-01-01 13:31:41 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 11:31",
-    "scanned_at": "2026-12-31T21:41:42.000Z",
-    "total_missing": 9,
+    "updated_at": "2027-01-01 11:33",
+    "scanned_at": "2027-01-01T04:33:11.002Z",
+    "total_missing": 10,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15102,7 +15102,7 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "게시물 20개",
+                "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 ...",
                 "scanned_date": "12/30"
               }
             ],
@@ -15132,38 +15132,38 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/realism.kr/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
-                "scanned_date": "12/26"
+                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ ✔️ 중국 국영 CCTV-7, 한국 FA-50을 ‘단순 조립 모델하우스’라며 공개 조롱 ✔️ 정작 중국이 수출용으로 밀던 L-15 훈련기는 추락 사고에 탈출한 조종사가 러시아 교관인 사실까지 노출 ✔️ 반면 폴란드 나토 최전선에 배치된 FA-50은 F-35도 못 다는 2만 달러급 정밀 로켓 42발로 드론·미사일 요격 실전 투입 ✔️ 필리핀 7억 달러 추가 계약 · 말레이시아 6대 국빈급 호위 · AI 무인기 편대 지휘까지 검증 완료",
+                "scanned_date": "12/30"
               },
               {
                 "id": "facebook",
                 "key": "realism:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/realism.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7억 달러 추가 계약, 말레이시아 국빈급 호위, 그리고 AI 무인 편대 지휘까지 실전과 연비 효율로 완벽히 뒤집어 버렸습니다.",
-                "scanned_date": "12/30 13:09"
+                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ ✔️ 중국 국영 CCTV-7, 한국 FA-50을 ‘단순 조립 모델하우스’라며 공개 조롱 ✔️ 정작 중국이 수출용으로 밀던 L-15 훈련기는 추락 사고에 탈출한 조종사가 러시아 교관인 사실까지 노출 ✔️ 반면 폴란드 나토 최전선에 배치된 FA-50은 F-35도 못 다는 2만 달러급 정밀 로켓 42발로 드론·미사일 요격 실전 투입 ✔️ 필리핀 7억 달러 추가 계약 · 말레이시아 6대 국빈급 호위 · AI 무인기 편대 지휘까지 검증 완료",
+                "scanned_date": "12/30"
               },
               {
                 "id": "tiktok",
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7724975410680745237",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 #경공격기 #밀리터리 #리얼리즘",
+                "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 ...",
                 "scanned_date": "12/30"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15204,7 +15204,7 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "게시물 20개",
+                "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 ...",
                 "scanned_date": "12/30"
               }
             ],
@@ -15249,7 +15249,7 @@
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "게시물 20개",
+                "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 ...",
                 "scanned_date": "12/30"
               }
             ],
@@ -15302,11 +15302,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7723440190911417606",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ #KF21 #수동형레이더 #전자전 #K방산 #리얼리즘",
+                "scanned_title": "“KF-21 어떤 게 진짜야” 스텔스 잡는다던 중국 수동형 레이더에 9대 유령 분신 띄워버린 한국 세계최초 전자전 기술ㄷㄷ ...",
                 "scanned_date": "12/26"
               }
             ],
@@ -15359,11 +15359,11 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7722889203163352326",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공학🔥 #천무 #컨테이너미사일 #K방산 #한화에어로스페이스 #리얼리즘",
+                "scanned_title": "“한국 대체 뭘 만든 거냐” 20피트 화물 컨테이너에서 천무 미사일 발사해 미국 앞바다를 발칵 뒤집어 버린 한국식 가성비 공...",
                 "scanned_date": "12/24"
               }
             ],
@@ -15416,7 +15416,7 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7722461599788879125",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -15473,7 +15473,7 @@
                 "key": "realism:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@reallismkr",
+                "profile_url": "https://www.tiktok.com/@reallismkr/video/7722144920525360392",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -15522,7 +15522,7 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7",
+                "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ ✔️ 중국 국영 CCTV-7, 한국 FA-50을 ‘단순 조립 모델하우스’라며 공개 조롱 ✔️ 정작 중국이 수출용으로 밀던 L-",
                 "scanned_date": "12/30"
               },
               {
@@ -15550,24 +15550,24 @@
             "name": "인스타",
             "launch": "meta_business",
             "profile_url": "https://www.instagram.com/realism.kr/reels/",
-            "status": "missing",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "“KF-21 어떤 게 진짜야” 세계최초 유령분신술에 중국이 경악한 이유ㄷㄷ 스텔스 전투기를 잡겠다고 중국이 공들여 세운 수동형 레이더 감시망이 단숨에 무력화될 위기에 놓였습니다. 한국 국방과학연구소",
-            "scanned_date": "12/26",
-            "missing_count": 1
+            "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ ✔️ 중국 국영 CCTV-7, 한국 FA-50을 ‘단순 조립 모델하우스’라며 공개 조롱 ✔️ 정작 중국이 수출용으로 밀던 L-15 훈련기는 추락 사고에 탈출한 조종사가 러시아 교관인 사실까지 노출 ✔️ 반면 폴란드 나토 최전선에 배치된 FA-50은 F-35도 못 다는 2만 달러급 정밀 로켓 42발로 드론·미사일 요격 실전 투입 ✔️ 필리핀 7억 달러 추가 계약 · 말레이시아 6대 국빈급 호위 · AI 무인기 편대 지휘까지 검증 완료",
+            "scanned_date": "12/30",
+            "missing_count": 0
           },
           {
             "id": "facebook",
             "key": "realism:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer/?asset_id=1411560802038401&business_id=2522690594893050&ir_qe_exposed=1",
-            "status": "scheduled",
+            "profile_url": "https://www.facebook.com/realism.kr/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ 한국 전투기를 껍데기 모델하우스라고 비웃던 중국이 전 세계 앞에서 제대로 망신을 당했습니다. 폴란드 나토 최전선부터 필리핀 7억 달러 추가 계약, 말레이시아 국빈급 호위, 그리고 AI 무인 편대 지휘까지 실전과 연비 효율로 완벽히 뒤집어 버렸습니다.",
-            "scanned_date": "12/30 13:09",
+            "scanned_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ ✔️ 중국 국영 CCTV-7, 한국 FA-50을 ‘단순 조립 모델하우스’라며 공개 조롱 ✔️ 정작 중국이 수출용으로 밀던 L-15 훈련기는 추락 사고에 탈출한 조종사가 러시아 교관인 사실까지 노출 ✔️ 반면 폴란드 나토 최전선에 배치된 FA-50은 F-35도 못 다는 2만 달러급 정밀 로켓 42발로 드론·미사일 요격 실전 투입 ✔️ 필리핀 7억 달러 추가 계약 · 말레이시아 6대 국빈급 호위 · AI 무인기 편대 지휘까지 검증 완료",
+            "scanned_date": "12/30",
             "missing_count": 2
           },
           {
@@ -15575,16 +15575,16 @@
             "key": "realism:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@reallismkr",
+            "profile_url": "https://www.tiktok.com/@reallismkr/video/7724975410680745237",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 #경공격기 #밀리터리 #리얼리즘",
+            "scanned_title": "中 “FA-50 모델하우스” 조롱하다가 폴란드·필리핀·말레이시아 3국 역관광에 제대로 망신당한 이유ㄷㄷ #FA50 #K방산 ...",
             "scanned_date": "12/30",
             "missing_count": 1
           }
         ],
-        "missing_count": 4
+        "missing_count": 3
       },
       {
         "hub_ch_id": "06_beastmode",
@@ -15651,23 +15651,23 @@
                 "key": "beastmode:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "산 능선 뒤로 버섯 레이더 머리만 딱 1m 내밀고, 1분 만에 적 전차 16대를 증발시키는 1,000억대 괴물 헬기. 오른쪽 눈으로 열화상을 보고 왼쪽 눈으로 밤길 지형을 읽는 '양안 분리' 조종석, 윤활유가 한 방울도 안 남아도 30분을 날아 기지로 복귀하는 드라이런 기어박스까지. 그런데 이 철벽같은 하늘의 장갑차가 2003년 이라크 밤하늘에서 구식 소총 탄막 앞에 31대 중 29대나 피탄됐던 충격 실화가 있습니다. IHAD",
-                "scanned_date": "12/29 12:13"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/29"
               },
               {
                 "id": "tiktok",
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7725478666657877300",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHADSS #밀리터리 #비스트모드",
+                "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHA...",
                 "scanned_date": "12/31"
               }
             ],
@@ -15697,11 +15697,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "산 능선 뒤로 버섯 레이더 머리만 딱 1m 내밀고, 1분 만에 적 전차 16대를 증발시키는 1,000억대 괴물 헬기. 오른쪽 눈으로 열화상을 보고 왼쪽 눈으로 밤길 지형을 읽는 '양안 분리' 조종석",
-                "scanned_date": "12/29"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/30"
               },
               {
                 "id": "facebook",
@@ -15709,11 +15709,11 @@
                 "name": "페북",
                 "launch": "meta_business",
                 "profile_url": "https://www.facebook.com/beastmode18sk/videos",
-                "status": "missing",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "산 능선 뒤로 버섯 레이더 머리만 딱 1m 내밀고, 1분 만에 적 전차 16대를 증발시키는 1,000억대 괴물 헬기. 오른쪽 눈으로 열화상을 보고 왼쪽 눈으로 밤길 지형을 읽는 '양안 분리' 조종석",
-                "scanned_date": "12/29"
+                "scanned_title": "형님들, 무장·정비 패키지 포함 대당 1,000억 원대 세계 최강 공격헬기 AH-64E 아파치가, 2003년 이라크 전쟁에서 구식 AK-47 소총과 대공포 앞에서 출격 31대 중 무려 29대나 피탄돼 돌아왔던 실화 아십니까? 하늘의 탱크 킬러라 불리는 아파치의 미친 공학과 치명적 약점을 10분 2K 풀영상으로 속까지 뜯어봤습니다. ✅ 두 눈을 따로 굴리는 조종석: 우안 IHADSS 열화상 단안경 + 좌안 맨눈 시야 동시 해석('아파치 두통' 극복 필수) · 고개 돌리면 턱밑 30mm 기관포가 0.1초 만에 시선 따라 자동 조준 ✅ 1분에 전차 16대 말살: 산 뒤에 동체 숨기고 로터 위 롱보우 레이더만 1m 노출 → 8km 내 128개 스캔 → 헬파이어 16발 동시 발사 + 30mm 포탄 1,200발 탄약고 ✅ 날아다니는 장갑차: 케블라·붕소탄화물 복합장갑 + 윤활유 0%로 30분 날아가는 드라이런 기어박스 + 1초 자가밀봉 연료탱크 ✅ 카르발라의",
+                "scanned_date": "12/30"
               },
               {
                 "id": "tiktok",
@@ -15724,11 +15724,11 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2,200억 최강 공중 전함 AC-130이 해만 뜨면 무조건 도망치는 이유... 1991년 스피릿 03 실화 #AC130 #건쉽 #걸프전 #밀리터리 #비스트모드",
-                "scanned_date": "12/29"
+                "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHA...",
+                "scanned_date": "12/31"
               }
             ],
-            "missing_count": 3
+            "missing_count": 1
           },
           {
             "yt": {
@@ -15765,11 +15765,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7723836386846985478",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2,200억 최첨단 비행기 105mm 대포를 아직도 사람이 6초마다 맨손 장전하는 이유 ㄷㄷ #AC130J #건쉽 #수동장전 #밀리터리 #비스트모드",
+                "scanned_title": "2,200억 최첨단 비행기 105mm 대포를 아직도 사람이 6초마다 맨손 장전하는 이유 ㄷㄷ #AC130J #건쉽 #수동장전...",
                 "scanned_date": "12/28"
               }
             ],
@@ -15799,22 +15799,22 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "AC-130 건쉽이 원칙적으로 밤에만 뜨는 진짜 이유. 1991년 걸프전 카프지 전투에서 포위된 해병대를 엄호하기 위해 일출 후에도 하늘에 남았던 스피릿 03. 저속 선회 중 맨눈에 노출돼 휴대용 대공미사일에 피격되며 14명 전원이 전사하는 비극을 겪었습니다. 이 사건 이후 탄생한 적외선 레이저 방어체계와 천사의 날개 플레어의 비밀은 프로필 링크 본편에서 확인하세요.",
-                "scanned_date": "12/30 6:30"
+                "scanned_date": "12/30"
               },
               {
                 "id": "tiktok",
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7723836802393689365",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "2,200억 최강 공중 전함 AC-130이 해만 뜨면 무조건 도망치는 이유... 1991년 스피릿 03 실화 #AC130 #건쉽 #걸프전 #밀리터리 #비스트모드",
+                "scanned_title": "2,200억 최강 공중 전함 AC-130이 해만 뜨면 무조건 도망치는 이유... 1991년 스피릿 03 실화 #AC130 #...",
                 "scanned_date": "12/29"
               }
             ],
@@ -15844,22 +15844,22 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "scheduled",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
                 "scanned_title": "2,200억 최첨단 공중 전함에 자동장전 장치가 없는 이유. 15kg짜리 105mm 포탄을 30도 기울어진 비행기 안에서 6초마다 맨손으로 밀어 넣는 특수임무 항공병들. 기계 고장 위험을 없애고 전장 상황에 맞는 탄종을 즉석에서 교체하기 위한 미 공군의 선택입니다. 이 무적의 전함이 해만 뜨면 도망쳐야 하는 치명적 약점은 프로필 링크 본편에서 확인하세요.",
-                "scanned_date": "12/29 6:30"
+                "scanned_date": "12/29"
               },
               {
                 "id": "tiktok",
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7723835906808990997",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "알루미늄 수송기 옆구리에서 5톤 반동 105mm 대포 쏴도 안 뒤집히는 3가지 공학 비밀 ㄷㄷ #AC130J #건쉽 #105mm #밀리터리 #비스트모드",
+                "scanned_title": "알루미늄 수송기 옆구리에서 5톤 반동 105mm 대포 쏴도 안 뒤집히는 3가지 공학 비밀 ㄷㄷ #AC130J #건쉽 #105...",
                 "scanned_date": "12/27"
               }
             ],
@@ -15900,11 +15900,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7723595956263865620",
                 "status": "ok",
                 "manual_ok": true,
                 "scanned_ok": true,
-                "scanned_title": "꼬리날개 아예 없앤 B-2 스텔스 폭격기가 추락 안 하고 좌회전하는 천재 원리 ✈️ #B2스텔스 #전익기 #항공공학 #밀리터리 #비스트모드",
+                "scanned_title": "꼬리날개 아예 없앤 B-2 스텔스 폭격기가 추락 안 하고 좌회전하는 천재 원리 ✈️ #B2스텔스 #전익기 #항공공학 #밀리터...",
                 "scanned_date": "12/27"
               }
             ],
@@ -15957,11 +15957,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7722952082260593940",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "수송기 옆구리에 105mm 육군 대포를? 5톤 반동 버티고 해 뜨면 도망치는 2,200억 괴물 AC-130J 건쉽 완전 해부 ✈️ #AC130J #건쉽 #105mm곡사포 #밀리터리 #비스트모드",
+                "scanned_title": "수송기 옆구리에 105mm 육군 대포를? 5톤 반동 버티고 해 뜨면 도망치는 2,200억 괴물 AC-130J 건쉽 완전 해부...",
                 "scanned_date": "12/27"
               }
             ],
@@ -16002,11 +16002,11 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7723440365423971590",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "1시간 날면 정비만 50시간! 65억 전용 격납고에만 들어가는 B-2 스텔스 폭격기 ㄷㄷ #B2스텔스 #스텔스폭격기 #미공군 #밀리터리 #비스트모드",
+                "scanned_title": "1시간 날면 정비만 50시간! 65억 전용 격납고에만 들어가는 B-2 스텔스 폭격기 ㄷㄷ #B2스텔스 #스텔스폭격기 #미공군...",
                 "scanned_date": "12/26"
               }
             ],
@@ -16036,11 +16036,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
-                "status": "ok",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증발시키고, 조종석 유리창엔 진짜 금을 코팅해 전파를 튕겨내고, 44시간 논스톱 출격을 위해 조종석 뒤에 침대와 전자레인지, 변기까지 구겨 넣은 자기 몸무게보다 비싼 순금의 폭격기. 30년 실전 격추 기록 0대. 인류가 만들어낸 가장 완벽한 유령, B-2 스피릿 내부 완전 해부 2K 풀영상을 공개합니다.",
-                "scanned_date": "12/23"
+                "scanned_title": "[캡션 없음]",
+                "scanned_date": "12/30"
               },
               {
                 "id": "facebook",
@@ -16051,23 +16051,23 @@
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "날개 폭 52m짜리 폭격기가 적 레이더에는 유리구슬 하나로 찍힙니다. 꼬리날개를 통째로 없애고 컴퓨터 4대로 1초에 수백 번 균형을 잡고, 엔진은 S자 미로 속에 숨겨 레이더 전파를 닿기도 전에 증발시키고, 조종석 유리창엔 진짜 금을 코팅해 전파를 튕겨내고, 44시간 논스톱 출격을 위해 조종석 뒤에 침대와 전자레인지, 변기까지 구겨 넣은 자기 몸무게보다 비싼 순금의 폭격기. 30년 실전 격추 기록 0대. 인류가 만들어낸 가장 완벽한 유령, B-2 스피릿 내부 완전 해부 2K 풀영상을 공개합니다.",
-                "scanned_date": "12/23"
+                "scanned_title": "형님들, 무장·정비 패키지 포함 대당 1,000억 원대 세계 최강 공격헬기 AH-64E 아파치가, 2003년 이라크 전쟁에서 구식 AK-47 소총과 대공포 앞에서 출격 31대 중 무려 29대나 피탄",
+                "scanned_date": "12/30"
               },
               {
                 "id": "tiktok",
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
+                "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7721891906220723474",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "52m 날개가 레이더엔 유리구슬 1개? 2조 8천억짜리 B-2 스텔스 폭격기 내부 완전 해부 ✈️ #B2스텔스 #B2스피릿 #스텔스폭격기 #밀리터리 #비스트모드",
+                "scanned_title": "52m 날개가 레이더엔 유리구슬 1개? 2조 8천억짜리 B-2 스텔스 폭격기 내부 완전 해부 ✈️ #B2스텔스 #B2스피릿 ...",
                 "scanned_date": "12/23"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           }
         ],
         "scheduled_sf": [],
@@ -16078,12 +16078,12 @@
             "key": "beastmode:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1458299300700717&business_id=1212849827937718",
-            "status": "scheduled",
+            "profile_url": "https://www.instagram.com/beastmode18sk/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "산 능선 뒤로 버섯 레이더 머리만 딱 1m 내밀고, 1분 만에 적 전차 16대를 증발시키는 1,000억대 괴물 헬기. 오른쪽 눈으로 열화상을 보고 왼쪽 눈으로 밤길 지형을 읽는 '양안 분리' 조종석, 윤활유가 한 방울도 안 남아도 30분을 날아 기지로 복귀하는 드라이런 기어박스까지. 그런데 이 철벽같은 하늘의 장갑차가 2003년 이라크 밤하늘에서 구식 소총 탄막 앞에 31대 중 29대나 피탄됐던 충격 실화가 있습니다. IHAD",
-            "scanned_date": "12/29 12:13",
+            "scanned_title": "이 게시물에는 텍스트가 없습니다",
+            "scanned_date": "12/29",
             "missing_count": 1
           },
           {
@@ -16091,16 +16091,16 @@
             "key": "beastmode:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+            "profile_url": "https://www.tiktok.com/@beastmode_kr/video/7725478666657877300",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHADSS #밀리터리 #비스트모드",
+            "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHA...",
             "scanned_date": "12/31",
             "missing_count": 1
           }
         ],
-        "missing_count": 3
+        "missing_count": 2
       },
       {
         "hub_ch_id": "02_kimdaehan",
@@ -16152,39 +16152,39 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본 간사이공항은 누적 11m 넘게 가라앉아 지금도 잭으로 기둥을 받치고 있지만, 똑같은 갯벌 위에 세운 한국 인천국제공항은 20년 넘게 활주로 침하 제로를 지키고 있습니다. 수천만 개 수직배수판으로 수십 년 걸릴 지반 침하를 짓기 전에 미리 끝내버린 한국 토목 공학 3D 해부. 나머지 6가지 한국 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
-                "scanned_date": "12/31 16:00"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/31"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본 간사이공항은 누적 11m 넘게 가라앉아 지금도 잭으로 기둥을 받치고 있지만, 똑같은 갯벌 위에 세운 한국 인천국제공항은 20년 넘게 활주로 침하 제로를 지키고 있습니다. 수천만 개 수직배수판으로 수십 년 걸릴 지반 침하를 짓기 전에 미리 끝내버린 한국 토목 공학 3D 해부. 나머지 6가지 한국 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
-                "scanned_date": "12/31 16:00"
+                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7725330301618162996",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본 11m 침하 vs 한국 침하 제로··· 갯벌 위 인천공항을 살린 미친 발상 3D 해부 #건축천재김대한 #인천공항 #간사이공항 #한일대결 #3D공학",
+                "scanned_title": "일본 11m 침하 vs 한국 침하 제로··· 갯벌 위 인천공항을 살린 미친 발상 3D 해부 #건축천재김대한 #인천공항 #간사...",
                 "scanned_date": "12/31"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -16210,11 +16210,11 @@
                 "name": "인스타",
                 "launch": "meta_business",
                 "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
-                "status": "scheduled",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "전 세계 건설 강국들이 포기한 극한의 현장 7곳··· 한국 공학자들이 물리 법칙을 아군으로 끌어들이며 세계 1위로 뒤집어버린 7가지 초극한 건축 공법을 3D 단면으로 해부했습니다. 1. 인천국제공항 갯벌 PBD 압밀 2. 1915 차나칼레대교 트윈 박스 거더 3. 페트로나스 트윈타워 35일 역전 & 750톤 공중 인양 4. 유라시아 해저터널 11기압 & 면진 조인트 5. 부르즈 할리파 얼음 콘크리트 & 600m+ 압송 6. 카타르 국립박물관 항공기용 CATIA 3D BIM 7. 싱가포르 주롱 해저기지 수벽 공법 7가지 중 가장 소름 돋는 공법은 몇 번인가요?",
-                "scanned_date": "12/29 4:00"
+                "scanned_title": "[캡션 없음]",
+                "scanned_date": "12/31"
               },
               {
                 "id": "facebook",
@@ -16225,8 +16225,8 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "왼쪽 타워 1은 일본, 오른쪽 타워 2는 한국. 35일이나 늦게 출발해 모두가 일본의 승리를 점쳤던 452m 페트로나스 트윈타워 동시 시공 대결. 4일 1층 톱니바퀴 공정과 170m 상공 750톤 ",
-                "scanned_date": "1/1"
+                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
@@ -16237,11 +16237,11 @@
                 "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본보다 35일 늦게 시작해 먼저 끝낸 한국 452m 쌍둥이 빌딩··· 750톤 공중 인양 3D 해부 #건축천재김대한 #페트로나스 #삼성물산 #한일대결 #3D공학",
-                "scanned_date": "1/1"
+                "scanned_title": "일본 11m 침하 vs 한국 침하 제로··· 갯벌 위 인천공항을 살린 미친 발상 3D 해부 #건축천재김대한 #인천공항 #간사...",
+                "scanned_date": "12/31"
               }
             ],
-            "missing_count": 2
+            "missing_count": 3
           },
           {
             "yt": {
@@ -16266,39 +16266,39 @@
                 "key": "kimdaehan:instagram",
                 "name": "인스타",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+                "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "왼쪽 타워 1은 일본, 오른쪽 타워 2는 한국. 35일이나 늦게 출발해 모두가 일본의 승리를 점쳤던 452m 페트로나스 트윈타워 동시 시공 대결. 4일 1층 톱니바퀴 공정과 170m 상공 750톤 스카이브리지 32시간 정밀 인양으로 일본을 추월한 한국 삼성물산의 역전극을 3D 단면으로 해부합니다. 7대 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
-                "scanned_date": "1/1 16:00"
+                "scanned_title": "이 게시물에는 텍스트가 없습니다",
+                "scanned_date": "12/28"
               },
               {
                 "id": "facebook",
                 "key": "kimdaehan:facebook",
                 "name": "페북",
                 "launch": "meta_business",
-                "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-                "status": "scheduled",
+                "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+                "status": "missing",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "왼쪽 타워 1은 일본, 오른쪽 타워 2는 한국. 35일이나 늦게 출발해 모두가 일본의 승리를 점쳤던 452m 페트로나스 트윈타워 동시 시공 대결. 4일 1층 톱니바퀴 공정과 170m 상공 750톤 스카이브리지 32시간 정밀 인양으로 일본을 추월한 한국 삼성물산의 역전극을 3D 단면으로 해부합니다. 7대 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
-                "scanned_date": "1/1 16:00"
+                "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
+                "scanned_date": "12/26"
               },
               {
                 "id": "tiktok",
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7724013219156659462",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "지진도 없는데 새 아파트 기둥이 안에서 터진 바닷모래 콘크리트 암의 충격 공학 원리 #건축천재김대한 #바닷모래 #콘크리트암 #중국두부공정 #한국공학",
+                "scanned_title": "지진도 없는데 새 아파트 기둥이 안에서 터진 바닷모래 콘크리트 암의 충격 공학 원리 #건축천재김대한 #바닷모래 #콘크리트암 ...",
                 "scanned_date": "12/28"
               }
             ],
-            "missing_count": 0
+            "missing_count": 1
           },
           {
             "yt": {
@@ -16347,11 +16347,11 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7723031133868412212",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 #핵대피소",
+                "scanned_title": "매일 지나치던 서울 지하철 벽 뒤에 숨겨진 30톤 강철 방폭문과 50파스칼 양압 공학 #건축천재김대한 #서울지하철 #방폭문 ...",
                 "scanned_date": "12/26"
               }
             ],
@@ -16404,7 +16404,7 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7723037290351562005",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
@@ -16461,11 +16461,11 @@
                 "key": "kimdaehan:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@archgenius.kr",
+                "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7722616024012459284",
                 "status": "ok",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교 #건축천재김대한",
+                "scanned_title": "일본·중국 동시 꺾고 한국이 4년 만에 세운 3조 원 세계 1위 현수교 비밀! #차나칼레대교 #건축공학 #한국기술력 #현수교...",
                 "scanned_date": "12/24"
               }
             ],
@@ -16482,42 +16482,42 @@
             "key": "kimdaehan:instagram",
             "name": "인스타",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-            "status": "scheduled",
+            "profile_url": "https://www.instagram.com/archgenius.kr/reels/",
+            "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본 간사이공항은 누적 11m 넘게 가라앉아 지금도 잭으로 기둥을 받치고 있지만, 똑같은 갯벌 위에 세운 한국 인천국제공항은 20년 넘게 활주로 침하 제로를 지키고 있습니다. 수천만 개 수직배수판으로 수십 년 걸릴 지반 침하를 짓기 전에 미리 끝내버린 한국 토목 공학 3D 해부. 나머지 6가지 한국 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
-            "scanned_date": "12/31 16:00",
-            "missing_count": 0
+            "scanned_title": "이 게시물에는 텍스트가 없습니다",
+            "scanned_date": "12/31",
+            "missing_count": 1
           },
           {
             "id": "facebook",
             "key": "kimdaehan:facebook",
             "name": "페북",
             "launch": "meta_business",
-            "profile_url": "https://business.facebook.com/latest/reels_composer?asset_id=1383028478235894&business_id=1769174537532974",
-            "status": "scheduled",
+            "profile_url": "https://www.facebook.com/archgenius.kr/reels/",
+            "status": "missing",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본 간사이공항은 누적 11m 넘게 가라앉아 지금도 잭으로 기둥을 받치고 있지만, 똑같은 갯벌 위에 세운 한국 인천국제공항은 20년 넘게 활주로 침하 제로를 지키고 있습니다. 수천만 개 수직배수판으로 수십 년 걸릴 지반 침하를 짓기 전에 미리 끝내버린 한국 토목 공학 3D 해부. 나머지 6가지 한국 초극한 공법 풀버전은 프로필 유튜브 채널에서 확인하세요.",
-            "scanned_date": "12/31 16:00",
-            "missing_count": 1
+            "scanned_title": "외벽과 기둥 내부에서 콘크리트 대신 스티로폼이 무더기로 발견된 실제 사례. 겉면에 시멘트 미장을 덮어두면 완공 직후에는 누구도 눈치채지 못하지만, 기둥 단면의 40%가 비어 있으면 수백 톤의 수직 ",
+            "scanned_date": "12/26",
+            "missing_count": 3
           },
           {
             "id": "tiktok",
             "key": "kimdaehan:tiktok",
             "name": "틱톡",
             "launch": "tiktok",
-            "profile_url": "https://www.tiktok.com/@archgenius.kr",
+            "profile_url": "https://www.tiktok.com/@archgenius.kr/video/7725330301618162996",
             "status": "ok",
             "manual_ok": false,
             "scanned_ok": true,
-            "scanned_title": "일본 11m 침하 vs 한국 침하 제로··· 갯벌 위 인천공항을 살린 미친 발상 3D 해부 #건축천재김대한 #인천공항 #간사이공항 #한일대결 #3D공학",
+            "scanned_title": "일본 11m 침하 vs 한국 침하 제로··· 갯벌 위 인천공항을 살린 미친 발상 3D 해부 #건축천재김대한 #인천공항 #간사...",
             "scanned_date": "12/31",
             "missing_count": 1
           }
         ],
-        "missing_count": 2
+        "missing_count": 5
       }
     ]
   }
