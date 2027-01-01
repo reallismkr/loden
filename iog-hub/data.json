@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 17:41 (파타야)",
+  "updated_at": "2027-01-01 17:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9372,7 +9372,8 @@
               "directUrl": "./media/07_imsua_EP24_수아_블랙헤드코팩_96df2cd5.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2027-01-02 20:00"
         },
         {
           "episode_id": "EP17_수아_장윤정_쌩얼파우더",
@@ -14952,7 +14953,7 @@
   ],
   "ct_synced_at": "2027-01-01 19:40:04 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 17:40",
+    "updated_at": "2027-01-01 17:42",
     "scanned_at": "2027-01-01T08:05:34.000Z",
     "total_missing": 10,
     "channels": [
