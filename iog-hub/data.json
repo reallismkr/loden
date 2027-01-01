@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 19:54 (파타야)",
+  "updated_at": "2027-01-01 19:55 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9665,7 +9665,8 @@
               "sha256_8": "3dbc2c5b"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2027-01-03 11:30"
         },
         {
           "episode_id": "EP24_수아_블랙헤드코팩",
@@ -14822,7 +14823,7 @@
   ],
   "ct_synced_at": "2027-01-01 21:43:22 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 19:44",
+    "updated_at": "2027-01-01 19:55",
     "scanned_at": "2027-01-01T12:14:51.000Z",
     "total_missing": 11,
     "channels": [
