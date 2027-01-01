@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 19:43 (파타야)",
+  "updated_at": "2027-01-01 19:44 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7303,6 +7303,27 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "EP192_G_양면자석맥세이프링_270101",
+          "episode_title": "양면자석 360도 맥세이프 메탈 링",
+          "title": "양면자석 360도 맥세이프 메탈 링",
+          "product_number": "192",
+          "product_name": "양면자석 360도 맥세이프 메탈 링",
+          "dm_url": "https://tolog.kr/loden/178/",
+          "tolog_url": "https://tolog.kr/loden/178/",
+          "dm_text": "",
+          "dm_automation": {
+            "product_number": "192",
+            "product_name": "양면자석 360도 맥세이프 메탈 링",
+            "tolog_url": "https://tolog.kr/loden/178/"
+          },
+          "updated_at": "2027-01-01 21:44",
+          "publish_status": "scheduled",
+          "published_at": "2027-01-03 20:30",
+          "platforms": [],
+          "videos": [],
+          "lightweight_stub": true
+        },
         {
           "episode_id": "EP191_G_팔각메탈카키시계_270101",
           "title": "EP191 팔각 블랙메탈 카키 패브릭 시계 (177번)",
@@ -14969,7 +14990,7 @@
   ],
   "ct_synced_at": "2027-01-01 21:43:22 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 19:43",
+    "updated_at": "2027-01-01 19:44",
     "scanned_at": "2027-01-01T12:14:51.000Z",
     "total_missing": 11,
     "channels": [
