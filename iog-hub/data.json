@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 23:19 (파타야)",
+  "updated_at": "2027-01-01 23:34 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -122,7 +122,7 @@
           "yt_video_id": "NlgcexOh89c",
           "yt_reported_at": "2027-01-01 21:13",
           "published_at": "2027-01-01 21:27",
-          "yt_views": 15065
+          "yt_views": 16373
         },
         {
           "episode_id": "LF10_FA50_중국조롱_3국역관광",
@@ -199,7 +199,7 @@
           "publish_status": "published",
           "published_at": "2026-12-31 23:11",
           "yt_video_id": "jqxZg1JJAcM",
-          "yt_views": 64257,
+          "yt_views": 63665,
           "yt_title": "“F-35에도 없는게 왜 FA-50에 있습니까” 외신이 포착한 FA-50 실전 저공 기동의 '대반전'에 한국 전투기 비판하던 중국 “이럴수가” 역폭풍!"
         },
         {
@@ -327,7 +327,7 @@
           "yt_video_id": "skjkKI2uA-s",
           "yt_title": "中 “FA-50 쓰레기” 욕하다 실제 포착된 미친기동에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-30 15:18",
-          "yt_views": 27326
+          "yt_views": 27362
         },
         {
           "episode_id": "LF08_중국방공망무력화_K방공역전",
@@ -408,7 +408,7 @@
           "yt_video_id": "5PplBZlPKm8",
           "yt_title": "“중국산 방공망 믿다가 싹 다 뚫렸다”  中 HQ-9 먹통인데 韓 천궁 96% 요격    중국 전문가 현타 “비교조차 못할 지경”",
           "published_at": "2026-12-28 16:08",
-          "yt_views": 24864
+          "yt_views": 24898
         },
         {
           "episode_id": "LF_통합본_261227_K항공우주",
@@ -521,7 +521,7 @@
           "yt_video_id": "P1HD5XQYmCc",
           "yt_reported_at": "2026-12-26 10:41",
           "published_at": "2026-12-26 14:00",
-          "yt_views": 59017
+          "yt_views": 59033
         },
         {
           "episode_id": "SF21_수동형레이더기만재밍",
@@ -645,7 +645,7 @@
           "yt_video_id": "96D1FoNRnzo",
           "yt_title": "“KF-21 어떤 게 진짜야” 세계최초 재밍기술에 중국이 경악한 이유ㄷㄷ",
           "published_at": "2026-12-25 20:00",
-          "yt_views": 294416
+          "yt_views": 294450
         },
         {
           "episode_id": "SF20_컨테이너형천무",
@@ -832,7 +832,7 @@
           "yt_video_id": "xbuPNUh_IsA",
           "yt_title": "\"韓 호구잡힌 잠수함 수출\" 유럽 비아냥에 한국이 웃는 진짜 반전 이유",
           "published_at": "2026-12-23 12:00",
-          "yt_views": 20203
+          "yt_views": 20202
         },
         {
           "episode_id": "SF16_KF21_장거리미사일_터보제트팬",
@@ -914,7 +914,7 @@
           "yt_video_id": "-4DaHh68RlY",
           "yt_title": "한 발 40억 갑질하던 유럽, 한국 마하4 국산 미사일에 경악한 이유ㄷㄷ",
           "published_at": "2026-12-20 12:38",
-          "yt_views": 483776
+          "yt_views": 483790
         },
         {
           "episode_id": "SF14_LF04파생2_2분_K9중국SH15비교",
@@ -1405,7 +1405,7 @@
           "yt_video_id": "kmAHRILsrA8",
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
-          "yt_views": 26124
+          "yt_views": 26125
         }
       ],
       "ct_schedule": [
@@ -1416,7 +1416,7 @@
           "published_at": "2027-01-01 21:27",
           "is_short": true,
           "track": "shorts",
-          "views": 15065,
+          "views": 16373,
           "ep_label": "SF24",
           "draft_name": "SF24_KF21_99일8대_AESA역수출_V5"
         },
@@ -1427,7 +1427,7 @@
           "published_at": "2026-12-31 23:11",
           "is_short": false,
           "track": "longform",
-          "views": 64257,
+          "views": 63665,
           "ep_label": "LF10",
           "draft_name": "LF10_FA50_중국조롱_3국역관광"
         },
@@ -1438,7 +1438,7 @@
           "published_at": "2026-12-30 15:18",
           "is_short": true,
           "track": "shorts",
-          "views": 27326,
+          "views": 27362,
           "ep_label": "SF23",
           "draft_name": "SF23_FA50_모델하우스역관광"
         },
@@ -1449,7 +1449,7 @@
           "published_at": "2026-12-28 16:08",
           "is_short": false,
           "track": "longform",
-          "views": 24864,
+          "views": 24898,
           "ep_label": "LF08",
           "draft_name": "LF08_중국방공망무력화_K방공역전"
         },
@@ -1460,7 +1460,7 @@
           "published_at": "2026-12-26 14:00",
           "is_short": false,
           "track": "longform",
-          "views": 59017
+          "views": 59033
         },
         {
           "video_id": "96D1FoNRnzo",
@@ -1469,7 +1469,7 @@
           "published_at": "2026-12-25 20:00",
           "is_short": true,
           "track": "shorts",
-          "views": 294416
+          "views": 294450
         },
         {
           "video_id": "bWKfO-ZNIl8",
@@ -1496,7 +1496,7 @@
           "published_at": "2026-12-23 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 20203
+          "views": 20202
         },
         {
           "video_id": "GFkv1X4ht7E",
@@ -1505,7 +1505,7 @@
           "published_at": "2026-12-22 17:53",
           "is_short": true,
           "track": "shorts",
-          "views": 12249
+          "views": 12250
         },
         {
           "video_id": "kmAHRILsrA8",
@@ -1514,7 +1514,7 @@
           "published_at": "2026-12-21 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 26124
+          "views": 26125
         },
         {
           "video_id": "0HDwdnx9ipo",
@@ -1523,7 +1523,7 @@
           "published_at": "2026-12-21 12:00",
           "is_short": true,
           "track": "shorts",
-          "views": 68595
+          "views": 68592
         },
         {
           "video_id": "-4DaHh68RlY",
@@ -1532,7 +1532,7 @@
           "published_at": "2026-12-20 12:38",
           "is_short": true,
           "track": "shorts",
-          "views": 483776
+          "views": 483790
         },
         {
           "video_id": "VbrOBXeosPw",
@@ -1550,7 +1550,7 @@
           "published_at": "2026-12-18 21:30",
           "is_short": false,
           "track": "longform",
-          "views": 40122
+          "views": 40163
         },
         {
           "video_id": "xZuoISsX2NE",
@@ -1640,7 +1640,7 @@
           "published_at": "2026-12-07 15:00",
           "is_short": false,
           "track": "longform",
-          "views": 14053
+          "views": 14050
         }
       ],
       "capcut_queue": [
@@ -1783,7 +1783,7 @@
           "yt_video_id": "SfzyTHsRYzY",
           "yt_reported_at": "2026-12-30 08:05",
           "published_at": "2026-12-11 18:00",
-          "yt_views": 2818
+          "yt_views": 2824
         },
         {
           "episode_id": "SF04(L)",
@@ -1905,7 +1905,7 @@
           "yt_video_id": "7CiGe0xYUzk",
           "yt_reported_at": "2026-12-31 14:08",
           "published_at": "2026-12-31 18:00",
-          "yt_views": 2664
+          "yt_views": 2668
         },
         {
           "episode_id": "SF06(L)",
@@ -2147,7 +2147,7 @@
           "yt_video_id": "CIB68UvkzWM",
           "yt_reported_at": "2027-01-01 06:42",
           "published_at": "2027-01-01 18:00",
-          "yt_views": 1140
+          "yt_views": 1141
         },
         {
           "episode_id": "LF02",
@@ -3514,7 +3514,7 @@
           "published_at": "2027-01-01 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1140
+          "views": 1141
         },
         {
           "video_id": "wEus2NVx7-o",
@@ -3532,7 +3532,7 @@
           "published_at": "2026-12-31 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2664
+          "views": 2668
         },
         {
           "video_id": "SzJ8tVmRY_Q",
@@ -3541,7 +3541,7 @@
           "published_at": "2026-12-30 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 3771
+          "views": 3803
         },
         {
           "video_id": "DA_lec_mGsY",
@@ -3712,7 +3712,7 @@
           "published_at": "2026-12-11 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 2818
+          "views": 2824
         },
         {
           "video_id": "SVdIgLRmxJ4",
@@ -3950,7 +3950,7 @@
           "yt_video_id": "d3ov-o_mBfs",
           "yt_reported_at": "2026-12-29 14:07",
           "published_at": "2026-12-29 19:00",
-          "yt_views": 102653
+          "yt_views": 103309
         },
         {
           "episode_id": "EP14_Narita_Runway_Highway_Tunnel",
@@ -4474,7 +4474,7 @@
           "yt_title": "六本木駅はなぜ地下42.3m？上下2段に重なる驚異の立体配線",
           "yt_reported_at": "2026-12-21 13:17",
           "published_at": "2026-12-23 19:00",
-          "yt_views": 1483
+          "yt_views": 1487
         },
         {
           "episode_id": "SF01(L)_Tokyo_Subway_94cm_Underpinning",
@@ -5394,7 +5394,7 @@
           "yt_video_id": "i5lIjzJ7ngc",
           "yt_title": "海面下60mの泥の海底に、なぜ直径14mのトンネルが崩れず通っているのか",
           "published_at": "2026-12-14 19:00",
-          "yt_views": 11205
+          "yt_views": 11210
         }
       ],
       "ct_schedule": [
@@ -5414,7 +5414,7 @@
           "published_at": "2026-12-29 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 102653
+          "views": 103309
         },
         {
           "video_id": "1RIJAOSFfTw",
@@ -5459,7 +5459,7 @@
           "published_at": "2026-12-23 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 1483
+          "views": 1487
         },
         {
           "video_id": "Ai0zv-8yk68",
@@ -5531,7 +5531,7 @@
           "published_at": "2026-12-14 19:00",
           "is_short": true,
           "track": "shorts",
-          "views": 11205
+          "views": 11210
         },
         {
           "video_id": "2XuMathNBb4",
@@ -10100,7 +10100,7 @@
           "schedule_note": "[2027-01-01(금)]",
           "published_at": "2026-12-31 23:44",
           "yt_video_id": "tzFkI4YoPck",
-          "yt_views": 24398,
+          "yt_views": 24477,
           "yt_title": "왼쪽 눈과 오른쪽 눈을 아예 따로 굴려야 조종할 수 있는 1,000억 괴물 헬기의 소름 돋는 비밀"
         },
         {
@@ -10435,7 +10435,7 @@
           "yt_video_id": "KJUciMmOl7s",
           "yt_reported_at": "2026-12-27 13:30",
           "published_at": "2026-12-29 20:30",
-          "yt_views": 10007
+          "yt_views": 10253
         },
         {
           "episode_id": "SF12(L)_AC130_해뜨면도망치는이유_261226",
@@ -10758,7 +10758,7 @@
           "yt_title": "2,200억 공중 전함이 해 뜨면 1분도 못 버티고 도망치는 이유 — AC-130J 고스트라이더 내부 완전 해부",
           "yt_reported_at": "2026-12-25 04:20",
           "published_at": "2026-12-26 20:30",
-          "yt_views": 32446
+          "yt_views": 32513
         },
         {
           "episode_id": "LF03_B2_스텔스_261219",
@@ -11435,7 +11435,7 @@
           "published_at": "2026-12-31 23:44",
           "is_short": true,
           "track": "shorts",
-          "views": 24398
+          "views": 24477
         },
         {
           "video_id": "wJc1EjLdJy0",
@@ -11444,7 +11444,7 @@
           "published_at": "2026-12-30 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 4089
+          "views": 4095
         },
         {
           "video_id": "KJUciMmOl7s",
@@ -11453,7 +11453,7 @@
           "published_at": "2026-12-29 20:30",
           "is_short": true,
           "track": "shorts",
-          "views": 10007
+          "views": 10253
         },
         {
           "video_id": "V9Q8hWp64zY",
@@ -11480,7 +11480,7 @@
           "published_at": "2026-12-26 20:30",
           "is_short": false,
           "track": "longform",
-          "views": 32446
+          "views": 32513
         },
         {
           "video_id": "J2t4YBshBO0",
@@ -14507,7 +14507,7 @@
           "yt_video_id": "_a5ViwzKXLs",
           "yt_reported_at": "2027-01-01 13:39",
           "published_at": "2027-01-01 18:00",
-          "yt_views": 670
+          "yt_views": 687
         },
         {
           "episode_id": "EP01",
@@ -14690,7 +14690,7 @@
           "published_at": "2027-01-01 18:00",
           "is_short": true,
           "track": "shorts",
-          "views": 670
+          "views": 687
         },
         {
           "video_id": "kQtMUwKo1B8",
@@ -14722,9 +14722,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-02 01:19:07 KST",
+  "ct_synced_at": "2027-01-02 01:34:31 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 23:19",
+    "updated_at": "2027-01-01 23:34",
     "scanned_at": "2027-01-01T12:14:51.000Z",
     "total_missing": 11,
     "channels": [
