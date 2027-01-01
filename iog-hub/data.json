@@ -14662,8 +14662,8 @@
   "ct_synced_at": "2027-01-02 01:49:55 KST",
   "platform_missing": {
     "updated_at": "2027-01-01 23:56",
-    "scanned_at": "2027-01-01T16:56:15.000Z",
-    "total_missing": 11,
+    "scanned_at": "2027-01-01T16:56:44.000Z",
+    "total_missing": 10,
     "channels": [
       {
         "hub_ch_id": "01_realism",
@@ -15364,15 +15364,15 @@
                 "key": "beastmode:tiktok",
                 "name": "틱톡",
                 "launch": "tiktok",
-                "profile_url": "https://www.tiktok.com/@beastmode_kr",
-                "status": "missing",
+                "profile_url": "https://www.tiktok.com/tiktokstudio/upload",
+                "status": "scheduled",
                 "manual_ok": false,
                 "scanned_ok": true,
-                "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHA...",
-                "scanned_date": "12/31"
+                "scanned_title": "1,000억 무적 아파치 31대가 가로등 2번 깜빡임에 29대나 털린 2003년 충격 실화 ㄷㄷ #아파치 #AH64E #카르발라 #밀리터리 #비스트모드",
+                "scanned_date": "1/2 18:00"
               }
             ],
-            "missing_count": 1
+            "missing_count": 0
           },
           {
             "yt": {
@@ -15741,10 +15741,10 @@
             "scanned_ok": true,
             "scanned_title": "왼쪽 눈 오른쪽 눈 따로 굴려야 조종 가능한 1,000억 헬기 아파치의 뇌 찢어지는 비밀 ㄷㄷ #아파치 #AH64E #IHA...",
             "scanned_date": "12/31",
-            "missing_count": 1
+            "missing_count": 0
           }
         ],
-        "missing_count": 2
+        "missing_count": 1
       },
       {
         "hub_ch_id": "02_kimdaehan",
