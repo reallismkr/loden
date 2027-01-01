@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 14:38 (파타야)",
+  "updated_at": "2027-01-01 14:39 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9506,7 +9506,8 @@
               "directUrl": "./media/07_imsua_EP23_수아_자석캣아이네일_7cacda79.mp4"
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "published_at": "2027-01-01 20:00"
         },
         {
           "episode_id": "EP15_수아_원목슬라이딩소파베드",
@@ -14992,7 +14993,7 @@
   ],
   "ct_synced_at": "2027-01-01 16:35:05 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 14:35",
+    "updated_at": "2027-01-01 14:39",
     "scanned_at": "2027-01-01T04:33:11.002Z",
     "total_missing": 10,
     "channels": [
