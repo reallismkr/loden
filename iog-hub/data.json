@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 15:06 (파타야)",
+  "updated_at": "2027-01-01 15:09 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1441,14 +1441,12 @@
         },
         {
           "video_id": "bWKfO-ZNIl8",
-          "title": "[SF20] “한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
+          "title": "“한국 대체 뭘 만든 거냐” 미 앞바다에서 쏜 ‘천무’에 경악한 이유ㄷㄷ",
           "status": "published",
           "published_at": "2026-12-25 00:14",
           "is_short": true,
           "track": "shorts",
-          "views": 141635,
-          "ep_label": "SF20",
-          "draft_name": "SF20_컨테이너형천무"
+          "views": 141635
         },
         {
           "video_id": "V94wswYf0JE",
@@ -3820,20 +3818,12 @@
           "updated_at": "2027-01-01",
           "pinned_date": "2027-01-01",
           "pinned_time_pattaya": "17:00",
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-01",
-            "date_label": "2027-01-01(금)",
-            "time_pattaya": "17:00",
-            "rank": 1,
-            "emoji": "🔥",
-            "signal": "GO",
-            "headline": "1일 1쇼츠 오늘 빈칸 채우기",
-            "recommended_at": "17:00",
-            "reason": "오늘 예약·발행 영상 없음 — 바로 정시 업로드 OK (1일 1쇼츠)"
-          },
-          "schedule_note": "[2027-01-01(금)]"
+          "publish_status": "scheduled",
+          "schedule_note": "[2027-01-01(금)]",
+          "yt_title": "ポンプなしで43km水を運んだ？江戸の驚異の傾斜設計｜玉川上水",
+          "yt_video_id": "cphz-OYgAg8",
+          "yt_reported_at": "2027-01-01 17:09",
+          "published_at": "2027-01-01 19:00"
         },
         {
           "episode_id": "EP16_Kiyomizu_Stage_Drainage",
@@ -14982,9 +14972,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-01 17:06:53 KST",
+  "ct_synced_at": "2027-01-01 17:09:55 KST",
   "platform_missing": {
-    "updated_at": "2027-01-01 15:06",
+    "updated_at": "2027-01-01 15:09",
     "scanned_at": "2027-01-01T08:05:34.000Z",
     "total_missing": 8,
     "channels": [
