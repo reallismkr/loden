@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 19:51 (파타야)",
+  "updated_at": "2027-01-01 19:52 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9240,6 +9240,51 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
         {
+          "episode_id": "EP26_수아_무선미니빗고데기",
+          "title": "(수아15번) 파우치에 쏙 무선 미니 앞머리 빗고데기",
+          "product_name": "파우치에 쏙 무선 미니 앞머리 빗고데기",
+          "product_url": "https://tolog.kr/loden/i15/",
+          "tolog_url": "https://tolog.kr/loden/i15/",
+          "code_badge": "수아15",
+          "instagram": {
+            "caption": "오후만 되면 앞머리 갈라지고\n뿌리 볼륨 다 죽어서 신경 쓰이셨죠 🎀\n\n가방에 쏙 들어가는 무선 미니 사이즈라\n밖에서도 15초만 예열해서\n빗질하듯 쓱 빗어주면 바로 살아나요\n\n화상 방지 빗살 구조라 똥손도\n이마 델 걱정 없이 편하게 쓸 수 있어요\n\n이 빗고데기 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "caption": "오후만 되면 앞머리 갈라지고\n뿌리 볼륨 다 죽어서 신경 쓰이셨죠 🎀\n\n가방에 쏙 들어가는 무선 미니 사이즈라\n밖에서도 15초만 예열해서\n빗질하듯 쓱 빗어주면 바로 살아나요\n\n화상 방지 빗살 구조라 똥손도\n이마 델 걱정 없이 편하게 쓸 수 있어요\n\n이 빗고데기 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+          "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)",
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 파우치에 쏙 무선 미니 앞머리 빗고데기\n🔗 https://tolog.kr/loden/i15/",
+          "episode_title": "(수아15번) 파우치에 쏙 무선 미니 앞머리 빗고데기",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개)",
+                  "text": "오후만 되면 앞머리 갈라지고\n뿌리 볼륨 다 죽어서 신경 쓰이셨죠 🎀\n\n가방에 쏙 들어가는 무선 미니 사이즈라\n밖에서도 15초만 예열해서\n빗질하듯 쓱 빗어주면 바로 살아나요\n\n화상 방지 빗살 구조라 똥손도\n이마 델 걱정 없이 편하게 쓸 수 있어요\n\n이 빗고데기 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-04",
+          "pinned_time_pattaya": "20:00",
+          "videos": [
+            {
+              "name": "EP26_수아_무선빗고데기_270101.mp4",
+              "filename": "EP26_수아_무선빗고데기_270101.mp4",
+              "sizeMB": 20.64,
+              "sha256_8": "0712e6aa",
+              "directUrl": "./media/07_imsua_EP26_수아_무선미니빗고데기_0712e6aa.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP19_수아_유리알립글로스",
           "title": "(수아8번) 유리알 탕후루 광택 립글로스",
           "product_name": "유리알 탕후루 광택 립글로스",
@@ -9688,8 +9733,7 @@
               "name": "EP16_수아_이혜영_미국바디워시_16대9.mp4",
               "filename": "EP16_수아_이혜영_미국바디워시_16대9.mp4",
               "sizeMB": 21.63,
-              "sha256_8": "8c097a04",
-              "directUrl": "./media/07_imsua_EP16_수아_이혜영_미국바디워시_8c097a04.mp4"
+              "sha256_8": "8c097a04"
             },
             {
               "name": "EP16_수아_이혜영_미국바디워시_16대9(1).png",
