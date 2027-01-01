@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 19:53 (파타야)",
+  "updated_at": "2027-01-01 19:54 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -9240,6 +9240,51 @@
       "drive_folder_url": "https://drive.google.com/drive/folders/1J7NLGUlD8K7g_f-F-27BubFEsQRHVuNp",
       "episodes": [
         {
+          "episode_id": "EP29_수아_샤넬멜팅립스틱",
+          "title": "(수아18번) 입술 녹듯 발리는 명품 유리알 립스틱",
+          "product_name": "입술 녹듯 발리는 명품 유리알 립스틱",
+          "product_url": "https://tolog.kr/loden/i18/",
+          "tolog_url": "https://tolog.kr/loden/i18/",
+          "code_badge": "수아18",
+          "instagram": {
+            "caption": "매트 립은 각질 다 올라오고\n글로스는 끈적여서 손이 안 가셨죠 💄\n\n입술에 닿는 순간 사르르 녹으면서\n맑고 투명한 유리알 광택이 올라오는\n인생 데일리 명품 립스틱이에요\n\n쌩얼에 쓱 한 번만 발라도\n얼굴 톤이 확 화사해 보여요\n\n이 립스틱 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+            "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+          },
+          "caption": "매트 립은 각질 다 올라오고\n글로스는 끈적여서 손이 안 가셨죠 💄\n\n입술에 닿는 순간 사르르 녹으면서\n맑고 투명한 유리알 광택이 올라오는\n인생 데일리 명품 립스틱이에요\n\n쌩얼에 쓱 한 번만 발라도\n얼굴 톤이 확 화사해 보여요\n\n이 립스틱 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇",
+          "pinned_comment": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)",
+          "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 입술 녹듯 발리는 명품 유리알 립스틱\n🔗 https://tolog.kr/loden/i18/",
+          "episode_title": "(수아18번) 입술 녹듯 발리는 명품 유리알 립스틱",
+          "updated_at": "2027-01-01",
+          "platforms": [
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 본문 (해시태그 0개)",
+                  "text": "매트 립은 각질 다 올라오고\n글로스는 끈적여서 손이 안 가셨죠 💄\n\n입술에 닿는 순간 사르르 녹으면서\n맑고 투명한 유리알 광택이 올라오는\n인생 데일리 명품 립스틱이에요\n\n쌩얼에 쓱 한 번만 발라도\n얼굴 톤이 확 화사해 보여요\n\n이 립스틱 궁금하신 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
+                },
+                {
+                  "label": "인스타그램 고정 댓글",
+                  "text": "댓글에 \"나도\" 남겨주시면 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
+                }
+              ]
+            }
+          ],
+          "pinned_date": "2027-01-07",
+          "pinned_time_pattaya": "11:30",
+          "videos": [
+            {
+              "name": "EP29_수아_샤넬립스틱_270101.mp4",
+              "filename": "EP29_수아_샤넬립스틱_270101.mp4",
+              "sizeMB": 13.57,
+              "sha256_8": "7e45d4a4",
+              "directUrl": "./media/07_imsua_EP29_수아_샤넬멜팅립스틱_7e45d4a4.mp4"
+            }
+          ],
+          "publish_status": "ready"
+        },
+        {
           "episode_id": "EP21_수아_침대노트북쿠션",
           "title": "(수아10번) 침대 위 팔걸이 노트북 쿠션",
           "product_name": "침대 위 팔걸이 노트북 쿠션",
@@ -9577,8 +9622,7 @@
               "name": "EP25_수아_껍질수납필러_270101.mp4",
               "filename": "EP25_수아_껍질수납필러_270101.mp4",
               "sizeMB": 26.25,
-              "sha256_8": "3dbc2c5b",
-              "directUrl": "./media/07_imsua_EP25_수아_껍질수납필러_3dbc2c5b.mp4"
+              "sha256_8": "3dbc2c5b"
             }
           ],
           "publish_status": "ready"
@@ -10061,157 +10105,6 @@
             }
           ],
           "pinned_date": "2026-12-30",
-          "pinned_time_pattaya": "17:30",
-          "publish_status": "ready"
-        },
-        {
-          "episode_id": "EP13_수아_원핸드병뚜껑오프너",
-          "title": "EP13 잼 뚜껑 안 열려 고생할 때 한 손으로 1초 만에 따는 법 (수아2번)",
-          "episode_title": "EP13 상부장 밑 숨김 원핸드 병뚜껑 오프너 (수아2번)",
-          "product_number": "수아2",
-          "product_name": "상부장 밑 숨김 원핸드 병뚜껑 오프너",
-          "product_alias": "상부장 밑 숨김 원핸드 병뚜껑 오프너",
-          "dm_url": "https://tolog.kr/loden/i2/",
-          "tolog_url": "https://tolog.kr/loden/i2/",
-          "driveFileId": "1fqhocVGfy_cSN0qmy30v0nBLfguiUh0L",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1fqhocVGfy_cSN0qmy30v0nBLfguiUh0L&export=download&confirm=t",
-          "videoFilename": "EP13_수아_원핸드병뚜껑오프너.mp4",
-          "videos": [
-            {
-              "name": "EP13_수아_원핸드병뚜껑오프너.mp4",
-              "filename": "EP13_수아_원핸드병뚜껑오프너.mp4",
-              "sizeMB": 14.22,
-              "viewUrl": "https://drive.google.com/file/d/1fqhocVGfy_cSN0qmy30v0nBLfguiUh0L/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1fqhocVGfy_cSN0qmy30v0nBLfguiUh0L&export=download&confirm=t",
-              "sha256_8": "839c5831"
-            }
-          ],
-          "coupang_highlight_url": "https://influencers.coupang.com/s/Loden_studio?track=-EDtAaA5W9o75bUE-BQrCymwukbA1oEtMUflHLrlD6XTB0ft_9hsvh8giKRHR9iy0eOSjCjvPEtZUtnPnnJJU717VgREaHhZp4rOoo01BROojzcHcK4VtVg5go2FNH1exG-xkqhfDJx5ZSMThpScfMkjEuB6W4Osjj82BPDVBxPc1J3KPXCFxqeLB1M=",
-          "thumbnail_guide": "0프레임 핑크 배지 썸네일 ('주방에 몰래 붙였더니 ✨' / '이제 남편한테 부탁 안 해요')",
-          "instagram": {
-            "caption": "잼 뚜껑 오래 두면 굳어서\n고무장갑 끼고 끙끙대신 적 있죠 🫙\n\n싱크대 상부장 밑에\n티 안 나게 몰래 붙여두고\n한 손으로 쓱 돌리면 1초 만에 끝나요\n\n손목 약하거나 혼자 살 때\n진짜 효자템이라 주방 필수예요\n\n같이 쓰실 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-            "pinned_comment": "댓글에 \"나도\" 남겨주시면 상부장 밑 숨김 원핸드 병뚜껑 오프너 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
-          },
-          "tiktok": {
-            "caption": "잼 뚜껑 안 열려 고생할 때 한 손으로 1초 만에 따는 법 🫙 싱크대 상부장 밑에 몰래 붙여두면 끝! 프로필 링크에서 '수아2번' 검색 #주방꿀템 #살림꿀팁 #병뚜껑오프너 #자취필수템 #주방정리"
-          },
-          "facebook": {
-            "caption": "잼 뚜껑 오래 두면 굳어서 열기 진짜 힘드시죠 🫙\n싱크대 상부장 밑에 티 안 나게 붙여두고 한 손으로 쓱 돌리면 바로 열리는 주방 숨김템이에요.\n\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
-          },
-          "naver_clip": {
-            "title": "잼 뚜껑 안 열려 고생할 때 한 손으로 1초 만에 따는 법",
-            "caption": "싱크대 상부장 밑에 몰래 붙여두고 한 손으로 쓱 돌리면 끝나는 원핸드 병뚜껑 오프너 🫙"
-          },
-          "youtube": {
-            "title": "잼 뚜껑 안 열려 고생할 때 한 손으로 1초 만에 따는 법 🫙 #shorts",
-            "description": "싱크대 상부장 밑에 티 안 나게 붙여두고 한 손으로 쓱 돌리면 1초 만에 열리는 원핸드 병뚜껑 오프너 🫙\n\n👉 제품 보기: https://tolog.kr/loden/i2/\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-            "tags": [
-              "주방꿀템",
-              "살림꿀팁",
-              "병뚜껑오프너",
-              "자취필수템",
-              "주방용품추천"
-            ]
-          },
-          "dm_message": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 상부장 밑 숨김 원핸드 병뚜껑 오프너\n🔗 https://tolog.kr/loden/i2/",
-          "zorcha_card_path": "D:\\임수아\\EP13_수아_원핸드병뚜껑오프너\\zorcha_card_sua2_800x800.jpg",
-          "music_picks": [
-            {
-              "title": "Cozy Morning Kitchen Acoustic",
-              "artist": "Instagram Trending Audio (↗)",
-              "note": "인스타 릴스 앱에서 상승 화살표(↗) 경쾌한 살림/주방 브이로그 음원 선택 권장"
-            },
-            {
-              "title": "Light Plucky Marimba Life Hack",
-              "artist": "Trending Reels Audio",
-              "note": "1초 만에 뚜껑 따는 쾌감 리듬 강조"
-            },
-            {
-              "title": "Warm Cafe Jazz Instrumental",
-              "artist": "Aesthetic Home BGM",
-              "note": "화이트 주방·팬트리 감성과 자연스럽게 조화"
-            },
-            {
-              "title": "Upbeat Minimal Pop Loop",
-              "artist": "Viral Short-form Audio",
-              "note": "11.8초 초단기 루프 리워치 극대화"
-            },
-            {
-              "title": "Cheerful Daily Routine Beat",
-              "artist": "Lifestyle Trending Audio",
-              "note": "30~40대 여성 살림·주방 릴스 체류시간 최적화"
-            }
-          ],
-          "updated_at": "2026-12-29",
-          "platforms": [
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 본문 (해시태그 0개)",
-                  "text": "잼 뚜껑 오래 두면 굳어서\n고무장갑 끼고 끙끙대신 적 있죠 🫙\n\n싱크대 상부장 밑에\n티 안 나게 몰래 붙여두고\n한 손으로 쓱 돌리면 1초 만에 끝나요\n\n손목 약하거나 혼자 살 때\n진짜 효자템이라 주방 필수예요\n\n같이 쓰실 분들은\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "인스타그램 고정 댓글",
-                  "text": "댓글에 \"나도\" 남겨주시면 상부장 밑 숨김 원핸드 병뚜껑 오프너 링크 바로 DM 보내드려요!\n(※ DM이 안 오면 팔로우 후 댓글 한 번 더 남겨주세요!)"
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok",
-              "items": [
-                {
-                  "label": "틱톡 본문 (해시태그 5개)",
-                  "text": "잼 뚜껑 안 열려 고생할 때 한 손으로 1초 만에 따는 법 🫙 싱크대 상부장 밑에 몰래 붙여두면 끝! 프로필 링크에서 '수아2번' 검색 #주방꿀템 #살림꿀팁 #병뚜껑오프너 #자취필수템 #주방정리"
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문",
-                  "text": "잼 뚜껑 오래 두면 굳어서 열기 진짜 힘드시죠 🫙\n싱크대 상부장 밑에 티 안 나게 붙여두고 한 손으로 쓱 돌리면 바로 열리는 주방 숨김템이에요.\n\n댓글에 \"나도\" 남겨주시면 바로 링크 보내드려요 👇"
-                }
-              ]
-            },
-            {
-              "id": "naver_clip",
-              "name": "네이버 클립",
-              "items": [
-                {
-                  "label": "네이버 클립 제목",
-                  "text": "잼 뚜껑 안 열려 고생할 때 한 손으로 1초 만에 따는 법"
-                },
-                {
-                  "label": "네이버 클립 본문",
-                  "text": "싱크대 상부장 밑에 몰래 붙여두고 한 손으로 쓱 돌리면 끝나는 원핸드 병뚜껑 오프너 🫙"
-                }
-              ]
-            },
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "제목 1안 (추천)",
-                  "text": "잼 뚜껑 안 열려 고생할 때 한 손으로 1초 만에 따는 법 🫙 #shorts"
-                },
-                {
-                  "label": "유튜브 본문 (설명란)",
-                  "text": "싱크대 상부장 밑에 티 안 나게 붙여두고 한 손으로 쓱 돌리면 1초 만에 열리는 원핸드 병뚜껑 오프너 🫙\n\n👉 제품 보기: https://tolog.kr/loden/i2/\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-                },
-                {
-                  "label": "유튜브 태그",
-                  "text": "주방꿀템, 살림꿀팁, 병뚜껑오프너, 자취필수템, 주방용품추천"
-                }
-              ]
-            }
-          ],
-          "pinned_date": "2026-12-29",
           "pinned_time_pattaya": "17:30",
           "publish_status": "ready"
         }
