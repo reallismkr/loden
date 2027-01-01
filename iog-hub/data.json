@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-01 18:57 (파타야)",
+  "updated_at": "2027-01-01 19:03 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -18,6 +18,107 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1eMLOGUwMSIUH0MTAZc6LZUeLm3AY5ewk",
       "episodes": [
+        {
+          "episode_id": "SF24_KF21_99일8대_AESA역수출",
+          "episode_title": "SF24 (2M · 리얼22) — 中 “KF-21 속도 미쳤나” 99일 만에 8대 실화에 경악한 이유ㄷㄷ",
+          "updated_at": "2027-01-01",
+          "pinned_date": "2027-01-01",
+          "pinned_time_pattaya": "19:40",
+          "is_short": true,
+          "track": "shorts_2m",
+          "thumbnail_guide": "SF24_KF21_99일8대_AESA역수출_V5-Cover.jpg (0초 ROKAF 008 양산 8호기 실물 · 최종 배너: 中 “KF21 속도 미쳤나” / 99일만에 8대… ‘광기’)",
+          "schedule_note": "[2027-01-01(금) 21:40 KST (파타야 19:40)] 트랙 C 2분 다큐+커머스 (97.76초 · 리얼22 tolog.kr/realism/22 · 초소형 미니 택티컬 라이트) · ⚠️ [구독자 피드 게시 및 구독자 알림 전송] 체크 해제(OFF) 필수 · 직전 롱폼(12/31 23:11 KST)과 22h+ 이격 · YT쇼핑 제품 태그 필수(8966567684)",
+          "dm_automation": {
+            "platform": "zorcha",
+            "product_number": 22,
+            "product_name": "손바닥 크기 초강력 미니 택티컬 라이트",
+            "tolog_url": "https://tolog.kr/realism/22",
+            "trigger_keyword": "나도",
+            "dm_text": "요청하신 제품 정보 보내드려요!\n혹시 팔로우 부탁드려도 될까요?🥹\n\n✨ 손바닥 크기 초강력 미니 택티컬 라이트\n🔗 https://tolog.kr/realism/22"
+          },
+          "platforms": [
+            {
+              "id": "youtube",
+              "name": "YouTube Shorts",
+              "items": [
+                {
+                  "label": "제목 1안 (확정 · 39자 모바일 무잘림)",
+                  "note": "최종 0초 배너(中 “KF21 속도 미쳤나” / 99일만에 8대… ‘광기’) 100% 싱크",
+                  "text": "中 “KF-21 속도 미쳤나” 99일 만에 8대 실화에 경악한 이유ㄷㄷ"
+                },
+                {
+                  "label": "유튜브 본문 (설명란 · 2026-12-11 역주행 완전 공백 규칙)",
+                  "text": ""
+                },
+                {
+                  "label": "유튜브 고정 댓글 (외부 URL 절대 금지)",
+                  "text": "어두운 시골길 아버지 낙상사고 걱정돼 사드렸는데 밤길도 대낮처럼 환하다며 너무 좋아하시네요🔦\n아래 제품 태그에서 바로 확인해 보세요👀"
+                },
+                {
+                  "label": "유튜브 태그 (2026-12-11 역주행 완전 공백 규칙)",
+                  "text": ""
+                },
+                {
+                  "label": "유튜브 쇼핑 쿠팡 상품 검색 키워드 / 상품 ID (리얼22 · 로켓배송)",
+                  "text": "8966567684 (손바닥 크기 초강력 미니 택티컬 라이트 · 쿠팡 로켓배송)"
+                }
+              ]
+            },
+            {
+              "id": "facebook",
+              "name": "Facebook Reels",
+              "items": [
+                {
+                  "label": "페이스북 릴스 본문 (제목 포함 · 45~65세 팩트 요약 · 본문 CTA 0%)",
+                  "text": "中 “KF-21 속도 미쳤나” 99일 만에 8대 실화에 경악한 이유ㄷㄷ\n\n✔️ 미국 F-35는 납기 지연, 유럽 전투기는 예산이 2배 넘게 폭증하는 사이 한국 KF-21은 첫 인도 이후 딱 99일 만에 양산 8호기까지 공군 인도 완료\n✔️ 1~6호기 훈련용 2인승 복좌기를 넘어, 7·8호기는 드디어 조종사 1인이 탑승하는 진짜 실전용 단좌 전투기\n✔️ 당초 7조 9천억 원이던 체계개발비를 1조 2천억 원 넘게 절감해 6조 6천억 원대로 마감\n✔️ 과거 미국이 기술이전을 거절했던 국산 AESA 레이더까지 독자 개발 성공, 최근 한화시스템 초소형 AESA 레이더의 미국 본토 핵심시설 역수출까지 달성"
+                },
+                {
+                  "label": "페이스북 고정 댓글 (18자 대구 1줄 + tolog 직행 링크)",
+                  "text": "하늘은 KF21이, 밤길은 얘가👇\nhttps://tolog.kr/realism/22"
+                }
+              ]
+            },
+            {
+              "id": "instagram",
+              "name": "Instagram Reels",
+              "items": [
+                {
+                  "label": "인스타그램 릴스 본문 (제목 포함 · 본문 CTA 0% · 해시태그 0개)",
+                  "text": "中 “KF-21 속도 미쳤나” 99일 만에 8대 실화에 경악한 이유ㄷㄷ\n\n12일마다 초음속 전투기 1대씩 찍어낸 한국 공장의 광기. 심지어 개발비 1조 2천억 원을 오히려 절감하고, 미국이 기술이전을 거절했던 AESA 레이더는 이제 미국 본토에 역수출까지 해버렸습니다."
+                },
+                {
+                  "label": "인스타그램 고정 댓글 (Zorcha '나도' 3초 자동 DM)",
+                  "text": "어두운 시골길 아버지 낙상사고 걱정돼 사드렸더니 밤길도 대낮처럼 뚫어준다는 그 미니 라이트🔦\n\"나도\" 남겨주시면 3초내 DM발송!"
+                }
+              ]
+            },
+            {
+              "id": "tiktok_clip",
+              "name": "TikTok / 네이버 클립",
+              "items": [
+                {
+                  "label": "틱톡 / 네이버 클립 본문 (초단문 도파민 + 해시태그 5개)",
+                  "text": "中 “KF-21 속도 미쳤나” 99일 만에 8대 칼인도 + 1.2조 절감 + AESA 미국 역수출 실화ㄷㄷ\n\n#KF21 #K방산 #AESA레이더 #밀리터리 #리얼리즘"
+                },
+                {
+                  "label": "틱톡 고정 댓글 (외부 URL 절대 금지)",
+                  "text": "어두운 시골길 아버지 낙상사고 걱정돼 사드렸더니 밤길도 대낮처럼 환하다며 너무 좋아하시네요🔦\n프로필 링크(22번)에서 바로 확인해 보세요👀"
+                }
+              ]
+            }
+          ],
+          "videos": [
+            {
+              "name": "SF24_KF21_99일8대_AESA역수출_V5.mp4",
+              "filename": "SF24_KF21_99일8대_AESA역수출_V5.mp4",
+              "sizeMB": 29.47,
+              "sha256_8": "4623e325",
+              "directUrl": "./media/01_realism_SF24_KF21_99일8대_AESA역수출_4623e325.mp4",
+              "origSizeMB": 118.61
+            }
+          ],
+          "publish_status": "ready"
+        },
         {
           "episode_id": "LF10_FA50_중국조롱_3국역관광",
           "episode_title": "LF10 (롱폼) — “F-35도 못 다는 걸 달았다” 폴란드 FA-50 가동률 87% 대반전, 2만 달러 로켓에 유럽 최전선 발칵 뒤집힌 이유",
@@ -557,7 +658,6 @@
               "sizeMB": 30.81,
               "viewUrl": "https://drive.google.com/file/d/14aPiqzMq7QiKJTQL_2qZYsnTNlkC80W4/view",
               "downloadUrl": "https://drive.usercontent.google.com/download?id=14aPiqzMq7QiKJTQL_2qZYsnTNlkC80W4&export=download&confirm=t",
-              "directUrl": "./media/01_realism_SF20_컨테이너형천무_7d02a2d9.mp4",
               "origSizeMB": 143.7,
               "sha256_8": "7d02a2d9"
             }
@@ -1301,90 +1401,6 @@
           "yt_reported_at": "2026-12-21 13:05",
           "published_at": "2026-12-21 21:30",
           "yt_views": 26104
-        },
-        {
-          "episode_id": "SF17_1600도_전투기엔진",
-          "episode_title": "SF17 (1M · 역주행 연금) — 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ",
-          "updated_at": "2026-12-19",
-          "folder_url": "https://drive.google.com/drive/folders/1gZ7NCDFL_dTWC0WGab_mH9T9_oPSTIt6",
-          "schedule_note": "[2027-01-05(화)] [2026-12-20(일) 20:00 KST (파타야 18:00)] 이후 또는 정규 [2026-12-22(화) 09:00 KST (파타야 07:00)] 트랙 A 1분 역주행 연금 (58.70초 · 광고 0초 · 아웃트로 0초 · 유튜브 [관련 동영상] LF05 본편 연결 권장)",
-          "videos": [
-            {
-              "name": "SF17_1600도_전투기엔진.mp4",
-              "filename": "SF17_1600도_전투기엔진.mp4",
-              "sizeMB": 67.73,
-              "viewUrl": "https://drive.google.com/file/d/1j9EuIMyYmayyAvmcioZoILx4yaf_HI83/view",
-              "downloadUrl": "https://drive.usercontent.google.com/download?id=1j9EuIMyYmayyAvmcioZoILx4yaf_HI83&export=download&confirm=t"
-            }
-          ],
-          "platforms": [
-            {
-              "id": "youtube",
-              "name": "YouTube Shorts",
-              "items": [
-                {
-                  "label": "실제 유튜브 등록 제목",
-                  "text": "SF17 (1M · 역주행 연금) — 한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ"
-                },
-                {
-                  "label": "제목 1안 (확정 · 35자 모바일 무잘림)",
-                  "note": "최종 0초 배너(🇨🇳 30년 걸릴텐데? / 🇰🇷 개발함..더 좋게ㅋ) 100% 싱크",
-                  "text": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유ㄷㄷ"
-                },
-                {
-                  "label": "유튜브 본문 (설명란 · 2026-12-11 역주행 완전 공백 규칙)",
-                  "text": ""
-                },
-                {
-                  "label": "유튜브 고정 댓글 (외부 URL 절대 금지 · 토론 유도)",
-                  "text": "전 세계 5개국만 쥔 1,600도 단결정 터빈 블레이드까지 국내 독자 개발로 뚫어낸 한국 기술진… 심장까지 완전히 국산화되는 날, KF-21이 세계 하늘을 어디까지 뒤집어 놓을지 여러분 생각은 어떠신가요?"
-                },
-                {
-                  "label": "유튜브 태그 (2026-12-11 역주행 완전 공백 규칙)",
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "id": "facebook",
-              "name": "Facebook Reels",
-              "items": [
-                {
-                  "label": "페이스북 릴스 본문 (45~65세 팩트 요약 · 토론 유도형)",
-                  "text": "한국이 '24,000파운드' 차세대 전투기 엔진 독자 개발 계획을 발표하자 중국이 발칵 뒤집혔습니다.\n\n✔️ 미국 F414와 크기는 똑같은데 최대 출력 24,000파운드, 기본 추력 15% 이상 상향 목표\n✔️ 쇳물도 녹는 1,600도 단결정 날개 — 이미 세계 5번째 대형 가스터빈 독자 개발 완료\n✔️ 45년간 항공엔진 1만 대 생산 + 미국 핵심 부품 납품하던 실전 공장 인프라 완비\n✔️ 심장까지 국산화되면 미국 수출 승인 족쇄 해제 → KF-21 글로벌 직수출 폭발\n\n이제는 진짜 만들 것 같아서 무섭기까지 하다는 평가, 여러분 생각은 어떠신가요?"
-                }
-              ]
-            },
-            {
-              "id": "instagram",
-              "name": "Instagram Reels",
-              "items": [
-                {
-                  "label": "인스타그램 릴스 본문 (노광고 역주행 · 해시태그 0개 엄수)",
-                  "text": "한국이 '24,000파운드' 차세대 전투기 엔진 계획을 발표하자 중국이 발칵 뒤집힌 진짜 이유.\n\n기존 미국 F414와 크기는 같은데 초고온 소재와 연소 효율을 극한으로 끌어올려 최대 24,000파운드, 기본 추력 15% 이상 상향.\n게다가 이미 세계 5번째로 1,600도 대형 가스터빈을 독자 개발한 기술력에 45년 1만 대 생산 공장까지 깔려 있습니다.\n\n이제는 진짜 만들 것 같아서 무섭기까지 하네요."
-                }
-              ]
-            },
-            {
-              "id": "tiktok",
-              "name": "TikTok / 네이버 클립",
-              "items": [
-                {
-                  "label": "틱톡 본문 (초단문 + 해시태그 딱 5개)",
-                  "text": "한국이 '24,000파운드' 엔진 발표하자 중국이 경악한 진짜 이유ㄷㄷ #KF21 #전투기엔진 #K방산 #국산화 #밀리터리"
-                },
-                {
-                  "label": "틱톡 · 네이버 클립 고정 댓글 (외부 URL 금지)",
-                  "text": "1,600도 단결정 날개까지 뚫어낸 한국 기술진… 심장까지 국산화되면 KF-21이 어디까지 갈까요?"
-                }
-              ]
-            }
-          ],
-          "publish_status": "published",
-          "yt_title": "한국이 '24,000파운드' 엔진 발표하자, 중국이 경악한 진짜 이유",
-          "yt_video_id": "0HDwdnx9ipo",
-          "published_at": "2026-12-21 12:00",
-          "yt_views": 68561
         }
       ],
       "ct_schedule": [
@@ -1625,13 +1641,6 @@
           "draft_name": "LF09_천무_유럽330문_발트해실사격",
           "ep_num": 9,
           "track": "longform",
-          "exported": false,
-          "exported_file": ""
-        },
-        {
-          "draft_name": "SF24_KF21_99일8대_AESA역수출_V5",
-          "ep_num": 24,
-          "track": "shorts",
           "exported": false,
           "exported_file": ""
         }
