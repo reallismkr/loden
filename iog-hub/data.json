@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-02 16:34 (파타야)",
+  "updated_at": "2027-01-02 16:42 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -3839,7 +3839,11 @@
               "origSizeMB": 117.92
             }
           ],
-          "publish_status": "ready"
+          "publish_status": "scheduled",
+          "yt_title": "5700トンの木造城が400年倒れない？｜姫路城の2本の大柱",
+          "yt_video_id": "SrPa8XLkdeY",
+          "yt_reported_at": "2027-01-02 18:42",
+          "published_at": "2027-01-02 19:15"
         },
         {
           "episode_id": "EP17_Tamagawa_Josui_43km",
@@ -14411,9 +14415,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-02 18:30:32 KST",
+  "ct_synced_at": "2027-01-02 18:42:17 KST",
   "platform_missing": {
-    "updated_at": "2027-01-02 16:30",
+    "updated_at": "2027-01-02 16:42",
     "scanned_at": "2027-01-01T16:56:49.000Z",
     "total_missing": 14,
     "channels": [
