@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-02 19:03 (파타야)",
+  "updated_at": "2027-01-02 19:14 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7159,6 +7159,27 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "EP201_G_시걸1963공군크로노시계_270102",
+          "episode_title": "빈티지 수동 기계식 크로노 시계",
+          "title": "빈티지 수동 기계식 크로노 시계",
+          "product_number": "201",
+          "product_name": "빈티지 수동 기계식 크로노 시계",
+          "dm_url": "https://tolog.kr/loden/186/",
+          "tolog_url": "https://tolog.kr/loden/186/",
+          "dm_text": "",
+          "dm_automation": {
+            "product_number": "201",
+            "product_name": "빈티지 수동 기계식 크로노 시계",
+            "tolog_url": "https://tolog.kr/loden/186/"
+          },
+          "updated_at": "2027-01-02 21:14",
+          "publish_status": "scheduled",
+          "published_at": "2027-01-06 20:30",
+          "platforms": [],
+          "videos": [],
+          "lightweight_stub": true
+        },
         {
           "episode_id": "EP196_G_정혜영션슈퍼푸드_270102",
           "episode_title": "혈관나이 10대 정혜영 션 20년 슈퍼푸드 곡물",
@@ -14485,7 +14506,7 @@
   ],
   "ct_synced_at": "2027-01-02 21:03:40 KST",
   "platform_missing": {
-    "updated_at": "2027-01-02 19:03",
+    "updated_at": "2027-01-02 19:14",
     "scanned_at": "2027-01-02T11:25:24.000Z",
     "total_missing": 13,
     "channels": [
