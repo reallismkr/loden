@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-02 14:28 (파타야)",
+  "updated_at": "2027-01-02 14:41 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7129,6 +7129,27 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "EP198_G_김강우동안주스_270102",
+          "episode_title": "김강우 10년 삭제 초록 주스 냉동 아보카도",
+          "title": "김강우 10년 삭제 초록 주스 냉동 아보카도",
+          "product_number": "198",
+          "product_name": "김강우 10년 삭제 초록 주스 냉동 아보카도",
+          "dm_url": "https://tolog.kr/loden/183/",
+          "tolog_url": "https://tolog.kr/loden/183/",
+          "dm_text": "",
+          "dm_automation": {
+            "product_number": "198",
+            "product_name": "김강우 10년 삭제 초록 주스 냉동 아보카도",
+            "tolog_url": "https://tolog.kr/loden/183/"
+          },
+          "updated_at": "2027-01-02 16:41",
+          "publish_status": "scheduled",
+          "published_at": "2027-01-04 12:00",
+          "platforms": [],
+          "videos": [],
+          "lightweight_stub": true
+        },
         {
           "episode_id": "EP197_G_삼성가부자애착템4선_270102",
           "episode_title": "이건희·이재용 찐 부자의 평생 애착 반려템 4종",
@@ -14392,7 +14413,7 @@
   ],
   "ct_synced_at": "2027-01-02 16:28:03 KST",
   "platform_missing": {
-    "updated_at": "2027-01-02 14:28",
+    "updated_at": "2027-01-02 14:41",
     "scanned_at": "2027-01-01T16:56:49.000Z",
     "total_missing": 12,
     "channels": [
