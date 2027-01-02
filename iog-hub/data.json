@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-02 18:17 (파타야)",
+  "updated_at": "2027-01-02 18:21 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -1771,10 +1771,10 @@
             "date": "2027-01-04",
             "date_label": "2027-01-04(월)",
             "time_pattaya": "16:00",
-            "rank": 2,
+            "rank": 1,
             "emoji": "📅",
             "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #2",
+            "headline": "1일 1쇼츠 빈칸 채우기 #1",
             "recommended_at": "16:00",
             "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
           },
@@ -1899,20 +1899,12 @@
               "origSizeMB": 130.1
             }
           ],
-          "publish_status": "ready",
-          "zack_rec": {
-            "mode": "daily_shorts",
-            "date": "2027-01-03",
-            "date_label": "2027-01-03(일)",
-            "time_pattaya": "16:00",
-            "rank": 1,
-            "emoji": "📅",
-            "signal": "QUEUE",
-            "headline": "1일 1쇼츠 빈칸 채우기 #1",
-            "recommended_at": "16:00",
-            "reason": "기존 예약 유지 · 가장 빠른 빈 날짜 자동 배정 (1일 1쇼츠)"
-          },
-          "schedule_note": "[2027-01-03(일)]"
+          "publish_status": "scheduled",
+          "schedule_note": "[2027-01-03(일)]",
+          "yt_title": "중국 90도 철근 vs 한국 135도··· 3초 만에 무너진 비밀",
+          "yt_video_id": "V0Y2tmZjfsY",
+          "yt_reported_at": "2027-01-02 20:21",
+          "published_at": "2027-01-03 18:00"
         },
         {
           "episode_id": "EP22",
@@ -14490,9 +14482,9 @@
       ]
     }
   ],
-  "ct_synced_at": "2027-01-02 20:17:46 KST",
+  "ct_synced_at": "2027-01-02 20:21:48 KST",
   "platform_missing": {
-    "updated_at": "2027-01-02 18:17",
+    "updated_at": "2027-01-02 18:21",
     "scanned_at": "2027-01-01T16:56:49.000Z",
     "total_missing": 14,
     "channels": [
