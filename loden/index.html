@@ -81,7 +81,14 @@
 
     .controls-wrap {
       max-width: 480px; margin: 0 auto;
-      display: flex; flex-direction: column; align-items: center; gap: 16px;
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
+    }
+    .dm-notice {
+      margin: 0; padding: 7px 14px; border-radius: 999px;
+      background: #f0f4f1; border: 1px solid #d5e0d9;
+      color: var(--sage); font-size: 12.5px; font-weight: 700;
+      letter-spacing: -0.01em; line-height: 1.4;
+      word-break: keep-all;
     }
     .search-wrap { position: relative; width: 100%; }
     .search {
@@ -283,6 +290,7 @@
           <span class="search-ico">🔍</span>
           <input class="search" id="q" type="search" placeholder="상품 번호 또는 이름을 검색하세요" oninput="applyFilter()" />
         </div>
+        <p class="dm-notice" role="status">DM 일시 점검 중 · 위 검색창에 영상 속 번호를 입력하면 바로 이동됩니다</p>
       </div>
     </div>
   </section>
