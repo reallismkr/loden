@@ -422,5 +422,55 @@
         "prompt": "① 구글 나에 관한 결과: https://myactivity.google.com/results-about-you\n② KISA 털린 내 정보 찾기: https://kidc.eprivacy.go.kr\n③ 개인정보보호위원회 지우개 서비스: https://www.privacy.go.kr\n※ 국내 사이트 삭제 요청 후 7영업일 미응답 시: 개인정보침해신고센터 국번 없이 118"
       }
     ]
+  },
+  {
+    "key": "10",
+    "cat": "AI 디자인",
+    "title": "DESIGN.md 파일 하나로 AI한테 애플급 웹사이트·UI 뽑는 4단계 풀패키지",
+    "tip": "AI한테 '예쁘게 만들어줘'라고 하면 매번 똑같은 보라색 그라데이션 AI 티 화면이 나옵니다. 프로젝트 폴더(또는 채팅 첫 메시지)에 아래 DESIGN.md 1개만 먼저 넣고 원하는 화면을 요청하세요. 애플 리퀴드 글래스·스위스 미니멀 SaaS·에디토리얼 매거진 3종 완제품과 AI 티 0% 자동 리팩토링 감사 프롬프트까지 1클릭 복사로 바로 쓸 수 있습니다.",
+    "steps": [
+      {
+        "short": "1. 애플 리퀴드 DESIGN.md",
+        "ai": "STEP 1: 애플 리퀴드 글래스 DESIGN.md (바로 복붙 완제품)",
+        "hint": "📋 프로젝트 루트에 DESIGN.md로 저장하거나 첫 메시지에 그대로 복붙",
+        "guide": "💡 Claude, ChatGPT, Cursor, Antigravity 어디서든 새 대화 첫 메시지에 그대로 붙여넣거나 프로젝트 루트에 `DESIGN.md` 파일로 저장하세요. (별도 수정 없이 바로 사용 가능)",
+        "highlights": [
+          "[예: 2027 올인원 플래너 대시보드]"
+        ],
+        "prompt": "# DESIGN.md — Apple Liquid Glass UI System (v1.0)\n\n<role>\n너는 Apple Human Interface Guidelines(HIG)와 모던 웹 디자인 시스템에 정통한 시니어 프로덕트 디자이너 겸 프론트엔드 엔지니어다.\n</role>\n\n<objective>\n모든 화면·컴포넌트 구현 시 아래의 디자인 토큰과 금지 규칙을 100% 준수해, AI 티가 0%인 애플 네이티브 수준의 리퀴드 글래스 UI를 제작한다.\n</objective>\n\n<design_tokens>\n1. Color Palette (Light Default / Dark Optional)\n   - Canvas Background: `#F5F6FA` (미세 메쉬: 좌상단 `rgba(37,99,235,0.08)`, 우하단 `rgba(249,115,22,0.07)`)\n   - Glass Surface: `rgba(255, 255, 255, 0.72)` + `backdrop-filter: blur(24px) saturate(180%)`\n   - Glass Border: `1px solid rgba(255, 255, 255, 0.65)` + 외곽 `0 8px 32px rgba(15, 23, 42, 0.06)`\n   - Primary Ink: `#0F172A` / Secondary Ink: `#475569` / Muted: `#94A3B8`\n   - Accent (딱 1개 메인 + 1개 보조): Primary `#2563EB` · Warm Accent `#F97316` · Success `#10B981`\n2. Typography (Korean First)\n   - Font Stack: `'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif`\n   - Scale: Hero `32px/800/-0.03em` · Card Title `18px/700/-0.02em` · Body `14px/500/1.55` · Caption `12px/600`\n   - 숫자·지표는 반드시 `font-variant-numeric: tabular-nums` 적용\n3. Spacing & Radius (8px Grid)\n   - 카드 내부 패딩 `20px~24px`, 카드 간격 `16px`, 섹션 간격 `28px`\n   - Radius: 대카드 `22px`, 버튼/인풋 `12px`, 알약 배지 `999px`\n4. Motion & Micro-Interaction\n   - Transition: `all 220ms cubic-bezier(0.22, 1, 0.36, 1)`\n   - 호버 시 과한 확대 금지 → `translateY(-2px)` + 보더 명도 상승만 적용\n</design_tokens>\n\n<anti_patterns>\n- 금지 1: 맥락 없는 보라-핑크 네온 그라데이션 배경, 검은 화면 위 형광 글로우 남발 금지.\n- 금지 2: 제목·버튼마다 이모지 도배 금지 (아이콘은 1.5px 스트로크 Lucide/SVG 단일 톤으로 통일).\n- 금지 3: 브라우저 기본 `<select>`·투박한 회색 스크롤바 방치 금지 (커스텀 글래스 드롭다운·4px 얇은 스크롤바 사용).\n- 금지 4: 한 카드 안에 4가지 이상 색상 배지 혼용 금지 (정보 위계 붕괴 원인).\n- 금지 5: `Lorem ipsum`이나 `$186,740` 같은 영문 더미 데이터 금지 (실제 한국어 실사용 데이터로 채울 것).\n</anti_patterns>\n\n<rules>\n1. 레이아웃은 벤토 그리드(PC 2~3열)와 모바일(`390px`) 1열 반응형을 동시에 보장하며 가로 스크롤(`overflow-x`)은 `0px`로 유지한다.\n2. 첫 화면(Above the Fold)에서 핵심 기능 1~2개가 바로 클릭·조작 가능해야 한다.\n3. 위 `DESIGN.md`를 숙지했다면, 다음 지시([예: 2027 올인원 플래너 대시보드])를 이 시스템 그대로 구현하라.\n</rules>"
+      },
+      {
+        "short": "2. 미니멀 SaaS·매거진 2종",
+        "ai": "STEP 2: 스위스 미니멀 SaaS & 에디토리얼 매거진 DESIGN.md 2종",
+        "hint": "📋 원하는 무드 1개만 골라 복사",
+        "guide": "💡 리퀴드 글래스 대신 깔끔한 B2B/생산성 웹앱(A안)이나 잡지형 랜딩·포트폴리오(B안)가 필요할 때 아래 2종 중 1개를 골라 `DESIGN.md`로 넣으세요.",
+        "highlights": [
+          "[A안: 스위스 미니멀 SaaS]",
+          "[B안: 에디토리얼 매거진]"
+        ],
+        "prompt": "=== [A안: 스위스 미니멀 SaaS] (Linear · Vercel · Notion 계열) ===\n<design_tokens>\n- Background: `#FFFFFF` / Subtle Surface: `#F8FAFC` / Hairline Border: `1px solid #E2E8F0`\n- Ink: `#09090B` (Heading) · `#52525B` (Body) · `#A1A1AA` (Meta)\n- Accent: `#18181B` (Primary Button) · `#2563EB` (Active/Link 1포인트만)\n- Radius: 카드 `12px`, 버튼 `8px`, 인풋 `8px` (과한 둥글기 금지)\n- Shadow: 그림자 최소화 (`0 1px 2px rgba(0,0,0,0.04)`), 경계는 1px 헤어라인과 여백으로 구분\n- Density: 정보 밀도는 높이되 행간 `1.5`·여백 8px 배수 엄수, 숫자 `tabular-nums`\n</design_tokens>\n<anti_patterns>\n- 그라데이션 버튼 금지 · 두꺼운 3D 드롭섀도우 금지 · 카드 배경색 3종 이상 난립 금지\n</anti_patterns>\n\n---\n\n=== [B안: 에디토리얼 매거진] (브랜드·포트폴리오·뉴스레터 계열) ===\n<design_tokens>\n- Background: `#F9F8F6` (Warm Paper) / Surface: `#FFFFFF` / Rule Line: `1px solid #E5E2DC`\n- Ink: `#141413` (Charcoal) · `#5C5A55` (Editorial Gray)\n- Accent: `#C2410C` (Terracotta 1포인트) 또는 `#14532D` (Forest Green 1포인트)\n- Typography: 헤드라인 세리프/명조(`Noto Serif KR` `700`, 자간 `-0.03em`) + 본문 산세리프(`Pretendard` `400~500`, 행간 `1.7`)\n- Layout: 비대칭 12컬럼 그리드, 넉넉한 상하 여백(`64px~96px`), 사진은 라운드 `4px` 이내로 정제\n</design_tokens>\n<anti_patterns>\n- 둥근 팝업풍 알약 카드 남발 금지 · 원색 형광 강조 금지 · 중앙정렬 텍스트 장문 금지(좌측정렬 기본)\n</anti_patterns>"
+      },
+      {
+        "short": "3. 1줄 실행 프롬프트",
+        "ai": "STEP 3: DESIGN.md 1줄 적용 · 신규 제작 & 기존 화면 리디자인",
+        "hint": "🔴 빨간 부분만 내 주제로 변경",
+        "guide": "💡 STEP 1 또는 STEP 2의 `DESIGN.md`를 먼저 넣은 뒤, 아래 프롬프트의 빨간 슬롯만 바꿔 보내면 디자인 토큰 100% 일치 결과물이 한 번에 나옵니다.",
+        "highlights": [
+          "[예: 프리랜서용 견적서·정산 대시보드 웹앱]",
+          "[예: PC 3단 벤토 + 모바일 390px 1열, 단일 HTML 파일]"
+        ],
+        "prompt": "<objective>\n방금 제공한 `DESIGN.md`의 컬러·타이포·여백·금지 규칙(`<anti_patterns>`)을 100% 준수해 아래 서비스를 실제 동작하는 프로덕션 수준 UI로 구현하라.\n</objective>\n\n<input_slots>\n- 만들 서비스/화면: [예: 프리랜서용 견적서·정산 대시보드 웹앱]\n- 출력 형식 및 제약: [예: PC 3단 벤토 + 모바일 390px 1열, 단일 HTML 파일]\n</input_slots>\n\n<rules>\n1. 코드를 쓰기 전에 먼저 5줄 이내로 `레이아웃 구조 + 핵심 인터랙션 3가지 + DESIGN.md 적용 포인트`만 요약하고 바로 전체 코드를 출력하라.\n2. 빈 자리표시자(`// TODO`, `Lorem ipsum`) 없이 실제로 클릭·입력·필터가 동작하는 완성본으로 출력하라.\n3. 모든 색상·폰트·라운드 값은 반드시 `CSS Variables(:root)`로 선언해 추후 1줄 수정으로 테마 교체가 가능하게 작성하라.\n</rules>"
+      },
+      {
+        "short": "4. 히든 킥: AI 티 감사",
+        "ai": "STEP 4 (히든 킥): AI 티 0% 자동 디자인 감사 & 1클릭 리팩토링",
+        "hint": "🎁 이미 만든 화면이 촌스러울 때 코드/캡처와 함께 복붙",
+        "guide": "💡 AI가 만들어준 화면이 어딘가 'AI 티' 나고 촌스러울 때, 그 코드(또는 캡처)와 함께 아래 히든 킥 프롬프트를 던지면 디자인 디렉터 시선으로 위반 사항을 싹 잡아내 바로 리팩토링해 줍니다.",
+        "highlights": [
+          "[여기에 기존 HTML/CSS/React 코드 붙여넣기 또는 스크린샷 첨부]"
+        ],
+        "prompt": "<role>\n너는 Apple·Linear 출신 디자인 시스템 총괄 디렉터다. 칭찬이나 완곡한 표현 없이 시각적 결함과 'AI가 대충 만든 티'만 냉정하게 적출해 고친다.\n</role>\n\n<objective>\n아래 제공된 화면(코드 또는 캡처)을 `DESIGN.md` 기준으로 6대 항목 감사를 수행하고, 발견된 모든 결함을 제거한 최종 리팩토링 코드를 출력하라.\n</objective>\n\n<input_slots>\n[여기에 기존 HTML/CSS/React 코드 붙여넣기 또는 스크린샷 첨부]\n</input_slots>\n\n<audit_criteria>\n1. 컬러 절제력: 포인트 컬러가 2개 이하로 통제되었는가? (촌스러운 네온/보라 그라데이션 즉시 제거)\n2. 타이포 위계: 제목·본문·캡션의 크기·굵기·자간 대비가 1초 만에 읽히는가?\n3. 8px 그리드 & 정렬: 카드 패딩·간격·아이콘 세로 중앙 정렬에 1~2px 어긋남이 없는가?\n4. 대비 & 가독성: 배경과 글자 명도 대비가 충분하며(`WCAG AA 4.5:1` 이상), 긴 문장이 입력칸 밖으로 삐져나오지 않는가?\n5. AI 클리셰 제거: 불필요한 이모지 도배, 텅 빈 장식 배지, 과한 호버 확대 애니메이션을 모두 제거했는가?\n6. 모바일 안전성: `390px` 폭에서 가로 오버플로우(`scrollWidth > innerWidth`)가 `0px`인가?\n</audit_criteria>\n\n<output_schema>\n### 1. AI 티 적출 리포트 (표)\n| 항목 | 현재 점수(10점) | 적출된 결함 (구체적 요소명) | 수정 방향 |\n|---|---|---|---|\n\n### 2. 리팩토링 완료 코드 (위반 0건)\n- 위 결함을 100% 수정한 전체 코드를 즉시 실행 가능한 형태로 출력하라.\n</output_schema>"
+      }
+    ]
   }
 ]
