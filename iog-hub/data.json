@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-02 16:42 (파타야)",
+  "updated_at": "2027-01-02 16:45 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7112,6 +7112,27 @@
       ],
       "drive_folder_url": "https://drive.google.com/drive/folders/1imETBczA2JCTnbGViPJCWbkXc3Q0IzNX",
       "episodes": [
+        {
+          "episode_id": "EP196_G_정혜영션슈퍼푸드_270102",
+          "episode_title": "혈관나이 10대 정혜영 션 20년 슈퍼푸드 곡물",
+          "title": "혈관나이 10대 정혜영 션 20년 슈퍼푸드 곡물",
+          "product_number": "196",
+          "product_name": "혈관나이 10대 정혜영 션 20년 슈퍼푸드 곡물",
+          "dm_url": "https://tolog.kr/loden/185/",
+          "tolog_url": "https://tolog.kr/loden/185/",
+          "dm_text": "",
+          "dm_automation": {
+            "product_number": "196",
+            "product_name": "혈관나이 10대 정혜영 션 20년 슈퍼푸드 곡물",
+            "tolog_url": "https://tolog.kr/loden/185/"
+          },
+          "updated_at": "2027-01-02 18:45",
+          "publish_status": "scheduled",
+          "published_at": "2027-01-07 12:00",
+          "platforms": [],
+          "videos": [],
+          "lightweight_stub": true
+        },
         {
           "episode_id": "EP200_G_김가연면역식단_270102",
           "episode_title": "55세 김가연 3대 동안 면역 식단 국산 김치",
@@ -14417,7 +14438,7 @@
   ],
   "ct_synced_at": "2027-01-02 18:42:17 KST",
   "platform_missing": {
-    "updated_at": "2027-01-02 16:42",
+    "updated_at": "2027-01-02 16:45",
     "scanned_at": "2027-01-01T16:56:49.000Z",
     "total_missing": 14,
     "channels": [
