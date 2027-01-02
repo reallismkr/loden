@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2027-01-02 09:51 (파타야)",
+  "updated_at": "2027-01-02 10:01 (파타야)",
   "root_drive_url": "https://drive.google.com/drive/folders/10Wc2r4CWOQ_PG4XXmFH3z9gjCwbyQ_jZ",
   "channels": [
     {
@@ -7360,7 +7360,7 @@
             "tolog_url": "https://tolog.kr/loden/181/"
           },
           "updated_at": "2027-01-02 01:44",
-          "publish_status": "scheduled",
+          "publish_status": "published",
           "published_at": "2027-01-02 12:00",
           "platforms": [],
           "videos": [],
@@ -14675,7 +14675,7 @@
   ],
   "ct_synced_at": "2027-01-02 11:51:03 KST",
   "platform_missing": {
-    "updated_at": "2027-01-02 09:51",
+    "updated_at": "2027-01-02 10:01",
     "scanned_at": "2027-01-01T16:56:49.000Z",
     "total_missing": 11,
     "channels": [
